@@ -1,0 +1,222 @@
+"""Rodada completa com a API, e a busca simuladas: confere as travas e o incremental."""
+
+import argparse
+import json
+import tempfile
+import types
+import unittest
+from pathlib import Path
+from unittest import mock
+
+from clipping import coleta, filtro, main, publica, texto, triagem
+from clipping.config import agora
+
+TEXTO_CHEIA = ("A prefeitura de Além Paraíba decretou situação de emergência nesta quinta-feira depois que o rio "
+               "Paraíba do Sul subiu quatro metros. Cerca de 300 pessoas estão desalojadas, segundo a Defesa Civil. "
+               "As aulas foram suspensas e equipes atuam na retirada de moradores das áreas ribeirinhas. " * 2)
+TEXTO_RETRO = ("Sete anos depois do rompimento da barragem em Brumadinho, famílias cobram a reparação. "
+               "O ato reuniu atingidos na praça central e lembrou as vítimas da tragédia de 2019. " * 3)
+
+IND0 = {"mortes": 0, "desaparecidos": 0, "desabrigados_ou_desalojados": 0, "decreto": "nenhum",
+        "rompimento_de_barragem": False, "risco_de_rompimento": False, "evacuacao": False,
+        "cota": "nao_informada", "abastecimento_interrompido": False, "alerta": "nenhum"}
+
+
+def _extr(**k):
+    base = {"e_evento": True, "fato_ocorrido": True, "duvida": "", "motivo_descarte": "", "secao": "agua_barragens",
+            "tipo_evento": "cheia_inundacao", "municipio": "Além Paraíba", "uf": "MG",
+            "corpo_hidrico": "rio Paraíba do Sul", "data_evento": "", "indicadores": dict(IND0),
+            "gravidade": 3, "urgencia": "imediata", "resumo": "Rio sobe e desaloja moradores.",
+            "evidencia": "Cerca de 300 pessoas estão desalojadas, segundo a Defesa Civil."}
+    base.update(k)
+    return base
+
+
+class ClienteFalso:
+    """Imita client.messages.create: responde conforme o passo (reconhecido pelo texto do system)."""
+
+    def __init__(self, passo2: dict, passo3: dict):
+        self.passo2, self.passo3, self.chamadas = passo2, passo3, []
+        self.messages = types.SimpleNamespace(create=self._create)
+        self.beta = types.SimpleNamespace(messages=types.SimpleNamespace(create=self._create))
+
+    def _create(self, **kw):
+        sistema, usuario = kw["system"][0]["text"], kw["messages"][0]["content"]
+        if "primeira peneira" in sistema:
+            passo, n = "passo1", usuario.count("\n") - 2
+            corpo = {"itens": [{"n": i, "segue": "futebol" not in linha.lower(), "motivo": "outro assunto"}
+                               for i, linha in enumerate(usuario.split("\n")[2:-1], 1)]}
+        elif "extrair os fatos" in sistema:
+            passo = "passo2"
+            chave = next(k for k in self.passo2 if k in usuario)
+            corpo = self.passo2[chave]
+        else:  # uma resposta fixa, ou uma lista de respostas consumida na ordem das chamadas
+            passo = "passo3"
+            corpo = self.passo3.pop(0) if isinstance(self.passo3, list) else self.passo3
+            self.usuario_passo3 = usuario
+        self.chamadas.append((passo, kw["model"]))
+        uso = types.SimpleNamespace(input_tokens=1000, output_tokens=200, cache_read_input_tokens=0,
+                                    cache_creation_input_tokens=0)
+        return types.SimpleNamespace(model=kw["model"], usage=uso, stop_reason="end_turn",
+                                     content=[types.SimpleNamespace(type="text", text=json.dumps(corpo))])
+
+
+SIM = {"publicar": True, "motivo": "", "mesmo_evento_que": 0, "gravidade": 4, "urgencia": "imediata",
+       "titulo": "T", "resumo": "R"}
+
+
+def _item(titulo, veiculo, n):
+    return {"titulo": titulo, "link_google": f"https://news.google.com/rss/articles/{n}", "veiculo": veiculo,
+            "site": f"https://{veiculo.lower().replace(' ', '')}.com.br", "publicado_rss": agora().isoformat(),
+            "trecho": titulo, "termos": ["enchente rio"], "secao_termo": "agua_barragens",
+            "visto_em": agora().isoformat(timespec="seconds")}
+
+
+class Fluxo(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        d = Path(self.tmp.name)
+        remendos = [
+            mock.patch.object(publica, "ARQ_EVENTOS", d / "eventos.json"),
+            mock.patch.object(publica, "ARQ_DESCARTES", d / "descartes.json"),
+            mock.patch.object(publica, "ARQ_ESTADO", d / "estado.json"),
+            mock.patch.object(publica, "ARQ_PENDENTES", d / "pendentes.json"),
+            mock.patch.object(publica, "ARQ_PAINEL", d / "painel.json"),
+            mock.patch.object(publica, "DADOS", d),
+            mock.patch.object(filtro, "ARQ_VISTOS", d / "vistos.json"),
+            mock.patch.object(triagem, "ARQ_CUSTO", d / "custo.json"),
+            mock.patch.object(texto, "completar", self._completar),
+            mock.patch.object(texto, "baixar_texto", lambda url: TEXTO_CHEIA),
+        ]
+        for r in remendos:
+            r.start()
+            self.addCleanup(r.stop)
+        self.addCleanup(self.tmp.cleanup)
+        self.d = d
+        self.args = argparse.Namespace(sem_claude=False, registrar=False, limite=0, forcar=True, horas=2, teste=False)
+
+    @staticmethod
+    def _completar(it):
+        it["url"] = "https://exemplo.com.br/" + it["link_google"][-1]
+        it["texto"] = TEXTO_RETRO if "Brumadinho" in it["titulo"] else TEXTO_CHEIA
+        return it
+
+    def _rodar(self, itens, cliente):
+        with mock.patch.object(coleta, "coletar", lambda horas: (itens, {"buscas": 1, "falhas": [], "itens_unicos": len(itens)})), \
+             mock.patch.object(triagem.anthropic, "Anthropic", lambda: cliente):
+            self.assertEqual(main.rodar(self.args), 0)
+        return json.loads((self.d / "painel.json").read_text(encoding="utf-8"))
+
+    def test_publica_evento_real_e_barra_o_resto(self):
+        itens = [_item("Rio sobe e desaloja 300 em Além Paraíba", "Jornal A", 1),
+                 _item("Além Paraíba decreta emergência por cheia", "Jornal B", 2),
+                 _item("Sete anos depois, Brumadinho cobra reparação", "Jornal C", 3),
+                 _item("Futebol: time vence na rodada", "Jornal D", 4)]
+        cliente = ClienteFalso(
+            passo2={"Rio sobe": _extr(indicadores={**IND0, "desabrigados_ou_desalojados": 300}),
+                    "decreta emergência": _extr(indicadores={**IND0, "decreto": "situacao_de_emergencia"}),
+                    "Brumadinho": _extr(e_evento=False, motivo_descarte="retrospectiva de 2019")},
+            passo3={"publicar": True, "motivo": "evento em curso", "gravidade": 4, "urgencia": "imediata",
+                    "titulo": "Cheia do Paraíba do Sul desaloja 300 em Além Paraíba (MG)", "resumo": "Resumo."})
+        painel = self._rodar(itens, cliente)
+
+        self.assertEqual(len(painel["eventos"]), 1, "duas notícias do mesmo evento viram um item")
+        ev = painel["eventos"][0]
+        self.assertEqual((ev["gravidade"], ev["cod_ibge"], ev["n_veiculos"], ev["fonte_unica"]), (4, "3101508", 2, False))
+        self.assertEqual(ev["localizacao"], "município")
+        passos = [p for p, _ in cliente.chamadas]
+        self.assertEqual(passos.count("passo3"), 1, "o Sonnet é chamado uma vez por evento, não por notícia")
+        self.assertEqual({m for p, m in cliente.chamadas if p == "passo3"}, {"claude-sonnet-5-5"})
+        self.assertEqual({m for p, m in cliente.chamadas if p != "passo3"}, {"claude-haiku-5-5"})
+        motivos = {d["etapa"] for d in json.loads((self.d / "descartes.json").read_text(encoding="utf-8"))}
+        self.assertEqual(motivos, {"passo 1 (títulos)", "passo 2 (texto)"})
+
+    def test_segunda_rodada_nao_reavalia_o_que_ja_foi_visto(self):
+        itens = [_item("Rio sobe e desaloja 300 em Além Paraíba", "Jornal A", 1)]
+        r2 = {"Rio sobe": _extr(indicadores={**IND0, "desabrigados_ou_desalojados": 300})}
+        r3 = {"publicar": True, "motivo": "", "gravidade": 4, "urgencia": "imediata", "titulo": "T", "resumo": "R"}
+        self._rodar(itens, ClienteFalso(r2, r3))
+        cliente2 = ClienteFalso(r2, r3)
+        mesmo_titulo_outro_link = _item("Rio sobe e desaloja 300 em Além Paraíba", "Jornal A", 9)
+        painel = self._rodar(itens + [mesmo_titulo_outro_link], cliente2)
+        self.assertEqual(cliente2.chamadas, [], "nenhuma chamada ao Claude para notícia já vista")
+        self.assertEqual(len(painel["eventos"]), 1)
+
+    def test_trecho_inventado_nao_e_publicado(self):
+        itens = [_item("Rio sobe e desaloja 300 em Além Paraíba", "Jornal A", 1)]
+        cliente = ClienteFalso(
+            passo2={"Rio sobe": _extr(gravidade=5, evidencia="A barragem se rompeu e deixou dezenas de mortos na cidade.")},
+            passo3={"publicar": True, "motivo": "", "gravidade": 5, "urgencia": "imediata", "titulo": "T", "resumo": "R"})
+        painel = self._rodar(itens, cliente)
+        self.assertEqual(painel["eventos"], [])
+        self.assertNotIn("passo3", [p for p, _ in cliente.chamadas], "sem trecho conferido, nem chega ao Sonnet")
+
+    def test_sonnet_barra_e_nada_e_publicado(self):
+        itens = [_item("Rio sobe e desaloja 300 em Além Paraíba", "Jornal A", 1)]
+        cliente = ClienteFalso(
+            passo2={"Rio sobe": _extr(indicadores={**IND0, "desabrigados_ou_desalojados": 300})},
+            passo3={"publicar": False, "motivo": "texto fala de evento de 2024", "gravidade": 1,
+                    "urgencia": "acompanhamento", "titulo": "", "resumo": ""})
+        painel = self._rodar(itens, cliente)
+        self.assertEqual(painel["eventos"], [])
+        descartes = json.loads((self.d / "descartes.json").read_text(encoding="utf-8"))
+        self.assertEqual(descartes[-1]["etapa"], "passo 3 (confirmação)")
+
+    def test_aviso_de_chuva_sem_fato_nao_e_publicado_nem_vai_ao_sonnet(self):
+        itens = [_item("Rio sobe e desaloja 300 em Além Paraíba", "Jornal A", 1)]
+        cliente = ClienteFalso(
+            passo2={"Rio sobe": _extr(fato_ocorrido=False, tipo_evento="alerta_oficial", gravidade=3,
+                                      indicadores={**IND0, "alerta": "aviso_meteorologico"})},
+            passo3=SIM)
+        painel = self._rodar(itens, cliente)
+        self.assertEqual(painel["eventos"], [])
+        self.assertEqual(painel["contagem"]["em_acompanhamento"], 1)
+        self.assertNotIn("passo3", [p for p, _ in cliente.chamadas])
+
+    def test_mesmo_evento_em_municipios_vizinhos_vira_um_item(self):
+        itens = [_item("Rio sobe e desaloja 300 em Além Paraíba", "Jornal A", 1),
+                 _item("Temporal alaga Volta Grande e desaloja famílias", "Jornal B", 2)]
+        desal = {**IND0, "desabrigados_ou_desalojados": 300}
+        cliente = ClienteFalso(
+            passo2={"Rio sobe": _extr(indicadores=desal),
+                    "Volta Grande": _extr(municipio="Volta Grande", indicadores=desal)},
+            passo3=[{**SIM, "mesmo_evento_que": 0}, {**SIM, "mesmo_evento_que": 1}])
+        painel = self._rodar(itens, cliente)
+        self.assertEqual(len(painel["eventos"]), 1)
+        ev = painel["eventos"][0]
+        self.assertEqual((ev["municipio"], ev["n_veiculos"], ev["outros_locais"]), ("Além Paraíba", 2, ["Volta Grande"]))
+        self.assertIn("1. T | Além Paraíba", cliente.usuario_passo3, "o Sonnet recebe a lista de eventos do estado")
+
+        # rodada seguinte: outra notícia de Volta Grande entra no evento já publicado, sem chamar o Sonnet
+        cliente2 = ClienteFalso(passo2={"Volta Grande": _extr(municipio="Volta Grande", indicadores=desal)}, passo3=[])
+        painel = self._rodar([_item("Volta Grande segue com famílias desalojadas", "Jornal C", 3)], cliente2)
+        self.assertEqual(len(painel["eventos"]), 1)
+        self.assertEqual(painel["eventos"][0]["n_veiculos"], 3)
+        self.assertNotIn("passo3", [p for p, _ in cliente2.chamadas])
+
+    def test_teto_de_custo_para_a_triagem_e_guarda_pendentes(self):
+        (self.d / "custo.json").write_text(json.dumps(
+            {"dias": {agora().date().isoformat(): {"usd": 99.0, "chamadas": 1, "por_modelo": {}}}}), encoding="utf-8")
+        itens = [_item("Rio sobe e desaloja 300 em Além Paraíba", "Jornal A", 1)]
+        cliente = ClienteFalso({}, {})
+        painel = self._rodar(itens, cliente)
+        self.assertEqual(cliente.chamadas, [])
+        self.assertEqual(len(json.loads((self.d / "pendentes.json").read_text(encoding="utf-8"))), 1)
+        self.assertTrue(any("teto" in a for a in painel["rodada"]["avisos"]))
+
+    def test_rodada_de_teste_ignora_o_teto_e_soma_o_gasto_a_parte(self):
+        hoje = agora().date().isoformat()
+        (self.d / "custo.json").write_text(json.dumps(
+            {"dias": {hoje: {"usd": 99.0, "chamadas": 1, "por_modelo": {}}}}), encoding="utf-8")
+        self.args.teste = True
+        itens = [_item("Rio sobe e desaloja 300 em Além Paraíba", "Jornal A", 1)]
+        cliente = ClienteFalso({"Rio sobe": _extr(indicadores={**IND0, "desabrigados_ou_desalojados": 300})}, SIM)
+        painel = self._rodar(itens, cliente)
+        self.assertEqual(len(painel["eventos"]), 1)
+        dia = json.loads((self.d / "custo.json").read_text(encoding="utf-8"))["dias"][hoje]
+        self.assertEqual(dia["usd"], 99.0, "o gasto do produto não muda numa rodada de teste")
+        self.assertGreater(dia["teste"]["usd"], 0)
+
+
+if __name__ == "__main__":
+    unittest.main()

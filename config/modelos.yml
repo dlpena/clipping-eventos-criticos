@@ -1,0 +1,34 @@
+# Modelos do Claude, tetos de custo e horário das rodadas.
+
+# Fora deste horário (de Brasília) a rodada termina sem fazer nada. A primeira do dia busca tudo desde a
+# última da véspera, então o que saiu de madrugada entra às 7h.
+horario_inicio: 7    # primeira rodada a partir das 7h00
+horario_fim: 24      # última rodada antes da 0h00
+
+# Os três passos têm objetivos diferentes (ver clipping/triagem.py):
+passo1_titulos:      # Haiku, lote de títulos: só tira o que é claramente de outro assunto
+  modelo: claude-haiku-5-5
+  esforco: low
+  lote: 20
+passo2_texto:        # Haiku, texto completo: extrai os fatos; na dúvida, mantém e sobe a gravidade
+  modelo: claude-haiku-5-5
+  esforco: low
+passo3_confirmacao:  # Sonnet, uma vez por evento (não por notícia): decide o que é publicado
+  modelo: claude-sonnet-5-5
+  esforco: low
+  # Eventos com gravidade a partir deste valor passam pela confirmação antes de aparecer na página.
+  # 3 = tudo o que a página mostra é confirmado. 4 = só os graves; os de gravidade 3 seriam publicados
+  # pelo Haiku sozinho (mais barato, mais risco de falso positivo).
+  gravidade_minima: 3
+
+# Tetos em dólares. Passou de um deles, a triagem para até o dia (ou o mês) seguinte e a página avisa.
+orcamento_diario_usd: 0.60
+orcamento_mensal_usd: 12.00
+
+# Preço por milhão de tokens, em US$. Entrada e saída: tabela da skill claude-api (03/11/2026); o Haiku 5.5
+# vale até 100 mil tokens de prompt. Cache de leitura do Sonnet: mesma tabela. Os demais valores de cache
+# foram estimados pela regra geral (leitura 0,1x e escrita 1,25x a entrada).
+# Usado apenas para somar o gasto; confira com o Console da Anthropic.
+precos:
+  claude-haiku-5-5:  {entrada: 0.10, saida: 0.50, cache_leitura: 0.01, cache_escrita: 0.125}
+  claude-sonnet-5-5: {entrada: 2.00, saida: 10.00, cache_leitura: 0.10, cache_escrita: 2.50}

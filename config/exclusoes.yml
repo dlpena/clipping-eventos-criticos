@@ -1,0 +1,36 @@
+# Notícias cujo TÍTULO contém uma destas expressões são descartadas antes do Claude, sem custo.
+# Use apenas o que nunca descreve um evento em curso. Comparação sem acento e sem diferença de maiúsculas.
+# O que foi descartado aqui aparece em data/descartes.json com o motivo, para conferência.
+
+titulo_contem:
+  - simulado
+  - simulação de
+  - exercício de evacuação
+  - treinamento
+  - novela
+  - filme
+  - documentário
+  - livro
+  - relembre
+  - relembra
+  - memória
+  - memorial
+  - anos depois
+  - anos após
+  - anos da tragédia
+  - anos do rompimento
+  - aniversário
+  - homenagem
+  - julgamento
+  - réus
+  - indenização
+  - acordo de reparação
+  - horóscopo
+  - futebol
+  - campeonato
+  - reality
+  - big brother
+  - bbb
+
+# Sites que nunca entram (domínio do veículo, como aparece no Google Notícias).
+sites_bloqueados: []

@@ -1,0 +1,63 @@
+# Termos de busca do clipping.
+#
+# Cada termo vira uma busca no Google Notícias (últimas 24 h). Para editar pelo site do GitHub, abra este
+# arquivo, clique no lápis, altere e salve ("Commit changes"); a rodada seguinte já usa a lista nova.
+#
+# Sintaxe da busca: frase exata entre aspas ("rompimento de barragem"); alternativas com OR
+# (enchente OR inundação); palavra obrigatória basta escrevê-la junto ("rio Doce" cheia).
+#
+# Campos: termo (obrigatório), secao (uma das chaves de "secoes"), ativo (false desliga sem apagar),
+#         expira_em (AAAA-MM-DD, opcional: depois dessa data o termo deixa de ser buscado).
+
+secoes:
+  agua_barragens: Água e barragens
+  desastres: Desastres
+  abastecimento_energia: Abastecimento e energia
+
+termos:
+  # Água e barragens: cheia
+  - {termo: 'enchente rio', secao: agua_barragens}
+  - {termo: 'inundação cidade', secao: agua_barragens}
+  - {termo: '"cheia do rio"', secao: agua_barragens}
+  - {termo: '"transbordamento" rio', secao: agua_barragens}
+  - {termo: '"cota de inundação"', secao: agua_barragens}
+  - {termo: '"nível do rio" alerta', secao: agua_barragens}
+  # Água e barragens: seca
+  - {termo: 'estiagem "situação de emergência"', secao: agua_barragens}
+  - {termo: '"seca severa" OR "seca extrema"', secao: agua_barragens}
+  - {termo: '"crise hídrica"', secao: agua_barragens}
+  - {termo: 'rio "nível mais baixo"', secao: agua_barragens}
+  - {termo: '"navegação interrompida" OR "navegação suspensa" rio', secao: agua_barragens}
+  # Água e barragens: barragens e usinas
+  - {termo: '"rompimento de barragem" OR "barragem rompeu" OR "barragem se rompeu"', secao: agua_barragens}
+  - {termo: '"vazamento" barragem', secao: agua_barragens}
+  - {termo: 'galgamento barragem', secao: agua_barragens}
+  - {termo: '"abertura de comportas" OR "abre comportas" OR "comportas abertas"', secao: agua_barragens}
+  - {termo: 'vertimento usina hidrelétrica', secao: agua_barragens}
+  - {termo: 'barragem "nível de emergência"', secao: agua_barragens}
+  - {termo: 'barragem "risco de rompimento"', secao: agua_barragens}
+  - {termo: '"plano de ação de emergência" barragem', secao: agua_barragens}
+  - {termo: 'evacuação barragem', secao: agua_barragens}
+  - {termo: 'acidente "usina hidrelétrica" OR PCH', secao: agua_barragens}
+
+  # Desastres
+  - {termo: 'deslizamento mortos OR soterrados OR desaparecidos', secao: desastres}
+  - {termo: 'desabrigados chuva', secao: desastres}
+  - {termo: 'desalojados chuva', secao: desastres}
+  - {termo: '"situação de emergência" decreta chuva OR enchente', secao: desastres}
+  - {termo: '"estado de calamidade" OR "calamidade pública"', secao: desastres}
+  - {termo: 'enxurrada mortos OR desaparecidos OR arrastou', secao: desastres}
+
+  # Abastecimento e energia
+  - {termo: '"falta de água" OR "desabastecimento de água"', secao: abastecimento_energia}
+  - {termo: '"racionamento de água"', secao: abastecimento_energia}
+  - {termo: '"rodízio" abastecimento água', secao: abastecimento_energia}
+  - {termo: '"colapso" abastecimento água', secao: abastecimento_energia}
+  - {termo: '"captação" água suspensa OR interrompida', secao: abastecimento_energia}
+  - {termo: '"racionamento de energia" OR "risco de apagão"', secao: abastecimento_energia}
+  - {termo: 'apagão "sem energia" OR "sem luz" milhares', secao: abastecimento_energia}
+  - {termo: '"escassez hídrica" energia OR reservatórios', secao: abastecimento_energia}
+
+# Termos do momento: acompanhe um evento ou um lugar por um tempo. Exemplo (tire o # para ativar):
+personalizados:
+  # - {termo: '"rio Madeira" seca', secao: agua_barragens, expira_em: 2026-12-31}

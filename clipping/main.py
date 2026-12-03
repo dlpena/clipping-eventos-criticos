@@ -1,0 +1,187 @@
+"""Rodada do clipping: coleta incremental, filtro, triagem, agrupamento e publicação.
+
+Uso:
+  python -m clipping.main                 rodada completa
+  python -m clipping.main --sem-claude    coleta e filtro; mostra o volume e não gasta nada
+  python -m clipping.main --limite 10     tria no máximo 10 notícias; o resto fica pendente para a próxima
+  python -m clipping.main --horas 24      força a janela da busca (padrão: desde a última rodada, com folga)
+  python -m clipping.main --teste         rodada de teste: o gasto não conta para os tetos do produto
+
+A rodada é incremental e pode rodar atrasada ou repetida: notícia já vista (mesmo link, ou mesmo título) não
+volta ao Claude; o que não deu para triar (teto de custo, erro da API, --limite) fica em data/pendentes.json.
+"""
+
+import argparse
+import sys
+
+from dotenv import load_dotenv
+
+from . import agrupa, coleta, filtro, geo, publica, texto, triagem
+from .config import RAIZ, agora, gravar_json, ler_json, ler_yaml
+
+GRAVIDADE_MINIMA_PAGINA = publica.GRAVIDADE_MINIMA_PAGINA
+
+
+def _noticias_do_evento(ev: dict, textos: dict) -> list[dict]:
+    """Notícias do evento para o passo 3, as com texto primeiro. Rebaixa o texto de rodadas anteriores."""
+    saida = []
+    for f in sorted(ev["fontes"], key=lambda f: (not f.get("tem_texto"), f["visto_em"])):
+        if f["id"] not in textos and f.get("tem_texto") and "news.google.com" not in f["url"]:
+            textos[f["id"]] = texto.baixar_texto(f["url"])
+        saida.append({"titulo": f["titulo"], "veiculo": f["veiculo"], "publicado_rss": f.get("publicado_rss"),
+                      "texto": textos.get(f["id"], ""), "trecho": f.get("evidencia") or ""})
+    return saida
+
+
+def _decidir(ev: dict, tri, textos: dict, descartes: list[dict], eventos: list[dict]) -> None:
+    """Aplica as travas de código e, passando por elas, pede a decisão do passo 3."""
+    r = agrupa.resumo_fontes(ev)
+    if ev["gravidade"] < GRAVIDADE_MINIMA_PAGINA:
+        ev["status"] = "monitorar"
+        return
+    if r["com_evidencia"] == 0:
+        ev["status"] = "barrado: trecho citado não foi encontrado no texto"
+        return
+    if r["com_texto"] == 0 and r["fonte_unica"]:
+        ev["status"] = "aguardando segunda fonte"  # só título e trecho, de um veículo só
+        return
+    if ev["gravidade"] < tri.cfg["passo3_confirmacao"].get("gravidade_minima", 3):
+        ev["status"] = "publicado"  # abaixo do corte da confirmação: vale a leitura do passo 2
+        return
+    try:
+        abertos = [e for e in eventos if e is not ev and e["status"] == "publicado"
+                   and e.get("uf") and e["uf"] == ev.get("uf")][:15]
+        d = tri.passo3(ev, _noticias_do_evento(ev, textos), abertos)
+    except triagem.OrcamentoEsgotado as e:  # o evento espera a próxima rodada
+        ev["status"] = "aguardando confirmação"
+        tri.orcamento_esgotado = str(e)
+        return
+    if d is None:
+        ev["status"] = "aguardando confirmação"
+        return
+    ev["confirmacao"] = {"em": agora().isoformat(timespec="seconds"), "publicar": d["publicar"],
+                         "motivo": d["motivo"], "gravidade_primeiro_leitor": ev["gravidade"]}
+    if not d["publicar"]:
+        ev["status"] = "barrado na confirmação"
+        descartes.append({"titulo": ev["titulo"], "veiculo": ev["fontes"][0]["veiculo"],
+                          "url": ev["fontes"][0]["url"], "visto_em": ev["primeiro_visto_em"],
+                          "etapa": "passo 3 (confirmação)", "motivo": d["motivo"]})
+        return
+    if d.get("mesmo_evento_que"):
+        agrupa.fundir(abertos[d["mesmo_evento_que"] - 1], ev, d["gravidade"], d["urgencia"])
+        return
+    ev.update(gravidade=d["gravidade"], urgencia=d["urgencia"], titulo=d["titulo"], resumo=d["resumo"])
+    ev["status"] = "publicado" if d["gravidade"] >= GRAVIDADE_MINIMA_PAGINA else "monitorar"
+
+
+def rodar(args) -> int:
+    load_dotenv(RAIZ / ".env")
+    cfg = ler_yaml("modelos.yml")
+    hora = agora().hour
+    if not args.forcar and not (cfg.get("horario_inicio", 0) <= hora < cfg.get("horario_fim", 24)):
+        print(f"fora do horário das rodadas ({cfg.get('horario_inicio')}h às {cfg.get('horario_fim')}h); use --forcar")
+        return 0
+    estado_ant = ler_json(publica.ARQ_ESTADO, {})
+    inicio = agora()
+    horas = args.horas or coleta.janela_horas(estado_ant.get("ultima_rodada"))
+    avisos: list[str] = []
+
+    # Coleta incremental e filtro sem custo
+    itens, res_coleta = coleta.coletar(horas)
+    novos, descartes, vistos = filtro.filtrar(itens)
+    pendentes_ant = ler_json(publica.ARQ_PENDENTES, [])
+    fila = pendentes_ant + novos
+    avisos += [f"busca '{f['termo']}': {f['erro'][:80]}" for f in res_coleta["falhas"]]
+    print(f"janela {horas} h | buscas {res_coleta['buscas']} | únicos {res_coleta['itens_unicos']} | "
+          f"novos {len(novos)} | pendentes de antes {len(pendentes_ant)} | descartes do filtro {len(descartes)}")
+
+    eventos = publica.carregar_eventos()
+    tri, res_tri, pendentes = None, {"executada": False}, fila
+    if not args.sem_claude:
+        try:
+            tri = triagem.Triagem(teste=args.teste)
+        except Exception as e:
+            print(f"ERRO: cliente da API não abriu ({e}). Defina ANTHROPIC_API_KEY no arquivo .env.", file=sys.stderr)
+            return 2
+        agora_fila, pendentes = fila[: args.limite or None], fila[args.limite:] if args.limite else []
+        textos: dict[str, str] = {}
+        a_confirmar: dict[str, dict] = {e["id"]: e for e in eventos if e["status"].startswith("aguardando conf")}
+
+        seguem, desc1, pend1 = tri.passo1(agora_fila)
+        descartes += desc1
+        pendentes = pend1 + pendentes
+        n_extraidas = n_evento = 0
+        for i, it in enumerate(seguem):
+            if tri.orcamento_esgotado:
+                pendentes = seguem[i:] + pendentes
+                break
+            texto.completar(it)
+            try:
+                extr = tri.passo2(it)
+            except triagem.OrcamentoEsgotado as e:
+                tri.orcamento_esgotado = str(e)
+                pendentes = seguem[i:] + pendentes
+                break
+            if extr is None:
+                pendentes.append({k: v for k, v in it.items() if k not in ("texto", "url")})
+                continue
+            n_extraidas += 1
+            if not extr["e_evento"]:
+                descartes.append({**it, "etapa": "passo 2 (texto)", "motivo": extr["motivo_descarte"] or "não é evento"})
+                continue
+            n_evento += 1
+            local = geo.localizar(extr["municipio"], extr["uf"])
+            ev, precisa = agrupa.incorporar(eventos, it, extr, local)
+            textos[agrupa.id_noticia(it["link_google"])] = it.get("texto", "")
+            if precisa or ev["status"].startswith(("aguardando", "monitorar", "barrado: trecho")):
+                a_confirmar[ev["id"]] = ev
+
+        for ev in a_confirmar.values():
+            _decidir(ev, tri, textos, descartes, eventos)
+
+        tri.custo.gravar()
+        if tri.orcamento_esgotado:
+            avisos.append(f"triagem interrompida: {tri.orcamento_esgotado}")
+        avisos += tri.falhas
+        res_tri = {"executada": True, "na_fila": len(agora_fila), "passaram_passo1": len(seguem),
+                   "lidas_passo2": n_extraidas, "eventos_extraidos": n_evento,
+                   "eventos_decididos": len(a_confirmar), "pendentes": len(pendentes),
+                   "custo_rodada_usd": tri.custo.rodada["usd"], "chamadas": tri.custo.rodada["chamadas"],
+                   "custo_por_modelo_usd": tri.custo.rodada["por_modelo"]}
+
+    if args.sem_claude and not args.registrar:
+        print("modo --sem-claude: nada foi gravado (use --registrar para marcar as notícias como vistas)")
+        return 0
+
+    estado = {"ultima_rodada": inicio.isoformat(timespec="seconds"), "janela_horas": horas,
+              "duracao_s": round((agora() - inicio).total_seconds()),
+              "coleta": {k: v for k, v in res_coleta.items() if k != "falhas"} | {
+                  "novos": len(novos), "descartes_filtro": sum(1 for d in descartes if d["etapa"] == "filtro")},
+              "triagem": res_tri, "avisos": avisos}
+    publica.gravar_descartes(descartes)
+    gravar_json(publica.ARQ_PENDENTES, [{k: v for k, v in p.items() if k not in ("texto", "url")} for p in pendentes]
+                if not args.sem_claude else pendentes_ant)
+    if not args.sem_claude or args.registrar:
+        filtro.registrar_vistos(vistos, itens)
+    painel = publica.gravar_tudo(eventos, estado, tri.custo if tri else None)
+    print(f"triagem: {res_tri}")
+    print(f"página: {painel['contagem']} | avisos: {len(avisos)}")
+    for a in avisos:
+        print("  aviso:", a)
+    return 0
+
+
+def main() -> int:
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--sem-claude", action="store_true", help="não chama a API; só mede o volume")
+    p.add_argument("--registrar", action="store_true", help="com --sem-claude: marca as notícias como vistas")
+    p.add_argument("--limite", type=int, default=0, help="máximo de notícias a triar nesta rodada")
+    p.add_argument("--teste", action="store_true",
+                   help="rodada de teste: o gasto é somado à parte e não conta para os tetos diário e mensal")
+    p.add_argument("--forcar", action="store_true", help="roda mesmo fora do horário configurado")
+    p.add_argument("--horas", type=int, default=0, help="janela da busca, em horas")
+    return rodar(p.parse_args())
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
