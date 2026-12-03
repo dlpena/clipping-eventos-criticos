@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eventos críticos: clipping</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<style>
+:root {
+  --tinta: #0B1015; --painel: #111922; --linha: #26323E; --claro: #E6ECF2; --mudo: #9AA7B4;
+  --g5: #FF5A52; --g4: #FFA43A; --g3: #FFE066;
+  --r5: #A60F21; --r4: #F0701A; --r3: #F6C93B; --papel: #EFEEEB; --preto: #151515; --cinza: #55534F;
+  --titulo: 'Space Grotesk', 'Arial Narrow', Arial, sans-serif; --mono: 'Geist Mono', ui-monospace, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { font-family: 'Inter', system-ui, sans-serif; background: var(--tinta); color: var(--claro); display: flex; flex-direction: column; }
+button { font: inherit; cursor: pointer; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid #7FB7FF; outline-offset: 2px; }
+
+/* cabeçalho */
+.topo { background: var(--preto); color: #fff; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; padding: 10px 24px; border-bottom: 1px solid var(--linha); }
+.marca { display: flex; align-items: baseline; gap: 10px; font-family: var(--titulo); }
+.marca b { font-size: 20px; letter-spacing: -0.01em; }
+.marca span { font-size: 13.5px; color: #C9C7C2; }
+.abas { display: flex; gap: 0; }
+.abas button { height: 44px; padding: 0 20px; background: transparent; color: #fff; border: 1.5px solid #fff; font-family: var(--titulo); font-weight: 600; font-size: 15px; }
+.abas button + button { border-left: 0; }
+.abas button[aria-selected="true"] { background: #fff; color: var(--preto); }
+.estado { margin-left: auto; display: flex; flex-wrap: wrap; gap: 4px 18px; font-family: var(--mono); font-size: 12.5px; color: #C9C7C2; }
+.estado b { color: #fff; font-weight: 500; }
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 24px; background: var(--tinta); border-bottom: 1px solid var(--linha); }
+.filtros button { height: 40px; padding: 0 14px; background: transparent; color: var(--claro); border: 1px solid #3A4856; font-size: 13.5px; font-weight: 500; }
+.filtros button[aria-pressed="true"] { background: var(--claro); color: var(--tinta); border-color: var(--claro); }
+.filtros button span { font-family: var(--mono); font-size: 12px; opacity: .75; margin-left: 6px; }
+body.vista-regua .filtros { background: var(--papel); border-bottom-color: #CFCDC8; }
+body.vista-regua .filtros button { color: var(--preto); border: 1.5px solid var(--preto); font-family: var(--titulo); font-weight: 600; }
+body.vista-regua .filtros button[aria-pressed="true"] { background: var(--preto); color: #fff; }
+.aviso { padding: 8px 24px; background: #3A2A00; color: #FFE7A3; font-size: 13.5px; }
+
+/* mapa */
+#vista-mapa { position: relative; flex: 1; min-height: 420px; }
+#mapa { position: absolute; inset: 0; background: var(--tinta); }
+.leaflet-container { font-family: 'Inter', system-ui, sans-serif; background: var(--tinta); }
+.leaflet-control-attribution { background: rgba(11,16,21,.75) !important; color: #8794A1 !important; }
+.leaflet-control-attribution a { color: #B5C0CB !important; }
+.leaflet-bar a { background: var(--painel); color: var(--claro); border-color: var(--linha); width: 44px; height: 44px; line-height: 44px; font-size: 22px; }
+.ruas { filter: invert(1) hue-rotate(190deg) brightness(.82) contrast(.9) saturate(.5); }
+.leaflet-bar a:hover { background: #1B2632; color: #fff; }
+.placar { position: absolute; left: 20px; top: 16px; z-index: 500; display: flex; flex-wrap: wrap; gap: 6px 26px; padding: 12px 16px; background: rgba(11,16,21,.82); border: 1px solid var(--linha); pointer-events: none; }
+.placar div { display: flex; align-items: baseline; gap: 8px; }
+.placar b { font-family: var(--mono); font-size: 40px; font-weight: 600; line-height: 1; letter-spacing: -0.04em; }
+.placar span { font-size: 11.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.legenda { position: absolute; left: 20px; bottom: 26px; z-index: 500; display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 8px 12px; background: rgba(11,16,21,.82); border: 1px solid var(--linha); font-size: 12.5px; color: var(--mudo); max-width: calc(100% - 40px); }
+.legenda span { display: flex; align-items: center; gap: 7px; }
+.legenda i { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+.sem-ponto { position: absolute; right: 20px; top: 16px; z-index: 500; height: 40px; padding: 0 14px; background: rgba(11,16,21,.9); color: var(--claro); border: 1px solid #3A4856; font-size: 13px; }
+.pt { border-radius: 50%; border: 2px solid var(--tinta); box-shadow: 0 0 0 1px rgba(0,0,0,.35); }
+.pt.g5 { background: var(--g5); } .pt.g4 { background: var(--g4); } .pt.g3 { background: var(--g3); }
+.pt.aprox { background: var(--tinta); border-style: dashed; }
+.pt.aprox.g5 { border-color: var(--g5); } .pt.aprox.g4 { border-color: var(--g4); } .pt.aprox.g3 { border-color: var(--g3); }
+.pt.g5::after { content: ""; position: absolute; inset: -9px; border-radius: 50%; border: 1.5px solid var(--g5); opacity: .6; animation: pulso 2.2s ease-out infinite; }
+.pt.sel { box-shadow: 0 0 0 3px #fff; }
+@keyframes pulso { from { transform: scale(.7); opacity: .75; } to { transform: scale(1.7); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .pt.g5::after { animation: none; } }
+.agl { border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-weight: 600; color: var(--tinta); border: 2px solid var(--tinta); box-shadow: 0 0 0 5px rgba(255,255,255,.12); }
+.agl.g5 { background: var(--g5); } .agl.g4 { background: var(--g4); } .agl.g3 { background: var(--g3); }
+
+/* ficha do evento */
+.ficha { position: absolute; z-index: 600; top: 0; right: 0; bottom: 0; width: min(430px, 100%); background: var(--painel); border-left: 1px solid var(--linha); overflow-y: auto; padding: 20px 22px 28px; display: none; }
+.ficha.aberta { display: block; }
+.ficha .fechar { float: right; width: 44px; height: 44px; margin: -8px -10px 0 8px; background: transparent; color: var(--claro); border: 1px solid #3A4856; font-size: 20px; line-height: 1; }
+.selo { display: inline-flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+.selo b { width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; font-size: 20px; color: var(--tinta); }
+.selo .g5 { background: var(--g5); } .selo .g4 { background: var(--g4); } .selo .g3 { background: var(--g3); }
+.ficha h2 { margin: 16px 0 0; font-family: var(--titulo); font-size: 23px; line-height: 1.16; font-weight: 600; letter-spacing: -0.012em; text-wrap: balance; clear: both; }
+.ficha .local { margin: 14px 0 0; font-family: var(--mono); font-size: 12.5px; color: #D3DCE5; text-transform: uppercase; letter-spacing: .04em; }
+.ficha p.resumo { margin: 12px 0 0; font-size: 15px; line-height: 1.52; color: #C7D1DB; text-wrap: pretty; }
+.ficha .meta { margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 4px 14px; font-family: var(--mono); font-size: 12px; color: var(--mudo); }
+.ficha h3 { margin: 22px 0 0; padding-top: 14px; border-top: 1px solid var(--linha); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; }
+.fontes { list-style: none; margin: 4px 0 0; padding: 0; }
+.fontes li { padding: 12px 0; border-bottom: 1px solid var(--linha); }
+.fontes a { font-size: 14.5px; line-height: 1.35; font-weight: 500; color: #fff; text-decoration: underline; text-decoration-color: #5B6B7B; text-underline-offset: 3px; }
+.fontes a:hover { text-decoration-color: #fff; }
+.fontes small { display: block; margin-top: 4px; font-family: var(--mono); font-size: 12px; color: var(--mudo); }
+.fontes q { display: block; margin-top: 8px; font-size: 13.5px; line-height: 1.45; font-style: italic; color: #B9C4CF; quotes: "“" "”"; }
+.lista-sem { list-style: none; padding: 0; margin: 8px 0 0; }
+.lista-sem button { width: 100%; text-align: left; background: transparent; color: var(--claro); border: 0; border-bottom: 1px solid var(--linha); padding: 12px 0; font-size: 14.5px; }
+
+/* régua */
+#vista-regua { display: none; background: var(--papel); color: var(--preto); flex: 1; padding: 0 0 64px; }
+body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa { display: none; }
+.miolo { max-width: 1376px; margin: 0 auto; padding: 0 24px; }
+#vista-regua h1 { margin: 0; padding-top: 26px; font-family: var(--titulo); font-size: clamp(28px, 4vw, 50px); line-height: 1.02; font-weight: 700; letter-spacing: -0.03em; }
+.dia { position: relative; height: 128px; margin-top: 10px; }
+.dia .trilho, .dia .feito { position: absolute; left: 0; top: 50%; height: 6px; margin-top: -3px; }
+.dia .trilho { right: 0; background: repeating-linear-gradient(90deg, var(--preto) 0 2px, transparent 2px 8px); opacity: .3; }
+.dia .feito { background: var(--preto); }
+.dia .hora { position: absolute; bottom: 0; transform: translateX(-50%); font-family: var(--titulo); font-size: 12px; color: var(--cinza); }
+.dia .risco { position: absolute; top: 50%; width: 1px; height: 8px; margin-top: 12px; background: var(--preto); opacity: .45; }
+.dia .rodada { position: absolute; top: 50%; width: 0; height: 0; }
+.dia .rodada b { position: absolute; border-radius: 50%; background: var(--preto); color: #fff; display: flex; align-items: center; justify-content: center; font-family: var(--titulo); }
+.dia .rodada span { position: absolute; left: -30px; width: 60px; text-align: center; font-family: var(--titulo); font-size: 13px; font-weight: 600; }
+.raias { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 24px; align-items: start; margin-top: 22px; }
+.raia { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.raia > header { padding: 18px 20px 20px; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
+.raia > header .num { font-family: var(--titulo); font-size: 112px; font-weight: 700; line-height: .78; letter-spacing: -0.05em; }
+.raia > header h2 { margin: 0; font-family: var(--titulo); font-size: 22px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; }
+.raia > header small { display: block; margin-top: 4px; font-size: 12.5px; line-height: 1.3; max-width: 200px; }
+.raia > header .qtd { font-family: var(--titulo); font-size: 15px; font-weight: 600; white-space: nowrap; }
+.r5 > header { background: var(--r5); color: #fff; } .r4 > header { background: var(--r4); color: var(--preto); } .r3 > header { background: var(--r3); color: var(--preto); }
+.cartao { background: #fff; border: 1.5px solid var(--preto); border-top-width: 8px; padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; }
+.r5 .cartao { border-top-color: var(--r5); padding: 22px 22px 24px; } .r4 .cartao { border-top-color: var(--r4); } .r3 .cartao { border-top-color: var(--r3); }
+.cartao .cab { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.cartao .cab b { font-family: var(--titulo); font-size: 13px; letter-spacing: .07em; text-transform: uppercase; }
+.cartao .cab span { font-family: var(--titulo); font-size: 12.5px; color: var(--cinza); white-space: nowrap; }
+.cartao .cab .novo { background: var(--preto); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .08em; padding: 3px 7px; }
+.cartao h3 { margin: 0; font-family: var(--titulo); font-weight: 600; text-wrap: balance; }
+.r5 .cartao h3 { font-size: 30px; line-height: 1.06; font-weight: 700; letter-spacing: -0.02em; } .r4 .cartao h3 { font-size: 19px; line-height: 1.18; } .r3 .cartao h3 { font-size: 16.5px; line-height: 1.22; }
+.cartao p { margin: 0; font-size: 14px; line-height: 1.47; color: #33312E; text-wrap: pretty; }
+.r5 .cartao p { font-size: 16px; color: var(--preto); }
+.cartao .meta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12.5px; color: var(--cinza); }
+.cartao .links { display: flex; flex-wrap: wrap; gap: 6px 14px; padding-top: 10px; border-top: 1px solid #D8D6D1; font-size: 13.5px; }
+.cartao .links a { font-weight: 600; text-underline-offset: 3px; padding: 4px 0; }
+.cartao .links a:hover { color: var(--r5); }
+.vazio { padding: 40px 0; font-size: 16px; }
+
+@media (max-width: 720px) {
+  .topo { padding: 10px 14px; } .filtros { padding: 8px 14px; } .estado { margin-left: 0; }
+  .placar { left: 10px; top: 10px; padding: 8px 12px; gap: 4px 16px; } .placar b { font-size: 28px; }
+  .legenda { left: 10px; bottom: 22px; }
+  .ficha { top: auto; left: 0; width: 100%; max-height: 72%; border-left: 0; border-top: 1px solid var(--linha); }
+  .miolo { padding: 0 14px; } .raia > header .num { font-size: 84px; }
+}
+</style>
+</head>
+<body class="vista-mapa">
+<header class="topo">
+  <div class="marca"><b>Eventos críticos</b><span>clipping de notícias</span></div>
+  <div class="abas" role="tablist" aria-label="Visualização">
+    <button type="button" role="tab" id="aba-mapa" aria-selected="true" aria-controls="vista-mapa">Mapa</button>
+    <button type="button" role="tab" id="aba-regua" aria-selected="false" aria-controls="vista-regua">Régua</button>
+  </div>
+  <div class="estado" id="estado" aria-live="polite">carregando…</div>
+</header>
+<div id="avisos"></div>
+<nav class="filtros" id="filtros" aria-label="Seções"></nav>
+
+<main id="vista-mapa" role="tabpanel" aria-labelledby="aba-mapa">
+  <div id="mapa" aria-label="Mapa do Brasil com os eventos publicados"></div>
+  <div class="placar" id="placar"></div>
+  <button type="button" class="sem-ponto" id="sem-ponto" hidden></button>
+  <div class="legenda">
+    <span><i style="background: var(--g5)"></i>5 crítico</span><span><i style="background: var(--g4)"></i>4 alto</span><span><i style="background: var(--g3)"></i>3 moderado</span>
+    <span><i style="border: 2px dashed var(--g4)"></i>ponto aproximado, no centro do estado</span>
+  </div>
+  <aside class="ficha" id="ficha" aria-label="Detalhe do evento"></aside>
+</main>
+
+<main id="vista-regua" role="tabpanel" aria-labelledby="aba-regua">
+  <div class="miolo">
+    <h1 id="regua-titulo"></h1>
+    <div class="dia" id="dia" role="img"></div>
+    <div class="raias" id="raias"></div>
+  </div>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script>
+"use strict";
+const GRAV = { 5: "Crítico", 4: "Alto", 3: "Moderado" };
+const URG = { imediata: "Imediata", dias: "Próximos dias", acompanhamento: "Acompanhamento" };
+const DEF = { 5: "mortes, rompimento, evacuação em massa, calamidade", 4: "emergência decretada, desabrigados, racionamento em vigor", 3: "impacto local, alerta de risco localizado, cota de alerta" };
+const TAM = { 5: 26, 4: 20, 3: 16 };
+const S = { dados: null, secao: "tudo", sel: null, mapa: null, grupo: null, marcas: new Map() };
+const $ = id => document.getElementById(id);
+
+function el(tag, attrs, ...filhos) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else e.setAttribute(k, v);
+  }
+  for (const f of filhos) if (f != null) e.append(f);
+  return e;
+}
+const hora = iso => iso ? new Date(iso).toLocaleTimeString("pt-BR", { timeZone: "America/Sao_Paulo", hour: "2-digit", minute: "2-digit" }) : "";
+const dia = iso => iso ? new Date(iso).toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit" }) : "";
+const diaChave = iso => new Date(iso).toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
+const quando = iso => diaChave(iso) === diaChave(S.dados.gerado_em) ? hora(iso) : dia(iso) + " " + hora(iso);
+const local = e => [e.municipio, e.uf].filter(Boolean).join(", ") || "local não informado";
+const veiculos = e => e.fonte_unica ? "fonte única" : e.n_veiculos + " veículos";
+const visiveis = () => S.dados.eventos.filter(e => S.secao === "tudo" || e.secao === S.secao);
+function link(f, texto) {
+  const a = el("a", { text: texto });
+  if (/^https?:\/\//i.test(f.url || "")) { a.href = f.url; a.target = "_blank"; a.rel = "noopener noreferrer"; }
+  return a;
+}
+
+// ---------------------------------------------------------------- cabeçalho e filtros
+function cabecalho() {
+  const d = S.dados, est = $("estado");
+  est.replaceChildren(
+    el("span", {}, "rodada das ", el("b", { text: hora((d.rodada || {}).ultima_rodada || d.gerado_em) })),
+    el("span", { text: dia(d.gerado_em) + ", horário de Brasília" }),
+    el("span", { text: d.eventos.length + " eventos publicados" }));
+  $("avisos").replaceChildren(...((d.rodada || {}).avisos || []).filter(a => /teto|interrompida/.test(a)).map(a => el("div", { class: "aviso", text: "Aviso da última rodada: " + a })));
+  const nav = $("filtros");
+  const botao = (chave, nome) => {
+    const n = chave === "tudo" ? d.eventos.length : d.eventos.filter(e => e.secao === chave).length;
+    const b = el("button", { type: "button", "aria-pressed": String(S.secao === chave) }, nome, el("span", { text: n }));
+    b.addEventListener("click", () => { S.secao = chave; fecharFicha(); desenhar(); });
+    return b;
+  };
+  nav.replaceChildren(botao("tudo", "Tudo"), ...Object.entries(d.secoes).map(([k, v]) => botao(k, v)));
+}
+
+// ---------------------------------------------------------------- mapa
+function iniciarMapa() {
+  const brasil = L.latLngBounds([[-34.2, -74.2], [5.6, -34.5]]);
+  S.mapa = L.map("mapa", { minZoom: 4, maxZoom: 13, maxBounds: brasil.pad(0.35), zoomSnap: 0.5, zoomControl: false });
+  L.control.zoom({ position: "bottomright", zoomInTitle: "Aproximar", zoomOutTitle: "Afastar" }).addTo(S.mapa);
+  S.mapa.attributionControl.setPrefix(false).addAttribution("estados: IBGE");
+  // De longe, só o contorno dos estados (IBGE). De perto (zoom 7 ou mais), entram as ruas e cidades do OpenStreetMap.
+  const ruas = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    minZoom: 7, maxZoom: 19, className: "ruas",
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+  }).addTo(S.mapa);
+  fetch("ufs.geojson").then(r => r.json()).then(g => {
+    const perto = () => S.mapa.getZoom() >= 7;
+    const estilo = () => ({ color: "#4A5C6E", weight: 1, fillColor: "#16212B", fillOpacity: perto() ? 0 : 1 });
+    const ufs = L.geoJSON(g, { interactive: false, style: estilo }).addTo(S.mapa);
+    S.mapa.on("zoomend", () => ufs.setStyle(estilo()));
+  }).catch(() => {});
+  S.grupo = L.markerClusterGroup({
+    showCoverageOnHover: false, maxClusterRadius: 44, spiderfyOnMaxZoom: true, spiderLegPolylineOptions: { weight: 1, color: "#8A99A8", opacity: 0.8 },
+    iconCreateFunction(c) {
+      const ms = c.getAllChildMarkers(), g = Math.max(...ms.map(m => m.options.gravidade)), t = 34 + Math.min(ms.length, 12) * 1.6;
+      return L.divIcon({ className: "", iconSize: [t, t], html: `<div class="agl g${g}" style="width:${t}px;height:${t}px;font-size:${Math.round(t * 0.42)}px">${ms.length}</div>` });
+    },
+  }).addTo(S.mapa);
+  S.mapa.fitBounds(brasil);
+  S.brasil = brasil;
+  S.mapa.on("click", fecharFicha);
+}
+function icone(e, sel) {
+  const t = TAM[e.gravidade] || 16;
+  return L.divIcon({ className: "", iconSize: [t, t], iconAnchor: [t / 2, t / 2],
+    html: `<div class="pt g${e.gravidade}${e.localizacao === "município" ? "" : " aprox"}${sel ? " sel" : ""}" style="width:${t}px;height:${t}px;position:relative"></div>` });
+}
+function desenharMapa() {
+  const evs = visiveis();
+  S.grupo.clearLayers(); S.marcas.clear();
+  const comPonto = evs.filter(e => e.lat != null && e.lon != null), sem = evs.filter(e => e.lat == null || e.lon == null);
+  for (const e of [...comPonto].sort((a, b) => a.gravidade - b.gravidade)) {
+    const m = L.marker([e.lat, e.lon], { icon: icone(e, e.id === S.sel), gravidade: e.gravidade, title: e.titulo, alt: `Gravidade ${e.gravidade}: ${e.titulo}`, zIndexOffset: e.gravidade * 100 });
+    m.on("click", () => abrirFicha(e));
+    S.marcas.set(e.id, m); S.grupo.addLayer(m);
+  }
+  $("placar").replaceChildren(...[5, 4, 3].map(g =>
+    el("div", {}, el("b", { style: `color: var(--g${g})`, text: evs.filter(e => e.gravidade === g).length }), el("span", { text: GRAV[g] }))));
+  const b = $("sem-ponto");
+  b.hidden = !sem.length;
+  b.textContent = sem.length + (sem.length === 1 ? " evento sem ponto no mapa" : " eventos sem ponto no mapa");
+  b.onclick = () => listaSemPonto(sem);
+}
+function marcar(id) {
+  const ant = S.sel; S.sel = id;
+  for (const i of [ant, id]) { const m = i && S.marcas.get(i), e = i && S.dados.eventos.find(x => x.id === i); if (m && e) m.setIcon(icone(e, i === id)); }
+}
+function conteudoEvento(e, titulo) {
+  const f = document.createDocumentFragment();
+  f.append(
+    el("div", { class: "selo" }, el("b", { class: "g" + e.gravidade, text: e.gravidade }), el("span", { text: GRAV[e.gravidade] + " · urgência: " + (URG[e.urgencia] || e.urgencia).toLowerCase() })),
+    el(titulo, { text: e.titulo }),
+    el("p", { class: "local", text: local(e) + ((e.outros_locais || []).length ? " · também: " + e.outros_locais.join(", ") : "") + (e.localizacao === "município" ? "" : " · ponto aproximado") }),
+    el("p", { class: "resumo", text: e.resumo }),
+    el("div", { class: "meta" }, el("span", { text: S.dados.secoes[e.secao] || e.secao }), e.corpo_hidrico ? el("span", { text: e.corpo_hidrico }) : null,
+      el("span", { text: "visto " + quando(e.primeiro_visto_em) }), el("span", { text: "atualizado " + quando(e.atualizado_em) })),
+    el("h3", { text: e.n_fontes === 1 ? "Notícia (fonte única)" : `Notícias (${e.n_fontes}, de ${e.n_veiculos} veículos)` }));
+  const ul = el("ul", { class: "fontes" });
+  for (const fo of e.fontes) ul.append(el("li", {}, link(fo, fo.titulo), el("small", { text: fo.veiculo + " · " + quando(fo.visto_em) }), fo.evidencia ? el("q", { text: fo.evidencia }) : null));
+  f.append(ul);
+  return f;
+}
+function abrirFicha(e) {
+  marcar(e.id);
+  const fechar = el("button", { type: "button", class: "fechar", "aria-label": "Fechar", text: "×" });
+  fechar.addEventListener("click", fecharFicha);
+  const ficha = $("ficha");
+  ficha.replaceChildren(fechar, conteudoEvento(e, "h2"));
+  ficha.classList.add("aberta"); ficha.scrollTop = 0; fechar.focus({ preventScroll: true });
+}
+function listaSemPonto(sem) {
+  const fechar = el("button", { type: "button", class: "fechar", "aria-label": "Fechar", text: "×" });
+  fechar.addEventListener("click", fecharFicha);
+  const ul = el("ul", { class: "lista-sem" });
+  for (const e of sem) { const b = el("button", { type: "button", text: `${e.gravidade} · ${e.titulo}` }); b.addEventListener("click", () => abrirFicha(e)); ul.append(el("li", {}, b)); }
+  const ficha = $("ficha");
+  ficha.replaceChildren(fechar, el("h2", { text: "Sem ponto no mapa" }), el("p", { class: "resumo", text: "A notícia não diz o estado ou o município." }), ul);
+  ficha.classList.add("aberta");
+}
+function fecharFicha() { $("ficha").classList.remove("aberta"); marcar(null); }
+
+// ---------------------------------------------------------------- régua
+function desenharRegua() {
+  const evs = visiveis(), hoje = diaChave(S.dados.gerado_em);
+  const deHoje = evs.filter(e => diaChave(e.primeiro_visto_em) === hoje);
+  const rodadas = new Map();
+  for (const e of deHoje) { const h = hora(e.primeiro_visto_em); rodadas.set(h, (rodadas.get(h) || 0) + 1); }
+  const ultima = [...rodadas.keys()].sort().pop();
+  $("regua-titulo").textContent = `${evs.length} ${evs.length === 1 ? "evento publicado" : "eventos publicados"}` + (deHoje.length ? `, ${deHoje.length} ${deHoje.length === 1 ? "entrou" : "entraram"} hoje` : "");
+  const pct = h => { const [a, b] = h.split(":").map(Number); return Math.max(0, Math.min(100, (a + b / 60 - 7) / 17 * 100)); };
+  const d = $("dia");
+  d.setAttribute("aria-label", "Régua do dia, das 7h às 24h, com as rodadas em que os eventos entraram");
+  d.replaceChildren(el("div", { class: "trilho" }), el("div", { class: "feito", style: `width: ${pct(hora(S.dados.gerado_em))}%` }));
+  for (let h = 7; h <= 24; h++) {
+    const p = (h - 7) / 17 * 100, forte = (h - 7) % 3 === 0;
+    d.append(el("span", { class: "risco", style: `left: ${p}%; height: ${forte ? 14 : 8}px` }));
+    if (forte || h === 24) d.append(el("span", { class: "hora", style: `left: ${p}%` + (h === 24 ? "; transform: translateX(-100%)" : h === 7 ? "; transform: none" : ""), text: h + "h" }));
+  }
+  [...rodadas.entries()].sort().forEach(([h, n], i) => {
+    const t = 22 + Math.min(n, 16) * 1.6, acima = i % 2 === 0;
+    d.append(el("div", { class: "rodada", style: `left: ${pct(h)}%` },
+      el("b", { style: `left: ${-t / 2}px; top: ${-t / 2}px; width: ${t}px; height: ${t}px; font-size: ${Math.max(12, Math.round(t * 0.42))}px`, text: n }),
+      el("span", { style: `top: ${acima ? -t / 2 - 24 : t / 2 + 8}px`, text: h })));
+  });
+  const raias = $("raias");
+  raias.replaceChildren(...[5, 4, 3].map(g => {
+    const itens = evs.filter(e => e.gravidade === g);
+    const sec = el("section", { class: "raia r" + g },
+      el("header", {}, el("div", { style: "display: flex; align-items: flex-end; gap: 14px" }, el("span", { class: "num", text: g }),
+        el("div", {}, el("h2", { text: GRAV[g] }), el("small", { text: DEF[g] }))), el("span", { class: "qtd", text: itens.length + (itens.length === 1 ? " evento" : " eventos") })));
+    for (const e of itens) sec.append(cartao(e, hoje, rodadas.size > 1 ? ultima : null));  // com uma rodada só, tudo seria "novo"
+    return sec;
+  }));
+  if (!evs.length) raias.replaceChildren(el("p", { class: "vazio", text: "Nenhum evento publicado nesta seção nos últimos 7 dias." }));
+}
+function cartao(e, hoje, ultima) {
+  const novo = diaChave(e.primeiro_visto_em) === hoje && hora(e.primeiro_visto_em) === ultima;
+  const links = el("div", { class: "links" });
+  for (const f of e.fontes) links.append(link(f, f.veiculo + " ↗"));
+  return el("article", { class: "cartao" },
+    el("div", { class: "cab" }, el("b", { text: local(e) }), novo ? el("span", { class: "novo", text: "ENTROU " + hora(e.primeiro_visto_em) }) : el("span", { text: quando(e.primeiro_visto_em) })),
+    el("h3", { text: e.titulo }),
+    e.gravidade >= 4 ? el("p", { text: e.resumo }) : null,
+    el("div", { class: "meta" }, el("span", { text: S.dados.secoes[e.secao] || e.secao }), el("span", { text: URG[e.urgencia] || e.urgencia }), el("span", { style: "color: var(--preto); font-weight: 600", text: veiculos(e) })),
+    links);
+}
+
+// ---------------------------------------------------------------- geral
+function desenhar() { cabecalho(); desenharMapa(); desenharRegua(); }
+function trocar(vista) {
+  document.body.className = "vista-" + vista;
+  $("aba-mapa").setAttribute("aria-selected", String(vista === "mapa"));
+  $("aba-regua").setAttribute("aria-selected", String(vista === "regua"));
+  if (location.hash !== "#" + vista) history.replaceState(null, "", "#" + vista);
+  if (vista === "mapa") setTimeout(() => S.mapa.invalidateSize(), 0);
+}
+async function carregar() {
+  try {
+    const r = await fetch("dados/painel.json", { cache: "no-store" });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    S.dados = await r.json();
+    desenhar();
+  } catch (e) {
+    $("estado").textContent = "Não foi possível ler os dados (" + e.message + ").";
+  }
+}
+$("aba-mapa").addEventListener("click", () => trocar("mapa"));
+$("aba-regua").addEventListener("click", () => trocar("regua"));
+document.addEventListener("keydown", e => { if (e.key === "Escape") fecharFicha(); });
+iniciarMapa();
+trocar(location.hash === "#regua" ? "regua" : "mapa");
+carregar();
+setInterval(carregar, 5 * 60 * 1000);
+</script>
+</body>
+</html>

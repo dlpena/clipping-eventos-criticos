@@ -194,6 +194,18 @@ class Fluxo(unittest.TestCase):
         self.assertEqual(painel["eventos"][0]["n_veiculos"], 3)
         self.assertNotIn("passo3", [p for p, _ in cliente2.chamadas])
 
+    def test_sonnet_nega_por_ser_repetido_e_mesmo_assim_a_fonte_e_juntada(self):
+        # caso real de 03/12/2026: o Sonnet respondeu publicar=falso com o motivo "é o mesmo evento nº 1"
+        itens = [_item("Rio sobe e desaloja 300 em Além Paraíba", "Jornal A", 1),
+                 _item("Temporal alaga Volta Grande e desaloja famílias", "Jornal B", 2)]
+        desal = {**IND0, "desabrigados_ou_desalojados": 300}
+        cliente = ClienteFalso(
+            passo2={"Rio sobe": _extr(indicadores=desal), "Volta Grande": _extr(municipio="Volta Grande", indicadores=desal)},
+            passo3=[SIM, {**SIM, "publicar": False, "motivo": "é o mesmo evento nº 1", "mesmo_evento_que": 1, "gravidade": 5}])
+        painel = self._rodar(itens, cliente)
+        self.assertEqual(len(painel["eventos"]), 1)
+        self.assertEqual((painel["eventos"][0]["n_veiculos"], painel["eventos"][0]["gravidade"]), (2, 4))
+
     def test_teto_de_custo_para_a_triagem_e_guarda_pendentes(self):
         (self.d / "custo.json").write_text(json.dumps(
             {"dias": {agora().date().isoformat(): {"usd": 99.0, "chamadas": 1, "por_modelo": {}}}}), encoding="utf-8")

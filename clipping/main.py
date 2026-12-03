@@ -61,14 +61,14 @@ def _decidir(ev: dict, tri, textos: dict, descartes: list[dict], eventos: list[d
         return
     ev["confirmacao"] = {"em": agora().isoformat(timespec="seconds"), "publicar": d["publicar"],
                          "motivo": d["motivo"], "gravidade_primeiro_leitor": ev["gravidade"]}
+    if d.get("mesmo_evento_que"):  # mesmo acontecimento de um evento já publicado: as fontes se somam a ele
+        agrupa.fundir(abertos[d["mesmo_evento_que"] - 1], ev, d["gravidade"] if d["publicar"] else 0, d["urgencia"])
+        return
     if not d["publicar"]:
         ev["status"] = "barrado na confirmação"
         descartes.append({"titulo": ev["titulo"], "veiculo": ev["fontes"][0]["veiculo"],
                           "url": ev["fontes"][0]["url"], "visto_em": ev["primeiro_visto_em"],
                           "etapa": "passo 3 (confirmação)", "motivo": d["motivo"]})
-        return
-    if d.get("mesmo_evento_que"):
-        agrupa.fundir(abertos[d["mesmo_evento_que"] - 1], ev, d["gravidade"], d["urgencia"])
         return
     ev.update(gravidade=d["gravidade"], urgencia=d["urgencia"], titulo=d["titulo"], resumo=d["resumo"])
     ev["status"] = "publicado" if d["gravidade"] >= GRAVIDADE_MINIMA_PAGINA else "monitorar"

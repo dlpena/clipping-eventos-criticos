@@ -74,7 +74,8 @@ notícias afirmam, citando números apenas quando constam do texto.
 - mesmo_evento_que: você recebe a lista numerada dos eventos já publicados no mesmo estado. Se o evento em \
 análise for o mesmo acontecimento de um deles (o mesmo temporal atingindo municípios vizinhos no mesmo dia, o \
 mesmo racionamento, a mesma vítima, o mesmo decreto), responda o número dele. Se for outro acontecimento, ou \
-se houver dúvida, responda 0.
+se houver dúvida, responda 0. Já existir um evento igual não é motivo para negar a publicação: 'publicar' \
+julga só se os textos sustentam um evento real e atual.
 Você avalia o que os textos dizem; não tem como confirmar o fato em si."""
 
 ESQUEMA_PASSO1 = {

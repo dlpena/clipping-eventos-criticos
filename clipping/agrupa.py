@@ -92,7 +92,7 @@ def fundir(alvo: dict, ev: dict, gravidade: int, urgencia: str) -> None:
         locais.append(ev["municipio"])
     alvo["atualizado_em"] = agora().isoformat(timespec="seconds")
     alvo["gravidade"] = max(alvo["gravidade"], gravidade)
-    if urgencia == "imediata":
+    if urgencia == "imediata" and gravidade:
         alvo["urgencia"] = "imediata"
     ev["status"] = f"fundido em {alvo['id']}"
 
