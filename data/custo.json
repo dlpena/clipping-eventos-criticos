@@ -1,9 +1,11 @@
 {
  "dias": {
   "2026-12-03": {
-   "usd": 0.0,
-   "chamadas": 0,
-   "por_modelo": {},
+   "usd": 0.014213,
+   "chamadas": 32,
+   "por_modelo": {
+    "claude-haiku-5-5": 0.014213
+   },
    "teste": {
     "usd": 1.271123,
     "chamadas": 457,
@@ -26,6 +28,15 @@
       "cache_leitura": 340443,
       "cache_escrita": 8409
      }
+    }
+   },
+   "tokens": {
+    "claude-haiku-5-5": {
+     "chamadas": 32,
+     "entrada": 12090,
+     "saida": 22012,
+     "cache_leitura": 117381,
+     "cache_escrita": 6591
     }
    }
   }
