@@ -2,6 +2,9 @@
 # O envio dispara a publicação da página (workflow Clipping). Pode rodar atrasada ou repetida sem duplicar nada.
 # Uso: powershell -ExecutionPolicy Bypass -File scripts\rodada_local.ps1 [argumentos de clipping.main]
 $ErrorActionPreference = "Continue"
+# Uma rodada por vez: se a anterior ainda estiver rodando, esta sai sem fazer nada.
+$trava = New-Object System.Threading.Mutex($false, "Global\ClippingEventosCriticos")
+if (-not $trava.WaitOne(0)) { exit 0 }
 $raiz = Split-Path -Parent $PSScriptRoot
 Set-Location $raiz
 $env:PYTHONIOENCODING = "utf-8"
