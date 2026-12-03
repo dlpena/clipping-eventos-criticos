@@ -196,7 +196,8 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
 <script>
 "use strict";
 const GRAV = { 5: "Crítico", 4: "Alto", 3: "Moderado" };
-const URG = { imediata: "Imediata", dias: "Próximos dias", acompanhamento: "Acompanhamento" };
+// Momento do evento (campo "urgencia" dos dados): quando o fato acontece, e não a pressa de quem lê.
+const URG = { imediata: "Em curso agora", dias: "Evolui nos próximos dias", acompanhamento: "Situação prolongada" };
 const DEF = { 5: "mortes, rompimento, evacuação em massa, calamidade", 4: "emergência decretada, desabrigados, racionamento em vigor", 3: "impacto local, alerta de risco localizado, cota de alerta" };
 const TAM = { 5: 26, 4: 20, 3: 16 };
 const S = { dados: null, secao: "tudo", sel: null, mapa: null, grupo: null, marcas: new Map() };
@@ -298,7 +299,7 @@ function marcar(id) {
 function conteudoEvento(e, titulo) {
   const f = document.createDocumentFragment();
   f.append(
-    el("div", { class: "selo" }, el("b", { class: "g" + e.gravidade, text: e.gravidade }), el("span", { text: GRAV[e.gravidade] + " · urgência: " + (URG[e.urgencia] || e.urgencia).toLowerCase() })),
+    el("div", { class: "selo" }, el("b", { class: "g" + e.gravidade, text: e.gravidade }), el("span", { text: GRAV[e.gravidade] + " · " + (URG[e.urgencia] || e.urgencia) })),
     el(titulo, { text: e.titulo }),
     el("p", { class: "local", text: local(e) + ((e.outros_locais || []).length ? " · também: " + e.outros_locais.join(", ") : "") + (e.localizacao === "município" ? "" : " · ponto aproximado") }),
     el("p", { class: "resumo", text: e.resumo }),
