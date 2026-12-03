@@ -3,9 +3,10 @@
 Notícias de eventos críticos no Brasil (água e barragens, desastres, abastecimento e energia), triadas pelo
 Claude e classificadas por gravidade e urgência. A prioridade é não publicar falso positivo.
 
-Estado em 03/12/2026: o processamento está pronto e testado com a API simulada; a triagem real ainda não
-rodou. **Ainda não existe página.** O front-end será desenhado no Claude Design antes de qualquer código, a
-partir do `site/dados/painel.json` que cada rodada grava.
+Página: https://dlpena.github.io/clipping-eventos-criticos/
+
+Duas telas sobre os mesmos dados: **Mapa** (pontos agrupados com contagem; clicar dá zoom e abre a ficha do
+evento com os links das notícias) e **Régua** (raias por gravidade e eventos novos por hora).
 
 ## Como funciona
 
@@ -62,19 +63,17 @@ Copy-Item .env.example .env        # e preencha ANTHROPIC_API_KEY no .env
 
 O resultado de cada rodada fica em `site/dados/painel.json`.
 
-## Publicar
+## Como está publicado
 
-1. Criar o repositório público no GitHub e enviar o código.
-2. Em Settings > Secrets and variables > Actions, criar o segredo `ANTHROPIC_API_KEY`.
-3. Em Settings > Pages, escolher "GitHub Actions" como fonte.
-4. No Console da Anthropic, definir um limite de gasto mensal para o workspace da chave (segunda trava).
-5. Relógio: o cron do GitHub atrasa, então o disparo vem do [cron-job.org](https://cron-job.org). Criar um
-   token "fine-grained" do GitHub só para este repositório, com permissão Actions: Read and write. No
-   cron-job.org, um job a cada 30 minutos, das 7h às 23h30 (fuso America/Sao_Paulo):
-   - URL: `https://api.github.com/repos/<usuario>/<repositorio>/actions/workflows/clipping.yml/dispatches`
-   - Método POST, corpo `{"ref":"main"}`
-   - Cabeçalhos: `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`
-   O `schedule` do workflow fica de reserva, de hora em hora. Rodada atrasada ou repetida não duplica nada.
+- **Repositório:** `dlpena/clipping-eventos-criticos`, público. O GitHub Pages publica a pasta `site/` a cada
+  rodada do workflow `.github/workflows/clipping.yml`.
+- **Chave da API:** segredo `ANTHROPIC_API_KEY` do repositório. No Console da Anthropic, a chave fica no espaço
+  de trabalho `clipping-eventos-criticos`, com limite de US$ 40 por mês.
+- **Relógio:** job "Clipping eventos críticos" no cron-job.org, a cada 30 minutos, que dispara o workflow pela
+  API do GitHub com um token restrito a este repositório (permissão Actions). O token vence em 03/03/2027.
+  O `schedule` do workflow fica de reserva, de hora em hora.
+- **Horário:** fora da janela de `config/modelos.yml` (7h à meia-noite) a rodada termina sem coletar nem gastar.
+- Rodada atrasada ou repetida não duplica nada.
 
 ## Dados gerados
 
