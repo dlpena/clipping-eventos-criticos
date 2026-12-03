@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T18:35:31-03:00",
+ "gerado_em": "2026-12-03T19:04:45-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -1921,6 +1921,53 @@
      "publicado_rss": "2026-12-02T22:33:46+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "Desde setembro, Roraima está em situação de emergência devido à estiagem."
+    }
+   ]
+  },
+  {
+   "id": "3c2d3fb957b3",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Transbordamento do Rio Inhaúma alaga Duas Barras, em Iconha (ES)",
+   "resumo": "Tromba d'água atingiu Inhaúma e Venezuela e fez o Rio Inhaúma transbordar, alagando a comunidade de Duas Barras, com vias de acesso e a ES-375 interditadas. A Defesa Civil Municipal monitora o nível do rio diante do risco de novos alagamentos; não há informação sobre desalojados ou desabrigados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Iconha",
+   "uf": "ES",
+   "cod_ibge": "3202603",
+   "lat": -20.7549,
+   "lon": -40.8575,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Inhaúma",
+   "data_evento": "2026-12-03",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-03T19:01:45-03:00",
+   "atualizado_em": "2026-12-03T19:04:42-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Tromba d’água atinge Inhaúma e Venezuela, em Iconha, alaga comunidade de Duas Barras e deixa cidade em alerta",
+     "veiculo": "Jornal da Hora ES",
+     "url": "https://www.dahoraes.com/tromba-dagua-atinge-inhauma-e-venezuela-em-iconha-alaga-comunidade-de-duas-barras-e-deixa-cidade-em-alerta/",
+     "publicado_rss": "2026-12-03T21:32:34+00:00",
+     "visto_em": "2026-12-03T19:01:45-03:00",
+     "evidencia": "A comunidade de Duas Barras, localizada justamente no encontro dos rios Inhaúma e Iconha, foi a mais afetada pela inundação."
     }
    ]
   },
@@ -4325,41 +4372,41 @@
   }
  ],
  "contagem": {
-  "publicados": 68,
+  "publicados": 69,
   "em_acompanhamento": 11,
   "aguardando": 20
  },
  "rodada": {
-  "ultima_rodada": "2026-12-03T18:30:04-03:00",
+  "ultima_rodada": "2026-12-03T19:01:45-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 62,
-   "itens_unicos": 55,
-   "novos": 31,
-   "descartes_filtro": 1
+   "itens_brutos": 54,
+   "itens_unicos": 45,
+   "novos": 9,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
-   "na_fila": 31,
-   "passaram_passo1": 11,
-   "lidas_passo2": 11,
-   "eventos_extraidos": 10,
-   "eventos_decididos": 4,
+   "na_fila": 9,
+   "passaram_passo1": 1,
+   "lidas_passo2": 1,
+   "eventos_extraidos": 1,
+   "eventos_decididos": 1,
    "pendentes": 0,
-   "custo_rodada_usd": 0.038513,
-   "chamadas": 15,
+   "custo_rodada_usd": 0.014873,
+   "chamadas": 3,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.009144,
-    "claude-sonnet-5-5": 0.029369
+    "claude-haiku-5-5": 0.001477,
+    "claude-sonnet-5-5": 0.013396
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.6733,
-  "mes_usd": 0.6733,
+  "hoje_usd": 0.6882,
+  "mes_usd": 0.6882,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
