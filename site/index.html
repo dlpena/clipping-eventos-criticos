@@ -208,6 +208,13 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
   .seta:disabled { opacity: 0; pointer-events: none; }
   body.ficha-aberta .seta { opacity: 0; pointer-events: none; }
   .mini .m.sem { color: var(--g3); }
+  .agl { border-width: 1.5px; }
+  .agl.g5 { box-shadow: 0 0 0 3px rgba(255,122,104,.22), 0 0 12px rgba(255,122,104,.5); }
+  .agl.g4 { box-shadow: 0 0 0 3px rgba(255,165,82,.20), 0 0 10px rgba(255,165,82,.4); }
+  .agl.g3 { box-shadow: 0 0 0 3px rgba(248,210,78,.18), 0 0 9px rgba(248,210,78,.35); }
+  .pt { border-width: 1.5px; }
+  .pt.g5 { box-shadow: 0 0 10px rgba(255,122,104,.6); } .pt.g4 { box-shadow: 0 0 8px rgba(255,165,82,.45); } .pt.g3 { box-shadow: 0 0 6px rgba(248,210,78,.4); }
+  .pt.g5::after { inset: -6px; }
   .ver-tudo { top: 70px; right: 10px; bottom: auto; height: 40px; padding: 0 14px; font-size: 13px; }
 
   .trilho { display: flex; position: absolute; left: 0; right: 0; bottom: 22px; z-index: 550; gap: 10px; padding: 4px 14px; overflow-x: auto; scroll-snap-type: x mandatory;
@@ -299,7 +306,7 @@ const GRAV = { 5: "Crítico", 4: "Alto", 3: "Moderado" };
 // Momento do evento (campo "urgencia" dos dados): quando o fato acontece, e não a pressa de quem lê.
 const URG = { imediata: "Em curso agora", dias: "Evolui nos próximos dias", acompanhamento: "Situação prolongada" };
 const DEF = { 5: "mortes, rompimento, evacuação em massa, calamidade", 4: "emergência decretada, desabrigados, racionamento em vigor", 3: "impacto local, alerta de risco localizado, cota de alerta" };
-const TAM = { 5: 26, 4: 20, 3: 16 };
+const TAM = { 5: 26, 4: 20, 3: 16 }, TAM_MOVEL = { 5: 17, 4: 13, 3: 11 };
 const S = { dados: null, secao: "tudo", grav: null, sel: null, mapa: null, grupo: null, marcas: new Map() };
 const $ = id => document.getElementById(id);
 const MOVEL = matchMedia("(max-width: 720px)");
@@ -366,7 +373,8 @@ function iniciarMapa() {
   S.grupo = L.markerClusterGroup({
     showCoverageOnHover: false, maxClusterRadius: 44, spiderfyOnMaxZoom: true, spiderLegPolylineOptions: { weight: 1, color: "#CFE2F5", opacity: 0.8 },
     iconCreateFunction(c) {
-      const ms = c.getAllChildMarkers(), g = Math.max(...ms.map(m => m.options.gravidade)), t = 34 + Math.min(ms.length, 12) * 1.6;
+      const ms = c.getAllChildMarkers(), g = Math.max(...ms.map(m => m.options.gravidade)),
+        t = MOVEL.matches ? 24 + Math.min(ms.length, 12) * 0.9 : 34 + Math.min(ms.length, 12) * 1.6;
       return L.divIcon({ className: "", iconSize: [t, t], html: `<div class="agl g${g}" style="width:${t}px;height:${t}px;font-size:${Math.round(t * 0.42)}px">${ms.length}</div>` });
     },
   }).addTo(S.mapa);
@@ -384,7 +392,7 @@ function enquadrar(animar) {
   $("ver-tudo").hidden = true;
 }
 function icone(e, sel) {
-  const t = TAM[e.gravidade] || 16;
+  const t = (MOVEL.matches ? TAM_MOVEL : TAM)[e.gravidade] || 14;
   return L.divIcon({ className: "", iconSize: [t, t], iconAnchor: [t / 2, t / 2],
     html: `<div class="pt g${e.gravidade}${e.localizacao === "município" ? "" : " aprox"}${sel ? " sel" : ""}" style="width:${t}px;height:${t}px;position:relative"></div>` });
 }
