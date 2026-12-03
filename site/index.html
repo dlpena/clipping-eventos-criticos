@@ -40,7 +40,7 @@ a { color: inherit; }
 .marca b { font-size: 20px; letter-spacing: -0.01em; }
 .marca span { font-size: 13.5px; color: var(--mudo); }
 .abas { display: flex; gap: 4px; padding: 4px; border-radius: 999px; background: rgba(255,255,255,.10); border: 1px solid var(--borda); }
-.abas button { height: 40px; padding: 0 22px; border-radius: 999px; background: transparent; color: var(--texto); border: 0; font-family: var(--titulo); font-weight: 600; font-size: 15px; transition: background .15s; }
+.abas button { display: flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 20px; border-radius: 999px; background: transparent; color: var(--texto); border: 0; font-family: var(--titulo); font-weight: 600; font-size: 15px; transition: background .15s; }
 .abas button:hover { background: rgba(255,255,255,.10); }
 .abas button[aria-selected="true"] { background: #fff; color: var(--marinho); box-shadow: 0 2px 10px rgba(4,10,30,.3); }
 .estado { margin-left: auto; display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--mudo); }
@@ -85,7 +85,7 @@ a { color: inherit; }
 .agl.g3 { background: radial-gradient(circle at 32% 28%, #FFF0B0, var(--g3)); box-shadow: 0 0 0 7px rgba(248,210,78,.18), 0 0 20px rgba(248,210,78,.4); }
 
 /* ficha do evento */
-.ficha { position: absolute; z-index: 1100; top: 14px; right: 14px; bottom: 14px; width: min(430px, calc(100% - 28px)); border-radius: 22px; overflow-y: auto; padding: 22px 24px 28px; display: none;
+.ficha { position: fixed; z-index: 1100; top: calc(var(--topo-h, 130px) + 14px); right: 16px; bottom: 16px; width: min(430px, calc(100% - 32px)); border-radius: 22px; overflow-y: auto; padding: 22px 24px 28px; display: none;
   background: rgba(11,24,60,.74); -webkit-backdrop-filter: blur(26px) saturate(160%); backdrop-filter: blur(26px) saturate(160%); border: 1px solid var(--borda); box-shadow: var(--sombra); }
 .ficha.aberta { display: block; }
 .ficha .fechar { float: right; width: 44px; height: 44px; margin: -8px -10px 0 8px; border-radius: 50%; background: rgba(255,255,255,.10); color: var(--texto); border: 1px solid var(--borda); font-size: 22px; line-height: 1; }
@@ -150,15 +150,86 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
 .cartao .links a { font-size: 13px; font-weight: 600; text-decoration: none; padding: 7px 12px; border-radius: 999px; background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.16); transition: background .15s; }
 .cartao .links a:hover { background: #fff; color: var(--marinho); }
 .vazio { padding: 40px 0; font-size: 16px; }
+.alca, .trilho, .saltos, .veu { display: none; }
+.cartao { cursor: pointer; transition: background .15s, border-color .15s; }
+.cartao:hover { border-color: rgba(255,255,255,.34); }
+.cartao h3 button { all: unset; display: block; width: 100%; cursor: pointer; }
+.cartao h3 button:focus-visible { outline: 2px solid #5CC0F5; outline-offset: 4px; border-radius: 6px; }
+.raia { scroll-margin-top: calc(var(--cab-h, 60px) + 70px); }
 
+/* ---------------------------------------------------------------- celular
+   Desenhado como aplicativo de mapa: navegação embaixo, filtros numa linha que desliza, cartões dos eventos
+   sobre o mapa e a ficha subindo como painel inferior. */
 @media (max-width: 720px) {
-  .topo { padding: 10px 14px; } .filtros { padding: 10px 14px 2px; } .estado { margin-left: 0; }
-  #vista-mapa { margin: 8px 8px 10px; border-radius: 18px; min-height: 520px; }
-  .placar { left: 10px; top: 10px; padding: 10px 14px; gap: 4px 16px; } .placar b { font-size: 30px; }
-  .legenda { left: 10px; bottom: 10px; border-radius: 16px; max-width: calc(100% - 76px); }
-  .ficha { top: auto; left: 0; right: 0; bottom: 0; width: 100%; max-height: 74%; border-radius: 22px 22px 0 0; }
-  .miolo { padding: 0 14px; } .raia > header .num { font-size: 80px; }
-  .dia { gap: 3px; padding: 10px 8px 8px; } .dia .col span { font-size: 10px; } .dia .col:nth-child(even) span { visibility: hidden; } .dia .col b { font-size: 13px; }
+  body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+  body.vista-mapa { height: 100dvh; min-height: 0; overflow: hidden; }
+
+  .topo { padding: 8px 14px; gap: 10px; flex-wrap: nowrap; -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(10,21,53,.94); }
+  .marca { min-width: 0; gap: 10px; }
+  .marca img { height: 30px; margin-right: 2px; padding-right: 12px; }
+  .marca b { font-size: 17px; white-space: nowrap; }
+  .marca span { display: none; }
+  .estado { margin-left: auto; flex-wrap: nowrap; font-size: 12px; white-space: nowrap; }
+  .estado span:nth-child(n+2) { display: none; }
+
+  .abas { position: fixed; left: 0; right: 0; bottom: 0; z-index: 1200; gap: 8px; border-radius: 0; border: 0; border-top: 1px solid var(--borda);
+    padding: 7px 16px calc(7px + env(safe-area-inset-bottom)); background: rgba(10,21,53,.84); -webkit-backdrop-filter: var(--desfoque); backdrop-filter: var(--desfoque); }
+  .abas button { flex: 1; height: 50px; flex-direction: column; gap: 3px; padding: 0; border-radius: 16px; font-size: 12px; color: var(--mudo); }
+  .abas button[aria-selected="true"] { background: rgba(255,255,255,.13); color: #fff; box-shadow: none; }
+  .abas button[aria-selected="true"] svg { color: var(--ceu); }
+
+  .filtros { flex-wrap: nowrap; overflow-x: auto; padding: 10px 14px 10px; gap: 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .filtros::-webkit-scrollbar { display: none; }
+  .filtros button { flex: none; height: 44px; white-space: nowrap; }
+  .aviso { margin: 8px 14px 0; }
+
+  #vista-mapa { flex: 1; min-height: 0; margin: 0; border-radius: 0; border-left: 0; border-right: 0; border-bottom: 0; }
+  .leaflet-control-zoom, .legenda { display: none; }
+  .placar { left: 10px; right: 10px; top: 10px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; padding: 9px 6px; border-radius: 16px; }
+  .placar div { justify-content: center; gap: 7px; }
+  .placar div + div { border-left: 1px solid var(--borda); }
+  .placar b { font-size: 26px; } .placar span { font-size: 10.5px; letter-spacing: .06em; }
+  .sem-ponto { top: 70px; right: 10px; height: 36px; font-size: 12.5px; }
+
+  .trilho { display: flex; position: absolute; left: 0; right: 0; bottom: 22px; z-index: 550; gap: 10px; padding: 4px 14px; overflow-x: auto; scroll-snap-type: x mandatory;
+    scrollbar-width: none; -webkit-overflow-scrolling: touch; transition: opacity .2s; }
+  .trilho::-webkit-scrollbar { display: none; }
+  .mini { flex: 0 0 82%; max-width: 330px; scroll-snap-align: center; display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 2px 12px; align-items: start; text-align: left;
+    padding: 12px 14px; border-radius: 18px; color: var(--texto); background: rgba(11,24,60,.80); -webkit-backdrop-filter: var(--desfoque); backdrop-filter: var(--desfoque);
+    border: 1px solid var(--borda); box-shadow: var(--sombra); }
+  .mini .n { grid-row: 1 / span 3; width: 40px; height: 40px; border-radius: 13px; display: flex; align-items: center; justify-content: center; font-family: var(--titulo); font-size: 21px; font-weight: 700; color: #1B1408; }
+  .mini .n.g5 { background: linear-gradient(140deg, #FFB0A3, var(--g5)); } .mini .n.g4 { background: linear-gradient(140deg, #FFD0A0, var(--g4)); } .mini .n.g3 { background: linear-gradient(140deg, #FFF0B0, var(--g3)); }
+  .mini .l { font-size: 12px; font-weight: 600; color: var(--ceu); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .mini .t { font-family: var(--titulo); font-size: 15px; line-height: 1.22; font-weight: 600; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .mini .m { font-size: 12px; color: var(--mudo); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  body.ficha-aberta .trilho { opacity: 0; pointer-events: none; }
+
+  .ficha { display: block; top: auto; left: 0; right: 0; bottom: 0; width: 100%; max-height: 62dvh; z-index: 1300; border-radius: 26px 26px 0 0; border-left: 0; border-right: 0; border-bottom: 0;
+    padding: 10px 20px calc(26px + env(safe-area-inset-bottom)); background: rgba(11,24,60,.93); overscroll-behavior: contain;
+    transform: translateY(105%); visibility: hidden; transition: transform .3s cubic-bezier(.2,.8,.2,1), visibility 0s .3s; }
+  .ficha.aberta { transform: none; visibility: visible; transition: transform .3s cubic-bezier(.2,.8,.2,1); }
+  body.vista-regua .ficha { max-height: 84dvh; }
+  .alca { display: block; width: 44px; height: 5px; border-radius: 999px; background: rgba(255,255,255,.38); margin: 2px auto 14px; }
+  .ficha .fechar { margin: 0 -6px 0 8px; }
+  .ficha h2 { font-size: 21px; margin-top: 14px; }
+  body.vista-regua.ficha-aberta .veu { display: block; position: fixed; inset: 0; z-index: 1250; background: rgba(4,10,30,.55); }
+
+  .miolo { padding: 0 14px; }
+  .saltos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; position: sticky; top: var(--cab-h, 56px); z-index: 800; margin: 0 -14px; padding: 8px 14px;
+    background: rgba(10,21,53,.72); -webkit-backdrop-filter: var(--desfoque); backdrop-filter: var(--desfoque); border-bottom: 1px solid var(--borda); }
+  .saltos button { height: 44px; border-radius: 14px; border: 1px solid var(--borda); background: var(--vidro); color: var(--texto); font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 7px; }
+  .saltos i { width: 10px; height: 10px; border-radius: 50%; }
+  .saltos b { font-family: var(--titulo); font-size: 15px; }
+  #vista-regua h1 { font-size: 24px; padding-top: 18px; }
+  .dia-titulo { margin-top: 16px; font-size: 11.5px; }
+  .dia { height: 108px; gap: 3px; padding: 10px 8px 8px; } .dia .col span { font-size: 10px; } .dia .col:nth-child(even) span { visibility: hidden; } .dia .col b { font-size: 13px; }
+  .raias { gap: 26px; margin-top: 18px; }
+  .raia > header { padding: 12px 16px; border-radius: 18px; align-items: center; }
+  .raia > header .num { font-size: 40px; line-height: 1; } .raia > header h2 { font-size: 18px; } .raia > header small { display: none; }
+  .cartao { padding: 16px 16px 15px; border-radius: 18px; gap: 9px; }
+  .cartao .links { display: none; }
+  .r5 .cartao { padding: 18px 16px 17px; } .r5 .cartao h3 { font-size: 22px; } .r4 .cartao h3 { font-size: 18px; } .r3 .cartao h3 { font-size: 16.5px; }
+  .cartao p, .r5 .cartao p { font-size: 14.5px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 }
 </style>
 </head>
@@ -166,8 +237,8 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
 <header class="topo">
   <div class="marca"><img src="logo-ana-branco.png" alt="ANA, Agência Nacional de Águas e Saneamento Básico" height="40"><b>Eventos críticos</b><span>clipping de notícias</span></div>
   <div class="abas" role="tablist" aria-label="Visualização">
-    <button type="button" role="tab" id="aba-mapa" aria-selected="true" aria-controls="vista-mapa">Mapa</button>
-    <button type="button" role="tab" id="aba-regua" aria-selected="false" aria-controls="vista-regua">Régua</button>
+    <button type="button" role="tab" id="aba-mapa" aria-selected="true" aria-controls="vista-mapa"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-10.4A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.6C18.500 15.400 12 21 12 21z"></path><circle cx="12" cy="10.500" r="2.300"></circle></svg><span>Mapa</span></button>
+    <button type="button" role="tab" id="aba-regua" aria-selected="false" aria-controls="vista-regua"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="4.500" height="16" rx="1.500"></rect><rect x="9.750" y="8" width="4.500" height="12" rx="1.500"></rect><rect x="15.500" y="12" width="4.500" height="8" rx="1.500"></rect></svg><span>Régua</span></button>
   </div>
   <div class="estado" id="estado" aria-live="polite">carregando…</div>
 </header>
@@ -182,17 +253,21 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
     <span><i style="background: var(--g5)"></i>5 crítico</span><span><i style="background: var(--g4)"></i>4 alto</span><span><i style="background: var(--g3)"></i>3 moderado</span>
     <span><i style="border: 2px dashed var(--g4)"></i>ponto aproximado, no centro do estado</span>
   </div>
-  <aside class="ficha" id="ficha" aria-label="Detalhe do evento"></aside>
+  <div class="trilho" id="trilho" aria-label="Eventos, do mais grave ao menos grave"></div>
 </main>
 
 <main id="vista-regua" role="tabpanel" aria-labelledby="aba-regua">
   <div class="miolo">
+    <nav class="saltos" id="saltos" aria-label="Ir para a gravidade"></nav>
     <h1 id="regua-titulo"></h1>
     <p class="dia-titulo">Quando os eventos entraram hoje, por hora</p>
     <div class="dia" id="dia" role="img"></div>
     <div class="raias" id="raias"></div>
   </div>
 </main>
+
+<div class="veu" id="veu"></div>
+<aside class="ficha" id="ficha" aria-label="Detalhe do evento"></aside>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
@@ -205,6 +280,7 @@ const DEF = { 5: "mortes, rompimento, evacuação em massa, calamidade", 4: "eme
 const TAM = { 5: 26, 4: 20, 3: 16 };
 const S = { dados: null, secao: "tudo", sel: null, mapa: null, grupo: null, marcas: new Map() };
 const $ = id => document.getElementById(id);
+const MOVEL = matchMedia("(max-width: 720px)");
 
 function el(tag, attrs, ...filhos) {
   const e = document.createElement(tag);
@@ -249,7 +325,7 @@ function cabecalho() {
 // ---------------------------------------------------------------- mapa
 function iniciarMapa() {
   const brasil = L.latLngBounds([[-34.2, -74.2], [5.6, -34.5]]);
-  S.mapa = L.map("mapa", { minZoom: 4, maxZoom: 13, maxBounds: brasil.pad(0.35), zoomSnap: 0.5, zoomControl: false });
+  S.mapa = L.map("mapa", { minZoom: MOVEL.matches ? 3 : 4, maxZoom: 13, maxBounds: brasil.pad(0.35), zoomSnap: 0.5, zoomControl: false });
   L.control.zoom({ position: "bottomright", zoomInTitle: "Aproximar", zoomOutTitle: "Afastar" }).addTo(S.mapa);
   S.mapa.attributionControl.setPrefix(false).addAttribution("estados: IBGE");
   // De longe, só o contorno dos estados (IBGE). De perto (zoom 7 ou mais), entram as ruas e cidades do OpenStreetMap.
@@ -270,9 +346,14 @@ function iniciarMapa() {
       return L.divIcon({ className: "", iconSize: [t, t], html: `<div class="agl g${g}" style="width:${t}px;height:${t}px;font-size:${Math.round(t * 0.42)}px">${ms.length}</div>` });
     },
   }).addTo(S.mapa);
-  S.mapa.fitBounds(brasil);
   S.brasil = brasil;
+  enquadrar();
   S.mapa.on("click", fecharFicha);
+}
+function enquadrar() {
+  // No celular o placar cobre o alto do mapa e os cartões cobrem a parte de baixo: o Brasil se ajusta ao que sobra.
+  S.mapa.invalidateSize();
+  S.mapa.fitBounds(S.brasil, MOVEL.matches ? { paddingTopLeft: [6, 66], paddingBottomRight: [6, 150] } : {});
 }
 function icone(e, sel) {
   const t = TAM[e.gravidade] || 16;
@@ -294,6 +375,18 @@ function desenharMapa() {
   b.hidden = !sem.length;
   b.textContent = sem.length + (sem.length === 1 ? " evento sem ponto no mapa" : " eventos sem ponto no mapa");
   b.onclick = () => listaSemPonto(sem);
+  // No celular: cartões dos eventos sobre o mapa, do mais grave ao menos grave; tocar leva ao ponto e abre a ficha.
+  $("trilho").replaceChildren(...evs.map(e => {
+    const c = el("button", { type: "button", class: "mini" },
+      el("span", { class: "n g" + e.gravidade, text: e.gravidade }), el("span", { class: "l", text: local(e) }),
+      el("span", { class: "t", text: e.titulo }), el("span", { class: "m", text: veiculos(e) + " · " + (URG[e.urgencia] || e.urgencia) }));
+    c.addEventListener("click", () => focar(e));
+    return c;
+  }));
+}
+function focar(e) {
+  const m = S.marcas.get(e.id);
+  if (m && document.body.classList.contains("vista-mapa")) S.grupo.zoomToShowLayer(m, () => abrirFicha(e)); else abrirFicha(e);
 }
 function marcar(id) {
   const ant = S.sel; S.sel = id;
@@ -319,8 +412,14 @@ function abrirFicha(e) {
   const fechar = el("button", { type: "button", class: "fechar", "aria-label": "Fechar", text: "×" });
   fechar.addEventListener("click", fecharFicha);
   const ficha = $("ficha");
-  ficha.replaceChildren(fechar, conteudoEvento(e, "h2"));
-  ficha.classList.add("aberta"); ficha.scrollTop = 0; fechar.focus({ preventScroll: true });
+  ficha.replaceChildren(el("div", { class: "alca", "aria-hidden": "true" }), fechar, conteudoEvento(e, "h2"));
+  ficha.classList.add("aberta"); document.body.classList.add("ficha-aberta"); ficha.scrollTop = 0; fechar.focus({ preventScroll: true });
+  // No celular a ficha cobre a parte de baixo do mapa: desloca o mapa para o ponto ficar visível acima dela.
+  if (MOVEL.matches && document.body.classList.contains("vista-mapa") && e.lat != null) {
+    const m = $("mapa").getBoundingClientRect(), topoVis = m.top + 70, baseVis = Math.min(m.bottom, innerHeight - ficha.offsetHeight);
+    const desloc = (m.top + m.height / 2) - (topoVis + baseVis) / 2;   // leva o ponto para o meio da faixa de mapa que sobra visível
+    S.mapa.panTo(S.mapa.unproject(S.mapa.project([e.lat, e.lon]).add([0, desloc])), { animate: true });
+  }
 }
 function listaSemPonto(sem) {
   const fechar = el("button", { type: "button", class: "fechar", "aria-label": "Fechar", text: "×" });
@@ -328,10 +427,10 @@ function listaSemPonto(sem) {
   const ul = el("ul", { class: "lista-sem" });
   for (const e of sem) { const b = el("button", { type: "button", text: `${e.gravidade} · ${e.titulo}` }); b.addEventListener("click", () => abrirFicha(e)); ul.append(el("li", {}, b)); }
   const ficha = $("ficha");
-  ficha.replaceChildren(fechar, el("h2", { text: "Sem ponto no mapa" }), el("p", { class: "resumo", text: "A notícia não diz o estado ou o município." }), ul);
-  ficha.classList.add("aberta");
+  ficha.replaceChildren(el("div", { class: "alca", "aria-hidden": "true" }), fechar, el("h2", { text: "Sem ponto no mapa" }), el("p", { class: "resumo", text: "A notícia não diz o estado ou o município." }), ul);
+  ficha.classList.add("aberta"); document.body.classList.add("ficha-aberta");
 }
-function fecharFicha() { $("ficha").classList.remove("aberta"); marcar(null); }
+function fecharFicha() { $("ficha").classList.remove("aberta"); document.body.classList.remove("ficha-aberta"); $("ficha").style.transform = ""; marcar(null); }
 
 // ---------------------------------------------------------------- régua
 function desenharRegua() {
@@ -355,6 +454,11 @@ function desenharRegua() {
       el("i", { style: `height: ${n ? Math.max(10, Math.round(n / maior * 74)) : 4}px` }),
       el("span", { text: h + "h" })));
   }
+  $("saltos").replaceChildren(...[5, 4, 3].map(g => {
+    const b = el("button", { type: "button" }, el("i", { style: `background: var(--g${g})` }), GRAV[g], el("b", { text: evs.filter(e => e.gravidade === g).length }));
+    b.addEventListener("click", () => document.querySelector(".raia.r" + g).scrollIntoView({ behavior: "smooth", block: "start" }));
+    return b;
+  }));
   const raias = $("raias");
   raias.replaceChildren(...[5, 4, 3].map(g => {
     const itens = evs.filter(e => e.gravidade === g);
@@ -370,22 +474,33 @@ function cartao(e, hoje, ultima) {
   const novo = diaChave(e.primeiro_visto_em) === hoje && hora(e.primeiro_visto_em) === ultima;
   const links = el("div", { class: "links" });
   for (const f of e.fontes) links.append(link(f, f.veiculo + " ↗"));
-  return el("article", { class: "cartao" },
+  const abrir = el("button", { type: "button", text: e.titulo });
+  const art = el("article", { class: "cartao" },
     el("div", { class: "cab" }, el("b", { text: local(e) }), novo ? el("span", { class: "novo", text: "ENTROU " + hora(e.primeiro_visto_em) }) : el("span", { text: quando(e.primeiro_visto_em) })),
-    el("h3", { text: e.titulo }),
+    el("h3", {}, abrir),
     e.gravidade >= 4 ? el("p", { text: e.resumo }) : null,
     el("div", { class: "meta" }, el("span", { text: S.dados.secoes[e.secao] || e.secao }), el("span", { text: URG[e.urgencia] || e.urgencia }), el("span", { class: "forte", text: veiculos(e) })),
     links);
+  // O cartão inteiro abre a ficha do evento (os links dos veículos continuam abrindo a notícia).
+  art.addEventListener("click", ev => { if (!ev.target.closest("a")) abrirFicha(e); });
+  return art;
 }
 
 // ---------------------------------------------------------------- geral
-function desenhar() { cabecalho(); desenharMapa(); desenharRegua(); }
+function desenhar() { cabecalho(); desenharMapa(); desenharRegua(); medir(); }
+function medir() {
+  const cab = document.querySelector(".topo").getBoundingClientRect(), fil = $("filtros").getBoundingClientRect(), st = document.documentElement.style;
+  st.setProperty("--cab-h", Math.round(cab.height) + "px");
+  st.setProperty("--topo-h", Math.round(document.body.classList.contains("vista-mapa") ? Math.max(fil.bottom, cab.bottom) : cab.bottom) + "px");
+}
 function trocar(vista) {
-  document.body.className = "vista-" + vista;
+  fecharFicha();
+  document.body.classList.remove("vista-mapa", "vista-regua"); document.body.classList.add("vista-" + vista);
+  scrollTo(0, 0); medir();
   $("aba-mapa").setAttribute("aria-selected", String(vista === "mapa"));
   $("aba-regua").setAttribute("aria-selected", String(vista === "regua"));
   if (location.hash !== "#" + vista) history.replaceState(null, "", "#" + vista);
-  if (vista === "mapa") setTimeout(() => S.mapa.invalidateSize(), 0);
+  if (vista === "mapa") setTimeout(enquadrar, 0);
 }
 async function carregar() {
   try {
@@ -400,6 +515,15 @@ async function carregar() {
 $("aba-mapa").addEventListener("click", () => trocar("mapa"));
 $("aba-regua").addEventListener("click", () => trocar("regua"));
 document.addEventListener("keydown", e => { if (e.key === "Escape") fecharFicha(); });
+$("veu").addEventListener("click", fecharFicha);
+addEventListener("resize", () => { medir(); S.mapa.invalidateSize(); });
+// No celular, arrastar a ficha para baixo (quando ela está no topo da rolagem) fecha.
+(() => {
+  const f = $("ficha"); let y0 = null;
+  f.addEventListener("touchstart", e => { y0 = MOVEL.matches && f.scrollTop <= 0 ? e.touches[0].clientY : null; }, { passive: true });
+  f.addEventListener("touchmove", e => { if (y0 == null) return; const dy = e.touches[0].clientY - y0; if (dy > 0) { f.style.transition = "none"; f.style.transform = `translateY(${dy}px)`; } }, { passive: true });
+  f.addEventListener("touchend", e => { if (y0 == null) return; const dy = e.changedTouches[0].clientY - y0; f.style.transition = ""; f.style.transform = ""; y0 = null; if (dy > 110) fecharFicha(); });
+})();
 iniciarMapa();
 trocar(location.hash === "#regua" ? "regua" : "mapa");
 carregar();
