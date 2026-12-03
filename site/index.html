@@ -63,13 +63,20 @@ a { color: inherit; }
 .leaflet-bar a { background: var(--vidro-escuro); -webkit-backdrop-filter: var(--desfoque); backdrop-filter: var(--desfoque); color: var(--texto); border-color: var(--borda) !important; width: 44px; height: 44px; line-height: 44px; font-size: 22px; }
 .leaflet-bar a:hover { background: rgba(40,66,140,.85); color: #fff; }
 .ruas { filter: invert(1) hue-rotate(200deg) brightness(.9) contrast(.88) saturate(.7); }
-.placar { position: absolute; left: 18px; top: 18px; z-index: 500; display: flex; flex-wrap: wrap; gap: 6px 26px; padding: 14px 20px; border-radius: var(--raio); pointer-events: none; }
-.placar div { display: flex; align-items: baseline; gap: 9px; }
+.placar { position: absolute; left: 18px; top: 18px; z-index: 500; display: flex; flex-wrap: wrap; gap: 4px; padding: 6px; border-radius: var(--raio); }
+.placar button { display: flex; align-items: baseline; gap: 9px; padding: 8px 14px; border-radius: 13px; border: 1px solid transparent; background: transparent; color: var(--texto); transition: background .15s, opacity .15s; }
+.placar button:hover { background: rgba(255,255,255,.08); }
+.placar button[aria-pressed="true"] { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.28); }
+.placar button.apagado { opacity: .38; }
 .placar b { font-family: var(--titulo); font-size: 42px; font-weight: 700; line-height: 1; letter-spacing: -0.04em; }
 .placar span { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--texto); }
 .legenda { position: absolute; left: 18px; bottom: 18px; z-index: 500; display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 10px 16px; border-radius: 999px; font-size: 12.5px; color: var(--mudo); max-width: calc(100% - 100px); }
 .legenda span { display: flex; align-items: center; gap: 7px; }
 .legenda i { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+.ver-tudo { position: absolute; right: 18px; bottom: 18px; z-index: 500; height: 44px; padding: 0 18px; border-radius: 999px; color: var(--texto); font-size: 14px; font-weight: 600; display: flex; align-items: center; gap: 9px; }
+.ver-tudo:hover { background: rgba(40,66,140,.85); }
+.ver-tudo[hidden] { display: none; }
+.leaflet-container { cursor: default; }
 .sem-ponto { position: absolute; right: 18px; top: 18px; z-index: 500; height: 40px; padding: 0 16px; border-radius: 999px; color: var(--texto); font-size: 13px; }
 .pt { border-radius: 50%; border: 2px solid rgba(255,255,255,.92); }
 .pt.g5 { background: var(--g5); box-shadow: 0 0 18px rgba(255,122,104,.75); } .pt.g4 { background: var(--g4); box-shadow: 0 0 14px rgba(255,165,82,.55); } .pt.g3 { background: var(--g3); box-shadow: 0 0 12px rgba(248,210,78,.45); }
@@ -149,6 +156,11 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
 .cartao .links { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px; }
 .cartao .links a { font-size: 13px; font-weight: 600; text-decoration: none; padding: 7px 12px; border-radius: 999px; background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.16); transition: background .15s; }
 .cartao .links a:hover { background: #fff; color: var(--marinho); }
+.cartao .links { gap: 6px; } .cartao .links a { font-size: 12.5px; padding: 5px 11px; }
+.cartao .links .mais { font: inherit; font-size: 12.5px; font-weight: 600; padding: 5px 11px; border-radius: 999px; background: transparent; color: var(--ceu); border: 1px dashed rgba(128,180,224,.6); cursor: pointer; }
+.cartao .links .mais:hover { background: rgba(128,180,224,.15); }
+.cartao .previa { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.r5 .cartao .previa { -webkit-line-clamp: 6; }
 .vazio { padding: 40px 0; font-size: 16px; }
 .alca, .trilho, .saltos, .veu { display: none; }
 .cartao { cursor: pointer; transition: background .15s, border-color .15s; }
@@ -185,11 +197,11 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
 
   #vista-mapa { flex: 1; min-height: 0; margin: 0; border-radius: 0; border-left: 0; border-right: 0; border-bottom: 0; }
   .leaflet-control-zoom, .legenda { display: none; }
-  .placar { left: 10px; right: 10px; top: 10px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; padding: 9px 6px; border-radius: 16px; }
-  .placar div { justify-content: center; gap: 7px; }
-  .placar div + div { border-left: 1px solid var(--borda); }
+  .placar { left: 10px; right: 10px; top: 10px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 5px; border-radius: 16px; }
+  .placar button { justify-content: center; gap: 7px; padding: 4px 2px; border-radius: 11px; }
   .placar b { font-size: 26px; } .placar span { font-size: 10.5px; letter-spacing: .06em; }
-  .sem-ponto { top: 70px; right: 10px; height: 36px; font-size: 12.5px; }
+  .sem-ponto { top: 70px; left: 10px; right: auto; height: 40px; font-size: 12.5px; }
+  .ver-tudo { top: 70px; right: 10px; bottom: auto; height: 40px; padding: 0 14px; font-size: 13px; }
 
   .trilho { display: flex; position: absolute; left: 0; right: 0; bottom: 22px; z-index: 550; gap: 10px; padding: 4px 14px; overflow-x: auto; scroll-snap-type: x mandatory;
     scrollbar-width: none; -webkit-overflow-scrolling: touch; transition: opacity .2s; }
@@ -249,6 +261,7 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
   <div id="mapa" aria-label="Mapa do Brasil com os eventos publicados"></div>
   <div class="placar vidro" id="placar"></div>
   <button type="button" class="sem-ponto vidro" id="sem-ponto" hidden></button>
+  <button type="button" class="ver-tudo vidro" id="ver-tudo" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5"></path><path d="M20 9V4h-5"></path><path d="M4 15v5h5"></path><path d="M20 15v5h-5"></path></svg><span>Ver o Brasil inteiro</span></button>
   <div class="legenda vidro">
     <span><i style="background: var(--g5)"></i>5 crítico</span><span><i style="background: var(--g4)"></i>4 alto</span><span><i style="background: var(--g3)"></i>3 moderado</span>
     <span><i style="border: 2px dashed var(--g4)"></i>ponto aproximado, no centro do estado</span>
@@ -278,7 +291,7 @@ const GRAV = { 5: "Crítico", 4: "Alto", 3: "Moderado" };
 const URG = { imediata: "Em curso agora", dias: "Evolui nos próximos dias", acompanhamento: "Situação prolongada" };
 const DEF = { 5: "mortes, rompimento, evacuação em massa, calamidade", 4: "emergência decretada, desabrigados, racionamento em vigor", 3: "impacto local, alerta de risco localizado, cota de alerta" };
 const TAM = { 5: 26, 4: 20, 3: 16 };
-const S = { dados: null, secao: "tudo", sel: null, mapa: null, grupo: null, marcas: new Map() };
+const S = { dados: null, secao: "tudo", grav: null, sel: null, mapa: null, grupo: null, marcas: new Map() };
 const $ = id => document.getElementById(id);
 const MOVEL = matchMedia("(max-width: 720px)");
 
@@ -325,8 +338,10 @@ function cabecalho() {
 // ---------------------------------------------------------------- mapa
 function iniciarMapa() {
   const brasil = L.latLngBounds([[-34.2, -74.2], [5.6, -34.5]]);
-  S.mapa = L.map("mapa", { minZoom: MOVEL.matches ? 3 : 4, maxZoom: 13, maxBounds: brasil.pad(0.35), zoomSnap: 0.5, zoomControl: false });
-  L.control.zoom({ position: "bottomright", zoomInTitle: "Aproximar", zoomOutTitle: "Afastar" }).addTo(S.mapa);
+  // Mapa fixo: não se arrasta nem se aproxima livremente. A navegação é clicar num grupo (aproxima naquela
+  // região) ou num ponto (abre a ficha), e o botão "Ver o Brasil inteiro" volta ao começo.
+  S.mapa = L.map("mapa", { minZoom: MOVEL.matches ? 3 : 4, maxZoom: 13, zoomSnap: 0.5, zoomControl: false,
+    dragging: false, touchZoom: false, scrollWheelZoom: false, doubleClickZoom: false, boxZoom: false, keyboard: false, tap: false });
   S.mapa.attributionControl.setPrefix(false).addAttribution("estados: IBGE");
   // De longe, só o contorno dos estados (IBGE). De perto (zoom 7 ou mais), entram as ruas e cidades do OpenStreetMap.
   const ruas = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
@@ -348,12 +363,16 @@ function iniciarMapa() {
   }).addTo(S.mapa);
   S.brasil = brasil;
   enquadrar();
+  $("ver-tudo").addEventListener("click", () => { fecharFicha(); enquadrar(true); });
+  S.mapa.on("zoomend", () => { $("ver-tudo").hidden = S.mapa.getZoom() <= S.zoomInicial + 0.25; });
   S.mapa.on("click", fecharFicha);
 }
-function enquadrar() {
+function enquadrar(animar) {
   // No celular o placar cobre o alto do mapa e os cartões cobrem a parte de baixo: o Brasil se ajusta ao que sobra.
   S.mapa.invalidateSize();
-  S.mapa.fitBounds(S.brasil, MOVEL.matches ? { paddingTopLeft: [6, 66], paddingBottomRight: [6, 150] } : {});
+  S.mapa.fitBounds(S.brasil, { animate: !!animar, ...(MOVEL.matches ? { paddingTopLeft: [6, 66], paddingBottomRight: [6, 150] } : { padding: [20, 20] }) });
+  S.zoomInicial = S.mapa.getBoundsZoom(S.brasil, false, MOVEL.matches ? L.point(12, 216) : L.point(40, 40));
+  $("ver-tudo").hidden = true;
 }
 function icone(e, sel) {
   const t = TAM[e.gravidade] || 16;
@@ -361,7 +380,8 @@ function icone(e, sel) {
     html: `<div class="pt g${e.gravidade}${e.localizacao === "município" ? "" : " aprox"}${sel ? " sel" : ""}" style="width:${t}px;height:${t}px;position:relative"></div>` });
 }
 function desenharMapa() {
-  const evs = visiveis();
+  // Filtro de gravidade só no mapa: tocar num número do placar mostra só aquela gravidade; tocar de novo, todas.
+  const base = visiveis(), evs = base.filter(e => !S.grav || e.gravidade === S.grav);
   S.grupo.clearLayers(); S.marcas.clear();
   const comPonto = evs.filter(e => e.lat != null && e.lon != null), sem = evs.filter(e => e.lat == null || e.lon == null);
   for (const e of [...comPonto].sort((a, b) => a.gravidade - b.gravidade)) {
@@ -369,8 +389,14 @@ function desenharMapa() {
     m.on("click", () => abrirFicha(e));
     S.marcas.set(e.id, m); S.grupo.addLayer(m);
   }
-  $("placar").replaceChildren(...[5, 4, 3].map(g =>
-    el("div", {}, el("b", { style: `color: var(--g${g})`, text: evs.filter(e => e.gravidade === g).length }), el("span", { text: GRAV[g] }))));
+  $("placar").replaceChildren(...[5, 4, 3].map(g => {
+    const n = base.filter(e => e.gravidade === g).length;
+    const b = el("button", { type: "button", "aria-pressed": String(S.grav === g), class: S.grav && S.grav !== g ? "apagado" : null,
+      title: S.grav === g ? "Mostrar todas as gravidades" : "Mostrar só " + GRAV[g].toLowerCase() },
+      el("b", { style: `color: var(--g${g})`, text: n }), el("span", { text: GRAV[g] }));
+    b.addEventListener("click", () => { S.grav = S.grav === g ? null : g; fecharFicha(); desenharMapa(); });
+    return b;
+  }));
   const b = $("sem-ponto");
   b.hidden = !sem.length;
   b.textContent = sem.length + (sem.length === 1 ? " evento sem ponto no mapa" : " eventos sem ponto no mapa");
@@ -472,13 +498,20 @@ function desenharRegua() {
 }
 function cartao(e, hoje, ultima) {
   const novo = diaChave(e.primeiro_visto_em) === hoje && hora(e.primeiro_visto_em) === ultima;
+  // Dois links de veículos, no máximo; o resto fica na ficha do evento ("+N"), para a prévia vir antes dos links.
   const links = el("div", { class: "links" });
-  for (const f of e.fontes) links.append(link(f, f.veiculo + " ↗"));
+  const vistos = new Set(), unicos = e.fontes.filter(f => !vistos.has(f.veiculo) && vistos.add(f.veiculo));
+  for (const f of unicos.slice(0, 2)) links.append(link(f, f.veiculo + " ↗"));
+  if (e.fontes.length > 2) {
+    const mais = el("button", { type: "button", class: "mais", text: `+${e.fontes.length - 2} ${e.fontes.length - 2 === 1 ? "notícia" : "notícias"}` });
+    mais.addEventListener("click", ev => { ev.stopPropagation(); abrirFicha(e); });
+    links.append(mais);
+  }
   const abrir = el("button", { type: "button", text: e.titulo });
   const art = el("article", { class: "cartao" },
     el("div", { class: "cab" }, el("b", { text: local(e) }), novo ? el("span", { class: "novo", text: "ENTROU " + hora(e.primeiro_visto_em) }) : el("span", { text: quando(e.primeiro_visto_em) })),
     el("h3", {}, abrir),
-    e.gravidade >= 4 ? el("p", { text: e.resumo }) : null,
+    el("p", { class: "previa", text: e.resumo }),
     el("div", { class: "meta" }, el("span", { text: S.dados.secoes[e.secao] || e.secao }), el("span", { text: URG[e.urgencia] || e.urgencia }), el("span", { class: "forte", text: veiculos(e) })),
     links);
   // O cartão inteiro abre a ficha do evento (os links dos veículos continuam abrindo a notícia).
