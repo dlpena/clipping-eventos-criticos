@@ -10,14 +10,14 @@ ARQ_DESCARTES = DADOS / "descartes.json"
 ARQ_ESTADO = DADOS / "estado.json"
 ARQ_PENDENTES = DADOS / "pendentes.json"
 ARQ_PAINEL = SITE / "dados" / "painel.json"
-DIAS_EVENTOS = 7
+HORAS_EVENTOS = 72   # o mesmo prazo da coleta: a página mostra as últimas 72 h
 DIAS_DESCARTES = 3
 GRAVIDADE_MINIMA_PAGINA = 3
 ORDEM_URGENCIA = {"imediata": 0, "dias": 1, "acompanhamento": 2}
 
 
 def carregar_eventos() -> list[dict]:
-    corte = (agora() - dt.timedelta(days=DIAS_EVENTOS)).isoformat()
+    corte = (agora() - dt.timedelta(hours=HORAS_EVENTOS)).isoformat()
     return [e for e in ler_json(ARQ_EVENTOS, []) if e["atualizado_em"] >= corte]
 
 

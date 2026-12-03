@@ -468,7 +468,7 @@ function desenharRegua() {
     for (const e of itens) sec.append(cartao(e, hoje, rodadas.size > 1 ? ultima : null));  // com uma rodada só, tudo seria "novo"
     return sec;
   }));
-  if (!evs.length) raias.replaceChildren(el("p", { class: "vazio", text: "Nenhum evento publicado nesta seção nos últimos 7 dias." }));
+  if (!evs.length) raias.replaceChildren(el("p", { class: "vazio", text: "Nenhum evento publicado nesta seção nas últimas 72 horas." }));
 }
 function cartao(e, hoje, ultima) {
   const novo = diaChave(e.primeiro_visto_em) === hoje && hora(e.primeiro_visto_em) === ultima;

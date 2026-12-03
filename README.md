@@ -22,6 +22,9 @@ relógio (cron-job.org, 30 min, 7h às 0h) -> GitHub Actions -> python -m clippi
   8. site/dados/painel.json                   o arquivo que a página (a desenhar) vai ler
 ```
 
+- **Janela de 72 horas.** Notícia publicada há mais de 72 h não entra, e um evento sai da página 72 h depois da
+  última notícia somada a ele. Cada notícia nova sobre o evento renova o prazo. O histórico de cada dia fica em
+  `data/arquivo/`.
 - **Incremental.** Notícia já vista (mesmo link, ou mesmo título) não volta ao Claude. A lista fica em
   `data/vistos.json` por 7 dias. Notícia nova de um evento já publicado só acrescenta a fonte; o Sonnet é
   chamado de novo apenas se a gravidade subir.
@@ -80,7 +83,7 @@ O resultado de cada rodada fica em `site/dados/painel.json`.
 | Arquivo | Conteúdo |
 |---|---|
 | `site/dados/painel.json` | tudo o que a página vai mostrar: eventos publicados, avisos da rodada, gasto |
-| `data/eventos.json` | eventos dos últimos 7 dias, com o status de cada um (publicado, monitorar, barrado, aguardando) |
+| `data/eventos.json` | eventos com notícia nas últimas 72 horas, com o status de cada um (publicado, monitorar, barrado, aguardando) |
 | `data/descartes.json` | o que foi barrado, em que etapa e por quê |
 | `data/custo.json` | gasto por dia e por modelo, calculado pelo uso que a API devolve |
 | `data/vistos.json`, `data/pendentes.json`, `data/estado.json` | controle do incremental |
