@@ -113,15 +113,16 @@ a { color: inherit; }
 body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa { display: none; }
 .miolo { max-width: 1376px; margin: 0 auto; padding: 0 24px; }
 #vista-regua h1 { margin: 0; padding-top: 22px; font-family: var(--titulo); font-size: clamp(28px, 4vw, 48px); line-height: 1.04; font-weight: 700; letter-spacing: -0.03em; }
-.dia { position: relative; height: 132px; margin-top: 14px; padding: 0; }
-.dia .trilho, .dia .feito { position: absolute; left: 0; top: 50%; height: 8px; margin-top: -4px; border-radius: 999px; }
-.dia .trilho { right: 0; background: rgba(255,255,255,.14); }
-.dia .feito { background: linear-gradient(90deg, var(--ceu), var(--azul)); box-shadow: 0 0 16px rgba(0,147,221,.6); }
-.dia .hora { position: absolute; bottom: 0; transform: translateX(-50%); font-size: 12px; color: var(--mudo); }
-.dia .risco { position: absolute; top: 50%; width: 1px; height: 8px; margin-top: 14px; background: #fff; opacity: .35; }
-.dia .rodada { position: absolute; top: 50%; width: 0; height: 0; }
-.dia .rodada b { position: absolute; border-radius: 50%; background: #fff; color: var(--marinho); display: flex; align-items: center; justify-content: center; font-family: var(--titulo); box-shadow: 0 0 0 5px rgba(255,255,255,.16), 0 4px 14px rgba(4,10,30,.4); }
-.dia .rodada span { position: absolute; left: -30px; width: 60px; text-align: center; font-family: var(--titulo); font-size: 13px; font-weight: 600; color: var(--texto); }
+.dia-titulo { margin: 22px 0 0; font-size: 12.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--mudo); }
+.dia { display: grid; grid-template-columns: repeat(17, minmax(0, 1fr)); gap: 6px; align-items: end; height: 132px; margin-top: 8px; padding: 12px 14px 10px; border-radius: var(--raio);
+  background: var(--vidro); -webkit-backdrop-filter: var(--desfoque); backdrop-filter: var(--desfoque); border: 1px solid var(--borda); }
+.dia .col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 5px; height: 100%; min-width: 0; }
+.dia .col b { font-family: var(--titulo); font-size: 15px; font-weight: 700; line-height: 1; min-height: 15px; }
+.dia .col i { display: block; width: 100%; max-width: 46px; border-radius: 9px 9px 4px 4px; background: linear-gradient(180deg, var(--ceu), var(--azul)); box-shadow: 0 0 14px rgba(0,147,221,.45); }
+.dia .col span { font-size: 12px; color: var(--mudo); white-space: nowrap; }
+.dia .col.futuro i { background: rgba(255,255,255,.12); box-shadow: none; }
+.dia .col.futuro span { opacity: .6; }
+.dia .col.agora span { color: #fff; font-weight: 700; }
 .raias { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 22px; align-items: start; margin-top: 22px; }
 .raia { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .raia > header { padding: 18px 22px 20px; border-radius: 22px; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; color: #1B1408; box-shadow: var(--sombra); }
@@ -157,6 +158,7 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
   .legenda { left: 10px; bottom: 10px; border-radius: 16px; max-width: calc(100% - 76px); }
   .ficha { top: auto; left: 0; right: 0; bottom: 0; width: 100%; max-height: 74%; border-radius: 22px 22px 0 0; }
   .miolo { padding: 0 14px; } .raia > header .num { font-size: 80px; }
+  .dia { gap: 3px; padding: 10px 8px 8px; } .dia .col span { font-size: 10px; } .dia .col:nth-child(even) span { visibility: hidden; } .dia .col b { font-size: 13px; }
 }
 </style>
 </head>
@@ -186,6 +188,7 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
 <main id="vista-regua" role="tabpanel" aria-labelledby="aba-regua">
   <div class="miolo">
     <h1 id="regua-titulo"></h1>
+    <p class="dia-titulo">Quando os eventos entraram hoje, por hora</p>
     <div class="dia" id="dia" role="img"></div>
     <div class="raias" id="raias"></div>
   </div>
@@ -338,21 +341,20 @@ function desenharRegua() {
   for (const e of deHoje) { const h = hora(e.primeiro_visto_em); rodadas.set(h, (rodadas.get(h) || 0) + 1); }
   const ultima = [...rodadas.keys()].sort().pop();
   $("regua-titulo").textContent = `${evs.length} ${evs.length === 1 ? "evento publicado" : "eventos publicados"}` + (deHoje.length ? `, ${deHoje.length} ${deHoje.length === 1 ? "entrou" : "entraram"} hoje` : "");
-  const pct = h => { const [a, b] = h.split(":").map(Number); return Math.max(0, Math.min(100, (a + b / 60 - 7) / 17 * 100)); };
+  // Colunas por hora, das 7h às 23h: quantos eventos entraram em cada hora de hoje.
+  const porHora = new Map();
+  for (const e of deHoje) { const h = Math.max(7, Math.min(23, Number(hora(e.primeiro_visto_em).slice(0, 2)))); porHora.set(h, (porHora.get(h) || 0) + 1); }
+  const agoraH = Number(hora(S.dados.gerado_em).slice(0, 2)), maior = Math.max(1, ...porHora.values());
   const d = $("dia");
-  d.setAttribute("aria-label", "Régua do dia, das 7h às 24h, com as rodadas em que os eventos entraram");
-  d.replaceChildren(el("div", { class: "trilho" }), el("div", { class: "feito", style: `width: ${pct(hora(S.dados.gerado_em))}%` }));
-  for (let h = 7; h <= 24; h++) {
-    const p = (h - 7) / 17 * 100, forte = (h - 7) % 3 === 0;
-    d.append(el("span", { class: "risco", style: `left: ${p}%; height: ${forte ? 14 : 8}px` }));
-    if (forte || h === 24) d.append(el("span", { class: "hora", style: `left: ${p}%` + (h === 24 ? "; transform: translateX(-100%)" : h === 7 ? "; transform: none" : ""), text: h + "h" }));
+  d.setAttribute("aria-label", "Eventos que entraram hoje, por hora: " + ([...porHora.entries()].sort((x, y) => x[0] - y[0]).map(([h, n]) => `${h}h, ${n}`).join("; ") || "nenhum"));
+  d.replaceChildren();
+  for (let h = 7; h <= 23; h++) {
+    const n = porHora.get(h) || 0, futuro = h > agoraH;
+    d.append(el("div", { class: "col" + (futuro ? " futuro" : "") + (h === agoraH ? " agora" : "") },
+      el("b", { text: n ? n : "" }),
+      el("i", { style: `height: ${n ? Math.max(10, Math.round(n / maior * 74)) : 4}px` }),
+      el("span", { text: h + "h" })));
   }
-  [...rodadas.entries()].sort().forEach(([h, n], i) => {
-    const t = 22 + Math.min(n, 16) * 1.6, acima = i % 2 === 0;
-    d.append(el("div", { class: "rodada", style: `left: ${pct(h)}%` },
-      el("b", { style: `left: ${-t / 2}px; top: ${-t / 2}px; width: ${t}px; height: ${t}px; font-size: ${Math.max(12, Math.round(t * 0.42))}px`, text: n }),
-      el("span", { style: `top: ${acima ? -t / 2 - 24 : t / 2 + 8}px`, text: h })));
-  });
   const raias = $("raias");
   raias.replaceChildren(...[5, 4, 3].map(g => {
     const itens = evs.filter(e => e.gravidade === g);
