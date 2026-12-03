@@ -308,7 +308,7 @@ function link(f, texto) {
 function cabecalho() {
   const d = S.dados, est = $("estado");
   est.replaceChildren(
-    el("span", {}, "rodada das ", el("b", { text: hora((d.rodada || {}).ultima_rodada || d.gerado_em) })),
+    el("span", { title: "Hora em que a última rodada terminou e a página foi atualizada" }, "atualizado às ", el("b", { text: hora(d.gerado_em) })),
     el("span", { text: dia(d.gerado_em) + ", horário de Brasília" }),
     el("span", { text: d.eventos.length + " eventos publicados" }));
   $("avisos").replaceChildren(...((d.rodada || {}).avisos || []).filter(a => /teto|interrompida/.test(a)).map(a => el("div", { class: "aviso", text: "Aviso da última rodada: " + a })));
