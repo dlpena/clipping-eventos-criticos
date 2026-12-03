@@ -162,7 +162,7 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
 .cartao .previa { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 .r5 .cartao .previa { -webkit-line-clamp: 6; }
 .vazio { padding: 40px 0; font-size: 16px; }
-.alca, .trilho, .saltos, .veu { display: none; }
+.alca, .trilho, .saltos, .veu, .seta { display: none; }
 .cartao { cursor: pointer; transition: background .15s, border-color .15s; }
 .cartao:hover { border-color: rgba(255,255,255,.34); }
 .cartao h3 button { all: unset; display: block; width: 100%; cursor: pointer; }
@@ -200,13 +200,20 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
   .placar { left: 10px; right: 10px; top: 10px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 5px; border-radius: 16px; }
   .placar button { justify-content: center; gap: 7px; padding: 4px 2px; border-radius: 11px; }
   .placar b { font-size: 26px; } .placar span { font-size: 10.5px; letter-spacing: .06em; }
-  .sem-ponto { top: 70px; left: 10px; right: auto; height: 40px; font-size: 12.5px; }
+  .sem-ponto { display: none; }   /* no celular esses eventos entram nos cartões de baixo, marcados "sem ponto no mapa" */
+  .trilho { padding: 4px 46px; scroll-padding: 0 46px; }
+  .seta { display: flex; position: absolute; z-index: 560; width: 38px; height: 38px; border-radius: 50%; align-items: center; justify-content: center;
+    color: #fff; background: rgba(11,24,60,.88); padding: 0; transition: opacity .2s; }
+  #seta-ant { left: 4px; } #seta-prox { right: 4px; }
+  .seta:disabled { opacity: 0; pointer-events: none; }
+  body.ficha-aberta .seta { opacity: 0; pointer-events: none; }
+  .mini .m.sem { color: var(--g3); }
   .ver-tudo { top: 70px; right: 10px; bottom: auto; height: 40px; padding: 0 14px; font-size: 13px; }
 
   .trilho { display: flex; position: absolute; left: 0; right: 0; bottom: 22px; z-index: 550; gap: 10px; padding: 4px 14px; overflow-x: auto; scroll-snap-type: x mandatory;
     scrollbar-width: none; -webkit-overflow-scrolling: touch; transition: opacity .2s; }
   .trilho::-webkit-scrollbar { display: none; }
-  .mini { flex: 0 0 82%; max-width: 330px; scroll-snap-align: center; display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 2px 12px; align-items: start; text-align: left;
+  .mini { flex: 0 0 calc(100vw - 100px); max-width: none; scroll-snap-align: center; display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 2px 12px; align-items: start; text-align: left;
     padding: 12px 14px; border-radius: 18px; color: var(--texto); background: rgba(11,24,60,.80); -webkit-backdrop-filter: var(--desfoque); backdrop-filter: var(--desfoque);
     border: 1px solid var(--borda); box-shadow: var(--sombra); }
   .mini .n { grid-row: 1 / span 3; width: 40px; height: 40px; border-radius: 13px; display: flex; align-items: center; justify-content: center; font-family: var(--titulo); font-size: 21px; font-weight: 700; color: #1B1408; }
@@ -267,6 +274,8 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
     <span><i style="border: 2px dashed var(--g4)"></i>ponto aproximado, no centro do estado</span>
   </div>
   <div class="trilho" id="trilho" aria-label="Eventos, do mais grave ao menos grave"></div>
+  <button type="button" class="seta vidro" id="seta-ant" aria-label="Evento anterior"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+  <button type="button" class="seta vidro" id="seta-prox" aria-label="Próximo evento"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
 </main>
 
 <main id="vista-regua" role="tabpanel" aria-labelledby="aba-regua">
@@ -394,7 +403,7 @@ function desenharMapa() {
     const b = el("button", { type: "button", "aria-pressed": String(S.grav === g), class: S.grav && S.grav !== g ? "apagado" : null,
       title: S.grav === g ? "Mostrar todas as gravidades" : "Mostrar só " + GRAV[g].toLowerCase() },
       el("b", { style: `color: var(--g${g})`, text: n }), el("span", { text: GRAV[g] }));
-    b.addEventListener("click", () => { S.grav = S.grav === g ? null : g; fecharFicha(); desenharMapa(); });
+    b.addEventListener("click", () => { S.grav = S.grav === g ? null : g; fecharFicha(); desenharMapa(); $("trilho").scrollLeft = 0; requestAnimationFrame(posicionarSetas); });
     return b;
   }));
   const b = $("sem-ponto");
@@ -405,10 +414,22 @@ function desenharMapa() {
   $("trilho").replaceChildren(...evs.map(e => {
     const c = el("button", { type: "button", class: "mini" },
       el("span", { class: "n g" + e.gravidade, text: e.gravidade }), el("span", { class: "l", text: local(e) }),
-      el("span", { class: "t", text: e.titulo }), el("span", { class: "m", text: veiculos(e) + " · " + (URG[e.urgencia] || e.urgencia) }));
+      el("span", { class: "t", text: e.titulo }), el("span", { class: "m" + (e.lat == null ? " sem" : ""), text: e.lat == null ? "sem ponto no mapa · " + veiculos(e) : veiculos(e) + " · " + (URG[e.urgencia] || e.urgencia) }));
     c.addEventListener("click", () => focar(e));
     return c;
   }));
+}
+function posicionarSetas() {
+  const t = $("trilho"), v = $("vista-mapa"), a = $("seta-ant"), b = $("seta-prox");
+  if (!MOVEL.matches || !t.firstElementChild) return;
+  const topo = t.getBoundingClientRect().top - v.getBoundingClientRect().top + t.offsetHeight / 2 - 19;
+  a.style.top = b.style.top = topo + "px";
+  a.disabled = t.scrollLeft <= 4;
+  b.disabled = t.scrollLeft + t.clientWidth >= t.scrollWidth - 4;
+}
+function moverTrilho(dir) {
+  const t = $("trilho"), c = t.firstElementChild;
+  if (c) t.scrollBy({ left: dir * (c.offsetWidth + 10), behavior: "smooth" });
 }
 function focar(e) {
   const m = S.marcas.get(e.id);
@@ -520,7 +541,7 @@ function cartao(e, hoje, ultima) {
 }
 
 // ---------------------------------------------------------------- geral
-function desenhar() { cabecalho(); desenharMapa(); desenharRegua(); medir(); }
+function desenhar() { cabecalho(); desenharMapa(); desenharRegua(); medir(); requestAnimationFrame(posicionarSetas); }
 function medir() {
   const cab = document.querySelector(".topo").getBoundingClientRect(), fil = $("filtros").getBoundingClientRect(), st = document.documentElement.style;
   st.setProperty("--cab-h", Math.round(cab.height) + "px");
@@ -533,7 +554,7 @@ function trocar(vista) {
   $("aba-mapa").setAttribute("aria-selected", String(vista === "mapa"));
   $("aba-regua").setAttribute("aria-selected", String(vista === "regua"));
   if (location.hash !== "#" + vista) history.replaceState(null, "", "#" + vista);
-  if (vista === "mapa") setTimeout(enquadrar, 0);
+  if (vista === "mapa") setTimeout(() => { enquadrar(); posicionarSetas(); }, 0);
 }
 async function carregar() {
   try {
@@ -549,7 +570,10 @@ $("aba-mapa").addEventListener("click", () => trocar("mapa"));
 $("aba-regua").addEventListener("click", () => trocar("regua"));
 document.addEventListener("keydown", e => { if (e.key === "Escape") fecharFicha(); });
 $("veu").addEventListener("click", fecharFicha);
-addEventListener("resize", () => { medir(); S.mapa.invalidateSize(); });
+$("seta-ant").addEventListener("click", () => moverTrilho(-1));
+$("seta-prox").addEventListener("click", () => moverTrilho(1));
+$("trilho").addEventListener("scroll", posicionarSetas, { passive: true });
+addEventListener("resize", () => { medir(); S.mapa.invalidateSize(); posicionarSetas(); });
 // No celular, arrastar a ficha para baixo (quando ela está no topo da rolagem) fecha.
 (() => {
   const f = $("ficha"); let y0 = null;
