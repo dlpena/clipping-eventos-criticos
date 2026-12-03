@@ -13,6 +13,10 @@ on:
     paths: ["site/**"]
   workflow_dispatch:
     inputs:
+      publicar:
+        description: "Publicar a página agora (disparo manual)"
+        type: boolean
+        default: false
       limite:
         description: "Máximo de notícias a triar (0 = sem limite); só vale com TRIAGEM_NO_GITHUB"
         default: "0"
@@ -28,6 +32,9 @@ permissions:
 
 jobs:
   rodada:
+    # Disparo externo sem pedido de publicação (o do cron-job.org, enquanto a triagem roda fora do GitHub) não
+    # faz nada: a execução aparece como ignorada, sem falha. A página é publicada a cada envio de dados.
+    if: ${{ github.event_name == 'push' || inputs.publicar || vars.TRIAGEM_NO_GITHUB == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     environment:
