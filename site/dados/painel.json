@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T12:04:44-03:00",
+ "gerado_em": "2026-12-03T12:46:12-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -93,14 +93,30 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-03T12:03:21-03:00",
+   "atualizado_em": "2026-12-03T12:45:07-03:00",
    "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
+   "n_fontes": 4,
+   "n_veiculos": 4,
    "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
+   "com_evidencia": 4,
+   "com_texto": 4,
    "fontes": [
+    {
+     "titulo": "Corpo de menino de 5 anos arrastado por enxurrada é encontrado em SP",
+     "veiculo": "Página 1 MT",
+     "url": "https://www.pagina1.com.br/noticia/corpo-de-menino-de-5-anos-arrastado-por-enxurrada-e-encontrado-em-sp",
+     "publicado_rss": "2026-12-03T15:00:00+00:00",
+     "visto_em": "2026-12-03T12:42:34-03:00",
+     "evidencia": "O corpo do menino de 5 anos que desapareceu após ser arrastado por uma enxurrada no último sábado, dia 28 de novembro, em Guararapes, no interior de São Paulo, foi encontrado nesta quarta-feira, 2, em um córrego a aproximadamente 1,7 km da Rodovia Marechal Rondon."
+    },
+    {
+     "titulo": "Guararapes decreta luto de três dias após morte de menino de 5 anos levado por enxurrada",
+     "veiculo": "Giro Marília Notícias",
+     "url": "https://www.giromarilia.com.br/cidades/guararapes-tera-luto-de-tres-dias-por-menino-vitima-de-enxurrada/",
+     "publicado_rss": "2026-12-03T13:53:10+00:00",
+     "visto_em": "2026-12-03T12:42:34-03:00",
+     "evidencia": "Prefeitura de Guararapes decretou luto oficial de três dias pela morte do menino Kemuel Henrique Furlanetto Moreira, de cinco anos, vítima de afogamento que desapareceu com enxurrada"
+    },
     {
      "titulo": "Bombeiros Encontram Corpo De Menino Levado Por Enxurrada Em Guararapes (SP)",
      "veiculo": "portalgurupi.com.br",
@@ -242,6 +258,53 @@
      "publicado_rss": "2026-12-02T18:34:41+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "Cidade isolada do Acre decreta calamidade pública por conta da seca"
+    }
+   ]
+  },
+  {
+   "id": "16b1df1fe670",
+   "secao": "desastres",
+   "tipo_evento": "deslizamento",
+   "titulo": "Chuvas no RJ causam 57 ocorrências em 23 municípios e deixam 226 desalojados",
+   "resumo": "Balanço da Defesa Civil e dos Bombeiros até as 10h de quinta (3) registra 57 ocorrências em 23 municípios, com 8 deslizamentos e desabamentos e 5 vítimas atendidas. O estado contabiliza 8 desabrigados e 226 desalojados, e Levy Gasparian, Vassouras, Paulo de Frontin e Sumidouro estão em Situação de Emergência nível II.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": null,
+   "uf": "RJ",
+   "cod_ibge": null,
+   "lat": -22.2764,
+   "lon": -42.824,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Rio Paraíba do Sul",
+   "data_evento": "2026-12-03",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 234,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-03T12:42:34-03:00",
+   "atualizado_em": "2026-12-03T12:44:41-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Defesa Civil Estadual e Corpo de Bombeiros atuam em ocorrências provocadas pelas chuvas no estado",
+     "veiculo": "Tribuna de Petrópolis",
+     "url": "https://tribunadepetropolis.com.br/noticias/defesa-civil-estadual-e-corpo-de-bombeiros-atuam-em-ocorrencias-provocadas-pelas-chuvas-no-estado/",
+     "publicado_rss": "2026-12-03T14:55:33+00:00",
+     "visto_em": "2026-12-03T12:42:34-03:00",
+     "evidencia": "Os municípios de Comendador Levy Gasparian, Vassouras, Engenheiro Paulo de Frontin e Sumidouro estão em Situação de Emergência nível II."
     }
    ]
   },
@@ -826,6 +889,87 @@
    ]
   },
   {
+   "id": "3abf47beb6cf",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "MS reconhece situação de emergência em Coronel Sapucaia, Paranhos e Naviraí após chuvas",
+   "resumo": "O governo de Mato Grosso do Sul reconheceu situação de emergência em Coronel Sapucaia, Paranhos e Naviraí, por temporais, chuvas intensas e enxurradas, em decretos publicados no Diário Oficial de 3 de dezembro. Uma ponte caiu em Coronel Sapucaia após as fortes chuvas.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Coronel Sapucaia",
+   "uf": "MS",
+   "cod_ibge": "5003157",
+   "lat": -23.3477,
+   "lon": -55.3831,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-03",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
+   "atualizado_em": "2026-12-03T12:46:12-03:00",
+   "outros_locais": [
+    "Coronel Sapucaia, Paranhos e Naviraí"
+   ],
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Mato Grosso do Sul chega a 16 cidades em emergência ou calamidade após temporais",
+     "veiculo": "Fátima News",
+     "url": "https://www.fatimanews.com.br/mato-grosso-do-sul/mato-grosso-do-sul-chega-a-16-cidades-em-emergencia-ou-calamidade-apos-temporais/1006569/",
+     "publicado_rss": "2026-12-03T15:06:40+00:00",
+     "visto_em": "2026-12-03T12:42:34-03:00",
+     "evidencia": "O número ganha destaque nesta quinta-feira (3), após o Governo do Estado publicar no Diário Oficial três decretos reconhecendo oficialmente a situação de emergência em Coronel Sapucaia, Paranhos e Naviraí."
+    },
+    {
+     "titulo": "Jornal Midiamax. . 🚨 Situação de emergência reconhecida em MS\n\nO Governo de Mato Grosso do Sul oficializou o reconhecimento em Coronel Sapucaia, Paranhos e Naviraí após os estragos provocados pelos temporais de novembro.\n\nOs decretos foram publicados no Diário Oficial do Estado desta quinta-feira (3) e estabelecem prazos de 90 a 180 dias para os reconhecimentos.\n\n💬 Você mora em uma dessas cidades ou conhece alguém afetado? Conta pra gente nos comentários como está a situação na região após as chuvas!\n\n🔗 Confira todos os detalhes e o que muda com a medida no link da bio (ou em midiamax.com.br).\n\n#coronelsapucaia #paranhos #navirai #temporaisMS #midimax",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/-situa%C3%A7%C3%A3o-de-emerg%C3%AAncia-reconhecida-em-mso-governo-de-mato-grosso-do-sul-oficial/1474496251530965/",
+     "publicado_rss": "2026-12-03T12:52:24+00:00",
+     "visto_em": "2026-12-03T11:56:49-03:00",
+     "evidencia": "O Governo de Mato Grosso do Sul oficializou o reconhecimento em Coronel Sapucaia, Paranhos e Naviraí após os estragos provocados pelos temporais de novembro."
+    },
+    {
+     "titulo": "Três cidades decretam emergência após estragos causados pela chuva em Mato Grosso do Sul",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/03/tres-cidades-decretam-emergencia-apos-estragos-causados-pela-chuva-em-mato-grosso-do-sul.ghtml",
+     "publicado_rss": "2026-12-03T12:46:30+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Os decretos foram publicados no Diário Oficial desta quinta-feira (3) e abrangem Coronel Sapucaia, Paranhos e Naviraí, que sofreram danos provocados por temporais;"
+    },
+    {
+     "titulo": "Governo reconhece emergência em mais três cidades de MS após chuvas",
+     "veiculo": "Primeira Página",
+     "url": "https://primeirapagina.com.br/infraestrutura/governo-reconhece-emergencia-em-mais-tres-cidades-de-ms-apos-estragos-de-chuva/",
+     "publicado_rss": "2026-12-03T12:40:28+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "O Governo de Mato Grosso do Sul reconheceu situação de emergência em Coronel Sapucaia, Paranhos e Naviraí em razão dos estragos provocados pelas chuvas intensas registradas em novembro."
+    },
+    {
+     "titulo": "Estado reconhece situação de emergência em mais três cidades de MS afetadas pelos temporais",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/estado-reconhece-situacao-emergencia-mais-tres-cidades-ms-afetadas-temporais/",
+     "publicado_rss": "2026-12-03T10:56:00+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Os decretos foram publicados no DOE (Diário Oficial do Estado) desta quinta-feira (3) e estabelecem prazos de 90 a 180 dias para os reconhecimentos."
+    }
+   ]
+  },
+  {
    "id": "61b840fdac7f",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -932,79 +1076,6 @@
      "publicado_rss": "2026-12-02T20:23:17+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "A medida foi oficializada pelo Decreto nº 11.677/2026, publicado em 30 de novembro, após o temporal provocar danos em residências, prédios públicos, estradas rurais, pontes, bueiros e plantações, além de deixar famílias desalojadas e desabrigadas."
-    }
-   ]
-  },
-  {
-   "id": "3abf47beb6cf",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "MS reconhece situação de emergência em Coronel Sapucaia, Paranhos e Naviraí após chuvas",
-   "resumo": "O governo de Mato Grosso do Sul reconheceu situação de emergência em Coronel Sapucaia, Paranhos e Naviraí, por temporais, chuvas intensas e enxurradas, em decretos publicados no Diário Oficial de 3 de dezembro. Uma ponte caiu em Coronel Sapucaia após as fortes chuvas.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Coronel Sapucaia",
-   "uf": "MS",
-   "cod_ibge": "5003157",
-   "lat": -23.3477,
-   "lon": -55.3831,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-03T12:01:29-03:00",
-   "outros_locais": [
-    "Coronel Sapucaia, Paranhos e Naviraí"
-   ],
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Jornal Midiamax. . 🚨 Situação de emergência reconhecida em MS\n\nO Governo de Mato Grosso do Sul oficializou o reconhecimento em Coronel Sapucaia, Paranhos e Naviraí após os estragos provocados pelos temporais de novembro.\n\nOs decretos foram publicados no Diário Oficial do Estado desta quinta-feira (3) e estabelecem prazos de 90 a 180 dias para os reconhecimentos.\n\n💬 Você mora em uma dessas cidades ou conhece alguém afetado? Conta pra gente nos comentários como está a situação na região após as chuvas!\n\n🔗 Confira todos os detalhes e o que muda com a medida no link da bio (ou em midiamax.com.br).\n\n#coronelsapucaia #paranhos #navirai #temporaisMS #midimax",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/-situa%C3%A7%C3%A3o-de-emerg%C3%AAncia-reconhecida-em-mso-governo-de-mato-grosso-do-sul-oficial/1474496251530965/",
-     "publicado_rss": "2026-12-03T12:52:24+00:00",
-     "visto_em": "2026-12-03T11:56:49-03:00",
-     "evidencia": "O Governo de Mato Grosso do Sul oficializou o reconhecimento em Coronel Sapucaia, Paranhos e Naviraí após os estragos provocados pelos temporais de novembro."
-    },
-    {
-     "titulo": "Três cidades decretam emergência após estragos causados pela chuva em Mato Grosso do Sul",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/03/tres-cidades-decretam-emergencia-apos-estragos-causados-pela-chuva-em-mato-grosso-do-sul.ghtml",
-     "publicado_rss": "2026-12-03T12:46:30+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Os decretos foram publicados no Diário Oficial desta quinta-feira (3) e abrangem Coronel Sapucaia, Paranhos e Naviraí, que sofreram danos provocados por temporais;"
-    },
-    {
-     "titulo": "Governo reconhece emergência em mais três cidades de MS após chuvas",
-     "veiculo": "Primeira Página",
-     "url": "https://primeirapagina.com.br/infraestrutura/governo-reconhece-emergencia-em-mais-tres-cidades-de-ms-apos-estragos-de-chuva/",
-     "publicado_rss": "2026-12-03T12:40:28+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "O Governo de Mato Grosso do Sul reconheceu situação de emergência em Coronel Sapucaia, Paranhos e Naviraí em razão dos estragos provocados pelas chuvas intensas registradas em novembro."
-    },
-    {
-     "titulo": "Estado reconhece situação de emergência em mais três cidades de MS afetadas pelos temporais",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/estado-reconhece-situacao-emergencia-mais-tres-cidades-ms-afetadas-temporais/",
-     "publicado_rss": "2026-12-03T10:56:00+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Os decretos foram publicados no DOE (Diário Oficial do Estado) desta quinta-feira (3) e estabelecem prazos de 90 a 180 dias para os reconhecimentos."
     }
    ]
   },
@@ -1527,18 +1598,34 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-03T12:04:08-03:00",
+   "atualizado_em": "2026-12-03T12:44:46-03:00",
    "outros_locais": [
     "Teresópolis",
     "Rio das Ostras",
     "Niterói"
    ],
-   "n_fontes": 23,
-   "n_veiculos": 21,
+   "n_fontes": 25,
+   "n_veiculos": 23,
    "fonte_unica": false,
-   "com_evidencia": 23,
-   "com_texto": 19,
+   "com_evidencia": 25,
+   "com_texto": 21,
    "fontes": [
+    {
+     "titulo": "Chuva deixa vias interditadas e provoca estragos no Rio",
+     "veiculo": "iG Último Segundo",
+     "url": "https://ultimosegundo.ig.com.br/brasil/rj/2026-12-03/chuva-deixa-vias-interditadas-e-provoca-estragos-no-rio.html",
+     "publicado_rss": "2026-12-03T15:17:00+00:00",
+     "visto_em": "2026-12-03T12:42:34-03:00",
+     "evidencia": "A chuva e os ventos fortes seguem no Rio de Janeiro desde a tarde da última quarta-feira (2) provocando alagamentos, bolsões d'água, quedas de árvores e deslizamentos em diferentes regiões da cidade."
+    },
+    {
+     "titulo": "Chuva forte e ventos intensos causam estragos e interdições no Rio",
+     "veiculo": "Fato Paulista",
+     "url": "https://fatopaulista.com.br/chuva-forte-e-ventos-causam-estragos-e-interdicoes-no-rio/",
+     "publicado_rss": "2026-12-03T15:26:21+00:00",
+     "visto_em": "2026-12-03T12:42:34-03:00",
+     "evidencia": "O temporal gerou alagamentos, bolsões d’água, quedas de árvores e ocorrências de deslizamentos em diferentes regiões do município, exigindo mobilização constante dos órgãos de segurança e monitoramento urbano."
+    },
     {
      "titulo": "Forte temporal atinge o Rio de Janeiro e região metropolitana e causa transtornos",
      "veiculo": "Rádio Itatiaia",
@@ -2857,6 +2944,53 @@
    ]
   },
   {
+   "id": "45e36df6e327",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Seca e fumaça isolam aldeias indígenas na região de Parintins (AM)",
+   "resumo": "Seca agravada pelo El Niño e fumaça de queimadas dificultam resgates por rio e pelo ar, e pelo menos cinco comunidades indígenas do leste do Amazonas ficaram isoladas desde 19 de novembro. Segundo o DSEI Parintins, 86 aldeias registram impactos, com cerca de 8,8 mil pessoas atingidas e dificuldade de acesso a alimentos e água potável.",
+   "gravidade": 3,
+   "urgencia": "acompanhamento",
+   "municipio": "Parintins",
+   "uf": "AM",
+   "cod_ibge": "1303403",
+   "lat": -2.6881,
+   "lon": -56.8546,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-02",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-03T12:42:34-03:00",
+   "atualizado_em": "2026-12-03T12:45:12-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Seca e fumaça dificultam resgates fluviais e aéreos de pacientes em terras indígenas na região de Parintins",
+     "veiculo": "InfoAmazonia",
+     "url": "https://infoamazonia.org/2026/12/03/seca-e-fumaca-dificultam-resgates-fluviais-e-aereos-de-pacientes-em-terras-indigenas-na-regiao-de-parintins/",
+     "publicado_rss": "2026-12-03T14:09:09+00:00",
+     "visto_em": "2026-12-03T12:42:34-03:00",
+     "evidencia": "Com a estiagem, agravada pelos efeitos do El Niño, a água recua, os barcos encontram bancos de areia e os deslocamentos se tornam mais longos e perigosos."
+    }
+   ]
+  },
+  {
    "id": "0fa56c7cb3f1",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -3172,41 +3306,41 @@
   }
  ],
  "contagem": {
-  "publicados": 50,
+  "publicados": 52,
   "em_acompanhamento": 9,
   "aguardando": 16
  },
  "rodada": {
-  "ultima_rodada": "2026-12-03T11:56:49-03:00",
-  "janela_horas": 4,
+  "ultima_rodada": "2026-12-03T12:42:34-03:00",
+  "janela_horas": 2,
   "coleta": {
-   "janela_horas": 4,
+   "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 191,
-   "itens_unicos": 164,
-   "novos": 102,
-   "descartes_filtro": 7
+   "itens_brutos": 83,
+   "itens_unicos": 72,
+   "novos": 26,
+   "descartes_filtro": 5
   },
   "triagem": {
    "executada": true,
-   "na_fila": 102,
-   "passaram_passo1": 44,
-   "lidas_passo2": 44,
-   "eventos_extraidos": 37,
-   "eventos_decididos": 24,
+   "na_fila": 26,
+   "passaram_passo1": 12,
+   "lidas_passo2": 12,
+   "eventos_extraidos": 10,
+   "eventos_decididos": 4,
    "pendentes": 0,
-   "custo_rodada_usd": 0.177246,
-   "chamadas": 66,
+   "custo_rodada_usd": 0.060564,
+   "chamadas": 18,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.028161,
-    "claude-sonnet-5-5": 0.149085
+    "claude-haiku-5-5": 0.010009,
+    "claude-sonnet-5-5": 0.050555
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.1915,
-  "mes_usd": 0.1915,
+  "hoje_usd": 0.252,
+  "mes_usd": 0.252,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
