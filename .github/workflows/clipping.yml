@@ -1,16 +1,21 @@
 name: Clipping
 
-# Disparo principal: cron-job.org chama este workflow a cada 30 minutos (ver README).
-# O "schedule" abaixo é só reserva, de hora em hora: o cron do GitHub atrasa e não serve de relógio.
-# Horário de Brasília = UTC-3: 7h às 0h são 10h às 3h UTC.
+# Publica a pasta site/ no GitHub Pages.
+#
+# A triagem das notícias NÃO roda aqui por padrão. Teste de 03/12/2026: nos servidores do GitHub o Google
+# Notícias não devolve o endereço original das notícias (0 de 22), então o texto completo não é baixado e a
+# triagem perde qualidade. A rodada roda num computador comum (scripts/rodada_local.ps1) e envia os dados;
+# cada envio dispara esta publicação. Para voltar a triar aqui, crie a variável de repositório
+# TRIAGEM_NO_GITHUB com o valor true.
 on:
+  push:
+    branches: [main]
+    paths: ["site/**"]
   workflow_dispatch:
     inputs:
       limite:
-        description: "Máximo de notícias a triar (0 = sem limite)"
+        description: "Máximo de notícias a triar (0 = sem limite); só vale com TRIAGEM_NO_GITHUB"
         default: "0"
-  schedule:
-    - cron: "17 10-23,0-3 * * *"
 
 concurrency:
   group: clipping
@@ -30,16 +35,20 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - if: ${{ vars.TRIAGEM_NO_GITHUB == 'true' }}
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -r requirements.txt
+      - if: ${{ vars.TRIAGEM_NO_GITHUB == 'true' }}
+        run: pip install -r requirements.txt
       - name: Rodada do clipping
+        if: ${{ vars.TRIAGEM_NO_GITHUB == 'true' }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python -m clipping.main --limite "${{ inputs.limite || '0' }}"
       - name: Gravar o estado no repositório
+        if: ${{ vars.TRIAGEM_NO_GITHUB == 'true' }}
         run: |
           git config user.name "clipping-bot"
           git config user.email "clipping-bot@users.noreply.github.com"
