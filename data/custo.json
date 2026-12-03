@@ -1,0 +1,33 @@
+{
+ "dias": {
+  "2026-12-03": {
+   "usd": 0.0,
+   "chamadas": 0,
+   "por_modelo": {},
+   "teste": {
+    "usd": 1.271123,
+    "chamadas": 457,
+    "por_modelo": {
+     "claude-haiku-5-5": 0.172871,
+     "claude-sonnet-5-5": 1.09825
+    },
+    "tokens": {
+     "claude-haiku-5-5": {
+      "chamadas": 321,
+      "entrada": 356220,
+      "saida": 236422,
+      "cache_leitura": 1189818,
+      "cache_escrita": 22946
+     },
+     "claude-sonnet-5-5": {
+      "chamadas": 125,
+      "entrada": 268486,
+      "saida": 47075,
+      "cache_leitura": 340443,
+      "cache_escrita": 8409
+     }
+    }
+   }
+  }
+ }
+}
