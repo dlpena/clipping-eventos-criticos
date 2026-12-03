@@ -1,29 +1,31 @@
 {
- "ultima_rodada": "2026-12-03T11:09:08-03:00",
- "janela_horas": 24,
- "duracao_s": 1595,
+ "ultima_rodada": "2026-12-03T11:42:21-03:00",
+ "janela_horas": 2,
+ "duracao_s": 93,
  "coleta": {
-  "janela_horas": 24,
+  "janela_horas": 2,
   "buscas": 35,
-  "itens_brutos": 332,
-  "itens_unicos": 291,
-  "novos": 270,
-  "descartes_filtro": 21
+  "itens_brutos": 108,
+  "itens_unicos": 95,
+  "novos": 70,
+  "descartes_filtro": 4
  },
  "triagem": {
   "executada": true,
-  "na_fila": 270,
-  "passaram_passo1": 192,
-  "lidas_passo2": 192,
-  "eventos_extraidos": 163,
-  "eventos_decididos": 89,
-  "pendentes": 0,
-  "custo_rodada_usd": 0.750131,
-  "chamadas": 279,
-  "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.106383,
-   "claude-sonnet-5-5": 0.643748
-  }
+  "na_fila": 70,
+  "passaram_passo1": 0,
+  "lidas_passo2": 0,
+  "eventos_extraidos": 0,
+  "eventos_decididos": 0,
+  "pendentes": 70,
+  "custo_rodada_usd": 0.0,
+  "chamadas": 0,
+  "custo_por_modelo_usd": {}
  },
- "avisos": []
+ "avisos": [
+  "passo1_titulos: erro 401 da API (Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Invalid bearer token'}, 'request_id': 'req_011CheyF87FUeSMhNLaofCsG'})",
+  "passo1_titulos: erro 401 da API (Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Invalid bearer token'}, 'request_id': 'req_011CheyF8cG7Rwz9PKQUNV6W'})",
+  "passo1_titulos: erro 401 da API (Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Invalid bearer token'}, 'request_id': 'req_011CheyF924xsfenP7sX6tHe'})",
+  "passo1_titulos: erro 401 da API (Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Invalid bearer token'}, 'request_id': 'req_011CheyF9R8e4WRaMskESCTx'})"
+ ]
 }
