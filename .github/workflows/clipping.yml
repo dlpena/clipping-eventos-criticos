@@ -4,7 +4,7 @@ name: Clipping
 #
 # A triagem das notícias NÃO roda aqui por padrão. Teste de 03/12/2026: nos servidores do GitHub o Google
 # Notícias não devolve o endereço original das notícias (0 de 22), então o texto completo não é baixado e a
-# triagem perde qualidade. A rodada roda num computador comum (scripts/rodada_local.ps1) e envia os dados;
+# triagem perde qualidade. A rodada roda num computador comum (scripts/rodada_local.py) e envia os dados;
 # cada envio dispara esta publicação. Para voltar a triar aqui, crie a variável de repositório
 # TRIAGEM_NO_GITHUB com o valor true.
 on:
@@ -39,7 +39,7 @@ jobs:
     timeout-minutes: 40
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - if: ${{ vars.TRIAGEM_NO_GITHUB == 'true' }}
@@ -66,5 +66,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+      # Em cerca de 1 de cada 7 execuções (03 e 04/12/2026) a publicação falhou com 'No artifacts named
+      # "github-pages"', falha passageira do GitHub logo depois do envio do pacote. Uma nova tentativa,
+      # 30 s depois, evita a falha e o e-mail de aviso.
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - if: ${{ steps.deploy.outcome == 'failure' }}
+        run: sleep 30
+      - id: deploy2
+        if: ${{ steps.deploy.outcome == 'failure' }}
         uses: actions/deploy-pages@v4
