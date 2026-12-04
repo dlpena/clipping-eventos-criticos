@@ -51,7 +51,6 @@ a { color: inherit; }
 .filtros button:hover { background: rgba(255,255,255,.16); }
 .filtros button[aria-pressed="true"] { background: linear-gradient(135deg, #fff, #DCEBFA); color: var(--marinho); border-color: transparent; font-weight: 600; }
 .filtros button span { font-size: 12px; opacity: .8; margin-left: 7px; }
-.aviso { margin: 10px 24px 0; padding: 10px 14px; border-radius: 12px; background: rgba(248,210,78,.16); border: 1px solid rgba(248,210,78,.5); color: #FFE9A6; font-size: 13.5px; }
 
 /* mapa */
 #vista-mapa { position: relative; flex: 1; min-height: 460px; margin: 10px 16px 16px; border-radius: 24px; overflow: hidden; border: 1px solid var(--borda); background: rgba(6,14,40,.28); box-shadow: inset 0 0 80px rgba(4,10,30,.35); }
@@ -193,7 +192,6 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
   .filtros { flex-wrap: nowrap; overflow-x: auto; padding: 10px 14px 10px; gap: 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
   .filtros::-webkit-scrollbar { display: none; }
   .filtros button { flex: none; height: 44px; white-space: nowrap; }
-  .aviso { margin: 8px 14px 0; }
 
   #vista-mapa { flex: 1; min-height: 0; margin: 0; border-radius: 0; border-left: 0; border-right: 0; border-bottom: 0; }
   .leaflet-control-zoom, .legenda { display: none; }
@@ -268,7 +266,6 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
   </div>
   <div class="estado" id="estado" aria-live="polite">carregando…</div>
 </header>
-<div id="avisos"></div>
 <nav class="filtros" id="filtros" aria-label="Seções"></nav>
 
 <main id="vista-mapa" role="tabpanel" aria-labelledby="aba-mapa">
@@ -340,7 +337,6 @@ function cabecalho() {
     el("span", { title: "Hora em que a última rodada terminou e a página foi atualizada" }, "atualizado às ", el("b", { text: hora(d.gerado_em) })),
     el("span", { text: dia(d.gerado_em) + ", horário de Brasília" }),
     el("span", { text: d.eventos.length + " eventos publicados" }));
-  $("avisos").replaceChildren(...((d.rodada || {}).avisos || []).filter(a => a.startsWith("triagem interrompida")).map(a => el("div", { class: "aviso", text: "Aviso da última rodada: " + a })));
   const nav = $("filtros");
   const botao = (chave, nome) => {
     const n = chave === "tudo" ? d.eventos.length : d.eventos.filter(e => e.secao === chave).length;
