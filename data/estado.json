@@ -1,31 +1,58 @@
 {
- "ultima_rodada": "2026-12-04T09:30:05-03:00",
+ "ultima_rodada": "2026-12-04T10:00:06-03:00",
  "janela_horas": 2,
- "duracao_s": 340,
+ "duracao_s": 117,
  "coleta": {
   "janela_horas": 2,
-  "buscas": 34,
-  "itens_brutos": 82,
-  "itens_unicos": 66,
-  "novos": 25,
-  "descartes_filtro": 3
+  "buscas": 6,
+  "itens_brutos": 35,
+  "itens_unicos": 28,
+  "novos": 8,
+  "descartes_filtro": 0
  },
  "triagem": {
   "executada": true,
-  "na_fila": 25,
-  "passaram_passo1": 13,
-  "lidas_passo2": 13,
-  "eventos_extraidos": 11,
-  "eventos_decididos": 6,
+  "na_fila": 8,
+  "passaram_passo1": 5,
+  "lidas_passo2": 5,
+  "eventos_extraidos": 4,
+  "eventos_decididos": 1,
   "pendentes": 0,
-  "custo_rodada_usd": 0.082501,
-  "chamadas": 21,
+  "custo_rodada_usd": 0.002637,
+  "chamadas": 6,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.007952,
-   "claude-sonnet-5-5": 0.074549
+   "claude-haiku-5-5": 0.002637
   }
  },
  "avisos": [
-  "busca '\"cheia do rio\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+  "busca 'estiagem \"situação de emergência\"': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca '\"seca severa\" OR \"seca extrema\"': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca '\"crise hídrica\"': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca 'rio \"nível mais baixo\"': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca '\"navegação interrompida\" OR \"navegação suspensa\" rio': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca '\"rompimento de barragem\" OR \"barragem rompeu\" OR \"barragem se rompeu\"': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca '\"vazamento\" barragem': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca 'galgamento barragem': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca '\"abertura de comportas\" OR \"abre comportas\" OR \"comportas abertas\"': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca 'vertimento usina hidrelétrica': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca 'barragem \"nível de emergência\"': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca 'barragem \"risco de rompimento\"': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca '\"plano de ação de emergência\" barragem': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca 'evacuação barragem': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca 'acidente \"usina hidrelétrica\" OR PCH': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca 'deslizamento mortos OR soterrados OR desaparecidos': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca 'desabrigados chuva': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca 'desalojados chuva': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca '\"situação de emergência\" decreta chuva OR enchente': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca '\"estado de calamidade\" OR \"calamidade pública\"': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca 'enxurrada mortos OR desaparecidos OR arrastou': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca '\"falta de água\" OR \"desabastecimento de água\"': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca '\"racionamento de água\"': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca '\"rodízio\" abastecimento água': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca '\"colapso\" abastecimento água': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca '\"captação\" água suspensa OR interrompida': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca '\"racionamento de energia\" OR \"risco de apagão\"': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca 'apagão \"sem energia\" OR \"sem luz\" milhares': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with",
+  "busca '\"escassez hídrica\" energia OR reservatórios': HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with"
  ]
 }
