@@ -29,7 +29,7 @@
   "resumo": "Temporal com ventos de até 83,3 km/h atingiu o Rio na quarta (2), com alagamentos, 32 quedas de árvores, um deslizamento no Alto da Boa Vista e interrupções de energia e transporte. A cidade entrou no Estágio 2 do COR-Rio e voltou ao Estágio 1 na manhã de quinta (3); o Inmet mantém aviso laranja para o estado.{",
   "titulo": "Temporal causa alagamentos e queda de árvores no Rio de Janeiro",
   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-  "atualizado_em": "2026-12-04T08:05:03-03:00",
+  "atualizado_em": "2026-12-04T18:33:41-03:00",
   "fontes": [
    {
     "id": "bfc2dd16a6c0",
@@ -370,6 +370,17 @@
     "publicado_rss": "2026-12-04T10:51:13+00:00",
     "visto_em": "2026-12-04T08:00:05-03:00",
     "evidencia": "VLT, metrô e trens pararam temporariamente, 32 quedas de árvore foram registradas e houve deslizamento na Estrada do Sumaré.",
+    "tem_texto": true
+   },
+   {
+    "id": "a08b6724f8ea",
+    "titulo": "Estrada das Paineiras é liberada no Rio após deslizamento perto do Cristo",
+    "veiculo": "Povo na Rua",
+    "site": "https://povonarua.com.br",
+    "url": "https://povonarua.com.br/estrada-das-paineiras-liberada-deslizamento-cristo-2/",
+    "publicado_rss": "2026-12-04T20:23:30+00:00",
+    "visto_em": "2026-12-04T18:30:05-03:00",
+    "evidencia": "A queda de barreiras ocorreu em um ponto de encosta da Estrada das Paineiras, na Zona Sul do Rio.",
     "tem_texto": true
    }
   ],
@@ -1972,7 +1983,7 @@
   "resumo": "A cheia dos rios Paraibuna e Paraíba do Sul destruiu parte da RJ-151 em Monserrat, e o nível do rio segue elevado. A Defesa Civil estadual contabiliza 10 desabrigados, 251 desalojados e 1.556 afetados no estado, com risco hidrológico muito alto em Comendador Levy Gasparian e Barra do Piraí.",
   "titulo": "Cheia do Rio Paraibuna destrói trecho da RJ-151 e desaloja famílias em Levy Gasparian e Sapucaia (RJ)",
   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-  "atualizado_em": "2026-12-03T11:24:10-03:00",
+  "atualizado_em": "2026-12-04T18:33:59-03:00",
   "fontes": [
    {
     "id": "67d21d809dc5",
@@ -2006,6 +2017,28 @@
     "visto_em": "2026-12-03T11:09:08-03:00",
     "evidencia": "A cheia do Rio Paraibuna causou destruição e deixou centenas de pessoas desalojadas.",
     "tem_texto": true
+   },
+   {
+    "id": "ecc0ff0e9206",
+    "titulo": "Após estragos provocados pelas chuvas, DER-RJ monta gabinete de crise para recuperar estradas",
+    "veiculo": "Diário do Rio",
+    "site": "https://diariodorio.com",
+    "url": "https://diariodorio.com/ordem-publica/2026/12/04/apos-estragos-provocados-pelas-chuvas-der-rj-monta-gabinete-de-crise-para-recuperar-estradas.html",
+    "publicado_rss": "2026-12-04T20:49:46+00:00",
+    "visto_em": "2026-12-04T18:30:05-03:00",
+    "evidencia": "Na RJ-151, em Comendador Levy Gasparian, onde a cheia do Rio Paraibuna destruiu parte da estrada e interrompeu o acesso às localidades de Monte Serrat e Afonso Arinos",
+    "tem_texto": true
+   },
+   {
+    "id": "09749c4f539b",
+    "titulo": "Chuvas provocam danos em 25 rodovias do RJ e deixam estradas interditadas",
+    "veiculo": "Rádio Manchete Rio",
+    "site": "https://mancheterio.com.br",
+    "url": "https://mancheterio.com.br/chuvas-provocam-danos-em-25-rodovias-do-rj-e-deixam-estradas-interditadas/",
+    "publicado_rss": "2026-12-04T21:03:00+00:00",
+    "visto_em": "2026-12-04T18:30:05-03:00",
+    "evidencia": "onde a cheia do Rio Paraibuna destruiu parte da pista entre os quilômetros 146 e 147",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -2014,7 +2047,11 @@
    "publicar": true,
    "motivo": "Os textos, de 02/12, relatam cheia em curso do Paraibuna e do Paraíba do Sul no RJ, com trecho da RJ-151 destruído, 251 desalojados e 10 desabrigados, e o nível do rio ainda elevado. A morte citada (mulher em veículo retirado de um rio em Engenheiro Paulo de Frontin) é outro município e não é ligada diretamente à cheia, então não sustenta gravidade 5. Os desabrigados e desalojados e a cheia em áreas urbanas dão gravidade 4. O evento 2 cita as mesmas cheias do Paraíba do Sul, mas é um evento principal de temporal e apagão em Nova Iguaçu, então não é o mesmo.",
    "gravidade_primeiro_leitor": 5
-  }
+  },
+  "chaves_extras": [
+   "deslizamento|3300951"
+  ],
+  "outros_locais": []
  },
  {
   "id": "955f4374045a",
@@ -9177,14 +9214,14 @@
    "evacuacao": false,
    "cota": "alerta",
    "abastecimento_interrompido": false,
-   "alerta": "risco_localizado"
+   "alerta": "aviso_meteorologico"
   },
   "gravidade": 3,
   "urgencia": "imediata",
-  "resumo": "Boletim do Imasul de 4 de dezembro registra o Rio Miranda a 723 cm, acima da cota de emergência de 700 cm e em alta, e o Rio Taquari, em Coxim, a 421 cm, acima da cota de alerta de 400 cm. Há previsão de chuvas persistentes até segunda-feira (7), com risco de inundações.",
-  "titulo": "Rio Miranda supera cota de emergência e Taquari passa do alerta em Coxim (MS)",
+  "resumo": "Boletim do Imasul de 4 de dezembro mostra o Rio Miranda com 723 cm, acima da cota de emergência de 700 cm e em alta, e o Rio Taquari, em Coxim, com 421 cm, acima da cota de alerta de 400 cm. O Rio Dourados também está acima do alerta (372 cm), e há previsão de chuvas persistentes até segunda-feira (7).",
+  "titulo": "Rio Miranda passa da cota de emergência e outros rios de MS ficam acima do alerta",
   "primeiro_visto_em": "2026-12-03T15:30:05-03:00",
-  "atualizado_em": "2026-12-04T18:03:26-03:00",
+  "atualizado_em": "2026-12-04T18:33:03-03:00",
   "fontes": [
    {
     "id": "a3693c84f47b",
@@ -9262,13 +9299,24 @@
     "visto_em": "2026-12-04T18:00:05-03:00",
     "evidencia": "Na medição realizada às 7h desta sexta-feira, o Rio Miranda atingiu 723 centímetros, ultrapassando a cota de emergência, estabelecida em 700 centímetros.",
     "tem_texto": true
+   },
+   {
+    "id": "3d07f53bdc07",
+    "titulo": "Chuvas intensas colocam rios de MS em alerta e elevam risco de alagamentos e inundações",
+    "veiculo": "Jornal da Nova",
+    "site": "https://jornaldanova.com.br",
+    "url": "https://jornaldanova.com.br/noticia/477293/chuvas-intensas-colocam-rios-de-ms-em-alerta-e-elevam-risco-de-alagamentos-e-inundacoes",
+    "publicado_rss": "2026-12-04T20:56:00+00:00",
+    "visto_em": "2026-12-04T18:30:05-03:00",
+    "evidencia": "Na medição realizada às 7h desta sexta-feira, o Rio Miranda atingiu 723 centímetros, ultrapassando a cota de emergência, estabelecida em 700 centímetros.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-04T18:03:59-03:00",
+   "em": "2026-12-04T18:33:56-03:00",
    "publicar": true,
-   "motivo": "Os textos relatam fato concreto e atual: boletim do Imasul de 03 e 04/12 mostra o Rio Miranda a 723 cm, acima da cota de emergência de 700 cm, e o Rio Taquari em Coxim a 421 cm, acima da cota de alerta de 400 cm. Isso é rio acima da cota de alerta (gravidade 3), não previsão genérica. Não há desabrigados, decreto ou inundação urbana relatada, então a gravidade 4 do primeiro leitor não se sustenta. Não coincide com nenhum evento já publicado, que tratam de alagamentos, vendaval, enxurrada e decretos.",
+   "motivo": "Os textos sustentam fato real e atual: boletim do Imasul de 04/12 registra o Rio Miranda a 723 cm, acima da cota de emergência de 700 cm, e o Taquari em Coxim a 421 cm, acima da cota de alerta de 400 cm. Não há decreto, desabrigados nem inundação urbana relatada, então a gravidade 4 do primeiro leitor é exagero; o fato é rio acima da cota de alerta/emergência (gravidade 3). A ficha também mistura Coxim com o Rio Miranda, que é outro ponto; o evento é estadual, de cheias em vários rios. Nenhum evento publicado trata disso (os existentes são alagamentos, vendaval e decretos).",
    "gravidade_primeiro_leitor": 4
   },
   "chaves_extras": [
@@ -14603,7 +14651,7 @@
   "resumo": "O nível do Rio Paraíba do Sul sobe em Campos (RJ) e preocupa moradores ribeirinhos, com risco de transbordamento e alagamentos ainda sem impacto relatado.",
   "titulo": "Elevação do Rio Paraíba do Sul gera apreensão em comunidades ribeirinhas de Campos",
   "primeiro_visto_em": "2026-12-04T18:00:05-03:00",
-  "atualizado_em": "2026-12-04T18:03:43-03:00",
+  "atualizado_em": "2026-12-04T18:33:33-03:00",
   "fontes": [
    {
     "id": "3238d035b807",
@@ -14614,6 +14662,17 @@
     "publicado_rss": "2026-12-04T20:34:24+00:00",
     "visto_em": "2026-12-04T18:00:05-03:00",
     "evidencia": "O aumento do nível do Rio Paraíba do Sul tem deixado moradores ribeirinhos preocupados no município de Campos.",
+    "tem_texto": true
+   },
+   {
+    "id": "126aeaccaf7d",
+    "titulo": "Rio Paraíba do Sul registra queda e chega a 8,23 metros na medição das 16h",
+    "veiculo": "Campos 24 Horas",
+    "site": "https://campos24horas.com.br",
+    "url": "https://campos24horas.com.br/noticia/rio-paraiba-do-sul-registra-queda-e-chega-a-823-metros-na-medicao-das-16h",
+    "publicado_rss": "2026-12-04T21:04:10+00:00",
+    "visto_em": "2026-12-04T18:30:05-03:00",
+    "evidencia": "O nível do rio Paraíba do Sul, em Campos, continua em processo de descenso.",
     "tem_texto": true
    }
   ],
@@ -14671,5 +14730,151 @@
    "motivo": "Falta de água pontual, restrita a 19 famílias de uma comunidade rural, por conflito pelo uso de uma nascente; é procedimento administrativo do MPPE, não um colapso de abastecimento de cidade ou bairros inteiros. Não há data de evento recente (problema desde agosto) nem impacto amplo. A rubrica descarta falta de água pontual.",
    "gravidade_primeiro_leitor": 3
   }
+ },
+ {
+  "id": "e36bbe59e1c1",
+  "chave": "cheia|sem-local|cc046859371a",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": null,
+  "uf": null,
+  "cod_ibge": null,
+  "lat": null,
+  "lon": null,
+  "localizacao": "sem localização",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-04",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Chuva intensa provoca alagamentos e transtornos na região leste, segundo o G1, sem detalhes de local ou vítimas no texto disponível.",
+  "titulo": "Chuva intensa provoca alagamentos e transtornos na região leste",
+  "primeiro_visto_em": "2026-12-04T18:30:05-03:00",
+  "atualizado_em": "2026-12-04T18:33:08-03:00",
+  "fontes": [
+   {
+    "id": "cc046859371a",
+    "titulo": "Chuva intensa provoca alagamentos e transtornos na região leste",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/mg/triangulo-mineiro/mg1-uberlandia/video/chuva-intensa-provoca-alagamentos-e-transtornos-na-regiao-leste-15309265.ghtml",
+    "publicado_rss": "2026-12-04T20:14:06+00:00",
+    "visto_em": "2026-12-04T18:30:05-03:00",
+    "evidencia": "Chuva intensa provoca alagamentos e transtornos na região leste",
+    "tem_texto": false
+   }
+  ],
+  "status": "aguardando segunda fonte",
+  "confirmacao": null
+ },
+ {
+  "id": "1a4d8a9e769f",
+  "chave": "deslizamento|3300951",
+  "secao": "desastres",
+  "tipo_evento": "deslizamento",
+  "municipio": "Comendador Levy Gasparian",
+  "uf": "RJ",
+  "cod_ibge": "3300951",
+  "lat": -22.0438,
+  "lon": -43.2557,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Paraibuna",
+  "data_evento": "2026-12-04",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Chuvas no Rio de Janeiro causaram 32 ocorrências e danos em 25 rodovias estaduais, com a cheia do Rio Paraibuna destruindo parte da RJ-151 em Comendador Levy Gasparian e isolando localidades.",
+  "titulo": "Chuvas provocam danos em 25 rodovias do RJ e deixam estradas interditadas",
+  "primeiro_visto_em": "2026-12-04T18:30:05-03:00",
+  "atualizado_em": "2026-12-04T18:33:13-03:00",
+  "fontes": [
+   {
+    "id": "09749c4f539b",
+    "titulo": "Chuvas provocam danos em 25 rodovias do RJ e deixam estradas interditadas",
+    "veiculo": "Rádio Manchete Rio",
+    "site": "https://mancheterio.com.br",
+    "url": "https://mancheterio.com.br/chuvas-provocam-danos-em-25-rodovias-do-rj-e-deixam-estradas-interditadas/",
+    "publicado_rss": "2026-12-04T21:03:00+00:00",
+    "visto_em": "2026-12-04T18:30:05-03:00",
+    "evidencia": "onde a cheia do Rio Paraibuna destruiu parte da pista entre os quilômetros 146 e 147",
+    "tem_texto": true
+   }
+  ],
+  "status": "fundido em 568d210598dd",
+  "confirmacao": {
+   "em": "2026-12-04T18:33:59-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato real e atual no RJ: cheia do Rio Paraibuna destruiu parte da RJ-151 em Levy Gasparian, com acessos interrompidos e 25 rodovias danificadas. É o mesmo acontecimento do evento 3 (cheia do Paraibuna destruindo a RJ-151 em Levy Gasparian), com a mesma localidade e o mesmo trecho.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "3e954da32bf5",
+  "chave": "alerta|3543402",
+  "secao": "desastres",
+  "tipo_evento": "alerta_oficial",
+  "municipio": "Ribeirão Preto",
+  "uf": "SP",
+  "cod_ibge": "3543402",
+  "lat": -21.2108,
+  "lon": -47.8213,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-04",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "aviso_meteorologico"
+  },
+  "gravidade": 2,
+  "urgencia": "acompanhamento",
+  "resumo": "Defesa Civil enviou alerta sonoro para Ribeirão Preto e cidades da região por previsão de chuva forte, ventos e granizo.",
+  "titulo": "Defesa Civil envia ‘alerta severo’ para Ribeirão Preto",
+  "primeiro_visto_em": "2026-12-04T18:30:05-03:00",
+  "atualizado_em": "2026-12-04T18:33:28-03:00",
+  "fontes": [
+   {
+    "id": "f49ea825bf3b",
+    "titulo": "Defesa Civil envia ‘alerta severo’ para Ribeirão Preto",
+    "veiculo": "ACidade ON",
+    "site": "https://www.acidadeon.com",
+    "url": "https://www.acidadeon.com/ribeiraopreto/cotidiano/defesa-civil-envia-alerta-severo-para-ribeirao-preto/",
+    "publicado_rss": "2026-12-04T19:36:37+00:00",
+    "visto_em": "2026-12-04T18:30:05-03:00",
+    "evidencia": "O aviso informa sobre a previsão de chuva forte e persistente, acompanhada de ventos intensos, raios e possibilidade de granizo na região.",
+    "tem_texto": true
+   }
+  ],
+  "status": "monitorar",
+  "confirmacao": null
  }
 ]
