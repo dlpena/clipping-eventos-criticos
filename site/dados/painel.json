@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T16:33:48-03:00",
+ "gerado_em": "2026-12-04T17:03:57-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -529,17 +529,25 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-04T15:33:29-03:00",
+   "atualizado_em": "2026-12-04T17:03:57-03:00",
    "outros_locais": [
     "São Cristóvão",
     "Região Metropolitana de Aracaju"
    ],
-   "n_fontes": 22,
-   "n_veiculos": 12,
+   "n_fontes": 24,
+   "n_veiculos": 13,
    "fonte_unica": false,
-   "com_evidencia": 22,
-   "com_texto": 18,
+   "com_evidencia": 24,
+   "com_texto": 20,
    "fontes": [
+    {
+     "titulo": "Barragem do Poxim cai para 16,9% do volume útil e atinge menor nível histórico",
+     "veiculo": "RO Acontece",
+     "url": "https://roacontece.com.br/2026/12/04/barragem-do-poxim-cai-para-169-do-volume-util-e-atinge-menor-nivel-historico/",
+     "publicado_rss": "2026-12-04T19:34:53+00:00",
+     "visto_em": "2026-12-04T17:00:05-03:00",
+     "evidencia": "O índice é o menor já registrado desde o início do monitoramento e coloca o reservatório abaixo dos 17% pela primeira vez."
+    },
     {
      "titulo": "Governo de Sergipe acompanha situação da Barragem do Poxim e reforça ações para garantir abastecimento de água",
      "veiculo": "REDE BRASIL DE TELEVISÃO",
@@ -715,6 +723,14 @@
      "publicado_rss": "2026-12-02T22:05:23+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "A segunda fase do racionamento de água na Grande Aracaju tem início nesta quinta-feira, 3, atingindo diretamente cerca de 346 mil pessoas na região metropolitana."
+    },
+    {
+     "titulo": "Barragem do Poxim segue em alerta com 17,2% e Sergipe tem previsão de chuva até domingo",
+     "veiculo": "Lagarto Como eu Vejo",
+     "url": "https://lagartocomoeuvejo.com.br/2026/12/02/barragem-do-poxim-segue-em-alerta-com-172-e-sergipe-tem-previsao-de-chuva-ate-domingo/",
+     "publicado_rss": "2026-12-02T21:33:51+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "O levantamento aponta ainda que 23 municípios sergipanos têm decreto de situação de emergência por seca ou estiagem."
     }
    ]
   },
@@ -2509,6 +2525,100 @@
      "publicado_rss": "2026-12-03T00:07:00+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "Coité do Nóia, no Agreste de Alagoas, teve a situação de emergência por estiagem reconhecida pelo Governo Federal."
+    }
+   ]
+  },
+  {
+   "id": "b5fdd14ff840",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga Bairro Novo em Jordão (AC)",
+   "resumo": "Chuvas fortes deixaram o Bairro Novo, em Jordão (AC), completamente alagado, segundo relatos de moradores, e dificultaram a circulação de pessoas. A Prefeitura ainda não se manifestou sobre as medidas adotadas.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Jordão",
+   "uf": "AC",
+   "cod_ibge": "1200328",
+   "lat": -9.2427,
+   "lon": -71.9061,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-04",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-04T17:00:05-03:00",
+   "atualizado_em": "2026-12-04T17:03:11-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Após chuvas, morador tenta pescar com tarrafa em rua alagada no Acre",
+     "veiculo": "ContilNet",
+     "url": "https://contilnetnoticias.com.br/voce-viu/apos-chuvas-morador-tenta-pescar-com-tarrafa-em-rua-alagada-no-acre/",
+     "publicado_rss": "2026-12-04T19:54:23+00:00",
+     "visto_em": "2026-12-04T17:00:05-03:00",
+     "evidencia": "De acordo com relatos de moradores, o Bairro Novo está completamente alagado, com ruas tomadas pela água."
+    }
+   ]
+  },
+  {
+   "id": "ef0cc602c2d2",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Sapucaí-Mirim transborda em Pouso Alegre e interdita a Via Faisqueira",
+   "resumo": "O Rio Sapucaí-Mirim atingiu 100% da capacidade monitorada e entrou em cota de alerta em Pouso Alegre (MG). O transbordamento alagou áreas de várzea e levou à interdição da Via Faisqueira (Dique 3).",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Pouso Alegre",
+   "uf": "MG",
+   "cod_ibge": "3152501",
+   "lat": -22.2649,
+   "lon": -45.94,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Sapucaí-Mirim",
+   "data_evento": "2026-12-04",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-04T17:00:05-03:00",
+   "atualizado_em": "2026-12-04T17:03:06-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Rio Sapucaí-Mirim transborda em Pouso Alegre e Via Faisqueira registra alagamento",
+     "veiculo": "Terra do Mandu",
+     "url": "https://terradomandu.com.br/index.php/2026/12/04/rio-sapucai-mirim-transborda-em-pouso-alegre-e-via-faisqueira-registra-alagamento/",
+     "publicado_rss": "2026-12-04T19:47:59+00:00",
+     "visto_em": "2026-12-04T17:00:05-03:00",
+     "evidencia": "O Rio Sapucaí-Mirim atingiu 100% da capacidade monitorada e entrou em cota de alerta em Pouso Alegre, no Sul de Minas."
     }
    ]
   },
@@ -5875,6 +5985,69 @@
    ]
   },
   {
+   "id": "c26548adcea5",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Seca interrompe navegação e deixa comunidades yanomami sem água potável em Amajari (RR)",
+   "resumo": "O Rio Santa Rosa secou e não permite mais a passagem de canoas até a comunidade Ericó, na Terra Yanomami, em Amajari, e fontes de água de comunidades indígenas estão secas. Em Roraima, mais de 7,1 mil famílias enfrentam dificuldade para ter água potável, e a Defesa Civil de Amajari vai pedir ajuda federal.",
+   "gravidade": 3,
+   "urgencia": "acompanhamento",
+   "municipio": "Amajari",
+   "uf": "RR",
+   "cod_ibge": "1400027",
+   "lat": 3.7329,
+   "lon": -62.437,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Branco; Rio Santa Rosa; Rio Amajari",
+   "data_evento": "2026-12-03",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-03T21:30:04-03:00",
+   "atualizado_em": "2026-12-04T17:03:27-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Único rio que dá acesso a comunidade indígena seca e ‘vira pedra’ na Terra Yanomami",
+     "veiculo": "Jornal Folha do Progresso",
+     "url": "https://news.folhadoprogresso.com.br/unico-rio-que-da-acesso-a-comunidade-indigena-seca-e-vira-pedra-na-terra-yanomami/",
+     "publicado_rss": "2026-12-04T19:56:38+00:00",
+     "visto_em": "2026-12-04T17:00:05-03:00",
+     "evidencia": "Nossa única estrada é o rio, e ele virou pedra"
+    },
+    {
+     "titulo": "Seca extrema transforma único rio de acesso Yanomami em pedra",
+     "veiculo": "iG Último Segundo",
+     "url": "https://ultimosegundo.ig.com.br/2026-12-04/seca-extrema-transforma-unico-rio-acesso-yanomami-pedra.html",
+     "publicado_rss": "2026-12-04T13:51:00+00:00",
+     "visto_em": "2026-12-04T11:30:05-03:00",
+     "evidencia": "Nossa única estrada é o rio, e ele virou pedra"
+    },
+    {
+     "titulo": "Seca dos rios em Roraima dificulta locomoção e acesso à água potável na Terra Yanomami",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/03/seca-dos-rios-em-roraima-dificulta-locomocao-e-acesso-a-agua-potavel-na-terra-yanomami.ghtml",
+     "publicado_rss": "2026-12-03T23:58:01+00:00",
+     "visto_em": "2026-12-03T21:30:04-03:00",
+     "evidencia": "Em todo o estado, mais de 7,1 mil famílias enfrentam dificuldades para ter água potável."
+    }
+   ]
+  },
+  {
    "id": "d40e771ba0d4",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -6135,61 +6308,6 @@
    ]
   },
   {
-   "id": "c26548adcea5",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Seca interrompe navegação e deixa comunidades yanomami sem água potável em Amajari (RR)",
-   "resumo": "O Rio Santa Rosa secou e não permite mais a passagem de canoas até a comunidade Ericó, na Terra Yanomami, em Amajari, e fontes de água de comunidades indígenas estão secas. Em Roraima, mais de 7,1 mil famílias enfrentam dificuldade para ter água potável, e a Defesa Civil de Amajari vai pedir ajuda federal.",
-   "gravidade": 3,
-   "urgencia": "acompanhamento",
-   "municipio": "Amajari",
-   "uf": "RR",
-   "cod_ibge": "1400027",
-   "lat": 3.7329,
-   "lon": -62.437,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Branco; Rio Santa Rosa; Rio Amajari",
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-03T21:30:04-03:00",
-   "atualizado_em": "2026-12-04T11:34:42-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Seca extrema transforma único rio de acesso Yanomami em pedra",
-     "veiculo": "iG Último Segundo",
-     "url": "https://ultimosegundo.ig.com.br/2026-12-04/seca-extrema-transforma-unico-rio-acesso-yanomami-pedra.html",
-     "publicado_rss": "2026-12-04T13:51:00+00:00",
-     "visto_em": "2026-12-04T11:30:05-03:00",
-     "evidencia": "Nossa única estrada é o rio, e ele virou pedra"
-    },
-    {
-     "titulo": "Seca dos rios em Roraima dificulta locomoção e acesso à água potável na Terra Yanomami",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/03/seca-dos-rios-em-roraima-dificulta-locomocao-e-acesso-a-agua-potavel-na-terra-yanomami.ghtml",
-     "publicado_rss": "2026-12-03T23:58:01+00:00",
-     "visto_em": "2026-12-03T21:30:04-03:00",
-     "evidencia": "Em todo o estado, mais de 7,1 mil famílias enfrentam dificuldades para ter água potável."
-    }
-   ]
-  },
-  {
    "id": "21960cc76952",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -6425,53 +6543,6 @@
    ]
   },
   {
-   "id": "419f26fe5c09",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Barragem do Poxim, em São Cristóvão (SE), segue em alerta com 17,2% do volume útil",
-   "resumo": "Boletim do El Niño do Governo de Sergipe, divulgado em 2 de dezembro, mantém a Barragem do Poxim em situação de alerta, com 17,2% do volume útil. O levantamento aponta ainda 23 municípios sergipanos com decreto de situação de emergência por seca ou estiagem.",
-   "gravidade": 3,
-   "urgencia": "acompanhamento",
-   "municipio": "São Cristóvão",
-   "uf": "SE",
-   "cod_ibge": "2806701",
-   "lat": -10.9622,
-   "lon": -37.2204,
-   "localizacao": "município",
-   "corpo_hidrico": "Barragem do Poxim",
-   "data_evento": "2026-12-02",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-03T11:25:12-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Barragem do Poxim segue em alerta com 17,2% e Sergipe tem previsão de chuva até domingo",
-     "veiculo": "Lagarto Como eu Vejo",
-     "url": "https://lagartocomoeuvejo.com.br/2026/12/02/barragem-do-poxim-segue-em-alerta-com-172-e-sergipe-tem-previsao-de-chuva-ate-domingo/",
-     "publicado_rss": "2026-12-02T21:33:51+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "O levantamento aponta ainda que 23 municípios sergipanos têm decreto de situação de emergência por seca ou estiagem."
-    }
-   ]
-  },
-  {
    "id": "1d72dcdeb44c",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -6520,42 +6591,44 @@
   }
  ],
  "contagem": {
-  "publicados": 97,
+  "publicados": 98,
   "em_acompanhamento": 17,
-  "aguardando": 26
+  "aguardando": 27
  },
  "rodada": {
-  "ultima_rodada": "2026-12-04T16:30:06-03:00",
+  "ultima_rodada": "2026-12-04T17:00:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
-   "buscas": 35,
-   "itens_brutos": 67,
-   "itens_unicos": 59,
-   "completa": true,
-   "novos": 19,
-   "descartes_filtro": 4
+   "buscas": 34,
+   "itens_brutos": 65,
+   "itens_unicos": 55,
+   "completa": false,
+   "novos": 14,
+   "descartes_filtro": 0
   },
   "triagem": {
    "executada": true,
-   "na_fila": 19,
-   "passaram_passo1": 6,
-   "lidas_passo2": 6,
+   "na_fila": 14,
+   "passaram_passo1": 7,
+   "lidas_passo2": 7,
    "eventos_extraidos": 6,
-   "eventos_decididos": 2,
+   "eventos_decididos": 4,
    "pendentes": 0,
-   "custo_rodada_usd": 0.018674,
-   "chamadas": 8,
+   "custo_rodada_usd": 0.039789,
+   "chamadas": 11,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.00564,
-    "claude-sonnet-5-5": 0.013034
+    "claude-haiku-5-5": 0.005399,
+    "claude-sonnet-5-5": 0.03439
    }
   },
-  "avisos": []
+  "avisos": [
+   "busca 'evacuação barragem': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+  ]
  },
  "custo": {
-  "hoje_usd": 0.7109,
-  "mes_usd": 1.6814,
+  "hoje_usd": 0.7507,
+  "mes_usd": 1.7211,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }

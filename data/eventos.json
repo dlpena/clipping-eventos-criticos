@@ -3774,7 +3774,7 @@
   "resumo": "A segunda fase do racionamento começou em 3 de dezembro na Grande Aracaju, com redução do abastecimento das 22h às 7h e inclusão de Barra dos Coqueiros. A medida decorre do nível da Barragem Jaime Umbelino de Souza (Poxim), em cerca de 17% do volume útil, e afeta cerca de 346 mil pessoas.",
   "titulo": "Grande Aracaju entra na segunda fase do racionamento de água com Poxim a 17%",
   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-  "atualizado_em": "2026-12-04T15:33:29-03:00",
+  "atualizado_em": "2026-12-04T17:03:57-03:00",
   "fontes": [
    {
     "id": "be84ca893dcd",
@@ -4017,6 +4017,28 @@
     "visto_em": "2026-12-04T15:30:06-03:00",
     "evidencia": "A visita ocorre durante a segunda fase do racionamento, que ampliou as medidas de redução programada do fornecimento de água e incluiu a Barra dos Coqueiros.",
     "tem_texto": true
+   },
+   {
+    "id": "311f250829bb",
+    "titulo": "Barragem do Poxim segue em alerta com 17,2% e Sergipe tem previsão de chuva até domingo",
+    "veiculo": "Lagarto Como eu Vejo",
+    "site": "https://lagartocomoeuvejo.com.br",
+    "url": "https://lagartocomoeuvejo.com.br/2026/12/02/barragem-do-poxim-segue-em-alerta-com-172-e-sergipe-tem-previsao-de-chuva-ate-domingo/",
+    "publicado_rss": "2026-12-02T21:33:51+00:00",
+    "visto_em": "2026-12-03T11:09:08-03:00",
+    "evidencia": "O levantamento aponta ainda que 23 municípios sergipanos têm decreto de situação de emergência por seca ou estiagem.",
+    "tem_texto": true
+   },
+   {
+    "id": "6740ee94451a",
+    "titulo": "Barragem do Poxim cai para 16,9% do volume útil e atinge menor nível histórico",
+    "veiculo": "RO Acontece",
+    "site": "https://roacontece.com.br",
+    "url": "https://roacontece.com.br/2026/12/04/barragem-do-poxim-cai-para-169-do-volume-util-e-atinge-menor-nivel-historico/",
+    "publicado_rss": "2026-12-04T19:34:53+00:00",
+    "visto_em": "2026-12-04T17:00:05-03:00",
+    "evidencia": "O índice é o menor já registrado desde o início do monitoramento e coloca o reservatório abaixo dos 17% pela primeira vez.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -4028,7 +4050,8 @@
   },
   "chaves_extras": [
    "agua|2806701",
-   "agua|SE|regiao metropolitana de aracaju"
+   "agua|SE|regiao metropolitana de aracaju",
+   "seca|2806701"
   ],
   "outros_locais": [
    "São Cristóvão",
@@ -4830,20 +4853,20 @@
    "mortes": 0,
    "desaparecidos": 0,
    "desabrigados_ou_desalojados": 0,
-   "decreto": "situacao_de_emergencia",
+   "decreto": "nenhum",
    "rompimento_de_barragem": false,
    "risco_de_rompimento": false,
    "evacuacao": false,
-   "cota": "alerta",
-   "abastecimento_interrompido": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
    "alerta": "nenhum"
   },
-  "gravidade": 3,
-  "urgencia": "acompanhamento",
-  "resumo": "Boletim do El Niño do Governo de Sergipe, divulgado em 2 de dezembro, mantém a Barragem do Poxim em situação de alerta, com 17,2% do volume útil. O levantamento aponta ainda 23 municípios sergipanos com decreto de situação de emergência por seca ou estiagem.",
+  "gravidade": 4,
+  "urgencia": "imediata",
+  "resumo": "A Barragem do Poxim, em São Cristóvão (SE), chegou a 16,9% do volume útil, menor nível histórico, em meio à estiagem, com racionamento de água em vigor na Grande Aracaju.",
   "titulo": "Barragem do Poxim, em São Cristóvão (SE), segue em alerta com 17,2% do volume útil",
   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-  "atualizado_em": "2026-12-03T11:25:12-03:00",
+  "atualizado_em": "2026-12-04T17:03:47-03:00",
   "fontes": [
    {
     "id": "311f250829bb",
@@ -4855,13 +4878,24 @@
     "visto_em": "2026-12-03T11:09:08-03:00",
     "evidencia": "O levantamento aponta ainda que 23 municípios sergipanos têm decreto de situação de emergência por seca ou estiagem.",
     "tem_texto": true
+   },
+   {
+    "id": "6740ee94451a",
+    "titulo": "Barragem do Poxim cai para 16,9% do volume útil e atinge menor nível histórico",
+    "veiculo": "RO Acontece",
+    "site": "https://roacontece.com.br",
+    "url": "https://roacontece.com.br/2026/12/04/barragem-do-poxim-cai-para-169-do-volume-util-e-atinge-menor-nivel-historico/",
+    "publicado_rss": "2026-12-04T19:34:53+00:00",
+    "visto_em": "2026-12-04T17:00:05-03:00",
+    "evidencia": "O índice é o menor já registrado desde o início do monitoramento e coloca o reservatório abaixo dos 17% pela primeira vez.",
+    "tem_texto": true
    }
   ],
-  "status": "publicado",
+  "status": "fundido em 3e0e173348a3",
   "confirmacao": {
-   "em": "2026-12-03T11:34:29-03:00",
+   "em": "2026-12-04T17:03:57-03:00",
    "publicar": true,
-   "motivo": "O texto sustenta fato real e atual no Brasil: boletim de 2 dez 2026 aponta Barragem do Poxim com 17,2% do volume útil em situação de alerta e 23 municípios com decreto de emergência por seca ou estiagem. A previsão de chuva é só contexto. O fato central (23 municípios em emergência) coincide com o evento 1, mas o foco aqui é o nível do Poxim, ligado ao racionamento do evento 3. Gravidade 3 e não 4: o decreto de emergência vale para os municípios, não para a barragem, e a notícia não traz impacto novo.",
+   "motivo": "Os textos sustentam fato real e atual no Brasil: estiagem com a Barragem do Poxim em 16,9%, menor nível histórico, e racionamento em vigor na Grande Aracaju. Gravidade 4 pelo racionamento em vigor em cidade. O evento é um desdobramento do racionamento já publicado (nº 3), que cita o Poxim a 17%.",
    "gravidade_primeiro_leitor": 4
   }
  },
@@ -6177,7 +6211,7 @@
   "resumo": "Falta de água em diferentes regiões de São José dos Campos (SP) levou o Ministério Público a suspender atendimentos presenciais em 25/11, com relatos de água amarelada após a retomada do serviço pela Sabesp.",
   "titulo": "Anderson Farias enquadra cúpula da Sabesp em São José dos Campos e exige fim da falta de água e buracos",
   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-  "atualizado_em": "2026-12-03T13:33:30-03:00",
+  "atualizado_em": "2026-12-04T17:03:43-03:00",
   "fontes": [
    {
     "id": "e6da62605cfb",
@@ -6210,6 +6244,17 @@
     "publicado_rss": "2026-12-03T15:18:02+00:00",
     "visto_em": "2026-12-03T13:30:04-03:00",
     "evidencia": "Em manifestação divulgada no último fim de semana, afirmou que a falta de água atingia diferentes regiões da cidade.",
+    "tem_texto": true
+   },
+   {
+    "id": "374c663e3d71",
+    "titulo": "Diretores da Sabesp dizem que água suja em São José dos Campos é potável, mas não respondem se beberiam a água",
+    "veiculo": "Vale 360 News",
+    "site": "https://www.vale360news.com.br",
+    "url": "https://www.vale360news.com.br/diretores-da-sabesp-dizem-que-agua-suja-em-sao-jose-dos-campos-e-potavel-mas-nao-respondem-se-beberiam-a-agua/",
+    "publicado_rss": "2026-12-04T18:04:16+00:00",
+    "visto_em": "2026-12-04T17:00:05-03:00",
+    "evidencia": "Os dirigentes da Sabesp não responderam objetivamente se consumiriam a água suja que tem chegado às torneiras dos moradores de São José dos Campos e Pindamonhangaba",
     "tem_texto": true
    }
   ],
@@ -10888,7 +10933,7 @@
   "resumo": "O Rio Santa Rosa secou e não permite mais a passagem de canoas até a comunidade Ericó, na Terra Yanomami, em Amajari, e fontes de água de comunidades indígenas estão secas. Em Roraima, mais de 7,1 mil famílias enfrentam dificuldade para ter água potável, e a Defesa Civil de Amajari vai pedir ajuda federal.",
   "titulo": "Seca interrompe navegação e deixa comunidades yanomami sem água potável em Amajari (RR)",
   "primeiro_visto_em": "2026-12-03T21:30:04-03:00",
-  "atualizado_em": "2026-12-04T11:34:42-03:00",
+  "atualizado_em": "2026-12-04T17:03:27-03:00",
   "fontes": [
    {
     "id": "ffdfda7ee1d8",
@@ -10909,6 +10954,17 @@
     "url": "https://ultimosegundo.ig.com.br/2026-12-04/seca-extrema-transforma-unico-rio-acesso-yanomami-pedra.html",
     "publicado_rss": "2026-12-04T13:51:00+00:00",
     "visto_em": "2026-12-04T11:30:05-03:00",
+    "evidencia": "Nossa única estrada é o rio, e ele virou pedra",
+    "tem_texto": true
+   },
+   {
+    "id": "2082c038b805",
+    "titulo": "Único rio que dá acesso a comunidade indígena seca e ‘vira pedra’ na Terra Yanomami",
+    "veiculo": "Jornal Folha do Progresso",
+    "site": "https://news.folhadoprogresso.com.br",
+    "url": "https://news.folhadoprogresso.com.br/unico-rio-que-da-acesso-a-comunidade-indigena-seca-e-vira-pedra-na-terra-yanomami/",
+    "publicado_rss": "2026-12-04T19:56:38+00:00",
+    "visto_em": "2026-12-04T17:00:05-03:00",
     "evidencia": "Nossa única estrada é o rio, e ele virou pedra",
     "tem_texto": true
    }
@@ -14074,6 +14130,157 @@
     "publicado_rss": "2026-12-04T18:40:46+00:00",
     "visto_em": "2026-12-04T16:30:06-03:00",
     "evidencia": "Moradores de Mogi enfrentam alagamentos a cada chuva",
+    "tem_texto": false
+   }
+  ],
+  "status": "aguardando segunda fonte",
+  "confirmacao": null
+ },
+ {
+  "id": "ef0cc602c2d2",
+  "chave": "cheia|3152501",
+  "secao": "agua_barragens",
+  "tipo_evento": "cheia_inundacao",
+  "municipio": "Pouso Alegre",
+  "uf": "MG",
+  "cod_ibge": "3152501",
+  "lat": -22.2649,
+  "lon": -45.94,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Sapucaí-Mirim",
+  "data_evento": "2026-12-04",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "alerta",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "O Rio Sapucaí-Mirim atingiu 100% da capacidade monitorada e entrou em cota de alerta em Pouso Alegre (MG). O transbordamento alagou áreas de várzea e levou à interdição da Via Faisqueira (Dique 3).",
+  "titulo": "Rio Sapucaí-Mirim transborda em Pouso Alegre e interdita a Via Faisqueira",
+  "primeiro_visto_em": "2026-12-04T17:00:05-03:00",
+  "atualizado_em": "2026-12-04T17:03:06-03:00",
+  "fontes": [
+   {
+    "id": "5d6138041163",
+    "titulo": "Rio Sapucaí-Mirim transborda em Pouso Alegre e Via Faisqueira registra alagamento",
+    "veiculo": "Terra do Mandu",
+    "site": "https://terradomandu.com.br",
+    "url": "https://terradomandu.com.br/index.php/2026/12/04/rio-sapucai-mirim-transborda-em-pouso-alegre-e-via-faisqueira-registra-alagamento/",
+    "publicado_rss": "2026-12-04T19:47:59+00:00",
+    "visto_em": "2026-12-04T17:00:05-03:00",
+    "evidencia": "O Rio Sapucaí-Mirim atingiu 100% da capacidade monitorada e entrou em cota de alerta em Pouso Alegre, no Sul de Minas.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-04T17:03:51-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato real e atual (nota da prefeitura de 04/12/2026): o Rio Sapucaí-Mirim transbordou em Pouso Alegre, entrou em cota de alerta e a Via Faisqueira foi interditada por alagamento. Não há evento equivalente na lista de publicados. O impacto é local, sem vítimas, decreto ou desabrigados, o que corresponde à gravidade 3.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "b5fdd14ff840",
+  "chave": "cheia|1200328",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Jordão",
+  "uf": "AC",
+  "cod_ibge": "1200328",
+  "lat": -9.2427,
+  "lon": -71.9061,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-04",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Chuvas fortes deixaram o Bairro Novo, em Jordão (AC), completamente alagado, segundo relatos de moradores, e dificultaram a circulação de pessoas. A Prefeitura ainda não se manifestou sobre as medidas adotadas.",
+  "titulo": "Chuva alaga Bairro Novo em Jordão (AC)",
+  "primeiro_visto_em": "2026-12-04T17:00:05-03:00",
+  "atualizado_em": "2026-12-04T17:03:11-03:00",
+  "fontes": [
+   {
+    "id": "3232796f3b22",
+    "titulo": "Após chuvas, morador tenta pescar com tarrafa em rua alagada no Acre",
+    "veiculo": "ContilNet",
+    "site": "https://contilnetnoticias.com.br",
+    "url": "https://contilnetnoticias.com.br/voce-viu/apos-chuvas-morador-tenta-pescar-com-tarrafa-em-rua-alagada-no-acre/",
+    "publicado_rss": "2026-12-04T19:54:23+00:00",
+    "visto_em": "2026-12-04T17:00:05-03:00",
+    "evidencia": "De acordo com relatos de moradores, o Bairro Novo está completamente alagado, com ruas tomadas pela água.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-04T17:03:54-03:00",
+   "publicar": true,
+   "motivo": "A notícia descreve alagamento ocorrido em Jordão (AC) por fortes chuvas, com Bairro Novo alagado e circulação dificultada, segundo relatos de moradores e vídeo. Fato recente e local, sem vítimas, desabrigados ou decreto. É um acontecimento distinto da calamidade por seca (evento 3), então não é o mesmo evento.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "df55521a2c4b",
+  "chave": "cheia|5103403",
+  "secao": "agua_barragens",
+  "tipo_evento": "cheia_inundacao",
+  "municipio": "Cuiabá",
+  "uf": "MT",
+  "cod_ibge": "5103403",
+  "lat": -15.5056,
+  "lon": -55.8792,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-04",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Inundação no distrito do Aguaçu, em Cuiabá (MT), cuja causa foi descartada pela Defesa Civil como rompimento de barragem; impacto não informado no texto disponível.",
+  "titulo": "Defesa Civil descarta rompimento de barragem como causa de inundação no distrito do Aguaçu, em Cuiabá",
+  "primeiro_visto_em": "2026-12-04T17:00:05-03:00",
+  "atualizado_em": "2026-12-04T17:03:17-03:00",
+  "fontes": [
+   {
+    "id": "d781b5ffad67",
+    "titulo": "Defesa Civil descarta rompimento de barragem como causa de inundação no distrito do Aguaçu, em Cuiabá",
+    "veiculo": "Infoverus",
+    "site": "https://www.infoverus.com.br",
+    "url": "https://www.infoverus.com.br/geral/defesa-civil-descarta-rompimento-de-barragem-como-causa-de-inundacao-no-distrito-do-aguacu-em-cuiaba/39596",
+    "publicado_rss": "2026-12-04T19:03:00+00:00",
+    "visto_em": "2026-12-04T17:00:05-03:00",
+    "evidencia": "Defesa Civil descarta rompimento de barragem como causa de inundação no distrito do Aguaçu, em Cuiabá",
     "tem_texto": false
    }
   ],
