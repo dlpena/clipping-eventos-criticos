@@ -83,7 +83,8 @@ def rodar(args) -> int:
         return 0
     estado_ant = ler_json(publica.ARQ_ESTADO, {})
     inicio = agora()
-    horas = args.horas or coleta.janela_horas(estado_ant.get("ultima_rodada"))
+    ultima_completa = estado_ant.get("ultima_coleta_completa", estado_ant.get("ultima_rodada"))
+    horas = args.horas or coleta.janela_horas(ultima_completa)
     avisos: list[str] = []
 
     # Coleta incremental e filtro sem custo
@@ -154,6 +155,8 @@ def rodar(args) -> int:
         return 0
 
     estado = {"ultima_rodada": inicio.isoformat(timespec="seconds"), "janela_horas": horas,
+              "ultima_coleta_completa": inicio.isoformat(timespec="seconds") if res_coleta.get("completa", True)
+              else ultima_completa,
               "duracao_s": round((agora() - inicio).total_seconds()),
               "coleta": {k: v for k, v in res_coleta.items() if k != "falhas"} | {
                   "novos": len(novos), "descartes_filtro": sum(1 for d in descartes if d["etapa"] == "filtro")},

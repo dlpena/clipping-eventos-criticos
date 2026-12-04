@@ -340,7 +340,7 @@ function cabecalho() {
     el("span", { title: "Hora em que a última rodada terminou e a página foi atualizada" }, "atualizado às ", el("b", { text: hora(d.gerado_em) })),
     el("span", { text: dia(d.gerado_em) + ", horário de Brasília" }),
     el("span", { text: d.eventos.length + " eventos publicados" }));
-  $("avisos").replaceChildren(...((d.rodada || {}).avisos || []).filter(a => /teto|interrompida/.test(a)).map(a => el("div", { class: "aviso", text: "Aviso da última rodada: " + a })));
+  $("avisos").replaceChildren(...((d.rodada || {}).avisos || []).filter(a => a.startsWith("triagem interrompida")).map(a => el("div", { class: "aviso", text: "Aviso da última rodada: " + a })));
   const nav = $("filtros");
   const botao = (chave, nome) => {
     const n = chave === "tudo" ? d.eventos.length : d.eventos.filter(e => e.secao === chave).length;
