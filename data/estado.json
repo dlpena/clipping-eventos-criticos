@@ -1,31 +1,29 @@
 {
- "ultima_rodada": "2026-12-04T07:00:05-03:00",
- "janela_horas": 9,
- "duracao_s": 299,
+ "ultima_rodada": "2026-12-04T07:30:05-03:00",
+ "janela_horas": 2,
+ "duracao_s": 205,
  "coleta": {
-  "janela_horas": 9,
-  "buscas": 34,
-  "itens_brutos": 75,
-  "itens_unicos": 64,
-  "novos": 47,
-  "descartes_filtro": 6
+  "janela_horas": 2,
+  "buscas": 35,
+  "itens_brutos": 28,
+  "itens_unicos": 21,
+  "novos": 9,
+  "descartes_filtro": 0
  },
  "triagem": {
   "executada": true,
-  "na_fila": 47,
-  "passaram_passo1": 16,
-  "lidas_passo2": 16,
-  "eventos_extraidos": 13,
-  "eventos_decididos": 7,
+  "na_fila": 9,
+  "passaram_passo1": 5,
+  "lidas_passo2": 5,
+  "eventos_extraidos": 4,
+  "eventos_decididos": 1,
   "pendentes": 0,
-  "custo_rodada_usd": 0.069751,
-  "chamadas": 25,
+  "custo_rodada_usd": 0.016301,
+  "chamadas": 7,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.009536,
-   "claude-sonnet-5-5": 0.060215
+   "claude-haiku-5-5": 0.003203,
+   "claude-sonnet-5-5": 0.013098
   }
  },
- "avisos": [
-  "busca 'desabrigados chuva': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
- ]
+ "avisos": []
 }
