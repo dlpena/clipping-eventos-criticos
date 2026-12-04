@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T15:04:06-03:00",
+ "gerado_em": "2026-12-04T15:33:38-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -529,17 +529,25 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-04T13:03:40-03:00",
+   "atualizado_em": "2026-12-04T15:33:29-03:00",
    "outros_locais": [
     "São Cristóvão",
     "Região Metropolitana de Aracaju"
    ],
-   "n_fontes": 21,
-   "n_veiculos": 11,
+   "n_fontes": 22,
+   "n_veiculos": 12,
    "fonte_unica": false,
-   "com_evidencia": 21,
-   "com_texto": 17,
+   "com_evidencia": 22,
+   "com_texto": 18,
    "fontes": [
+    {
+     "titulo": "Governo de Sergipe acompanha situação da Barragem do Poxim e reforça ações para garantir abastecimento de água",
+     "veiculo": "REDE BRASIL DE TELEVISÃO",
+     "url": "https://rbtv.com.br/noticia/39234/governo-de-sergipe-acompanha-situacao-da-barragem-do-poxim-e-reforca-acoes-para-garantir-abastecimento-de-agua",
+     "publicado_rss": "2026-12-04T17:59:10+00:00",
+     "visto_em": "2026-12-04T15:30:06-03:00",
+     "evidencia": "A visita ocorre durante a segunda fase do racionamento, que ampliou as medidas de redução programada do fornecimento de água e incluiu a Barra dos Coqueiros."
+    },
     {
      "titulo": "Transparência ambiental ganha urgência em Sergipe diante da escassez de água",
      "veiculo": "Imprensa 24h",
@@ -739,14 +747,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-04T11:34:49-03:00",
+   "atualizado_em": "2026-12-04T15:33:24-03:00",
    "outros_locais": [],
-   "n_fontes": 11,
-   "n_veiculos": 8,
+   "n_fontes": 12,
+   "n_veiculos": 9,
    "fonte_unica": false,
-   "com_evidencia": 11,
-   "com_texto": 10,
+   "com_evidencia": 12,
+   "com_texto": 11,
    "fontes": [
+    {
+     "titulo": "MPSE define medidas de contingenciamento e compensação na conta de água diante do El Niño",
+     "veiculo": "Ministério Público de Sergipe",
+     "url": "https://www.mpse.mp.br/mpse-define-medidas-de-contingenciamento-e-compensacao-na-conta-de-agua-diante-do-el-nino/",
+     "publicado_rss": "2026-12-04T16:55:00+00:00",
+     "visto_em": "2026-12-04T15:30:06-03:00",
+     "evidencia": "A Iguá Sergipe informou que o racionamento opera de forma preventiva com redução de pressão na rede das 22h às 7h, mantendo a fase dois com a inclusão da Barra dos Coqueiros"
+    },
     {
      "titulo": "CRISE HÍDRICA: PREFEITURA DA BARRA DOS COQUEIROS CANCELA EVENTOS ATÉ MARÇO, INCLUINDO O CARNAVAL",
      "veiculo": "FaxAju",
@@ -6430,37 +6446,37 @@
   "aguardando": 25
  },
  "rodada": {
-  "ultima_rodada": "2026-12-04T15:00:05-03:00",
+  "ultima_rodada": "2026-12-04T15:30:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 52,
-   "itens_unicos": 49,
+   "itens_brutos": 60,
+   "itens_unicos": 55,
    "completa": true,
-   "novos": 19,
-   "descartes_filtro": 1
+   "novos": 11,
+   "descartes_filtro": 3
   },
   "triagem": {
    "executada": true,
-   "na_fila": 19,
-   "passaram_passo1": 7,
-   "lidas_passo2": 7,
-   "eventos_extraidos": 5,
-   "eventos_decididos": 3,
+   "na_fila": 11,
+   "passaram_passo1": 5,
+   "lidas_passo2": 5,
+   "eventos_extraidos": 4,
+   "eventos_decididos": 1,
    "pendentes": 0,
-   "custo_rodada_usd": 0.039657,
-   "chamadas": 11,
+   "custo_rodada_usd": 0.022022,
+   "chamadas": 7,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.006205,
-    "claude-sonnet-5-5": 0.033452
+    "claude-haiku-5-5": 0.004088,
+    "claude-sonnet-5-5": 0.017934
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.6362,
-  "mes_usd": 1.6066,
+  "hoje_usd": 0.6582,
+  "mes_usd": 1.6287,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
