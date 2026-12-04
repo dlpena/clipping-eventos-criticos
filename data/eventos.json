@@ -2334,20 +2334,20 @@
    "mortes": 0,
    "desaparecidos": 0,
    "desabrigados_ou_desalojados": 0,
-   "decreto": "nenhum",
+   "decreto": "situacao_de_emergencia",
    "rompimento_de_barragem": false,
    "risco_de_rompimento": false,
    "evacuacao": false,
-   "cota": "atencao",
+   "cota": "nao_informada",
    "abastecimento_interrompido": false,
    "alerta": "nenhum"
   },
-  "gravidade": 3,
+  "gravidade": 4,
   "urgencia": "acompanhamento",
-  "resumo": "Rio Negro em 15,82 metros, abaixo da cota de segurança de 16 metros, levou a Prefeitura de Manaus a manter a proibição do banho na praia da Ponta Negra por risco de afogamento.",
+  "resumo": "Amazonas chega a 57 municípios com situação de emergência reconhecida pelo governo federal por causa da estiagem, com mais de 170 mil famílias afetadas e aulas suspensas em municípios do Baixo Amazonas.",
   "titulo": "Rio Negro chega a 15,82 metros e Prefeitura de Manaus reforça alerta de risco de morte na Ponta Negra",
   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-  "atualizado_em": "2026-12-03T11:18:52-03:00",
+  "atualizado_em": "2026-12-04T11:34:37-03:00",
   "fontes": [
    {
     "id": "22db0f76f3ac",
@@ -2359,14 +2359,25 @@
     "visto_em": "2026-12-03T11:09:08-03:00",
     "evidencia": "O nível do rio Negro atingiu 15,82 metros nesta quarta-feira (2/12)",
     "tem_texto": true
+   },
+   {
+    "id": "7211e277ffc7",
+    "titulo": "Amazonas já tem 57 municípios com situação de emergência decretada por conta da estiagem",
+    "veiculo": "Portal Em Tempo",
+    "site": "https://emtempo.com.br",
+    "url": "https://emtempo.com.br/614476/amazonas/estiagem-emergencia-57-municipios-amazonas/",
+    "publicado_rss": "2026-12-04T14:02:06+00:00",
+    "visto_em": "2026-12-04T11:30:05-03:00",
+    "evidencia": "O número de municípios do Amazonas com situação de emergência reconhecida pelo governo federal por causa da estiagem chegou a 57.",
+    "tem_texto": true
    }
   ],
-  "status": "barrado na confirmação",
+  "status": "fundido em 0fa56c7cb3f1",
   "confirmacao": {
-   "em": "2026-12-03T11:32:59-03:00",
-   "publicar": false,
-   "motivo": "O texto trata de proibição de banho na praia da Ponta Negra por risco de afogamento, com o rio Negro em 15,82 m, abaixo de uma cota de segurança para banhistas. Não há seca ou estiagem com impacto (sem emergência decretada, navegação interrompida ou abastecimento afetado), nem cheia ou desastre. É medida de segurança balneária, fora da rubrica; na dúvida, descarta-se.",
-   "gravidade_primeiro_leitor": 3
+   "em": "2026-12-04T11:35:21-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta estiagem real e atual no Amazonas: 57 municípios com emergência reconhecida pelo DOU de 2/12, mais de 170 mil famílias afetadas e aulas suspensas. É o mesmo acontecimento do evento 2 (57 municípios em emergência, DOU de 2 de dezembro). A notícia do rio Negro em Manaus trata de proibição de banho na Ponta Negra, sem impacto hídrico relevante.",
+   "gravidade_primeiro_leitor": 4
   }
  },
  {
@@ -3529,7 +3540,7 @@
   "resumo": "A Barra dos Coqueiros foi incluída no racionamento da Grande Aracaju, com suspensão do abastecimento às segundas, quartas e sextas, das 22h às 7h. A Prefeitura criou um Comitê de Monitoramento diante da crise hídrica, em região com situação de emergência decretada pelo Governo do Estado.",
   "titulo": "Barra dos Coqueiros (SE) entra no racionamento de água da Grande Aracaju",
   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-  "atualizado_em": "2026-12-04T09:34:43-03:00",
+  "atualizado_em": "2026-12-04T11:34:49-03:00",
   "fontes": [
    {
     "id": "f34ade655890",
@@ -3639,6 +3650,17 @@
     "publicado_rss": "2026-12-04T12:20:22+00:00",
     "visto_em": "2026-12-04T09:30:05-03:00",
     "evidencia": "A situação levou o Governo do Estado a decretar situação de emergência em diversos municípios afetados pela falta de chuvas prolongada.",
+    "tem_texto": true
+   },
+   {
+    "id": "81919076005f",
+    "titulo": "CRISE HÍDRICA: PREFEITURA DA BARRA DOS COQUEIROS CANCELA EVENTOS ATÉ MARÇO, INCLUINDO O CARNAVAL",
+    "veiculo": "FaxAju",
+    "site": "https://www.faxaju.com.br",
+    "url": "https://www.faxaju.com.br/crise-hidrica-prefeitura-da-barra-dos-coqueiros-cancela-eventos-ate-marco-incluindo-o-carnaval/",
+    "publicado_rss": "2026-12-04T14:09:00+00:00",
+    "visto_em": "2026-12-04T11:30:05-03:00",
+    "evidencia": "Com a inclusão da Barra dos Coqueiros na nova etapa do esquema de racionamento da Grande Aracaju, as suspensões no abastecimento ocorrerão às segundas, quartas e sextas-feiras, das 22h às 7h.",
     "tem_texto": true
    }
   ],
@@ -7171,7 +7193,7 @@
   "resumo": "O Diário Oficial da União de 2 de dezembro incluiu nove cidades na lista, e o Amazonas chega a 57 municípios com situação de emergência reconhecida pelo governo federal. Segundo a Defesa Civil estadual, pelo menos 170.200 famílias já haviam sido afetadas.",
   "titulo": "Amazonas chega a 57 municípios em situação de emergência por estiagem e incêndios",
   "primeiro_visto_em": "2026-12-03T11:56:49-03:00",
-  "atualizado_em": "2026-12-04T10:33:23-03:00",
+  "atualizado_em": "2026-12-04T11:35:21-03:00",
   "fontes": [
    {
     "id": "a059eca3ff09",
@@ -7392,6 +7414,39 @@
     "visto_em": "2026-12-04T10:30:06-03:00",
     "evidencia": "A estiagem voltou a castigar o Amazonas e já colocou 57 municípios em situação de emergência reconhecida pelo governo federal.",
     "tem_texto": true
+   },
+   {
+    "id": "abfdfa24f15b",
+    "titulo": "Estiagem coloca 57 municípios do Amazonas em situação de emergência",
+    "veiculo": "Portal VV8",
+    "site": "https://portalvv8.com.br",
+    "url": "https://portalvv8.com.br/noticia/89250/estiagem-coloca-57-municipios-do-amazonas-em-situacao-de-emergencia",
+    "publicado_rss": "2026-12-04T13:56:49+00:00",
+    "visto_em": "2026-12-04T11:30:05-03:00",
+    "evidencia": "A estiagem no estado do Amazonas levou 57 municípios a serem reconhecidos em situação de emergência pelo governo federal.",
+    "tem_texto": true
+   },
+   {
+    "id": "22db0f76f3ac",
+    "titulo": "Rio Negro chega a 15,82 metros e Prefeitura de Manaus reforça alerta de risco de morte na Ponta Negra",
+    "veiculo": "No Amazonas é Assim",
+    "site": "https://noamazonaseassim.com",
+    "url": "https://noamazonaseassim.com/rio-negro-chega-a-1582-metros-e-prefeitura-de-manaus-reforca-alerta-de-risco-de-morte-na-ponta-negra/",
+    "publicado_rss": "2026-12-02T18:21:46+00:00",
+    "visto_em": "2026-12-03T11:09:08-03:00",
+    "evidencia": "O nível do rio Negro atingiu 15,82 metros nesta quarta-feira (2/12)",
+    "tem_texto": true
+   },
+   {
+    "id": "7211e277ffc7",
+    "titulo": "Amazonas já tem 57 municípios com situação de emergência decretada por conta da estiagem",
+    "veiculo": "Portal Em Tempo",
+    "site": "https://emtempo.com.br",
+    "url": "https://emtempo.com.br/614476/amazonas/estiagem-emergencia-57-municipios-amazonas/",
+    "publicado_rss": "2026-12-04T14:02:06+00:00",
+    "visto_em": "2026-12-04T11:30:05-03:00",
+    "evidencia": "O número de municípios do Amazonas com situação de emergência reconhecida pelo governo federal por causa da estiagem chegou a 57.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -7403,9 +7458,12 @@
   },
   "chaves_extras": [
    "seca|AM|rio negro",
-   "decreto|AM|"
+   "decreto|AM|",
+   "seca|1302603"
   ],
-  "outros_locais": []
+  "outros_locais": [
+   "Manaus"
+  ]
  },
  {
   "id": "cb0e81703fe4",
@@ -10601,7 +10659,7 @@
   "resumo": "O Rio Santa Rosa secou e não permite mais a passagem de canoas até a comunidade Ericó, na Terra Yanomami, em Amajari, e fontes de água de comunidades indígenas estão secas. Em Roraima, mais de 7,1 mil famílias enfrentam dificuldade para ter água potável, e a Defesa Civil de Amajari vai pedir ajuda federal.",
   "titulo": "Seca interrompe navegação e deixa comunidades yanomami sem água potável em Amajari (RR)",
   "primeiro_visto_em": "2026-12-03T21:30:04-03:00",
-  "atualizado_em": "2026-12-03T21:33:20-03:00",
+  "atualizado_em": "2026-12-04T11:34:42-03:00",
   "fontes": [
    {
     "id": "ffdfda7ee1d8",
@@ -10612,6 +10670,17 @@
     "publicado_rss": "2026-12-03T23:58:01+00:00",
     "visto_em": "2026-12-03T21:30:04-03:00",
     "evidencia": "Em todo o estado, mais de 7,1 mil famílias enfrentam dificuldades para ter água potável.",
+    "tem_texto": true
+   },
+   {
+    "id": "367a08cebb3f",
+    "titulo": "Seca extrema transforma único rio de acesso Yanomami em pedra",
+    "veiculo": "iG Último Segundo",
+    "site": "https://ultimosegundo.ig.com.br",
+    "url": "https://ultimosegundo.ig.com.br/2026-12-04/seca-extrema-transforma-unico-rio-acesso-yanomami-pedra.html",
+    "publicado_rss": "2026-12-04T13:51:00+00:00",
+    "visto_em": "2026-12-04T11:30:05-03:00",
+    "evidencia": "Nossa única estrada é o rio, e ele virou pedra",
     "tem_texto": true
    }
   ],
@@ -11700,14 +11769,14 @@
    "evacuacao": false,
    "cota": "nao_informada",
    "abastecimento_interrompido": false,
-   "alerta": "risco_localizado"
+   "alerta": "nenhum"
   },
   "gravidade": 3,
-  "urgencia": "imediata",
-  "resumo": "Uma tromba d'água atingiu o bairro Valparaíso, em Carmo, na tarde de quinta (3), com deslizamentos e estradas obstruídas, e a Prefeitura presta assistência às famílias atingidas. A Prefeitura alertou moradores às margens do Rio Paraíba do Sul para a previsão de elevação do nível nas próximas horas.",
-  "titulo": "Tromba d'água atinge bairro Valparaíso, em Carmo (RJ), e causa deslizamentos",
+  "urgencia": "dias",
+  "resumo": "Tromba d'água na quinta (3) atingiu entre 18 e 20 casas no bairro Valparaíso, em Carmo, destruiu uma ponte em Estreia e isolou comunidades rurais. A cheia do Rio Paraíba do Sul já havia atingido 68 residências em Porto Velho do Cunha, e o nível do rio baixou, com limpeza iniciada na sexta (4).",
+  "titulo": "Tromba d'água alaga casas e destrói ponte em Carmo (RJ)",
   "primeiro_visto_em": "2026-12-04T09:30:05-03:00",
-  "atualizado_em": "2026-12-04T09:34:27-03:00",
+  "atualizado_em": "2026-12-04T11:34:11-03:00",
   "fontes": [
    {
     "id": "c0d9d91f5fa0",
@@ -11719,13 +11788,24 @@
     "visto_em": "2026-12-04T09:30:05-03:00",
     "evidencia": "Uma tromba d’água atingiu o bairro Valparaíso, em Carmo, na tarde desta quinta-feira, dia 3 de dezembro.",
     "tem_texto": true
+   },
+   {
+    "id": "f5ce5ae8362d",
+    "titulo": "Tromba d’água atinge Carmo e deixa cerca ruas e casas alagadas",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/04/tromba-dagua-atinge-carmo-e-deixa-cerca-ruas-e-casas-alagadas.ghtml",
+    "publicado_rss": "2026-12-04T13:56:48+00:00",
+    "visto_em": "2026-12-04T11:30:05-03:00",
+    "evidencia": "Uma tromba d’água provocou alagamentos em bairros de Carmo, na Região Serrana do Rio, e deixou cerca de 20 residências atingidas nesta quinta-feira (3).",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-04T09:35:40-03:00",
+   "em": "2026-12-04T11:35:11-03:00",
    "publicar": true,
-   "motivo": "O texto sustenta fato real e recente (tromba d'água em 3/12 em Carmo, RJ, com deslizamentos, estradas obstruídas e famílias atingidas). Não há decreto, desabrigados nem mortes confirmados, portanto a gravidade fica em 3, não 4. O alerta de elevação do Paraíba do Sul é apenas previsão. Não é o mesmo evento de nenhum item publicado: o 8 é balanço estadual genérico e os demais são outros municípios.",
+   "motivo": "Os dois textos sustentam um fato real e recente em Carmo (RJ): tromba d'água em 03/12 alagou 18 a 20 casas, destruiu uma ponte e isolou comunidades rurais, além de cheia do Paraíba do Sul que atingiu 68 residências em Porto Velho do Cunha. Não há decreto, mortes nem desabrigados informados, então a gravidade é moderada (impacto local). Não é o mesmo evento de nenhum item da lista, que não cobre Carmo.",
    "gravidade_primeiro_leitor": 4
   }
  },
@@ -12206,6 +12286,105 @@
    "em": "2026-12-04T11:03:59-03:00",
    "publicar": true,
    "motivo": "O texto relata alagamentos ocorridos na noite de 03/12/2026 em Uberlândia (MG), dentro das 72 horas, com dados da Defesa Civil (56,6 mm). O impacto é local e sem ocorrências registradas, então a gravidade é baixa. É um acontecimento distinto dos já publicados.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "37e722320c99",
+  "chave": "cheia|ES|",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": null,
+  "uf": "ES",
+  "cod_ibge": null,
+  "lat": -19.8665,
+  "lon": -40.8297,
+  "localizacao": "aproximada (UF)",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-04",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Chuva provocou alagamentos e transtornos no Sul do Espírito Santo, segundo o G1.",
+  "titulo": "Chuva provoca alagamentos e transtornos no Sul do ES",
+  "primeiro_visto_em": "2026-12-04T11:30:05-03:00",
+  "atualizado_em": "2026-12-04T11:34:17-03:00",
+  "fontes": [
+   {
+    "id": "40830793e280",
+    "titulo": "Chuva provoca alagamentos e transtornos no Sul do ES",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/es/espirito-santo/videos-bom-dia-es/video/chuva-provoca-alagamentos-e-transtornos-no-sul-do-es-15307245.ghtml",
+    "publicado_rss": "2026-12-04T12:43:34+00:00",
+    "visto_em": "2026-12-04T11:30:05-03:00",
+    "evidencia": "Chuva provoca alagamentos e transtornos no Sul do ES",
+    "tem_texto": false
+   }
+  ],
+  "status": "aguardando segunda fonte",
+  "confirmacao": null
+ },
+ {
+  "id": "b93a4b9d63d4",
+  "chave": "cheia|3134202",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Ituiutaba",
+  "uf": "MG",
+  "cod_ibge": "3134202",
+  "lat": -18.9926,
+  "lon": -49.5442,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": null,
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Chuva entre 21h e 1h30 causou enxurrada em Ituiutaba, e uma motociclista foi arrastada ao tentar atravessar trecho alagado, sendo resgatada por três homens sem ferimentos. Veículos ficaram parados em avenidas alagadas, como a Professor José Vieira de Mendonça e a Rua Álvares Maciel.",
+  "titulo": "Enxurrada arrasta motociclista e alaga avenidas em Ituiutaba (MG)",
+  "primeiro_visto_em": "2026-12-04T11:30:05-03:00",
+  "atualizado_em": "2026-12-04T11:34:26-03:00",
+  "fontes": [
+   {
+    "id": "84d7d495d71a",
+    "titulo": "Enxurrada arrasta motociclista e deixa parados durante chuva em Ituiutaba",
+    "veiculo": "V9 Vitoriosa",
+    "site": "https://v9vitoriosa.com.br",
+    "url": "https://v9vitoriosa.com.br/enxurrada-arrasta-motociclista-e-deixa-parados-durante-chuva-em-ituiutaba",
+    "publicado_rss": "2026-12-04T14:19:36+00:00",
+    "visto_em": "2026-12-04T11:30:05-03:00",
+    "evidencia": "Uma motociclista foi arrastada pela enxurrada durante a chuva que atingiu Ituiutaba.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-04T11:35:15-03:00",
+   "publicar": true,
+   "motivo": "O texto descreve enxurrada ocorrida em Ituiutaba (MG) com chuva entre 21h e 1h30, sustentando alagamento com impacto local; a notícia é de 04/12, então a chuva foi na noite de 03 para 04/12, dentro das 72 horas. Não há vítimas, desabrigados nem decreto, então gravidade 3. É um acontecimento distinto dos eventos já publicados.",
    "gravidade_primeiro_leitor": 3
   }
  }
