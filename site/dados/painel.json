@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T10:03:42-03:00",
+ "gerado_em": "2026-12-05T10:34:25-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -2034,16 +2034,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:56:49-03:00",
-   "atualizado_em": "2026-12-05T09:33:38-03:00",
+   "atualizado_em": "2026-12-05T10:34:13-03:00",
    "outros_locais": [
     "Manaus"
    ],
-   "n_fontes": 29,
-   "n_veiculos": 27,
+   "n_fontes": 30,
+   "n_veiculos": 28,
    "fonte_unica": false,
-   "com_evidencia": 29,
-   "com_texto": 29,
+   "com_evidencia": 30,
+   "com_texto": 30,
    "fontes": [
+    {
+     "titulo": "Seca obriga agricultor de Manaus a caminhar 40 minutos pela floresta",
+     "veiculo": "O Cafezinho",
+     "url": "https://www.ocafezinho.com/2026-12-05/seca-obriga-agricultor-de-manaus-a-caminhar-40-minutos-pela-floresta/",
+     "publicado_rss": "2026-12-05T13:00:00+00:00",
+     "visto_em": "2026-12-05T10:30:06-03:00",
+     "evidencia": "No estado, a Defesa Civil do Amazonas contabiliza 55 municípios em situação de emergência, com mais de meio milhão de pessoas afetadas."
+    },
     {
      "titulo": "Praia da Ponta Negra segue proibida para banho e terá novas placas de alerta em Manaus",
      "veiculo": "O Chefão da Notícia",
@@ -7362,41 +7370,40 @@
  ],
  "contagem": {
   "publicados": 106,
-  "em_acompanhamento": 20,
+  "em_acompanhamento": 21,
   "aguardando": 31
  },
  "rodada": {
-  "ultima_rodada": "2026-12-05T10:00:07-03:00",
+  "ultima_rodada": "2026-12-05T10:30:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 44,
-   "itens_unicos": 33,
+   "itens_brutos": 45,
+   "itens_unicos": 37,
    "completa": true,
-   "novos": 10,
-   "descartes_filtro": 0
+   "novos": 9,
+   "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 10,
-   "passaram_passo1": 7,
-   "lidas_passo2": 7,
-   "eventos_extraidos": 5,
-   "eventos_decididos": 2,
+   "na_fila": 9,
+   "passaram_passo1": 4,
+   "lidas_passo2": 4,
+   "eventos_extraidos": 2,
+   "eventos_decididos": 1,
    "pendentes": 0,
-   "custo_rodada_usd": 0.022141,
-   "chamadas": 9,
+   "custo_rodada_usd": 0.003556,
+   "chamadas": 5,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.004203,
-    "claude-sonnet-5-5": 0.017938
+    "claude-haiku-5-5": 0.003556
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.1217,
-  "mes_usd": 2.0943,
+  "hoje_usd": 0.1252,
+  "mes_usd": 2.0979,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
