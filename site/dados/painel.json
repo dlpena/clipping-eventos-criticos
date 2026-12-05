@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T18:32:00-03:00",
+ "gerado_em": "2026-12-05T19:03:04-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -3004,6 +3004,53 @@
      "publicado_rss": "2026-12-03T00:07:00+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "Coité do Nóia, no Agreste de Alagoas, teve a situação de emergência por estiagem reconhecida pelo Governo Federal."
+    }
+   ]
+  },
+  {
+   "id": "04ccf945882d",
+   "secao": "desastres",
+   "tipo_evento": "deslizamento",
+   "titulo": "Chuva forte provoca deslizamento, erosão e cratera em Manaus",
+   "resumo": "A Defesa Civil atendeu três chamados graves após o temporal em Manaus: deslizamento no Novo Aleixo, erosão na Cidade Nova e rachaduras no Coroado. Uma cratera se abriu na rua Pará após o rompimento de uma tubulação, e ninguém ficou ferido.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Manaus",
+   "uf": "AM",
+   "cod_ibge": "1302603",
+   "lat": -2.6259,
+   "lon": -60.2596,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-05",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-05T19:00:05-03:00",
+   "atualizado_em": "2026-12-05T19:03:01-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Manaus registra deslizamentos e alagamentos após forte temporal",
+     "veiculo": "Portal Manaus Alerta",
+     "url": "https://portalmanausalerta.com.br/manaus-registra-deslizamentos-e-alagamentos-apos-forte-temporal/",
+     "publicado_rss": "2026-12-05T21:31:44+00:00",
+     "visto_em": "2026-12-05T19:00:05-03:00",
+     "evidencia": "A forte chuva em Manaus registrada neste sábado provocou deslizamento e erosão em diferentes bairros da capital amazonense."
     }
    ]
   },
@@ -7568,41 +7615,42 @@
   }
  ],
  "contagem": {
-  "publicados": 108,
+  "publicados": 109,
   "em_acompanhamento": 27,
   "aguardando": 31
  },
  "rodada": {
-  "ultima_rodada": "2026-12-05T18:30:05-03:00",
+  "ultima_rodada": "2026-12-05T19:00:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 38,
-   "itens_unicos": 26,
+   "itens_brutos": 31,
+   "itens_unicos": 23,
    "completa": true,
-   "novos": 6,
+   "novos": 4,
    "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
-   "na_fila": 6,
+   "na_fila": 4,
    "passaram_passo1": 1,
    "lidas_passo2": 1,
-   "eventos_extraidos": 0,
-   "eventos_decididos": 0,
+   "eventos_extraidos": 1,
+   "eventos_decididos": 1,
    "pendentes": 0,
-   "custo_rodada_usd": 0.001466,
-   "chamadas": 2,
+   "custo_rodada_usd": 0.015048,
+   "chamadas": 3,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.001466
+    "claude-haiku-5-5": 0.001252,
+    "claude-sonnet-5-5": 0.013796
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.3796,
-  "mes_usd": 2.3522,
+  "hoje_usd": 0.3946,
+  "mes_usd": 2.3673,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
