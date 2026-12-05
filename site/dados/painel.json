@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T15:04:07-03:00",
+ "gerado_em": "2026-12-05T15:33:10-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -549,6 +549,87 @@
    ]
   },
   {
+   "id": "08e838611278",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "contaminacao_de_agua",
+   "titulo": "Mancha verde de cianobactérias contamina rios em Anapu e Senador José Porfírio (PA)",
+   "resumo": "Proliferação de cianobactérias nos rios Bacajá, Xingu e no Igarapé Pariaxá deixou a água imprópria para beber, cozinhar e pescar na Volta Grande do Xingu. O MPF pediu à Justiça o fornecimento de água e alimentos a famílias indígenas e ribeirinhas.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Anapu",
+   "uf": "PA",
+   "cod_ibge": "1500859",
+   "lat": -3.9972,
+   "lon": -51.3013,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Bacajá, Igarapé Pariaxá, Rio Xingu",
+   "data_evento": "2026-12-03",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-05T07:00:04-03:00",
+   "atualizado_em": "2026-12-05T15:33:01-03:00",
+   "outros_locais": [
+    "Santa Luzia do Pará"
+   ],
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "MPF Pede água E Alimentos Para Indígenas Afetados Por Mancha Verde No Pará",
+     "veiculo": "Portal & TV Gurupi",
+     "url": "https://portalgurupi.com.br/mpf-pede-agua-e-alimentos-para-indigenas-afetados-por-mancha-verde-no-para/",
+     "publicado_rss": "2026-12-05T17:56:48+00:00",
+     "visto_em": "2026-12-05T15:30:05-03:00",
+     "evidencia": "a mancha é provocada pela proliferação de cianobactérias, microrganismos que podem comprometer a qualidade da água e torná-la imprópria para consumo"
+    },
+    {
+     "titulo": "Mancha verde no Xingu: MPF pede na Justiça água limpa e comida para indígenas e ribeirinhos",
+     "veiculo": "Jornal Folha do Progresso",
+     "url": "https://news.folhadoprogresso.com.br/mancha-verde-no-xingu-mpf-pede-na-justica-agua-limpa-e-comida-para-indigenas-e-ribeirinhos/",
+     "publicado_rss": "2026-12-05T11:43:39+00:00",
+     "visto_em": "2026-12-05T09:00:04-03:00",
+     "evidencia": "A mancha é causada por uma proliferação massiva de cianobactérias, que deixa a água imprópria para beber, cozinhar, tomar banho e pescar."
+    },
+    {
+     "titulo": "MPF pede fornecimento de água para indígenas afetados por mancha verde em rios no Pará",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/89385/mpf-pede-fornecimento-de-agua-para-indigenas-afetados-por-mancha-verde-em-rios-no-para",
+     "publicado_rss": "2026-12-05T03:51:15+00:00",
+     "visto_em": "2026-12-05T07:00:04-03:00",
+     "evidencia": "A mancha é causada por uma proliferação massiva de cianobactérias, o que torna a água imprópria para beber, cozinhar, tomar banho e pescar."
+    },
+    {
+     "titulo": "MPF exige água limpa urgente para indígenas após mancha verde no Rio Xingu",
+     "veiculo": "Capital Política",
+     "url": "https://capitalpolitica.com.br/mpf-agua-limpa-indigenas-xingu/",
+     "publicado_rss": "2026-12-05T04:03:46+00:00",
+     "visto_em": "2026-12-05T07:00:04-03:00",
+     "evidencia": "A medida torna-se necessária após o surgimento de uma densa mancha verde que comprometeu severamente os recursos hídricos do Rio Bacajá, do Igarapé Pariaxá e de trechos do Rio Xingu."
+    },
+    {
+     "titulo": "MPF aciona Justiça por água potável para indígenas no Pará: Mancha verde em rios Xingu e Bacajá preocupa",
+     "veiculo": "Povo na Rua",
+     "url": "https://povonarua.com.br/mpf-aciona-justica-por-agua-potavel-para-indigenas-no-para-mancha-verde-em-rios-xingu-e-bacaja-preocupa/",
+     "publicado_rss": "2026-12-05T04:00:38+00:00",
+     "visto_em": "2026-12-05T07:00:04-03:00",
+     "evidencia": "A contaminação é causada por uma proliferação massiva de cianobactérias, tornando a água imprópria para o consumo humano, preparo de alimentos, higiene pessoal e pesca."
+    }
+   ]
+  },
+  {
    "id": "b9182bd71eec",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -985,79 +1066,6 @@
      "publicado_rss": "2026-12-04T23:32:00+00:00",
      "visto_em": "2026-12-04T21:00:05-03:00",
      "evidencia": "A medida foi publicada no Boletim Municipal desta sexta-feira (4), após o registro de 53 ocorrências em 23 bairros e localidades em apenas quatro dias."
-    }
-   ]
-  },
-  {
-   "id": "08e838611278",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "contaminacao_de_agua",
-   "titulo": "Mancha verde de cianobactérias contamina rios em Anapu e Senador José Porfírio (PA)",
-   "resumo": "Proliferação de cianobactérias nos rios Bacajá, Xingu e no Igarapé Pariaxá deixou a água imprópria para beber, cozinhar e pescar na Volta Grande do Xingu. O MPF pediu à Justiça o fornecimento de água e alimentos a famílias indígenas e ribeirinhas.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Anapu",
-   "uf": "PA",
-   "cod_ibge": "1500859",
-   "lat": -3.9972,
-   "lon": -51.3013,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Bacajá, Igarapé Pariaxá, Rio Xingu",
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-05T07:00:04-03:00",
-   "atualizado_em": "2026-12-05T09:03:19-03:00",
-   "outros_locais": [
-    "Santa Luzia do Pará"
-   ],
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Mancha verde no Xingu: MPF pede na Justiça água limpa e comida para indígenas e ribeirinhos",
-     "veiculo": "Jornal Folha do Progresso",
-     "url": "https://news.folhadoprogresso.com.br/mancha-verde-no-xingu-mpf-pede-na-justica-agua-limpa-e-comida-para-indigenas-e-ribeirinhos/",
-     "publicado_rss": "2026-12-05T11:43:39+00:00",
-     "visto_em": "2026-12-05T09:00:04-03:00",
-     "evidencia": "A mancha é causada por uma proliferação massiva de cianobactérias, que deixa a água imprópria para beber, cozinhar, tomar banho e pescar."
-    },
-    {
-     "titulo": "MPF pede fornecimento de água para indígenas afetados por mancha verde em rios no Pará",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/89385/mpf-pede-fornecimento-de-agua-para-indigenas-afetados-por-mancha-verde-em-rios-no-para",
-     "publicado_rss": "2026-12-05T03:51:15+00:00",
-     "visto_em": "2026-12-05T07:00:04-03:00",
-     "evidencia": "A mancha é causada por uma proliferação massiva de cianobactérias, o que torna a água imprópria para beber, cozinhar, tomar banho e pescar."
-    },
-    {
-     "titulo": "MPF exige água limpa urgente para indígenas após mancha verde no Rio Xingu",
-     "veiculo": "Capital Política",
-     "url": "https://capitalpolitica.com.br/mpf-agua-limpa-indigenas-xingu/",
-     "publicado_rss": "2026-12-05T04:03:46+00:00",
-     "visto_em": "2026-12-05T07:00:04-03:00",
-     "evidencia": "A medida torna-se necessária após o surgimento de uma densa mancha verde que comprometeu severamente os recursos hídricos do Rio Bacajá, do Igarapé Pariaxá e de trechos do Rio Xingu."
-    },
-    {
-     "titulo": "MPF aciona Justiça por água potável para indígenas no Pará: Mancha verde em rios Xingu e Bacajá preocupa",
-     "veiculo": "Povo na Rua",
-     "url": "https://povonarua.com.br/mpf-aciona-justica-por-agua-potavel-para-indigenas-no-para-mancha-verde-em-rios-xingu-e-bacaja-preocupa/",
-     "publicado_rss": "2026-12-05T04:00:38+00:00",
-     "visto_em": "2026-12-05T07:00:04-03:00",
-     "evidencia": "A contaminação é causada por uma proliferação massiva de cianobactérias, tornando a água imprópria para o consumo humano, preparo de alimentos, higiene pessoal e pesca."
     }
    ]
   },
@@ -7477,36 +7485,37 @@
   "aguardando": 30
  },
  "rodada": {
-  "ultima_rodada": "2026-12-05T15:00:05-03:00",
+  "ultima_rodada": "2026-12-05T15:30:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 36,
-   "itens_unicos": 29,
+   "itens_brutos": 40,
+   "itens_unicos": 31,
    "completa": true,
-   "novos": 6,
+   "novos": 8,
    "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 6,
+   "na_fila": 8,
    "passaram_passo1": 2,
    "lidas_passo2": 2,
-   "eventos_extraidos": 1,
-   "eventos_decididos": 0,
+   "eventos_extraidos": 2,
+   "eventos_decididos": 1,
    "pendentes": 0,
-   "custo_rodada_usd": 0.00185,
-   "chamadas": 3,
+   "custo_rodada_usd": 0.016586,
+   "chamadas": 4,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.00185
+    "claude-haiku-5-5": 0.002128,
+    "claude-sonnet-5-5": 0.014458
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.2806,
-  "mes_usd": 2.2533,
+  "hoje_usd": 0.2972,
+  "mes_usd": 2.2698,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
