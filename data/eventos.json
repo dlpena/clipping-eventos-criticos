@@ -16280,5 +16280,104 @@
   ],
   "status": "monitorar",
   "confirmacao": null
+ },
+ {
+  "id": "5c174fa17681",
+  "chave": "cheia|1200203",
+  "secao": "agua_barragens",
+  "tipo_evento": "cheia_inundacao",
+  "municipio": "Cruzeiro do Sul",
+  "uf": "AC",
+  "cod_ibge": "1200203",
+  "lat": -7.9719,
+  "lon": -72.7548,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Juruá",
+  "data_evento": "2026-12-05",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 2,
+  "urgencia": "dias",
+  "resumo": "O Rio Juruá subiu 2,18 m em cinco dias e chegou a 6,27 m em Cruzeiro do Sul, com previsão de nova elevação após chuvas intensas no Vale do Juruá.",
+  "titulo": "Rio Juruá sobe mais de dois metros em cinco dias e recebe alerta de nova elevação",
+  "primeiro_visto_em": "2026-12-05T13:30:05-03:00",
+  "atualizado_em": "2026-12-05T13:34:08-03:00",
+  "fontes": [
+   {
+    "id": "064c93938530",
+    "titulo": "Rio Juruá sobe mais de dois metros em cinco dias e recebe alerta de nova elevação",
+    "veiculo": "ac24horas",
+    "site": "https://ac24horas.com",
+    "url": "https://ac24horas.com/2026/12/05/rio-jurua-sobe-mais-de-dois-metros-em-cinco-dias-e-recebe-alerta-de-nova-elevacao/",
+    "publicado_rss": "2026-12-05T16:10:06+00:00",
+    "visto_em": "2026-12-05T13:30:05-03:00",
+    "evidencia": "Em cinco dias, o nível do manancial subiu 2,18 metros e, segundo o pesquisador do clima Davi Friale, a tendência é de que o rio continue subindo nos próximos dias",
+    "tem_texto": true
+   }
+  ],
+  "status": "monitorar",
+  "confirmacao": null
+ },
+ {
+  "id": "73ea706a8b49",
+  "chave": "agua|2703809",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Joaquim Gomes",
+  "uf": "AL",
+  "cod_ibge": "2703809",
+  "lat": -9.0794,
+  "lon": -35.7784,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-05",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Moradores do bairro Antônio Celestino Lins e região próxima de Joaquim Gomes (AL) relatam quatro dias sem água, cobrando providências da Verde Alagoas.",
+  "titulo": "Moradores do Antônio Celestino Lins enfrentam quatro dias sem água e cobram providências da Verde Alagoas",
+  "primeiro_visto_em": "2026-12-05T13:30:05-03:00",
+  "atualizado_em": "2026-12-05T13:34:16-03:00",
+  "fontes": [
+   {
+    "id": "f5dc387db541",
+    "titulo": "Moradores do Antônio Celestino Lins enfrentam quatro dias sem água e cobram providências da Verde Alagoas",
+    "veiculo": "JGNOTICIAS",
+    "site": "https://www.jgnoticias.com",
+    "url": "https://www.jgnoticias.com/moradores-do-antonio-celestino-lins-enfrentam-quatro-dias-sem-agua-e-cobram-providencias-da-verde-alagoas/",
+    "publicado_rss": "2026-12-05T16:22:47+00:00",
+    "visto_em": "2026-12-05T13:30:05-03:00",
+    "evidencia": "já são quatro dias sem água nas torneiras",
+    "tem_texto": true
+   }
+  ],
+  "status": "barrado na confirmação",
+  "confirmacao": {
+   "em": "2026-12-05T13:34:20-03:00",
+   "publicar": false,
+   "motivo": "Falta de água restrita a um bairro e região próxima de Joaquim Gomes, baseada só em relatos de moradores de um único veículo local. Não há interrupção de captação, colapso do abastecimento da cidade, racionamento anunciado nem posicionamento da concessionária. A rubrica trata falta de água pontual como não publicável e manda descartar na dúvida.",
+   "gravidade_primeiro_leitor": 3
+  }
  }
 ]
