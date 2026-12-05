@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T08:33:22-03:00",
+ "gerado_em": "2026-12-05T09:03:19-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -545,16 +545,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-05T07:00:04-03:00",
-   "atualizado_em": "2026-12-05T07:04:48-03:00",
+   "atualizado_em": "2026-12-05T09:03:19-03:00",
    "outros_locais": [
     "Santa Luzia do Pará"
    ],
-   "n_fontes": 3,
-   "n_veiculos": 3,
+   "n_fontes": 4,
+   "n_veiculos": 4,
    "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
+   "com_evidencia": 4,
+   "com_texto": 4,
    "fontes": [
+    {
+     "titulo": "Mancha verde no Xingu: MPF pede na Justiça água limpa e comida para indígenas e ribeirinhos",
+     "veiculo": "Jornal Folha do Progresso",
+     "url": "https://news.folhadoprogresso.com.br/mancha-verde-no-xingu-mpf-pede-na-justica-agua-limpa-e-comida-para-indigenas-e-ribeirinhos/",
+     "publicado_rss": "2026-12-05T11:43:39+00:00",
+     "visto_em": "2026-12-05T09:00:04-03:00",
+     "evidencia": "A mancha é causada por uma proliferação massiva de cianobactérias, que deixa a água imprópria para beber, cozinhar, tomar banho e pescar."
+    },
     {
      "titulo": "MPF pede fornecimento de água para indígenas afetados por mancha verde em rios no Pará",
      "veiculo": "Portal VV8",
@@ -7286,37 +7294,36 @@
   "aguardando": 31
  },
  "rodada": {
-  "ultima_rodada": "2026-12-05T08:30:05-03:00",
+  "ultima_rodada": "2026-12-05T09:00:04-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 22,
-   "itens_unicos": 19,
+   "itens_brutos": 24,
+   "itens_unicos": 20,
    "completa": true,
-   "novos": 9,
+   "novos": 4,
    "descartes_filtro": 0
   },
   "triagem": {
    "executada": true,
-   "na_fila": 9,
+   "na_fila": 4,
    "passaram_passo1": 3,
    "lidas_passo2": 3,
    "eventos_extraidos": 1,
-   "eventos_decididos": 1,
+   "eventos_decididos": 0,
    "pendentes": 0,
-   "custo_rodada_usd": 0.019575,
-   "chamadas": 5,
+   "custo_rodada_usd": 0.003104,
+   "chamadas": 4,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.002967,
-    "claude-sonnet-5-5": 0.016608
+    "claude-haiku-5-5": 0.003104
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.0907,
-  "mes_usd": 2.0634,
+  "hoje_usd": 0.0938,
+  "mes_usd": 2.0665,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
