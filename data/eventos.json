@@ -2560,7 +2560,7 @@
   "resumo": "Os 16 municípios do Amapá decretaram situação de emergência por estiagem severa e incêndios florestais sob influência do El Niño. O estado registrou 3.252 focos de fogo ativo até 1º de dezembro, contra 765 no mesmo período de 2025, e o governo federal aprovou 18 planos de ação de emergência, somando R$ 19,12 milhões.",
   "titulo": "Amapá tem os 16 municípios em situação de emergência por estiagem e incêndios",
   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-  "atualizado_em": "2026-12-03T15:05:15-03:00",
+  "atualizado_em": "2026-12-05T16:03:09-03:00",
   "fontes": [
    {
     "id": "b5c6e6bfa49f",
@@ -2660,6 +2660,17 @@
     "visto_em": "2026-12-03T15:00:04-03:00",
     "evidencia": "Em decorrência dos incêndios e da estiagem, influenciados pelo El Niño, 16 municípios do Amapá declararam situação de emergência.",
     "tem_texto": true
+   },
+   {
+    "id": "004ed328e400",
+    "titulo": "Flagrantes de queimadas e prisão de homem com gasolina ampliam investigações em meio à pior crise de incêndios do Amapá",
+    "veiculo": "radioviramundo.com",
+    "site": "https://www.radioviramundo.com",
+    "url": "https://www.radioviramundo.com/news-flagrantes-de-queimadas-e-prisao-de-homem-com-gasolina-ampliam-investigacoes-em-meio-a-pior-crise-de-incendios-do-amapa",
+    "publicado_rss": "2026-12-05T18:33:56+00:00",
+    "visto_em": "2026-12-05T16:00:05-03:00",
+    "evidencia": "Os 16 municípios amapaenses estão sob situação de emergência reconhecida para enfrentamento dos incêndios e da estiagem.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -2673,11 +2684,13 @@
    "decreto|1600501",
    "outro|1600303",
    "decreto|AP|rio iratapuru",
-   "decreto|AP|"
+   "decreto|AP|",
+   "seca|1600402"
   ],
   "outros_locais": [
    "Oiapoque",
-   "Macapá"
+   "Macapá",
+   "Mazagão"
   ]
  },
  {
@@ -16619,6 +16632,58 @@
    "em": "2026-12-05T15:33:10-03:00",
    "publicar": false,
    "motivo": "O evento ocorreu em São Miguel, Açores (Portugal), fora do Brasil. A ficha confundiu o concelho da Lagoa, em Portugal, com um município brasileiro e deixou a UF vazia. Não atende à rubrica.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "284e681be40e",
+  "chave": "seca|1600402",
+  "secao": "agua_barragens",
+  "tipo_evento": "seca_estiagem",
+  "municipio": "Mazagão",
+  "uf": "AP",
+  "cod_ibge": "1600402",
+  "lat": -0.0668,
+  "lon": -51.9512,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": null,
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "situacao_de_emergencia",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "imediata",
+  "resumo": "Os 16 municípios do Amapá estão em situação de emergência por incêndios e estiagem, com o pior cenário de queimadas já registrado no estado, e a fumaça suspendeu aulas em Mazagão.",
+  "titulo": "Flagrantes de queimadas e prisão de homem com gasolina ampliam investigações em meio à pior crise de incêndios do Amapá",
+  "primeiro_visto_em": "2026-12-05T16:00:05-03:00",
+  "atualizado_em": "2026-12-05T16:03:06-03:00",
+  "fontes": [
+   {
+    "id": "004ed328e400",
+    "titulo": "Flagrantes de queimadas e prisão de homem com gasolina ampliam investigações em meio à pior crise de incêndios do Amapá",
+    "veiculo": "radioviramundo.com",
+    "site": "https://www.radioviramundo.com",
+    "url": "https://www.radioviramundo.com/news-flagrantes-de-queimadas-e-prisao-de-homem-com-gasolina-ampliam-investigacoes-em-meio-a-pior-crise-de-incendios-do-amapa",
+    "publicado_rss": "2026-12-05T18:33:56+00:00",
+    "visto_em": "2026-12-05T16:00:05-03:00",
+    "evidencia": "Os 16 municípios amapaenses estão sob situação de emergência reconhecida para enfrentamento dos incêndios e da estiagem.",
+    "tem_texto": true
+   }
+  ],
+  "status": "fundido em ce4d7649451e",
+  "confirmacao": {
+   "em": "2026-12-05T16:03:09-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta fato real e em curso no Brasil: estiagem severa e incêndios no Amapá, com situação de emergência reconhecida nos 16 municípios e fumaça afetando aulas em Mazagão. É o mesmo acontecimento do evento 1 (emergência estadual por estiagem e incêndios), sem fato novo distinto.",
    "gravidade_primeiro_leitor": 4
   }
  }
