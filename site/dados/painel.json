@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T17:33:17-03:00",
+ "gerado_em": "2026-12-05T18:03:28-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -3004,6 +3004,53 @@
      "publicado_rss": "2026-12-03T00:07:00+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "Coité do Nóia, no Agreste de Alagoas, teve a situação de emergência por estiagem reconhecida pelo Governo Federal."
+    }
+   ]
+  },
+  {
+   "id": "66e474c2c456",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva rápida causa alagamentos em Rondonópolis (MT), com bloqueio parcial na Avenida Médici",
+   "resumo": "Chuva rápida na tarde de sábado (5) provocou pontos de alagamento em Rondonópolis. Na Avenida Médici, o acúmulo de água dificultou a passagem de veículos, e moradores dizem que o problema é recorrente no local.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Rondonópolis",
+   "uf": "MT",
+   "cod_ibge": "5107602",
+   "lat": -16.5675,
+   "lon": -54.6848,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-05",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-05T18:00:06-03:00",
+   "atualizado_em": "2026-12-05T18:03:09-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Chuva rápida provoca alagamentos e dificulta passagem de veículos na Avenida Médici",
+     "veiculo": "Agora MT",
+     "url": "https://www.agoramt.com.br/2026/12/chuva-rapida-provoca-alagamentos-e-dificulta-passagem-de-veiculos-na-avenida-medici/",
+     "publicado_rss": "2026-12-05T20:31:17+00:00",
+     "visto_em": "2026-12-05T18:00:06-03:00",
+     "evidencia": "Uma chuva rápida registrada na tarde deste sábado (5) provocou pontos de alagamento em Rondonópolis."
     }
    ]
   },
@@ -6237,14 +6284,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-04T08:00:05-03:00",
-   "atualizado_em": "2026-12-05T17:04:05-03:00",
+   "atualizado_em": "2026-12-05T18:03:04-03:00",
    "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
+   "n_fontes": 3,
+   "n_veiculos": 3,
    "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
+   "com_evidencia": 3,
+   "com_texto": 3,
    "fontes": [
+    {
+     "titulo": "Cachorrinho nada contra a correnteza ao ser levado por enchente no Córrego Barrinha, em Rio Verde",
+     "veiculo": "Terra Brasil Notícias",
+     "url": "https://terrabrasilnoticias.com/2026/12/cachorrinho-nada-contra-a-correnteza-ao-ser-levado-por-enchente-no-corrego-barrinha-em-rio-verde/",
+     "publicado_rss": "2026-12-05T20:27:27+00:00",
+     "visto_em": "2026-12-05T18:00:06-03:00",
+     "evidencia": "O temporal provocou o transbordamento do Córrego Barrinha e causou danos às margens e a passarelas na região, com registro de erosões e interdição de trechos pela Defesa Civil e pela Agência Municipal de Trânsito."
+    },
     {
      "titulo": "Cachorrinho nada desesperado ao ser levado por enchente durante temporal em Rio Verde; vídeo",
      "veiculo": "G1",
@@ -7513,42 +7568,42 @@
   }
  ],
  "contagem": {
-  "publicados": 107,
+  "publicados": 108,
   "em_acompanhamento": 27,
-  "aguardando": 30
+  "aguardando": 31
  },
  "rodada": {
-  "ultima_rodada": "2026-12-05T17:30:05-03:00",
+  "ultima_rodada": "2026-12-05T18:00:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 29,
-   "itens_unicos": 21,
+   "itens_brutos": 35,
+   "itens_unicos": 24,
    "completa": true,
-   "novos": 5,
-   "descartes_filtro": 0
+   "novos": 8,
+   "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 5,
-   "passaram_passo1": 3,
-   "lidas_passo2": 3,
-   "eventos_extraidos": 1,
-   "eventos_decididos": 1,
+   "na_fila": 8,
+   "passaram_passo1": 4,
+   "lidas_passo2": 4,
+   "eventos_extraidos": 4,
+   "eventos_decididos": 3,
    "pendentes": 0,
-   "custo_rodada_usd": 0.014727,
-   "chamadas": 5,
+   "custo_rodada_usd": 0.024162,
+   "chamadas": 7,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.002727,
-    "claude-sonnet-5-5": 0.012
+    "claude-haiku-5-5": 0.002989,
+    "claude-sonnet-5-5": 0.021173
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.3539,
-  "mes_usd": 2.3266,
+  "hoje_usd": 0.3781,
+  "mes_usd": 2.3508,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
