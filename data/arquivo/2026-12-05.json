@@ -193,5 +193,57 @@
    "motivo": "A ANM divulgou em 03/12/2026 que a Barragem B5 em Itaituba (PA) passou do Nível de Emergência 2 para o 1 e segue em situação de emergência. A rubrica prevê barragem em nível de emergência como publicável. A redução indica melhora e não há rompimento, risco declarado nem evacuação, então a gravidade é 3, abaixo do 4 do primeiro leitor. Nenhum evento publicado trata da mesma barragem.",
    "gravidade_primeiro_leitor": 4
   }
+ },
+ {
+  "id": "b9182bd71eec",
+  "chave": "cheia|5005608",
+  "secao": "agua_barragens",
+  "tipo_evento": "cheia_inundacao",
+  "municipio": "Miranda",
+  "uf": "MS",
+  "cod_ibge": "5005608",
+  "lat": -20.1212,
+  "lon": -56.5962,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Miranda",
+  "data_evento": "2026-12-05",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 5,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": true,
+   "cota": "alerta",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "imediata",
+  "resumo": "O Rio Miranda amanheceu com 7,38 metros em Miranda (MS), acima da cota de emergência de 6,58 m, e continuava subindo, segundo a Defesa Civil. Cinco famílias foram retiradas de suas casas na área urbana e a Defesa Civil teme novos pedidos de auxílio.",
+  "titulo": "Rio Miranda acima da cota de emergência desaloja famílias em Miranda (MS)",
+  "primeiro_visto_em": "2026-12-05T14:30:05-03:00",
+  "atualizado_em": "2026-12-05T14:33:14-03:00",
+  "fontes": [
+   {
+    "id": "3ca1c4048818",
+    "titulo": "Rio Miranda continua subindo e agora expulsa famílias em Miranda",
+    "veiculo": "Correio do Estado",
+    "site": "https://correiodoestado.com.br",
+    "url": "https://correiodoestado.com.br/cidades/2026/12/05/rio-miranda-continua-subindo-e-agora-expulsa-familias-em-miranda.html",
+    "publicado_rss": "2026-12-05T17:15:00+00:00",
+    "visto_em": "2026-12-05T14:30:05-03:00",
+    "evidencia": "na quinta e sexta-feira foram retiradas cinco famílias de suas casas e o temor é de que novos pedidos de auxílio cheguem neste sábado",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-05T14:33:19-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta cheia real e em curso do Rio Miranda em Miranda (MS) em 05/12/2026, com cinco famílias retiradas de casa e rio acima da cota de emergência. O primeiro leitor errou a cota de emergência (6,58 m, não 7,38 m, que é o nível atual). O evento 5 trata do mesmo rio, mas é um boletim do Imasul com foco em Coxim e cotas, não o mesmo acontecimento de desalojamento em Miranda, então na dúvida respondo 0.",
+   "gravidade_primeiro_leitor": 4
+  }
  }
 ]

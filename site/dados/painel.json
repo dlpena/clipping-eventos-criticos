@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T14:03:18-03:00",
+ "gerado_em": "2026-12-05T14:33:19-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -545,6 +545,53 @@
      "publicado_rss": "2026-12-02T14:13:38+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "A Prefeitura de Jordão decretou estado de calamidade pública nas áreas do município afetadas pela seca."
+    }
+   ]
+  },
+  {
+   "id": "b9182bd71eec",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Miranda acima da cota de emergência desaloja famílias em Miranda (MS)",
+   "resumo": "O Rio Miranda amanheceu com 7,38 metros em Miranda (MS), acima da cota de emergência de 6,58 m, e continuava subindo, segundo a Defesa Civil. Cinco famílias foram retiradas de suas casas na área urbana e a Defesa Civil teme novos pedidos de auxílio.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Miranda",
+   "uf": "MS",
+   "cod_ibge": "5005608",
+   "lat": -20.1212,
+   "lon": -56.5962,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Miranda",
+   "data_evento": "2026-12-05",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 5,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-05T14:30:05-03:00",
+   "atualizado_em": "2026-12-05T14:33:14-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Rio Miranda continua subindo e agora expulsa famílias em Miranda",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/05/rio-miranda-continua-subindo-e-agora-expulsa-familias-em-miranda.html",
+     "publicado_rss": "2026-12-05T17:15:00+00:00",
+     "visto_em": "2026-12-05T14:30:05-03:00",
+     "evidencia": "na quinta e sexta-feira foram retiradas cinco famílias de suas casas e o temor é de que novos pedidos de auxílio cheguem neste sábado"
     }
    ]
   },
@@ -7425,18 +7472,18 @@
   }
  ],
  "contagem": {
-  "publicados": 106,
-  "em_acompanhamento": 25,
-  "aguardando": 29
+  "publicados": 107,
+  "em_acompanhamento": 26,
+  "aguardando": 30
  },
  "rodada": {
-  "ultima_rodada": "2026-12-05T14:00:05-03:00",
+  "ultima_rodada": "2026-12-05T14:30:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 42,
-   "itens_unicos": 33,
+   "itens_brutos": 35,
+   "itens_unicos": 29,
    "completa": true,
    "novos": 9,
    "descartes_filtro": 1
@@ -7446,20 +7493,21 @@
    "na_fila": 9,
    "passaram_passo1": 3,
    "lidas_passo2": 3,
-   "eventos_extraidos": 2,
-   "eventos_decididos": 1,
+   "eventos_extraidos": 3,
+   "eventos_decididos": 3,
    "pendentes": 0,
-   "custo_rodada_usd": 0.002784,
-   "chamadas": 4,
+   "custo_rodada_usd": 0.019758,
+   "chamadas": 5,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.002784
+    "claude-haiku-5-5": 0.0024,
+    "claude-sonnet-5-5": 0.017358
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.259,
-  "mes_usd": 2.2316,
+  "hoje_usd": 0.2787,
+  "mes_usd": 2.2514,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
