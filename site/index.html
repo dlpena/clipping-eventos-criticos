@@ -321,6 +321,9 @@ const hora = iso => iso ? new Date(iso).toLocaleTimeString("pt-BR", { timeZone: 
 const dia = iso => iso ? new Date(iso).toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit" }) : "";
 const diaChave = iso => new Date(iso).toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
 const quando = iso => diaChave(iso) === diaChave(S.dados.gerado_em) ? hora(iso) : dia(iso) + " " + hora(iso);
+const ms = iso => iso ? new Date(iso).getTime() : 0;
+// Evento que recebeu notícia nova depois de entrar mostra o horário dessa atualização.
+const atualizado = e => ms(e.atualizado_em) - ms(e.primeiro_visto_em) > 10 * 60000 ? "atualizado " + quando(e.atualizado_em) : quando(e.primeiro_visto_em);
 const local = e => [e.municipio, e.uf].filter(Boolean).join(", ") || "local não informado";
 const veiculos = e => e.fonte_unica ? "fonte única" : e.n_veiculos + " veículos";
 const visiveis = () => S.dados.eventos.filter(e => S.secao === "tudo" || e.secao === S.secao);
@@ -512,7 +515,8 @@ function desenharRegua() {
   }));
   const raias = $("raias");
   raias.replaceChildren(...[5, 4, 3].map(g => {
-    const itens = evs.filter(e => e.gravidade === g);
+    // Dentro da raia, a atualização mais recente (última notícia que entrou no evento) fica no topo.
+    const itens = evs.filter(e => e.gravidade === g).sort((a, b) => ms(b.atualizado_em) - ms(a.atualizado_em));
     const sec = el("section", { class: "raia r" + g },
       el("header", {}, el("div", { style: "display: flex; align-items: flex-end; gap: 14px" }, el("span", { class: "num", text: g }),
         el("div", {}, el("h2", { text: GRAV[g] }), el("small", { text: DEF[g] }))), el("span", { class: "qtd", text: itens.length + (itens.length === 1 ? " evento" : " eventos") })));
@@ -534,7 +538,7 @@ function cartao(e, hoje, ultima) {
   }
   const abrir = el("button", { type: "button", text: e.titulo });
   const art = el("article", { class: "cartao" },
-    el("div", { class: "cab" }, el("b", { text: local(e) }), novo ? el("span", { class: "novo", text: "ENTROU " + hora(e.primeiro_visto_em) }) : el("span", { text: quando(e.primeiro_visto_em) })),
+    el("div", { class: "cab" }, el("b", { text: local(e) }), novo ? el("span", { class: "novo", text: "ENTROU " + hora(e.primeiro_visto_em) }) : el("span", { text: atualizado(e) })),
     el("h3", {}, abrir),
     el("p", { class: "previa", text: e.resumo }),
     el("div", { class: "meta" }, el("span", { text: S.dados.secoes[e.secao] || e.secao }), el("span", { text: URG[e.urgencia] || e.urgencia }), el("span", { class: "forte", text: veiculos(e) })),
