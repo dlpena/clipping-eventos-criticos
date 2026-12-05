@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T10:34:25-03:00",
+ "gerado_em": "2026-12-05T11:03:32-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -545,17 +545,25 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-05T10:03:32-03:00",
+   "atualizado_em": "2026-12-05T11:03:04-03:00",
    "outros_locais": [
     "São Cristóvão",
     "Região Metropolitana de Aracaju"
    ],
-   "n_fontes": 35,
-   "n_veiculos": 16,
+   "n_fontes": 36,
+   "n_veiculos": 17,
    "fonte_unica": false,
-   "com_evidencia": 35,
-   "com_texto": 31,
+   "com_evidencia": 36,
+   "com_texto": 32,
    "fontes": [
+    {
+     "titulo": "Barragem do Poxim cai abaixo dos 17% pela primeira vez",
+     "veiculo": "www.sergipenoticias.com",
+     "url": "https://www.sergipenoticias.com/cotidiano/2026/12/45492/barragem-do-poxim-cai-abaixo-dos-17-pela-primeira-vez.html",
+     "publicado_rss": "2026-12-05T13:47:59+00:00",
+     "visto_em": "2026-12-05T11:00:05-03:00",
+     "evidencia": "A Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, atingiu 16,9% do seu volume útil, ficando, pela primeira vez, abaixo da marca de 17%."
+    },
     {
      "titulo": "Crise hídrica em Sergipe acende alerta para produção da indústria têxtil",
      "veiculo": "Fan F1",
@@ -7370,40 +7378,41 @@
  ],
  "contagem": {
   "publicados": 106,
-  "em_acompanhamento": 21,
-  "aguardando": 31
+  "em_acompanhamento": 22,
+  "aguardando": 30
  },
  "rodada": {
-  "ultima_rodada": "2026-12-05T10:30:06-03:00",
+  "ultima_rodada": "2026-12-05T11:00:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 45,
-   "itens_unicos": 37,
+   "itens_brutos": 52,
+   "itens_unicos": 40,
    "completa": true,
    "novos": 9,
-   "descartes_filtro": 1
+   "descartes_filtro": 3
   },
   "triagem": {
    "executada": true,
    "na_fila": 9,
-   "passaram_passo1": 4,
-   "lidas_passo2": 4,
-   "eventos_extraidos": 2,
-   "eventos_decididos": 1,
+   "passaram_passo1": 5,
+   "lidas_passo2": 5,
+   "eventos_extraidos": 5,
+   "eventos_decididos": 4,
    "pendentes": 0,
-   "custo_rodada_usd": 0.003556,
-   "chamadas": 5,
+   "custo_rodada_usd": 0.038614,
+   "chamadas": 9,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.003556
+    "claude-haiku-5-5": 0.003342,
+    "claude-sonnet-5-5": 0.035272
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.1252,
-  "mes_usd": 2.0979,
+  "hoje_usd": 0.1638,
+  "mes_usd": 2.1365,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
