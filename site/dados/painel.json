@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T09:03:19-03:00",
+ "gerado_em": "2026-12-05T09:33:50-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -517,75 +517,65 @@
    ]
   },
   {
-   "id": "08e838611278",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "contaminacao_de_agua",
-   "titulo": "Mancha verde de cianobactérias contamina rios em Anapu e Senador José Porfírio (PA)",
-   "resumo": "Proliferação de cianobactérias nos rios Bacajá, Xingu e no Igarapé Pariaxá deixou a água imprópria para beber, cozinhar e pescar na Volta Grande do Xingu. O MPF pediu à Justiça o fornecimento de água e alimentos a famílias indígenas e ribeirinhas.",
+   "id": "b87ad1b31f20",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Barra do Piraí (RJ) decreta situação de emergência após chuvas",
+   "resumo": "A prefeitura de Barra do Piraí decretou situação de emergência após 53 ocorrências em 23 bairros em quatro dias, principalmente deslizamentos e inundações. No bairro Caixa d'Água, 15 pessoas precisaram deixar suas casas.",
    "gravidade": 4,
    "urgencia": "imediata",
-   "municipio": "Anapu",
-   "uf": "PA",
-   "cod_ibge": "1500859",
-   "lat": -3.9972,
-   "lon": -51.3013,
+   "municipio": "Barra do Piraí",
+   "uf": "RJ",
+   "cod_ibge": "3300308",
+   "lat": -22.4257,
+   "lon": -43.913,
    "localizacao": "município",
-   "corpo_hidrico": "Rio Bacajá, Igarapé Pariaxá, Rio Xingu",
-   "data_evento": "2026-12-03",
+   "corpo_hidrico": "Rio Paraíba do Sul",
+   "data_evento": "2026-12-04",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
+    "desabrigados_ou_desalojados": 15,
     "decreto": "situacao_de_emergencia",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
-    "evacuacao": false,
+    "evacuacao": true,
     "cota": "nao_informada",
-    "abastecimento_interrompido": true,
+    "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-05T07:00:04-03:00",
-   "atualizado_em": "2026-12-05T09:03:19-03:00",
-   "outros_locais": [
-    "Santa Luzia do Pará"
-   ],
-   "n_fontes": 4,
-   "n_veiculos": 4,
+   "primeiro_visto_em": "2026-12-04T21:00:05-03:00",
+   "atualizado_em": "2026-12-05T09:33:50-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
    "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
+   "com_evidencia": 3,
+   "com_texto": 3,
    "fontes": [
     {
-     "titulo": "Mancha verde no Xingu: MPF pede na Justiça água limpa e comida para indígenas e ribeirinhos",
-     "veiculo": "Jornal Folha do Progresso",
-     "url": "https://news.folhadoprogresso.com.br/mancha-verde-no-xingu-mpf-pede-na-justica-agua-limpa-e-comida-para-indigenas-e-ribeirinhos/",
-     "publicado_rss": "2026-12-05T11:43:39+00:00",
-     "visto_em": "2026-12-05T09:00:04-03:00",
-     "evidencia": "A mancha é causada por uma proliferação massiva de cianobactérias, que deixa a água imprópria para beber, cozinhar, tomar banho e pescar."
+     "titulo": "Barra do Piraí decreta emergência após 53 ocorrências causadas pela chuva",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/05/barra-do-pirai-decreta-emergencia-apos-53-ocorrencias-causadas-pela-chuva.ghtml",
+     "publicado_rss": "2026-12-05T12:15:42+00:00",
+     "visto_em": "2026-12-05T09:30:07-03:00",
+     "evidencia": "Entre os locais afetados está o bairro Caixa d'Água, onde 15 pessoas precisaram deixar suas residências."
     },
     {
-     "titulo": "MPF pede fornecimento de água para indígenas afetados por mancha verde em rios no Pará",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/89385/mpf-pede-fornecimento-de-agua-para-indigenas-afetados-por-mancha-verde-em-rios-no-para",
-     "publicado_rss": "2026-12-05T03:51:15+00:00",
-     "visto_em": "2026-12-05T07:00:04-03:00",
-     "evidencia": "A mancha é causada por uma proliferação massiva de cianobactérias, o que torna a água imprópria para beber, cozinhar, tomar banho e pescar."
+     "titulo": "BP: Katia Miki decreta situação de emergência em áreas atingidas pela chuva",
+     "veiculo": "Diário do Vale",
+     "url": "https://diariodovale.com.br/cidade/bp-katia-miki-decreta-situacao-de-emergencia-em-areas-atingidas-pela-chuva/",
+     "publicado_rss": "2026-12-05T00:17:58+00:00",
+     "visto_em": "2026-12-04T21:30:05-03:00",
+     "evidencia": "No bairro Caixa D’Água, 15 pessoas precisaram deixar suas casas."
     },
     {
-     "titulo": "MPF exige água limpa urgente para indígenas após mancha verde no Rio Xingu",
-     "veiculo": "Capital Política",
-     "url": "https://capitalpolitica.com.br/mpf-agua-limpa-indigenas-xingu/",
-     "publicado_rss": "2026-12-05T04:03:46+00:00",
-     "visto_em": "2026-12-05T07:00:04-03:00",
-     "evidencia": "A medida torna-se necessária após o surgimento de uma densa mancha verde que comprometeu severamente os recursos hídricos do Rio Bacajá, do Igarapé Pariaxá e de trechos do Rio Xingu."
-    },
-    {
-     "titulo": "MPF aciona Justiça por água potável para indígenas no Pará: Mancha verde em rios Xingu e Bacajá preocupa",
-     "veiculo": "Povo na Rua",
-     "url": "https://povonarua.com.br/mpf-aciona-justica-por-agua-potavel-para-indigenas-no-para-mancha-verde-em-rios-xingu-e-bacaja-preocupa/",
-     "publicado_rss": "2026-12-05T04:00:38+00:00",
-     "visto_em": "2026-12-05T07:00:04-03:00",
-     "evidencia": "A contaminação é causada por uma proliferação massiva de cianobactérias, tornando a água imprópria para o consumo humano, preparo de alimentos, higiene pessoal e pesca."
+     "titulo": "Barra do Piraí decreta emergência após 53 ocorrências de chuva",
+     "veiculo": "Agenda do Poder",
+     "url": "https://agendadopoder.com.br/barra-do-pirai-decreta-emergencia-apos-53-ocorrencias-de-chuva/",
+     "publicado_rss": "2026-12-04T23:32:00+00:00",
+     "visto_em": "2026-12-04T21:00:05-03:00",
+     "evidencia": "A medida foi publicada no Boletim Municipal desta sexta-feira (4), após o registro de 53 ocorrências em 23 bairros e localidades em apenas quatro dias."
     }
    ]
   },
@@ -618,17 +608,25 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-05T07:04:28-03:00",
+   "atualizado_em": "2026-12-05T09:33:46-03:00",
    "outros_locais": [
     "São Cristóvão",
     "Região Metropolitana de Aracaju"
    ],
-   "n_fontes": 32,
-   "n_veiculos": 15,
+   "n_fontes": 33,
+   "n_veiculos": 16,
    "fonte_unica": false,
-   "com_evidencia": 32,
-   "com_texto": 28,
+   "com_evidencia": 33,
+   "com_texto": 29,
    "fontes": [
+    {
+     "titulo": "Governo acompanha situação da Barragem do Poxim e reforça ações para garantir abastecimento de água",
+     "veiculo": "Jornal do Dia",
+     "url": "https://jornaldodiase.com.br/governo-acompanha-situacao-da-barragem-do-poxim-e-reforca-acoes-para-garantir-abastecimento-de-agua/",
+     "publicado_rss": "2026-12-05T12:15:06+00:00",
+     "visto_em": "2026-12-05T09:30:07-03:00",
+     "evidencia": "A ampliação do racionamento integra o planejamento do Comitê Estadual de Gestão de Eventos Climáticos Extremos (Cegec) e mantém as interrupções noturnas, das 22h às 7h, em calendários diferenciados entre os municípios."
+    },
     {
      "titulo": "Barragem do Poxim cai abaixo dos 17% pela primeira vez e atinge 16,9% do volume útil",
      "veiculo": "Isto é Aracaju",
@@ -888,6 +886,79 @@
    ]
   },
   {
+   "id": "08e838611278",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "contaminacao_de_agua",
+   "titulo": "Mancha verde de cianobactérias contamina rios em Anapu e Senador José Porfírio (PA)",
+   "resumo": "Proliferação de cianobactérias nos rios Bacajá, Xingu e no Igarapé Pariaxá deixou a água imprópria para beber, cozinhar e pescar na Volta Grande do Xingu. O MPF pediu à Justiça o fornecimento de água e alimentos a famílias indígenas e ribeirinhas.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Anapu",
+   "uf": "PA",
+   "cod_ibge": "1500859",
+   "lat": -3.9972,
+   "lon": -51.3013,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Bacajá, Igarapé Pariaxá, Rio Xingu",
+   "data_evento": "2026-12-03",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-05T07:00:04-03:00",
+   "atualizado_em": "2026-12-05T09:03:19-03:00",
+   "outros_locais": [
+    "Santa Luzia do Pará"
+   ],
+   "n_fontes": 4,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Mancha verde no Xingu: MPF pede na Justiça água limpa e comida para indígenas e ribeirinhos",
+     "veiculo": "Jornal Folha do Progresso",
+     "url": "https://news.folhadoprogresso.com.br/mancha-verde-no-xingu-mpf-pede-na-justica-agua-limpa-e-comida-para-indigenas-e-ribeirinhos/",
+     "publicado_rss": "2026-12-05T11:43:39+00:00",
+     "visto_em": "2026-12-05T09:00:04-03:00",
+     "evidencia": "A mancha é causada por uma proliferação massiva de cianobactérias, que deixa a água imprópria para beber, cozinhar, tomar banho e pescar."
+    },
+    {
+     "titulo": "MPF pede fornecimento de água para indígenas afetados por mancha verde em rios no Pará",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/89385/mpf-pede-fornecimento-de-agua-para-indigenas-afetados-por-mancha-verde-em-rios-no-para",
+     "publicado_rss": "2026-12-05T03:51:15+00:00",
+     "visto_em": "2026-12-05T07:00:04-03:00",
+     "evidencia": "A mancha é causada por uma proliferação massiva de cianobactérias, o que torna a água imprópria para beber, cozinhar, tomar banho e pescar."
+    },
+    {
+     "titulo": "MPF exige água limpa urgente para indígenas após mancha verde no Rio Xingu",
+     "veiculo": "Capital Política",
+     "url": "https://capitalpolitica.com.br/mpf-agua-limpa-indigenas-xingu/",
+     "publicado_rss": "2026-12-05T04:03:46+00:00",
+     "visto_em": "2026-12-05T07:00:04-03:00",
+     "evidencia": "A medida torna-se necessária após o surgimento de uma densa mancha verde que comprometeu severamente os recursos hídricos do Rio Bacajá, do Igarapé Pariaxá e de trechos do Rio Xingu."
+    },
+    {
+     "titulo": "MPF aciona Justiça por água potável para indígenas no Pará: Mancha verde em rios Xingu e Bacajá preocupa",
+     "veiculo": "Povo na Rua",
+     "url": "https://povonarua.com.br/mpf-aciona-justica-por-agua-potavel-para-indigenas-no-para-mancha-verde-em-rios-xingu-e-bacaja-preocupa/",
+     "publicado_rss": "2026-12-05T04:00:38+00:00",
+     "visto_em": "2026-12-05T07:00:04-03:00",
+     "evidencia": "A contaminação é causada por uma proliferação massiva de cianobactérias, tornando a água imprópria para o consumo humano, preparo de alimentos, higiene pessoal e pesca."
+    }
+   ]
+  },
+  {
    "id": "568d210598dd",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -979,61 +1050,6 @@
      "publicado_rss": "2026-12-02T18:04:14+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "A cheia do Rio Paraibuna causou destruição e deixou centenas de pessoas desalojadas."
-    }
-   ]
-  },
-  {
-   "id": "b87ad1b31f20",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Barra do Piraí (RJ) decreta situação de emergência após chuvas",
-   "resumo": "A prefeitura de Barra do Piraí decretou situação de emergência após 53 ocorrências em 23 bairros em quatro dias, principalmente deslizamentos e inundações. No bairro Caixa d'Água, 15 pessoas precisaram deixar suas casas.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Barra do Piraí",
-   "uf": "RJ",
-   "cod_ibge": "3300308",
-   "lat": -22.4257,
-   "lon": -43.913,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Paraíba do Sul",
-   "data_evento": "2026-12-04",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 15,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-04T21:00:05-03:00",
-   "atualizado_em": "2026-12-04T21:34:11-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "BP: Katia Miki decreta situação de emergência em áreas atingidas pela chuva",
-     "veiculo": "Diário do Vale",
-     "url": "https://diariodovale.com.br/cidade/bp-katia-miki-decreta-situacao-de-emergencia-em-areas-atingidas-pela-chuva/",
-     "publicado_rss": "2026-12-05T00:17:58+00:00",
-     "visto_em": "2026-12-04T21:30:05-03:00",
-     "evidencia": "No bairro Caixa D’Água, 15 pessoas precisaram deixar suas casas."
-    },
-    {
-     "titulo": "Barra do Piraí decreta emergência após 53 ocorrências de chuva",
-     "veiculo": "Agenda do Poder",
-     "url": "https://agendadopoder.com.br/barra-do-pirai-decreta-emergencia-apos-53-ocorrencias-de-chuva/",
-     "publicado_rss": "2026-12-04T23:32:00+00:00",
-     "visto_em": "2026-12-04T21:00:05-03:00",
-     "evidencia": "A medida foi publicada no Boletim Municipal desta sexta-feira (4), após o registro de 53 ocorrências em 23 bairros e localidades em apenas quatro dias."
     }
    ]
   },
@@ -2002,16 +2018,32 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:56:49-03:00",
-   "atualizado_em": "2026-12-04T21:03:20-03:00",
+   "atualizado_em": "2026-12-05T09:33:38-03:00",
    "outros_locais": [
     "Manaus"
    ],
-   "n_fontes": 27,
-   "n_veiculos": 25,
+   "n_fontes": 29,
+   "n_veiculos": 27,
    "fonte_unica": false,
-   "com_evidencia": 27,
-   "com_texto": 27,
+   "com_evidencia": 29,
+   "com_texto": 29,
    "fontes": [
+    {
+     "titulo": "Praia da Ponta Negra segue proibida para banho e terá novas placas de alerta em Manaus",
+     "veiculo": "O Chefão da Notícia",
+     "url": "https://ochefaodanoticia.com.br/manaus/praia-da-ponta-negra-segue-proibida-para-banho-e-tera-novas-placas-de-alerta-em-manaus/",
+     "publicado_rss": "2026-12-05T12:14:23+00:00",
+     "visto_em": "2026-12-05T09:30:07-03:00",
+     "evidencia": "A restrição está em vigor desde 20 de novembro e foi adotada por causa das condições do rio Negro e dos riscos identificados no leito submerso."
+    },
+    {
+     "titulo": "Seca no AM obriga agricultor a caminhar 40 minutos por comida",
+     "veiculo": "Opinião em Pauta",
+     "url": "https://opiniaoempauta.com.br/seca-no-am-obriga-agricultor-a-caminhar-40-minutos-por-comida/",
+     "publicado_rss": "2026-12-05T12:24:00+00:00",
+     "visto_em": "2026-12-05T09:30:07-03:00",
+     "evidencia": "De acordo com a Defesa Civil do Amazonas, 55 municípios estão em situação de emergência por causa da seca."
+    },
     {
      "titulo": "No Amazonas, seca isola dezenas de comunidades ribeirinhas às margens do Rio Negro",
      "veiculo": "G1",
@@ -6009,6 +6041,61 @@
    ]
   },
   {
+   "id": "de5490cc9ddb",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva provoca alagamentos em 19 pontos de Mogi Guaçu (SP)",
+   "resumo": "Chuva de 98,6 mm em cinco horas na noite de 30/11 causou alagamentos em 19 pontos de Mogi Guaçu, com transbordamento de córregos, segundo a Defesa Civil. Não houve vítimas, desabrigados nem desalojados, e a represa da PCH Cachoeira de Cima está em 56,97%, dentro da margem de segurança.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Mogi Guaçu",
+   "uf": "SP",
+   "cod_ibge": "3530706",
+   "lat": -22.2321,
+   "lon": -47.029,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Mogi Guaçu",
+   "data_evento": "2026-11-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
+   "atualizado_em": "2026-12-05T09:33:15-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Chuva deixa dezenas de pontos de alagamento e muita destruição",
+     "veiculo": "Gazeta Guaçuana",
+     "url": "https://www.gazetaguacuana.com.br/chuva-deixa-dezenas-de-pontos-de-alagamento-e-muita-destruicao/",
+     "publicado_rss": "2026-12-05T12:00:51+00:00",
+     "visto_em": "2026-12-05T09:30:07-03:00",
+     "evidencia": "O temporal registrado na noite de segunda-feira (30) provocou alagamentos em 19 pontos de Mogi Guaçu, atingindo ruas, avenidas, prédios públicos e áreas rurais."
+    },
+    {
+     "titulo": "Mogi Guaçu: Chuva mais forte e intensa do ano provoca alagamentos em 19 pontos da cidade",
+     "veiculo": "O Regional Net",
+     "url": "https://oregional.net/mogi-guacu-chuva-mais-forte-e-intensa-do-ano-provoca-alagamentos-em-19-pontos-da-cidade-208035",
+     "publicado_rss": "2026-12-02T17:06:27+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A forte chuva registrada na noite desta segunda-feira, 30 de novembro, mobilizou equipes da Secretaria de Segurança Pública e da Defesa Civil de Mogi Guaçu para monitorar 19 pontos com ocorrências de alagamento em diferentes regiões da cidade."
+    }
+   ]
+  },
+  {
    "id": "05f01744fc65",
    "secao": "agua_barragens",
    "tipo_evento": "barragem",
@@ -6585,53 +6672,6 @@
      "publicado_rss": "2026-12-03T11:00:23+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "A cheia do Ribeirão Claro causou apreensão e medo para moradores do Jardim Conduta, em Rio Claro, na noite de terça-feira (1º), após as águas avançarem pelo bairro, principalmente nas Ruas P6 e P5."
-    }
-   ]
-  },
-  {
-   "id": "de5490cc9ddb",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva provoca alagamentos em 19 pontos de Mogi Guaçu (SP)",
-   "resumo": "Chuva de 98,6 mm em cinco horas na noite de 30/11 causou alagamentos em 19 pontos de Mogi Guaçu, com transbordamento de córregos, segundo a Defesa Civil. Não houve vítimas, desabrigados nem desalojados, e a represa da PCH Cachoeira de Cima está em 56,97%, dentro da margem de segurança.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Mogi Guaçu",
-   "uf": "SP",
-   "cod_ibge": "3530706",
-   "lat": -22.2321,
-   "lon": -47.029,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Mogi Guaçu",
-   "data_evento": "2026-11-30",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-03T11:15:38-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Mogi Guaçu: Chuva mais forte e intensa do ano provoca alagamentos em 19 pontos da cidade",
-     "veiculo": "O Regional Net",
-     "url": "https://oregional.net/mogi-guacu-chuva-mais-forte-e-intensa-do-ano-provoca-alagamentos-em-19-pontos-da-cidade-208035",
-     "publicado_rss": "2026-12-02T17:06:27+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A forte chuva registrada na noite desta segunda-feira, 30 de novembro, mobilizou equipes da Secretaria de Segurança Pública e da Defesa Civil de Mogi Guaçu para monitorar 19 pontos com ocorrências de alagamento em diferentes regiões da cidade."
     }
    ]
   },
@@ -7294,36 +7334,36 @@
   "aguardando": 31
  },
  "rodada": {
-  "ultima_rodada": "2026-12-05T09:00:04-03:00",
+  "ultima_rodada": "2026-12-05T09:30:07-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 24,
-   "itens_unicos": 20,
+   "itens_brutos": 37,
+   "itens_unicos": 30,
    "completa": true,
-   "novos": 4,
-   "descartes_filtro": 0
+   "novos": 14,
+   "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 4,
-   "passaram_passo1": 3,
-   "lidas_passo2": 3,
-   "eventos_extraidos": 1,
+   "na_fila": 14,
+   "passaram_passo1": 7,
+   "lidas_passo2": 7,
+   "eventos_extraidos": 5,
    "eventos_decididos": 0,
    "pendentes": 0,
-   "custo_rodada_usd": 0.003104,
-   "chamadas": 4,
+   "custo_rodada_usd": 0.00573,
+   "chamadas": 8,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.003104
+    "claude-haiku-5-5": 0.00573
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.0938,
-  "mes_usd": 2.0665,
+  "hoje_usd": 0.0995,
+  "mes_usd": 2.0722,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
