@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T11:03:32-03:00",
+ "gerado_em": "2026-12-05T11:33:12-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-04T19:03:21-03:00",
+   "atualizado_em": "2026-12-05T11:33:12-03:00",
    "outros_locais": [],
-   "n_fontes": 13,
+   "n_fontes": 14,
    "n_veiculos": 10,
    "fonte_unica": false,
-   "com_evidencia": 13,
-   "com_texto": 12,
+   "com_evidencia": 14,
+   "com_texto": 13,
    "fontes": [
+    {
+     "titulo": "Comerciantes fazem baldeação de cargas para manter abastecimento de Murtinho",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/comerciantes-fazem-baldeacao-de-cargas-para-manter-abastecimento-de-murtinho",
+     "publicado_rss": "2026-12-05T13:57:00+00:00",
+     "visto_em": "2026-12-05T11:30:06-03:00",
+     "evidencia": "Com a principal ligação rodoviária de Porto Murtinho interditada, comerciantes do município estão recorrendo à baldeação de cargas, transferindo mercadorias entre veículos, para manter o abastecimento dos estabelecimentos."
+    },
     {
      "titulo": "Força-tarefa leva 400 cestas básicas e medicamentos a Porto Murtinho",
      "veiculo": "Campo Grande News",
@@ -7382,37 +7390,37 @@
   "aguardando": 30
  },
  "rodada": {
-  "ultima_rodada": "2026-12-05T11:00:05-03:00",
+  "ultima_rodada": "2026-12-05T11:30:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 52,
-   "itens_unicos": 40,
+   "itens_brutos": 46,
+   "itens_unicos": 33,
    "completa": true,
-   "novos": 9,
+   "novos": 6,
    "descartes_filtro": 3
   },
   "triagem": {
    "executada": true,
-   "na_fila": 9,
-   "passaram_passo1": 5,
-   "lidas_passo2": 5,
-   "eventos_extraidos": 5,
-   "eventos_decididos": 4,
+   "na_fila": 6,
+   "passaram_passo1": 2,
+   "lidas_passo2": 2,
+   "eventos_extraidos": 1,
+   "eventos_decididos": 1,
    "pendentes": 0,
-   "custo_rodada_usd": 0.038614,
-   "chamadas": 9,
+   "custo_rodada_usd": 0.02108,
+   "chamadas": 4,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.003342,
-    "claude-sonnet-5-5": 0.035272
+    "claude-haiku-5-5": 0.002108,
+    "claude-sonnet-5-5": 0.018972
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.1638,
-  "mes_usd": 2.1365,
+  "hoje_usd": 0.1849,
+  "mes_usd": 2.1576,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }

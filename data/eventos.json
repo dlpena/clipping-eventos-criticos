@@ -1447,7 +1447,7 @@
   "resumo": "Nova enxurrada em 2 de dezembro destruiu o desvio emergencial e a passarela na BR-267, e Porto Murtinho voltou a ficar praticamente isolada por terra. O município está em calamidade pública desde 21 de novembro, com alagamento de cerca de 40% da área urbana, 21 desabrigados e 90 famílias desalojadas.",
   "titulo": "Enxurrada destrói desvio da BR-267 e isola Porto Murtinho (MS) em calamidade",
   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-  "atualizado_em": "2026-12-04T19:03:21-03:00",
+  "atualizado_em": "2026-12-05T11:33:12-03:00",
   "fontes": [
    {
     "id": "c2ed995bdcf3",
@@ -1591,6 +1591,17 @@
     "visto_em": "2026-12-04T19:00:05-03:00",
     "evidencia": "A cidade teve 40% de sua área alagada e dezenas de familias desabrigadas, além disso, a rodovia federal BR-267, principal rota de acesso, teve um trecho desmoronado, deixando a cidade isolada.",
     "tem_texto": true
+   },
+   {
+    "id": "5bd4ebb60d8a",
+    "titulo": "Comerciantes fazem baldeação de cargas para manter abastecimento de Murtinho",
+    "veiculo": "Campo Grande News",
+    "site": "https://www.campograndenews.com.br",
+    "url": "https://www.campograndenews.com.br/brasil/cidades/comerciantes-fazem-baldeacao-de-cargas-para-manter-abastecimento-de-murtinho",
+    "publicado_rss": "2026-12-05T13:57:00+00:00",
+    "visto_em": "2026-12-05T11:30:06-03:00",
+    "evidencia": "Com a principal ligação rodoviária de Porto Murtinho interditada, comerciantes do município estão recorrendo à baldeação de cargas, transferindo mercadorias entre veículos, para manter o abastecimento dos estabelecimentos.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -1601,7 +1612,8 @@
    "gravidade_primeiro_leitor": 5
   },
   "chaves_extras": [
-   "decreto|5006903"
+   "decreto|5006903",
+   "agua|5006903"
   ],
   "outros_locais": []
  },
@@ -16006,5 +16018,57 @@
   ],
   "status": "monitorar",
   "confirmacao": null
+ },
+ {
+  "id": "15492dec8ad9",
+  "chave": "agua|5006903",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Porto Murtinho",
+  "uf": "MS",
+  "cod_ibge": "5006903",
+  "lat": -21.226,
+  "lon": -57.3841,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Paraguai",
+  "data_evento": "2026-12-05",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "situacao_de_emergencia",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "imediata",
+  "resumo": "Com a BR-267 interditada pelas cheias do Rio Paraguai, comerciantes de Porto Murtinho (MS) fazem baldeação de cargas para manter o abastecimento, em cidade em situação de emergência desde 21 de novembro.",
+  "titulo": "Comerciantes fazem baldeação de cargas para manter abastecimento de Murtinho",
+  "primeiro_visto_em": "2026-12-05T11:30:06-03:00",
+  "atualizado_em": "2026-12-05T11:33:04-03:00",
+  "fontes": [
+   {
+    "id": "5bd4ebb60d8a",
+    "titulo": "Comerciantes fazem baldeação de cargas para manter abastecimento de Murtinho",
+    "veiculo": "Campo Grande News",
+    "site": "https://www.campograndenews.com.br",
+    "url": "https://www.campograndenews.com.br/brasil/cidades/comerciantes-fazem-baldeacao-de-cargas-para-manter-abastecimento-de-murtinho",
+    "publicado_rss": "2026-12-05T13:57:00+00:00",
+    "visto_em": "2026-12-05T11:30:06-03:00",
+    "evidencia": "Com a principal ligação rodoviária de Porto Murtinho interditada, comerciantes do município estão recorrendo à baldeação de cargas, transferindo mercadorias entre veículos, para manter o abastecimento dos estabelecimentos.",
+    "tem_texto": true
+   }
+  ],
+  "status": "fundido em b8fad4b9da14",
+  "confirmacao": {
+   "em": "2026-12-05T11:33:12-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato real e atual em Porto Murtinho (MS): cidade em emergência desde 21/11, BR-267 interditada pelas cheias do Rio Paraguai e abastecimento comercial por baldeação. Não há falta de água nem colapso de captação, então a ficha exagera ao classificar como falta de água. É o mesmo acontecimento do evento 2, o isolamento de Porto Murtinho pela BR-267.",
+   "gravidade_primeiro_leitor": 4
+  }
  }
 ]
