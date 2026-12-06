@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T16:33:22-03:00",
+ "gerado_em": "2026-12-06T17:03:11-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -516,14 +516,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-05T14:30:05-03:00",
-   "atualizado_em": "2026-12-06T14:33:27-03:00",
+   "atualizado_em": "2026-12-06T17:03:02-03:00",
    "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
+   "n_fontes": 3,
+   "n_veiculos": 3,
    "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
+   "com_evidencia": 3,
+   "com_texto": 3,
    "fontes": [
+    {
+     "titulo": "Cheia do rio avança e já ameaça atingir áreas urbanas em Miranda",
+     "veiculo": "O Pantaneiro",
+     "url": "https://www.opantaneiro.com.br/miranda/2026/12/06/cheia-do-rio-avanca-e-ja-ameaca-atingir-areas-urbanas-em-miranda.html",
+     "publicado_rss": "2026-12-06T18:19:00+00:00",
+     "visto_em": "2026-12-06T17:00:03-03:00",
+     "evidencia": "Rio permanece acima da cota de emergência, Pantanal está alagado e água que desce da região de Águas do Miranda começa a chegar à cidade, aumentando o risco para famílias ribeirinhas."
+    },
     {
      "titulo": "Cheia no Pantanal de MS transforma estrada em rio e obriga ribeirinhos a trocar carros por barcos",
      "veiculo": "G1",
@@ -6066,41 +6074,40 @@
  ],
  "contagem": {
   "publicados": 79,
-  "em_acompanhamento": 17,
+  "em_acompanhamento": 18,
   "aguardando": 16
  },
  "rodada": {
-  "ultima_rodada": "2026-12-06T16:30:03-03:00",
+  "ultima_rodada": "2026-12-06T17:00:03-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 26,
+   "itens_brutos": 29,
    "itens_unicos": 23,
    "completa": true,
-   "novos": 6,
+   "novos": 5,
    "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 6,
+   "na_fila": 5,
    "passaram_passo1": 3,
    "lidas_passo2": 3,
-   "eventos_extraidos": 3,
-   "eventos_decididos": 2,
+   "eventos_extraidos": 2,
+   "eventos_decididos": 1,
    "pendentes": 0,
-   "custo_rodada_usd": 0.019581,
-   "chamadas": 5,
+   "custo_rodada_usd": 0.002356,
+   "chamadas": 4,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.003009,
-    "claude-sonnet-5-5": 0.016572
+    "claude-haiku-5-5": 0.002356
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.1996,
-  "mes_usd": 2.6687,
+  "hoje_usd": 0.202,
+  "mes_usd": 2.6711,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
