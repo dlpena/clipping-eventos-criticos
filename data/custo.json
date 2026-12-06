@@ -97,18 +97,26 @@
    }
   },
   "2026-12-06": {
-   "usd": 0.006444,
-   "chamadas": 9,
+   "usd": 0.027953,
+   "chamadas": 12,
    "por_modelo": {
-    "claude-haiku-5-5": 0.006444
+    "claude-haiku-5-5": 0.008025,
+    "claude-sonnet-5-5": 0.019928
    },
    "tokens": {
     "claude-haiku-5-5": {
-     "chamadas": 9,
-     "entrada": 18045,
-     "saida": 7094,
+     "chamadas": 11,
+     "entrada": 21379,
+     "saida": 7942,
      "cache_leitura": 26926,
-     "cache_escrita": 6591
+     "cache_escrita": 13182
+    },
+    "claude-sonnet-5-5": {
+     "chamadas": 1,
+     "entrada": 4464,
+     "saida": 352,
+     "cache_leitura": 0,
+     "cache_escrita": 2992
     }
    }
   }
