@@ -7474,14 +7474,14 @@
    "evacuacao": false,
    "cota": "nao_informada",
    "abastecimento_interrompido": false,
-   "alerta": "aviso_meteorologico"
+   "alerta": "risco_localizado"
   },
-  "gravidade": 2,
-  "urgencia": "acompanhamento",
-  "resumo": "Alerta de chuvas intensas em Manaus (AM) até 13h, sem registro de impacto no texto disponível.",
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Defesa Civil emitiu alerta severo de risco de deslizamentos e alagamentos em Manaus (AM) neste domingo, sem registros confirmados de ocorrências até o momento.",
   "titulo": "Manaus (AM): alerta de chuvas intensas até 13h; veja recomendações",
   "primeiro_visto_em": "2026-12-03T11:56:49-03:00",
-  "atualizado_em": "2026-12-05T14:03:12-03:00",
+  "atualizado_em": "2026-12-06T08:33:06-03:00",
   "fontes": [
    {
     "id": "a6bfae054495",
@@ -7504,10 +7504,26 @@
     "visto_em": "2026-12-05T14:00:05-03:00",
     "evidencia": "A Defesa Civil emitiu um alerta severo para chuva intensa em Manaus neste sábado (5).",
     "tem_texto": true
+   },
+   {
+    "id": "d59e621c072c",
+    "titulo": "Defesa Civil emite alerta severo para deslizamentos e alagamentos em Manaus",
+    "veiculo": "AM POST",
+    "site": "https://ampost.com.br",
+    "url": "https://ampost.com.br/manaus/defesa-civil-emite-alerta-severo-para-deslizamentos-e-alagamentos-em-manaus/",
+    "publicado_rss": "2026-12-06T11:27:24+00:00",
+    "visto_em": "2026-12-06T08:30:07-03:00",
+    "evidencia": "Moradores receberam notificações diretamente nos celulares sobre risco severo de deslizamentos de terra e alagamentos na capital amazonense.",
+    "tem_texto": true
    }
   ],
-  "status": "monitorar",
-  "confirmacao": null
+  "status": "barrado na confirmação",
+  "confirmacao": {
+   "em": "2026-12-06T08:33:10-03:00",
+   "publicar": false,
+   "motivo": "Os textos relatam apenas alertas da Defesa Civil por celular para chuva intensa em toda a área urbana de Manaus, sem fato ocorrido. A própria notícia do AM POST diz que os avisos não confirmam deslizamentos ou alagamentos. Pela rubrica, é aviso meteorológico genérico (gravidade no máximo 2), não risco localizado em rio ou barragem. A ficha ainda mistura datas (3, 5 e 6/12) e a notícia do Diário do Estado está sem texto.",
+   "gravidade_primeiro_leitor": 3
+  }
  },
  {
   "id": "365f419390ff",
