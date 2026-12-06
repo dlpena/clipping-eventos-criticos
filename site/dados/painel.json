@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T15:33:28-03:00",
+ "gerado_em": "2026-12-06T16:03:10-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -2399,16 +2399,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-06T14:30:03-03:00",
-   "atualizado_em": "2026-12-06T14:33:55-03:00",
+   "atualizado_em": "2026-12-06T16:03:10-03:00",
    "outros_locais": [
     "Região Metropolitana de Belo Horizonte"
    ],
-   "n_fontes": 2,
-   "n_veiculos": 2,
+   "n_fontes": 3,
+   "n_veiculos": 3,
    "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
+   "com_evidencia": 3,
+   "com_texto": 3,
    "fontes": [
+    {
+     "titulo": "Mais de 100 bairros da Grande BH podem ficar sem água neste domingo (6); veja quais",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/mais-de-100-bairros-da-grande-bh-podem-ficar-sem-agua-neste-domingo-6-veja-quais/",
+     "publicado_rss": "2026-12-06T18:46:54+00:00",
+     "visto_em": "2026-12-06T16:00:04-03:00",
+     "evidencia": "Dezenas de bairros da Região Metropolitana de Belo Horizonte podem ficar sem água neste domingo (6) em razão de uma manutenção operacional emergencial da Companhia de Saneamento de Minas Gerais (Copasa)."
+    },
     {
      "titulo": "Falta de água atinge dezenas de bairros da Grande BH neste domingo",
      "veiculo": "O Tempo",
@@ -6040,41 +6048,40 @@
  ],
  "contagem": {
   "publicados": 79,
-  "em_acompanhamento": 18,
-  "aguardando": 16
+  "em_acompanhamento": 17,
+  "aguardando": 15
  },
  "rodada": {
-  "ultima_rodada": "2026-12-06T15:30:04-03:00",
+  "ultima_rodada": "2026-12-06T16:00:04-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
    "itens_brutos": 26,
-   "itens_unicos": 22,
+   "itens_unicos": 25,
    "completa": true,
-   "novos": 7,
+   "novos": 8,
    "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 7,
-   "passaram_passo1": 5,
-   "lidas_passo2": 5,
-   "eventos_extraidos": 3,
-   "eventos_decididos": 1,
+   "na_fila": 8,
+   "passaram_passo1": 2,
+   "lidas_passo2": 2,
+   "eventos_extraidos": 1,
+   "eventos_decididos": 0,
    "pendentes": 0,
-   "custo_rodada_usd": 0.019245,
-   "chamadas": 7,
+   "custo_rodada_usd": 0.002554,
+   "chamadas": 3,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.003287,
-    "claude-sonnet-5-5": 0.015958
+    "claude-haiku-5-5": 0.002554
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.1775,
-  "mes_usd": 2.6466,
+  "hoje_usd": 0.18,
+  "mes_usd": 2.6491,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
