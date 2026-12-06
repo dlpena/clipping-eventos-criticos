@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T19:03:19-03:00",
+ "gerado_em": "2026-12-06T19:32:01-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -437,6 +437,53 @@
      "publicado_rss": "2026-12-02T18:34:41+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "Cidade isolada do Acre decreta calamidade pública por conta da seca"
+    }
+   ]
+  },
+  {
+   "id": "747d469d7f56",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Rompimento de adutora em Porto da Folha (SE) interrompe abastecimento em sete municípios",
+   "resumo": "O rompimento de uma adutora em Porto da Folha interrompeu o abastecimento em Nossa Senhora da Glória, Carira, São Miguel do Aleixo, Nossa Senhora Aparecida, Frei Paulo, Pedra Mole e Pinhão, além de zonas rurais de Feira Nova, Porto da Folha e Ribeirópolis. Uma residência desabou parcialmente e um carro foi atingido; a Iguá prevê concluir os reparos até as 22h de domingo e restabelecer o fornecimento em até 24 horas depois na região central de Nossa Senhora da Glória.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Porto da Folha",
+   "uf": "SE",
+   "cod_ibge": "2805604",
+   "lat": -9.9137,
+   "lon": -37.4224,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-06T19:30:03-03:00",
+   "atualizado_em": "2026-12-06T19:31:58-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Governador em exercício acompanha reparos na adutora em Porto da Folha e reforça atenção do Governo de Sergipe à população",
+     "veiculo": "reconcavobahia.com.br",
+     "url": "https://reconcavobahia.com.br/noticia/61670/governador-em-exercicio-acompanha-reparos-na-adutora-em-porto-da-folha-e-reforca-atencao-do-governo-de-sergipe-a-populacao",
+     "publicado_rss": "2026-12-06T21:01:03+00:00",
+     "visto_em": "2026-12-06T19:30:03-03:00",
+     "evidencia": "Segundo a concessionária, o rompimento provocou a interrupção do abastecimento de água nos municípios de Nossa Senhora da Glória, Carira, São Miguel do Aleixo, Nossa Senhora Aparecida, Frei Paulo, Pedra Mole e Pinhão, além das zonas rurais de Feira Nova, Porto da Folha e Ribeirópolis."
     }
    ]
   },
@@ -5948,42 +5995,42 @@
   }
  ],
  "contagem": {
-  "publicados": 76,
+  "publicados": 77,
   "em_acompanhamento": 17,
   "aguardando": 15
  },
  "rodada": {
-  "ultima_rodada": "2026-12-06T19:00:03-03:00",
+  "ultima_rodada": "2026-12-06T19:30:03-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 25,
-   "itens_unicos": 20,
+   "itens_brutos": 19,
+   "itens_unicos": 17,
    "completa": true,
-   "novos": 7,
-   "descartes_filtro": 1
+   "novos": 3,
+   "descartes_filtro": 0
   },
   "triagem": {
    "executada": true,
-   "na_fila": 7,
-   "passaram_passo1": 4,
-   "lidas_passo2": 4,
-   "eventos_extraidos": 3,
-   "eventos_decididos": 2,
+   "na_fila": 3,
+   "passaram_passo1": 1,
+   "lidas_passo2": 1,
+   "eventos_extraidos": 1,
+   "eventos_decididos": 1,
    "pendentes": 0,
-   "custo_rodada_usd": 0.023266,
-   "chamadas": 7,
+   "custo_rodada_usd": 0.017342,
+   "chamadas": 3,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.002477,
-    "claude-sonnet-5-5": 0.020789
+    "claude-haiku-5-5": 0.001402,
+    "claude-sonnet-5-5": 0.01594
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.2309,
-  "mes_usd": 2.7,
+  "hoje_usd": 0.2482,
+  "mes_usd": 2.7173,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
