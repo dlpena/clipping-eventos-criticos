@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T13:03:55-03:00",
+ "gerado_em": "2026-12-06T13:33:24-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -5769,6 +5769,53 @@
    ]
   },
   {
+   "id": "0a4ffdf8b726",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Barragem seca em Lages do Caldeirão, em Palmeira dos Índios (AL), e prefeitura abastece cisternas",
+   "resumo": "A barragem que atendia a comunidade Lages do Caldeirão, em Palmeira dos Índios (AL), secou. A prefeitura fez uma ação da Operação Pipa e abasteceu as cisternas de cerca de 500 famílias, e a Defesa Civil prepara ampliar o atendimento a outras comunidades rurais.",
+   "gravidade": 3,
+   "urgencia": "acompanhamento",
+   "municipio": "Palmeira dos Índios",
+   "uf": "AL",
+   "cod_ibge": "2706307",
+   "lat": -9.4182,
+   "lon": -36.6057,
+   "localizacao": "município",
+   "corpo_hidrico": "barragem que atendia a comunidade Lages do Caldeirão",
+   "data_evento": "2026-12-05",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-06T13:30:04-03:00",
+   "atualizado_em": "2026-12-06T13:33:17-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Prefeitura de Palmeira realiza ação e abastece cisternas de cerca de 500 famílias em Lages do Caldeirão",
+     "veiculo": "al1.com.br",
+     "url": "https://al1.com.br/noticias/noticias/213837-prefeitura-de-palmeira-realiza-acao-e-abastece-cisternas-de-cerca-de-500-familias-em-lages-do-caldeirao",
+     "publicado_rss": "2026-12-06T16:03:38+00:00",
+     "visto_em": "2026-12-06T13:30:04-03:00",
+     "evidencia": "após a barragem que atendia à localidade secar."
+    }
+   ]
+  },
+  {
    "id": "cd13b8bb45b9",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -6281,41 +6328,42 @@
   }
  ],
  "contagem": {
-  "publicados": 83,
+  "publicados": 84,
   "em_acompanhamento": 19,
   "aguardando": 19
  },
  "rodada": {
-  "ultima_rodada": "2026-12-06T13:00:03-03:00",
-  "janela_horas": 3,
+  "ultima_rodada": "2026-12-06T13:30:04-03:00",
+  "janela_horas": 2,
   "coleta": {
-   "janela_horas": 3,
+   "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 47,
-   "itens_unicos": 39,
+   "itens_brutos": 30,
+   "itens_unicos": 27,
    "completa": true,
-   "novos": 7,
-   "descartes_filtro": 1
+   "novos": 10,
+   "descartes_filtro": 0
   },
   "triagem": {
    "executada": true,
-   "na_fila": 7,
-   "passaram_passo1": 0,
-   "lidas_passo2": 0,
-   "eventos_extraidos": 0,
-   "eventos_decididos": 0,
+   "na_fila": 10,
+   "passaram_passo1": 3,
+   "lidas_passo2": 3,
+   "eventos_extraidos": 2,
+   "eventos_decididos": 2,
    "pendentes": 0,
-   "custo_rodada_usd": 0.000544,
-   "chamadas": 1,
+   "custo_rodada_usd": 0.02626,
+   "chamadas": 6,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.000544
+    "claude-haiku-5-5": 0.002723,
+    "claude-sonnet-5-5": 0.023537
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.0797,
-  "mes_usd": 2.5488,
+  "hoje_usd": 0.106,
+  "mes_usd": 2.5751,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
