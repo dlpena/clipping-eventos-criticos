@@ -1,30 +1,32 @@
 {
- "ultima_rodada": "2026-12-05T21:30:05-03:00",
+ "ultima_rodada": "2026-12-05T22:00:06-03:00",
  "janela_horas": 2,
  "ultima_coleta_completa": "2026-12-05T21:30:05-03:00",
- "duracao_s": 172,
+ "duracao_s": 178,
  "coleta": {
   "janela_horas": 2,
-  "buscas": 35,
-  "itens_brutos": 21,
-  "itens_unicos": 15,
-  "completa": true,
-  "novos": 3,
+  "buscas": 34,
+  "itens_brutos": 18,
+  "itens_unicos": 14,
+  "completa": false,
+  "novos": 5,
   "descartes_filtro": 1
  },
  "triagem": {
   "executada": true,
-  "na_fila": 3,
-  "passaram_passo1": 0,
-  "lidas_passo2": 0,
+  "na_fila": 5,
+  "passaram_passo1": 1,
+  "lidas_passo2": 1,
   "eventos_extraidos": 0,
   "eventos_decididos": 0,
   "pendentes": 0,
-  "custo_rodada_usd": 0.000426,
-  "chamadas": 1,
+  "custo_rodada_usd": 0.001619,
+  "chamadas": 2,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.000426
+   "claude-haiku-5-5": 0.001619
   }
  },
- "avisos": []
+ "avisos": [
+  "busca 'deslizamento mortos OR soterrados OR desaparecidos': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+ ]
 }
