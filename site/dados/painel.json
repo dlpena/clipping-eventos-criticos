@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T16:03:10-03:00",
+ "gerado_em": "2026-12-06T16:33:22-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -419,14 +419,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-04T13:33:28-03:00",
-   "outros_locais": null,
-   "n_fontes": 6,
+   "atualizado_em": "2026-12-06T16:33:22-03:00",
+   "outros_locais": [
+    "Jordão"
+   ],
+   "n_fontes": 7,
    "n_veiculos": 6,
    "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 4,
+   "com_evidencia": 7,
+   "com_texto": 5,
    "fontes": [
+    {
+     "titulo": "VÍDEO: Jovem 'surfa' rio em tronco de madeira em município isolado no Acre",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/google/amp/ac/acre/noticia/2026/12/06/video-jovem-e-flagrado-navegando-rio-em-tronco-de-madeira-em-municipio-isolado-no-acre.ghtml",
+     "publicado_rss": "2026-12-06T18:06:32+00:00",
+     "visto_em": "2026-12-06T16:30:03-03:00",
+     "evidencia": "Na última quarta-feira (2), a prefeitura do município decretou calamidade pública devido à seca."
+    },
     {
      "titulo": "Seca e fumaça ameaçam saúde e aprendizagem de crianças na Amazônia, diz Unicef",
      "veiculo": "oacreagora.com",
@@ -1682,16 +1692,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:56:49-03:00",
-   "atualizado_em": "2026-12-06T15:33:20-03:00",
+   "atualizado_em": "2026-12-06T16:33:08-03:00",
    "outros_locais": [
     "Manaus"
    ],
-   "n_fontes": 32,
-   "n_veiculos": 29,
+   "n_fontes": 33,
+   "n_veiculos": 30,
    "fonte_unica": false,
-   "com_evidencia": 32,
-   "com_texto": 32,
+   "com_evidencia": 33,
+   "com_texto": 33,
    "fontes": [
+    {
+     "titulo": "Estiagem afeta os 62 municípios do Amazonas; Rio Negro permanece sem subir",
+     "veiculo": "D24AM",
+     "url": "https://d24am.com/amazonas/estiagem-afeta-os-62-municipios-do-amazonas-rio-negro-permanece-sem-subir/",
+     "publicado_rss": "2026-12-06T19:07:33+00:00",
+     "visto_em": "2026-12-06T16:30:03-03:00",
+     "evidencia": "Ao todo, 55 cidades estão em situação de emergência e outras sete permanecem em alerta, segundo o levantamento da Defesa Civil do Estado."
+    },
     {
      "titulo": "Rio Negro cai 2 metros em outubro e Amazonas tem 46 municípios em emergência pela seca",
      "veiculo": "diariodenoticias.com.br",
@@ -6049,39 +6067,40 @@
  "contagem": {
   "publicados": 79,
   "em_acompanhamento": 17,
-  "aguardando": 15
+  "aguardando": 16
  },
  "rodada": {
-  "ultima_rodada": "2026-12-06T16:00:04-03:00",
+  "ultima_rodada": "2026-12-06T16:30:03-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
    "itens_brutos": 26,
-   "itens_unicos": 25,
+   "itens_unicos": 23,
    "completa": true,
-   "novos": 8,
+   "novos": 6,
    "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 8,
-   "passaram_passo1": 2,
-   "lidas_passo2": 2,
-   "eventos_extraidos": 1,
-   "eventos_decididos": 0,
+   "na_fila": 6,
+   "passaram_passo1": 3,
+   "lidas_passo2": 3,
+   "eventos_extraidos": 3,
+   "eventos_decididos": 2,
    "pendentes": 0,
-   "custo_rodada_usd": 0.002554,
-   "chamadas": 3,
+   "custo_rodada_usd": 0.019581,
+   "chamadas": 5,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.002554
+    "claude-haiku-5-5": 0.003009,
+    "claude-sonnet-5-5": 0.016572
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.18,
-  "mes_usd": 2.6491,
+  "hoje_usd": 0.1996,
+  "mes_usd": 2.6687,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
