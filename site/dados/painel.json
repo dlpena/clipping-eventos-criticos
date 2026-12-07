@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T16:35:01-03:00",
+ "gerado_em": "2026-12-07T17:04:11-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -874,14 +874,24 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-07T09:30:05-03:00",
-   "atualizado_em": "2026-12-07T16:34:29-03:00",
-   "outros_locais": [],
-   "n_fontes": 10,
-   "n_veiculos": 9,
+   "atualizado_em": "2026-12-07T17:04:08-03:00",
+   "outros_locais": [
+    "Santo André"
+   ],
+   "n_fontes": 11,
+   "n_veiculos": 10,
    "fonte_unica": false,
-   "com_evidencia": 10,
-   "com_texto": 9,
+   "com_evidencia": 11,
+   "com_texto": 10,
    "fontes": [
+    {
+     "titulo": "Ventania de mais de 72 km/h provoca queda de árvores, deixa três feridos e gera 39 ocorrências em Santo André",
+     "veiculo": "ABCD Jornal",
+     "url": "https://abcdjornal.com.br/santo-andre/noticia/2026/12/07/ventania-de-mais-de-72-km-h-provoca-queda-de-arvores-deixa-tres-feridos-e-gera-39-ocorrencias-em-santo-andre/",
+     "publicado_rss": "2026-12-07T19:25:26+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": "Três pessoas sofreram ferimentos leves e receberam atendimento no local por equipes do Serviço de Atendimento Móvel de Urgência (Samu)."
+    },
     {
      "titulo": "Temporal em SP causa morte, destruição e apagão em massa",
      "veiculo": "Portal ABC do ABC",
@@ -961,6 +971,93 @@
      "publicado_rss": "2026-12-06T18:50:55+00:00",
      "visto_em": "2026-12-06T16:30:03-03:00",
      "evidencia": "Chuva coloca SP em estado de atenção para alagamentos; há chamados para queda de árvores"
+    }
+   ]
+  },
+  {
+   "id": "0a19eccb001f",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga Martinópolis e Regente Feijó (SP) e deixa 15 desalojados",
+   "resumo": "A chuva da noite de domingo (6) alagou cerca de 30 famílias em Martinópolis, onde 10 pessoas ficaram desalojadas. Em Regente Feijó, sete casas foram alagadas e cinco pessoas ficaram desalojadas após a interdição de um imóvel; não há feridos, segundo a Defesa Civil.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Martinópolis",
+   "uf": "SP",
+   "cod_ibge": "3529203",
+   "lat": -22.1723,
+   "lon": -51.1234,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 15,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-07T08:30:05-03:00",
+   "atualizado_em": "2026-12-07T17:03:08-03:00",
+   "outros_locais": null,
+   "n_fontes": 6,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 6,
+   "fontes": [
+    {
+     "titulo": "Chuvas interditam rodovias no Oeste Paulista e causam alagamentos",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovopenedo.com.br/noticia/2026/12/07/chuvas-interditam-rodovias-no-oeste-paulista-e-causam-alagamentos",
+     "publicado_rss": "2026-12-07T19:52:03+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": null
+    },
+    {
+     "titulo": "Chuvas interditam trechos da SP-272, em Tarabai, e da Raposo Tavares, em Regente Feijó",
+     "veiculo": "sentidohorario.com.br",
+     "url": "https://sentidohorario.com.br/chuvas-interditam-trechos-da-sp-272-em-tarabai-e-da-raposo-tavares-em-regente-feijo/",
+     "publicado_rss": "2026-12-07T17:02:03+00:00",
+     "visto_em": "2026-12-07T14:30:05-03:00",
+     "evidencia": "Na Rua José Teodoro, as águas danificaram a pavimentação asfáltica, e o muro do campo de futebol do Martins colapsou, ocasionando o alagamento de residências vizinhas."
+    },
+    {
+     "titulo": "Elevação do Rio Laranja Doce provoca alagamento na Raposo Tavares, em Martinópolis",
+     "veiculo": "Portal Bueno",
+     "url": "https://www.portalbueno.com.br/post.php?id=56314&t=elevacao-do-rio-laranja-doce-provoca-alagamento-na-raposo-tavares-em-martinopolis",
+     "publicado_rss": "2026-12-07T15:04:33+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "Em Martinópolis, o município registrou áreas inundadas e famílias desalojadas, conforme balanço divulgado pela Defesa Civil estadual nesta segunda-feira (7)."
+    },
+    {
+     "titulo": "Temporal deixa 15 desalojados em Martinópolis e Regente Feijó e causa alagamentos em Presidente Prudente",
+     "veiculo": "sentidohorario.com.br",
+     "url": "https://sentidohorario.com.br/temporal-deixa-15-desalojados-em-martinopolis-e-regente-feijo-e-causa-alagamentos-em-presidente-prudente/",
+     "publicado_rss": "2026-12-07T15:03:57+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "Ao menos 15 pessoas ficaram desalojadas em Martinópolis e Regente Feijó, e houve pontos isolados de acúmulo de água na área urbana de Presidente Prudente"
+    },
+    {
+     "titulo": "Chuva forte no Oeste Paulista deixa desalojados, alaga escola e interdita via em Presidente Prudente",
+     "veiculo": "sentidohorario.com.br",
+     "url": "https://sentidohorario.com.br/chuva-forte-no-oeste-paulista-deixa-desalojados-alaga-escola-e-interdita-via-em-presidente-prudente/",
+     "publicado_rss": "2026-12-07T13:05:30+00:00",
+     "visto_em": "2026-12-07T10:30:05-03:00",
+     "evidencia": "Martinópolis foi o município com a situação mais crítica."
+    },
+    {
+     "titulo": "Chuva forte provoca alagamentos, interdições e deixa pessoas desalojadas no Oeste Paulista",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/07/chuva-forte-provoca-alagamentos-interdicoes-e-deixa-pessoas-desalojadas-no-oeste-paulista.ghtml",
+     "publicado_rss": "2026-12-07T11:06:08+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "Martinópolis foi o ponto mais crítico."
     }
    ]
   },
@@ -1566,85 +1663,6 @@
      "publicado_rss": "2026-12-02T18:04:14+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "A cheia do Rio Paraibuna causou destruição e deixou centenas de pessoas desalojadas."
-    }
-   ]
-  },
-  {
-   "id": "0a19eccb001f",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga Martinópolis e Regente Feijó (SP) e deixa 15 desalojados",
-   "resumo": "A chuva da noite de domingo (6) alagou cerca de 30 famílias em Martinópolis, onde 10 pessoas ficaram desalojadas. Em Regente Feijó, sete casas foram alagadas e cinco pessoas ficaram desalojadas após a interdição de um imóvel; não há feridos, segundo a Defesa Civil.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Martinópolis",
-   "uf": "SP",
-   "cod_ibge": "3529203",
-   "lat": -22.1723,
-   "lon": -51.1234,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 15,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-07T08:30:05-03:00",
-   "atualizado_em": "2026-12-07T14:33:31-03:00",
-   "outros_locais": null,
-   "n_fontes": 5,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "Chuvas interditam trechos da SP-272, em Tarabai, e da Raposo Tavares, em Regente Feijó",
-     "veiculo": "sentidohorario.com.br",
-     "url": "https://sentidohorario.com.br/chuvas-interditam-trechos-da-sp-272-em-tarabai-e-da-raposo-tavares-em-regente-feijo/",
-     "publicado_rss": "2026-12-07T17:02:03+00:00",
-     "visto_em": "2026-12-07T14:30:05-03:00",
-     "evidencia": "Na Rua José Teodoro, as águas danificaram a pavimentação asfáltica, e o muro do campo de futebol do Martins colapsou, ocasionando o alagamento de residências vizinhas."
-    },
-    {
-     "titulo": "Elevação do Rio Laranja Doce provoca alagamento na Raposo Tavares, em Martinópolis",
-     "veiculo": "Portal Bueno",
-     "url": "https://www.portalbueno.com.br/post.php?id=56314&t=elevacao-do-rio-laranja-doce-provoca-alagamento-na-raposo-tavares-em-martinopolis",
-     "publicado_rss": "2026-12-07T15:04:33+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "Em Martinópolis, o município registrou áreas inundadas e famílias desalojadas, conforme balanço divulgado pela Defesa Civil estadual nesta segunda-feira (7)."
-    },
-    {
-     "titulo": "Temporal deixa 15 desalojados em Martinópolis e Regente Feijó e causa alagamentos em Presidente Prudente",
-     "veiculo": "sentidohorario.com.br",
-     "url": "https://sentidohorario.com.br/temporal-deixa-15-desalojados-em-martinopolis-e-regente-feijo-e-causa-alagamentos-em-presidente-prudente/",
-     "publicado_rss": "2026-12-07T15:03:57+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "Ao menos 15 pessoas ficaram desalojadas em Martinópolis e Regente Feijó, e houve pontos isolados de acúmulo de água na área urbana de Presidente Prudente"
-    },
-    {
-     "titulo": "Chuva forte no Oeste Paulista deixa desalojados, alaga escola e interdita via em Presidente Prudente",
-     "veiculo": "sentidohorario.com.br",
-     "url": "https://sentidohorario.com.br/chuva-forte-no-oeste-paulista-deixa-desalojados-alaga-escola-e-interdita-via-em-presidente-prudente/",
-     "publicado_rss": "2026-12-07T13:05:30+00:00",
-     "visto_em": "2026-12-07T10:30:05-03:00",
-     "evidencia": "Martinópolis foi o município com a situação mais crítica."
-    },
-    {
-     "titulo": "Chuva forte provoca alagamentos, interdições e deixa pessoas desalojadas no Oeste Paulista",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/07/chuva-forte-provoca-alagamentos-interdicoes-e-deixa-pessoas-desalojadas-no-oeste-paulista.ghtml",
-     "publicado_rss": "2026-12-07T11:06:08+00:00",
-     "visto_em": "2026-12-07T08:30:05-03:00",
-     "evidencia": "Martinópolis foi o ponto mais crítico."
     }
    ]
   },
@@ -3392,6 +3410,377 @@
    ]
   },
   {
+   "id": "8f23c598af0e",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga casas e hospital e bacia de contenção se rompe em Ribas do Rio Pardo (MS)",
+   "resumo": "Temporal de 96 mm em 40 minutos no sábado (5) alagou ruas, casas e parte do hospital municipal, e uma bacia de contenção às margens da BR-262 se rompeu na madrugada, atingindo de seis a dez casas, veículos e postes. Não há famílias desabrigadas, o hospital segue funcionando e a prefeitura avalia decretar situação de emergência com a chuva continuando.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Ribas do Rio Pardo",
+   "uf": "MS",
+   "cod_ibge": "5007109",
+   "lat": -20.5966,
+   "lon": -53.5442,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-05",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": true,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-06T20:00:03-03:00",
+   "atualizado_em": "2026-12-07T17:03:56-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Após 150 mm de chuva, Ribas do Rio Pardo tem ruas e até hospital tomado pela água",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/apos-150-mm-de-chuva-ribas-do-rio-pardo-tem-ruas-e-ate-hospital-tomado-pela-agua/",
+     "publicado_rss": "2026-12-07T19:48:21+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": "Houve o rompimento de uma contenção de águas pluviais que atingiu imóveis nos bairros Boa Vista, São João, Vila Residencial das Palmeiras e Vila Vitória."
+    },
+    {
+     "titulo": "Jornal Midiamax. . A forte chuva registrada entre domingo (6) e a madrugada desta segunda-feira (7) provocou alagamentos em residências, atingiu o Hospital Municipal José Maria Marques Domingues e mobilizou equipes da Prefeitura de Ribas do Rio Pardo.\n\nEm entrevista ao Jornal Midiamax, o prefeito Roberson Moureira afirmou que mais de 150 milímetros de chuva foram registrados de ontem para hoje.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/a-forte-chuva-registrada-entre-domingo-6-e-a-madrugada-desta-segunda-feira-7-pro/1833824464934614/",
+     "publicado_rss": "2026-12-07T17:00:09+00:00",
+     "visto_em": "2026-12-07T14:30:05-03:00",
+     "evidencia": "A forte chuva registrada entre domingo (6) e a madrugada desta segunda-feira (7) provocou alagamentos em residências, atingiu o Hospital Municipal José Maria Marques Domingues e mobilizou equipes da Prefeitura de Ribas do Rio Pardo."
+    },
+    {
+     "titulo": "Temporal provoca alagamentos, atinge hospital e deixa casas danificadas em Ribas do Rio Pardo",
+     "veiculo": "RCN 67",
+     "url": "https://www.rcn67.com.br/campo-grande/temporal-ribas-do-rio-pardo-alagamentos-situacao-emergencia/",
+     "publicado_rss": "2026-12-07T13:02:16+00:00",
+     "visto_em": "2026-12-07T10:30:05-03:00",
+     "evidencia": "O rompimento de uma bacia de contenção às margens da BR-262 atingiu casas, veículos e postes durante a madrugada."
+    },
+    {
+     "titulo": "Temporal de 40 minutos alaga casas e parte do hospital de Ribas do Rio Pardo",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/temporal-alaga-casas-hospital-ribas-do-rio-pardo/",
+     "publicado_rss": "2026-12-07T11:01:14+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "Um temporal de cerca de 40 minutos no sábado (5) alagou ruas, casas e parte do Hospital Municipal de Ribas do Rio Pardo."
+    },
+    {
+     "titulo": "Temporal de 40 minutos alaga hospital e casas em Ribas do Rio Pardo",
+     "veiculo": "RCN 67",
+     "url": "https://www.rcn67.com.br/campo-grande/ribas-do-rio-pardo-temporal-alaga-hospital-casas/",
+     "publicado_rss": "2026-12-06T22:37:50+00:00",
+     "visto_em": "2026-12-06T20:00:03-03:00",
+     "evidencia": "Um temporal de cerca de 40 minutos provocou alagamentos, deixou ruas intransitáveis e atingiu casas, veículos e parte do Hospital Municipal Dr. José Maria Marques Domingues, em Ribas do Rio Pardo, no sábado (5)."
+    }
+   ]
+  },
+  {
+   "id": "544bec5ea156",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Tietê alaga ruas e interrompe água na região noroeste de Salto (SP)",
+   "resumo": "Chuva de 35 mm na noite de domingo (6) elevou a vazão do Rio Tietê a 694 m³/s em Salto, com alagamentos e moradores ilhados. A inundação atingiu a ETA Jabor e o abastecimento foi interrompido nos bairros Buru, Santa Isabel, América e Cristo, e o Saae trabalha para restabelecê-lo.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Salto",
+   "uf": "SP",
+   "cod_ibge": "3545209",
+   "lat": -23.1805,
+   "lon": -47.3026,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Tietê",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T12:30:05-03:00",
+   "atualizado_em": "2026-12-07T17:03:44-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Vídeo mostra elevação do nível do Rio Tietê em Salto, interior de São Paulo",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-mostra-elevacao-do-nivel-do-rio-tiete-em-salto-interior-de-sao-paulo/",
+     "publicado_rss": "2026-12-07T19:50:06+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": "O rio ganhou um grande volume de água e correnteza intensa nesta segunda-feira (7), no trecho que corta a cidade de Salto, no interior de São Paulo."
+    },
+    {
+     "titulo": "VÍDEO mostra força das águas do Rio Tietê após chuvas que causaram alagamentos em Salto",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/07/video-mostra-forca-das-aguas-do-rio-tiete-apos-chuvas-em-salto.ghtml",
+     "publicado_rss": "2026-12-07T15:18:32+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "A inundação também afetou a Estação de Tratamento de Água (ETA) do Jardim Nair, conhecida como ETA Jabor, obrigando o desligamento das bombas de transferência."
+    }
+   ]
+  },
+  {
+   "id": "c3fddbbf94f2",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga seis bairros de Nova Odessa e Rio Capivari transborda em Monte Mor (SP)",
+   "resumo": "A chuva entre a noite de domingo (6) e a madrugada de segunda (7) alagou seis bairros de Nova Odessa, segundo a Defesa Civil, que até as 6h50 não registrava vítimas nem imóveis atingidos. O Rio Capivari transbordou em Monte Mor, sem feridos ou desalojados no balanço da manhã.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Nova Odessa",
+   "uf": "SP",
+   "cod_ibge": "3533403",
+   "lat": -22.7841,
+   "lon": -47.2852,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Capivari",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-07T10:00:05-03:00",
+   "atualizado_em": "2026-12-07T17:03:30-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Idoso enfrenta enxurrada com prótese na perna e desabafa após casa ser destruída em Nova Odessa: 'Não tem onde segurar'",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/google/amp/sp/piracicaba-regiao/noticia/2026/12/07/idoso-enfrenta-enxurrada-protese-perna-desabafa-casa-destruida-nova-odessa.ghtml",
+     "publicado_rss": "2026-12-07T18:18:03+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": "Nova Odessa tem casas inundadas por conta do transbordamento do Ribeirão Quilombo"
+    },
+    {
+     "titulo": "Chuvas também provocam alagamentos em Nova Odessa e Sumaré",
+     "veiculo": "liberal.com.br",
+     "url": "https://liberal.com.br/cidades/regiao/chuvas-tambem-provocam-alagamentos-em-nova-odessa-e-sumare",
+     "publicado_rss": "2026-12-07T15:06:00+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "Em Nova Odessa, foram registrados 87,1 milímetros de chuva nas últimas 24 horas."
+    },
+    {
+     "titulo": "Chuva alaga vias em Nova Odessa e Defesa Civil lista seis bairros atingidos",
+     "veiculo": "Jornal Americanense",
+     "url": "https://jornalamericanense.com.br/cidades/chuva-alaga-vias-em-nova-odessa-e-defesa-civil-lista-seis-bairros-atingidos/",
+     "publicado_rss": "2026-12-07T13:02:25+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "Segundo balanço da Defesa Civil de São Paulo, houve alagamentos no Jardim Grand Village, Jardim Conceição, Jardim São Jorge, Jardim Flórida, Vila Azenha e Jardim Fadel."
+    }
+   ]
+  },
+  {
+   "id": "e21562c0429e",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva de 92 mm causa alagamentos e deslizamentos em Jundiaí e interrompe água em Salto (SP)",
+   "resumo": "Jundiaí registrou 92 mm de chuva em 12 horas, com alagamentos, quedas de árvores e deslizamentos que atingiram duas residências, sem vítimas. Em Salto, a inundação atingiu a ETA Jabor e o SAAE interrompeu o abastecimento na região noroeste.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Jundiaí",
+   "uf": "SP",
+   "cod_ibge": "3525904",
+   "lat": -23.1946,
+   "lon": -46.913,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T12:00:05-03:00",
+   "atualizado_em": "2026-12-07T17:03:26-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "JJ: Chuva provoca alagamentos, deslizamentos e interdições em Jundiaí",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/jundiai/noticias/3023777/jundiai/2026/12/chuva-provoca-alagamentos-deslizamentos-e-interdicoes-em-jundiai",
+     "publicado_rss": "2026-12-07T19:49:23+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": "Em Jundiaí, o volume chegou a 92 milímetros em 12 horas, segundo a Defesa Civil."
+    },
+    {
+     "titulo": "Chuvas intensas provocam alagamentos e deslizamentos em cidades da região",
+     "veiculo": "TVS+ SBT",
+     "url": "https://www.tvsmais.com.br/chuvas-intensas-provocam-alagamentos-e-deslizamentos-em-cidades-da-regiao/",
+     "publicado_rss": "2026-12-07T19:32:30+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": "As fortes chuvas que atingiram a região na madrugada desta segunda-feira (7) provocaram alagamentos, quedas de árvores e deslizamentos em Jundiaí, Sorocaba e Salto."
+    },
+    {
+     "titulo": "Chuva em Jundiaí: confira os locais com registros de alagamentos, quedas de árvores e deslizamentos",
+     "veiculo": "Tribuna de Jundiaí",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/chuva-jundiai-alagamentos-quedas-arvores-dezembro/",
+     "publicado_rss": "2026-12-07T14:04:43+00:00",
+     "visto_em": "2026-12-07T12:00:05-03:00",
+     "evidencia": "Na Rua Benedito Basílio Filho, no Jardim São Camilo, foi registrado movimentação de terra com comprometimento estrutural, sendo que duas residências foram atingidas."
+    }
+   ]
+  },
+  {
+   "id": "8ead22e978ee",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva forte alaga ruas e casas no bairro Santa Cecília, em Rio Branco (AC)",
+   "resumo": "A chuva da tarde de 3 de dezembro inundou várias ruas e casas do bairro Santa Cecília, em Rio Branco. Moradores atribuem o agravamento a obra de pavimentação da Prefeitura que teria rompido a rede de água.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "cod_ibge": "1200401",
+   "lat": -10.0661,
+   "lon": -68.3711,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-03",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-03T21:00:04-03:00",
+   "atualizado_em": "2026-12-07T17:03:16-03:00",
+   "outros_locais": null,
+   "n_fontes": 9,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 9,
+   "com_texto": 9,
+   "fontes": [
+    {
+     "titulo": "Rio Acre volta a subir após mínima histórica e Defesa Civil reforça preparação para possíveis enchentes em Rio Branco",
+     "veiculo": "Jornal Opinião",
+     "url": "https://jornalopiniao.net/rio-acre-volta-a-subir-apos-minima-historica-e-defesa-civil-reforca-preparacao-para-possiveis-enchentes-em-rio-branco/",
+     "publicado_rss": "2026-12-07T19:49:14+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": "Entre domingo (6) e segunda-feira (7), o nível das águas subiu aproximadamente 98 centímetros, indicando uma tendência de elevação."
+    },
+    {
+     "titulo": "Rio Acre sobe quase um metro em 24 horas e ultrapassa os 4 metros em Rio Branco",
+     "veiculo": "A Gazeta do Acre",
+     "url": "https://agazetadoacre.com/2026/12/noticias/geral/rio-acre-sobe-quase-um-metro-em-24-horas-e-atinge-485-metros-em-rio-branco/",
+     "publicado_rss": "2026-12-07T15:33:03+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "O rio permanece bem abaixo dos limites críticos estabelecidos pela Defesa Civil, que são de 13,50 metros para a cota de alerta e de 14,00 metros para a cota de transbordo."
+    },
+    {
+     "titulo": "Rio Acre sobe 98 centímetros em 24 horas e alcança 4,85 metros em Rio Branco nesta segunda (7)",
+     "veiculo": "Ecos da Notícia",
+     "url": "https://ecosdanoticia.net/2026/12/rio-acre-sobe-98-centimetros-em-24-horas-e-alcanca-485-metros-em-rio-branco-nesta-segunda-7/",
+     "publicado_rss": "2026-12-07T12:18:37+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "O nível do Rio Acre subiu 98 centímetros em 24 horas e alcançou 4,85 metros às 5h36 desta segunda-feira (7), em Rio Branco."
+    },
+    {
+     "titulo": "Rio Acre sobe 98 centímetros em 24 horas e chega a 4,85 metros nesta segunda-feira",
+     "veiculo": "ac24horas",
+     "url": "https://ac24horas.com/2026/12/07/rio-acre-sobe-98-centimetros-em-24-horas-e-chega-a-485-metros-nesta-segunda-feira/",
+     "publicado_rss": "2026-12-07T12:07:35+00:00",
+     "visto_em": "2026-12-07T09:30:05-03:00",
+     "evidencia": "O nível do Rio Acre continua subindo na capital acreana e atingiu a marca de 4,85 metros às 5h36 desta segunda-feira, 7, segundo o boletim divulgado pela Defesa Civil Municipal de Rio Branco."
+    },
+    {
+     "titulo": "Chuvas no interior elevam nível do Rio Acre em quase um metro em 24 horas",
+     "veiculo": "Ecos da Notícia",
+     "url": "https://ecosdanoticia.net/2026/12/chuvas-no-interior-elevam-nivel-do-rio-acre-em-quase-um-metro-em-24-horas/",
+     "publicado_rss": "2026-12-06T12:29:07+00:00",
+     "visto_em": "2026-12-06T10:30:06-03:00",
+     "evidencia": "O nível do Rio Acre apresentou uma elevação acentuada de 97 centímetros no intervalo de apenas 24 horas em Rio Branco"
+    },
+    {
+     "titulo": "Rio Acre sobe quase um metro em 24 horas e chega a 3,87 metros em Rio Branco",
+     "veiculo": "ac24horas",
+     "url": "https://ac24horas.com/2026/12/06/rio-acre-sobe-quase-um-metro-em-24-horas-e-chega-a-387-metros-em-rio-branco/",
+     "publicado_rss": "2026-12-06T11:40:42+00:00",
+     "visto_em": "2026-12-06T10:30:06-03:00",
+     "evidencia": "O nível do Rio Acre voltou a subir na capital acreana e atingiu 3,87 metros às 6h12 deste domingo, 6, segundo o boletim divulgado pela Defesa Civil Municipal de Rio Branco."
+    },
+    {
+     "titulo": "Rio Acre sobe e chega a 2,90 metros em Rio Branco neste sábado",
+     "veiculo": "YacoNews",
+     "url": "https://yaconews.com/acre/rio-acre-sobe-nivel-rio-branco/",
+     "publicado_rss": "2026-12-05T12:54:11+00:00",
+     "visto_em": "2026-12-05T10:00:07-03:00",
+     "evidencia": "O nível do Rio Acre apresentou elevação e atingiu 2,90 metros na manhã deste sábado (5), em Rio Branco."
+    },
+    {
+     "titulo": "Chuvas passam de 100 mm no interior e nível do Rio Acre pode ultrapassar 5 metros até domingo",
+     "veiculo": "Ecos da Notícia",
+     "url": "https://ecosdanoticia.net/2026/12/chuvas-passam-de-100-mm-no-interior-e-nivel-do-rio-acre-pode-ultrapassar-5-metros-ate-domingo/",
+     "publicado_rss": "2026-12-04T21:35:15+00:00",
+     "visto_em": "2026-12-04T19:00:05-03:00",
+     "evidencia": "Em Rio Branco, o manancial registrava 2,92 metros por volta das 15h desta sexta-feira, 4, podendo superar os cinco metros até domingo, 6."
+    },
+    {
+     "titulo": "Moradores do bairro Santa Cecília sofrem com alagamentos após forte chuva em Rio Branco",
+     "veiculo": "Jornal Opinião",
+     "url": "https://jornalopiniao.net/moradores-do-bairro-santa-cecilia-sofrem-com-alagamentos-apos-forte-chuva-em-rio-branco/",
+     "publicado_rss": "2026-12-03T23:18:12+00:00",
+     "visto_em": "2026-12-03T21:00:04-03:00",
+     "evidencia": "Várias casas foram inundadas, causando transtornos e prejuízos aos moradores."
+    }
+   ]
+  },
+  {
    "id": "b8a53cc903d6",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -4343,77 +4732,6 @@
    ]
   },
   {
-   "id": "8f23c598af0e",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga casas e hospital e bacia de contenção se rompe em Ribas do Rio Pardo (MS)",
-   "resumo": "Temporal de 96 mm em 40 minutos no sábado (5) alagou ruas, casas e parte do hospital municipal, e uma bacia de contenção às margens da BR-262 se rompeu na madrugada, atingindo de seis a dez casas, veículos e postes. Não há famílias desabrigadas, o hospital segue funcionando e a prefeitura avalia decretar situação de emergência com a chuva continuando.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Ribas do Rio Pardo",
-   "uf": "MS",
-   "cod_ibge": "5007109",
-   "lat": -20.5966,
-   "lon": -53.5442,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-05",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": true,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-06T20:00:03-03:00",
-   "atualizado_em": "2026-12-07T14:33:26-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Jornal Midiamax. . A forte chuva registrada entre domingo (6) e a madrugada desta segunda-feira (7) provocou alagamentos em residências, atingiu o Hospital Municipal José Maria Marques Domingues e mobilizou equipes da Prefeitura de Ribas do Rio Pardo.\n\nEm entrevista ao Jornal Midiamax, o prefeito Roberson Moureira afirmou que mais de 150 milímetros de chuva foram registrados de ontem para hoje.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/a-forte-chuva-registrada-entre-domingo-6-e-a-madrugada-desta-segunda-feira-7-pro/1833824464934614/",
-     "publicado_rss": "2026-12-07T17:00:09+00:00",
-     "visto_em": "2026-12-07T14:30:05-03:00",
-     "evidencia": "A forte chuva registrada entre domingo (6) e a madrugada desta segunda-feira (7) provocou alagamentos em residências, atingiu o Hospital Municipal José Maria Marques Domingues e mobilizou equipes da Prefeitura de Ribas do Rio Pardo."
-    },
-    {
-     "titulo": "Temporal provoca alagamentos, atinge hospital e deixa casas danificadas em Ribas do Rio Pardo",
-     "veiculo": "RCN 67",
-     "url": "https://www.rcn67.com.br/campo-grande/temporal-ribas-do-rio-pardo-alagamentos-situacao-emergencia/",
-     "publicado_rss": "2026-12-07T13:02:16+00:00",
-     "visto_em": "2026-12-07T10:30:05-03:00",
-     "evidencia": "O rompimento de uma bacia de contenção às margens da BR-262 atingiu casas, veículos e postes durante a madrugada."
-    },
-    {
-     "titulo": "Temporal de 40 minutos alaga casas e parte do hospital de Ribas do Rio Pardo",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/temporal-alaga-casas-hospital-ribas-do-rio-pardo/",
-     "publicado_rss": "2026-12-07T11:01:14+00:00",
-     "visto_em": "2026-12-07T08:30:05-03:00",
-     "evidencia": "Um temporal de cerca de 40 minutos no sábado (5) alagou ruas, casas e parte do Hospital Municipal de Ribas do Rio Pardo."
-    },
-    {
-     "titulo": "Temporal de 40 minutos alaga hospital e casas em Ribas do Rio Pardo",
-     "veiculo": "RCN 67",
-     "url": "https://www.rcn67.com.br/campo-grande/ribas-do-rio-pardo-temporal-alaga-hospital-casas/",
-     "publicado_rss": "2026-12-06T22:37:50+00:00",
-     "visto_em": "2026-12-06T20:00:03-03:00",
-     "evidencia": "Um temporal de cerca de 40 minutos provocou alagamentos, deixou ruas intransitáveis e atingiu casas, veículos e parte do Hospital Municipal Dr. José Maria Marques Domingues, em Ribas do Rio Pardo, no sábado (5)."
-    }
-   ]
-  },
-  {
    "id": "b85cf7ecb87a",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -4705,164 +5023,6 @@
    ]
   },
   {
-   "id": "8ead22e978ee",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva forte alaga ruas e casas no bairro Santa Cecília, em Rio Branco (AC)",
-   "resumo": "A chuva da tarde de 3 de dezembro inundou várias ruas e casas do bairro Santa Cecília, em Rio Branco. Moradores atribuem o agravamento a obra de pavimentação da Prefeitura que teria rompido a rede de água.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Rio Branco",
-   "uf": "AC",
-   "cod_ibge": "1200401",
-   "lat": -10.0661,
-   "lon": -68.3711,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-03T21:00:04-03:00",
-   "atualizado_em": "2026-12-07T13:04:20-03:00",
-   "outros_locais": null,
-   "n_fontes": 8,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 8,
-   "com_texto": 8,
-   "fontes": [
-    {
-     "titulo": "Rio Acre sobe quase um metro em 24 horas e ultrapassa os 4 metros em Rio Branco",
-     "veiculo": "A Gazeta do Acre",
-     "url": "https://agazetadoacre.com/2026/12/noticias/geral/rio-acre-sobe-quase-um-metro-em-24-horas-e-atinge-485-metros-em-rio-branco/",
-     "publicado_rss": "2026-12-07T15:33:03+00:00",
-     "visto_em": "2026-12-07T13:00:08-03:00",
-     "evidencia": "O rio permanece bem abaixo dos limites críticos estabelecidos pela Defesa Civil, que são de 13,50 metros para a cota de alerta e de 14,00 metros para a cota de transbordo."
-    },
-    {
-     "titulo": "Rio Acre sobe 98 centímetros em 24 horas e alcança 4,85 metros em Rio Branco nesta segunda (7)",
-     "veiculo": "Ecos da Notícia",
-     "url": "https://ecosdanoticia.net/2026/12/rio-acre-sobe-98-centimetros-em-24-horas-e-alcanca-485-metros-em-rio-branco-nesta-segunda-7/",
-     "publicado_rss": "2026-12-07T12:18:37+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "O nível do Rio Acre subiu 98 centímetros em 24 horas e alcançou 4,85 metros às 5h36 desta segunda-feira (7), em Rio Branco."
-    },
-    {
-     "titulo": "Rio Acre sobe 98 centímetros em 24 horas e chega a 4,85 metros nesta segunda-feira",
-     "veiculo": "ac24horas",
-     "url": "https://ac24horas.com/2026/12/07/rio-acre-sobe-98-centimetros-em-24-horas-e-chega-a-485-metros-nesta-segunda-feira/",
-     "publicado_rss": "2026-12-07T12:07:35+00:00",
-     "visto_em": "2026-12-07T09:30:05-03:00",
-     "evidencia": "O nível do Rio Acre continua subindo na capital acreana e atingiu a marca de 4,85 metros às 5h36 desta segunda-feira, 7, segundo o boletim divulgado pela Defesa Civil Municipal de Rio Branco."
-    },
-    {
-     "titulo": "Chuvas no interior elevam nível do Rio Acre em quase um metro em 24 horas",
-     "veiculo": "Ecos da Notícia",
-     "url": "https://ecosdanoticia.net/2026/12/chuvas-no-interior-elevam-nivel-do-rio-acre-em-quase-um-metro-em-24-horas/",
-     "publicado_rss": "2026-12-06T12:29:07+00:00",
-     "visto_em": "2026-12-06T10:30:06-03:00",
-     "evidencia": "O nível do Rio Acre apresentou uma elevação acentuada de 97 centímetros no intervalo de apenas 24 horas em Rio Branco"
-    },
-    {
-     "titulo": "Rio Acre sobe quase um metro em 24 horas e chega a 3,87 metros em Rio Branco",
-     "veiculo": "ac24horas",
-     "url": "https://ac24horas.com/2026/12/06/rio-acre-sobe-quase-um-metro-em-24-horas-e-chega-a-387-metros-em-rio-branco/",
-     "publicado_rss": "2026-12-06T11:40:42+00:00",
-     "visto_em": "2026-12-06T10:30:06-03:00",
-     "evidencia": "O nível do Rio Acre voltou a subir na capital acreana e atingiu 3,87 metros às 6h12 deste domingo, 6, segundo o boletim divulgado pela Defesa Civil Municipal de Rio Branco."
-    },
-    {
-     "titulo": "Rio Acre sobe e chega a 2,90 metros em Rio Branco neste sábado",
-     "veiculo": "YacoNews",
-     "url": "https://yaconews.com/acre/rio-acre-sobe-nivel-rio-branco/",
-     "publicado_rss": "2026-12-05T12:54:11+00:00",
-     "visto_em": "2026-12-05T10:00:07-03:00",
-     "evidencia": "O nível do Rio Acre apresentou elevação e atingiu 2,90 metros na manhã deste sábado (5), em Rio Branco."
-    },
-    {
-     "titulo": "Chuvas passam de 100 mm no interior e nível do Rio Acre pode ultrapassar 5 metros até domingo",
-     "veiculo": "Ecos da Notícia",
-     "url": "https://ecosdanoticia.net/2026/12/chuvas-passam-de-100-mm-no-interior-e-nivel-do-rio-acre-pode-ultrapassar-5-metros-ate-domingo/",
-     "publicado_rss": "2026-12-04T21:35:15+00:00",
-     "visto_em": "2026-12-04T19:00:05-03:00",
-     "evidencia": "Em Rio Branco, o manancial registrava 2,92 metros por volta das 15h desta sexta-feira, 4, podendo superar os cinco metros até domingo, 6."
-    },
-    {
-     "titulo": "Moradores do bairro Santa Cecília sofrem com alagamentos após forte chuva em Rio Branco",
-     "veiculo": "Jornal Opinião",
-     "url": "https://jornalopiniao.net/moradores-do-bairro-santa-cecilia-sofrem-com-alagamentos-apos-forte-chuva-em-rio-branco/",
-     "publicado_rss": "2026-12-03T23:18:12+00:00",
-     "visto_em": "2026-12-03T21:00:04-03:00",
-     "evidencia": "Várias casas foram inundadas, causando transtornos e prejuízos aos moradores."
-    }
-   ]
-  },
-  {
-   "id": "c3fddbbf94f2",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga seis bairros de Nova Odessa e Rio Capivari transborda em Monte Mor (SP)",
-   "resumo": "A chuva entre a noite de domingo (6) e a madrugada de segunda (7) alagou seis bairros de Nova Odessa, segundo a Defesa Civil, que até as 6h50 não registrava vítimas nem imóveis atingidos. O Rio Capivari transbordou em Monte Mor, sem feridos ou desalojados no balanço da manhã.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Nova Odessa",
-   "uf": "SP",
-   "cod_ibge": "3533403",
-   "lat": -22.7841,
-   "lon": -47.2852,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Capivari",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-07T10:00:05-03:00",
-   "atualizado_em": "2026-12-07T13:03:42-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Chuvas também provocam alagamentos em Nova Odessa e Sumaré",
-     "veiculo": "liberal.com.br",
-     "url": "https://liberal.com.br/cidades/regiao/chuvas-tambem-provocam-alagamentos-em-nova-odessa-e-sumare",
-     "publicado_rss": "2026-12-07T15:06:00+00:00",
-     "visto_em": "2026-12-07T13:00:08-03:00",
-     "evidencia": "Em Nova Odessa, foram registrados 87,1 milímetros de chuva nas últimas 24 horas."
-    },
-    {
-     "titulo": "Chuva alaga vias em Nova Odessa e Defesa Civil lista seis bairros atingidos",
-     "veiculo": "Jornal Americanense",
-     "url": "https://jornalamericanense.com.br/cidades/chuva-alaga-vias-em-nova-odessa-e-defesa-civil-lista-seis-bairros-atingidos/",
-     "publicado_rss": "2026-12-07T13:02:25+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "Segundo balanço da Defesa Civil de São Paulo, houve alagamentos no Jardim Grand Village, Jardim Conceição, Jardim São Jorge, Jardim Flórida, Vila Azenha e Jardim Fadel."
-    }
-   ]
-  },
-  {
    "id": "6a289a51d5da",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -5096,100 +5256,6 @@
      "publicado_rss": "2026-12-06T21:45:00+00:00",
      "visto_em": "2026-12-06T19:00:03-03:00",
      "evidencia": "Uma forte chuva provocou alagamentos e arrastou veículos nas proximidades da Unidade Básica de Saúde (UBS) do Jardim Ouro Branco, em Paranavaí, no Noroeste do Paraná, neste domingo, 6."
-    }
-   ]
-  },
-  {
-   "id": "544bec5ea156",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do Tietê alaga ruas e interrompe água na região noroeste de Salto (SP)",
-   "resumo": "Chuva de 35 mm na noite de domingo (6) elevou a vazão do Rio Tietê a 694 m³/s em Salto, com alagamentos e moradores ilhados. A inundação atingiu a ETA Jabor e o abastecimento foi interrompido nos bairros Buru, Santa Isabel, América e Cristo, e o Saae trabalha para restabelecê-lo.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Salto",
-   "uf": "SP",
-   "cod_ibge": "3545209",
-   "lat": -23.1805,
-   "lon": -47.3026,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Tietê",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T12:30:05-03:00",
-   "atualizado_em": "2026-12-07T12:33:13-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "VÍDEO mostra força das águas do Rio Tietê após chuvas que causaram alagamentos em Salto",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/07/video-mostra-forca-das-aguas-do-rio-tiete-apos-chuvas-em-salto.ghtml",
-     "publicado_rss": "2026-12-07T15:18:32+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "A inundação também afetou a Estação de Tratamento de Água (ETA) do Jardim Nair, conhecida como ETA Jabor, obrigando o desligamento das bombas de transferência."
-    }
-   ]
-  },
-  {
-   "id": "e21562c0429e",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva causa alagamentos e deslizamento em Jundiaí (SP)",
-   "resumo": "Jundiaí registrou 92 mm de chuva em 12 horas, com alagamentos, quedas de árvores e deslizamentos, segundo a Defesa Civil. No Jardim São Camilo, duas residências foram atingidas por movimentação de terra, sem registro de vítimas.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Jundiaí",
-   "uf": "SP",
-   "cod_ibge": "3525904",
-   "lat": -23.1946,
-   "lon": -46.913,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T12:00:05-03:00",
-   "atualizado_em": "2026-12-07T12:05:22-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Chuva em Jundiaí: confira os locais com registros de alagamentos, quedas de árvores e deslizamentos",
-     "veiculo": "Tribuna de Jundiaí",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/chuva-jundiai-alagamentos-quedas-arvores-dezembro/",
-     "publicado_rss": "2026-12-07T14:04:43+00:00",
-     "visto_em": "2026-12-07T12:00:05-03:00",
-     "evidencia": "Na Rua Benedito Basílio Filho, no Jardim São Camilo, foi registrado movimentação de terra com comprometimento estrutural, sendo que duas residências foram atingidas."
     }
    ]
   },
@@ -7255,6 +7321,53 @@
    ]
   },
   {
+   "id": "28e1d83fb269",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Rio Pardo e do Rio Grande atinge margens em Colômbia (SP)",
+   "resumo": "A cheia do Rio Pardo e a elevação do Rio Grande preocupam Colômbia (SP), com a água atingindo embarcadouros e ranchos e alagamentos em várzeas. Vertedouros das usinas Euclides da Cunha e Limoeiro foram abertos, e a Defesa Civil monitora diariamente os rios e o reservatório.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Colômbia",
+   "uf": "SP",
+   "cod_ibge": "3512100",
+   "lat": -20.2669,
+   "lon": -48.7217,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Pardo e Rio Grande",
+   "data_evento": null,
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "atencao",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T17:00:06-03:00",
+   "atualizado_em": "2026-12-07T17:03:03-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Defesa Civil monitora cheia do Rio Pardo e do Rio Grande em Colômbia",
+     "veiculo": "Tanabi Noticias",
+     "url": "https://tanabinoticias.com.br/noticia/7288/defesa-civil-monitora-cheia-do-rio-pardo-e-do-rio-grande-em-colombia",
+     "publicado_rss": "2026-12-07T19:31:21+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": "Na região de Barretos e nas proximidades de Guaíra, o avanço do rio já atinge embarcadouros e alguns ranchos localizados às margens."
+    }
+   ]
+  },
+  {
    "id": "2b30db53b575",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -8003,6 +8116,53 @@
    ]
   },
   {
+   "id": "191917da7a32",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Rio Tocantins baixa a 2,16 m abaixo de zero em Imperatriz (MA)",
+   "resumo": "A baixa do rio Tocantins em Imperatriz (MA) fez reaparecer a Praia do Cacau e afeta o transporte fluvial e a pesca. A Defesa Civil local relaciona a queda ao El Niño e ao menor volume de chuvas na nascente.",
+   "gravidade": 3,
+   "urgencia": "acompanhamento",
+   "municipio": "Imperatriz",
+   "uf": "MA",
+   "cod_ibge": "2105302",
+   "lat": -5.3398,
+   "lon": -47.5752,
+   "localizacao": "município",
+   "corpo_hidrico": "rio Tocantins",
+   "data_evento": null,
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T17:00:06-03:00",
+   "atualizado_em": "2026-12-07T17:03:52-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Imperatriz (MA): Praia do Cacau ressurge com baixa do Tocantins; entenda",
+     "veiculo": "Diário do Estado",
+     "url": "https://diariodoestadogo.com.br/imperatriz-ma-praia-do-cacau-ressurge-com-baixa-do-tocantins-entenda/",
+     "publicado_rss": "2026-12-07T19:01:10+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": "A queda do nível do rio para 2,16 metros abaixo de zero deixou à mostra bancos de areia que há muito tempo não eram vistos, impactando também atividades locais, como o transporte marítimo e a pesca."
+    }
+   ]
+  },
+  {
    "id": "0a4ffdf8b726",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -8205,124 +8365,47 @@
      "evidencia": "Em todo o estado, mais de 7,1 mil famílias enfrentam dificuldades para ter água potável."
     }
    ]
-  },
-  {
-   "id": "d40e771ba0d4",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Seca reduz Lago Grande em 70% e atinge 14 comunidades em Monte Alegre (PA)",
-   "resumo": "O Lago Grande, no oeste do Pará, encolheu 70% e pode chegar a 16% de lâmina d'água até o dia 21, segundo projeção do Instituto Mamirauá. A mortandade de peixes e a perda da pesca causam insegurança alimentar em 14 comunidades ribeirinhas de Monte Alegre.",
-   "gravidade": 3,
-   "urgencia": "acompanhamento",
-   "municipio": "Monte Alegre",
-   "uf": "PA",
-   "cod_ibge": "1504802",
-   "lat": -1.0744,
-   "lon": -54.353,
-   "localizacao": "município",
-   "corpo_hidrico": "Lago Grande",
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-04T16:33:34-03:00",
-   "outros_locais": null,
-   "n_fontes": 5,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "Seca reduz em 70% a superfície do Lago Grande de Monte Alegre no Pará",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/seca-reduz-em-70-a-superficie-do-lago-grande-de-monte-alegre-no-para/",
-     "publicado_rss": "2026-12-04T18:44:32+00:00",
-     "visto_em": "2026-12-04T16:30:06-03:00",
-     "evidencia": "A forte seca que atinge o oeste do Pará provocou a redução de quase 70% da superfície de água do Lago Grande de Monte Alegre."
-    },
-    {
-     "titulo": "El Niño faz lago na Amazônia encolher 70% e ameaça peixes e comunidades ribeirinhas",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/brasil/2026/12/3/el-nino-faz-lago-na-amazonia-encolher-70-e-ameaca-peixes-e-comunidades-ribeirinhas",
-     "publicado_rss": "2026-12-03T22:54:34+00:00",
-     "visto_em": "2026-12-03T20:30:04-03:00",
-     "evidencia": "O Lago Grande, um dos maiores lagos da amazônia central, no oeste do Pará, encolheu 70% em razão de mais um ano de crise climática na região amazônica e pode secar ainda mais"
-    },
-    {
-     "titulo": "El Niño faz lago no rio Amazonas encolher 70%; pescadores salvam pirarucus",
-     "veiculo": "ICL Notícias",
-     "url": "https://iclnoticias.com.br/nino-amazonas-pescadores-el-nino/",
-     "publicado_rss": "2026-12-03T19:11:44+00:00",
-     "visto_em": "2026-12-03T17:00:05-03:00",
-     "evidencia": "O Lago Grande, um dos maiores lagos da Amazônia central, no oeste do Pará, encolheu 70% em razão de mais um ano de crise climática em razão do El Niño na região amazônica"
-    },
-    {
-     "titulo": "Estiagem reduz em quase 70% superfície de água do Lago Grande, no Pará",
-     "veiculo": "Correio Braziliense",
-     "url": "https://www.correiobraziliense.com.br/brasil/2026/12/amp/7548480-estiagem-reduz-em-quase-70-superficie-de-agua-do-lago-grande-no-para.html",
-     "publicado_rss": "2026-12-03T14:53:00+00:00",
-     "visto_em": "2026-12-03T13:30:04-03:00",
-     "evidencia": "A estiagem reduziu em quase 70% a superfície de água do Lago Grande de Monte Alegre, no oeste do Pará."
-    },
-    {
-     "titulo": "El Niño faz lago no rio Amazonas encolher 70%",
-     "veiculo": "ES Hoje",
-     "url": "https://eshoje.com.br/brasil/2026/12/el-nino-rio-amazonas/",
-     "publicado_rss": "2026-12-03T12:36:46+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "O Lago Grande, um dos maiores lagos da amazônia central, no oeste do Pará, encolheu 70% em razão de mais um ano de crise climática na região amazônica e pode secar ainda mais"
-    }
-   ]
   }
  ],
  "contagem": {
-  "publicados": 99,
+  "publicados": 100,
   "em_acompanhamento": 15,
-  "aguardando": 24
+  "aguardando": 23
  },
  "rodada": {
-  "ultima_rodada": "2026-12-07T16:30:06-03:00",
+  "ultima_rodada": "2026-12-07T17:00:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
-   "buscas": 35,
-   "itens_brutos": 127,
-   "itens_unicos": 96,
-   "completa": true,
-   "novos": 28,
-   "descartes_filtro": 1
+   "buscas": 34,
+   "itens_brutos": 120,
+   "itens_unicos": 91,
+   "completa": false,
+   "novos": 26,
+   "descartes_filtro": 3
   },
   "triagem": {
    "executada": true,
-   "na_fila": 28,
-   "passaram_passo1": 17,
-   "lidas_passo2": 17,
-   "eventos_extraidos": 13,
-   "eventos_decididos": 7,
+   "na_fila": 26,
+   "passaram_passo1": 11,
+   "lidas_passo2": 11,
+   "eventos_extraidos": 10,
+   "eventos_decididos": 4,
    "pendentes": 0,
-   "custo_rodada_usd": 0.064986,
-   "chamadas": 23,
+   "custo_rodada_usd": 0.065651,
+   "chamadas": 17,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.009077,
-    "claude-sonnet-5-5": 0.055909
+    "claude-haiku-5-5": 0.006958,
+    "claude-sonnet-5-5": 0.058693
    }
   },
-  "avisos": []
+  "avisos": [
+   "busca 'desabrigados chuva': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+  ]
  },
  "custo": {
-  "hoje_usd": 1.3922,
-  "mes_usd": 4.2657,
+  "hoje_usd": 1.4579,
+  "mes_usd": 4.3314,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
