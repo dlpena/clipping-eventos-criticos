@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T08:02:34-03:00",
+ "gerado_em": "2026-12-07T08:34:44-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,38 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-07T07:30:04-03:00",
-   "atualizado_em": "2026-12-07T08:02:06-03:00",
+   "atualizado_em": "2026-12-07T08:34:25-03:00",
    "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
+   "n_fontes": 6,
+   "n_veiculos": 6,
    "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
+   "com_evidencia": 6,
+   "com_texto": 6,
    "fontes": [
+    {
+     "titulo": "Bombeiros procuram por dois desaparecidos após chuvas fortes no interior de São Paulo",
+     "veiculo": "www.bra1.com.br",
+     "url": "https://www.bra1.com.br/geral/id-739714/bombeiros_procuram_por_dois_desaparecidos_apos_chuvas_fortes_no_interior_de_sao_paulo",
+     "publicado_rss": "2026-12-07T11:21:00+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "O Corpo de Bombeiros realiza buscas por duas pessoas que desapareceram no interior de São Paulo, entre a noite de domingo (6) e a madrugada desta segunda (7), durante as fortes chuvas que atingem o estado."
+    },
+    {
+     "titulo": "Defesa Civil de SP emite 27 alertas e coloca capital e região metropolitana em atenção para ventos fortes",
+     "veiculo": "agenciasp.sp.gov.br",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-emite-27-alertas-e-coloca-capital-e-regiao-metropolitana-em-atencao-para-ventos-fortes/",
+     "publicado_rss": "2026-12-07T11:16:23+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "Em Tarumã, na noite de domingo, dia 6, um veículo foi arrastado pela enxurrada na Rua Jasmim, no Centro, e caiu em um lago."
+    },
+    {
+     "titulo": "Chuva e ventania causam transtornos no estado de SP; bombeiros buscam dois desaparecidos",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/sp/chuva-e-ventania-causam-transtornos-no-estado-de-sp-bombeiros-buscam-dois-desaparecidos/",
+     "publicado_rss": "2026-12-07T11:04:04+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "O Corpo de Bombeiros realiza buscas por duas pessoas que desapareceram no interior de São Paulo, entre a noite de domingo (6) e a madrugada desta segunda (7), durante as fortes chuvas que atingem o estado."
+    },
     {
      "titulo": "Mulher desaparece após carro ser arrastado por enchente na vicinal entre Tarumã e Maracaí",
      "veiculo": "Jornal da Comarca",
@@ -500,6 +524,53 @@
      "publicado_rss": "2026-12-02T18:34:41+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "Cidade isolada do Acre decreta calamidade pública por conta da seca"
+    }
+   ]
+  },
+  {
+   "id": "0a19eccb001f",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga Martinópolis e Regente Feijó (SP) e deixa 15 desalojados",
+   "resumo": "A chuva da noite de domingo (6) alagou cerca de 30 famílias em Martinópolis, onde 10 pessoas ficaram desalojadas. Em Regente Feijó, sete casas foram alagadas e cinco pessoas ficaram desalojadas após a interdição de um imóvel; não há feridos, segundo a Defesa Civil.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Martinópolis",
+   "uf": "SP",
+   "cod_ibge": "3529203",
+   "lat": -22.1723,
+   "lon": -51.1234,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 15,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-07T08:30:05-03:00",
+   "atualizado_em": "2026-12-07T08:33:15-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Chuva forte provoca alagamentos, interdições e deixa pessoas desalojadas no Oeste Paulista",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/07/chuva-forte-provoca-alagamentos-interdicoes-e-deixa-pessoas-desalojadas-no-oeste-paulista.ghtml",
+     "publicado_rss": "2026-12-07T11:06:08+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "Martinópolis foi o ponto mais crítico."
     }
    ]
   },
@@ -1602,53 +1673,6 @@
    ]
   },
   {
-   "id": "a4250633f6fe",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Rorainópolis (RR) decreta emergência por estiagem, com comunidades isoladas e racionamento de água",
-   "resumo": "A Prefeitura de Rorainópolis decretou situação de emergência de nível II por estiagem, com validade de 180 dias, publicada em 7 de dezembro. A queda dos rios Branco, Jauaperi, Xeruini e Anauá isolou comunidades ribeirinhas e a zona urbana tem racionamento e abastecimento por caminhões-pipa.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Rorainópolis",
-   "uf": "RR",
-   "cod_ibge": "1400472",
-   "lat": 0.038,
-   "lon": -61.0112,
-   "localizacao": "município",
-   "corpo_hidrico": "rios Branco, Jauaperi, Xeruini e Anauá",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T08:00:05-03:00",
-   "atualizado_em": "2026-12-07T08:02:20-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Rorainópolis decreta emergência por estiagem com comunidades isoladas e racionamento de água",
-     "veiculo": "Roraima 1",
-     "url": "https://roraima1.com.br/rorainopolis-decreta-emergencia-por-estiagem-com-comunidades-isoladas-e-racionamento-de-agua/",
-     "publicado_rss": "2026-12-07T10:57:39+00:00",
-     "visto_em": "2026-12-07T08:00:05-03:00",
-     "evidencia": "A Prefeitura de Rorainópolis decretou situação de emergência de nível II em razão da estiagem que atinge o município."
-    }
-   ]
-  },
-  {
    "id": "0fa56c7cb3f1",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -1677,16 +1701,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:56:49-03:00",
-   "atualizado_em": "2026-12-07T07:34:36-03:00",
+   "atualizado_em": "2026-12-07T08:34:12-03:00",
    "outros_locais": [
     "Manaus"
    ],
-   "n_fontes": 36,
-   "n_veiculos": 32,
+   "n_fontes": 37,
+   "n_veiculos": 33,
    "fonte_unica": false,
-   "com_evidencia": 36,
-   "com_texto": 36,
+   "com_evidencia": 37,
+   "com_texto": 37,
    "fontes": [
+    {
+     "titulo": "ESTIAGEM NO AM: 55 municípios seguem em emergência e mais de 170 mil famílias são afetadas",
+     "veiculo": "Imediato Online",
+     "url": "https://imediato.ncnews.com.br/2026/12/07/estiagem-no-am-55-municipios-seguem-em-emergencia-e-mais-de-170-mil-familias-sao-afetadas/",
+     "publicado_rss": "2026-12-07T11:13:31+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "55 municípios permanecem em situação de emergência e outros sete estão em alerta"
+    },
     {
      "titulo": "Amazonas e Negro seguem baixando, enquanto Madeira sobe meio metro; Confira a situação dos rios no Amazonas",
      "veiculo": "amempauta.com.br",
@@ -1974,6 +2006,53 @@
      "publicado_rss": "2026-12-02T18:21:46+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "O nível do rio Negro atingiu 15,82 metros nesta quarta-feira (2/12)"
+    }
+   ]
+  },
+  {
+   "id": "a4250633f6fe",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Rorainópolis (RR) decreta emergência por estiagem, com comunidades isoladas e racionamento de água",
+   "resumo": "A Prefeitura de Rorainópolis decretou situação de emergência de nível II por estiagem, com validade de 180 dias, publicada em 7 de dezembro. A queda dos rios Branco, Jauaperi, Xeruini e Anauá isolou comunidades ribeirinhas e a zona urbana tem racionamento e abastecimento por caminhões-pipa.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Rorainópolis",
+   "uf": "RR",
+   "cod_ibge": "1400472",
+   "lat": 0.038,
+   "lon": -61.0112,
+   "localizacao": "município",
+   "corpo_hidrico": "rios Branco, Jauaperi, Xeruini e Anauá",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T08:00:05-03:00",
+   "atualizado_em": "2026-12-07T08:02:20-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Rorainópolis decreta emergência por estiagem com comunidades isoladas e racionamento de água",
+     "veiculo": "Roraima 1",
+     "url": "https://roraima1.com.br/rorainopolis-decreta-emergencia-por-estiagem-com-comunidades-isoladas-e-racionamento-de-agua/",
+     "publicado_rss": "2026-12-07T10:57:39+00:00",
+     "visto_em": "2026-12-07T08:00:05-03:00",
+     "evidencia": "A Prefeitura de Rorainópolis decretou situação de emergência de nível II em razão da estiagem que atinge o município."
     }
    ]
   },
@@ -2304,6 +2383,471 @@
    ]
   },
   {
+   "id": "8fea1f833460",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Ivinhema sobe cerca de 4 metros e alaga casas de veraneio em Ivinhema (MS)",
+   "resumo": "O Rio Ivinhema subiu cerca de quatro metros neste domingo (6) e invadiu casas de veraneio às margens, segundo a Defesa Civil municipal, que espera nova alta. Não há registro de desabrigados; duas famílias ribeirinhas são monitoradas e o município já decretou calamidade por causa das chuvas.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Ivinhema",
+   "uf": "MS",
+   "cod_ibge": "5004700",
+   "lat": -22.3715,
+   "lon": -53.7991,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "calamidade_publica",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-06T19:00:03-03:00",
+   "atualizado_em": "2026-12-07T08:34:44-03:00",
+   "outros_locais": [],
+   "n_fontes": 6,
+   "n_veiculos": 6,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Rio Ivinhema sobe quatro metros e alaga casas de veraneio",
+     "veiculo": "Bonito Informa",
+     "url": "https://www.bonitoinforma.com.br/cidades/rio-ivinhema-sobe-quatro-metros-e-alaga-casas-de-veraneio/1007017/",
+     "publicado_rss": "2026-12-07T11:27:06+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "A elevação de quatro metros no nível do Rio Ivinhema deixou casas de veraneio alagadas na região."
+    },
+    {
+     "titulo": "Rio Ivinhema sobe quatro metros e deixa casas de veraneio submersas",
+     "veiculo": "Fátima News",
+     "url": "https://www.fatimanews.com.br/cidades/ivinhema/rio-ivinhema-sobe-quatro-metros-e-deixa-casas-de-veraneio-submersas/1007210/",
+     "publicado_rss": "2026-12-06T23:43:55+00:00",
+     "visto_em": "2026-12-06T21:00:04-03:00",
+     "evidencia": "O nível subiu cerca de quatro metros e deve continuar em alta, pois o rio recebe água dos rios Dourados, Brilhante e Vacarias e segue para o Paraná, com as comportas da represa fechadas."
+    },
+    {
+     "titulo": "Rio Ivinhema sobe quatro metros e alaga casas de veraneio em MS",
+     "veiculo": "RCN 67",
+     "url": "https://www.rcn67.com.br/campo-grande/ivinhema-ms-rio-sobe-4-metros-alaga-casas-veraneio/",
+     "publicado_rss": "2026-12-06T23:02:02+00:00",
+     "visto_em": "2026-12-06T20:30:03-03:00",
+     "evidencia": "O Rio Ivinhema voltou a transbordar neste domingo (6) e subiu cerca de quatro metros, invadindo casas de veraneio às margens do curso d’água."
+    },
+    {
+     "titulo": "Rio volta a subir e famílias ribeirinhas entram em alerta em Ivinhema",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/rio-volta-subir-familias-ribeirinhas-entram-alerta-ivinhema/",
+     "publicado_rss": "2026-12-06T20:28:00+00:00",
+     "visto_em": "2026-12-06T19:00:03-03:00",
+     "evidencia": "Rio volta a subir e famílias ribeirinhas entram em alerta em Ivinhema"
+    },
+    {
+     "titulo": "Rio Ivinhema volta a subir e água invade casas de veraneio na margem",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/rio-ivinhema-volta-a-subir-agua-invade-casas-veraneio-dezembro-2026/",
+     "publicado_rss": "2026-12-06T21:45:00+00:00",
+     "visto_em": "2026-12-06T19:00:03-03:00",
+     "evidencia": "O Rio Ivinhema voltou a subir neste fim de semana, e a água entrou em imóveis na margem, a maioria casas de veraneio."
+    },
+    {
+     "titulo": "Enchente do Rio Ivinhema cobre porteiras e chega a copa das árvores",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/tv-news/enchente-do-rio-ivinhema-cobre-porteiras-e-chega-a-copa-das-arvores-06-12-2026",
+     "publicado_rss": "2026-12-06T20:36:00+00:00",
+     "visto_em": "2026-12-06T18:30:03-03:00",
+     "evidencia": null
+    }
+   ]
+  },
+  {
+   "id": "8f23c598af0e",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga ruas, casas e hospital em Ribas do Rio Pardo (MS)",
+   "resumo": "Chuva de 96 mm em cerca de 40 minutos, no sábado (5), alagou ruas, casas e veículos e atingiu a parte em obras do Hospital Municipal de Ribas do Rio Pardo, que manteve o atendimento. A chuva continuou no domingo (6) e o município seguia em alerta do Inmet.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Ribas do Rio Pardo",
+   "uf": "MS",
+   "cod_ibge": "5007109",
+   "lat": -20.5966,
+   "lon": -53.5442,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-05",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-06T20:00:03-03:00",
+   "atualizado_em": "2026-12-07T08:33:52-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Temporal de 40 minutos alaga casas e parte do hospital de Ribas do Rio Pardo",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/temporal-alaga-casas-hospital-ribas-do-rio-pardo/",
+     "publicado_rss": "2026-12-07T11:01:14+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "Um temporal de cerca de 40 minutos no sábado (5) alagou ruas, casas e parte do Hospital Municipal de Ribas do Rio Pardo."
+    },
+    {
+     "titulo": "Temporal de 40 minutos alaga hospital e casas em Ribas do Rio Pardo",
+     "veiculo": "RCN 67",
+     "url": "https://www.rcn67.com.br/campo-grande/ribas-do-rio-pardo-temporal-alaga-hospital-casas/",
+     "publicado_rss": "2026-12-06T22:37:50+00:00",
+     "visto_em": "2026-12-06T20:00:03-03:00",
+     "evidencia": "Um temporal de cerca de 40 minutos provocou alagamentos, deixou ruas intransitáveis e atingiu casas, veículos e parte do Hospital Municipal Dr. José Maria Marques Domingues, em Ribas do Rio Pardo, no sábado (5)."
+    }
+   ]
+  },
+  {
+   "id": "3ae9daaf4b78",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga supermercado e ruas em Americana, Sumaré e Indaiatuba (SP)",
+   "resumo": "A chuva de domingo (6) alagou a entrada e o interior de um supermercado em Americana e ruas em Sumaré, e em Indaiatuba choveu 19,9 mm em uma hora, com alagamentos momentâneos, queda de árvore e rachadura no asfalto. Não há informação sobre feridos nas três cidades.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Americana",
+   "uf": "SP",
+   "cod_ibge": "3501608",
+   "lat": -22.7232,
+   "lon": -47.2891,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "inundacao",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-06T20:00:03-03:00",
+   "atualizado_em": "2026-12-07T08:33:47-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Sampi Campinas: Fortes chuvas provocam alagamentos em três cidades da RMC",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/campinas/noticias/3023624/campinas/2026/12/fortes-chuvas-provocam-alagamentos-em-tres-cidades-da-rmc",
+     "publicado_rss": "2026-12-07T11:01:43+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "As fortes chuvas que atingiram a RMC (Região Metropolitana de Campinas) no domingo (6) provocaram alagamentos e transtornos em pelo menos três cidades."
+    },
+    {
+     "titulo": "Rio Piracicaba e Ribeirão Quilombo transbordam, ruas e casas alagam e moradores ficam ilhados após fortes chuvas na região",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/rio-piracicaba-e-ribeirao-quilombo-transbordam-ruas-e-casas-alagam-e-moradores-ficam-ilhados-apos-fortes-chuvas-na-regiao/",
+     "publicado_rss": "2026-12-07T10:20:45+00:00",
+     "visto_em": "2026-12-07T07:30:04-03:00",
+     "evidencia": "Em Piracicaba, o rio ultrapassou a cota de extravasamento durante a madrugada."
+    },
+    {
+     "titulo": "Chuva forte invade supermercado e provoca alagamentos em cidades do interior de São Paulo",
+     "veiculo": "Perrengue Mato Grosso",
+     "url": "https://perrenguematogrosso.com/noticia/77258/chuva-forte-invade-supermercado-e-provoca-alagamentos-em-cidades-do-interior-de-sao-paulo",
+     "publicado_rss": "2026-12-07T02:55:00+00:00",
+     "visto_em": "2026-12-07T07:00:06-03:00",
+     "evidencia": "A chuva deste domingo (6) provocou alagamentos dentro de uma unidade do supermercado São Vicente, na Avenida de Cillo, no Jardim São José, em Americana, no interior de São Paulo."
+    },
+    {
+     "titulo": "Chuva alaga mercado em Americana",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/google/amp/sp/campinas-regiao/noticia/2026/12/06/chuva-alaga-mercado-em-americana.ghtml",
+     "publicado_rss": "2026-12-06T22:49:30+00:00",
+     "visto_em": "2026-12-06T20:30:03-03:00",
+     "evidencia": "A chuva deste domingo (6) provocou alagamento na entrada e no interior de uma unidade do supermercado São Vicente, na Avenida de Cillo, no Jardim São José, em Americana (SP)."
+    },
+    {
+     "titulo": "Chuva provoca alagamentos em supermercado e vias públicas em Americana, Sumaré e Indaiatuba",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/89489/chuva-provoca-alagamentos-em-supermercado-e-vias-publicas-em-americana-sumare-e-indaiatuba",
+     "publicado_rss": "2026-12-06T22:55:19+00:00",
+     "visto_em": "2026-12-06T20:00:03-03:00",
+     "evidencia": "Não houve registro de feridos nas ocorrências relatadas nas três cidades até o momento."
+    }
+   ]
+  },
+  {
+   "id": "029d1dca20b3",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada arrasta veículos em Paranavaí (PR)",
+   "resumo": "Forte chuva provocou alagamentos e enxurrada que arrastaram veículos perto da UBS do Jardim Ouro Branco, em Paranavaí, neste domingo (6). O Simepar registrou 40,8 mm de chuva na cidade, e a Defesa Civil estadual emitiu alerta de tempestade para a região.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Paranavaí",
+   "uf": "PR",
+   "cod_ibge": "4118402",
+   "lat": -22.9213,
+   "lon": -52.5106,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-06T19:00:03-03:00",
+   "atualizado_em": "2026-12-07T08:33:38-03:00",
+   "outros_locais": null,
+   "n_fontes": 6,
+   "n_veiculos": 6,
+   "fonte_unica": false,
+   "com_evidencia": 6,
+   "com_texto": 6,
+   "fontes": [
+    {
+     "titulo": "Chuva dá trégua em Goioerê nesta segunda-feira, enquanto temporais causam estragos no Paraná",
+     "veiculo": "Tribuna da Região",
+     "url": "https://tribunadaregiao.com.br/noticias/artigo/chuva-da-tregua-em-goioere-nesta-segunda-feira-enquanto-temporais-causam-estragos-no-parana",
+     "publicado_rss": "2026-12-07T11:12:56+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "Em Paranavaí, uma enxurrada atingiu pelo menos cinco veículos."
+    },
+    {
+     "titulo": "Enxurrada arrasta veículos e deixa pontos de alagamento após forte chuva em Paranavaí",
+     "veiculo": "Maringá Post",
+     "url": "https://maringapost.com.br/2026/12/07/enxurrada-arrasta-veiculos-e-deixa-pontos-de-alagamento-apos-forte-chuva-em-paranavai/",
+     "publicado_rss": "2026-12-07T10:53:00+00:00",
+     "visto_em": "2026-12-07T08:00:05-03:00",
+     "evidencia": "A força de uma enxurrada arrastou automóveis que estavam estacionados na rua durante uma tempestade."
+    },
+    {
+     "titulo": "Enxurrada arrasta veículos e deixa carro sobre caminhonete no PR - aRede",
+     "veiculo": "aRede",
+     "url": "https://arede.info/cotidiano/697868/enxurrada-arrasta-veiculos-e-deixa-carro-sobre-caminhonete-no-pr",
+     "publicado_rss": "2026-12-07T00:42:30+00:00",
+     "visto_em": "2026-12-06T22:30:04-03:00",
+     "evidencia": "Uma forte enxurrada arrastou veículos e deixou um carro parado sobre uma caminhonete durante um temporal registrado neste domingo (6) em Paranavaí, no Noroeste do Paraná."
+    },
+    {
+     "titulo": "Enxurrada arrasta carros e danifica ao menos cinco veículos no Jardim Ouro Branco",
+     "veiculo": "Portal da Cidade - Paranavaí / PR",
+     "url": "https://paranavai.portaldacidade.com/noticias/cidade/enxurrada-arrasta-carros-e-danifica-ao-menos-cinco-veiculos-no-jardim-ouro-branco-1534",
+     "publicado_rss": "2026-12-07T00:14:00+00:00",
+     "visto_em": "2026-12-06T21:30:03-03:00",
+     "evidencia": "Pelo menos cinco carros sofreram danos."
+    },
+    {
+     "titulo": "Enxurrada arrasta veículos e deixa carro sobre caminhonete durante temporal no Paraná - TNOnline",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/parana/enxurrada-arrasta-veiculos-e-deixa-carro-sobre-caminhonete-durante-temporal-no-parana-1179708",
+     "publicado_rss": "2026-12-06T23:24:49+00:00",
+     "visto_em": "2026-12-06T21:00:04-03:00",
+     "evidencia": "Uma forte enxurrada arrastou veículos e deixou um carro em cima de uma caminhonete durante um temporal em Paranavaí"
+    },
+    {
+     "titulo": "Enxurrada arrasta veículos e carro vai parar em cima de caminhonete durante temporal na região de Maringá; veja o vídeo",
+     "veiculo": "GMC Online",
+     "url": "https://gmconline.com.br/noticias/parana/enxurrada-arrasta-veiculos-e-carro-vai-parar-em-cima-de-caminhonete-durante-temporal-na-regiao-de-maringa-veja-o-video/",
+     "publicado_rss": "2026-12-06T21:45:00+00:00",
+     "visto_em": "2026-12-06T19:00:03-03:00",
+     "evidencia": "Uma forte chuva provocou alagamentos e arrastou veículos nas proximidades da Unidade Básica de Saúde (UBS) do Jardim Ouro Branco, em Paranavaí, no Noroeste do Paraná, neste domingo, 6."
+    }
+   ]
+  },
+  {
+   "id": "90c5fa7cbe49",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Rio Piracicaba transborda e alaga ruas em Piracicaba (SP)",
+   "resumo": "O rio Piracicaba chegou a 5,50 m na Rua do Porto, 80 cm acima da cota de extravasamento, e a região da Avenida Beira Rio e da Rua do Porto registra transtornos. Piracicaba amanheceu com alagamentos nesta segunda (7), com córrego transbordado na zona oeste e ônibus sem conseguir passar.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Piracicaba",
+   "uf": "SP",
+   "cod_ibge": "3538709",
+   "lat": -22.7265,
+   "lon": -47.784,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Piracicaba",
+   "data_evento": "2026-12-04",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
+   "atualizado_em": "2026-12-07T08:33:33-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Rio Piracicaba volta a transbordar pela 4ª vez desde setembro",
+     "veiculo": "Jovem Pan News Campinas 100.3",
+     "url": "https://jovempannewscampinas.com.br/noticias/cidades/rio-piracicaba-volta-a-transbordar-pela-4a-vez-desde-setembro.html",
+     "publicado_rss": "2026-12-07T11:20:57+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "O nível do rio chegou a 5,42 metros, 64 centímetros acima do nível de transbordamento, que é de 4,78 metros, segundo o sistema de monitoramento de alagamentos do Estado de São Paulo, da Defesa Civil."
+    },
+    {
+     "titulo": "Piracicaba amanhece com alagamentos e moradores relatam que ônibus não passam",
+     "veiculo": "PIRANOT",
+     "url": "https://www.piranot.com.br/2026/12/07/noticias/brasil/estado-sao-paulo/interior/rmp/piracicaba-noticias/piracicaba-amanhece-com-alagamentos-e-rio-chega-a-550-metros-na-rua/",
+     "publicado_rss": "2026-12-07T11:15:54+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "A marca das 8h ficou 80 centímetros acima da cota de extravasamento de 4,70 metros indicada para esse posto pelo Sistema de Alerta a Inundações de São Paulo (SAISP)."
+    },
+    {
+     "titulo": "Chuva de quase 100 mm provoca alagamentos, arrasta carros e danifica ruas em Piracicaba",
+     "veiculo": "vtvnews.com.br",
+     "url": "https://vtvnews.com.br/piracicaba-e-regiao/chuva-alagamentos-danifica-ruas-piracicaba-cc/",
+     "publicado_rss": "2026-12-04T15:00:00+00:00",
+     "visto_em": "2026-12-04T12:00:06-03:00",
+     "evidencia": "Em aproximadamente duas horas, foram registrados 94,83 milímetros de precipitação, volume que causou enxurradas, arrastou veículos e lixeiras, danificou imóveis e arrancou parte do asfalto da Avenida Armando de Sales Oliveira."
+    }
+   ]
+  },
+  {
+   "id": "1351e04210d6",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva forte alaga ruas e prende veículos em Nova Andradina (MS)",
+   "resumo": "A chuva forte alagou ruas de Nova Andradina e dificultou o trânsito, com vídeos mostrando veículos presos na água e motoristas recuando diante da enxurrada. O texto também diz que as chuvas obrigaram moradores de áreas rurais de Bonito e do Vale do Ivinhema a deixarem suas casas.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Nova Andradina",
+   "uf": "MS",
+   "cod_ibge": "5006200",
+   "lat": -21.9256,
+   "lon": -53.422,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T08:30:05-03:00",
+   "atualizado_em": "2026-12-07T08:33:29-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Chuva forte transforma ruas em rios e dificulta trânsito de motoristas",
+     "veiculo": "Bonito Informa",
+     "url": "https://www.bonitoinforma.com.br/policial/chuva-forte-transforma-ruas-em-rios-e-dificulta-transito-de-motoristas/1007011/",
+     "publicado_rss": "2026-12-07T11:27:35+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "A chuva forte deixou ruas alagadas em Nova Andradina e dificultou o trânsito de motoristas."
+    }
+   ]
+  },
+  {
+   "id": "4eafc51e8384",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Ribeirão Pinheiros transborda e alaga a Dom Pedro I em Valinhos (SP)",
+   "resumo": "Câmeras da concessionária registraram, às 8h10, o transbordamento do Ribeirão Pinheiros em Valinhos, com alagamento na SP-065 (km 122). As faixas estão liberadas, e o congestionamento na pista sul, sentido Jacareí, é de 4 km.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Valinhos",
+   "uf": "SP",
+   "cod_ibge": "3556206",
+   "lat": -22.9751,
+   "lon": -46.9813,
+   "localizacao": "município",
+   "corpo_hidrico": "Ribeirão Pinheiros",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T08:30:05-03:00",
+   "atualizado_em": "2026-12-07T08:33:23-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Dom Pedro continua com alagamento em Valinhos",
+     "veiculo": "JORNAL DA REGIÃO",
+     "url": "https://jr.jor.br/2026/12/07/dom-pedro-continua-com-alagamento-em-valinhos/",
+     "publicado_rss": "2026-12-07T11:14:00+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "As câmeras da Rota das Bandeiras registram neste momento, às 8h10, transbordamento do Ribeirão Pinheiros, em Valinhos, o que provoca congestionamento na rodovia D. Pedro I (SP-065), no km 122."
+    }
+   ]
+  },
+  {
    "id": "4b0ce78118a6",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -2347,85 +2891,6 @@
      "publicado_rss": "2026-12-07T10:47:24+00:00",
      "visto_em": "2026-12-07T08:00:05-03:00",
      "evidencia": "Moradores de Ipiaú e do distrito do Japomirim, município de Itagibá, continuam enfrentando transtornos com a falta de água nesta segunda-feira (7)"
-    }
-   ]
-  },
-  {
-   "id": "029d1dca20b3",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada arrasta veículos em Paranavaí (PR)",
-   "resumo": "Forte chuva provocou alagamentos e enxurrada que arrastaram veículos perto da UBS do Jardim Ouro Branco, em Paranavaí, neste domingo (6). O Simepar registrou 40,8 mm de chuva na cidade, e a Defesa Civil estadual emitiu alerta de tempestade para a região.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Paranavaí",
-   "uf": "PR",
-   "cod_ibge": "4118402",
-   "lat": -22.9213,
-   "lon": -52.5106,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-06T19:00:03-03:00",
-   "atualizado_em": "2026-12-07T08:02:15-03:00",
-   "outros_locais": null,
-   "n_fontes": 5,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "Enxurrada arrasta veículos e deixa pontos de alagamento após forte chuva em Paranavaí",
-     "veiculo": "Maringá Post",
-     "url": "https://maringapost.com.br/2026/12/07/enxurrada-arrasta-veiculos-e-deixa-pontos-de-alagamento-apos-forte-chuva-em-paranavai/",
-     "publicado_rss": "2026-12-07T10:53:00+00:00",
-     "visto_em": "2026-12-07T08:00:05-03:00",
-     "evidencia": "A força de uma enxurrada arrastou automóveis que estavam estacionados na rua durante uma tempestade."
-    },
-    {
-     "titulo": "Enxurrada arrasta veículos e deixa carro sobre caminhonete no PR - aRede",
-     "veiculo": "aRede",
-     "url": "https://arede.info/cotidiano/697868/enxurrada-arrasta-veiculos-e-deixa-carro-sobre-caminhonete-no-pr",
-     "publicado_rss": "2026-12-07T00:42:30+00:00",
-     "visto_em": "2026-12-06T22:30:04-03:00",
-     "evidencia": "Uma forte enxurrada arrastou veículos e deixou um carro parado sobre uma caminhonete durante um temporal registrado neste domingo (6) em Paranavaí, no Noroeste do Paraná."
-    },
-    {
-     "titulo": "Enxurrada arrasta carros e danifica ao menos cinco veículos no Jardim Ouro Branco",
-     "veiculo": "Portal da Cidade - Paranavaí / PR",
-     "url": "https://paranavai.portaldacidade.com/noticias/cidade/enxurrada-arrasta-carros-e-danifica-ao-menos-cinco-veiculos-no-jardim-ouro-branco-1534",
-     "publicado_rss": "2026-12-07T00:14:00+00:00",
-     "visto_em": "2026-12-06T21:30:03-03:00",
-     "evidencia": "Pelo menos cinco carros sofreram danos."
-    },
-    {
-     "titulo": "Enxurrada arrasta veículos e deixa carro sobre caminhonete durante temporal no Paraná - TNOnline",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/parana/enxurrada-arrasta-veiculos-e-deixa-carro-sobre-caminhonete-durante-temporal-no-parana-1179708",
-     "publicado_rss": "2026-12-06T23:24:49+00:00",
-     "visto_em": "2026-12-06T21:00:04-03:00",
-     "evidencia": "Uma forte enxurrada arrastou veículos e deixou um carro em cima de uma caminhonete durante um temporal em Paranavaí"
-    },
-    {
-     "titulo": "Enxurrada arrasta veículos e carro vai parar em cima de caminhonete durante temporal na região de Maringá; veja o vídeo",
-     "veiculo": "GMC Online",
-     "url": "https://gmconline.com.br/noticias/parana/enxurrada-arrasta-veiculos-e-carro-vai-parar-em-cima-de-caminhonete-durante-temporal-na-regiao-de-maringa-veja-o-video/",
-     "publicado_rss": "2026-12-06T21:45:00+00:00",
-     "visto_em": "2026-12-06T19:00:03-03:00",
-     "evidencia": "Uma forte chuva provocou alagamentos e arrastou veículos nas proximidades da Unidade Básica de Saúde (UBS) do Jardim Ouro Branco, em Paranavaí, no Noroeste do Paraná, neste domingo, 6."
     }
    ]
   },
@@ -2520,77 +2985,6 @@
      "publicado_rss": "2026-12-07T09:58:58+00:00",
      "visto_em": "2026-12-07T07:30:04-03:00",
      "evidencia": "As fortes chuvas da madrugada desta segunda-feira (07) provocaram alagamentos em vários bairros, como Roseira, Rio Acima e no Novo Horizonte a rua ficou tomada em frente da Creche Maria Congílio."
-    }
-   ]
-  },
-  {
-   "id": "3ae9daaf4b78",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga supermercado e ruas em Americana, Sumaré e Indaiatuba (SP)",
-   "resumo": "A chuva de domingo (6) alagou a entrada e o interior de um supermercado em Americana e ruas em Sumaré, e em Indaiatuba choveu 19,9 mm em uma hora, com alagamentos momentâneos, queda de árvore e rachadura no asfalto. Não há informação sobre feridos nas três cidades.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Americana",
-   "uf": "SP",
-   "cod_ibge": "3501608",
-   "lat": -22.7232,
-   "lon": -47.2891,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "inundacao",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-06T20:00:03-03:00",
-   "atualizado_em": "2026-12-07T07:34:05-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Rio Piracicaba e Ribeirão Quilombo transbordam, ruas e casas alagam e moradores ficam ilhados após fortes chuvas na região",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/rio-piracicaba-e-ribeirao-quilombo-transbordam-ruas-e-casas-alagam-e-moradores-ficam-ilhados-apos-fortes-chuvas-na-regiao/",
-     "publicado_rss": "2026-12-07T10:20:45+00:00",
-     "visto_em": "2026-12-07T07:30:04-03:00",
-     "evidencia": "Em Piracicaba, o rio ultrapassou a cota de extravasamento durante a madrugada."
-    },
-    {
-     "titulo": "Chuva forte invade supermercado e provoca alagamentos em cidades do interior de São Paulo",
-     "veiculo": "Perrengue Mato Grosso",
-     "url": "https://perrenguematogrosso.com/noticia/77258/chuva-forte-invade-supermercado-e-provoca-alagamentos-em-cidades-do-interior-de-sao-paulo",
-     "publicado_rss": "2026-12-07T02:55:00+00:00",
-     "visto_em": "2026-12-07T07:00:06-03:00",
-     "evidencia": "A chuva deste domingo (6) provocou alagamentos dentro de uma unidade do supermercado São Vicente, na Avenida de Cillo, no Jardim São José, em Americana, no interior de São Paulo."
-    },
-    {
-     "titulo": "Chuva alaga mercado em Americana",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/google/amp/sp/campinas-regiao/noticia/2026/12/06/chuva-alaga-mercado-em-americana.ghtml",
-     "publicado_rss": "2026-12-06T22:49:30+00:00",
-     "visto_em": "2026-12-06T20:30:03-03:00",
-     "evidencia": "A chuva deste domingo (6) provocou alagamento na entrada e no interior de uma unidade do supermercado São Vicente, na Avenida de Cillo, no Jardim São José, em Americana (SP)."
-    },
-    {
-     "titulo": "Chuva provoca alagamentos em supermercado e vias públicas em Americana, Sumaré e Indaiatuba",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/89489/chuva-provoca-alagamentos-em-supermercado-e-vias-publicas-em-americana-sumare-e-indaiatuba",
-     "publicado_rss": "2026-12-06T22:55:19+00:00",
-     "visto_em": "2026-12-06T20:00:03-03:00",
-     "evidencia": "Não houve registro de feridos nas ocorrências relatadas nas três cidades até o momento."
     }
    ]
   },
@@ -2920,77 +3314,6 @@
    ]
   },
   {
-   "id": "8fea1f833460",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Ivinhema sobe cerca de 4 metros e alaga casas de veraneio em Ivinhema (MS)",
-   "resumo": "O Rio Ivinhema subiu cerca de quatro metros neste domingo (6) e invadiu casas de veraneio às margens, segundo a Defesa Civil municipal, que espera nova alta. Não há registro de desabrigados; duas famílias ribeirinhas são monitoradas e o município já decretou calamidade por causa das chuvas.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Ivinhema",
-   "uf": "MS",
-   "cod_ibge": "5004700",
-   "lat": -22.3715,
-   "lon": -53.7991,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "calamidade_publica",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-06T19:00:03-03:00",
-   "atualizado_em": "2026-12-06T21:04:06-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Rio Ivinhema sobe quatro metros e deixa casas de veraneio submersas",
-     "veiculo": "Fátima News",
-     "url": "https://www.fatimanews.com.br/cidades/ivinhema/rio-ivinhema-sobe-quatro-metros-e-deixa-casas-de-veraneio-submersas/1007210/",
-     "publicado_rss": "2026-12-06T23:43:55+00:00",
-     "visto_em": "2026-12-06T21:00:04-03:00",
-     "evidencia": "O nível subiu cerca de quatro metros e deve continuar em alta, pois o rio recebe água dos rios Dourados, Brilhante e Vacarias e segue para o Paraná, com as comportas da represa fechadas."
-    },
-    {
-     "titulo": "Rio Ivinhema sobe quatro metros e alaga casas de veraneio em MS",
-     "veiculo": "RCN 67",
-     "url": "https://www.rcn67.com.br/campo-grande/ivinhema-ms-rio-sobe-4-metros-alaga-casas-veraneio/",
-     "publicado_rss": "2026-12-06T23:02:02+00:00",
-     "visto_em": "2026-12-06T20:30:03-03:00",
-     "evidencia": "O Rio Ivinhema voltou a transbordar neste domingo (6) e subiu cerca de quatro metros, invadindo casas de veraneio às margens do curso d’água."
-    },
-    {
-     "titulo": "Rio volta a subir e famílias ribeirinhas entram em alerta em Ivinhema",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/rio-volta-subir-familias-ribeirinhas-entram-alerta-ivinhema/",
-     "publicado_rss": "2026-12-06T20:28:00+00:00",
-     "visto_em": "2026-12-06T19:00:03-03:00",
-     "evidencia": "Rio volta a subir e famílias ribeirinhas entram em alerta em Ivinhema"
-    },
-    {
-     "titulo": "Rio Ivinhema volta a subir e água invade casas de veraneio na margem",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/rio-ivinhema-volta-a-subir-agua-invade-casas-veraneio-dezembro-2026/",
-     "publicado_rss": "2026-12-06T21:45:00+00:00",
-     "visto_em": "2026-12-06T19:00:03-03:00",
-     "evidencia": "O Rio Ivinhema voltou a subir neste fim de semana, e a água entrou em imóveis na margem, a maioria casas de veraneio."
-    }
-   ]
-  },
-  {
    "id": "d4eed40f223a",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -3034,53 +3357,6 @@
      "publicado_rss": "2026-12-06T22:47:53+00:00",
      "visto_em": "2026-12-06T20:00:03-03:00",
      "evidencia": "O afundamento do asfalto ocorreu após o rompimento de uma adutora da Sabesp, em meio às fortes chuvas."
-    }
-   ]
-  },
-  {
-   "id": "8f23c598af0e",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga ruas, casas e hospital em Ribas do Rio Pardo (MS)",
-   "resumo": "Chuva de 96 mm em cerca de 40 minutos, no sábado (5), alagou ruas, casas e veículos e atingiu a parte em obras do Hospital Municipal de Ribas do Rio Pardo, que manteve o atendimento. A chuva continuou no domingo (6) e o município seguia em alerta do Inmet.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Ribas do Rio Pardo",
-   "uf": "MS",
-   "cod_ibge": "5007109",
-   "lat": -20.5966,
-   "lon": -53.5442,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-05",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-06T20:00:03-03:00",
-   "atualizado_em": "2026-12-06T20:03:01-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Temporal de 40 minutos alaga hospital e casas em Ribas do Rio Pardo",
-     "veiculo": "RCN 67",
-     "url": "https://www.rcn67.com.br/campo-grande/ribas-do-rio-pardo-temporal-alaga-hospital-casas/",
-     "publicado_rss": "2026-12-06T22:37:50+00:00",
-     "visto_em": "2026-12-06T20:00:03-03:00",
-     "evidencia": "Um temporal de cerca de 40 minutos provocou alagamentos, deixou ruas intransitáveis e atingiu casas, veículos e parte do Hospital Municipal Dr. José Maria Marques Domingues, em Ribas do Rio Pardo, no sábado (5)."
     }
    ]
   },
@@ -5483,53 +5759,6 @@
    ]
   },
   {
-   "id": "90c5fa7cbe49",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva de 94,83 mm causa alagamentos e arrasta carros em Piracicaba (SP)",
-   "resumo": "Chuva de 94,83 mm em cerca de duas horas alagou ruas, arrastou veículos, danificou imóveis e arrancou parte do asfalto da Avenida Armando de Sales Oliveira em Piracicaba. O córrego do Enxofre transbordou, os rios Piracicaba e Corumbataí subiram e a Defesa Civil ficou em alerta, sem registro de mortes, feridos ou desabrigados.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Piracicaba",
-   "uf": "SP",
-   "cod_ibge": "3538709",
-   "lat": -22.7265,
-   "lon": -47.784,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Piracicaba",
-   "data_evento": "2026-12-04",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "atencao",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
-   "atualizado_em": "2026-12-04T12:04:26-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Chuva de quase 100 mm provoca alagamentos, arrasta carros e danifica ruas em Piracicaba",
-     "veiculo": "vtvnews.com.br",
-     "url": "https://vtvnews.com.br/piracicaba-e-regiao/chuva-alagamentos-danifica-ruas-piracicaba-cc/",
-     "publicado_rss": "2026-12-04T15:00:00+00:00",
-     "visto_em": "2026-12-04T12:00:06-03:00",
-     "evidencia": "Em aproximadamente duas horas, foram registrados 94,83 milímetros de precipitação, volume que causou enxurradas, arrastou veículos e lixeiras, danificou imóveis e arrancou parte do asfalto da Avenida Armando de Sales Oliveira."
-    }
-   ]
-  },
-  {
    "id": "85ecf3ae7c7d",
    "secao": "desastres",
    "tipo_evento": "deslizamento",
@@ -5620,53 +5849,6 @@
      "publicado_rss": "2026-12-04T11:24:22+00:00",
      "visto_em": "2026-12-04T09:00:05-03:00",
      "evidencia": "Cerca de 20 mil pessoas foram afetadas pelo vendaval que atingiu Montes Claros, no Norte de Minas, na tarde de quinta-feira (3)."
-    }
-   ]
-  },
-  {
-   "id": "81c7ffa218df",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal e enxurrada causam alagamentos e deslizamentos em Natividade",
-   "resumo": "A chuva de quinta-feira (03) chegou a quase 60 mm em pouco mais de uma hora, segundo a Defesa Civil Municipal, e alagou ruas de Natividade. A enxurrada arrancou parcialmente paralelepípedos na Rua Georgino Dutra Werneck e houve deslizamentos de encostas em estradas do município.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Natividade",
-   "uf": null,
-   "cod_ibge": null,
-   "lat": null,
-   "lon": null,
-   "localizacao": "sem localização",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-04T08:00:05-03:00",
-   "atualizado_em": "2026-12-04T08:04:40-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Temporal e enxurrada danificam calçamento na parte alta central de Natividade – VEJA",
-     "veiculo": "Natividade FM",
-     "url": "https://natividadefm.com.br/2026/12/04/temporal-e-enxurrada-danificam-calcamento-na-parte-alta-central-de-natividade-veja/",
-     "publicado_rss": "2026-12-04T10:37:26+00:00",
-     "visto_em": "2026-12-04T08:00:05-03:00",
-     "evidencia": "provocou transtornos em Natividade, gerando ruas alagadas e deslizamentos de encostas em estradas do município"
     }
    ]
   },
@@ -6230,42 +6412,42 @@
   }
  ],
  "contagem": {
-  "publicados": 81,
+  "publicados": 83,
   "em_acompanhamento": 15,
   "aguardando": 13
  },
  "rodada": {
-  "ultima_rodada": "2026-12-07T08:00:05-03:00",
+  "ultima_rodada": "2026-12-07T08:30:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 37,
-   "itens_unicos": 28,
+   "itens_brutos": 63,
+   "itens_unicos": 44,
    "completa": true,
-   "novos": 7,
-   "descartes_filtro": 0
+   "novos": 21,
+   "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 7,
-   "passaram_passo1": 5,
-   "lidas_passo2": 5,
-   "eventos_extraidos": 5,
-   "eventos_decididos": 3,
+   "na_fila": 21,
+   "passaram_passo1": 15,
+   "lidas_passo2": 15,
+   "eventos_extraidos": 13,
+   "eventos_decididos": 5,
    "pendentes": 0,
-   "custo_rodada_usd": 0.024438,
-   "chamadas": 8,
+   "custo_rodada_usd": 0.06792,
+   "chamadas": 22,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.003355,
-    "claude-sonnet-5-5": 0.021083
+    "claude-haiku-5-5": 0.009388,
+    "claude-sonnet-5-5": 0.058532
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.1187,
-  "mes_usd": 2.9922,
+  "hoje_usd": 0.1866,
+  "mes_usd": 3.0602,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
