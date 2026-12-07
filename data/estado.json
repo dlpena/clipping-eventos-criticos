@@ -1,31 +1,30 @@
 {
- "ultima_rodada": "2026-12-07T20:00:05-03:00",
- "janela_horas": 2,
- "ultima_coleta_completa": "2026-12-07T19:30:05-03:00",
- "duracao_s": 252,
+ "ultima_rodada": "2026-12-07T20:30:06-03:00",
+ "janela_horas": 3,
+ "ultima_coleta_completa": "2026-12-07T20:30:06-03:00",
+ "duracao_s": 189,
  "coleta": {
-  "janela_horas": 2,
-  "buscas": 34,
-  "itens_brutos": 92,
-  "itens_unicos": 67,
-  "completa": false,
-  "novos": 18,
-  "descartes_filtro": 3
+  "janela_horas": 3,
+  "buscas": 35,
+  "itens_brutos": 148,
+  "itens_unicos": 112,
+  "completa": true,
+  "novos": 21,
+  "descartes_filtro": 8
  },
  "triagem": {
   "executada": true,
-  "na_fila": 87,
+  "na_fila": 108,
   "passaram_passo1": 0,
   "lidas_passo2": 0,
   "eventos_extraidos": 0,
   "eventos_decididos": 5,
-  "pendentes": 87,
+  "pendentes": 108,
   "custo_rodada_usd": 0.0,
   "chamadas": 0,
   "custo_por_modelo_usd": {}
  },
  "avisos": [
-  "busca 'evacuação barragem': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
   "triagem interrompida: teto diário de US$ 1.50 atingido"
  ]
 }
