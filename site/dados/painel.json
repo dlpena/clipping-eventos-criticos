@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T17:04:11-03:00",
+ "gerado_em": "2026-12-07T17:34:20-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -846,154 +846,25 @@
    ]
   },
   {
-   "id": "e214485e30a8",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "energia",
-   "titulo": "Temporal deixa cerca de 739 mil clientes sem energia na Grande São Paulo",
-   "resumo": "Ventos de até 75 km/h ligados a um ciclone extratropical deixaram 739.159 clientes da Enel sem luz na região metropolitana de São Paulo, com Ribeirão Pires 100% afetada. Às 15h, 438.992 pessoas seguiam sem eletricidade e a Enel não deu prazo para a normalização completa.",
+   "id": "e58263adaace",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Capivari transborda e causa 50 pontos de alagamento em Capivari (SP)",
+   "resumo": "O Rio Capivari chegou a 4,26 m às 11h desta segunda-feira (7), acima da cota de extravasamento de 2,35 m, e a Defesa Civil registra 50 pontos de alagamento. Moradores de áreas de risco foram orientados a deixar as casas imediatamente e as aulas da rede municipal foram suspensas até quarta-feira (9).",
    "gravidade": 4,
    "urgencia": "imediata",
-   "municipio": "São Paulo",
+   "municipio": "Capivari",
    "uf": "SP",
-   "cod_ibge": "3550308",
-   "lat": -23.6501,
-   "lon": -46.6481,
+   "cod_ibge": "3510401",
+   "lat": -22.9807,
+   "lon": -47.478,
    "localizacao": "município",
-   "corpo_hidrico": null,
+   "corpo_hidrico": "Rio Capivari",
    "data_evento": "2026-12-07",
    "indicadores": {
     "mortes": 1,
-    "desaparecidos": 1,
-    "desabrigados_ou_desalojados": 55,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-07T09:30:05-03:00",
-   "atualizado_em": "2026-12-07T17:04:08-03:00",
-   "outros_locais": [
-    "Santo André"
-   ],
-   "n_fontes": 11,
-   "n_veiculos": 10,
-   "fonte_unica": false,
-   "com_evidencia": 11,
-   "com_texto": 10,
-   "fontes": [
-    {
-     "titulo": "Ventania de mais de 72 km/h provoca queda de árvores, deixa três feridos e gera 39 ocorrências em Santo André",
-     "veiculo": "ABCD Jornal",
-     "url": "https://abcdjornal.com.br/santo-andre/noticia/2026/12/07/ventania-de-mais-de-72-km-h-provoca-queda-de-arvores-deixa-tres-feridos-e-gera-39-ocorrencias-em-santo-andre/",
-     "publicado_rss": "2026-12-07T19:25:26+00:00",
-     "visto_em": "2026-12-07T17:00:06-03:00",
-     "evidencia": "Três pessoas sofreram ferimentos leves e receberam atendimento no local por equipes do Serviço de Atendimento Móvel de Urgência (Samu)."
-    },
-    {
-     "titulo": "Temporal em SP causa morte, destruição e apagão em massa",
-     "veiculo": "Portal ABC do ABC",
-     "url": "https://www.abcdoabc.com.br/temporal-em-sp-morte-destruicao-apagao/",
-     "publicado_rss": "2026-12-07T19:24:04+00:00",
-     "visto_em": "2026-12-07T16:30:06-03:00",
-     "evidencia": "O temporal que atingiu São Paulo nesta segunda-feira (7), com rajadas de vento de até 75 km/h, provocou uma morte, desabamentos, inundações e interrupções no fornecimento de energia elétrica na capital, no Grande ABC, na Região Metropolitana e no interior paulista."
-    },
-    {
-     "titulo": "Vídeo: Árvore cai sobre escola após fortes chuvas na zona Leste de SP",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-arvore-cai-sobre-escola-apos-fortes-chuvas-na-zona-leste-de-sp/",
-     "publicado_rss": "2026-12-07T17:22:53+00:00",
-     "visto_em": "2026-12-07T14:30:05-03:00",
-     "evidencia": "Uma árvore de grande porte caiu, na manhã desta segunda (7), sobre o muro da Escola Professora Beatriz do Rosário Astorino, na Vila Ema, na zona Leste de São Paulo, após as fortes chuvas que atingiram a capital."
-    },
-    {
-     "titulo": "SP: em sete dias, dezembro já acumula 6 mortes em decorrência das chuvas",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/sao-paulo/sp-em-sete-dias-dezembro-ja-acumula-6-mortes-em-decorrencia-das-chuvas",
-     "publicado_rss": "2026-12-07T16:50:00+00:00",
-     "visto_em": "2026-12-07T14:00:05-03:00",
-     "evidencia": "Em apenas sete dias do mês de dezembro, o estado de São Paulo já registrou seis mortes em decorrência das fortes chuvas."
-    },
-    {
-     "titulo": "Chuva em SP deixa 840 mil sem energia e causa desaparecimentos",
-     "veiculo": "Bahia Notícias",
-     "url": "https://www.bahianoticias.com.br/amp/folha/noticia/419571-temporais-em-sp-deixam-840-mil-sem-energia-e-causam-desaparecimentos-no-interior",
-     "publicado_rss": "2026-12-07T14:00:00+00:00",
-     "visto_em": "2026-12-07T12:00:05-03:00",
-     "evidencia": "DUAS PESSOAS SÃO ARRASTADAS POR ENXURRADA E DESAPARECEM NO INTERIOR"
-    },
-    {
-     "titulo": "Chuva em SP: parte de casa desaba e atinge muro vizinho na zona leste",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/sao-paulo/chuva-em-sp-parte-de-casa-desaba-e-atinge-muro-vizinho-na-zona-leste-de-sp",
-     "publicado_rss": "2026-12-07T13:56:00+00:00",
-     "visto_em": "2026-12-07T11:00:05-03:00",
-     "evidencia": "Em Tarumã, um carro foi arrastado por uma enxurrada na Rua Jasmin e três pessoas foram levadas pelas equipes de resgate ao Pronto-Socorro da região."
-    },
-    {
-     "titulo": "Defesa Civil emite 27 alertas e coloca região metropolitana em atenção para ventos fortes",
-     "veiculo": "Grupo Rio Claro, São Paulo",
-     "url": "https://www.gruporioclarosp.com.br/geral/defesa-civil-emite-27-alertas-e-coloca-regiao-metropolitana-em-atencao-para-ventos-fortes/",
-     "publicado_rss": "2026-12-07T12:38:41+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "duas ocorrências no interior paulista ainda tinham buscas por desaparecidos em andamento"
-    },
-    {
-     "titulo": "Tempestade e ventos fortes deixam 739 mil sem luz em SP; Ribeirão Pires é 100% afetada",
-     "veiculo": "Portal Tela",
-     "url": "https://www.portaltela.com/brasil/2026/12/07/tempestade-deixa-739-mil-sem-luz-em-sp-ribeirao-pires-e-100-afetada/",
-     "publicado_rss": "2026-12-07T12:20:03+00:00",
-     "visto_em": "2026-12-07T09:30:05-03:00",
-     "evidencia": "Em Tarumã, um carro foi arrastado por uma enxurrada e três pessoas foram socorridas, enquanto equipes procuravam uma quarta vítima."
-    },
-    {
-     "titulo": "Temporal em São Paulo deixa mais de 700 mil imóveis sem luz",
-     "veiculo": "40graus.com.br",
-     "url": "https://40graus.com.br/temporal-sao-paulo-apagao-enel/",
-     "publicado_rss": "2026-12-07T12:04:57+00:00",
-     "visto_em": "2026-12-07T09:30:05-03:00",
-     "evidencia": "As fortes rajadas de vento e as chuvas que atingiram São Paulo na madrugada desta segunda-feira (7) deixaram mais de 700 mil imóveis sem energia elétrica na região metropolitana da capital."
-    },
-    {
-     "titulo": "Congonhas fica sem energia após ventania; veja a situação",
-     "veiculo": "ncnews.com.br",
-     "url": "https://ncnews.com.br/2026/12/07/aeroporto-congonhas-apagao-ventania-sp/",
-     "publicado_rss": "2026-12-07T12:17:33+00:00",
-     "visto_em": "2026-12-07T09:30:05-03:00",
-     "evidencia": "A ventania também provocou interrupções no fornecimento de energia em centenas de milhares de imóveis, além de quedas de árvores e transtornos no trânsito."
-    },
-    {
-     "titulo": "Chuva coloca SP em estado de atenção para alagamentos; há chamados para queda de árvores",
-     "veiculo": "Estadão",
-     "url": "https://www.estadao.com.br/em-alta/sao-paulo/cidade-de-sao-paulo-estado-de-atencao-para-alagamentos-npr/",
-     "publicado_rss": "2026-12-06T18:50:55+00:00",
-     "visto_em": "2026-12-06T16:30:03-03:00",
-     "evidencia": "Chuva coloca SP em estado de atenção para alagamentos; há chamados para queda de árvores"
-    }
-   ]
-  },
-  {
-   "id": "0a19eccb001f",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga Martinópolis e Regente Feijó (SP) e deixa 15 desalojados",
-   "resumo": "A chuva da noite de domingo (6) alagou cerca de 30 famílias em Martinópolis, onde 10 pessoas ficaram desalojadas. Em Regente Feijó, sete casas foram alagadas e cinco pessoas ficaram desalojadas após a interdição de um imóvel; não há feridos, segundo a Defesa Civil.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Martinópolis",
-   "uf": "SP",
-   "cod_ibge": "3529203",
-   "lat": -22.1723,
-   "lon": -51.1234,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
     "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 15,
+    "desabrigados_ou_desalojados": 0,
     "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
@@ -1002,62 +873,272 @@
     "abastecimento_interrompido": false,
     "alerta": "aviso_meteorologico"
    },
-   "primeiro_visto_em": "2026-12-07T08:30:05-03:00",
-   "atualizado_em": "2026-12-07T17:03:08-03:00",
+   "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
+   "atualizado_em": "2026-12-07T17:33:49-03:00",
    "outros_locais": null,
-   "n_fontes": 6,
-   "n_veiculos": 4,
+   "n_fontes": 19,
+   "n_veiculos": 15,
    "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 6,
+   "com_evidencia": 19,
+   "com_texto": 18,
    "fontes": [
     {
-     "titulo": "Chuvas interditam rodovias no Oeste Paulista e causam alagamentos",
-     "veiculo": "Correio do Povo Penedo",
-     "url": "https://correiodopovopenedo.com.br/noticia/2026/12/07/chuvas-interditam-rodovias-no-oeste-paulista-e-causam-alagamentos",
-     "publicado_rss": "2026-12-07T19:52:03+00:00",
-     "visto_em": "2026-12-07T17:00:06-03:00",
-     "evidencia": null
+     "titulo": "Enchente deixa moradores ilhados após rio transbordar em Capivari, no interior de SP",
+     "veiculo": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/enchente-deixa-moradores-ilhados-apos-rio-transbordar-em-capivari-no-interior-de-sp.shtml",
+     "publicado_rss": "2026-12-07T20:24:00+00:00",
+     "visto_em": "2026-12-07T17:30:05-03:00",
+     "evidencia": "O transbordamento do rio Capivari inundou ruas e casas e deixou moradores ilhados nesta segunda-feira (7) em Capivari, no interior de São Paulo."
     },
     {
-     "titulo": "Chuvas interditam trechos da SP-272, em Tarabai, e da Raposo Tavares, em Regente Feijó",
-     "veiculo": "sentidohorario.com.br",
-     "url": "https://sentidohorario.com.br/chuvas-interditam-trechos-da-sp-272-em-tarabai-e-da-raposo-tavares-em-regente-feijo/",
-     "publicado_rss": "2026-12-07T17:02:03+00:00",
-     "visto_em": "2026-12-07T14:30:05-03:00",
-     "evidencia": "Na Rua José Teodoro, as águas danificaram a pavimentação asfáltica, e o muro do campo de futebol do Martins colapsou, ocasionando o alagamento de residências vizinhas."
+     "titulo": "Alagamentos em Capivari: veja onde famílias atingidas podem retirar doações",
+     "veiculo": "vtvnews.com.br",
+     "url": "https://vtvnews.com.br/piracicaba-e-regiao/capivari-alagamento-doacao-rs/",
+     "publicado_rss": "2026-12-07T20:15:00+00:00",
+     "visto_em": "2026-12-07T17:30:05-03:00",
+     "evidencia": "Os alagamentos provocaram interdições em 50 pontos de Capivari, conforme atualização divulgada pela Defesa Civil municipal às 11h desta segunda-feira (7)."
     },
     {
-     "titulo": "Elevação do Rio Laranja Doce provoca alagamento na Raposo Tavares, em Martinópolis",
-     "veiculo": "Portal Bueno",
-     "url": "https://www.portalbueno.com.br/post.php?id=56314&t=elevacao-do-rio-laranja-doce-provoca-alagamento-na-raposo-tavares-em-martinopolis",
-     "publicado_rss": "2026-12-07T15:04:33+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "Em Martinópolis, o município registrou áreas inundadas e famílias desalojadas, conforme balanço divulgado pela Defesa Civil estadual nesta segunda-feira (7)."
+     "titulo": "SP: bombeiros contabilizam 10 desabamentos e mais de 300 quedas de árvores",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/sp-bombeiros-contabilizam-10-desabamentos-e-mais-de-300-quedas-de-arvores",
+     "publicado_rss": "2026-12-07T20:21:00+00:00",
+     "visto_em": "2026-12-07T17:30:05-03:00",
+     "evidencia": "A Defesa Civil de Capivari classifica a situação da cidade como crítica."
     },
     {
-     "titulo": "Temporal deixa 15 desalojados em Martinópolis e Regente Feijó e causa alagamentos em Presidente Prudente",
-     "veiculo": "sentidohorario.com.br",
-     "url": "https://sentidohorario.com.br/temporal-deixa-15-desalojados-em-martinopolis-e-regente-feijo-e-causa-alagamentos-em-presidente-prudente/",
-     "publicado_rss": "2026-12-07T15:03:57+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "Ao menos 15 pessoas ficaram desalojadas em Martinópolis e Regente Feijó, e houve pontos isolados de acúmulo de água na área urbana de Presidente Prudente"
+     "titulo": "Vídeo mostra casas inundadas e carros submersos após rio transbordar no interior de São Paulo",
+     "veiculo": "Estadão",
+     "url": "https://www.estadao.com.br/sao-paulo/video-mostra-casas-inundadas-e-carros-submersos-apos-rio-transbordar-no-interior-de-sao-paulo-npr/",
+     "publicado_rss": "2026-12-07T20:02:00+00:00",
+     "visto_em": "2026-12-07T17:30:05-03:00",
+     "evidencia": "Cerca de 30 famílias, que totalizam 120 pessoas, ficaram desabrigadas e foram encaminhadas a um abrigo municipal."
     },
     {
-     "titulo": "Chuva forte no Oeste Paulista deixa desalojados, alaga escola e interdita via em Presidente Prudente",
-     "veiculo": "sentidohorario.com.br",
-     "url": "https://sentidohorario.com.br/chuva-forte-no-oeste-paulista-deixa-desalojados-alaga-escola-e-interdita-via-em-presidente-prudente/",
-     "publicado_rss": "2026-12-07T13:05:30+00:00",
-     "visto_em": "2026-12-07T10:30:05-03:00",
-     "evidencia": "Martinópolis foi o município com a situação mais crítica."
+     "titulo": "VÍDEO: Casas destruídas e escolas suspensas: Capivari passa por enchente histórica",
+     "veiculo": "THMais",
+     "url": "https://thmais.com.br/cidades/campinas/cotidiano-campinas/video-casas-destruidas-e-escolas-suspensas-capivari-passa-por-enchente-historica/",
+     "publicado_rss": "2026-12-07T18:55:44+00:00",
+     "visto_em": "2026-12-07T16:00:06-03:00",
+     "evidencia": "Em nota, a Defesa Civil da cidade revelou que o rio Capivari atingiu a marca de 4.48 metros, por volta das 14h43 desta segunda-feira (07)."
     },
     {
-     "titulo": "Chuva forte provoca alagamentos, interdições e deixa pessoas desalojadas no Oeste Paulista",
+     "titulo": "Temporal em Capivari deixa moradores ilhados nos telhados",
+     "veiculo": "Portal TN Sul",
+     "url": "https://tnsul.com/2026/12/07/temporal-em-capivari-moradores-ilhados/",
+     "publicado_rss": "2026-12-07T19:00:00+00:00",
+     "visto_em": "2026-12-07T16:00:06-03:00",
+     "evidencia": "Segundo a Defesa Civil, o Rio Capivari subiu de 3,87 metros às 9h20 para 4,26 metros às 11h."
+    },
+    {
+     "titulo": "CHUVAS EM SP | Em Capivari, foram registrados 104 milímetros de chuva nas últimas 24 horas. Imagens feitas pelo helicóptero Águia, da Polícia Militar, mostram dezenas de imóveis submersos.⁣ ⁣ Saiba mais informações sobre o temporal em estadao.co",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/reel/DgqDMuhMq3l/",
+     "publicado_rss": "2026-12-07T18:16:05+00:00",
+     "visto_em": "2026-12-07T15:30:07-03:00",
+     "evidencia": "Em Capivari, foram registrados 104 milímetros de chuva nas últimas 24 horas."
+    },
+    {
+     "titulo": "Bairros de Capivari (SP) ficam completamente submersos após chuva; veja",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/bairros-de-capivari-sp-ficam-completamente-submersos-apos-chuva-veja/",
+     "publicado_rss": "2026-12-07T18:11:53+00:00",
+     "visto_em": "2026-12-07T15:30:07-03:00",
+     "evidencia": "Um vídeo gravado pelo helicóptero da Polícia Militar de São Paulo mostra bairros da cidade de Capivari, no interior paulista, completamente submersos após as fortes chuvas que atingiram o estado entre domingo (6) e segunda-feira (7)."
+    },
+    {
+     "titulo": "'Quando desci da cama, já estava com o pé na água': moradora relata perdas após enchente em Capivari",
      "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/07/chuva-forte-provoca-alagamentos-interdicoes-e-deixa-pessoas-desalojadas-no-oeste-paulista.ghtml",
-     "publicado_rss": "2026-12-07T11:06:08+00:00",
-     "visto_em": "2026-12-07T08:30:05-03:00",
-     "evidencia": "Martinópolis foi o ponto mais crítico."
+     "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/07/quando-desci-da-cama-ja-estava-com-o-pe-na-agua-moradora-relata-perdas-apos-enchente-em-capivari.ghtml",
+     "publicado_rss": "2026-12-07T17:28:37+00:00",
+     "visto_em": "2026-12-07T15:00:07-03:00",
+     "evidencia": "A marca ficou 1,91 metro acima da cota de extravasamento, de 2,35 metros."
+    },
+    {
+     "titulo": "Enchente em Capivari deixa moradores ilhados em telhados e carros submersos",
+     "veiculo": "ncnews.com.br",
+     "url": "https://ncnews.com.br/2026/12/07/enchente-moradores-ilhados-telhados/",
+     "publicado_rss": "2026-12-07T17:05:42+00:00",
+     "visto_em": "2026-12-07T14:30:05-03:00",
+     "evidencia": "Moradores ficaram ilhados sobre telhados de casas e carros foram completamente submersos após uma forte enchente atingir Capivari, no interior de São Paulo, nesta segunda-feira (7)."
+    },
+    {
+     "titulo": "Capivari: chuva deixa moradores ilhados em telhados e cavalo preso a árvore.",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/capivari-chuva-deixa-moradores-ilhados-em-telhados-e-cavalo-preso-a-arvore",
+     "publicado_rss": "2026-12-07T16:52:00+00:00",
+     "visto_em": "2026-12-07T14:00:05-03:00",
+     "evidencia": "A Estação de Tratamento (ETA 1), responsável pelo abastecimento de cerca de 60% da população, está temporariamente paralisada após ser atingida pelo grande volume de chuva."
+    },
+    {
+     "titulo": "Chuva transforma ruas em rios em Piracicaba e Capivari",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/piracicaba/chuva-transforma-ruas-em-rios-em-piracicaba-e-capivari/",
+     "publicado_rss": "2026-12-07T16:10:59+00:00",
+     "visto_em": "2026-12-07T13:30:05-03:00",
+     "evidencia": "O Rio Capivari atingiu 4,30 metros na medição realizada às 11h28 desta segunda-feira (7)."
+    },
+    {
+     "titulo": "Transbordamento do Rio Capivari e do ribeirão Quilombo inundam ruas em ao menos 4 cidades",
+     "veiculo": "Diário Campineiro",
+     "url": "https://diariocampineiro.com.br/transbordamento-do-rio-capivari-e-ribeirao-quilombo-inundam-ruas-em-ao-menos-4-cidades/",
+     "publicado_rss": "2026-12-07T16:21:33+00:00",
+     "visto_em": "2026-12-07T13:30:05-03:00",
+     "evidencia": "Na cidade, pouco mais de 100 pessoas ficaram desalojadas devido às enchentes."
+    },
+    {
+     "titulo": "Cavalo é arrastado por forte enxurrada durante alagamento",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/cavalo-e-arrastado-por-forte-enxurrada-durante-alagamento/",
+     "publicado_rss": "2026-12-07T16:24:57+00:00",
+     "visto_em": "2026-12-07T13:30:05-03:00",
+     "evidencia": "O nível está 2,01 metros acima da cota de extravasamento, estabelecida em 2,35 metros."
+    },
+    {
+     "titulo": "VÍDEOS mostram moradores ilhados nos telhados e carros submersos em Capivari",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/07/videos-mostram-moradores-ilhados-nos-telhados-e-carros-submersos-em-capivari.ghtml",
+     "publicado_rss": "2026-12-07T14:12:09+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "O nível do rio atingiu 4,26 metros às 11h desta segunda-feira (7), segundo a Defesa Civil."
+    },
+    {
+     "titulo": "Capivari registra 50 pontos de alagamento após rio atingir 4,26 metros",
+     "veiculo": "www.band.com.br",
+     "url": "https://www.band.com.br/nacional/sp/capivari-registra-50-pontos-de-alagamento-apos-rio-atingir-426-metros",
+     "publicado_rss": "2026-12-07T14:34:39+00:00",
+     "visto_em": "2026-12-07T12:00:05-03:00",
+     "evidencia": "Segundo a última atualização, a cidade registra 50 pontos de alagamento."
+    },
+    {
+     "titulo": "VÍDEO: cavalo é arrastado por enxurrada durante temporal em Capivari; animal foi resgatado",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/google/amp/sp/piracicaba-regiao/noticia/2026/12/07/video-cavalo-e-arrastado-por-enxurrada-durante-temporal-em-capivari-animal-foi-resgatado.ghtml",
+     "publicado_rss": "2026-12-07T13:29:00+00:00",
+     "visto_em": "2026-12-07T12:00:05-03:00",
+     "evidencia": "Às 9h20, o Rio Capivari atingiu 3,87 metros, acima da cota de extravasamento, que é de 2,35 metros."
+    },
+    {
+     "titulo": "Sampi Campinas: Rio dispara e Capivari faz apelo para moradores deixarem casas",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/campinas/noticias/3023682/campinas/2026/12/rio-dispara-e-capivari-faz-apelo-para-moradores-deixarem-casas",
+     "publicado_rss": "2026-12-07T13:16:39+00:00",
+     "visto_em": "2026-12-07T11:00:05-03:00",
+     "evidencia": "Na aferição realizada pela Defesa Civil às 9h47, o rio atingiu 3,96 metros, ficando 1,61 metro acima da cota de extravasamento, estabelecida em 2,35 metros."
+    },
+    {
+     "titulo": "Alerta máximo em Capivari: Rio chega a 3,96 metros, 38 pontos são afetados e Defesa Civil pede que moradores deixem áreas de risco",
+     "veiculo": "www.jornalosemanario.com.br",
+     "url": "https://www.jornalosemanario.com.br/alerta-maximo-em-capivari-rio-chega-a-396-metros-38-pontos-sao-afetados-e-defesa-civil-pede-que-moradores-deixem-areas-de-risco/",
+     "publicado_rss": "2026-12-07T13:28:46+00:00",
+     "visto_em": "2026-12-07T10:30:05-03:00",
+     "evidencia": "O Rio Capivari atingiu 3,96 metros na medição realizada às 9h47 desta segunda-feira (7), ultrapassando em 1,61 metro a cota de extravasamento, estabelecida em 2,35 metros."
+    }
+   ]
+  },
+  {
+   "id": "08e838611278",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "contaminacao_de_agua",
+   "titulo": "Mancha verde de cianobactérias contamina rios em Anapu e Senador José Porfírio (PA)",
+   "resumo": "Proliferação de cianobactérias nos rios Bacajá, Xingu e no Igarapé Pariaxá deixou a água imprópria para beber, cozinhar e pescar na Volta Grande do Xingu. O MPF pediu à Justiça o fornecimento de água e alimentos a famílias indígenas e ribeirinhas.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Anapu",
+   "uf": "PA",
+   "cod_ibge": "1500859",
+   "lat": -3.9972,
+   "lon": -51.3013,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Bacajá, Igarapé Pariaxá, Rio Xingu",
+   "data_evento": "2026-12-03",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-05T07:00:04-03:00",
+   "atualizado_em": "2026-12-07T17:33:45-03:00",
+   "outros_locais": [
+    "Santa Luzia do Pará",
+    "Anapu e Senador José Porfírio"
+   ],
+   "n_fontes": 8,
+   "n_veiculos": 8,
+   "fonte_unica": false,
+   "com_evidencia": 8,
+   "com_texto": 8,
+   "fontes": [
+    {
+     "titulo": "MPF pede à Justiça água, alimentos e alertas para indígenas e ribeirinhos afetados por contaminação do Rio Bacajá (PA)",
+     "veiculo": "Combate Racismo Ambiental",
+     "url": "https://racismoambiental.net.br/2026/12/07/mpf-pede-a-justica-agua-alimentos-e-alertas-para-indigenas-e-ribeirinhos-afetados-por-contaminacao-do-rio-bacaja-pa/",
+     "publicado_rss": "2026-12-07T19:27:43+00:00",
+     "visto_em": "2026-12-07T17:30:05-03:00",
+     "evidencia": "A mancha é causada por uma proliferação massiva de cianobactérias, que deixa a água imprópria para beber, cozinhar, tomar banho e pescar."
+    },
+    {
+     "titulo": "Justiça determina abastecimento emergencial de água a aldeias Tembé atingidas pela seca no Pará",
+     "veiculo": "ponto de pauta",
+     "url": "https://pontodepauta.com/2026/12/07/justica-determina-abastecimento-emergencial-de-agua-a-aldeias-tembe-atingidas-pela-seca-no-para/",
+     "publicado_rss": "2026-12-07T14:21:12+00:00",
+     "visto_em": "2026-12-07T11:30:06-03:00",
+     "evidencia": "Cerca de 40 famílias indígenas enfrentam, há três meses, dificuldades para beber, cozinhar, tomar banho e realizar atividades cotidianas."
+    },
+    {
+     "titulo": "PARÁ – MPF pede fornecimento de água e alimentos para indígenas afetados por mancha verde em rios",
+     "veiculo": "Ver-o-Fato",
+     "url": "https://ver-o-fato.com.br/para-mpf-pede-fornecimento-de-agua-e-alimentos-para-indigenas-afetados-por-mancha-verde-em-rios/",
+     "publicado_rss": "2026-12-07T00:08:08+00:00",
+     "visto_em": "2026-12-06T21:30:03-03:00",
+     "evidencia": "Segundo o MPF, as comunidades enfrentam dificuldades há aproximadamente três meses, agravadas pelo calor intenso e pela estiagem, que provocaram o esgotamento das fontes de água utilizadas pelas famílias."
+    },
+    {
+     "titulo": "MPF Pede água E Alimentos Para Indígenas Afetados Por Mancha Verde No Pará",
+     "veiculo": "Portal & TV Gurupi",
+     "url": "https://portalgurupi.com.br/mpf-pede-agua-e-alimentos-para-indigenas-afetados-por-mancha-verde-no-para/",
+     "publicado_rss": "2026-12-05T17:56:48+00:00",
+     "visto_em": "2026-12-05T15:30:05-03:00",
+     "evidencia": "a mancha é provocada pela proliferação de cianobactérias, microrganismos que podem comprometer a qualidade da água e torná-la imprópria para consumo"
+    },
+    {
+     "titulo": "Mancha verde no Xingu: MPF pede na Justiça água limpa e comida para indígenas e ribeirinhos",
+     "veiculo": "Jornal Folha do Progresso",
+     "url": "https://news.folhadoprogresso.com.br/mancha-verde-no-xingu-mpf-pede-na-justica-agua-limpa-e-comida-para-indigenas-e-ribeirinhos/",
+     "publicado_rss": "2026-12-05T11:43:39+00:00",
+     "visto_em": "2026-12-05T09:00:04-03:00",
+     "evidencia": "A mancha é causada por uma proliferação massiva de cianobactérias, que deixa a água imprópria para beber, cozinhar, tomar banho e pescar."
+    },
+    {
+     "titulo": "MPF pede fornecimento de água para indígenas afetados por mancha verde em rios no Pará",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/89385/mpf-pede-fornecimento-de-agua-para-indigenas-afetados-por-mancha-verde-em-rios-no-para",
+     "publicado_rss": "2026-12-05T03:51:15+00:00",
+     "visto_em": "2026-12-05T07:00:04-03:00",
+     "evidencia": "A mancha é causada por uma proliferação massiva de cianobactérias, o que torna a água imprópria para beber, cozinhar, tomar banho e pescar."
+    },
+    {
+     "titulo": "MPF exige água limpa urgente para indígenas após mancha verde no Rio Xingu",
+     "veiculo": "Capital Política",
+     "url": "https://capitalpolitica.com.br/mpf-agua-limpa-indigenas-xingu/",
+     "publicado_rss": "2026-12-05T04:03:46+00:00",
+     "visto_em": "2026-12-05T07:00:04-03:00",
+     "evidencia": "A medida torna-se necessária após o surgimento de uma densa mancha verde que comprometeu severamente os recursos hídricos do Rio Bacajá, do Igarapé Pariaxá e de trechos do Rio Xingu."
+    },
+    {
+     "titulo": "MPF aciona Justiça por água potável para indígenas no Pará: Mancha verde em rios Xingu e Bacajá preocupa",
+     "veiculo": "Povo na Rua",
+     "url": "https://povonarua.com.br/mpf-aciona-justica-por-agua-potavel-para-indigenas-no-para-mancha-verde-em-rios-xingu-e-bacaja-preocupa/",
+     "publicado_rss": "2026-12-05T04:00:38+00:00",
+     "visto_em": "2026-12-05T07:00:04-03:00",
+     "evidencia": "A contaminação é causada por uma proliferação massiva de cianobactérias, tornando a água imprópria para o consumo humano, preparo de alimentos, higiene pessoal e pesca."
     }
    ]
   },
@@ -1090,14 +1171,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
-   "atualizado_em": "2026-12-07T16:33:23-03:00",
+   "atualizado_em": "2026-12-07T17:33:40-03:00",
    "outros_locais": null,
-   "n_fontes": 31,
+   "n_fontes": 32,
    "n_veiculos": 13,
    "fonte_unica": false,
-   "com_evidencia": 30,
-   "com_texto": 29,
+   "com_evidencia": 31,
+   "com_texto": 30,
    "fontes": [
+    {
+     "titulo": "Vídeo: chuva passa de 100 mm e alaga Piracicaba e Lençóis",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/botucatu/noticias/amp/3023753/regiao/2026/12/video-chuva-passa-de-100-mm-e-alaga-piracicaba-e-lencois",
+     "publicado_rss": "2026-12-07T18:36:42+00:00",
+     "visto_em": "2026-12-07T17:30:05-03:00",
+     "evidencia": "Em Piracicaba, o Rio Piracicaba e o Ribeirão Piracicamirim transbordaram e famílias precisaram deixar suas casas."
+    },
     {
      "titulo": "Prefeitura de Piracicaba desmente boato sobre rompimento da Represa Salto Grande e monitora rios em Piracicaba",
      "veiculo": "PIRANOT",
@@ -1349,25 +1438,154 @@
    ]
   },
   {
-   "id": "e58263adaace",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Capivari transborda e causa 50 pontos de alagamento em Capivari (SP)",
-   "resumo": "O Rio Capivari chegou a 4,26 m às 11h desta segunda-feira (7), acima da cota de extravasamento de 2,35 m, e a Defesa Civil registra 50 pontos de alagamento. Moradores de áreas de risco foram orientados a deixar as casas imediatamente e as aulas da rede municipal foram suspensas até quarta-feira (9).",
+   "id": "e214485e30a8",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "energia",
+   "titulo": "Temporal deixa cerca de 739 mil clientes sem energia na Grande São Paulo",
+   "resumo": "Ventos de até 75 km/h ligados a um ciclone extratropical deixaram 739.159 clientes da Enel sem luz na região metropolitana de São Paulo, com Ribeirão Pires 100% afetada. Às 15h, 438.992 pessoas seguiam sem eletricidade e a Enel não deu prazo para a normalização completa.",
    "gravidade": 4,
    "urgencia": "imediata",
-   "municipio": "Capivari",
+   "municipio": "São Paulo",
    "uf": "SP",
-   "cod_ibge": "3510401",
-   "lat": -22.9807,
-   "lon": -47.478,
+   "cod_ibge": "3550308",
+   "lat": -23.6501,
+   "lon": -46.6481,
    "localizacao": "município",
-   "corpo_hidrico": "Rio Capivari",
+   "corpo_hidrico": null,
    "data_evento": "2026-12-07",
    "indicadores": {
     "mortes": 1,
+    "desaparecidos": 1,
+    "desabrigados_ou_desalojados": 55,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-07T09:30:05-03:00",
+   "atualizado_em": "2026-12-07T17:04:08-03:00",
+   "outros_locais": [
+    "Santo André"
+   ],
+   "n_fontes": 11,
+   "n_veiculos": 10,
+   "fonte_unica": false,
+   "com_evidencia": 11,
+   "com_texto": 10,
+   "fontes": [
+    {
+     "titulo": "Ventania de mais de 72 km/h provoca queda de árvores, deixa três feridos e gera 39 ocorrências em Santo André",
+     "veiculo": "ABCD Jornal",
+     "url": "https://abcdjornal.com.br/santo-andre/noticia/2026/12/07/ventania-de-mais-de-72-km-h-provoca-queda-de-arvores-deixa-tres-feridos-e-gera-39-ocorrencias-em-santo-andre/",
+     "publicado_rss": "2026-12-07T19:25:26+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": "Três pessoas sofreram ferimentos leves e receberam atendimento no local por equipes do Serviço de Atendimento Móvel de Urgência (Samu)."
+    },
+    {
+     "titulo": "Temporal em SP causa morte, destruição e apagão em massa",
+     "veiculo": "Portal ABC do ABC",
+     "url": "https://www.abcdoabc.com.br/temporal-em-sp-morte-destruicao-apagao/",
+     "publicado_rss": "2026-12-07T19:24:04+00:00",
+     "visto_em": "2026-12-07T16:30:06-03:00",
+     "evidencia": "O temporal que atingiu São Paulo nesta segunda-feira (7), com rajadas de vento de até 75 km/h, provocou uma morte, desabamentos, inundações e interrupções no fornecimento de energia elétrica na capital, no Grande ABC, na Região Metropolitana e no interior paulista."
+    },
+    {
+     "titulo": "Vídeo: Árvore cai sobre escola após fortes chuvas na zona Leste de SP",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-arvore-cai-sobre-escola-apos-fortes-chuvas-na-zona-leste-de-sp/",
+     "publicado_rss": "2026-12-07T17:22:53+00:00",
+     "visto_em": "2026-12-07T14:30:05-03:00",
+     "evidencia": "Uma árvore de grande porte caiu, na manhã desta segunda (7), sobre o muro da Escola Professora Beatriz do Rosário Astorino, na Vila Ema, na zona Leste de São Paulo, após as fortes chuvas que atingiram a capital."
+    },
+    {
+     "titulo": "SP: em sete dias, dezembro já acumula 6 mortes em decorrência das chuvas",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/sp-em-sete-dias-dezembro-ja-acumula-6-mortes-em-decorrencia-das-chuvas",
+     "publicado_rss": "2026-12-07T16:50:00+00:00",
+     "visto_em": "2026-12-07T14:00:05-03:00",
+     "evidencia": "Em apenas sete dias do mês de dezembro, o estado de São Paulo já registrou seis mortes em decorrência das fortes chuvas."
+    },
+    {
+     "titulo": "Chuva em SP deixa 840 mil sem energia e causa desaparecimentos",
+     "veiculo": "Bahia Notícias",
+     "url": "https://www.bahianoticias.com.br/amp/folha/noticia/419571-temporais-em-sp-deixam-840-mil-sem-energia-e-causam-desaparecimentos-no-interior",
+     "publicado_rss": "2026-12-07T14:00:00+00:00",
+     "visto_em": "2026-12-07T12:00:05-03:00",
+     "evidencia": "DUAS PESSOAS SÃO ARRASTADAS POR ENXURRADA E DESAPARECEM NO INTERIOR"
+    },
+    {
+     "titulo": "Chuva em SP: parte de casa desaba e atinge muro vizinho na zona leste",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/chuva-em-sp-parte-de-casa-desaba-e-atinge-muro-vizinho-na-zona-leste-de-sp",
+     "publicado_rss": "2026-12-07T13:56:00+00:00",
+     "visto_em": "2026-12-07T11:00:05-03:00",
+     "evidencia": "Em Tarumã, um carro foi arrastado por uma enxurrada na Rua Jasmin e três pessoas foram levadas pelas equipes de resgate ao Pronto-Socorro da região."
+    },
+    {
+     "titulo": "Defesa Civil emite 27 alertas e coloca região metropolitana em atenção para ventos fortes",
+     "veiculo": "Grupo Rio Claro, São Paulo",
+     "url": "https://www.gruporioclarosp.com.br/geral/defesa-civil-emite-27-alertas-e-coloca-regiao-metropolitana-em-atencao-para-ventos-fortes/",
+     "publicado_rss": "2026-12-07T12:38:41+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "duas ocorrências no interior paulista ainda tinham buscas por desaparecidos em andamento"
+    },
+    {
+     "titulo": "Tempestade e ventos fortes deixam 739 mil sem luz em SP; Ribeirão Pires é 100% afetada",
+     "veiculo": "Portal Tela",
+     "url": "https://www.portaltela.com/brasil/2026/12/07/tempestade-deixa-739-mil-sem-luz-em-sp-ribeirao-pires-e-100-afetada/",
+     "publicado_rss": "2026-12-07T12:20:03+00:00",
+     "visto_em": "2026-12-07T09:30:05-03:00",
+     "evidencia": "Em Tarumã, um carro foi arrastado por uma enxurrada e três pessoas foram socorridas, enquanto equipes procuravam uma quarta vítima."
+    },
+    {
+     "titulo": "Temporal em São Paulo deixa mais de 700 mil imóveis sem luz",
+     "veiculo": "40graus.com.br",
+     "url": "https://40graus.com.br/temporal-sao-paulo-apagao-enel/",
+     "publicado_rss": "2026-12-07T12:04:57+00:00",
+     "visto_em": "2026-12-07T09:30:05-03:00",
+     "evidencia": "As fortes rajadas de vento e as chuvas que atingiram São Paulo na madrugada desta segunda-feira (7) deixaram mais de 700 mil imóveis sem energia elétrica na região metropolitana da capital."
+    },
+    {
+     "titulo": "Congonhas fica sem energia após ventania; veja a situação",
+     "veiculo": "ncnews.com.br",
+     "url": "https://ncnews.com.br/2026/12/07/aeroporto-congonhas-apagao-ventania-sp/",
+     "publicado_rss": "2026-12-07T12:17:33+00:00",
+     "visto_em": "2026-12-07T09:30:05-03:00",
+     "evidencia": "A ventania também provocou interrupções no fornecimento de energia em centenas de milhares de imóveis, além de quedas de árvores e transtornos no trânsito."
+    },
+    {
+     "titulo": "Chuva coloca SP em estado de atenção para alagamentos; há chamados para queda de árvores",
+     "veiculo": "Estadão",
+     "url": "https://www.estadao.com.br/em-alta/sao-paulo/cidade-de-sao-paulo-estado-de-atencao-para-alagamentos-npr/",
+     "publicado_rss": "2026-12-06T18:50:55+00:00",
+     "visto_em": "2026-12-06T16:30:03-03:00",
+     "evidencia": "Chuva coloca SP em estado de atenção para alagamentos; há chamados para queda de árvores"
+    }
+   ]
+  },
+  {
+   "id": "0a19eccb001f",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga Martinópolis e Regente Feijó (SP) e deixa 15 desalojados",
+   "resumo": "A chuva da noite de domingo (6) alagou cerca de 30 famílias em Martinópolis, onde 10 pessoas ficaram desalojadas. Em Regente Feijó, sete casas foram alagadas e cinco pessoas ficaram desalojadas após a interdição de um imóvel; não há feridos, segundo a Defesa Civil.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Martinópolis",
+   "uf": "SP",
+   "cod_ibge": "3529203",
+   "lat": -22.1723,
+   "lon": -51.1234,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
     "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
+    "desabrigados_ou_desalojados": 15,
     "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
@@ -1376,134 +1594,62 @@
     "abastecimento_interrompido": false,
     "alerta": "aviso_meteorologico"
    },
-   "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
-   "atualizado_em": "2026-12-07T16:05:44-03:00",
+   "primeiro_visto_em": "2026-12-07T08:30:05-03:00",
+   "atualizado_em": "2026-12-07T17:03:08-03:00",
    "outros_locais": null,
-   "n_fontes": 15,
-   "n_veiculos": 12,
+   "n_fontes": 6,
+   "n_veiculos": 4,
    "fonte_unica": false,
-   "com_evidencia": 15,
-   "com_texto": 14,
+   "com_evidencia": 5,
+   "com_texto": 6,
    "fontes": [
     {
-     "titulo": "VÍDEO: Casas destruídas e escolas suspensas: Capivari passa por enchente histórica",
-     "veiculo": "THMais",
-     "url": "https://thmais.com.br/cidades/campinas/cotidiano-campinas/video-casas-destruidas-e-escolas-suspensas-capivari-passa-por-enchente-historica/",
-     "publicado_rss": "2026-12-07T18:55:44+00:00",
-     "visto_em": "2026-12-07T16:00:06-03:00",
-     "evidencia": "Em nota, a Defesa Civil da cidade revelou que o rio Capivari atingiu a marca de 4.48 metros, por volta das 14h43 desta segunda-feira (07)."
+     "titulo": "Chuvas interditam rodovias no Oeste Paulista e causam alagamentos",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovopenedo.com.br/noticia/2026/12/07/chuvas-interditam-rodovias-no-oeste-paulista-e-causam-alagamentos",
+     "publicado_rss": "2026-12-07T19:52:03+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": null
     },
     {
-     "titulo": "Temporal em Capivari deixa moradores ilhados nos telhados",
-     "veiculo": "Portal TN Sul",
-     "url": "https://tnsul.com/2026/12/07/temporal-em-capivari-moradores-ilhados/",
-     "publicado_rss": "2026-12-07T19:00:00+00:00",
-     "visto_em": "2026-12-07T16:00:06-03:00",
-     "evidencia": "Segundo a Defesa Civil, o Rio Capivari subiu de 3,87 metros às 9h20 para 4,26 metros às 11h."
-    },
-    {
-     "titulo": "CHUVAS EM SP | Em Capivari, foram registrados 104 milímetros de chuva nas últimas 24 horas. Imagens feitas pelo helicóptero Águia, da Polícia Militar, mostram dezenas de imóveis submersos.⁣ ⁣ Saiba mais informações sobre o temporal em estadao.co",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/reel/DgqDMuhMq3l/",
-     "publicado_rss": "2026-12-07T18:16:05+00:00",
-     "visto_em": "2026-12-07T15:30:07-03:00",
-     "evidencia": "Em Capivari, foram registrados 104 milímetros de chuva nas últimas 24 horas."
-    },
-    {
-     "titulo": "Bairros de Capivari (SP) ficam completamente submersos após chuva; veja",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/bairros-de-capivari-sp-ficam-completamente-submersos-apos-chuva-veja/",
-     "publicado_rss": "2026-12-07T18:11:53+00:00",
-     "visto_em": "2026-12-07T15:30:07-03:00",
-     "evidencia": "Um vídeo gravado pelo helicóptero da Polícia Militar de São Paulo mostra bairros da cidade de Capivari, no interior paulista, completamente submersos após as fortes chuvas que atingiram o estado entre domingo (6) e segunda-feira (7)."
-    },
-    {
-     "titulo": "'Quando desci da cama, já estava com o pé na água': moradora relata perdas após enchente em Capivari",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/07/quando-desci-da-cama-ja-estava-com-o-pe-na-agua-moradora-relata-perdas-apos-enchente-em-capivari.ghtml",
-     "publicado_rss": "2026-12-07T17:28:37+00:00",
-     "visto_em": "2026-12-07T15:00:07-03:00",
-     "evidencia": "A marca ficou 1,91 metro acima da cota de extravasamento, de 2,35 metros."
-    },
-    {
-     "titulo": "Enchente em Capivari deixa moradores ilhados em telhados e carros submersos",
-     "veiculo": "ncnews.com.br",
-     "url": "https://ncnews.com.br/2026/12/07/enchente-moradores-ilhados-telhados/",
-     "publicado_rss": "2026-12-07T17:05:42+00:00",
+     "titulo": "Chuvas interditam trechos da SP-272, em Tarabai, e da Raposo Tavares, em Regente Feijó",
+     "veiculo": "sentidohorario.com.br",
+     "url": "https://sentidohorario.com.br/chuvas-interditam-trechos-da-sp-272-em-tarabai-e-da-raposo-tavares-em-regente-feijo/",
+     "publicado_rss": "2026-12-07T17:02:03+00:00",
      "visto_em": "2026-12-07T14:30:05-03:00",
-     "evidencia": "Moradores ficaram ilhados sobre telhados de casas e carros foram completamente submersos após uma forte enchente atingir Capivari, no interior de São Paulo, nesta segunda-feira (7)."
+     "evidencia": "Na Rua José Teodoro, as águas danificaram a pavimentação asfáltica, e o muro do campo de futebol do Martins colapsou, ocasionando o alagamento de residências vizinhas."
     },
     {
-     "titulo": "Capivari: chuva deixa moradores ilhados em telhados e cavalo preso a árvore.",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/sao-paulo/capivari-chuva-deixa-moradores-ilhados-em-telhados-e-cavalo-preso-a-arvore",
-     "publicado_rss": "2026-12-07T16:52:00+00:00",
-     "visto_em": "2026-12-07T14:00:05-03:00",
-     "evidencia": "A Estação de Tratamento (ETA 1), responsável pelo abastecimento de cerca de 60% da população, está temporariamente paralisada após ser atingida pelo grande volume de chuva."
-    },
-    {
-     "titulo": "Chuva transforma ruas em rios em Piracicaba e Capivari",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/piracicaba/chuva-transforma-ruas-em-rios-em-piracicaba-e-capivari/",
-     "publicado_rss": "2026-12-07T16:10:59+00:00",
-     "visto_em": "2026-12-07T13:30:05-03:00",
-     "evidencia": "O Rio Capivari atingiu 4,30 metros na medição realizada às 11h28 desta segunda-feira (7)."
-    },
-    {
-     "titulo": "Transbordamento do Rio Capivari e do ribeirão Quilombo inundam ruas em ao menos 4 cidades",
-     "veiculo": "Diário Campineiro",
-     "url": "https://diariocampineiro.com.br/transbordamento-do-rio-capivari-e-ribeirao-quilombo-inundam-ruas-em-ao-menos-4-cidades/",
-     "publicado_rss": "2026-12-07T16:21:33+00:00",
-     "visto_em": "2026-12-07T13:30:05-03:00",
-     "evidencia": "Na cidade, pouco mais de 100 pessoas ficaram desalojadas devido às enchentes."
-    },
-    {
-     "titulo": "Cavalo é arrastado por forte enxurrada durante alagamento",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/cavalo-e-arrastado-por-forte-enxurrada-durante-alagamento/",
-     "publicado_rss": "2026-12-07T16:24:57+00:00",
-     "visto_em": "2026-12-07T13:30:05-03:00",
-     "evidencia": "O nível está 2,01 metros acima da cota de extravasamento, estabelecida em 2,35 metros."
-    },
-    {
-     "titulo": "VÍDEOS mostram moradores ilhados nos telhados e carros submersos em Capivari",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/07/videos-mostram-moradores-ilhados-nos-telhados-e-carros-submersos-em-capivari.ghtml",
-     "publicado_rss": "2026-12-07T14:12:09+00:00",
+     "titulo": "Elevação do Rio Laranja Doce provoca alagamento na Raposo Tavares, em Martinópolis",
+     "veiculo": "Portal Bueno",
+     "url": "https://www.portalbueno.com.br/post.php?id=56314&t=elevacao-do-rio-laranja-doce-provoca-alagamento-na-raposo-tavares-em-martinopolis",
+     "publicado_rss": "2026-12-07T15:04:33+00:00",
      "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "O nível do rio atingiu 4,26 metros às 11h desta segunda-feira (7), segundo a Defesa Civil."
+     "evidencia": "Em Martinópolis, o município registrou áreas inundadas e famílias desalojadas, conforme balanço divulgado pela Defesa Civil estadual nesta segunda-feira (7)."
     },
     {
-     "titulo": "Capivari registra 50 pontos de alagamento após rio atingir 4,26 metros",
-     "veiculo": "www.band.com.br",
-     "url": "https://www.band.com.br/nacional/sp/capivari-registra-50-pontos-de-alagamento-apos-rio-atingir-426-metros",
-     "publicado_rss": "2026-12-07T14:34:39+00:00",
-     "visto_em": "2026-12-07T12:00:05-03:00",
-     "evidencia": "Segundo a última atualização, a cidade registra 50 pontos de alagamento."
+     "titulo": "Temporal deixa 15 desalojados em Martinópolis e Regente Feijó e causa alagamentos em Presidente Prudente",
+     "veiculo": "sentidohorario.com.br",
+     "url": "https://sentidohorario.com.br/temporal-deixa-15-desalojados-em-martinopolis-e-regente-feijo-e-causa-alagamentos-em-presidente-prudente/",
+     "publicado_rss": "2026-12-07T15:03:57+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "Ao menos 15 pessoas ficaram desalojadas em Martinópolis e Regente Feijó, e houve pontos isolados de acúmulo de água na área urbana de Presidente Prudente"
     },
     {
-     "titulo": "VÍDEO: cavalo é arrastado por enxurrada durante temporal em Capivari; animal foi resgatado",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/google/amp/sp/piracicaba-regiao/noticia/2026/12/07/video-cavalo-e-arrastado-por-enxurrada-durante-temporal-em-capivari-animal-foi-resgatado.ghtml",
-     "publicado_rss": "2026-12-07T13:29:00+00:00",
-     "visto_em": "2026-12-07T12:00:05-03:00",
-     "evidencia": "Às 9h20, o Rio Capivari atingiu 3,87 metros, acima da cota de extravasamento, que é de 2,35 metros."
-    },
-    {
-     "titulo": "Sampi Campinas: Rio dispara e Capivari faz apelo para moradores deixarem casas",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/campinas/noticias/3023682/campinas/2026/12/rio-dispara-e-capivari-faz-apelo-para-moradores-deixarem-casas",
-     "publicado_rss": "2026-12-07T13:16:39+00:00",
-     "visto_em": "2026-12-07T11:00:05-03:00",
-     "evidencia": "Na aferição realizada pela Defesa Civil às 9h47, o rio atingiu 3,96 metros, ficando 1,61 metro acima da cota de extravasamento, estabelecida em 2,35 metros."
-    },
-    {
-     "titulo": "Alerta máximo em Capivari: Rio chega a 3,96 metros, 38 pontos são afetados e Defesa Civil pede que moradores deixem áreas de risco",
-     "veiculo": "www.jornalosemanario.com.br",
-     "url": "https://www.jornalosemanario.com.br/alerta-maximo-em-capivari-rio-chega-a-396-metros-38-pontos-sao-afetados-e-defesa-civil-pede-que-moradores-deixem-areas-de-risco/",
-     "publicado_rss": "2026-12-07T13:28:46+00:00",
+     "titulo": "Chuva forte no Oeste Paulista deixa desalojados, alaga escola e interdita via em Presidente Prudente",
+     "veiculo": "sentidohorario.com.br",
+     "url": "https://sentidohorario.com.br/chuva-forte-no-oeste-paulista-deixa-desalojados-alaga-escola-e-interdita-via-em-presidente-prudente/",
+     "publicado_rss": "2026-12-07T13:05:30+00:00",
      "visto_em": "2026-12-07T10:30:05-03:00",
-     "evidencia": "O Rio Capivari atingiu 3,96 metros na medição realizada às 9h47 desta segunda-feira (7), ultrapassando em 1,61 metro a cota de extravasamento, estabelecida em 2,35 metros."
+     "evidencia": "Martinópolis foi o município com a situação mais crítica."
+    },
+    {
+     "titulo": "Chuva forte provoca alagamentos, interdições e deixa pessoas desalojadas no Oeste Paulista",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/07/chuva-forte-provoca-alagamentos-interdicoes-e-deixa-pessoas-desalojadas-no-oeste-paulista.ghtml",
+     "publicado_rss": "2026-12-07T11:06:08+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "Martinópolis foi o ponto mais crítico."
     }
    ]
   },
@@ -2365,104 +2511,6 @@
    ]
   },
   {
-   "id": "08e838611278",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "contaminacao_de_agua",
-   "titulo": "Mancha verde de cianobactérias contamina rios em Anapu e Senador José Porfírio (PA)",
-   "resumo": "Proliferação de cianobactérias nos rios Bacajá, Xingu e no Igarapé Pariaxá deixou a água imprópria para beber, cozinhar e pescar na Volta Grande do Xingu. O MPF pediu à Justiça o fornecimento de água e alimentos a famílias indígenas e ribeirinhas.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Anapu",
-   "uf": "PA",
-   "cod_ibge": "1500859",
-   "lat": -3.9972,
-   "lon": -51.3013,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Bacajá, Igarapé Pariaxá, Rio Xingu",
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-05T07:00:04-03:00",
-   "atualizado_em": "2026-12-07T11:34:36-03:00",
-   "outros_locais": [
-    "Santa Luzia do Pará",
-    "Anapu e Senador José Porfírio"
-   ],
-   "n_fontes": 7,
-   "n_veiculos": 7,
-   "fonte_unica": false,
-   "com_evidencia": 7,
-   "com_texto": 7,
-   "fontes": [
-    {
-     "titulo": "Justiça determina abastecimento emergencial de água a aldeias Tembé atingidas pela seca no Pará",
-     "veiculo": "ponto de pauta",
-     "url": "https://pontodepauta.com/2026/12/07/justica-determina-abastecimento-emergencial-de-agua-a-aldeias-tembe-atingidas-pela-seca-no-para/",
-     "publicado_rss": "2026-12-07T14:21:12+00:00",
-     "visto_em": "2026-12-07T11:30:06-03:00",
-     "evidencia": "Cerca de 40 famílias indígenas enfrentam, há três meses, dificuldades para beber, cozinhar, tomar banho e realizar atividades cotidianas."
-    },
-    {
-     "titulo": "PARÁ – MPF pede fornecimento de água e alimentos para indígenas afetados por mancha verde em rios",
-     "veiculo": "Ver-o-Fato",
-     "url": "https://ver-o-fato.com.br/para-mpf-pede-fornecimento-de-agua-e-alimentos-para-indigenas-afetados-por-mancha-verde-em-rios/",
-     "publicado_rss": "2026-12-07T00:08:08+00:00",
-     "visto_em": "2026-12-06T21:30:03-03:00",
-     "evidencia": "Segundo o MPF, as comunidades enfrentam dificuldades há aproximadamente três meses, agravadas pelo calor intenso e pela estiagem, que provocaram o esgotamento das fontes de água utilizadas pelas famílias."
-    },
-    {
-     "titulo": "MPF Pede água E Alimentos Para Indígenas Afetados Por Mancha Verde No Pará",
-     "veiculo": "Portal & TV Gurupi",
-     "url": "https://portalgurupi.com.br/mpf-pede-agua-e-alimentos-para-indigenas-afetados-por-mancha-verde-no-para/",
-     "publicado_rss": "2026-12-05T17:56:48+00:00",
-     "visto_em": "2026-12-05T15:30:05-03:00",
-     "evidencia": "a mancha é provocada pela proliferação de cianobactérias, microrganismos que podem comprometer a qualidade da água e torná-la imprópria para consumo"
-    },
-    {
-     "titulo": "Mancha verde no Xingu: MPF pede na Justiça água limpa e comida para indígenas e ribeirinhos",
-     "veiculo": "Jornal Folha do Progresso",
-     "url": "https://news.folhadoprogresso.com.br/mancha-verde-no-xingu-mpf-pede-na-justica-agua-limpa-e-comida-para-indigenas-e-ribeirinhos/",
-     "publicado_rss": "2026-12-05T11:43:39+00:00",
-     "visto_em": "2026-12-05T09:00:04-03:00",
-     "evidencia": "A mancha é causada por uma proliferação massiva de cianobactérias, que deixa a água imprópria para beber, cozinhar, tomar banho e pescar."
-    },
-    {
-     "titulo": "MPF pede fornecimento de água para indígenas afetados por mancha verde em rios no Pará",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/89385/mpf-pede-fornecimento-de-agua-para-indigenas-afetados-por-mancha-verde-em-rios-no-para",
-     "publicado_rss": "2026-12-05T03:51:15+00:00",
-     "visto_em": "2026-12-05T07:00:04-03:00",
-     "evidencia": "A mancha é causada por uma proliferação massiva de cianobactérias, o que torna a água imprópria para beber, cozinhar, tomar banho e pescar."
-    },
-    {
-     "titulo": "MPF exige água limpa urgente para indígenas após mancha verde no Rio Xingu",
-     "veiculo": "Capital Política",
-     "url": "https://capitalpolitica.com.br/mpf-agua-limpa-indigenas-xingu/",
-     "publicado_rss": "2026-12-05T04:03:46+00:00",
-     "visto_em": "2026-12-05T07:00:04-03:00",
-     "evidencia": "A medida torna-se necessária após o surgimento de uma densa mancha verde que comprometeu severamente os recursos hídricos do Rio Bacajá, do Igarapé Pariaxá e de trechos do Rio Xingu."
-    },
-    {
-     "titulo": "MPF aciona Justiça por água potável para indígenas no Pará: Mancha verde em rios Xingu e Bacajá preocupa",
-     "veiculo": "Povo na Rua",
-     "url": "https://povonarua.com.br/mpf-aciona-justica-por-agua-potavel-para-indigenas-no-para-mancha-verde-em-rios-xingu-e-bacaja-preocupa/",
-     "publicado_rss": "2026-12-05T04:00:38+00:00",
-     "visto_em": "2026-12-05T07:00:04-03:00",
-     "evidencia": "A contaminação é causada por uma proliferação massiva de cianobactérias, tornando a água imprópria para o consumo humano, preparo de alimentos, higiene pessoal e pesca."
-    }
-   ]
-  },
-  {
    "id": "747d469d7f56",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -2644,6 +2692,61 @@
    ]
   },
   {
+   "id": "de408d6907bf",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Glória de Dourados (MS) prorroga situação de emergência por 30 dias",
+   "resumo": "A Prefeitura de Glória de Dourados prorrogou por mais 30 dias a situação de emergência causada pelas chuvas de novembro, por meio do Decreto nº 085/2026, publicado em 7 de dezembro. Parecer técnico aponta danos ainda existentes em estradas vicinais, travessias e drenagem na zona rural oeste.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Glória de Dourados",
+   "uf": "MS",
+   "cod_ibge": "5004007",
+   "lat": -22.4272,
+   "lon": -54.1925,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T16:30:06-03:00",
+   "atualizado_em": "2026-12-07T17:34:08-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Glória de Dourados prorroga estado de situação de emergência por 30 dias",
+     "veiculo": "JD1 Notícias",
+     "url": "https://www.jd1noticias.com/cidade/2026/12/07/gloria-de-dourados-prorroga-estado-de-situacao-de-emergencia-por-30-dias.html",
+     "publicado_rss": "2026-12-07T20:24:00+00:00",
+     "visto_em": "2026-12-07T17:30:05-03:00",
+     "evidencia": "A Prefeitura de Glória de Dourados, a 275 quilômetros de Campo Grande, prorrogou por mais 30 dias a situação de emergência no município em razão dos estragos provocados pelas fortes chuvas de novembro."
+    },
+    {
+     "titulo": "Glória de Dourados prorroga situação de emergência por mais 30 dias",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/politica/2026/gloria-dourados-prorroga-situacao-emergencia-mais-30-dias/",
+     "publicado_rss": "2026-12-07T18:03:00+00:00",
+     "visto_em": "2026-12-07T16:30:06-03:00",
+     "evidencia": "Glória de Dourados prorroga situação de emergência por mais 30 dias"
+    }
+   ]
+  },
+  {
    "id": "08d6579fdba0",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -2800,16 +2903,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:56:49-03:00",
-   "atualizado_em": "2026-12-07T16:34:07-03:00",
+   "atualizado_em": "2026-12-07T17:34:00-03:00",
    "outros_locais": [
     "Manaus"
    ],
-   "n_fontes": 45,
+   "n_fontes": 46,
    "n_veiculos": 37,
    "fonte_unica": false,
-   "com_evidencia": 45,
-   "com_texto": 45,
+   "com_evidencia": 46,
+   "com_texto": 46,
    "fontes": [
+    {
+     "titulo": "Estiagem já afeta 170 mil famílias e deixa 55 municípios do Amazonas em emergência",
+     "veiculo": "O Chefão da Notícia",
+     "url": "https://ochefaodanoticia.com.br/meio-ambiente/estiagem-ja-afeta-170-mil-familias-e-deixa-55-municipios-do-amazonas-em-emergencia/",
+     "publicado_rss": "2026-12-07T20:24:35+00:00",
+     "visto_em": "2026-12-07T17:30:05-03:00",
+     "evidencia": "A estiagem no Amazonas já alcançou 170.233 famílias e mantém 55 dos 62 municípios do estado em situação de emergência."
+    },
     {
      "titulo": "Estiagem no Amazonas atinge 170 mil famílias e 55 municípios estão em emergência",
      "veiculo": "Fato Amazônico",
@@ -3406,6 +3517,156 @@
      "publicado_rss": "2026-12-03T13:33:09+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "A ANA declarou situação crítica de escassez quantitativa dos recursos hídricos no rio Purus e em seus afluentes, os rios Acre e Iaco, e no rio Juruá."
+    }
+   ]
+  },
+  {
+   "id": "69dfed14374e",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Moradores de Jardim Camburi, em Vitória (ES), seguem sem água há três dias",
+   "resumo": "Moradores de Jardim Camburi, em Vitória, relatam três dias sem água desde a manutenção na rede em 5 de dezembro, e alguns comerciantes contrataram caminhões-pipa. A Cesan diz que o sistema foi restabelecido e que a normalização é gradual, podendo demorar mais em pontos altos e nas extremidades da rede.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Vitória",
+   "uf": "ES",
+   "cod_ibge": "3205309",
+   "lat": -20.2787,
+   "lon": -40.2973,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-05",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T17:30:05-03:00",
+   "atualizado_em": "2026-12-07T17:34:13-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Moradores de Jardim Camburi estão há três dias sem água: ‘nem uma gota na torneira’",
+     "veiculo": "ES Hoje",
+     "url": "https://eshoje.com.br/espirito-santo/2026/12/moradores-de-jardim-camburi-estao-ha-tres-dias-sem-agua-nem-uma-gota-na-torneira/",
+     "publicado_rss": "2026-12-07T19:42:44+00:00",
+     "visto_em": "2026-12-07T17:30:05-03:00",
+     "evidencia": "Moradores de Jardim Camburi, em Vitória, enfrentam problemas no abastecimento de água há três dias."
+    }
+   ]
+  },
+  {
+   "id": "8fea1f833460",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Ivinhema sobe cerca de quatro metros e alaga casas de veraneio em Ivinhema (MS)",
+   "resumo": "O Rio Ivinhema voltou a subir após chuvas na região e a água invadiu casas de veraneio às margens, cobrindo cercas e porteiras. A Defesa Civil monitora duas famílias ribeirinhas, sem desabrigados até o momento, e espera nova alta do nível.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Ivinhema",
+   "uf": "MS",
+   "cod_ibge": "5004700",
+   "lat": -22.3715,
+   "lon": -53.7991,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-06T19:00:03-03:00",
+   "atualizado_em": "2026-12-07T17:33:53-03:00",
+   "outros_locais": [],
+   "n_fontes": 8,
+   "n_veiculos": 8,
+   "fonte_unica": false,
+   "com_evidencia": 7,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Rio Ivinhema volta a subir e aumenta preocupação de famílias ribeirinhas",
+     "veiculo": "REDE JOTA FM",
+     "url": "https://www.radiojotafm.com.br/ivinhema/2026/12/07/rio-ivinhema-volta-a-subir-e-aumenta-preocupacao-de-familias-ribeirinhas.html",
+     "publicado_rss": "2026-12-07T20:27:54+00:00",
+     "visto_em": "2026-12-07T17:30:05-03:00",
+     "evidencia": "algumas propriedades já foram atingidas pela água, principalmente imóveis utilizados como casas de veraneio"
+    },
+    {
+     "titulo": "Rio invade casas e obriga famílias a deixarem residências em MS",
+     "veiculo": "Primeira Página",
+     "url": "https://primeirapagina.com.br/seguranca/rio-invade-casas-e-obriga-familias-a-deixarem-residencias-em-ms/",
+     "publicado_rss": "2026-12-07T18:27:00+00:00",
+     "visto_em": "2026-12-07T15:30:07-03:00",
+     "evidencia": "Moradores precisaram deixar os imóveis nesta segunda-feira (7)."
+    },
+    {
+     "titulo": "Rio Ivinhema sobe quatro metros e alaga casas de veraneio",
+     "veiculo": "Bonito Informa",
+     "url": "https://www.bonitoinforma.com.br/cidades/rio-ivinhema-sobe-quatro-metros-e-alaga-casas-de-veraneio/1007017/",
+     "publicado_rss": "2026-12-07T11:27:06+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "A elevação de quatro metros no nível do Rio Ivinhema deixou casas de veraneio alagadas na região."
+    },
+    {
+     "titulo": "Rio Ivinhema sobe quatro metros e deixa casas de veraneio submersas",
+     "veiculo": "Fátima News",
+     "url": "https://www.fatimanews.com.br/cidades/ivinhema/rio-ivinhema-sobe-quatro-metros-e-deixa-casas-de-veraneio-submersas/1007210/",
+     "publicado_rss": "2026-12-06T23:43:55+00:00",
+     "visto_em": "2026-12-06T21:00:04-03:00",
+     "evidencia": "O nível subiu cerca de quatro metros e deve continuar em alta, pois o rio recebe água dos rios Dourados, Brilhante e Vacarias e segue para o Paraná, com as comportas da represa fechadas."
+    },
+    {
+     "titulo": "Rio Ivinhema sobe quatro metros e alaga casas de veraneio em MS",
+     "veiculo": "RCN 67",
+     "url": "https://www.rcn67.com.br/campo-grande/ivinhema-ms-rio-sobe-4-metros-alaga-casas-veraneio/",
+     "publicado_rss": "2026-12-06T23:02:02+00:00",
+     "visto_em": "2026-12-06T20:30:03-03:00",
+     "evidencia": "O Rio Ivinhema voltou a transbordar neste domingo (6) e subiu cerca de quatro metros, invadindo casas de veraneio às margens do curso d’água."
+    },
+    {
+     "titulo": "Rio volta a subir e famílias ribeirinhas entram em alerta em Ivinhema",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/rio-volta-subir-familias-ribeirinhas-entram-alerta-ivinhema/",
+     "publicado_rss": "2026-12-06T20:28:00+00:00",
+     "visto_em": "2026-12-06T19:00:03-03:00",
+     "evidencia": "Rio volta a subir e famílias ribeirinhas entram em alerta em Ivinhema"
+    },
+    {
+     "titulo": "Rio Ivinhema volta a subir e água invade casas de veraneio na margem",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/rio-ivinhema-volta-a-subir-agua-invade-casas-veraneio-dezembro-2026/",
+     "publicado_rss": "2026-12-06T21:45:00+00:00",
+     "visto_em": "2026-12-06T19:00:03-03:00",
+     "evidencia": "O Rio Ivinhema voltou a subir neste fim de semana, e a água entrou em imóveis na margem, a maioria casas de veraneio."
+    },
+    {
+     "titulo": "Enchente do Rio Ivinhema cobre porteiras e chega a copa das árvores",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/tv-news/enchente-do-rio-ivinhema-cobre-porteiras-e-chega-a-copa-das-arvores-06-12-2026",
+     "publicado_rss": "2026-12-06T20:36:00+00:00",
+     "visto_em": "2026-12-06T18:30:03-03:00",
+     "evidencia": null
     }
    ]
   },
@@ -4350,101 +4611,6 @@
      "publicado_rss": "2026-12-04T19:47:59+00:00",
      "visto_em": "2026-12-04T17:00:05-03:00",
      "evidencia": "O Rio Sapucaí-Mirim atingiu 100% da capacidade monitorada e entrou em cota de alerta em Pouso Alegre, no Sul de Minas."
-    }
-   ]
-  },
-  {
-   "id": "8fea1f833460",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Ivinhema sobe cerca de quatro metros e alaga casas de veraneio em Ivinhema (MS)",
-   "resumo": "O Rio Ivinhema voltou a subir após chuvas na região e a água invadiu casas de veraneio às margens, cobrindo cercas e porteiras. A Defesa Civil monitora duas famílias ribeirinhas, sem desabrigados até o momento, e espera nova alta do nível.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Ivinhema",
-   "uf": "MS",
-   "cod_ibge": "5004700",
-   "lat": -22.3715,
-   "lon": -53.7991,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-06T19:00:03-03:00",
-   "atualizado_em": "2026-12-07T15:33:23-03:00",
-   "outros_locais": [],
-   "n_fontes": 7,
-   "n_veiculos": 7,
-   "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Rio invade casas e obriga famílias a deixarem residências em MS",
-     "veiculo": "Primeira Página",
-     "url": "https://primeirapagina.com.br/seguranca/rio-invade-casas-e-obriga-familias-a-deixarem-residencias-em-ms/",
-     "publicado_rss": "2026-12-07T18:27:00+00:00",
-     "visto_em": "2026-12-07T15:30:07-03:00",
-     "evidencia": "Moradores precisaram deixar os imóveis nesta segunda-feira (7)."
-    },
-    {
-     "titulo": "Rio Ivinhema sobe quatro metros e alaga casas de veraneio",
-     "veiculo": "Bonito Informa",
-     "url": "https://www.bonitoinforma.com.br/cidades/rio-ivinhema-sobe-quatro-metros-e-alaga-casas-de-veraneio/1007017/",
-     "publicado_rss": "2026-12-07T11:27:06+00:00",
-     "visto_em": "2026-12-07T08:30:05-03:00",
-     "evidencia": "A elevação de quatro metros no nível do Rio Ivinhema deixou casas de veraneio alagadas na região."
-    },
-    {
-     "titulo": "Rio Ivinhema sobe quatro metros e deixa casas de veraneio submersas",
-     "veiculo": "Fátima News",
-     "url": "https://www.fatimanews.com.br/cidades/ivinhema/rio-ivinhema-sobe-quatro-metros-e-deixa-casas-de-veraneio-submersas/1007210/",
-     "publicado_rss": "2026-12-06T23:43:55+00:00",
-     "visto_em": "2026-12-06T21:00:04-03:00",
-     "evidencia": "O nível subiu cerca de quatro metros e deve continuar em alta, pois o rio recebe água dos rios Dourados, Brilhante e Vacarias e segue para o Paraná, com as comportas da represa fechadas."
-    },
-    {
-     "titulo": "Rio Ivinhema sobe quatro metros e alaga casas de veraneio em MS",
-     "veiculo": "RCN 67",
-     "url": "https://www.rcn67.com.br/campo-grande/ivinhema-ms-rio-sobe-4-metros-alaga-casas-veraneio/",
-     "publicado_rss": "2026-12-06T23:02:02+00:00",
-     "visto_em": "2026-12-06T20:30:03-03:00",
-     "evidencia": "O Rio Ivinhema voltou a transbordar neste domingo (6) e subiu cerca de quatro metros, invadindo casas de veraneio às margens do curso d’água."
-    },
-    {
-     "titulo": "Rio volta a subir e famílias ribeirinhas entram em alerta em Ivinhema",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/rio-volta-subir-familias-ribeirinhas-entram-alerta-ivinhema/",
-     "publicado_rss": "2026-12-06T20:28:00+00:00",
-     "visto_em": "2026-12-06T19:00:03-03:00",
-     "evidencia": "Rio volta a subir e famílias ribeirinhas entram em alerta em Ivinhema"
-    },
-    {
-     "titulo": "Rio Ivinhema volta a subir e água invade casas de veraneio na margem",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/rio-ivinhema-volta-a-subir-agua-invade-casas-veraneio-dezembro-2026/",
-     "publicado_rss": "2026-12-06T21:45:00+00:00",
-     "visto_em": "2026-12-06T19:00:03-03:00",
-     "evidencia": "O Rio Ivinhema voltou a subir neste fim de semana, e a água entrou em imóveis na margem, a maioria casas de veraneio."
-    },
-    {
-     "titulo": "Enchente do Rio Ivinhema cobre porteiras e chega a copa das árvores",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/tv-news/enchente-do-rio-ivinhema-cobre-porteiras-e-chega-a-copa-das-arvores-06-12-2026",
-     "publicado_rss": "2026-12-06T20:36:00+00:00",
-     "visto_em": "2026-12-06T18:30:03-03:00",
-     "evidencia": null
     }
    ]
   },
@@ -7274,53 +7440,6 @@
    ]
   },
   {
-   "id": "b5fdd14ff840",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga Bairro Novo em Jordão (AC)",
-   "resumo": "Chuvas fortes deixaram o Bairro Novo, em Jordão (AC), completamente alagado, segundo relatos de moradores, e dificultaram a circulação de pessoas. A Prefeitura ainda não se manifestou sobre as medidas adotadas.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Jordão",
-   "uf": "AC",
-   "cod_ibge": "1200328",
-   "lat": -9.2427,
-   "lon": -71.9061,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-04",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-04T17:00:05-03:00",
-   "atualizado_em": "2026-12-04T17:03:11-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Após chuvas, morador tenta pescar com tarrafa em rua alagada no Acre",
-     "veiculo": "ContilNet",
-     "url": "https://contilnetnoticias.com.br/voce-viu/apos-chuvas-morador-tenta-pescar-com-tarrafa-em-rua-alagada-no-acre/",
-     "publicado_rss": "2026-12-04T19:54:23+00:00",
-     "visto_em": "2026-12-04T17:00:05-03:00",
-     "evidencia": "De acordo com relatos de moradores, o Bairro Novo está completamente alagado, com ruas tomadas pela água."
-    }
-   ]
-  },
-  {
    "id": "28e1d83fb269",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -8302,110 +8421,45 @@
      "evidencia": "o governador Jerônimo Rodrigues (PT) declarou situação de emergência nos municípios de Coronel João Sá, Planalto, Sento-Sé e Antônio Cardoso."
     }
    ]
-  },
-  {
-   "id": "c26548adcea5",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Seca interrompe navegação e deixa comunidades yanomami sem água potável em Amajari (RR)",
-   "resumo": "O Rio Santa Rosa secou e não permite mais a passagem de canoas até a comunidade Ericó, na Terra Yanomami, em Amajari, e fontes de água de comunidades indígenas estão secas. Em Roraima, mais de 7,1 mil famílias enfrentam dificuldade para ter água potável, e a Defesa Civil de Amajari vai pedir ajuda federal.",
-   "gravidade": 3,
-   "urgencia": "acompanhamento",
-   "municipio": "Amajari",
-   "uf": "RR",
-   "cod_ibge": "1400027",
-   "lat": 3.7329,
-   "lon": -62.437,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Branco; Rio Santa Rosa; Rio Amajari",
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-03T21:30:04-03:00",
-   "atualizado_em": "2026-12-04T17:03:27-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Único rio que dá acesso a comunidade indígena seca e ‘vira pedra’ na Terra Yanomami",
-     "veiculo": "Jornal Folha do Progresso",
-     "url": "https://news.folhadoprogresso.com.br/unico-rio-que-da-acesso-a-comunidade-indigena-seca-e-vira-pedra-na-terra-yanomami/",
-     "publicado_rss": "2026-12-04T19:56:38+00:00",
-     "visto_em": "2026-12-04T17:00:05-03:00",
-     "evidencia": "Nossa única estrada é o rio, e ele virou pedra"
-    },
-    {
-     "titulo": "Seca extrema transforma único rio de acesso Yanomami em pedra",
-     "veiculo": "iG Último Segundo",
-     "url": "https://ultimosegundo.ig.com.br/2026-12-04/seca-extrema-transforma-unico-rio-acesso-yanomami-pedra.html",
-     "publicado_rss": "2026-12-04T13:51:00+00:00",
-     "visto_em": "2026-12-04T11:30:05-03:00",
-     "evidencia": "Nossa única estrada é o rio, e ele virou pedra"
-    },
-    {
-     "titulo": "Seca dos rios em Roraima dificulta locomoção e acesso à água potável na Terra Yanomami",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/03/seca-dos-rios-em-roraima-dificulta-locomocao-e-acesso-a-agua-potavel-na-terra-yanomami.ghtml",
-     "publicado_rss": "2026-12-03T23:58:01+00:00",
-     "visto_em": "2026-12-03T21:30:04-03:00",
-     "evidencia": "Em todo o estado, mais de 7,1 mil famílias enfrentam dificuldades para ter água potável."
-    }
-   ]
   }
  ],
  "contagem": {
   "publicados": 100,
-  "em_acompanhamento": 15,
-  "aguardando": 23
+  "em_acompanhamento": 16,
+  "aguardando": 24
  },
  "rodada": {
-  "ultima_rodada": "2026-12-07T17:00:06-03:00",
+  "ultima_rodada": "2026-12-07T17:30:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
-   "buscas": 34,
-   "itens_brutos": 120,
-   "itens_unicos": 91,
-   "completa": false,
-   "novos": 26,
-   "descartes_filtro": 3
+   "buscas": 35,
+   "itens_brutos": 113,
+   "itens_unicos": 87,
+   "completa": true,
+   "novos": 21,
+   "descartes_filtro": 4
   },
   "triagem": {
    "executada": true,
-   "na_fila": 26,
-   "passaram_passo1": 11,
-   "lidas_passo2": 11,
-   "eventos_extraidos": 10,
-   "eventos_decididos": 4,
+   "na_fila": 21,
+   "passaram_passo1": 14,
+   "lidas_passo2": 14,
+   "eventos_extraidos": 13,
+   "eventos_decididos": 5,
    "pendentes": 0,
-   "custo_rodada_usd": 0.065651,
-   "chamadas": 17,
+   "custo_rodada_usd": 0.032132,
+   "chamadas": 18,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.006958,
-    "claude-sonnet-5-5": 0.058693
+    "claude-haiku-5-5": 0.007729,
+    "claude-sonnet-5-5": 0.024403
    }
   },
-  "avisos": [
-   "busca 'desabrigados chuva': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
-  ]
+  "avisos": []
  },
  "custo": {
-  "hoje_usd": 1.4579,
-  "mes_usd": 4.3314,
+  "hoje_usd": 1.49,
+  "mes_usd": 4.3635,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
