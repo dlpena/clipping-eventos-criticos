@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T12:35:20-03:00",
+ "gerado_em": "2026-12-07T13:05:21-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,213 +7,6 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
-  {
-   "id": "b8fad4b9da14",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada destrói desvio da BR-267 e isola Porto Murtinho (MS) em calamidade",
-   "resumo": "Nova enxurrada em 2 de dezembro destruiu o desvio emergencial e a passarela na BR-267, e Porto Murtinho voltou a ficar praticamente isolada por terra. O município está em calamidade pública desde 21 de novembro, com alagamento de cerca de 40% da área urbana, 21 desabrigados e 90 famílias desalojadas.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Porto Murtinho",
-   "uf": "MS",
-   "cod_ibge": "5006903",
-   "lat": -21.226,
-   "lon": -57.3841,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-02",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "calamidade_publica",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-07T12:33:46-03:00",
-   "outros_locais": [],
-   "n_fontes": 21,
-   "n_veiculos": 12,
-   "fonte_unica": false,
-   "com_evidencia": 21,
-   "com_texto": 18,
-   "fontes": [
-    {
-     "titulo": "Porto Murtinho volta a ter alagamentos após chuva de 120 mm; cidade segue em calamidade pública",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/07/porto-murtinho-volta-a-ter-alagamentos-apos-chuva-de-120-mm-cidade-segue-em-calamidade-publica.ghtml",
-     "publicado_rss": "2026-12-07T15:10:26+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "Durante a madrugada, algumas famílias precisaram ser retiradas desses locais."
-    },
-    {
-     "titulo": "Sete cidades de MS acumulam mais de 100 mm de chuva em 72 horas",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/sete-cidades-de-ms-acumulam-mais-de-100-mm-de-chuva-em-72-horas",
-     "publicado_rss": "2026-12-07T15:13:00+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "Na madrugada desta segunda-feira, famílias voltaram a ficar desabrigadas e desalojadas, principalmente em razão dos alagamentos no bairro Salim Cafure e na Rua Carandá."
-    },
-    {
-     "titulo": "VÍDEO: Com 100 mm em uma noite, Porto Murtinho volta a alagar e tira famílias de casa",
-     "veiculo": "Jornal O Sul-Mato-Grossense",
-     "url": "https://osulmatogrossense.com.br/noticia/41037/video-com-100-mm-em-uma-noite-porto-murtinho-volta-a-alagar-e-tira-familias-de-casa",
-     "publicado_rss": "2026-12-07T14:01:53+00:00",
-     "visto_em": "2026-12-07T12:00:05-03:00",
-     "evidencia": "Tem desabrigados, desalojados"
-    },
-    {
-     "titulo": "Porto Murtinho volta a ficar isolada e famílias desalojadas após temporal",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/chuva-150-mm-volta-isolar-porto-murtinho-alaga-casas-deixa-familias-desalojadas/",
-     "publicado_rss": "2026-12-07T11:46:00+00:00",
-     "visto_em": "2026-12-07T10:30:05-03:00",
-     "evidencia": "Porto Murtinho volta a ficar isolada e famílias desalojadas após temporal"
-    },
-    {
-     "titulo": "Chuva forte volta a alagar Porto Murtinho e deixa novos desabrigados",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/07/chuva-forte-volta-a-alagar-porto-murtinho-e-deixa-novos-desabrigados.html",
-     "publicado_rss": "2026-12-07T12:25:00+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "deixando novos desabrigados"
-    },
-    {
-     "titulo": "Chuva volta a castigar Porto Murtinho, que já está em calamidade e isolada",
-     "veiculo": "Campo Grande News",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGh0S1pZQWQtb3BaS3pqbzVHVkhPcnZFWFQwZkdTTTR2c3p2WE9PcjFYREJqdnhFVHBlZ001aFZJQ3YxN2IxRVMyeUZHNW94UWo1ODBDNVhzdVJxV0FiYXFONjNQcmVtS0pwa3BwXzJBNC1EeE4tU09uWnNhbHNlWGh0Z2t6WEpBMjBtYXEwWnM5ZUc0YlBzUmYyWXNkOTg3TW1aM3pNNTBCQmxEX1VwOEx2bEhXa0Z1RG5KVmpDQQ?oc=5",
-     "publicado_rss": "2026-12-07T11:41:00+00:00",
-     "visto_em": "2026-12-07T09:00:04-03:00",
-     "evidencia": "Chuva volta a castigar Porto Murtinho, que já está em calamidade e isolada"
-    },
-    {
-     "titulo": "Porto Murtinho busca R$ 30 milhões para ampliar drenagem após alagamentos em 40% da cidade",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/05/porto-murtinho-30-milhoes-obras-macrodrenagem/",
-     "publicado_rss": "2026-12-05T15:05:28+00:00",
-     "visto_em": "2026-12-05T12:30:06-03:00",
-     "evidencia": "A insuficiência dessa rede ficou evidente durante os temporais de novembro, quando o transbordamento do canal conhecido como Valetão atingiu oito bairros e comprometeu cerca de 40% da área urbana."
-    },
-    {
-     "titulo": "Comerciantes fazem baldeação de cargas para manter abastecimento de Murtinho",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/comerciantes-fazem-baldeacao-de-cargas-para-manter-abastecimento-de-murtinho",
-     "publicado_rss": "2026-12-05T13:57:00+00:00",
-     "visto_em": "2026-12-05T11:30:06-03:00",
-     "evidencia": "Com a principal ligação rodoviária de Porto Murtinho interditada, comerciantes do município estão recorrendo à baldeação de cargas, transferindo mercadorias entre veículos, para manter o abastecimento dos estabelecimentos."
-    },
-    {
-     "titulo": "Força-tarefa leva 400 cestas básicas e medicamentos a Porto Murtinho",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/forca-tarefa-leva-400-cestas-basicas-e-medicamentos-a-porto-murtinho",
-     "publicado_rss": "2026-12-04T21:35:00+00:00",
-     "visto_em": "2026-12-04T19:00:05-03:00",
-     "evidencia": "A mobilização ocorre após os temporais registrados no fim de novembro elevarem o nível do Rio Paraguai, alagarem bairros e destruírem vias de acesso."
-    },
-    {
-     "titulo": "Vídeo: Porto Murtinho recebe 400 cestas básicas para famílias afetadas pelas enchentes",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/video-porto-murtinho-recebe-400-cestas-basicas-para-familias-afetadas-pelas-enchentes/",
-     "publicado_rss": "2026-12-04T21:30:00+00:00",
-     "visto_em": "2026-12-04T19:00:05-03:00",
-     "evidencia": "A cidade teve 40% de sua área alagada e dezenas de familias desabrigadas, além disso, a rodovia federal BR-267, principal rota de acesso, teve um trecho desmoronado, deixando a cidade isolada."
-    },
-    {
-     "titulo": "Conab envia 400 cestas de alimentos para famílias atingidas pela enchente em Porto Murtinho",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/conab-400-cestas-alimentos-familias-enchente-porto-murtinho/",
-     "publicado_rss": "2026-12-04T17:25:19+00:00",
-     "visto_em": "2026-12-04T14:30:06-03:00",
-     "evidencia": "Porto Murtinho, na fronteira com o Paraguai, decretou calamidade depois que o acumulado de chuva passou de 400 milímetros entre 18 e 23 de novembro e alagou de 40% a 50% da área urbana."
-    },
-    {
-     "titulo": "Jornal Midiamax. . A prefeitura de Porto Murtinho, cidade isolada após o rompimento da BR-267 e o alagamento de 40% do município, pediu socorro de R$ 30 milhões ao Governo Federal. O recurso, solicitado por meio do PAC (Programa de Aceleração do Crescimento), custearia duas obras para evitar novas enchentes.\n\nA informação foi confirmada ao Jornal Midiamax pelo prefeito Nelson Cintra (PSDB). As obras ampliariam os canais de macrodrenagem da cidade. “Esses canais foram feitos há 30 anos, quando a cidade tinha 6 mil habitantes. Agora já tem 17 mil. Antes não tinha asfalto, agora tem”, justifica o mandatário.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/a-prefeitura-de-porto-murtinho-cidade-isolada-ap%C3%B3s-o-rompimento-da-br-267-e-o-al/2656247024864921/",
-     "publicado_rss": "2026-12-04T15:42:19+00:00",
-     "visto_em": "2026-12-04T13:00:05-03:00",
-     "evidencia": "A prefeitura de Porto Murtinho, cidade isolada após o rompimento da BR-267 e o alagamento de 40% do município, pediu socorro de R$ 30 milhões ao Governo Federal."
-    },
-    {
-     "titulo": "Porto Murtinho deve ficar sem decoração natalina devido à calamidade pública",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/porto-murtinho-deve-ficar-sem-decoracao-natalina-devido-a-calamidade-publica/",
-     "publicado_rss": "2026-12-04T13:38:23+00:00",
-     "visto_em": "2026-12-04T11:00:06-03:00",
-     "evidencia": "Famílias foram desalojadas e precisaram ser acolhidas pela Assistência Social."
-    },
-    {
-     "titulo": "Porto Murtinho pede socorro de R$ 30 milhões à União para impedir novos alagamentos",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/porto-murtinho-pede-socorro-r-30-milhoes-uniao-impedir-novos-alagamentos/",
-     "publicado_rss": "2026-12-04T12:14:00+00:00",
-     "visto_em": "2026-12-04T10:30:06-03:00",
-     "evidencia": "A prefeitura de Porto Murtinho, cidade isolada após o rompimento da BR-267 e o alagamento de 40% do município, pediu socorro de R$ 30 milhões ao Governo Federal."
-    },
-    {
-     "titulo": "Devastada pela chuva, Porto Murtinho pode ter decoração de Natal de R$ 433 mil suspensa",
-     "veiculo": "Primeira Página",
-     "url": "https://primeirapagina.com.br/politica/devastada-pela-chuva-porto-murtinho-pode-ter-decoracao-de-natal-de-r-433-mil-suspensa/",
-     "publicado_rss": "2026-12-04T10:44:18+00:00",
-     "visto_em": "2026-12-04T08:00:05-03:00",
-     "evidencia": "A cidade decretou situação de calamidade pública em razão dos estragos provocados pelo temporal."
-    },
-    {
-     "titulo": "Cidade isolada pelas chuvas em MS suspende licitação de R$ 433 mil para decoração de Natal",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/03/cidade-isolada-pelas-chuvas-em-ms-suspende-licitacao-de-r-433-mil-para-decoracao-de-natal.ghtml",
-     "publicado_rss": "2026-12-03T22:38:50+00:00",
-     "visto_em": "2026-12-03T20:30:04-03:00",
-     "evidencia": "situação de calamidade pública decretada no município após fortes chuvas provocarem alagamentos e obrigarem famílias a deixar suas casas"
-    },
-    {
-     "titulo": "Zeca articula envio de 400 cestas para famílias atingidas pelas enchentes em Murtinho",
-     "veiculo": "MS em Foco",
-     "url": "https://msemfoco.com.br/noticia/6514/zeca-articula-envio-de-400-cestas-para-familias-atingidas-pelas-enchentes-em-murtinho",
-     "publicado_rss": "2026-12-03T21:08:00+00:00",
-     "visto_em": "2026-12-03T19:30:04-03:00",
-     "evidencia": "A iniciativa foi resultado de uma articulação do deputado Zeca junto ao governo federal diante da situação de emergência em Porto Murtinho."
-    },
-    {
-     "titulo": "Enxurrada rompe desvio da BR-267 e adia reabertura em Porto Murtinho",
-     "veiculo": "Hoje Cidades",
-     "url": "https://hojecidades.com.br/br-267-porto-murtinho-enxurrada-rompe-desvio/",
-     "publicado_rss": "2026-12-03T12:32:25+00:00",
-     "visto_em": "2026-12-03T11:56:49-03:00",
-     "evidencia": "Uma enxurrada rompeu, na quarta-feira (2), o desvio provisório da BR-267 em Porto Murtinho, nas proximidades do km 624,3."
-    },
-    {
-     "titulo": "Chuva não dá trégua e destrói desvio recém-construído na BR-267 que daria acesso a cidade isolada em MS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/google/amp/ms/mato-grosso-do-sul/noticia/2026/12/02/chuva-nao-da-tregua-e-destroi-desvio-recem-construido-na-br-267-que-daria-acesso-a-cidade-isolada-em-ms.ghtml",
-     "publicado_rss": "2026-12-02T18:25:57+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Em Porto Murtinho, mais de 20 pessoas continuam desabrigadas, sem condições de retornar às próprias casas."
-    },
-    {
-     "titulo": "Porto Murtinho volta a ficar isolado após enxurrada destruir acesso emergencial pela BR-267",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/02/porto-murtinho-isolamento-enxurrada-destroi-acesso-br-267/",
-     "publicado_rss": "2026-12-03T00:22:37+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A estrutura foi levada pelas águas por volta das 11h, justamente no dia em que seria liberada para o trânsito de caminhões e carretas."
-    },
-    {
-     "titulo": "DNIT e Exército estudam instalar ponte em Porto Murtinho após chuva romper desvio",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/dnit-exercito-estudam-instalar-ponte-porto-murtinho-apos-chuva-romper-desvio/",
-     "publicado_rss": "2026-12-03T11:18:00+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Os temporais causaram alagamento em 40% da cidade, afetaram mais de 850 pessoas, com ao menos 90 famílias desalojadas e 21 pessoas acolhidas em abrigos municipais."
-    }
-   ]
-  },
   {
    "id": "c5b7b59b719b",
    "secao": "desastres",
@@ -243,14 +36,38 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-07T07:30:04-03:00",
-   "atualizado_em": "2026-12-07T12:33:33-03:00",
+   "atualizado_em": "2026-12-07T13:04:44-03:00",
    "outros_locais": null,
-   "n_fontes": 21,
-   "n_veiculos": 18,
+   "n_fontes": 24,
+   "n_veiculos": 21,
    "fonte_unica": false,
-   "com_evidencia": 21,
-   "com_texto": 20,
+   "com_evidencia": 24,
+   "com_texto": 23,
    "fontes": [
+    {
+     "titulo": "Ventania provoca queda de árvores e deixa mulher desaparecida em SP",
+     "veiculo": "Notícia Toda Hora",
+     "url": "https://noticiatodahora.com.br/ventania-provoca-queda-de-arvores-e-deixa-mulher-desaparecida-em-sp/",
+     "publicado_rss": "2026-12-07T15:38:00+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "No interior, em Tarumã, uma mulher está desaparecida."
+    },
+    {
+     "titulo": "Mulher morre após carro ser arrastado por correnteza e cair em rio no interior de SP",
+     "veiculo": "Foco Regional",
+     "url": "https://www.focoregional.com.br/Noticia/mulher-morre-apos-carro-ser-arrastado-por-cor",
+     "publicado_rss": "2026-12-07T14:08:23+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "Uma mulher de 43 anos morreu após o carro em que estava ser arrastado pela correnteza e cair em um rio às margens de uma estrada rural que liga Tarumã a Maracaí no interior de São Paulo."
+    },
+    {
+     "titulo": "Tempestade em Marília danifica pontes e deixa uma morte e três feridos em Tarumã",
+     "veiculo": "Giro Marília Notícias",
+     "url": "https://www.giromarilia.com.br/cidades/marilia/marilia-monitora-riscos-e-danos-apos-tempestade-com-morte-e-feridos-na-regiao/",
+     "publicado_rss": "2026-12-07T15:34:03+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "A Defesa Civil do Estado e o Corpo de Bombeiros registravam uma morte em Tarumã, bem como mais três pessoas com ferimentos."
+    },
     {
      "titulo": "Mulher morre após carro ser arrastado e cair em rio em Tarumã (SP)",
      "veiculo": "tmc.com.br",
@@ -418,6 +235,221 @@
      "publicado_rss": "2026-12-07T10:09:51+00:00",
      "visto_em": "2026-12-07T07:30:04-03:00",
      "evidencia": "Os bombeiros realizam buscas por duas pessoas que desapareceram no interior de São Paulo"
+    }
+   ]
+  },
+  {
+   "id": "b8fad4b9da14",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada destrói desvio da BR-267 e isola Porto Murtinho (MS) em calamidade",
+   "resumo": "Nova enxurrada em 2 de dezembro destruiu o desvio emergencial e a passarela na BR-267, e Porto Murtinho voltou a ficar praticamente isolada por terra. O município está em calamidade pública desde 21 de novembro, com alagamento de cerca de 40% da área urbana, 21 desabrigados e 90 famílias desalojadas.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Porto Murtinho",
+   "uf": "MS",
+   "cod_ibge": "5006903",
+   "lat": -21.226,
+   "lon": -57.3841,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-02",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "calamidade_publica",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
+   "atualizado_em": "2026-12-07T13:04:39-03:00",
+   "outros_locais": [],
+   "n_fontes": 22,
+   "n_veiculos": 12,
+   "fonte_unica": false,
+   "com_evidencia": 22,
+   "com_texto": 19,
+   "fontes": [
+    {
+     "titulo": "Porto Murtinho tem novo episódio de chuva com mais de 120 mm em 72 horas",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/porto-murtinho-tem-novo-episodio-de-chuva-com-mais-de-120-mm-em-72-horas/",
+     "publicado_rss": "2026-12-07T15:47:59+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "Segundo a estimativa meteorológica, foram pelo menos 120,6 milímetros nas últimas 72 horas."
+    },
+    {
+     "titulo": "Porto Murtinho volta a ter alagamentos após chuva de 120 mm; cidade segue em calamidade pública",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/07/porto-murtinho-volta-a-ter-alagamentos-apos-chuva-de-120-mm-cidade-segue-em-calamidade-publica.ghtml",
+     "publicado_rss": "2026-12-07T15:10:26+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "Durante a madrugada, algumas famílias precisaram ser retiradas desses locais."
+    },
+    {
+     "titulo": "Sete cidades de MS acumulam mais de 100 mm de chuva em 72 horas",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/sete-cidades-de-ms-acumulam-mais-de-100-mm-de-chuva-em-72-horas",
+     "publicado_rss": "2026-12-07T15:13:00+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "Na madrugada desta segunda-feira, famílias voltaram a ficar desabrigadas e desalojadas, principalmente em razão dos alagamentos no bairro Salim Cafure e na Rua Carandá."
+    },
+    {
+     "titulo": "VÍDEO: Com 100 mm em uma noite, Porto Murtinho volta a alagar e tira famílias de casa",
+     "veiculo": "Jornal O Sul-Mato-Grossense",
+     "url": "https://osulmatogrossense.com.br/noticia/41037/video-com-100-mm-em-uma-noite-porto-murtinho-volta-a-alagar-e-tira-familias-de-casa",
+     "publicado_rss": "2026-12-07T14:01:53+00:00",
+     "visto_em": "2026-12-07T12:00:05-03:00",
+     "evidencia": "Tem desabrigados, desalojados"
+    },
+    {
+     "titulo": "Porto Murtinho volta a ficar isolada e famílias desalojadas após temporal",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/chuva-150-mm-volta-isolar-porto-murtinho-alaga-casas-deixa-familias-desalojadas/",
+     "publicado_rss": "2026-12-07T11:46:00+00:00",
+     "visto_em": "2026-12-07T10:30:05-03:00",
+     "evidencia": "Porto Murtinho volta a ficar isolada e famílias desalojadas após temporal"
+    },
+    {
+     "titulo": "Chuva forte volta a alagar Porto Murtinho e deixa novos desabrigados",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/07/chuva-forte-volta-a-alagar-porto-murtinho-e-deixa-novos-desabrigados.html",
+     "publicado_rss": "2026-12-07T12:25:00+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "deixando novos desabrigados"
+    },
+    {
+     "titulo": "Chuva volta a castigar Porto Murtinho, que já está em calamidade e isolada",
+     "veiculo": "Campo Grande News",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGh0S1pZQWQtb3BaS3pqbzVHVkhPcnZFWFQwZkdTTTR2c3p2WE9PcjFYREJqdnhFVHBlZ001aFZJQ3YxN2IxRVMyeUZHNW94UWo1ODBDNVhzdVJxV0FiYXFONjNQcmVtS0pwa3BwXzJBNC1EeE4tU09uWnNhbHNlWGh0Z2t6WEpBMjBtYXEwWnM5ZUc0YlBzUmYyWXNkOTg3TW1aM3pNNTBCQmxEX1VwOEx2bEhXa0Z1RG5KVmpDQQ?oc=5",
+     "publicado_rss": "2026-12-07T11:41:00+00:00",
+     "visto_em": "2026-12-07T09:00:04-03:00",
+     "evidencia": "Chuva volta a castigar Porto Murtinho, que já está em calamidade e isolada"
+    },
+    {
+     "titulo": "Porto Murtinho busca R$ 30 milhões para ampliar drenagem após alagamentos em 40% da cidade",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/05/porto-murtinho-30-milhoes-obras-macrodrenagem/",
+     "publicado_rss": "2026-12-05T15:05:28+00:00",
+     "visto_em": "2026-12-05T12:30:06-03:00",
+     "evidencia": "A insuficiência dessa rede ficou evidente durante os temporais de novembro, quando o transbordamento do canal conhecido como Valetão atingiu oito bairros e comprometeu cerca de 40% da área urbana."
+    },
+    {
+     "titulo": "Comerciantes fazem baldeação de cargas para manter abastecimento de Murtinho",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/comerciantes-fazem-baldeacao-de-cargas-para-manter-abastecimento-de-murtinho",
+     "publicado_rss": "2026-12-05T13:57:00+00:00",
+     "visto_em": "2026-12-05T11:30:06-03:00",
+     "evidencia": "Com a principal ligação rodoviária de Porto Murtinho interditada, comerciantes do município estão recorrendo à baldeação de cargas, transferindo mercadorias entre veículos, para manter o abastecimento dos estabelecimentos."
+    },
+    {
+     "titulo": "Força-tarefa leva 400 cestas básicas e medicamentos a Porto Murtinho",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/forca-tarefa-leva-400-cestas-basicas-e-medicamentos-a-porto-murtinho",
+     "publicado_rss": "2026-12-04T21:35:00+00:00",
+     "visto_em": "2026-12-04T19:00:05-03:00",
+     "evidencia": "A mobilização ocorre após os temporais registrados no fim de novembro elevarem o nível do Rio Paraguai, alagarem bairros e destruírem vias de acesso."
+    },
+    {
+     "titulo": "Vídeo: Porto Murtinho recebe 400 cestas básicas para famílias afetadas pelas enchentes",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/video-porto-murtinho-recebe-400-cestas-basicas-para-familias-afetadas-pelas-enchentes/",
+     "publicado_rss": "2026-12-04T21:30:00+00:00",
+     "visto_em": "2026-12-04T19:00:05-03:00",
+     "evidencia": "A cidade teve 40% de sua área alagada e dezenas de familias desabrigadas, além disso, a rodovia federal BR-267, principal rota de acesso, teve um trecho desmoronado, deixando a cidade isolada."
+    },
+    {
+     "titulo": "Conab envia 400 cestas de alimentos para famílias atingidas pela enchente em Porto Murtinho",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/conab-400-cestas-alimentos-familias-enchente-porto-murtinho/",
+     "publicado_rss": "2026-12-04T17:25:19+00:00",
+     "visto_em": "2026-12-04T14:30:06-03:00",
+     "evidencia": "Porto Murtinho, na fronteira com o Paraguai, decretou calamidade depois que o acumulado de chuva passou de 400 milímetros entre 18 e 23 de novembro e alagou de 40% a 50% da área urbana."
+    },
+    {
+     "titulo": "Jornal Midiamax. . A prefeitura de Porto Murtinho, cidade isolada após o rompimento da BR-267 e o alagamento de 40% do município, pediu socorro de R$ 30 milhões ao Governo Federal. O recurso, solicitado por meio do PAC (Programa de Aceleração do Crescimento), custearia duas obras para evitar novas enchentes.\n\nA informação foi confirmada ao Jornal Midiamax pelo prefeito Nelson Cintra (PSDB). As obras ampliariam os canais de macrodrenagem da cidade. “Esses canais foram feitos há 30 anos, quando a cidade tinha 6 mil habitantes. Agora já tem 17 mil. Antes não tinha asfalto, agora tem”, justifica o mandatário.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/a-prefeitura-de-porto-murtinho-cidade-isolada-ap%C3%B3s-o-rompimento-da-br-267-e-o-al/2656247024864921/",
+     "publicado_rss": "2026-12-04T15:42:19+00:00",
+     "visto_em": "2026-12-04T13:00:05-03:00",
+     "evidencia": "A prefeitura de Porto Murtinho, cidade isolada após o rompimento da BR-267 e o alagamento de 40% do município, pediu socorro de R$ 30 milhões ao Governo Federal."
+    },
+    {
+     "titulo": "Porto Murtinho deve ficar sem decoração natalina devido à calamidade pública",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/porto-murtinho-deve-ficar-sem-decoracao-natalina-devido-a-calamidade-publica/",
+     "publicado_rss": "2026-12-04T13:38:23+00:00",
+     "visto_em": "2026-12-04T11:00:06-03:00",
+     "evidencia": "Famílias foram desalojadas e precisaram ser acolhidas pela Assistência Social."
+    },
+    {
+     "titulo": "Porto Murtinho pede socorro de R$ 30 milhões à União para impedir novos alagamentos",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/porto-murtinho-pede-socorro-r-30-milhoes-uniao-impedir-novos-alagamentos/",
+     "publicado_rss": "2026-12-04T12:14:00+00:00",
+     "visto_em": "2026-12-04T10:30:06-03:00",
+     "evidencia": "A prefeitura de Porto Murtinho, cidade isolada após o rompimento da BR-267 e o alagamento de 40% do município, pediu socorro de R$ 30 milhões ao Governo Federal."
+    },
+    {
+     "titulo": "Devastada pela chuva, Porto Murtinho pode ter decoração de Natal de R$ 433 mil suspensa",
+     "veiculo": "Primeira Página",
+     "url": "https://primeirapagina.com.br/politica/devastada-pela-chuva-porto-murtinho-pode-ter-decoracao-de-natal-de-r-433-mil-suspensa/",
+     "publicado_rss": "2026-12-04T10:44:18+00:00",
+     "visto_em": "2026-12-04T08:00:05-03:00",
+     "evidencia": "A cidade decretou situação de calamidade pública em razão dos estragos provocados pelo temporal."
+    },
+    {
+     "titulo": "Cidade isolada pelas chuvas em MS suspende licitação de R$ 433 mil para decoração de Natal",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/03/cidade-isolada-pelas-chuvas-em-ms-suspende-licitacao-de-r-433-mil-para-decoracao-de-natal.ghtml",
+     "publicado_rss": "2026-12-03T22:38:50+00:00",
+     "visto_em": "2026-12-03T20:30:04-03:00",
+     "evidencia": "situação de calamidade pública decretada no município após fortes chuvas provocarem alagamentos e obrigarem famílias a deixar suas casas"
+    },
+    {
+     "titulo": "Zeca articula envio de 400 cestas para famílias atingidas pelas enchentes em Murtinho",
+     "veiculo": "MS em Foco",
+     "url": "https://msemfoco.com.br/noticia/6514/zeca-articula-envio-de-400-cestas-para-familias-atingidas-pelas-enchentes-em-murtinho",
+     "publicado_rss": "2026-12-03T21:08:00+00:00",
+     "visto_em": "2026-12-03T19:30:04-03:00",
+     "evidencia": "A iniciativa foi resultado de uma articulação do deputado Zeca junto ao governo federal diante da situação de emergência em Porto Murtinho."
+    },
+    {
+     "titulo": "Enxurrada rompe desvio da BR-267 e adia reabertura em Porto Murtinho",
+     "veiculo": "Hoje Cidades",
+     "url": "https://hojecidades.com.br/br-267-porto-murtinho-enxurrada-rompe-desvio/",
+     "publicado_rss": "2026-12-03T12:32:25+00:00",
+     "visto_em": "2026-12-03T11:56:49-03:00",
+     "evidencia": "Uma enxurrada rompeu, na quarta-feira (2), o desvio provisório da BR-267 em Porto Murtinho, nas proximidades do km 624,3."
+    },
+    {
+     "titulo": "Chuva não dá trégua e destrói desvio recém-construído na BR-267 que daria acesso a cidade isolada em MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/google/amp/ms/mato-grosso-do-sul/noticia/2026/12/02/chuva-nao-da-tregua-e-destroi-desvio-recem-construido-na-br-267-que-daria-acesso-a-cidade-isolada-em-ms.ghtml",
+     "publicado_rss": "2026-12-02T18:25:57+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Em Porto Murtinho, mais de 20 pessoas continuam desabrigadas, sem condições de retornar às próprias casas."
+    },
+    {
+     "titulo": "Porto Murtinho volta a ficar isolado após enxurrada destruir acesso emergencial pela BR-267",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/02/porto-murtinho-isolamento-enxurrada-destroi-acesso-br-267/",
+     "publicado_rss": "2026-12-03T00:22:37+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A estrutura foi levada pelas águas por volta das 11h, justamente no dia em que seria liberada para o trânsito de caminhões e carretas."
+    },
+    {
+     "titulo": "DNIT e Exército estudam instalar ponte em Porto Murtinho após chuva romper desvio",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/dnit-exercito-estudam-instalar-ponte-porto-murtinho-apos-chuva-romper-desvio/",
+     "publicado_rss": "2026-12-03T11:18:00+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Os temporais causaram alagamento em 40% da cidade, afetaram mais de 850 pessoas, com ao menos 90 famílias desalojadas e 21 pessoas acolhidas em abrigos municipais."
     }
    ]
   },
@@ -692,6 +724,140 @@
      "publicado_rss": "2026-12-02T18:34:41+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "Cidade isolada do Acre decreta calamidade pública por conta da seca"
+    }
+   ]
+  },
+  {
+   "id": "64ab8db39cee",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Rio Capivari transborda e inunda bairros de Monte Mor (SP)",
+   "resumo": "Chuva de 191 mm em 24 h em Monte Mor elevou o Rio Capivari 88 cm acima da cota de extravasamento e inundou bairros, com a Defesa Civil alertando moradores com sirenes. Também houve alagamentos e bloqueios de vias em Americana e Sumaré; a prefeitura de Monte Mor ainda não tinha levantamento de imóveis atingidos ou desalojados.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Monte Mor",
+   "uf": "SP",
+   "cod_ibge": "3531803",
+   "lat": -22.9532,
+   "lon": -47.3073,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Capivari",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T10:00:05-03:00",
+   "atualizado_em": "2026-12-07T13:05:21-03:00",
+   "outros_locais": [],
+   "n_fontes": 5,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Após chuvas, Monte Mor registra pontos de alagamento e alerta população",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/apos-chuvas-monte-mor-registra-pontos-de-alagamento-e-alerta-populacao",
+     "publicado_rss": "2026-12-07T15:17:42+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "gerando inundações em diferentes regiões do município e levando à interdição de duas pontes."
+    },
+    {
+     "titulo": "VÍDEO: Chuvas abrem cratera e poste é \"engolido\" em Monte Mor",
+     "veiculo": "THMais",
+     "url": "https://thmais.com.br/cidades/campinas/cotidiano-campinas/video-chuvas-abrem-cratera-e-poste-e-engolido-em-monte-mor/",
+     "publicado_rss": "2026-12-07T15:32:39+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "Uma cratera de grandes proporções foi aberta após temporais atingirem a região de Monte Mor na manhã desta segunda-feira (07), no bairro de Jardim São Domingos."
+    },
+    {
+     "titulo": "Monte Mor registra 191 mm de chuva; temporal causa alagamentos e bloqueios em Americana e Sumaré",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/07/monte-mor-registra-191-mm-de-chuva-temporal-causa-alagamentos-e-bloqueios-em-americana-e-sumare.ghtml",
+     "publicado_rss": "2026-12-07T12:29:13+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "O volume elevou o nível do Rio Capivari, que ficou acima da cota de extravasamento."
+    },
+    {
+     "titulo": "Chuvas provocam alagamentos e bloqueios de vias em Americana, Monte Mor e Sumaré",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/89518/chuvas-provocam-alagamentos-e-bloqueios-de-vias-em-americana-monte-mor-e-sumare",
+     "publicado_rss": "2026-12-07T12:43:21+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "O volume elevou o nível do Rio Capivari, que ficou 88 centímetros acima da cota de extravasamento na medição realizada às 5h09 desta segunda-feira, na Rua Siqueira Campos."
+    },
+    {
+     "titulo": "Defesa Civil alerta moradores após rio subir e ameaçar áreas de Monte Mor",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/videos-bom-dia-cidade-campinas-e-piracicaba/video/defesa-civil-alerta-moradores-apos-rio-subir-e-ameacar-areas-de-monte-mor-15313546.ghtml",
+     "publicado_rss": "2026-12-07T12:50:04+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "Defesa Civil alerta moradores após rio subir e ameaçar áreas de Monte Mor"
+    }
+   ]
+  },
+  {
+   "id": "67d3f97ba3d3",
+   "secao": "desastres",
+   "tipo_evento": "outro",
+   "titulo": "Casa desaba parcialmente no Itaim Paulista, em São Paulo, e deixa quatro desalojados",
+   "resumo": "Uma residência desabou parcialmente na noite de domingo (6) na rua Itajuíbe, no Itaim Paulista, zona Leste de São Paulo, em meio às chuvas. Quatro moradores ficaram desalojados, sem feridos, e a Defesa Civil interditou o imóvel.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "São Paulo",
+   "uf": "SP",
+   "cod_ibge": "3550308",
+   "lat": -23.6501,
+   "lon": -46.6481,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 4,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-07T11:30:06-03:00",
+   "atualizado_em": "2026-12-07T13:04:34-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Casa desaba parcialmente em São Paulo e deixa quatro moradores desalojados",
+     "veiculo": "Fato Amazônico",
+     "url": "https://fatoamazonico.com.br/casa-desaba-parcialmente-em-sao-paulo-e-deixa-quatro-moradores-desalojados/",
+     "publicado_rss": "2026-12-07T15:45:17+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "Com o desabamento parcial, quatro pessoas precisaram deixar a residência e foram encaminhadas para a casa de familiares."
+    },
+    {
+     "titulo": "Vídeo: parede desaba e arrasta colchão com morador em meio às chuvas em SP",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-parede-desaba-e-arrasta-colchao-com-morador-em-meio-as-chuvas-em-sp/",
+     "publicado_rss": "2026-12-07T14:18:23+00:00",
+     "visto_em": "2026-12-07T11:30:06-03:00",
+     "evidencia": "A ocorrência deixou quatro pessoas desalojadas, mas não houve registro de vítimas feridas, segundo a Defesa Civil."
     }
    ]
   },
@@ -1497,53 +1663,6 @@
    ]
   },
   {
-   "id": "67d3f97ba3d3",
-   "secao": "desastres",
-   "tipo_evento": "outro",
-   "titulo": "Casa desaba parcialmente no Itaim Paulista, em São Paulo, e deixa quatro desalojados",
-   "resumo": "Uma residência desabou parcialmente na noite de domingo (6) na rua Itajuíbe, no Itaim Paulista, zona Leste de São Paulo, em meio às chuvas. Quatro moradores ficaram desalojados, sem feridos, e a Defesa Civil interditou o imóvel.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "São Paulo",
-   "uf": "SP",
-   "cod_ibge": "3550308",
-   "lat": -23.6501,
-   "lon": -46.6481,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 4,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-07T11:30:06-03:00",
-   "atualizado_em": "2026-12-07T11:34:47-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Vídeo: parede desaba e arrasta colchão com morador em meio às chuvas em SP",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-parede-desaba-e-arrasta-colchao-com-morador-em-meio-as-chuvas-em-sp/",
-     "publicado_rss": "2026-12-07T14:18:23+00:00",
-     "visto_em": "2026-12-07T11:30:06-03:00",
-     "evidencia": "A ocorrência deixou quatro pessoas desalojadas, mas não houve registro de vítimas feridas, segundo a Defesa Civil."
-    }
-   ]
-  },
-  {
    "id": "08e838611278",
    "secao": "abastecimento_energia",
    "tipo_evento": "contaminacao_de_agua",
@@ -2113,14 +2232,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-07T10:00:05-03:00",
-   "atualizado_em": "2026-12-07T10:34:44-03:00",
+   "atualizado_em": "2026-12-07T13:03:22-03:00",
    "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
+   "n_fontes": 3,
+   "n_veiculos": 3,
    "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
+   "com_evidencia": 3,
+   "com_texto": 3,
    "fontes": [
+    {
+     "titulo": "Defesa Civil alerta para risco de alagamentos e deslizamentos após chuva forte na região de Ribeirão Preto",
+     "veiculo": "CBN Ribeirão",
+     "url": "https://cbnribeirao.com.br/defesa-civil-alerta-para-risco-de-alagamentos-e-deslizamentos-apos-chuva-forte-na-regiao-de-ribeirao-preto/",
+     "publicado_rss": "2026-12-07T15:41:08+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "Na área rural conhecida como Lagoa Preta, o transbordamento do rio Pardo provocou alagamentos e deixou entre 15 e 20 pessoas desalojadas."
+    },
     {
      "titulo": "Chuvas provocam enxurradas e alagamentos em cidades da região e colocam Defesa Civil em alerta",
      "veiculo": "Portal Pop Mundi",
@@ -2953,67 +3080,20 @@
    ]
   },
   {
-   "id": "6a289a51d5da",
+   "id": "0474bb81c4a1",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva de 124 mm alaga trechos e deixa bairros sem água em Santa Bárbara d'Oeste (SP)",
-   "resumo": "Santa Bárbara d'Oeste registrou 124 mm de chuva no fim de semana, e a região da Represinha do Jardim Santa Alice tem trechos alagados desde a manhã de segunda (7), com falta de água em alguns bairros. O DAE monitora o ponto de captação, que opera normalmente, e prometeu divulgar um boletim.",
+   "titulo": "Chuva alaga rodovias SP-333 em Marília e Raposo Tavares em Paraguaçu Paulista",
+   "resumo": "Chuva forte provocou alagamento e enxurrada com lama na SP-333, na saída de Marília, com risco de interdição. Na Raposo Tavares, na divisa de Paraguaçu Paulista e Rancharia, o acostamento e uma faixa foram interditados, segundo a Artesp.",
    "gravidade": 3,
    "urgencia": "imediata",
-   "municipio": "Santa Bárbara d'Oeste",
+   "municipio": "Marília",
    "uf": "SP",
-   "cod_ibge": "3545803",
-   "lat": -22.8006,
-   "lon": -47.4281,
+   "cod_ibge": "3529005",
+   "lat": -22.1778,
+   "lon": -49.9831,
    "localizacao": "município",
-   "corpo_hidrico": "Represinha do Jardim Santa Alice",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T12:30:05-03:00",
-   "atualizado_em": "2026-12-07T12:34:43-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Santa Bárbara registra 124 mm de chuva no fim de semana; DAE monitora ponto de captação na Represinha do Jd. Santa Alice",
-     "veiculo": "SB Notícias",
-     "url": "https://sbnoticias.com.br/noticia/Santa-Barbara-registra-124-mm-de-chuva-no-fim-de-semana-DAE-monitora-ponto-de-captacao-na-Represinha-do-Jd-Santa-Alice/233555",
-     "publicado_rss": "2026-12-07T15:15:00+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "Alguns bairros registram falta de água."
-    }
-   ]
-  },
-  {
-   "id": "495f6ec5410b",
-   "secao": "desastres",
-   "tipo_evento": "deslizamento",
-   "titulo": "Chuvas e deslizamentos interditam trechos de rodovias estaduais no Sul Fluminense (RJ)",
-   "resumo": "O DER-RJ informou que chuvas e deslizamentos deixaram ao menos 11 pontos de rodovias estaduais interditados ou com restrição no Sul e Centro-Sul Fluminense. A cheia do Rio Paraibuna destruiu parte da pista da RJ-151, e um novo deslizamento bloqueou a via na madrugada de segunda (7).",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Valença",
-   "uf": "RJ",
-   "cod_ibge": "3306107",
-   "lat": -22.2342,
-   "lon": -43.8575,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Paraibuna",
+   "corpo_hidrico": "Rio do Peixe",
    "data_evento": "2026-12-06",
    "indicadores": {
     "mortes": 0,
@@ -3027,22 +3107,149 @@
     "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-07T12:30:05-03:00",
-   "atualizado_em": "2026-12-07T12:34:04-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
+   "primeiro_visto_em": "2026-12-06T21:00:04-03:00",
+   "atualizado_em": "2026-12-07T13:05:17-03:00",
+   "outros_locais": [],
+   "n_fontes": 4,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
    "fontes": [
     {
-     "titulo": "Balanço do DER-RJ aponta cinco trechos de estradas estaduais interditados e seis com restrições após chuvas no Sul Fluminense",
-     "veiculo": "Tempo Real",
-     "url": "https://temporealrj.com/balanco-der-rj-estradas-estaduais-chuvas/",
-     "publicado_rss": "2026-12-07T14:15:10+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "A cheia do Rio Paraibuna destruiu parte da pista entre os quilômetros 146 e 147."
+     "titulo": "Chuvas deixam deslizamento, alagamentos e bloqueios em rodovias de Marília e região",
+     "veiculo": "Giro Marília Notícias",
+     "url": "https://www.giromarilia.com.br/cidades/marilia/chuva-provoca-bloqueios-riscos-e-alertas-em-rodovias-de-marilia-e-regiao/",
+     "publicado_rss": "2026-12-07T14:18:29+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "Na SP-333, em Marília, um talude desmoronou e atingiu faixa de rolamento e acostamento, com criticidade moderada."
+    },
+    {
+     "titulo": "Chuva alaga rodovia e ameaça bloquear pista no interior de SP",
+     "veiculo": "iG Último Segundo",
+     "url": "https://ultimosegundo.ig.com.br/2026-12-07/chuva-alaga-rodovia-e-ameaca-bloquear-pista-no-interior-de-sp.html",
+     "publicado_rss": "2026-12-07T12:24:00+00:00",
+     "visto_em": "2026-12-07T09:30:05-03:00",
+     "evidencia": "A chuva forte que atingiu Marília, no interior de São Paulo, provocou alagamento em um trecho da Rodovia Rachid Rayes (SP-333), na saída para Assis, neste domingo (6)."
+    },
+    {
+     "titulo": "Chuva provoca alagamento na SP-333, em Marília(SP), que poderá ser interditada",
+     "veiculo": "Estradas",
+     "url": "https://estradas.com.br/chuva-provoca-alagamento-na-sp-333-em-mariliasp-que-podera-ser-interditada/",
+     "publicado_rss": "2026-12-07T04:09:03+00:00",
+     "visto_em": "2026-12-07T07:00:06-03:00",
+     "evidencia": "As fortes chuvas que atingiram Marília neste domingo (6) provocaram alagamento em um trecho da Rodovia Rachid Rayes (SP-333), na saída da cidade no sentido Assis."
+    },
+    {
+     "titulo": "Chuva provoca alagamento na SP-333 na saída de Marília; motoristas devem redobrar a atenção",
+     "veiculo": "Visão Notícias",
+     "url": "https://www.visaonoticias.com/noticia/chuva-provoca-alagamento-na-sp-333-na-saida-de-marilia-motoristas-devem-redobrar-a-atencao-66697",
+     "publicado_rss": "2026-12-06T23:36:00+00:00",
+     "visto_em": "2026-12-06T21:00:04-03:00",
+     "evidencia": "Segundo a ARTESP, a chuva forte também causou alagamento no local."
+    }
+   ]
+  },
+  {
+   "id": "8ead22e978ee",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva forte alaga ruas e casas no bairro Santa Cecília, em Rio Branco (AC)",
+   "resumo": "A chuva da tarde de 3 de dezembro inundou várias ruas e casas do bairro Santa Cecília, em Rio Branco. Moradores atribuem o agravamento a obra de pavimentação da Prefeitura que teria rompido a rede de água.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "cod_ibge": "1200401",
+   "lat": -10.0661,
+   "lon": -68.3711,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-03",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-03T21:00:04-03:00",
+   "atualizado_em": "2026-12-07T13:04:20-03:00",
+   "outros_locais": null,
+   "n_fontes": 8,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 8,
+   "com_texto": 8,
+   "fontes": [
+    {
+     "titulo": "Rio Acre sobe quase um metro em 24 horas e ultrapassa os 4 metros em Rio Branco",
+     "veiculo": "A Gazeta do Acre",
+     "url": "https://agazetadoacre.com/2026/12/noticias/geral/rio-acre-sobe-quase-um-metro-em-24-horas-e-atinge-485-metros-em-rio-branco/",
+     "publicado_rss": "2026-12-07T15:33:03+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "O rio permanece bem abaixo dos limites críticos estabelecidos pela Defesa Civil, que são de 13,50 metros para a cota de alerta e de 14,00 metros para a cota de transbordo."
+    },
+    {
+     "titulo": "Rio Acre sobe 98 centímetros em 24 horas e alcança 4,85 metros em Rio Branco nesta segunda (7)",
+     "veiculo": "Ecos da Notícia",
+     "url": "https://ecosdanoticia.net/2026/12/rio-acre-sobe-98-centimetros-em-24-horas-e-alcanca-485-metros-em-rio-branco-nesta-segunda-7/",
+     "publicado_rss": "2026-12-07T12:18:37+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "O nível do Rio Acre subiu 98 centímetros em 24 horas e alcançou 4,85 metros às 5h36 desta segunda-feira (7), em Rio Branco."
+    },
+    {
+     "titulo": "Rio Acre sobe 98 centímetros em 24 horas e chega a 4,85 metros nesta segunda-feira",
+     "veiculo": "ac24horas",
+     "url": "https://ac24horas.com/2026/12/07/rio-acre-sobe-98-centimetros-em-24-horas-e-chega-a-485-metros-nesta-segunda-feira/",
+     "publicado_rss": "2026-12-07T12:07:35+00:00",
+     "visto_em": "2026-12-07T09:30:05-03:00",
+     "evidencia": "O nível do Rio Acre continua subindo na capital acreana e atingiu a marca de 4,85 metros às 5h36 desta segunda-feira, 7, segundo o boletim divulgado pela Defesa Civil Municipal de Rio Branco."
+    },
+    {
+     "titulo": "Chuvas no interior elevam nível do Rio Acre em quase um metro em 24 horas",
+     "veiculo": "Ecos da Notícia",
+     "url": "https://ecosdanoticia.net/2026/12/chuvas-no-interior-elevam-nivel-do-rio-acre-em-quase-um-metro-em-24-horas/",
+     "publicado_rss": "2026-12-06T12:29:07+00:00",
+     "visto_em": "2026-12-06T10:30:06-03:00",
+     "evidencia": "O nível do Rio Acre apresentou uma elevação acentuada de 97 centímetros no intervalo de apenas 24 horas em Rio Branco"
+    },
+    {
+     "titulo": "Rio Acre sobe quase um metro em 24 horas e chega a 3,87 metros em Rio Branco",
+     "veiculo": "ac24horas",
+     "url": "https://ac24horas.com/2026/12/06/rio-acre-sobe-quase-um-metro-em-24-horas-e-chega-a-387-metros-em-rio-branco/",
+     "publicado_rss": "2026-12-06T11:40:42+00:00",
+     "visto_em": "2026-12-06T10:30:06-03:00",
+     "evidencia": "O nível do Rio Acre voltou a subir na capital acreana e atingiu 3,87 metros às 6h12 deste domingo, 6, segundo o boletim divulgado pela Defesa Civil Municipal de Rio Branco."
+    },
+    {
+     "titulo": "Rio Acre sobe e chega a 2,90 metros em Rio Branco neste sábado",
+     "veiculo": "YacoNews",
+     "url": "https://yaconews.com/acre/rio-acre-sobe-nivel-rio-branco/",
+     "publicado_rss": "2026-12-05T12:54:11+00:00",
+     "visto_em": "2026-12-05T10:00:07-03:00",
+     "evidencia": "O nível do Rio Acre apresentou elevação e atingiu 2,90 metros na manhã deste sábado (5), em Rio Branco."
+    },
+    {
+     "titulo": "Chuvas passam de 100 mm no interior e nível do Rio Acre pode ultrapassar 5 metros até domingo",
+     "veiculo": "Ecos da Notícia",
+     "url": "https://ecosdanoticia.net/2026/12/chuvas-passam-de-100-mm-no-interior-e-nivel-do-rio-acre-pode-ultrapassar-5-metros-ate-domingo/",
+     "publicado_rss": "2026-12-04T21:35:15+00:00",
+     "visto_em": "2026-12-04T19:00:05-03:00",
+     "evidencia": "Em Rio Branco, o manancial registrava 2,92 metros por volta das 15h desta sexta-feira, 4, podendo superar os cinco metros até domingo, 6."
+    },
+    {
+     "titulo": "Moradores do bairro Santa Cecília sofrem com alagamentos após forte chuva em Rio Branco",
+     "veiculo": "Jornal Opinião",
+     "url": "https://jornalopiniao.net/moradores-do-bairro-santa-cecilia-sofrem-com-alagamentos-apos-forte-chuva-em-rio-branco/",
+     "publicado_rss": "2026-12-03T23:18:12+00:00",
+     "visto_em": "2026-12-03T21:00:04-03:00",
+     "evidencia": "Várias casas foram inundadas, causando transtornos e prejuízos aos moradores."
     }
    ]
   },
@@ -3050,8 +3257,8 @@
    "id": "90c5fa7cbe49",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Rio Piracicaba transborda e alaga áreas de Piracicaba (SP)",
-   "resumo": "O Rio Piracicaba passou da cota de extravasamento na manhã de segunda (7), chegando a 5,50 m na Rua do Porto, e a região da Avenida Beira Rio e da Rua do Porto registra transtornos. Piracicaba amanheceu com alagamentos, e moradores relataram córrego transbordado e ônibus sem conseguir passar na zona oeste.",
+   "titulo": "Rio Piracicaba transborda e alaga ruas em Piracicaba (SP)",
+   "resumo": "O Rio Piracicaba transbordou na segunda (7), com a régua da Rua do Porto marcando 5,50 m, acima da cota de extravasamento de 4,70 m, e alagamentos em bairros da cidade, com relatos de ônibus sem conseguir passar. A região da Avenida Beira Rio e da Rua do Porto registra transtornos com a cheia.",
    "gravidade": 3,
    "urgencia": "imediata",
    "municipio": "Piracicaba",
@@ -3065,24 +3272,48 @@
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1,
+    "desabrigados_ou_desalojados": 15,
     "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
     "evacuacao": true,
-    "cota": "atencao",
+    "cota": "alerta",
     "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
-   "atualizado_em": "2026-12-07T12:33:59-03:00",
+   "atualizado_em": "2026-12-07T13:04:15-03:00",
    "outros_locais": null,
-   "n_fontes": 14,
-   "n_veiculos": 10,
+   "n_fontes": 17,
+   "n_veiculos": 12,
    "fonte_unica": false,
-   "com_evidencia": 14,
-   "com_texto": 13,
+   "com_evidencia": 17,
+   "com_texto": 16,
    "fontes": [
+    {
+     "titulo": "Águas de rio e ribeirão invadem casas e terminal de ônibus em Piracicaba, e prefeitura prepara ginásio para abrigar famílias",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/07/aguas-de-rio-e-ribeirao-invadem-casas-e-terminal-de-onibus-em-piracicaba-e-prefeitura-prepara-ginasio-para-abrigar-familias.ghtml",
+     "publicado_rss": "2026-12-07T15:34:02+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "O transbordamento do Rio Piracicaba e do Ribeirão Piracicamirim, após as fortes chuvas que atingiram Piracicaba (SP) entre domingo (6) e esta segunda-feira (7), fez com que as águas alagassem casas e o terminal de ônibus."
+    },
+    {
+     "titulo": "Ribeirão transborda e alaga terminal de ônibus e casas em Piracicaba",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/piracicaba/ribeirao-transborda-e-alaga-terminal-de-onibus-e-casas-em-piracicaba/",
+     "publicado_rss": "2026-12-07T15:26:32+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "As chuvas também provocaram quedas de árvores, interdições de ruas e avenidas, além de estragos na zona rural, onde foram registrados transbordamentos de ribeirões, queda de ponte e erosões em estradas."
+    },
+    {
+     "titulo": "Rio Piracicaba e ribeirão Piracicamirim extravasaram; Prefeitura atua para minimizar impactos das chuvas na zona urbana e rural",
+     "veiculo": "SB Notícias",
+     "url": "https://sbnoticias.com.br/noticia/Rio-Piracicaba-e-ribeirao-Piracicamirim-extravasaram-Prefeitura-atua-para-minimizar-impactos-das-chuvas-na-zona-urbana-e-rural/233553",
+     "publicado_rss": "2026-12-07T14:55:00+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "causaram o extravasamento do rio Piracicaba e do ribeirão Piracicamirim, além de queda de árvores, alagamento e danos em ruas e avenidas"
+    },
     {
      "titulo": "Ginásio do Prezotto é preparado para receber famílias atingidas pelas cheias em Piracicaba",
      "veiculo": "Portal do Município de Piracicaba",
@@ -3194,6 +3425,155 @@
      "publicado_rss": "2026-12-04T15:00:00+00:00",
      "visto_em": "2026-12-04T12:00:06-03:00",
      "evidencia": "Em aproximadamente duas horas, foram registrados 94,83 milímetros de precipitação, volume que causou enxurradas, arrastou veículos e lixeiras, danificou imóveis e arrancou parte do asfalto da Avenida Armando de Sales Oliveira."
+    }
+   ]
+  },
+  {
+   "id": "c3fddbbf94f2",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga seis bairros de Nova Odessa e Rio Capivari transborda em Monte Mor (SP)",
+   "resumo": "A chuva entre a noite de domingo (6) e a madrugada de segunda (7) alagou seis bairros de Nova Odessa, segundo a Defesa Civil, que até as 6h50 não registrava vítimas nem imóveis atingidos. O Rio Capivari transbordou em Monte Mor, sem feridos ou desalojados no balanço da manhã.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Nova Odessa",
+   "uf": "SP",
+   "cod_ibge": "3533403",
+   "lat": -22.7841,
+   "lon": -47.2852,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Capivari",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-07T10:00:05-03:00",
+   "atualizado_em": "2026-12-07T13:03:42-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Chuvas também provocam alagamentos em Nova Odessa e Sumaré",
+     "veiculo": "liberal.com.br",
+     "url": "https://liberal.com.br/cidades/regiao/chuvas-tambem-provocam-alagamentos-em-nova-odessa-e-sumare",
+     "publicado_rss": "2026-12-07T15:06:00+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "Em Nova Odessa, foram registrados 87,1 milímetros de chuva nas últimas 24 horas."
+    },
+    {
+     "titulo": "Chuva alaga vias em Nova Odessa e Defesa Civil lista seis bairros atingidos",
+     "veiculo": "Jornal Americanense",
+     "url": "https://jornalamericanense.com.br/cidades/chuva-alaga-vias-em-nova-odessa-e-defesa-civil-lista-seis-bairros-atingidos/",
+     "publicado_rss": "2026-12-07T13:02:25+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "Segundo balanço da Defesa Civil de São Paulo, houve alagamentos no Jardim Grand Village, Jardim Conceição, Jardim São Jorge, Jardim Flórida, Vila Azenha e Jardim Fadel."
+    }
+   ]
+  },
+  {
+   "id": "6a289a51d5da",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva de 124 mm alaga trechos e deixa bairros sem água em Santa Bárbara d'Oeste (SP)",
+   "resumo": "Santa Bárbara d'Oeste registrou 124 mm de chuva no fim de semana, e a região da Represinha do Jardim Santa Alice tem trechos alagados desde a manhã de segunda (7), com falta de água em alguns bairros. O DAE monitora o ponto de captação, que opera normalmente, e prometeu divulgar um boletim.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Santa Bárbara d'Oeste",
+   "uf": "SP",
+   "cod_ibge": "3545803",
+   "lat": -22.8006,
+   "lon": -47.4281,
+   "localizacao": "município",
+   "corpo_hidrico": "Represinha do Jardim Santa Alice",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T12:30:05-03:00",
+   "atualizado_em": "2026-12-07T12:34:43-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Santa Bárbara registra 124 mm de chuva no fim de semana; DAE monitora ponto de captação na Represinha do Jd. Santa Alice",
+     "veiculo": "SB Notícias",
+     "url": "https://sbnoticias.com.br/noticia/Santa-Barbara-registra-124-mm-de-chuva-no-fim-de-semana-DAE-monitora-ponto-de-captacao-na-Represinha-do-Jd-Santa-Alice/233555",
+     "publicado_rss": "2026-12-07T15:15:00+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "Alguns bairros registram falta de água."
+    }
+   ]
+  },
+  {
+   "id": "495f6ec5410b",
+   "secao": "desastres",
+   "tipo_evento": "deslizamento",
+   "titulo": "Chuvas e deslizamentos interditam trechos de rodovias estaduais no Sul Fluminense (RJ)",
+   "resumo": "O DER-RJ informou que chuvas e deslizamentos deixaram ao menos 11 pontos de rodovias estaduais interditados ou com restrição no Sul e Centro-Sul Fluminense. A cheia do Rio Paraibuna destruiu parte da pista da RJ-151, e um novo deslizamento bloqueou a via na madrugada de segunda (7).",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Valença",
+   "uf": "RJ",
+   "cod_ibge": "3306107",
+   "lat": -22.2342,
+   "lon": -43.8575,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Paraibuna",
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T12:30:05-03:00",
+   "atualizado_em": "2026-12-07T12:34:04-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Balanço do DER-RJ aponta cinco trechos de estradas estaduais interditados e seis com restrições após chuvas no Sul Fluminense",
+     "veiculo": "Tempo Real",
+     "url": "https://temporealrj.com/balanco-der-rj-estradas-estaduais-chuvas/",
+     "publicado_rss": "2026-12-07T14:15:10+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "A cheia do Rio Paraibuna destruiu parte da pista entre os quilômetros 146 e 147."
     }
    ]
   },
@@ -3471,125 +3851,6 @@
      "publicado_rss": "2026-12-07T15:18:32+00:00",
      "visto_em": "2026-12-07T12:30:05-03:00",
      "evidencia": "A inundação também afetou a Estação de Tratamento de Água (ETA) do Jardim Nair, conhecida como ETA Jabor, obrigando o desligamento das bombas de transferência."
-    }
-   ]
-  },
-  {
-   "id": "3ae9daaf4b78",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga supermercado e ruas em Americana, Sumaré e Indaiatuba (SP)",
-   "resumo": "A chuva de domingo (6) alagou a entrada e o interior de um supermercado em Americana e ruas em Sumaré, e em Indaiatuba choveu 19,9 mm em uma hora, com alagamentos momentâneos, queda de árvore e rachadura no asfalto. Não há informação sobre feridos nas três cidades.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Americana",
-   "uf": "SP",
-   "cod_ibge": "3501608",
-   "lat": -22.7232,
-   "lon": -47.2891,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "inundacao",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-06T20:00:03-03:00",
-   "atualizado_em": "2026-12-07T12:05:38-03:00",
-   "outros_locais": null,
-   "n_fontes": 10,
-   "n_veiculos": 7,
-   "fonte_unica": false,
-   "com_evidencia": 10,
-   "com_texto": 10,
-   "fontes": [
-    {
-     "titulo": "Transbordamento de rios causa alagamentos em Americana e Santa Bárbara",
-     "veiculo": "O Liberal",
-     "url": "https://liberal.com.br/cidades/regiao/transbordamento-de-rios-causa-alagamentos-em-americana-e-santa-barbara",
-     "publicado_rss": "2026-12-07T14:11:00+00:00",
-     "visto_em": "2026-12-07T12:00:05-03:00",
-     "evidencia": "O transbordamento do Ribeirão Quilombo, em Americana, e do Ribeirão dos Toledos, em Santa Bárbara d’Oeste, provocou alagamentos e interdições em ruas e avenidas dos dois municípios na madrugada desta segunda-feira (7)."
-    },
-    {
-     "titulo": "Novo transbordamento do Ribeirão Quilombo causa prejuízo de R$ 350 mil a comércio",
-     "veiculo": "O Liberal",
-     "url": "https://liberal.com.br/cidades/americana/novo-transbordamento-do-ribeirao-quilombo-causa-prejuizo-de-r-350-mil-a-comercio",
-     "publicado_rss": "2026-12-07T14:53:00+00:00",
-     "visto_em": "2026-12-07T12:00:05-03:00",
-     "evidencia": "O estabelecimento amanheceu alagado."
-    },
-    {
-     "titulo": "Americana registra 95,8 mm de chuva em 24 horas e tem vias interditadas",
-     "veiculo": "Jornal Americanense",
-     "url": "https://jornalamericanense.com.br/cidades/americana-registra-958-mm-de-chuva-em-24-horas-e-tem-vias-interditadas/",
-     "publicado_rss": "2026-12-07T13:37:03+00:00",
-     "visto_em": "2026-12-07T11:00:05-03:00",
-     "evidencia": "Alagamentos também atingiram ruas na região do Mercado Municipal e no Jardim Nova Americana."
-    },
-    {
-     "titulo": "Alagamento interdita Rua Futim Elias no acesso à Avenida Bandeirantes, em Americana",
-     "veiculo": "Jornal Americanense",
-     "url": "https://jornalamericanense.com.br/cidades/alagamento-interdita-rua-futim-elias-no-acesso-a-avenida-bandeirantes-em-americana/",
-     "publicado_rss": "2026-12-07T13:22:16+00:00",
-     "visto_em": "2026-12-07T10:30:05-03:00",
-     "evidencia": "A Rua Futim Elias ficou totalmente interditada no acesso à Avenida Bandeirantes, na manhã desta segunda-feira (7), em Americana."
-    },
-    {
-     "titulo": "Fortes chuvas provocam alagamentos em três cidades da RMC",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/campinas/noticias/amp/3023624/campinas/2026/12/fortes-chuvas-provocam-alagamentos-em-tres-cidades-da-rmc",
-     "publicado_rss": "2026-12-07T11:01:43+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "A enxurrada invadiu o supermercado São Vicente, localizado na Avenida Cillos."
-    },
-    {
-     "titulo": "Sampi Campinas: Fortes chuvas provocam alagamentos em três cidades da RMC",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/campinas/noticias/3023624/campinas/2026/12/fortes-chuvas-provocam-alagamentos-em-tres-cidades-da-rmc",
-     "publicado_rss": "2026-12-07T11:01:43+00:00",
-     "visto_em": "2026-12-07T08:30:05-03:00",
-     "evidencia": "As fortes chuvas que atingiram a RMC (Região Metropolitana de Campinas) no domingo (6) provocaram alagamentos e transtornos em pelo menos três cidades."
-    },
-    {
-     "titulo": "Rio Piracicaba e Ribeirão Quilombo transbordam, ruas e casas alagam e moradores ficam ilhados após fortes chuvas na região",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/rio-piracicaba-e-ribeirao-quilombo-transbordam-ruas-e-casas-alagam-e-moradores-ficam-ilhados-apos-fortes-chuvas-na-regiao/",
-     "publicado_rss": "2026-12-07T10:20:45+00:00",
-     "visto_em": "2026-12-07T07:30:04-03:00",
-     "evidencia": "Em Piracicaba, o rio ultrapassou a cota de extravasamento durante a madrugada."
-    },
-    {
-     "titulo": "Chuva forte invade supermercado e provoca alagamentos em cidades do interior de São Paulo",
-     "veiculo": "Perrengue Mato Grosso",
-     "url": "https://perrenguematogrosso.com/noticia/77258/chuva-forte-invade-supermercado-e-provoca-alagamentos-em-cidades-do-interior-de-sao-paulo",
-     "publicado_rss": "2026-12-07T02:55:00+00:00",
-     "visto_em": "2026-12-07T07:00:06-03:00",
-     "evidencia": "A chuva deste domingo (6) provocou alagamentos dentro de uma unidade do supermercado São Vicente, na Avenida de Cillo, no Jardim São José, em Americana, no interior de São Paulo."
-    },
-    {
-     "titulo": "Chuva alaga mercado em Americana",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/google/amp/sp/campinas-regiao/noticia/2026/12/06/chuva-alaga-mercado-em-americana.ghtml",
-     "publicado_rss": "2026-12-06T22:49:30+00:00",
-     "visto_em": "2026-12-06T20:30:03-03:00",
-     "evidencia": "A chuva deste domingo (6) provocou alagamento na entrada e no interior de uma unidade do supermercado São Vicente, na Avenida de Cillo, no Jardim São José, em Americana (SP)."
-    },
-    {
-     "titulo": "Chuva provoca alagamentos em supermercado e vias públicas em Americana, Sumaré e Indaiatuba",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/89489/chuva-provoca-alagamentos-em-supermercado-e-vias-publicas-em-americana-sumare-e-indaiatuba",
-     "publicado_rss": "2026-12-06T22:55:19+00:00",
-     "visto_em": "2026-12-06T20:00:03-03:00",
-     "evidencia": "Não houve registro de feridos nas ocorrências relatadas nas três cidades até o momento."
     }
    ]
   },
@@ -3877,211 +4138,6 @@
    ]
   },
   {
-   "id": "c3fddbbf94f2",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga seis bairros de Nova Odessa e Rio Capivari transborda em Monte Mor (SP)",
-   "resumo": "A chuva entre a noite de domingo (6) e a madrugada de segunda (7) alagou seis bairros de Nova Odessa, segundo a Defesa Civil, que até as 6h50 não registrava vítimas nem imóveis atingidos. O Rio Capivari transbordou em Monte Mor, sem feridos ou desalojados no balanço da manhã.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Nova Odessa",
-   "uf": "SP",
-   "cod_ibge": "3533403",
-   "lat": -22.7841,
-   "lon": -47.2852,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Capivari",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-07T10:00:05-03:00",
-   "atualizado_em": "2026-12-07T10:06:25-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Chuva alaga vias em Nova Odessa e Defesa Civil lista seis bairros atingidos",
-     "veiculo": "Jornal Americanense",
-     "url": "https://jornalamericanense.com.br/cidades/chuva-alaga-vias-em-nova-odessa-e-defesa-civil-lista-seis-bairros-atingidos/",
-     "publicado_rss": "2026-12-07T13:02:25+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "Segundo balanço da Defesa Civil de São Paulo, houve alagamentos no Jardim Grand Village, Jardim Conceição, Jardim São Jorge, Jardim Flórida, Vila Azenha e Jardim Fadel."
-    }
-   ]
-  },
-  {
-   "id": "8ead22e978ee",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva forte alaga ruas e casas no bairro Santa Cecília, em Rio Branco (AC)",
-   "resumo": "A chuva da tarde de 3 de dezembro inundou várias ruas e casas do bairro Santa Cecília, em Rio Branco. Moradores atribuem o agravamento a obra de pavimentação da Prefeitura que teria rompido a rede de água.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Rio Branco",
-   "uf": "AC",
-   "cod_ibge": "1200401",
-   "lat": -10.0661,
-   "lon": -68.3711,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-03T21:00:04-03:00",
-   "atualizado_em": "2026-12-07T10:05:59-03:00",
-   "outros_locais": null,
-   "n_fontes": 7,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 7,
-   "com_texto": 7,
-   "fontes": [
-    {
-     "titulo": "Rio Acre sobe 98 centímetros em 24 horas e alcança 4,85 metros em Rio Branco nesta segunda (7)",
-     "veiculo": "Ecos da Notícia",
-     "url": "https://ecosdanoticia.net/2026/12/rio-acre-sobe-98-centimetros-em-24-horas-e-alcanca-485-metros-em-rio-branco-nesta-segunda-7/",
-     "publicado_rss": "2026-12-07T12:18:37+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "O nível do Rio Acre subiu 98 centímetros em 24 horas e alcançou 4,85 metros às 5h36 desta segunda-feira (7), em Rio Branco."
-    },
-    {
-     "titulo": "Rio Acre sobe 98 centímetros em 24 horas e chega a 4,85 metros nesta segunda-feira",
-     "veiculo": "ac24horas",
-     "url": "https://ac24horas.com/2026/12/07/rio-acre-sobe-98-centimetros-em-24-horas-e-chega-a-485-metros-nesta-segunda-feira/",
-     "publicado_rss": "2026-12-07T12:07:35+00:00",
-     "visto_em": "2026-12-07T09:30:05-03:00",
-     "evidencia": "O nível do Rio Acre continua subindo na capital acreana e atingiu a marca de 4,85 metros às 5h36 desta segunda-feira, 7, segundo o boletim divulgado pela Defesa Civil Municipal de Rio Branco."
-    },
-    {
-     "titulo": "Chuvas no interior elevam nível do Rio Acre em quase um metro em 24 horas",
-     "veiculo": "Ecos da Notícia",
-     "url": "https://ecosdanoticia.net/2026/12/chuvas-no-interior-elevam-nivel-do-rio-acre-em-quase-um-metro-em-24-horas/",
-     "publicado_rss": "2026-12-06T12:29:07+00:00",
-     "visto_em": "2026-12-06T10:30:06-03:00",
-     "evidencia": "O nível do Rio Acre apresentou uma elevação acentuada de 97 centímetros no intervalo de apenas 24 horas em Rio Branco"
-    },
-    {
-     "titulo": "Rio Acre sobe quase um metro em 24 horas e chega a 3,87 metros em Rio Branco",
-     "veiculo": "ac24horas",
-     "url": "https://ac24horas.com/2026/12/06/rio-acre-sobe-quase-um-metro-em-24-horas-e-chega-a-387-metros-em-rio-branco/",
-     "publicado_rss": "2026-12-06T11:40:42+00:00",
-     "visto_em": "2026-12-06T10:30:06-03:00",
-     "evidencia": "O nível do Rio Acre voltou a subir na capital acreana e atingiu 3,87 metros às 6h12 deste domingo, 6, segundo o boletim divulgado pela Defesa Civil Municipal de Rio Branco."
-    },
-    {
-     "titulo": "Rio Acre sobe e chega a 2,90 metros em Rio Branco neste sábado",
-     "veiculo": "YacoNews",
-     "url": "https://yaconews.com/acre/rio-acre-sobe-nivel-rio-branco/",
-     "publicado_rss": "2026-12-05T12:54:11+00:00",
-     "visto_em": "2026-12-05T10:00:07-03:00",
-     "evidencia": "O nível do Rio Acre apresentou elevação e atingiu 2,90 metros na manhã deste sábado (5), em Rio Branco."
-    },
-    {
-     "titulo": "Chuvas passam de 100 mm no interior e nível do Rio Acre pode ultrapassar 5 metros até domingo",
-     "veiculo": "Ecos da Notícia",
-     "url": "https://ecosdanoticia.net/2026/12/chuvas-passam-de-100-mm-no-interior-e-nivel-do-rio-acre-pode-ultrapassar-5-metros-ate-domingo/",
-     "publicado_rss": "2026-12-04T21:35:15+00:00",
-     "visto_em": "2026-12-04T19:00:05-03:00",
-     "evidencia": "Em Rio Branco, o manancial registrava 2,92 metros por volta das 15h desta sexta-feira, 4, podendo superar os cinco metros até domingo, 6."
-    },
-    {
-     "titulo": "Moradores do bairro Santa Cecília sofrem com alagamentos após forte chuva em Rio Branco",
-     "veiculo": "Jornal Opinião",
-     "url": "https://jornalopiniao.net/moradores-do-bairro-santa-cecilia-sofrem-com-alagamentos-apos-forte-chuva-em-rio-branco/",
-     "publicado_rss": "2026-12-03T23:18:12+00:00",
-     "visto_em": "2026-12-03T21:00:04-03:00",
-     "evidencia": "Várias casas foram inundadas, causando transtornos e prejuízos aos moradores."
-    }
-   ]
-  },
-  {
-   "id": "64ab8db39cee",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Rio Capivari transborda e inunda bairros de Monte Mor (SP)",
-   "resumo": "Chuva de 191 mm em 24 h em Monte Mor elevou o Rio Capivari 88 cm acima da cota de extravasamento e inundou bairros, com a Defesa Civil alertando moradores com sirenes. Também houve alagamentos e bloqueios de vias em Americana e Sumaré; a prefeitura de Monte Mor ainda não tinha levantamento de imóveis atingidos ou desalojados.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Monte Mor",
-   "uf": "SP",
-   "cod_ibge": "3531803",
-   "lat": -22.9532,
-   "lon": -47.3073,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Capivari",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T10:00:05-03:00",
-   "atualizado_em": "2026-12-07T10:05:17-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Monte Mor registra 191 mm de chuva; temporal causa alagamentos e bloqueios em Americana e Sumaré",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/07/monte-mor-registra-191-mm-de-chuva-temporal-causa-alagamentos-e-bloqueios-em-americana-e-sumare.ghtml",
-     "publicado_rss": "2026-12-07T12:29:13+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "O volume elevou o nível do Rio Capivari, que ficou acima da cota de extravasamento."
-    },
-    {
-     "titulo": "Chuvas provocam alagamentos e bloqueios de vias em Americana, Monte Mor e Sumaré",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/89518/chuvas-provocam-alagamentos-e-bloqueios-de-vias-em-americana-monte-mor-e-sumare",
-     "publicado_rss": "2026-12-07T12:43:21+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "O volume elevou o nível do Rio Capivari, que ficou 88 centímetros acima da cota de extravasamento na medição realizada às 5h09 desta segunda-feira, na Rua Siqueira Campos."
-    },
-    {
-     "titulo": "Defesa Civil alerta moradores após rio subir e ameaçar áreas de Monte Mor",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/videos-bom-dia-cidade-campinas-e-piracicaba/video/defesa-civil-alerta-moradores-apos-rio-subir-e-ameacar-areas-de-monte-mor-15313546.ghtml",
-     "publicado_rss": "2026-12-07T12:50:04+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "Defesa Civil alerta moradores após rio subir e ameaçar áreas de Monte Mor"
-    }
-   ]
-  },
-  {
    "id": "3b954a42b490",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -4133,69 +4189,6 @@
      "publicado_rss": "2026-12-07T11:20:00+00:00",
      "visto_em": "2026-12-07T09:30:05-03:00",
      "evidencia": "Até as 8h desta segunda-feira, a Prefeitura havia registrado sete ocorrências relacionadas à chuva:"
-    }
-   ]
-  },
-  {
-   "id": "0474bb81c4a1",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga rodovias SP-333 em Marília e Raposo Tavares em Paraguaçu Paulista",
-   "resumo": "Chuva forte provocou alagamento e enxurrada com lama na SP-333, na saída de Marília, com risco de interdição. Na Raposo Tavares, na divisa de Paraguaçu Paulista e Rancharia, o acostamento e uma faixa foram interditados, segundo a Artesp.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Marília",
-   "uf": "SP",
-   "cod_ibge": "3529005",
-   "lat": -22.1778,
-   "lon": -49.9831,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio do Peixe",
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-06T21:00:04-03:00",
-   "atualizado_em": "2026-12-07T09:35:09-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Chuva alaga rodovia e ameaça bloquear pista no interior de SP",
-     "veiculo": "iG Último Segundo",
-     "url": "https://ultimosegundo.ig.com.br/2026-12-07/chuva-alaga-rodovia-e-ameaca-bloquear-pista-no-interior-de-sp.html",
-     "publicado_rss": "2026-12-07T12:24:00+00:00",
-     "visto_em": "2026-12-07T09:30:05-03:00",
-     "evidencia": "A chuva forte que atingiu Marília, no interior de São Paulo, provocou alagamento em um trecho da Rodovia Rachid Rayes (SP-333), na saída para Assis, neste domingo (6)."
-    },
-    {
-     "titulo": "Chuva provoca alagamento na SP-333, em Marília(SP), que poderá ser interditada",
-     "veiculo": "Estradas",
-     "url": "https://estradas.com.br/chuva-provoca-alagamento-na-sp-333-em-mariliasp-que-podera-ser-interditada/",
-     "publicado_rss": "2026-12-07T04:09:03+00:00",
-     "visto_em": "2026-12-07T07:00:06-03:00",
-     "evidencia": "As fortes chuvas que atingiram Marília neste domingo (6) provocaram alagamento em um trecho da Rodovia Rachid Rayes (SP-333), na saída da cidade no sentido Assis."
-    },
-    {
-     "titulo": "Chuva provoca alagamento na SP-333 na saída de Marília; motoristas devem redobrar a atenção",
-     "veiculo": "Visão Notícias",
-     "url": "https://www.visaonoticias.com/noticia/chuva-provoca-alagamento-na-sp-333-na-saida-de-marilia-motoristas-devem-redobrar-a-atencao-66697",
-     "publicado_rss": "2026-12-06T23:36:00+00:00",
-     "visto_em": "2026-12-06T21:00:04-03:00",
-     "evidencia": "Segundo a ARTESP, a chuva forte também causou alagamento no local."
     }
    ]
   },
@@ -7343,108 +7336,47 @@
      "evidencia": "Por conta da seca, estamos enfrentando perda de produções, seca de açudes e igarapés, falta de água"
     }
    ]
-  },
-  {
-   "id": "193811f82fc6",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "ANA declara escassez hídrica crítica nos rios Purus e Juruá, no Amazonas",
-   "resumo": "A ANA declarou situação crítica de escassez hídrica nos rios Purus e Juruá e afluentes até 28 de fevereiro de 2027, em resolução publicada no DOU de 3 de dezembro. Oito municípios amazonenses já têm emergência por estiagem reconhecida, e a agência alerta para riscos à navegação e às estruturas de captação.",
-   "gravidade": 3,
-   "urgencia": "acompanhamento",
-   "municipio": null,
-   "uf": "AM",
-   "cod_ibge": null,
-   "lat": -4.1023,
-   "lon": -63.6049,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "rios Purus e Juruá",
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-03T17:30:05-03:00",
-   "atualizado_em": "2026-12-04T12:33:09-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Agência Nacional de Águas declara escassez crítica nos rios Purus e Juruá",
-     "veiculo": "Rede Onda Digital",
-     "url": "https://redeondadigital.com.br/amazonas/agencia-nacional-de-aguas-declara-escassez-critica-nos-rios-purus-e-jurua",
-     "publicado_rss": "2026-12-04T14:12:00+00:00",
-     "visto_em": "2026-12-04T12:30:05-03:00",
-     "evidencia": "declarou situação crítica de escassez de recursos hídricos nos rios Purus e Juruá"
-    },
-    {
-     "titulo": "Escassez hídrica coloca abastecimento em alerta no Amazonas",
-     "veiculo": "Portal Você Online",
-     "url": "https://portalvoce.com/escassez-hidrica-coloca-abastecimento-em-alerta-no-amazonas/",
-     "publicado_rss": "2026-12-04T13:39:07+00:00",
-     "visto_em": "2026-12-04T11:00:06-03:00",
-     "evidencia": "A Agência Nacional de Águas e Saneamento Básico (ANA) declarou situação crítica de escassez hídrica nos rios Purus e Juruá, além de seus afluentes no Amazonas, com validade até 28 de fevereiro de 2027."
-    },
-    {
-     "titulo": "ANA declara escassez hídrica nos rios Purus e Juruá até fevereiro de 2027",
-     "veiculo": "amazonas atual",
-     "url": "https://amazonasatual.com.br/ana-declara-escassez-hidrica-nos-rios-purus-e-jurua-ate-fevereiro-de-2027/",
-     "publicado_rss": "2026-12-03T20:09:29+00:00",
-     "visto_em": "2026-12-03T17:30:05-03:00",
-     "evidencia": "A ANA (Agência Nacional de Águas e Saneamento Básico) declarou situação crítica de escassez hídrica nos rios Purus e Juruá, que atravessam o Amazonas, e em seus afluentes, até 28 de fevereiro de 2027."
-    }
-   ]
   }
  ],
  "contagem": {
-  "publicados": 92,
+  "publicados": 90,
   "em_acompanhamento": 15,
-  "aguardando": 19
+  "aguardando": 20
  },
  "rodada": {
-  "ultima_rodada": "2026-12-07T12:30:05-03:00",
+  "ultima_rodada": "2026-12-07T13:00:08-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
-   "buscas": 35,
-   "itens_brutos": 134,
-   "itens_unicos": 94,
-   "completa": true,
-   "novos": 37,
-   "descartes_filtro": 1
+   "buscas": 34,
+   "itens_brutos": 133,
+   "itens_unicos": 95,
+   "completa": false,
+   "novos": 30,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
-   "na_fila": 37,
-   "passaram_passo1": 19,
-   "lidas_passo2": 19,
-   "eventos_extraidos": 19,
-   "eventos_decididos": 9,
+   "na_fila": 30,
+   "passaram_passo1": 17,
+   "lidas_passo2": 17,
+   "eventos_extraidos": 16,
+   "eventos_decididos": 5,
    "pendentes": 0,
-   "custo_rodada_usd": 0.127158,
-   "chamadas": 29,
+   "custo_rodada_usd": 0.069338,
+   "chamadas": 23,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.011919,
-    "claude-sonnet-5-5": 0.115239
+    "claude-haiku-5-5": 0.009759,
+    "claude-sonnet-5-5": 0.059579
    }
   },
-  "avisos": []
+  "avisos": [
+   "busca '\"plano de ação de emergência\" barragem': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+  ]
  },
  "custo": {
-  "hoje_usd": 0.8333,
-  "mes_usd": 3.7068,
+  "hoje_usd": 0.9026,
+  "mes_usd": 3.7762,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
