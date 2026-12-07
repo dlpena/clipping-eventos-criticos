@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T07:34:46-03:00",
+ "gerado_em": "2026-12-07T08:02:34-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-07T07:30:04-03:00",
-   "atualizado_em": "2026-12-07T07:34:26-03:00",
+   "atualizado_em": "2026-12-07T08:02:06-03:00",
    "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
+   "n_fontes": 3,
+   "n_veiculos": 3,
    "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
+   "com_evidencia": 3,
+   "com_texto": 3,
    "fontes": [
+    {
+     "titulo": "Mulher desaparece após carro ser arrastado por enchente na vicinal entre Tarumã e Maracaí",
+     "veiculo": "Jornal da Comarca",
+     "url": "https://jornaldacomarca.com.br/mulher-desaparece-apos-carro-ser-arrastado-por-enchente-na-vicinal-entre-taruma-e-maracai/",
+     "publicado_rss": "2026-12-07T10:42:00+00:00",
+     "visto_em": "2026-12-07T08:00:05-03:00",
+     "evidencia": "Uma mulher está desaparecida depois que o carro em que viajava com a família tombou e foi arrastado pela correnteza para dentro de um rio na Estrada Vicinal entre Tarumã e Maracaí"
+    },
     {
      "titulo": "Mulher desaparece após carro ser arrastado pela correnteza durante temporal em Tarumã",
      "veiculo": "i7 Notícias",
@@ -1594,6 +1602,53 @@
    ]
   },
   {
+   "id": "a4250633f6fe",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Rorainópolis (RR) decreta emergência por estiagem, com comunidades isoladas e racionamento de água",
+   "resumo": "A Prefeitura de Rorainópolis decretou situação de emergência de nível II por estiagem, com validade de 180 dias, publicada em 7 de dezembro. A queda dos rios Branco, Jauaperi, Xeruini e Anauá isolou comunidades ribeirinhas e a zona urbana tem racionamento e abastecimento por caminhões-pipa.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Rorainópolis",
+   "uf": "RR",
+   "cod_ibge": "1400472",
+   "lat": 0.038,
+   "lon": -61.0112,
+   "localizacao": "município",
+   "corpo_hidrico": "rios Branco, Jauaperi, Xeruini e Anauá",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T08:00:05-03:00",
+   "atualizado_em": "2026-12-07T08:02:20-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Rorainópolis decreta emergência por estiagem com comunidades isoladas e racionamento de água",
+     "veiculo": "Roraima 1",
+     "url": "https://roraima1.com.br/rorainopolis-decreta-emergencia-por-estiagem-com-comunidades-isoladas-e-racionamento-de-agua/",
+     "publicado_rss": "2026-12-07T10:57:39+00:00",
+     "visto_em": "2026-12-07T08:00:05-03:00",
+     "evidencia": "A Prefeitura de Rorainópolis decretou situação de emergência de nível II em razão da estiagem que atinge o município."
+    }
+   ]
+  },
+  {
    "id": "0fa56c7cb3f1",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -2249,6 +2304,132 @@
    ]
   },
   {
+   "id": "4b0ce78118a6",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água em Ipiaú e Japomirim (BA) após falha na captação do Rio de Contas",
+   "resumo": "Moradores de Ipiaú e do distrito de Japomirim, em Itagibá, seguem com falta de água após problema na captação do Rio de Contas e queda de energia entre 18h e 21h de domingo. A Embasa diz que o sistema opera normalmente, mas o fornecimento volta de forma gradual, sem previsão de normalização completa.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Ipiaú",
+   "uf": "BA",
+   "cod_ibge": "2913903",
+   "lat": -14.0549,
+   "lon": -39.7265,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio de Contas",
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T08:00:05-03:00",
+   "atualizado_em": "2026-12-07T08:02:27-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Queda de energia atrasa normalização do abastecimento de água em Ipiaú e Japomirim, informa Embasa",
+     "veiculo": "Giro Ipiaú",
+     "url": "https://giroemipiau1.com.br/2026/12/07/queda-de-energia-atrasa-normalizacao-do-abastecimento-de-agua-em-ipiau-e-japomirim-informa-embasa/",
+     "publicado_rss": "2026-12-07T10:47:24+00:00",
+     "visto_em": "2026-12-07T08:00:05-03:00",
+     "evidencia": "Moradores de Ipiaú e do distrito do Japomirim, município de Itagibá, continuam enfrentando transtornos com a falta de água nesta segunda-feira (7)"
+    }
+   ]
+  },
+  {
+   "id": "029d1dca20b3",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada arrasta veículos em Paranavaí (PR)",
+   "resumo": "Forte chuva provocou alagamentos e enxurrada que arrastaram veículos perto da UBS do Jardim Ouro Branco, em Paranavaí, neste domingo (6). O Simepar registrou 40,8 mm de chuva na cidade, e a Defesa Civil estadual emitiu alerta de tempestade para a região.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Paranavaí",
+   "uf": "PR",
+   "cod_ibge": "4118402",
+   "lat": -22.9213,
+   "lon": -52.5106,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-06T19:00:03-03:00",
+   "atualizado_em": "2026-12-07T08:02:15-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Enxurrada arrasta veículos e deixa pontos de alagamento após forte chuva em Paranavaí",
+     "veiculo": "Maringá Post",
+     "url": "https://maringapost.com.br/2026/12/07/enxurrada-arrasta-veiculos-e-deixa-pontos-de-alagamento-apos-forte-chuva-em-paranavai/",
+     "publicado_rss": "2026-12-07T10:53:00+00:00",
+     "visto_em": "2026-12-07T08:00:05-03:00",
+     "evidencia": "A força de uma enxurrada arrastou automóveis que estavam estacionados na rua durante uma tempestade."
+    },
+    {
+     "titulo": "Enxurrada arrasta veículos e deixa carro sobre caminhonete no PR - aRede",
+     "veiculo": "aRede",
+     "url": "https://arede.info/cotidiano/697868/enxurrada-arrasta-veiculos-e-deixa-carro-sobre-caminhonete-no-pr",
+     "publicado_rss": "2026-12-07T00:42:30+00:00",
+     "visto_em": "2026-12-06T22:30:04-03:00",
+     "evidencia": "Uma forte enxurrada arrastou veículos e deixou um carro parado sobre uma caminhonete durante um temporal registrado neste domingo (6) em Paranavaí, no Noroeste do Paraná."
+    },
+    {
+     "titulo": "Enxurrada arrasta carros e danifica ao menos cinco veículos no Jardim Ouro Branco",
+     "veiculo": "Portal da Cidade - Paranavaí / PR",
+     "url": "https://paranavai.portaldacidade.com/noticias/cidade/enxurrada-arrasta-carros-e-danifica-ao-menos-cinco-veiculos-no-jardim-ouro-branco-1534",
+     "publicado_rss": "2026-12-07T00:14:00+00:00",
+     "visto_em": "2026-12-06T21:30:03-03:00",
+     "evidencia": "Pelo menos cinco carros sofreram danos."
+    },
+    {
+     "titulo": "Enxurrada arrasta veículos e deixa carro sobre caminhonete durante temporal no Paraná - TNOnline",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/parana/enxurrada-arrasta-veiculos-e-deixa-carro-sobre-caminhonete-durante-temporal-no-parana-1179708",
+     "publicado_rss": "2026-12-06T23:24:49+00:00",
+     "visto_em": "2026-12-06T21:00:04-03:00",
+     "evidencia": "Uma forte enxurrada arrastou veículos e deixou um carro em cima de uma caminhonete durante um temporal em Paranavaí"
+    },
+    {
+     "titulo": "Enxurrada arrasta veículos e carro vai parar em cima de caminhonete durante temporal na região de Maringá; veja o vídeo",
+     "veiculo": "GMC Online",
+     "url": "https://gmconline.com.br/noticias/parana/enxurrada-arrasta-veiculos-e-carro-vai-parar-em-cima-de-caminhonete-durante-temporal-na-regiao-de-maringa-veja-o-video/",
+     "publicado_rss": "2026-12-06T21:45:00+00:00",
+     "visto_em": "2026-12-06T19:00:03-03:00",
+     "evidencia": "Uma forte chuva provocou alagamentos e arrastou veículos nas proximidades da Unidade Básica de Saúde (UBS) do Jardim Ouro Branco, em Paranavaí, no Noroeste do Paraná, neste domingo, 6."
+    }
+   ]
+  },
+  {
    "id": "fc767459ecc8",
    "secao": "desastres",
    "tipo_evento": "deslizamento",
@@ -2641,77 +2822,6 @@
      "publicado_rss": "2026-12-07T02:03:33+00:00",
      "visto_em": "2026-12-06T23:30:03-03:00",
      "evidencia": "A forte chuva registrada na tarde deste domingo (6) provocou alagamentos em diferentes pontos de Três Lagoas e deixou moradores e motoristas diante de dificuldades para transitar por algumas vias da cidade."
-    }
-   ]
-  },
-  {
-   "id": "029d1dca20b3",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada arrasta veículos em Paranavaí (PR)",
-   "resumo": "Forte chuva provocou alagamentos e enxurrada que arrastaram veículos perto da UBS do Jardim Ouro Branco, em Paranavaí, neste domingo (6). O Simepar registrou 40,8 mm de chuva na cidade, e a Defesa Civil estadual emitiu alerta de tempestade para a região.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Paranavaí",
-   "uf": "PR",
-   "cod_ibge": "4118402",
-   "lat": -22.9213,
-   "lon": -52.5106,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-06T19:00:03-03:00",
-   "atualizado_em": "2026-12-06T22:32:58-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Enxurrada arrasta veículos e deixa carro sobre caminhonete no PR - aRede",
-     "veiculo": "aRede",
-     "url": "https://arede.info/cotidiano/697868/enxurrada-arrasta-veiculos-e-deixa-carro-sobre-caminhonete-no-pr",
-     "publicado_rss": "2026-12-07T00:42:30+00:00",
-     "visto_em": "2026-12-06T22:30:04-03:00",
-     "evidencia": "Uma forte enxurrada arrastou veículos e deixou um carro parado sobre uma caminhonete durante um temporal registrado neste domingo (6) em Paranavaí, no Noroeste do Paraná."
-    },
-    {
-     "titulo": "Enxurrada arrasta carros e danifica ao menos cinco veículos no Jardim Ouro Branco",
-     "veiculo": "Portal da Cidade - Paranavaí / PR",
-     "url": "https://paranavai.portaldacidade.com/noticias/cidade/enxurrada-arrasta-carros-e-danifica-ao-menos-cinco-veiculos-no-jardim-ouro-branco-1534",
-     "publicado_rss": "2026-12-07T00:14:00+00:00",
-     "visto_em": "2026-12-06T21:30:03-03:00",
-     "evidencia": "Pelo menos cinco carros sofreram danos."
-    },
-    {
-     "titulo": "Enxurrada arrasta veículos e deixa carro sobre caminhonete durante temporal no Paraná - TNOnline",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/parana/enxurrada-arrasta-veiculos-e-deixa-carro-sobre-caminhonete-durante-temporal-no-parana-1179708",
-     "publicado_rss": "2026-12-06T23:24:49+00:00",
-     "visto_em": "2026-12-06T21:00:04-03:00",
-     "evidencia": "Uma forte enxurrada arrastou veículos e deixou um carro em cima de uma caminhonete durante um temporal em Paranavaí"
-    },
-    {
-     "titulo": "Enxurrada arrasta veículos e carro vai parar em cima de caminhonete durante temporal na região de Maringá; veja o vídeo",
-     "veiculo": "GMC Online",
-     "url": "https://gmconline.com.br/noticias/parana/enxurrada-arrasta-veiculos-e-carro-vai-parar-em-cima-de-caminhonete-durante-temporal-na-regiao-de-maringa-veja-o-video/",
-     "publicado_rss": "2026-12-06T21:45:00+00:00",
-     "visto_em": "2026-12-06T19:00:03-03:00",
-     "evidencia": "Uma forte chuva provocou alagamentos e arrastou veículos nas proximidades da Unidade Básica de Saúde (UBS) do Jardim Ouro Branco, em Paranavaí, no Noroeste do Paraná, neste domingo, 6."
     }
    ]
   },
@@ -6120,42 +6230,42 @@
   }
  ],
  "contagem": {
-  "publicados": 79,
+  "publicados": 81,
   "em_acompanhamento": 15,
-  "aguardando": 12
+  "aguardando": 13
  },
  "rodada": {
-  "ultima_rodada": "2026-12-07T07:30:04-03:00",
+  "ultima_rodada": "2026-12-07T08:00:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 26,
-   "itens_unicos": 21,
+   "itens_brutos": 37,
+   "itens_unicos": 28,
    "completa": true,
-   "novos": 13,
-   "descartes_filtro": 1
+   "novos": 7,
+   "descartes_filtro": 0
   },
   "triagem": {
    "executada": true,
-   "na_fila": 13,
-   "passaram_passo1": 6,
-   "lidas_passo2": 6,
-   "eventos_extraidos": 6,
-   "eventos_decididos": 5,
+   "na_fila": 7,
+   "passaram_passo1": 5,
+   "lidas_passo2": 5,
+   "eventos_extraidos": 5,
+   "eventos_decididos": 3,
    "pendentes": 0,
-   "custo_rodada_usd": 0.058567,
-   "chamadas": 12,
+   "custo_rodada_usd": 0.024438,
+   "chamadas": 8,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.003913,
-    "claude-sonnet-5-5": 0.054654
+    "claude-haiku-5-5": 0.003355,
+    "claude-sonnet-5-5": 0.021083
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.0943,
-  "mes_usd": 2.9678,
+  "hoje_usd": 0.1187,
+  "mes_usd": 2.9922,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
