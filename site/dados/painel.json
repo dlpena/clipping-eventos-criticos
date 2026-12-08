@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T13:35:24-03:00",
+ "gerado_em": "2026-12-08T14:06:36-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -997,192 +997,279 @@
    ]
   },
   {
-   "id": "a2663c6c625a",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Seca histórica no oeste do Pará: 108 dos 144 municípios em situação de emergência",
-   "resumo": "Força-tarefa federal reuniu-se em Santarém (PA) em 7 de dezembro para definir ações contra a estiagem e as queimadas, com 108 dos 144 municípios paraenses em situação de emergência reconhecida. A Defesa Civil de Santarém informa 6.080 famílias afetadas em parte da região do Lago Grande e do Arapixuna.",
+   "id": "6a289a51d5da",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Ribeirão dos Toledos transborda e alaga bairros de Santa Bárbara d'Oeste (SP)",
+   "resumo": "Chuva de 124 mm entre domingo e segunda (7) fez o Ribeirão dos Toledos transbordar em Santa Bárbara d'Oeste, com alagamentos em vários bairros e famílias deixando as casas, atendidas com tratores e barcos. O DAE desligou as bombas da captação por precaução e o abastecimento está prejudicado na região central e em bairros do entorno.",
    "gravidade": 4,
    "urgencia": "imediata",
-   "municipio": "Santarém",
-   "uf": "PA",
-   "cod_ibge": "1506807",
-   "lat": -2.6793,
-   "lon": -55.2385,
+   "municipio": "Santa Bárbara d'Oeste",
+   "uf": "SP",
+   "cod_ibge": "3545803",
+   "lat": -22.8006,
+   "lon": -47.4281,
    "localizacao": "município",
-   "corpo_hidrico": null,
+   "corpo_hidrico": "Represinha do Jardim Santa Alice",
    "data_evento": "2026-12-07",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T20:00:05-03:00",
-   "atualizado_em": "2026-12-08T13:35:24-03:00",
-   "outros_locais": [],
-   "n_fontes": 5,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "RN mobiliza militares e aeronave para combater fogo no Pará",
-     "veiculo": "Saiba Mais",
-     "url": "https://saibamais.jor.br/2026/12/rn-mobiliza-militares-e-aeronave-para-combater-fogo-no-para/",
-     "publicado_rss": "2026-12-08T15:43:54+00:00",
-     "visto_em": "2026-12-08T13:30:07-03:00",
-     "evidencia": "A prefeitura decretou situação de emergência em áreas atingidas pelo fogo e adotou medidas de prevenção, combate e recuperação."
-    },
-    {
-     "titulo": "Governo federal mobiliza força-tarefa nacional para conter avanço das chamas no Pará",
-     "veiculo": "www.plantaobrasil.net",
-     "url": "https://www.plantaobrasil.net/noticias/167832",
-     "publicado_rss": "2026-12-08T16:24:33+00:00",
-     "visto_em": "2026-12-08T13:30:07-03:00",
-     "evidencia": "O agravamento da estiagem levou o governo federal a reconhecer a situação de emergência em 108 dos 144 municípios paraenses."
-    },
-    {
-     "titulo": "Governo Federal amplia diálogo com prefeitos e autoridades do Pará para intensificar ações de apoio ao estado",
-     "veiculo": "Governo Federal",
-     "url": "https://www.gov.br/mma/pt-br/noticias/governo-federal-amplia-dialogo-com-prefeitos-e-autoridades-do-para-para-intensificar-acoes-de-apoio-ao-estado",
-     "publicado_rss": "2026-12-07T23:37:14+00:00",
-     "visto_em": "2026-12-07T22:30:06-03:00",
-     "evidencia": "Hoje temos, no estado do Pará, dos 144 municípios, 108 com decreto de situação de emergência reconhecido."
-    },
-    {
-     "titulo": "Santarém reúne representantes de 18 municípios e órgãos federais para discutir impactos do El Niño e avanço das queimadas | Meio Ambiente | Notícias",
-     "veiculo": "Prefeitura de Santarém",
-     "url": "https://santarem.pa.gov.br/noticias/meio-ambiente/santarem-reune-representantes-de-18-municipios-e-orgaos-federais-para-discutir-impactos-do-el-nino-e-avanco-das-queimadas-oykvlj",
-     "publicado_rss": "2026-12-07T23:51:00+00:00",
-     "visto_em": "2026-12-07T21:00:06-03:00",
-     "evidencia": "No dia 15 de outubro deste ano, decretamos situação de emergência por estiagem e, no dia seguinte, encaminhamos expedientes ao Governo do Estado e ao Governo Federal, dando conhecimento da situação que estávamos vivendo."
-    },
-    {
-     "titulo": "Força-tarefa contra queimadas: governo federal define envio de bombeiros e ajuda humanitária para o oeste do Pará",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/07/forca-tarefa-contra-queimadas-governo-federal-define-envio-de-bombeiros-e-ajuda-humanitaria-para-o-oeste-do-para.ghtml",
-     "publicado_rss": "2026-12-07T22:44:35+00:00",
-     "visto_em": "2026-12-07T20:00:05-03:00",
-     "evidencia": "Atualmente, dos 144 municípios do Pará, 108 já estão em situação de emergência reconhecida pelo governo federal."
-    }
-   ]
-  },
-  {
-   "id": "544bec5ea156",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do Rio Tietê alaga ruas e deixa 25 mil sem água em Salto (SP)",
-   "resumo": "Chuva de 35 mm na noite de domingo (6) elevou o Rio Tietê em Salto, alagou ruas e deixou moradores ilhados. A inundação da ETA João Jabour interrompeu o abastecimento na região noroeste, afetando ao menos 25 mil moradores em cerca de 16 bairros.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Salto",
-   "uf": "SP",
-   "cod_ibge": "3545209",
-   "lat": -23.1805,
-   "lon": -47.3026,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Tietê",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 620,
+    "desabrigados_ou_desalojados": 1,
     "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
-    "evacuacao": false,
+    "evacuacao": true,
     "cota": "nao_informada",
     "abastecimento_interrompido": true,
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-07T12:30:05-03:00",
-   "atualizado_em": "2026-12-08T13:33:25-03:00",
+   "atualizado_em": "2026-12-08T14:04:39-03:00",
    "outros_locais": null,
-   "n_fontes": 9,
-   "n_veiculos": 9,
+   "n_fontes": 6,
+   "n_veiculos": 4,
    "fonte_unica": false,
-   "com_evidencia": 8,
-   "com_texto": 9,
+   "com_evidencia": 6,
+   "com_texto": 6,
    "fontes": [
     {
-     "titulo": "Após nível do Rio Tietê baixar, lixo se acumula em Salto (SP); veja imagens",
-     "veiculo": "O GLOBO",
-     "url": "https://oglobo.globo.com/brasil/sao-paulo/noticia/2026/12/08/apos-nivel-do-rio-tiete-baixar-lixo-se-acumula-em-salto-sp-veja-imagens.ghtml",
-     "publicado_rss": "2026-12-08T16:02:04+00:00",
-     "visto_em": "2026-12-08T13:30:07-03:00",
-     "evidencia": "Em Tarumã, uma mulher morreu após ter o carro arrastado pela correnteza."
+     "titulo": "Alagamento toma Avenida Corifeu, no Conceição, e aulas da rede municipal são suspensas em Santa Bárbara",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/santa-barbara-d-oeste/alagamento-toma-avenida-corifeu-no-conceicao-e-aulas-da-rede-municipal-sao-suspensas-em-santa-barbara/",
+     "publicado_rss": "2026-12-08T16:35:34+00:00",
+     "visto_em": "2026-12-08T14:00:06-03:00",
+     "evidencia": "A Prefeitura suspendeu as aulas da rede municipal de ensino nesta terça-feira (8), em razão dos problemas no abastecimento de água provocados pelas chuvas."
     },
     {
-     "titulo": "Lixo cobre trecho do Rio Tietê no interior de SP após cheia",
-     "veiculo": "iG Último Segundo",
-     "url": "https://ultimosegundo.ig.com.br/brasil/sp/2026-12-08/lixo-cobre-trecho-do-rio-tiete-no-interior-de-sp-apos-cheia.html",
-     "publicado_rss": "2026-12-08T16:22:00+00:00",
-     "visto_em": "2026-12-08T13:30:07-03:00",
-     "evidencia": "Segundo o Serviço Autônomo de Água e Esgoto (Saae), cerca de 25 mil moradores de aproximadamente 16 bairros ficaram sem água potáve l."
+     "titulo": "Enchente: Santa Bárbara d'Oeste tem 400 desalojados e 203 casas atingidas",
+     "veiculo": "SB24Horas",
+     "url": "https://sb24horas.com.br/enchente-santa-barbara-doeste-400-desalojados-203-casas-governo-100-milhoes/",
+     "publicado_rss": "2026-12-08T16:51:00+00:00",
+     "visto_em": "2026-12-08T14:00:06-03:00",
+     "evidencia": "Santa Bárbara d’Oeste tem cerca de 400 pessoas desalojadas e 203 moradias atingidas pelo transbordamento do Ribeirão dos Toledos, após a chuva forte desta segunda-feira (7)."
     },
     {
-     "titulo": "Rio Tietê fica coberto de lixo após fortes chuvas no interior de São Paulo",
-     "veiculo": "Pernambuco Notícias",
-     "url": "https://pernambuconoticias.com.br/rio-tiete-fica-coberto-de-lixo-apos-fortes-chuvas-no-interior-de-sao-paulo/",
-     "publicado_rss": "2026-12-08T13:21:52+00:00",
-     "visto_em": "2026-12-08T11:30:06-03:00",
-     "evidencia": "Além da cheia do Rio Tietê, as chuvas provocaram alagamentos em diferentes pontos da cidade, especialmente nas proximidades das ruas Henrique Viscardi, 24 de Outubro e Castro Alves."
+     "titulo": "Cerca de 400 pessoas estão desalojadas em Santa Bárbara; alagamento atingiu 200 moradias",
+     "veiculo": "SB Notícias",
+     "url": "https://sbnoticias.com.br/noticia/Cerca-de-400-pessoas-estao-desalojadas-em-Santa-Barbara-alagamento-atingiu-200-moradias/233584",
+     "publicado_rss": "2026-12-08T13:21:00+00:00",
+     "visto_em": "2026-12-08T10:30:05-03:00",
+     "evidencia": "O extravasamento do Ribeirão dos Toledos com as chuvas registradas no fim de semana em Santa Bárbara d’ Oeste e região, atingiu cerca de 200 moradias e deixou cerca de 400 pessoas desalojadas"
     },
     {
-     "titulo": "Rio Tietê sobe após chuva forte e provoca alagamentos em Salto",
-     "veiculo": "Diário do Centro do Mundo",
-     "url": "https://www.diariodocentrodomundo.com.br/essencial/rio-tiete-sobe-chuvas-alagamentos-salto/",
-     "publicado_rss": "2026-12-08T09:43:35+00:00",
-     "visto_em": "2026-12-08T07:00:06-03:00",
-     "evidencia": "A inundação também atingiu a Estação de Tratamento de Água do Jardim Nair, a ETA Jabor, e interrompeu o funcionamento das bombas de transferência."
+     "titulo": "Prefeitura mobiliza equipes para atender famílias atingidas pelas enchentes",
+     "veiculo": "Novo Momento",
+     "url": "https://novomomento.com.br/prefeitura-equipes-familias-atingidas-enchentes/",
+     "publicado_rss": "2026-12-08T00:10:30+00:00",
+     "visto_em": "2026-12-07T22:30:06-03:00",
+     "evidencia": "Na região do Jardim Conceição, as equipes prestam auxílio às famílias que optaram por deixar suas residências, inclusive com o transporte de móveis e eletrodomésticos."
     },
     {
-     "titulo": "SP: chuva intensa eleva vazão do Rio Tietê e provoca alagamentos em Salto",
-     "veiculo": "R7",
-     "url": "https://noticias.r7.com/jr-24h/boletim-jr-24h/video/sp-chuva-intensa-eleva-vazao-do-rio-tiete-e-provoca-alagamentos-em-salto-08122026/",
-     "publicado_rss": "2026-12-08T03:51:42+00:00",
-     "visto_em": "2026-12-08T07:00:06-03:00",
-     "evidencia": null
+     "titulo": "Chuva provoca alagamentos em Santa Bárbara; Ribeirão dos Toledos transborda e abastecimento pode ser afetado",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/santa-barbara-d-oeste/chuva-provoca-alagamentos-em-santa-barbara-ribeirao-dos-toledos-transborda-e-abastecimento-pode-ser-afetado/",
+     "publicado_rss": "2026-12-07T21:22:12+00:00",
+     "visto_em": "2026-12-07T18:30:06-03:00",
+     "evidencia": "As chuvas fortes que atingiram Santa Bárbara d’Oeste nesta segunda-feira (7) provocaram alagamentos em diferentes regiões e fizeram o Ribeirão dos Toledos transbordar."
     },
     {
-     "titulo": "Nível do Rio Tietê sobe em Salto-SP após chuvas intensas",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/sudeste/sp/rio-tiete-sobe-salto-sp-chuvas-defesa-civil-alertas/",
-     "publicado_rss": "2026-12-07T23:12:49+00:00",
-     "visto_em": "2026-12-07T20:30:06-03:00",
-     "evidencia": "Chuvas intensas no fim de semana elevaram o nível do rio Tietê na cidade de Salto, no interior de São Paulo, nesta segunda-feira (7)."
-    },
-    {
-     "titulo": "Acumulado de chuvas em SP provoca elevação no nível do rio Tietê",
-     "veiculo": "Tribuna do Agreste",
-     "url": "https://www.tribunadoagreste.com.br/geral/2026/12/07/1039250-acumulado-de-chuvas-em-sp-provoca-elevacao-no-nivel-do-rio-tiete",
-     "publicado_rss": "2026-12-07T22:02:00+00:00",
-     "visto_em": "2026-12-07T20:00:05-03:00",
-     "evidencia": "As fortes chuvas que atingem São Paulo desde o fim de semana aumentaram o nível do rio Tietê."
-    },
-    {
-     "titulo": "Vídeo mostra elevação do nível do Rio Tietê em Salto, interior de São Paulo",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-mostra-elevacao-do-nivel-do-rio-tiete-em-salto-interior-de-sao-paulo/",
-     "publicado_rss": "2026-12-07T19:50:06+00:00",
-     "visto_em": "2026-12-07T17:00:06-03:00",
-     "evidencia": "O rio ganhou um grande volume de água e correnteza intensa nesta segunda-feira (7), no trecho que corta a cidade de Salto, no interior de São Paulo."
-    },
-    {
-     "titulo": "VÍDEO mostra força das águas do Rio Tietê após chuvas que causaram alagamentos em Salto",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/07/video-mostra-forca-das-aguas-do-rio-tiete-apos-chuvas-em-salto.ghtml",
-     "publicado_rss": "2026-12-07T15:18:32+00:00",
+     "titulo": "Santa Bárbara registra 124 mm de chuva no fim de semana; DAE monitora ponto de captação na Represinha do Jd. Santa Alice",
+     "veiculo": "SB Notícias",
+     "url": "https://sbnoticias.com.br/noticia/Santa-Barbara-registra-124-mm-de-chuva-no-fim-de-semana-DAE-monitora-ponto-de-captacao-na-Represinha-do-Jd-Santa-Alice/233555",
+     "publicado_rss": "2026-12-07T15:15:00+00:00",
      "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "A inundação também afetou a Estação de Tratamento de Água (ETA) do Jardim Nair, conhecida como ETA Jabor, obrigando o desligamento das bombas de transferência."
+     "evidencia": "Alguns bairros registram falta de água."
+    }
+   ]
+  },
+  {
+   "id": "adf66b410e94",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Tietê transborda e deixa quatro famílias desalojadas em Tietê (SP)",
+   "resumo": "A Defesa Civil de Tietê retirou quatro famílias das casas após o transbordamento do Rio Tietê na manhã de terça-feira (8), e elas foram levadas a um abrigo no Ginásio Bonanza. A vazão já diminuiu, e a prefeitura informou que criará um comitê de gestão de crise, pois o rio transbordou quatro vezes em três meses.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Tietê",
+   "uf": "SP",
+   "cod_ibge": "3554508",
+   "lat": -23.0494,
+   "lon": -47.7077,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Tietê",
+   "data_evento": "2026-12-08",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 4,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-08T12:30:06-03:00",
+   "atualizado_em": "2026-12-08T14:03:44-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 2,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Cheia do Rio Tietê deixa quatro famílias desalojadas em Tietê",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/videos-tem-noticias-1-edicao/video/cheia-do-rio-tiete-deixa-quatro-familias-desalojadas-em-tiete-15317440.ghtml",
+     "publicado_rss": "2026-12-08T16:09:26+00:00",
+     "visto_em": "2026-12-08T14:00:06-03:00",
+     "evidencia": "Cheia do Rio Tietê deixa quatro famílias desalojadas em Tietê G1"
+    },
+    {
+     "titulo": "Alta vazão causa transbordamento de rio e deixa quatro famílias desalojadas em Tietê",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/08/alta-vazao-causa-transbordamento-de-rio-e-deixa-familias-desalojadas-em-tiete.ghtml",
+     "publicado_rss": "2026-12-08T15:21:14+00:00",
+     "visto_em": "2026-12-08T12:30:06-03:00",
+     "evidencia": "A Defesa Civil de Tietê (SP) retirou quatro famílias das casas onde vivem devido ao transbordamento do Rio Tietê, na manhã desta terça-feira (8)."
+    }
+   ]
+  },
+  {
+   "id": "9fb2abb93429",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Lençóis transborda e Lençóis Paulista entra em estado de emergência",
+   "resumo": "Chuva de 119,4 mm em 24 h fez o Rio Lençóis transbordar em Lençóis Paulista, que entrou em estado de emergência, com retirada de moradores de áreas de risco. A água atingiu o Parque do Paradão e o SAAE, e a estação de tratamento de água foi paralisada, com pedido de economia à população.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Lençóis Paulista",
+   "uf": "SP",
+   "cod_ibge": "3526803",
+   "lat": -22.6761,
+   "lon": -48.825,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Lençóis",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 1,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
+   "atualizado_em": "2026-12-08T14:03:29-03:00",
+   "outros_locais": null,
+   "n_fontes": 12,
+   "n_veiculos": 8,
+   "fonte_unica": false,
+   "com_evidencia": 12,
+   "com_texto": 10,
+   "fontes": [
+    {
+     "titulo": "Enchente deixa Lençóis Paulista em emergência e suspende aulas em quatro unidades",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/bauru-marilia/videos-tem-noticias-1-edicao/video/enchente-deixa-lencois-paulista-em-emergencia-e-suspende-aulas-em-quatro-unidades-15317553.ghtml",
+     "publicado_rss": "2026-12-08T16:22:20+00:00",
+     "visto_em": "2026-12-08T14:00:06-03:00",
+     "evidencia": "Enchente deixa Lençóis Paulista em emergência e suspende aulas em quatro unidades G1"
+    },
+    {
+     "titulo": "Rio Lençóis recua e Prefeitura inicia recuperação de áreas atingidas",
+     "veiculo": "Jornal O ECO",
+     "url": "https://jornaloeco.com.br/cidade/rio-lencois-recua-e-prefeitura-inicia-recuperacao-de-areas-atingidas/",
+     "publicado_rss": "2026-12-08T12:55:21+00:00",
+     "visto_em": "2026-12-08T10:00:09-03:00",
+     "evidencia": "Diante da situação, o SAAE orienta a população a utilizar água apenas em atividades essenciais, evitando principalmente a lavagem de carros e calçadas."
+    },
+    {
+     "titulo": "Cheia de rio afeta abastecimento de água, suspende aulas e mantém terminal fechado em Lençóis Paulista",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/08/cheia-de-rio-afeta-abastecimento-de-agua-suspende-aulas-e-mantem-terminal-fechado-em-lencois-paulista.ghtml",
+     "publicado_rss": "2026-12-08T12:33:16+00:00",
+     "visto_em": "2026-12-08T10:00:09-03:00",
+     "evidencia": "A cidade entrou em estado de emergência após o Rio Lençóis transbordar durante a chuva, que registrou um acumulado de 112 milímetros em 24 horas."
+    },
+    {
+     "titulo": "Rio transborda, suspende aulas e fecha terminal em Lençóis Paulista",
+     "veiculo": "UOL Notícias",
+     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/08/rio-transborda-suspende-aulas-e-fecha-terminal-em-lencois-paulista.ghtm",
+     "publicado_rss": "2026-12-08T12:48:37+00:00",
+     "visto_em": "2026-12-08T10:00:09-03:00",
+     "evidencia": "Rio transborda, suspende aulas e fecha terminal em Lençóis Paulista"
+    },
+    {
+     "titulo": "Temporais deixam cidades debaixo d'água, derrubam pontes e interditam rodovias",
+     "veiculo": "Visão Notícias",
+     "url": "https://www.visaonoticias.com/noticia/temporais-deixam-cidades-debaixo-d-agua-derrubam-pontes-e-interditam-rodovias-66710",
+     "publicado_rss": "2026-12-07T23:11:00+00:00",
+     "visto_em": "2026-12-07T21:00:06-03:00",
+     "evidencia": "Lençóis Paulista e Piracicaba estão entre os municípios mais atingidos."
+    },
+    {
+     "titulo": "Terminal Urbano de Lençóis Paulista suspende atendimento temporariamente após elevação do rio",
+     "veiculo": "www.jornalatitude.com.br",
+     "url": "https://www.jornalatitude.com.br/noticia/terminal-urbano-de-lencois-paulista-suspende-atendimento-temporariamente-apos-elevacao-do-rio",
+     "publicado_rss": "2026-12-07T23:31:00+00:00",
+     "visto_em": "2026-12-07T21:00:06-03:00",
+     "evidencia": "O atendimento no Terminal Urbano de Lençóis Paulista está temporariamente suspenso por medida de segurança devido à elevação do nível do Rio Lençóis."
+    },
+    {
+     "titulo": "Rio Lençóis apresenta redução do nível da água, mas situação de emergência continua",
+     "veiculo": "Rádio FM Integração",
+     "url": "https://fmintegracao.com.br/rio-lencois-apresenta-reducao-do-nivel-da-agua-mas-situacao-de-emergencia-continua",
+     "publicado_rss": "2026-12-07T22:21:32+00:00",
+     "visto_em": "2026-12-07T19:30:05-03:00",
+     "evidencia": "A Prefeitura mantém o Plano de Contingência integralmente acionado, com equipes mobilizadas durante a noite, interdições e atendimento às famílias atingidas."
+    },
+    {
+     "titulo": "Rio Lençóis começa a baixar, mas Defesa Civil mantém situação de emergência",
+     "veiculo": "Jornal O ECO",
+     "url": "https://jornaloeco.com.br/cidade/rio-lencois-comeca-a-baixar-mas-situacao-de-emergencia-permanece/",
+     "publicado_rss": "2026-12-07T21:23:57+00:00",
+     "visto_em": "2026-12-07T18:30:06-03:00",
+     "evidencia": "Lençóis Paulista permanece em estado de emergência nesta segunda-feira (7) em decorrência das fortes chuvas registradas nas últimas horas."
+    },
+    {
+     "titulo": "Rio Lençóis transborda e retira moradores de casas",
+     "veiculo": "96FM Bauru",
+     "url": "https://96fmbauru.com.br/rio-lencois-transborda-e-retira-moradores-de-casas",
+     "publicado_rss": "2026-12-07T17:00:00+00:00",
+     "visto_em": "2026-12-07T14:30:05-03:00",
+     "evidencia": "Lençóis Paulista (43 quilômetros de Bauru) entrou em estado de emergência nesta segunda-feira (7) após o transbordamento do Rio Lençóis"
+    },
+    {
+     "titulo": "Rios transbordam e alagam ruas durante fortes chuvas no interior de SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/07/rios-transbordam-e-alagam-ruas-durante-fortes-chuvas-no-interior-de-sp.ghtml",
+     "publicado_rss": "2026-12-07T14:45:26+00:00",
+     "visto_em": "2026-12-07T12:00:05-03:00",
+     "evidencia": "A cidade está em estado de emergência."
+    },
+    {
+     "titulo": "JCNET: Rio Lençóis transborda e retira moradores de casas; VÍDEO",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/bauru/noticias/3023674/regional/2026/12/rio-lencois-transborda-e-retira-moradores-de-casas-video",
+     "publicado_rss": "2026-12-07T13:32:46+00:00",
+     "visto_em": "2026-12-07T11:00:05-03:00",
+     "evidencia": "Lençóis Paulista (43 quilômetros de Bauru) entrou em estado de emergência nesta segunda-feira (7) após o transbordamento do Rio Lençóis"
+    },
+    {
+     "titulo": "Com diversos pontos de alagamento, Defesa Civil aciona Plano de Contingência",
+     "veiculo": "Jornal O ECO",
+     "url": "https://jornaloeco.com.br/cidade/com-diversos-pontos-de-alagamento-defesa-civil-aciona-plano-de-contingencia/",
+     "publicado_rss": "2026-12-07T12:48:10+00:00",
+     "visto_em": "2026-12-07T10:30:05-03:00",
+     "evidencia": "Lençóis Paulista entrou em estado de emergência na manhã desta segunda-feira (7) em decorrência das fortes chuvas registradas nas últimas horas."
     }
    ]
   },
@@ -1190,8 +1277,8 @@
    "id": "e58263adaace",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Capivari chega a 4,48 m e alaga 50 pontos em Capivari (SP)",
-   "resumo": "O Rio Capivari atingiu 4,48 m às 11h de segunda-feira (7), acima da cota de extravasamento de 2,35 m, e a cidade registra 50 pontos de alagamento. A Defesa Civil pede que moradores de áreas de risco deixem as casas imediatamente, e as aulas da rede municipal foram suspensas até quarta-feira (9).",
+   "titulo": "Rio Capivari transborda e causa 50 pontos de alagamento em Capivari (SP)",
+   "resumo": "O Rio Capivari chegou a 4,48 m na medição das 11h de segunda (7), acima da cota de extravasamento de 2,35 m, e a cidade registra 50 pontos de alagamento e interdição. A Defesa Civil pede que moradores de áreas de risco deixem as casas e a Prefeitura suspendeu as aulas até quarta (9).",
    "gravidade": 4,
    "urgencia": "imediata",
    "municipio": "Capivari",
@@ -1205,24 +1292,32 @@
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 646,
+    "desabrigados_ou_desalojados": 2409,
     "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "alerta",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
+    "evacuacao": true,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
-   "atualizado_em": "2026-12-08T13:05:22-03:00",
+   "atualizado_em": "2026-12-08T14:03:14-03:00",
    "outros_locais": null,
-   "n_fontes": 77,
-   "n_veiculos": 44,
+   "n_fontes": 78,
+   "n_veiculos": 45,
    "fonte_unica": false,
-   "com_evidencia": 76,
-   "com_texto": 74,
+   "com_evidencia": 77,
+   "com_texto": 75,
    "fontes": [
+    {
+     "titulo": "Capivari, Sumaré e Guaratinguetá: cheias atingem 1,2 mil casas em SP",
+     "veiculo": "Espaço do Povo",
+     "url": "https://espacodopovo.com.br/defesa-civil-sp-chuvas-ventanias-desalojados/",
+     "publicado_rss": "2026-12-08T16:31:07+00:00",
+     "visto_em": "2026-12-08T14:00:06-03:00",
+     "evidencia": "O Relatório Técnico-Operacional da Operação El Niño registra 2.409 desalojados e 466 desabrigados no estado."
+    },
     {
      "titulo": "Estado decreta emergência coletiva na região de Campinas após estragos das chuvas",
      "veiculo": "Hora Campinas",
@@ -1842,6 +1937,196 @@
    ]
   },
   {
+   "id": "a2663c6c625a",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Seca histórica no oeste do Pará: 108 dos 144 municípios em situação de emergência",
+   "resumo": "Força-tarefa federal reuniu-se em Santarém (PA) em 7 de dezembro para definir ações contra a estiagem e as queimadas, com 108 dos 144 municípios paraenses em situação de emergência reconhecida. A Defesa Civil de Santarém informa 6.080 famílias afetadas em parte da região do Lago Grande e do Arapixuna.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Santarém",
+   "uf": "PA",
+   "cod_ibge": "1506807",
+   "lat": -2.6793,
+   "lon": -55.2385,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T20:00:05-03:00",
+   "atualizado_em": "2026-12-08T13:35:24-03:00",
+   "outros_locais": [],
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "RN mobiliza militares e aeronave para combater fogo no Pará",
+     "veiculo": "Saiba Mais",
+     "url": "https://saibamais.jor.br/2026/12/rn-mobiliza-militares-e-aeronave-para-combater-fogo-no-para/",
+     "publicado_rss": "2026-12-08T15:43:54+00:00",
+     "visto_em": "2026-12-08T13:30:07-03:00",
+     "evidencia": "A prefeitura decretou situação de emergência em áreas atingidas pelo fogo e adotou medidas de prevenção, combate e recuperação."
+    },
+    {
+     "titulo": "Governo federal mobiliza força-tarefa nacional para conter avanço das chamas no Pará",
+     "veiculo": "www.plantaobrasil.net",
+     "url": "https://www.plantaobrasil.net/noticias/167832",
+     "publicado_rss": "2026-12-08T16:24:33+00:00",
+     "visto_em": "2026-12-08T13:30:07-03:00",
+     "evidencia": "O agravamento da estiagem levou o governo federal a reconhecer a situação de emergência em 108 dos 144 municípios paraenses."
+    },
+    {
+     "titulo": "Governo Federal amplia diálogo com prefeitos e autoridades do Pará para intensificar ações de apoio ao estado",
+     "veiculo": "Governo Federal",
+     "url": "https://www.gov.br/mma/pt-br/noticias/governo-federal-amplia-dialogo-com-prefeitos-e-autoridades-do-para-para-intensificar-acoes-de-apoio-ao-estado",
+     "publicado_rss": "2026-12-07T23:37:14+00:00",
+     "visto_em": "2026-12-07T22:30:06-03:00",
+     "evidencia": "Hoje temos, no estado do Pará, dos 144 municípios, 108 com decreto de situação de emergência reconhecido."
+    },
+    {
+     "titulo": "Santarém reúne representantes de 18 municípios e órgãos federais para discutir impactos do El Niño e avanço das queimadas | Meio Ambiente | Notícias",
+     "veiculo": "Prefeitura de Santarém",
+     "url": "https://santarem.pa.gov.br/noticias/meio-ambiente/santarem-reune-representantes-de-18-municipios-e-orgaos-federais-para-discutir-impactos-do-el-nino-e-avanco-das-queimadas-oykvlj",
+     "publicado_rss": "2026-12-07T23:51:00+00:00",
+     "visto_em": "2026-12-07T21:00:06-03:00",
+     "evidencia": "No dia 15 de outubro deste ano, decretamos situação de emergência por estiagem e, no dia seguinte, encaminhamos expedientes ao Governo do Estado e ao Governo Federal, dando conhecimento da situação que estávamos vivendo."
+    },
+    {
+     "titulo": "Força-tarefa contra queimadas: governo federal define envio de bombeiros e ajuda humanitária para o oeste do Pará",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/07/forca-tarefa-contra-queimadas-governo-federal-define-envio-de-bombeiros-e-ajuda-humanitaria-para-o-oeste-do-para.ghtml",
+     "publicado_rss": "2026-12-07T22:44:35+00:00",
+     "visto_em": "2026-12-07T20:00:05-03:00",
+     "evidencia": "Atualmente, dos 144 municípios do Pará, 108 já estão em situação de emergência reconhecida pelo governo federal."
+    }
+   ]
+  },
+  {
+   "id": "544bec5ea156",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Rio Tietê alaga ruas e deixa 25 mil sem água em Salto (SP)",
+   "resumo": "Chuva de 35 mm na noite de domingo (6) elevou o Rio Tietê em Salto, alagou ruas e deixou moradores ilhados. A inundação da ETA João Jabour interrompeu o abastecimento na região noroeste, afetando ao menos 25 mil moradores em cerca de 16 bairros.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Salto",
+   "uf": "SP",
+   "cod_ibge": "3545209",
+   "lat": -23.1805,
+   "lon": -47.3026,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Tietê",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 620,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T12:30:05-03:00",
+   "atualizado_em": "2026-12-08T13:33:25-03:00",
+   "outros_locais": null,
+   "n_fontes": 9,
+   "n_veiculos": 9,
+   "fonte_unica": false,
+   "com_evidencia": 8,
+   "com_texto": 9,
+   "fontes": [
+    {
+     "titulo": "Após nível do Rio Tietê baixar, lixo se acumula em Salto (SP); veja imagens",
+     "veiculo": "O GLOBO",
+     "url": "https://oglobo.globo.com/brasil/sao-paulo/noticia/2026/12/08/apos-nivel-do-rio-tiete-baixar-lixo-se-acumula-em-salto-sp-veja-imagens.ghtml",
+     "publicado_rss": "2026-12-08T16:02:04+00:00",
+     "visto_em": "2026-12-08T13:30:07-03:00",
+     "evidencia": "Em Tarumã, uma mulher morreu após ter o carro arrastado pela correnteza."
+    },
+    {
+     "titulo": "Lixo cobre trecho do Rio Tietê no interior de SP após cheia",
+     "veiculo": "iG Último Segundo",
+     "url": "https://ultimosegundo.ig.com.br/brasil/sp/2026-12-08/lixo-cobre-trecho-do-rio-tiete-no-interior-de-sp-apos-cheia.html",
+     "publicado_rss": "2026-12-08T16:22:00+00:00",
+     "visto_em": "2026-12-08T13:30:07-03:00",
+     "evidencia": "Segundo o Serviço Autônomo de Água e Esgoto (Saae), cerca de 25 mil moradores de aproximadamente 16 bairros ficaram sem água potáve l."
+    },
+    {
+     "titulo": "Rio Tietê fica coberto de lixo após fortes chuvas no interior de São Paulo",
+     "veiculo": "Pernambuco Notícias",
+     "url": "https://pernambuconoticias.com.br/rio-tiete-fica-coberto-de-lixo-apos-fortes-chuvas-no-interior-de-sao-paulo/",
+     "publicado_rss": "2026-12-08T13:21:52+00:00",
+     "visto_em": "2026-12-08T11:30:06-03:00",
+     "evidencia": "Além da cheia do Rio Tietê, as chuvas provocaram alagamentos em diferentes pontos da cidade, especialmente nas proximidades das ruas Henrique Viscardi, 24 de Outubro e Castro Alves."
+    },
+    {
+     "titulo": "Rio Tietê sobe após chuva forte e provoca alagamentos em Salto",
+     "veiculo": "Diário do Centro do Mundo",
+     "url": "https://www.diariodocentrodomundo.com.br/essencial/rio-tiete-sobe-chuvas-alagamentos-salto/",
+     "publicado_rss": "2026-12-08T09:43:35+00:00",
+     "visto_em": "2026-12-08T07:00:06-03:00",
+     "evidencia": "A inundação também atingiu a Estação de Tratamento de Água do Jardim Nair, a ETA Jabor, e interrompeu o funcionamento das bombas de transferência."
+    },
+    {
+     "titulo": "SP: chuva intensa eleva vazão do Rio Tietê e provoca alagamentos em Salto",
+     "veiculo": "R7",
+     "url": "https://noticias.r7.com/jr-24h/boletim-jr-24h/video/sp-chuva-intensa-eleva-vazao-do-rio-tiete-e-provoca-alagamentos-em-salto-08122026/",
+     "publicado_rss": "2026-12-08T03:51:42+00:00",
+     "visto_em": "2026-12-08T07:00:06-03:00",
+     "evidencia": null
+    },
+    {
+     "titulo": "Nível do Rio Tietê sobe em Salto-SP após chuvas intensas",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/sp/rio-tiete-sobe-salto-sp-chuvas-defesa-civil-alertas/",
+     "publicado_rss": "2026-12-07T23:12:49+00:00",
+     "visto_em": "2026-12-07T20:30:06-03:00",
+     "evidencia": "Chuvas intensas no fim de semana elevaram o nível do rio Tietê na cidade de Salto, no interior de São Paulo, nesta segunda-feira (7)."
+    },
+    {
+     "titulo": "Acumulado de chuvas em SP provoca elevação no nível do rio Tietê",
+     "veiculo": "Tribuna do Agreste",
+     "url": "https://www.tribunadoagreste.com.br/geral/2026/12/07/1039250-acumulado-de-chuvas-em-sp-provoca-elevacao-no-nivel-do-rio-tiete",
+     "publicado_rss": "2026-12-07T22:02:00+00:00",
+     "visto_em": "2026-12-07T20:00:05-03:00",
+     "evidencia": "As fortes chuvas que atingem São Paulo desde o fim de semana aumentaram o nível do rio Tietê."
+    },
+    {
+     "titulo": "Vídeo mostra elevação do nível do Rio Tietê em Salto, interior de São Paulo",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-mostra-elevacao-do-nivel-do-rio-tiete-em-salto-interior-de-sao-paulo/",
+     "publicado_rss": "2026-12-07T19:50:06+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": "O rio ganhou um grande volume de água e correnteza intensa nesta segunda-feira (7), no trecho que corta a cidade de Salto, no interior de São Paulo."
+    },
+    {
+     "titulo": "VÍDEO mostra força das águas do Rio Tietê após chuvas que causaram alagamentos em Salto",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/07/video-mostra-forca-das-aguas-do-rio-tiete-apos-chuvas-em-salto.ghtml",
+     "publicado_rss": "2026-12-07T15:18:32+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "A inundação também afetou a Estação de Tratamento de Água (ETA) do Jardim Nair, conhecida como ETA Jabor, obrigando o desligamento das bombas de transferência."
+    }
+   ]
+  },
+  {
    "id": "b9182bd71eec",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -1917,53 +2202,6 @@
      "publicado_rss": "2026-12-05T17:15:00+00:00",
      "visto_em": "2026-12-05T14:30:05-03:00",
      "evidencia": "na quinta e sexta-feira foram retiradas cinco famílias de suas casas e o temor é de que novos pedidos de auxílio cheguem neste sábado"
-    }
-   ]
-  },
-  {
-   "id": "adf66b410e94",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Tietê transborda e deixa quatro famílias desalojadas em Tietê (SP)",
-   "resumo": "A Defesa Civil de Tietê retirou quatro famílias das casas após o transbordamento do Rio Tietê na manhã de terça-feira (8), e elas foram levadas a um abrigo no Ginásio Bonanza. A vazão já diminuiu, e a prefeitura informou que criará um comitê de gestão de crise, pois o rio transbordou quatro vezes em três meses.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Tietê",
-   "uf": "SP",
-   "cod_ibge": "3554508",
-   "lat": -23.0494,
-   "lon": -47.7077,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Tietê",
-   "data_evento": "2026-12-08",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 4,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-08T12:30:06-03:00",
-   "atualizado_em": "2026-12-08T12:35:48-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Alta vazão causa transbordamento de rio e deixa quatro famílias desalojadas em Tietê",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/08/alta-vazao-causa-transbordamento-de-rio-e-deixa-familias-desalojadas-em-tiete.ghtml",
-     "publicado_rss": "2026-12-08T15:21:14+00:00",
-     "visto_em": "2026-12-08T12:30:06-03:00",
-     "evidencia": "A Defesa Civil de Tietê (SP) retirou quatro famílias das casas onde vivem devido ao transbordamento do Rio Tietê, na manhã desta terça-feira (8)."
     }
    ]
   },
@@ -3024,204 +3262,6 @@
      "publicado_rss": "2026-12-07T11:06:08+00:00",
      "visto_em": "2026-12-07T08:30:05-03:00",
      "evidencia": "Martinópolis foi o ponto mais crítico."
-    }
-   ]
-  },
-  {
-   "id": "6a289a51d5da",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Ribeirão dos Toledos transborda e alaga bairros de Santa Bárbara d'Oeste (SP)",
-   "resumo": "Chuva de 124 mm entre domingo e segunda (7) fez o Ribeirão dos Toledos transbordar em Santa Bárbara d'Oeste, com alagamentos em vários bairros e famílias deixando as casas, atendidas com tratores e barcos. O DAE desligou as bombas da captação por precaução e o abastecimento está prejudicado na região central e em bairros do entorno.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Santa Bárbara d'Oeste",
-   "uf": "SP",
-   "cod_ibge": "3545803",
-   "lat": -22.8006,
-   "lon": -47.4281,
-   "localizacao": "município",
-   "corpo_hidrico": "Represinha do Jardim Santa Alice",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T12:30:05-03:00",
-   "atualizado_em": "2026-12-08T10:35:35-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Cerca de 400 pessoas estão desalojadas em Santa Bárbara; alagamento atingiu 200 moradias",
-     "veiculo": "SB Notícias",
-     "url": "https://sbnoticias.com.br/noticia/Cerca-de-400-pessoas-estao-desalojadas-em-Santa-Barbara-alagamento-atingiu-200-moradias/233584",
-     "publicado_rss": "2026-12-08T13:21:00+00:00",
-     "visto_em": "2026-12-08T10:30:05-03:00",
-     "evidencia": "O extravasamento do Ribeirão dos Toledos com as chuvas registradas no fim de semana em Santa Bárbara d’ Oeste e região, atingiu cerca de 200 moradias e deixou cerca de 400 pessoas desalojadas"
-    },
-    {
-     "titulo": "Prefeitura mobiliza equipes para atender famílias atingidas pelas enchentes",
-     "veiculo": "Novo Momento",
-     "url": "https://novomomento.com.br/prefeitura-equipes-familias-atingidas-enchentes/",
-     "publicado_rss": "2026-12-08T00:10:30+00:00",
-     "visto_em": "2026-12-07T22:30:06-03:00",
-     "evidencia": "Na região do Jardim Conceição, as equipes prestam auxílio às famílias que optaram por deixar suas residências, inclusive com o transporte de móveis e eletrodomésticos."
-    },
-    {
-     "titulo": "Chuva provoca alagamentos em Santa Bárbara; Ribeirão dos Toledos transborda e abastecimento pode ser afetado",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/santa-barbara-d-oeste/chuva-provoca-alagamentos-em-santa-barbara-ribeirao-dos-toledos-transborda-e-abastecimento-pode-ser-afetado/",
-     "publicado_rss": "2026-12-07T21:22:12+00:00",
-     "visto_em": "2026-12-07T18:30:06-03:00",
-     "evidencia": "As chuvas fortes que atingiram Santa Bárbara d’Oeste nesta segunda-feira (7) provocaram alagamentos em diferentes regiões e fizeram o Ribeirão dos Toledos transbordar."
-    },
-    {
-     "titulo": "Santa Bárbara registra 124 mm de chuva no fim de semana; DAE monitora ponto de captação na Represinha do Jd. Santa Alice",
-     "veiculo": "SB Notícias",
-     "url": "https://sbnoticias.com.br/noticia/Santa-Barbara-registra-124-mm-de-chuva-no-fim-de-semana-DAE-monitora-ponto-de-captacao-na-Represinha-do-Jd-Santa-Alice/233555",
-     "publicado_rss": "2026-12-07T15:15:00+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "Alguns bairros registram falta de água."
-    }
-   ]
-  },
-  {
-   "id": "9fb2abb93429",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Lençóis transborda e Lençóis Paulista entra em estado de emergência",
-   "resumo": "Chuva de 119,4 mm em 24 h fez o Rio Lençóis transbordar em Lençóis Paulista, que entrou em estado de emergência, com retirada de moradores de áreas de risco. A água atingiu o Parque do Paradão e o SAAE, e a estação de tratamento de água foi paralisada, com pedido de economia à população.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Lençóis Paulista",
-   "uf": "SP",
-   "cod_ibge": "3526803",
-   "lat": -22.6761,
-   "lon": -48.825,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Lençóis",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
-   "atualizado_em": "2026-12-08T10:04:20-03:00",
-   "outros_locais": null,
-   "n_fontes": 11,
-   "n_veiculos": 8,
-   "fonte_unica": false,
-   "com_evidencia": 11,
-   "com_texto": 10,
-   "fontes": [
-    {
-     "titulo": "Rio Lençóis recua e Prefeitura inicia recuperação de áreas atingidas",
-     "veiculo": "Jornal O ECO",
-     "url": "https://jornaloeco.com.br/cidade/rio-lencois-recua-e-prefeitura-inicia-recuperacao-de-areas-atingidas/",
-     "publicado_rss": "2026-12-08T12:55:21+00:00",
-     "visto_em": "2026-12-08T10:00:09-03:00",
-     "evidencia": "Diante da situação, o SAAE orienta a população a utilizar água apenas em atividades essenciais, evitando principalmente a lavagem de carros e calçadas."
-    },
-    {
-     "titulo": "Cheia de rio afeta abastecimento de água, suspende aulas e mantém terminal fechado em Lençóis Paulista",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/08/cheia-de-rio-afeta-abastecimento-de-agua-suspende-aulas-e-mantem-terminal-fechado-em-lencois-paulista.ghtml",
-     "publicado_rss": "2026-12-08T12:33:16+00:00",
-     "visto_em": "2026-12-08T10:00:09-03:00",
-     "evidencia": "A cidade entrou em estado de emergência após o Rio Lençóis transbordar durante a chuva, que registrou um acumulado de 112 milímetros em 24 horas."
-    },
-    {
-     "titulo": "Rio transborda, suspende aulas e fecha terminal em Lençóis Paulista",
-     "veiculo": "UOL Notícias",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/08/rio-transborda-suspende-aulas-e-fecha-terminal-em-lencois-paulista.ghtm",
-     "publicado_rss": "2026-12-08T12:48:37+00:00",
-     "visto_em": "2026-12-08T10:00:09-03:00",
-     "evidencia": "Rio transborda, suspende aulas e fecha terminal em Lençóis Paulista"
-    },
-    {
-     "titulo": "Temporais deixam cidades debaixo d'água, derrubam pontes e interditam rodovias",
-     "veiculo": "Visão Notícias",
-     "url": "https://www.visaonoticias.com/noticia/temporais-deixam-cidades-debaixo-d-agua-derrubam-pontes-e-interditam-rodovias-66710",
-     "publicado_rss": "2026-12-07T23:11:00+00:00",
-     "visto_em": "2026-12-07T21:00:06-03:00",
-     "evidencia": "Lençóis Paulista e Piracicaba estão entre os municípios mais atingidos."
-    },
-    {
-     "titulo": "Terminal Urbano de Lençóis Paulista suspende atendimento temporariamente após elevação do rio",
-     "veiculo": "www.jornalatitude.com.br",
-     "url": "https://www.jornalatitude.com.br/noticia/terminal-urbano-de-lencois-paulista-suspende-atendimento-temporariamente-apos-elevacao-do-rio",
-     "publicado_rss": "2026-12-07T23:31:00+00:00",
-     "visto_em": "2026-12-07T21:00:06-03:00",
-     "evidencia": "O atendimento no Terminal Urbano de Lençóis Paulista está temporariamente suspenso por medida de segurança devido à elevação do nível do Rio Lençóis."
-    },
-    {
-     "titulo": "Rio Lençóis apresenta redução do nível da água, mas situação de emergência continua",
-     "veiculo": "Rádio FM Integração",
-     "url": "https://fmintegracao.com.br/rio-lencois-apresenta-reducao-do-nivel-da-agua-mas-situacao-de-emergencia-continua",
-     "publicado_rss": "2026-12-07T22:21:32+00:00",
-     "visto_em": "2026-12-07T19:30:05-03:00",
-     "evidencia": "A Prefeitura mantém o Plano de Contingência integralmente acionado, com equipes mobilizadas durante a noite, interdições e atendimento às famílias atingidas."
-    },
-    {
-     "titulo": "Rio Lençóis começa a baixar, mas Defesa Civil mantém situação de emergência",
-     "veiculo": "Jornal O ECO",
-     "url": "https://jornaloeco.com.br/cidade/rio-lencois-comeca-a-baixar-mas-situacao-de-emergencia-permanece/",
-     "publicado_rss": "2026-12-07T21:23:57+00:00",
-     "visto_em": "2026-12-07T18:30:06-03:00",
-     "evidencia": "Lençóis Paulista permanece em estado de emergência nesta segunda-feira (7) em decorrência das fortes chuvas registradas nas últimas horas."
-    },
-    {
-     "titulo": "Rio Lençóis transborda e retira moradores de casas",
-     "veiculo": "96FM Bauru",
-     "url": "https://96fmbauru.com.br/rio-lencois-transborda-e-retira-moradores-de-casas",
-     "publicado_rss": "2026-12-07T17:00:00+00:00",
-     "visto_em": "2026-12-07T14:30:05-03:00",
-     "evidencia": "Lençóis Paulista (43 quilômetros de Bauru) entrou em estado de emergência nesta segunda-feira (7) após o transbordamento do Rio Lençóis"
-    },
-    {
-     "titulo": "Rios transbordam e alagam ruas durante fortes chuvas no interior de SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/07/rios-transbordam-e-alagam-ruas-durante-fortes-chuvas-no-interior-de-sp.ghtml",
-     "publicado_rss": "2026-12-07T14:45:26+00:00",
-     "visto_em": "2026-12-07T12:00:05-03:00",
-     "evidencia": "A cidade está em estado de emergência."
-    },
-    {
-     "titulo": "JCNET: Rio Lençóis transborda e retira moradores de casas; VÍDEO",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/bauru/noticias/3023674/regional/2026/12/rio-lencois-transborda-e-retira-moradores-de-casas-video",
-     "publicado_rss": "2026-12-07T13:32:46+00:00",
-     "visto_em": "2026-12-07T11:00:05-03:00",
-     "evidencia": "Lençóis Paulista (43 quilômetros de Bauru) entrou em estado de emergência nesta segunda-feira (7) após o transbordamento do Rio Lençóis"
-    },
-    {
-     "titulo": "Com diversos pontos de alagamento, Defesa Civil aciona Plano de Contingência",
-     "veiculo": "Jornal O ECO",
-     "url": "https://jornaloeco.com.br/cidade/com-diversos-pontos-de-alagamento-defesa-civil-aciona-plano-de-contingencia/",
-     "publicado_rss": "2026-12-07T12:48:10+00:00",
-     "visto_em": "2026-12-07T10:30:05-03:00",
-     "evidencia": "Lençóis Paulista entrou em estado de emergência na manhã desta segunda-feira (7) em decorrência das fortes chuvas registradas nas últimas horas."
     }
    ]
   },
@@ -5259,6 +5299,132 @@
    ]
   },
   {
+   "id": "fd27be77f1c5",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água em Itapissuma (PE) leva prefeitura a criar comitê de crise hídrica",
+   "resumo": "Itapissuma enfrenta dificuldades no abastecimento de água, sobretudo em Ferro Velho e Nova Itapissuma, com prejuízo a unidades de saúde, escolas e comércio. A prefeitura instalou comitê de crise, vai integrar um poço ao sistema e pedir mais caminhões-pipa à Aqua Pernambuco, que diz fazer abastecimento emergencial quando necessário.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Itapissuma",
+   "uf": "PE",
+   "cod_ibge": "2607752",
+   "lat": -7.7451,
+   "lon": -34.9068,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T14:00:05-03:00",
+   "atualizado_em": "2026-12-08T14:04:33-03:00",
+   "outros_locais": null,
+   "n_fontes": 4,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Prefeitura de Itapissuma cria comitê para lidar com a crise hídrica nas comunidades",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/pe/pernambuco/ne1/video/prefeitura-de-itapissuma-cria-comite-para-lidar-com-a-crise-hidrica-nas-comunidades-15317627.ghtml",
+     "publicado_rss": "2026-12-08T16:31:32+00:00",
+     "visto_em": "2026-12-08T14:00:06-03:00",
+     "evidencia": "Prefeitura de Itapissuma cria comitê para lidar com a crise hídrica nas comunidades"
+    },
+    {
+     "titulo": "Itapissuma anuncia criação de comitê para adotar medidas emergenciais devido à crise hídrica",
+     "veiculo": "Folha PE",
+     "url": "https://www.folhape.com.br/noticias/itapissuma-anuncia-criacao-de-comite-para-adotar-medidas-emergenciais/528291/",
+     "publicado_rss": "2026-12-07T23:00:00+00:00",
+     "visto_em": "2026-12-07T21:00:06-03:00",
+     "evidencia": "A iniciativa, segundo a prefeitura, ocorre após a cidade enfrentar dificuldades no abastecimento de água, que tem comprometido o funcionamento de serviços essenciais, como unidades de saúde, escolas e estabelecimentos comerciais."
+    },
+    {
+     "titulo": "Itapissuma cria comitê de crise e cobra soluções para falta de água",
+     "veiculo": "TV Guararapes",
+     "url": "https://www.tvguararapes.com.br/pernambuco/2026/12/07/itapissuma-cria-comite-de-crise-e-cobra-solucoes-para-falta-de-agua.html",
+     "publicado_rss": "2026-12-07T18:47:00+00:00",
+     "visto_em": "2026-12-07T16:00:06-03:00",
+     "evidencia": "A falta de água em Itapissuma, na Região Metropolitana do Recife, levou a prefeitura a instalar, nesta segunda-feira (7), o Comitê de Crise Hídrica do município."
+    },
+    {
+     "titulo": "CRISE HÍDRICA EM ITAPISSUMA: MUNICÍPIO INSTALA COMITÊ, ADOTA MEDIDAS EMERGENCIAIS E BUSCA PROVIDÊNCIAS JUNTO AO MINISTÉRIO PÚBLICO",
+     "veiculo": "Blog do Alberes Xavier",
+     "url": "https://www.blogdoalberesxavier.com/noticias/85711/crise-hidrica-em-itapissuma-municipio-instala-comite-adota-medidas-emergenciais-e-busca-providencias-junto-ao-ministerio-publico",
+     "publicado_rss": "2026-12-07T16:30:44+00:00",
+     "visto_em": "2026-12-07T14:00:05-03:00",
+     "evidencia": "A população de Itapissuma enfrenta dificuldades no abastecimento de água, uma situação que ultrapassa os limites das residências e compromete diretamente o funcionamento de serviços essenciais, como unidades de saúde, escolas, estabelecimentos comerciais e demais atividades do município."
+    }
+   ]
+  },
+  {
+   "id": "816f26354ef5",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Transbordamento de rio alaga SP-270 e causa desvio em Paraguaçu Paulista (SP)",
+   "resumo": "Após o transbordamento de um rio, o acúmulo de água em uma faixa da Raposo Tavares (SP-270), na altura do km 485, levou à implantação de desvio no sentido oeste a partir das 00h10 de terça-feira (8). O tráfego segue pela SP-284 e, às 9h14, não havia mais fila no local, segundo a concessionária CART.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Paraguaçu Paulista",
+   "uf": "SP",
+   "cod_ibge": "3535507",
+   "lat": -22.4591,
+   "lon": -50.6266,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-08",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-08T10:30:05-03:00",
+   "atualizado_em": "2026-12-08T14:03:50-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Transbordamento de rio alaga pista e interdita a Raposo Tavares em Paraguaçu Paulista",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/bauru-marilia/videos-tem-noticias-1-edicao/video/transbordamento-de-rio-alaga-pista-e-interdita-a-raposo-tavares-em-paraguacu-paulista-15317578.ghtml",
+     "publicado_rss": "2026-12-08T16:21:40+00:00",
+     "visto_em": "2026-12-08T14:00:06-03:00",
+     "evidencia": "Transbordamento de rio alaga pista e interdita a Raposo Tavares em Paraguaçu Paulista"
+    },
+    {
+     "titulo": "Alagamento na SP-270 provoca desvio em Paraguaçu Paulista",
+     "veiculo": "Assiscity",
+     "url": "https://www.assiscity.com/alagamento-sp-270-desvio-paraguacu-paulista/",
+     "publicado_rss": "2026-12-08T13:25:26+00:00",
+     "visto_em": "2026-12-08T10:30:05-03:00",
+     "evidencia": "Um alagamento na Rodovia Raposo Tavares (SP-270), em Paraguaçu Paulista, provocou a implantação de um desvio no sentido oeste, na altura do km 485."
+    }
+   ]
+  },
+  {
    "id": "90c5fa7cbe49",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -6584,53 +6750,6 @@
    ]
   },
   {
-   "id": "816f26354ef5",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Transbordamento de rio alaga SP-270 e causa desvio em Paraguaçu Paulista (SP)",
-   "resumo": "Após o transbordamento de um rio, o acúmulo de água em uma faixa da Raposo Tavares (SP-270), na altura do km 485, levou à implantação de desvio no sentido oeste a partir das 00h10 de terça-feira (8). O tráfego segue pela SP-284 e, às 9h14, não havia mais fila no local, segundo a concessionária CART.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Paraguaçu Paulista",
-   "uf": "SP",
-   "cod_ibge": "3535507",
-   "lat": -22.4591,
-   "lon": -50.6266,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-08",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-08T10:30:05-03:00",
-   "atualizado_em": "2026-12-08T10:34:23-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Alagamento na SP-270 provoca desvio em Paraguaçu Paulista",
-     "veiculo": "Assiscity",
-     "url": "https://www.assiscity.com/alagamento-sp-270-desvio-paraguacu-paulista/",
-     "publicado_rss": "2026-12-08T13:25:26+00:00",
-     "visto_em": "2026-12-08T10:30:05-03:00",
-     "evidencia": "Um alagamento na Rodovia Raposo Tavares (SP-270), em Paraguaçu Paulista, provocou a implantação de um desvio no sentido oeste, na altura do km 485."
-    }
-   ]
-  },
-  {
    "id": "537b3535f1fc",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -7289,69 +7408,6 @@
      "publicado_rss": "2026-12-07T23:12:43+00:00",
      "visto_em": "2026-12-07T22:00:07-03:00",
      "evidencia": "A força das águas do Ribeirão Piracicamirim invadiu casas, destruiu móveis, arrastou pertences e deixou um rastro de prejuízos."
-    }
-   ]
-  },
-  {
-   "id": "fd27be77f1c5",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água em Itapissuma (PE) leva prefeitura a criar comitê de crise hídrica",
-   "resumo": "Itapissuma enfrenta dificuldades no abastecimento de água, sobretudo em Ferro Velho e Nova Itapissuma, com prejuízo a unidades de saúde, escolas e comércio. A prefeitura instalou comitê de crise, vai integrar um poço ao sistema e pedir mais caminhões-pipa à Aqua Pernambuco, que diz fazer abastecimento emergencial quando necessário.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Itapissuma",
-   "uf": "PE",
-   "cod_ibge": "2607752",
-   "lat": -7.7451,
-   "lon": -34.9068,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T14:00:05-03:00",
-   "atualizado_em": "2026-12-08T07:14:06-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Itapissuma anuncia criação de comitê para adotar medidas emergenciais devido à crise hídrica",
-     "veiculo": "Folha PE",
-     "url": "https://www.folhape.com.br/noticias/itapissuma-anuncia-criacao-de-comite-para-adotar-medidas-emergenciais/528291/",
-     "publicado_rss": "2026-12-07T23:00:00+00:00",
-     "visto_em": "2026-12-07T21:00:06-03:00",
-     "evidencia": "A iniciativa, segundo a prefeitura, ocorre após a cidade enfrentar dificuldades no abastecimento de água, que tem comprometido o funcionamento de serviços essenciais, como unidades de saúde, escolas e estabelecimentos comerciais."
-    },
-    {
-     "titulo": "Itapissuma cria comitê de crise e cobra soluções para falta de água",
-     "veiculo": "TV Guararapes",
-     "url": "https://www.tvguararapes.com.br/pernambuco/2026/12/07/itapissuma-cria-comite-de-crise-e-cobra-solucoes-para-falta-de-agua.html",
-     "publicado_rss": "2026-12-07T18:47:00+00:00",
-     "visto_em": "2026-12-07T16:00:06-03:00",
-     "evidencia": "A falta de água em Itapissuma, na Região Metropolitana do Recife, levou a prefeitura a instalar, nesta segunda-feira (7), o Comitê de Crise Hídrica do município."
-    },
-    {
-     "titulo": "CRISE HÍDRICA EM ITAPISSUMA: MUNICÍPIO INSTALA COMITÊ, ADOTA MEDIDAS EMERGENCIAIS E BUSCA PROVIDÊNCIAS JUNTO AO MINISTÉRIO PÚBLICO",
-     "veiculo": "Blog do Alberes Xavier",
-     "url": "https://www.blogdoalberesxavier.com/noticias/85711/crise-hidrica-em-itapissuma-municipio-instala-comite-adota-medidas-emergenciais-e-busca-providencias-junto-ao-ministerio-publico",
-     "publicado_rss": "2026-12-07T16:30:44+00:00",
-     "visto_em": "2026-12-07T14:00:05-03:00",
-     "evidencia": "A população de Itapissuma enfrenta dificuldades no abastecimento de água, uma situação que ultrapassa os limites das residências e compromete diretamente o funcionamento de serviços essenciais, como unidades de saúde, escolas, estabelecimentos comerciais e demais atividades do município."
     }
    ]
   },
@@ -11216,40 +11272,42 @@
  "contagem": {
   "publicados": 130,
   "em_acompanhamento": 16,
-  "aguardando": 31
+  "aguardando": 34
  },
  "rodada": {
-  "ultima_rodada": "2026-12-08T13:30:07-03:00",
+  "ultima_rodada": "2026-12-08T14:00:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 121,
-   "itens_unicos": 92,
+   "itens_brutos": 109,
+   "itens_unicos": 83,
    "completa": true,
-   "novos": 23,
-   "descartes_filtro": 6
+   "novos": 22,
+   "descartes_filtro": 4
   },
   "triagem": {
    "executada": true,
-   "na_fila": 23,
-   "passaram_passo1": 11,
-   "lidas_passo2": 11,
-   "eventos_extraidos": 9,
+   "na_fila": 22,
+   "passaram_passo1": 15,
+   "lidas_passo2": 15,
+   "eventos_extraidos": 13,
    "eventos_decididos": 5,
    "pendentes": 0,
-   "custo_rodada_usd": 0.073152,
-   "chamadas": 18,
+   "custo_rodada_usd": 0.049837,
+   "chamadas": 19,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.007162,
-    "claude-sonnet-5-5": 0.06599
+    "claude-haiku-5-5": 0.009046,
+    "claude-sonnet-5-5": 0.040791
    }
   },
-  "avisos": []
+  "avisos": [
+   "triagem interrompida: teto diário de US$ 1.50 atingido"
+  ]
  },
  "custo": {
-  "hoje_usd": 1.4548,
-  "mes_usd": 5.8285,
+  "hoje_usd": 1.5047,
+  "mes_usd": 5.8783,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
