@@ -1,31 +1,30 @@
 {
- "ultima_rodada": "2026-12-08T18:00:06-03:00",
- "janela_horas": 3,
- "ultima_coleta_completa": "2026-12-08T16:30:06-03:00",
- "duracao_s": 244,
+ "ultima_rodada": "2026-12-08T18:30:06-03:00",
+ "janela_horas": 4,
+ "ultima_coleta_completa": "2026-12-08T18:30:06-03:00",
+ "duracao_s": 172,
  "coleta": {
-  "janela_horas": 3,
-  "buscas": 34,
-  "itens_brutos": 129,
-  "itens_unicos": 99,
-  "completa": false,
-  "novos": 17,
-  "descartes_filtro": 5
+  "janela_horas": 4,
+  "buscas": 35,
+  "itens_brutos": 162,
+  "itens_unicos": 132,
+  "completa": true,
+  "novos": 20,
+  "descartes_filtro": 3
  },
  "triagem": {
   "executada": true,
-  "na_fila": 158,
+  "na_fila": 178,
   "passaram_passo1": 0,
   "lidas_passo2": 0,
   "eventos_extraidos": 0,
   "eventos_decididos": 1,
-  "pendentes": 158,
+  "pendentes": 178,
   "custo_rodada_usd": 0.0,
   "chamadas": 0,
   "custo_por_modelo_usd": {}
  },
  "avisos": [
-  "busca 'apagão \"sem energia\" OR \"sem luz\" milhares': 404 Client Error: Not Found for url: https://news.google.com/rss/search?q=apag%C",
   "triagem interrompida: teto diário de US$ 1.50 atingido"
  ]
 }
