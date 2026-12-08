@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T08:33:40-03:00",
+ "gerado_em": "2026-12-08T09:06:49-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -929,8 +929,8 @@
    "id": "e58263adaace",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Capivari transborda e causa 50 pontos de alagamento em Capivari (SP)",
-   "resumo": "O Rio Capivari chegou a 4,48 m às 11h de 07/12, acima da cota de extravasamento de 2,35 m, e a cidade registra 50 pontos de alagamento. A Defesa Civil pede que moradores de áreas de risco deixem as casas imediatamente, e as aulas da rede municipal foram suspensas até quarta-feira (9).",
+   "titulo": "Rio Capivari transborda e deixa 50 pontos de alagamento em Capivari (SP)",
+   "resumo": "O Rio Capivari chegou a 4,48 m na medição das 11h de 7/12, acima da cota de extravasamento de 2,35 m, com 50 pontos de alagamento na cidade. A Defesa Civil pediu que moradores de áreas de risco deixem as casas imediatamente e as aulas da rede municipal foram suspensas até quarta (9).",
    "gravidade": 4,
    "urgencia": "imediata",
    "municipio": "Capivari",
@@ -942,26 +942,34 @@
    "corpo_hidrico": "Rio Capivari",
    "data_evento": "2026-12-07",
    "indicadores": {
-    "mortes": 0,
+    "mortes": 1,
     "desaparecidos": 0,
     "desabrigados_ou_desalojados": 620,
     "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
-    "evacuacao": true,
+    "evacuacao": false,
     "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
+    "abastecimento_interrompido": true,
+    "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
-   "atualizado_em": "2026-12-08T08:33:40-03:00",
+   "atualizado_em": "2026-12-08T09:04:16-03:00",
    "outros_locais": null,
-   "n_fontes": 55,
-   "n_veiculos": 33,
+   "n_fontes": 56,
+   "n_veiculos": 34,
    "fonte_unica": false,
-   "com_evidencia": 54,
-   "com_texto": 52,
+   "com_evidencia": 55,
+   "com_texto": 53,
    "fontes": [
+    {
+     "titulo": "Após chuvas, cidades do interior de SP estão alagadas e centenas ficam desalojados",
+     "veiculo": "O GLOBO",
+     "url": "https://oglobo.globo.com/brasil/sao-paulo/noticia/2026/12/08/apos-chuvas-cidades-do-interior-de-sp-estao-alagadas-e-centenas-ficam-desabrigados.ghtml",
+     "publicado_rss": "2026-12-08T11:51:10+00:00",
+     "visto_em": "2026-12-08T09:00:05-03:00",
+     "evidencia": "Em Tarumã, uma mulher morreu após ter o carro arrastado pela correnteza."
+    },
     {
      "titulo": "Sampi Campinas: Estado envia ajuda humanitária a seis cidades atingidas por chuva",
      "veiculo": "sampi.net.br",
@@ -3456,6 +3464,116 @@
    ]
   },
   {
+   "id": "a7ed8210d659",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Defesa Civil Nacional reconhece emergência por estiagem e seca em 19 municípios do Nordeste",
+   "resumo": "A Secretaria Nacional de Proteção e Defesa Civil reconheceu situação de emergência em 19 municípios de AL, CE, PB, RN e SE, 15 por estiagem e 4 por seca, pela Portaria nº 4.339, publicada no DOU em 8/12/2026. Os decretos municipais são de 29/10 a 18/11/2026, e o ato não informa recursos nem medidas de assistência.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": null,
+   "uf": null,
+   "cod_ibge": null,
+   "lat": null,
+   "lon": null,
+   "localizacao": "sem localização",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-08",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-08T09:00:05-03:00",
+   "atualizado_em": "2026-12-08T09:04:48-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Defesa Civil Nacional reconhece emergência por estiagem e seca em 19 municípios de cinco estados",
+     "veiculo": "atlaspublico.com.br",
+     "url": "https://atlaspublico.com.br/noticias/defesa-civil-nacional-reconhece-emergencia-por-estiagem-e-108523",
+     "publicado_rss": "2026-12-08T11:23:12+00:00",
+     "visto_em": "2026-12-08T09:00:05-03:00",
+     "evidencia": "A Secretaria Nacional de Proteção e Defesa Civil reconheceu situação de emergência em 19 municípios de Alagoas, Ceará, Paraíba, Rio Grande do Norte e Sergipe."
+    }
+   ]
+  },
+  {
+   "id": "a676bcb31054",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Paraíba chega a 101 cidades em situação de emergência, 100 por estiagem",
+   "resumo": "A Defesa Civil Nacional atualizou os dados e a Paraíba chegou a 101 cidades em situação de emergência, 100 delas por falta de chuvas e uma por deslizamentos. São José do Bonfim e São José dos Cordeiros foram as últimas a entrar na lista, o que permite pedir apoio da União, inclusive para abastecimento de água.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "São José do Bonfim",
+   "uf": "PB",
+   "cod_ibge": "2514602",
+   "lat": -7.1493,
+   "lon": -37.3009,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T18:00:06-03:00",
+   "atualizado_em": "2026-12-08T09:04:37-03:00",
+   "outros_locais": [],
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Paraíba chega a 101 cidades em situação de emergência",
+     "veiculo": "PB Hoje",
+     "url": "https://pbhoje.com.br/2026/12/cidades-situacao-emergencia-estadual/",
+     "publicado_rss": "2026-12-08T11:26:04+00:00",
+     "visto_em": "2026-12-08T09:00:05-03:00",
+     "evidencia": "A Paraíba chegou a 101 cidades em situação de emergência nesta segunda-feira (7), segundo dados atualizados pela Defesa Civil Nacional."
+    },
+    {
+     "titulo": "Seca se agrava na Paraíba e 100 municípios já estão em situação de emergência por escassez hídrica",
+     "veiculo": "BigPB",
+     "url": "https://bigpb.com.br/seca-se-agrava-na-paraiba-e-100-municipios-ja-estao-em-situacao-de-emergencia-por-escassez-hidrica/",
+     "publicado_rss": "2026-12-07T22:14:57+00:00",
+     "visto_em": "2026-12-07T19:30:05-03:00",
+     "evidencia": "A estiagem prolongada no interior da Paraíba levou 100 municípios do estado a decretarem situação de emergência devido aos efeitos da seca e da escassez hídrica."
+    },
+    {
+     "titulo": "Paraíba alcança 100 cidades em situação de emergência por causa da estiagem",
+     "veiculo": "R7",
+     "url": "https://noticias.r7.com/paraiba/portal-correio/paraiba-alcanca-100-cidades-em-situacao-de-emergencia-por-causa-da-estiagem-07122026/",
+     "publicado_rss": "2026-12-07T20:51:15+00:00",
+     "visto_em": "2026-12-07T18:00:06-03:00",
+     "evidencia": "Nesta segunda-feira (7), a Paraíba chegou a marca de 101 cidades em situação de emergência por causa de destares naturais."
+    }
+   ]
+  },
+  {
    "id": "eaf3ccc88afb",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -3554,61 +3672,6 @@
      "publicado_rss": "2026-12-07T14:57:22+00:00",
      "visto_em": "2026-12-07T12:00:05-03:00",
      "evidencia": "já são 23 municípios em situação de emergência"
-    }
-   ]
-  },
-  {
-   "id": "a676bcb31054",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Paraíba chega a 101 cidades em situação de emergência, 100 por estiagem",
-   "resumo": "A Defesa Civil Nacional atualizou os dados e a Paraíba chegou a 101 cidades em situação de emergência, 100 delas por falta de chuvas e uma por deslizamentos. São José do Bonfim e São José dos Cordeiros foram as últimas a entrar na lista, o que permite pedir apoio da União, inclusive para abastecimento de água.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "São José do Bonfim",
-   "uf": "PB",
-   "cod_ibge": "2514602",
-   "lat": -7.1493,
-   "lon": -37.3009,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T18:00:06-03:00",
-   "atualizado_em": "2026-12-08T07:22:02-03:00",
-   "outros_locais": [],
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Seca se agrava na Paraíba e 100 municípios já estão em situação de emergência por escassez hídrica",
-     "veiculo": "BigPB",
-     "url": "https://bigpb.com.br/seca-se-agrava-na-paraiba-e-100-municipios-ja-estao-em-situacao-de-emergencia-por-escassez-hidrica/",
-     "publicado_rss": "2026-12-07T22:14:57+00:00",
-     "visto_em": "2026-12-07T19:30:05-03:00",
-     "evidencia": "A estiagem prolongada no interior da Paraíba levou 100 municípios do estado a decretarem situação de emergência devido aos efeitos da seca e da escassez hídrica."
-    },
-    {
-     "titulo": "Paraíba alcança 100 cidades em situação de emergência por causa da estiagem",
-     "veiculo": "R7",
-     "url": "https://noticias.r7.com/paraiba/portal-correio/paraiba-alcanca-100-cidades-em-situacao-de-emergencia-por-causa-da-estiagem-07122026/",
-     "publicado_rss": "2026-12-07T20:51:15+00:00",
-     "visto_em": "2026-12-07T18:00:06-03:00",
-     "evidencia": "Nesta segunda-feira (7), a Paraíba chegou a marca de 101 cidades em situação de emergência por causa de destares naturais."
     }
    ]
   },
@@ -4409,294 +4472,145 @@
    ]
   },
   {
-   "id": "6ea4d1b3d496",
+   "id": "8ead22e978ee",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Erosão do Ribeirão dos Motas força cinco famílias a deixar casas em Guaratinguetá (SP)",
-   "resumo": "A chuva forte de segunda-feira (7) causou alagamentos, deslizamentos e erosão às margens do Ribeirão dos Motas, no Jardim Tamandaré, em Guaratinguetá. Cinco famílias deixaram as casas preventivamente e a Prefeitura prevê aluguel social.",
+   "titulo": "Chuva forte alaga ruas e casas no bairro Santa Cecília, em Rio Branco (AC)",
+   "resumo": "A chuva da tarde de 3 de dezembro inundou várias ruas e casas do bairro Santa Cecília, em Rio Branco. Moradores atribuem o agravamento a obra de pavimentação da Prefeitura que teria rompido a rede de água.",
    "gravidade": 3,
    "urgencia": "imediata",
-   "municipio": "Guaratinguetá",
-   "uf": "SP",
-   "cod_ibge": "3518404",
-   "lat": -22.7935,
-   "lon": -45.2328,
-   "localizacao": "município",
-   "corpo_hidrico": "Ribeirão dos Motas",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 5,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-08T08:00:04-03:00",
-   "atualizado_em": "2026-12-08T08:03:21-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Chuva forte provoca quedas de árvores, alagamentos e deslizamentos no Vale do Paraíba",
-     "veiculo": "www.band.com.br",
-     "url": "https://www.band.com.br/nacional/sp/vale-do-paraiba/chuva-forte-provoca-quedas-de-arvores-alagamentos-e-deslizamentos-no-vale-do-paraiba",
-     "publicado_rss": "2026-12-08T10:43:29+00:00",
-     "visto_em": "2026-12-08T08:00:04-03:00",
-     "evidencia": "Cinco famílias precisaram deixar suas casas preventivamente."
-    }
-   ]
-  },
-  {
-   "id": "3b954a42b490",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga imóveis e vias e desaloja família em Campinas (SP)",
-   "resumo": "A chuva entre 6 e 7/12 causou alagamentos, queda de árvores e um imóvel em risco em Campinas, e a cheia do Rio Atibaia voltou a atingir moradias em Sousas. Uma família de três pessoas ficou desalojada no Jardim Campineiro, e a Prefeitura fechou 20 parques após acumulado acima de 80 mm em 72 horas.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Campinas",
-   "uf": "SP",
-   "cod_ibge": "3509502",
-   "lat": -22.8838,
-   "lon": -47.0438,
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "cod_ibge": "1200401",
+   "lat": -10.0661,
+   "lon": -68.3711,
    "localizacao": "município",
    "corpo_hidrico": null,
-   "data_evento": "2026-12-07",
+   "data_evento": "2026-12-03",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 57,
+    "desabrigados_ou_desalojados": 0,
     "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
     "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
+    "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-07T09:30:05-03:00",
-   "atualizado_em": "2026-12-08T08:03:15-03:00",
+   "primeiro_visto_em": "2026-12-03T21:00:04-03:00",
+   "atualizado_em": "2026-12-08T09:04:32-03:00",
    "outros_locais": null,
-   "n_fontes": 8,
-   "n_veiculos": 5,
+   "n_fontes": 11,
+   "n_veiculos": 6,
    "fonte_unica": false,
-   "com_evidencia": 8,
-   "com_texto": 7,
+   "com_evidencia": 11,
+   "com_texto": 11,
    "fontes": [
     {
-     "titulo": "Temporais ainda podem atingir o interior de SP nesta terça",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporais-ainda-podem-atingir-o-interior-de-sp-nesta-terca/",
-     "publicado_rss": "2026-12-08T10:52:01+00:00",
-     "visto_em": "2026-12-08T08:00:04-03:00",
-     "evidencia": "Os rios Piracicaba e Capivari transbordaram, inundaram ruas, avenidas e imóveis e obrigaram famílias a deixarem suas casas."
+     "titulo": "Rio Acre sobe 73 centímetros em 24 horas e chega a 5,58 metros em Rio Branco",
+     "veiculo": "ac24horas",
+     "url": "https://ac24horas.com/2026/12/08/rio-acre-sobe-73-centimetros-em-24-horas-e-chega-a-558-metros-em-rio-branco/",
+     "publicado_rss": "2026-12-08T11:47:05+00:00",
+     "visto_em": "2026-12-08T09:00:05-03:00",
+     "evidencia": "O manancial permanece distante das cotas de alerta e de transbordamento, estabelecidas em 13,50 metros e 14 metros, respectivamente."
     },
     {
-     "titulo": "Chuva na região de Campinas é ‘histórica’, diz Defesa Civil",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/chuva-na-regiao-de-campinas-e-historica-diz-defesa-civil/",
-     "publicado_rss": "2026-12-07T23:53:39+00:00",
-     "visto_em": "2026-12-07T21:30:06-03:00",
-     "evidencia": "Chuvas atingiram ao menos 17 cidades das regiões de Campinas e Piracicaba e afetaram mais de 2 mil pessoas"
+     "titulo": "Davi Friale prevê semana de calor e chuvas no Acre; Rio Juruá se aproxima da cota de alerta.",
+     "veiculo": "Juruá 24 horas",
+     "url": "https://jurua24horas.com/noticia/davi-friale-preve-semana-de-calor-e-chuvas-no-acre-rio-jurua-se-aproxima-da-cota-de-alerta",
+     "publicado_rss": "2026-12-07T21:04:12+00:00",
+     "visto_em": "2026-12-07T18:30:06-03:00",
+     "evidencia": "Já em Rio Branco, o Rio Acre ultrapassou a marca de cinco metros, movimento que, segundo Friale, já estava previsto devido às precipitações ocorridas na parte alta da bacia."
     },
     {
-     "titulo": "Chuva em Campinas fecha 20 parques e alaga cidades da região",
-     "veiculo": "Diário de São Paulo",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05OFJqSE0zMjRSenNiaU9JYkp2Q28wOUhHNWFHY2U3ZTBnOXhqeWNxTnA1ZmIzWUdWSG9lalVsY2ZSRkpSbFZZRXY1dzRWbVRGRHB3LVlqSXZ2UzBQU1hGdG8tVllDM1dTeGh0ZlBsUktLTEh4Z3FwcE5MYUQxZm_SAX9BVV95cUxNOThSakhNMzI0UnpzYmlPSWJKdkNvMDlIRzVhR2NlN2UwZzl4anljcU5wNWZiM1lHVkhvZWpVbGNmUkZKUmxWWUV2NXc0Vm1URkRwdy1Zakl2dlMwUFNYRnRvLVZZQzNXU3hodGZQbFJLS0xIeGdxcHBOTGFEMWZv?oc=5",
-     "publicado_rss": "2026-12-07T22:38:02+00:00",
-     "visto_em": "2026-12-07T21:00:06-03:00",
-     "evidencia": "Chuva em Campinas fecha 20 parques e alaga cidades da região"
+     "titulo": "Rio Acre volta a subir após mínima histórica e Defesa Civil reforça preparação para possíveis enchentes em Rio Branco",
+     "veiculo": "Jornal Opinião",
+     "url": "https://jornalopiniao.net/rio-acre-volta-a-subir-apos-minima-historica-e-defesa-civil-reforca-preparacao-para-possiveis-enchentes-em-rio-branco/",
+     "publicado_rss": "2026-12-07T19:49:14+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": "Entre domingo (6) e segunda-feira (7), o nível das águas subiu aproximadamente 98 centímetros, indicando uma tendência de elevação."
     },
     {
-     "titulo": "Rios da região de Campinas e Piracicaba atingem faixa de extravasamento após fortes chuvas",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/89681/rios-da-regiao-de-campinas-e-piracicaba-atingem-faixa-de-extravasamento-apos-fortes-chuvas",
-     "publicado_rss": "2026-12-07T22:58:26+00:00",
-     "visto_em": "2026-12-07T20:30:06-03:00",
-     "evidencia": "Sumaré (SP), o nível do Ribeirão Quilombo passou de 1,85 metros para 3,79 metros entre domingo e segunda-feira."
+     "titulo": "Rio Acre sobe quase um metro em 24 horas e ultrapassa os 4 metros em Rio Branco",
+     "veiculo": "A Gazeta do Acre",
+     "url": "https://agazetadoacre.com/2026/12/noticias/geral/rio-acre-sobe-quase-um-metro-em-24-horas-e-atinge-485-metros-em-rio-branco/",
+     "publicado_rss": "2026-12-07T15:33:03+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "O rio permanece bem abaixo dos limites críticos estabelecidos pela Defesa Civil, que são de 13,50 metros para a cota de alerta e de 14,00 metros para a cota de transbordo."
     },
     {
-     "titulo": "Chuva alaga casa, vias, desaloja família e derruba árvores",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/chuva-alaga-casa-vias-desaloja-familia-e-derruba-arvores//amp",
-     "publicado_rss": "2026-12-07T16:34:35+00:00",
-     "visto_em": "2026-12-07T14:00:05-03:00",
-     "evidencia": "No Jardim Campineiro, a Defesa Civil identificou uma família formada por uma gestante e duas crianças que ficou desabrigada em razão do alagamento."
-    },
-    {
-     "titulo": "Sampi Campinas: Chuva deixa gestante e duas crianças desabrigadas em Campinas",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/campinas/noticias/3023719/campinas/2026/12/chuva-deixa-gestante-e-duas-criancas-desabrigadas-em-campinas",
-     "publicado_rss": "2026-12-07T16:17:06+00:00",
-     "visto_em": "2026-12-07T14:00:05-03:00",
-     "evidencia": "A água avançou sobre residências na região do Beco Mokarzel, área que historicamente sofre com as cheias do rio."
-    },
-    {
-     "titulo": "Chuva provoca alagamentos, quedas de árvores e fecha 20 parques em Campinas; trânsito tem bloqueio de vias",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/campinas/chuva-provoca-alagamentos-quedas-de-arvores-e-fecha-20-parques-em-campinas-transito-tem-bloqueio-de-vias/",
-     "publicado_rss": "2026-12-07T12:42:43+00:00",
+     "titulo": "Rio Acre sobe 98 centímetros em 24 horas e alcança 4,85 metros em Rio Branco nesta segunda (7)",
+     "veiculo": "Ecos da Notícia",
+     "url": "https://ecosdanoticia.net/2026/12/rio-acre-sobe-98-centimetros-em-24-horas-e-alcanca-485-metros-em-rio-branco-nesta-segunda-7/",
+     "publicado_rss": "2026-12-07T12:18:37+00:00",
      "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "A chuva provocou sete ocorrências em Campinas até a manhã desta segunda-feira (7), incluindo quedas de árvores, alagamentos e um imóvel em situação de risco."
+     "evidencia": "O nível do Rio Acre subiu 98 centímetros em 24 horas e alcançou 4,85 metros às 5h36 desta segunda-feira (7), em Rio Branco."
     },
     {
-     "titulo": "Chuva causa alagamentos, derruba árvores e fecha 20 parques",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/chuva-causa-alagamentos-derruba-arvores-e-fecha-20-parques/",
-     "publicado_rss": "2026-12-07T11:20:00+00:00",
+     "titulo": "Rio Acre sobe 98 centímetros em 24 horas e chega a 4,85 metros nesta segunda-feira",
+     "veiculo": "ac24horas",
+     "url": "https://ac24horas.com/2026/12/07/rio-acre-sobe-98-centimetros-em-24-horas-e-chega-a-485-metros-nesta-segunda-feira/",
+     "publicado_rss": "2026-12-07T12:07:35+00:00",
      "visto_em": "2026-12-07T09:30:05-03:00",
-     "evidencia": "Até as 8h desta segunda-feira, a Prefeitura havia registrado sete ocorrências relacionadas à chuva:"
+     "evidencia": "O nível do Rio Acre continua subindo na capital acreana e atingiu a marca de 4,85 metros às 5h36 desta segunda-feira, 7, segundo o boletim divulgado pela Defesa Civil Municipal de Rio Branco."
+    },
+    {
+     "titulo": "Chuvas no interior elevam nível do Rio Acre em quase um metro em 24 horas",
+     "veiculo": "Ecos da Notícia",
+     "url": "https://ecosdanoticia.net/2026/12/chuvas-no-interior-elevam-nivel-do-rio-acre-em-quase-um-metro-em-24-horas/",
+     "publicado_rss": "2026-12-06T12:29:07+00:00",
+     "visto_em": "2026-12-06T10:30:06-03:00",
+     "evidencia": "O nível do Rio Acre apresentou uma elevação acentuada de 97 centímetros no intervalo de apenas 24 horas em Rio Branco"
+    },
+    {
+     "titulo": "Rio Acre sobe quase um metro em 24 horas e chega a 3,87 metros em Rio Branco",
+     "veiculo": "ac24horas",
+     "url": "https://ac24horas.com/2026/12/06/rio-acre-sobe-quase-um-metro-em-24-horas-e-chega-a-387-metros-em-rio-branco/",
+     "publicado_rss": "2026-12-06T11:40:42+00:00",
+     "visto_em": "2026-12-06T10:30:06-03:00",
+     "evidencia": "O nível do Rio Acre voltou a subir na capital acreana e atingiu 3,87 metros às 6h12 deste domingo, 6, segundo o boletim divulgado pela Defesa Civil Municipal de Rio Branco."
+    },
+    {
+     "titulo": "Rio Acre sobe e chega a 2,90 metros em Rio Branco neste sábado",
+     "veiculo": "YacoNews",
+     "url": "https://yaconews.com/acre/rio-acre-sobe-nivel-rio-branco/",
+     "publicado_rss": "2026-12-05T12:54:11+00:00",
+     "visto_em": "2026-12-05T10:00:07-03:00",
+     "evidencia": "O nível do Rio Acre apresentou elevação e atingiu 2,90 metros na manhã deste sábado (5), em Rio Branco."
+    },
+    {
+     "titulo": "Chuvas passam de 100 mm no interior e nível do Rio Acre pode ultrapassar 5 metros até domingo",
+     "veiculo": "Ecos da Notícia",
+     "url": "https://ecosdanoticia.net/2026/12/chuvas-passam-de-100-mm-no-interior-e-nivel-do-rio-acre-pode-ultrapassar-5-metros-ate-domingo/",
+     "publicado_rss": "2026-12-04T21:35:15+00:00",
+     "visto_em": "2026-12-04T19:00:05-03:00",
+     "evidencia": "Em Rio Branco, o manancial registrava 2,92 metros por volta das 15h desta sexta-feira, 4, podendo superar os cinco metros até domingo, 6."
+    },
+    {
+     "titulo": "Moradores do bairro Santa Cecília sofrem com alagamentos após forte chuva em Rio Branco",
+     "veiculo": "Jornal Opinião",
+     "url": "https://jornalopiniao.net/moradores-do-bairro-santa-cecilia-sofrem-com-alagamentos-apos-forte-chuva-em-rio-branco/",
+     "publicado_rss": "2026-12-03T23:18:12+00:00",
+     "visto_em": "2026-12-03T21:00:04-03:00",
+     "evidencia": "Várias casas foram inundadas, causando transtornos e prejuízos aos moradores."
     }
    ]
   },
   {
-   "id": "58c810bdb1b8",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Chuva alaga ruas e eleva rio em Itupeva (SP); aulas suspensas em quatro escolas",
-   "resumo": "A Prefeitura de Itupeva suspendeu aulas em quatro escolas municipais nesta segunda-feira (7) por causa das chuvas, de pontos de alagamento e da elevação do nível do rio. A prefeitura monitora a situação e a suspensão pode ser prorrogada.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Itupeva",
-   "uf": "SP",
-   "cod_ibge": "3524006",
-   "lat": -23.1465,
-   "lon": -47.0684,
-   "localizacao": "município",
-   "corpo_hidrico": "rio (não nomeado)",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T15:00:07-03:00",
-   "atualizado_em": "2026-12-08T07:33:40-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Prefeitura de Itupeva suspende aulas devido à alta do nível do rio",
-     "veiculo": "Novo Dia Notícias",
-     "url": "https://novodianoticias.com.br/2026/12/prefeitura-de-itupeva-suspende-aulas-devido-a-alta-do-nivel-do-rio/",
-     "publicado_rss": "2026-12-08T10:03:38+00:00",
-     "visto_em": "2026-12-08T07:30:04-03:00",
-     "evidencia": "Ruas das regiões afetadas apresentam pontos de acúmulo de água, dificultando o acesso de pais, alunos e funcionários às unidades escolares."
-    },
-    {
-     "titulo": "Itupeva suspende aulas em unidades escolares devido a rio",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/jundiai/noticias/amp/3023740/regiao/2026/12/itupeva-suspende-aulas-em-unidades-escolares-devido-a-rio",
-     "publicado_rss": "2026-12-07T17:39:04+00:00",
-     "visto_em": "2026-12-07T16:00:06-03:00",
-     "evidencia": "Ruas das regiões afetadas apresentam pontos de acúmulo de água, dificultando o acesso de pais, alunos e funcionários às unidades escolares."
-    },
-    {
-     "titulo": "Itupeva suspende aulas em quatro escolas após chuvas e elevação do nível do rio",
-     "veiculo": "Tribuna de Jundiaí",
-     "url": "https://tribunadejundiai.com.br/cidades/itupeva/suspensao-aulas-itupeva/",
-     "publicado_rss": "2026-12-07T17:40:42+00:00",
-     "visto_em": "2026-12-07T15:00:07-03:00",
-     "evidencia": "A decisão ocorre devido às chuvas, aos pontos de alagamento e à elevação do nível do rio."
-    }
-   ]
-  },
-  {
-   "id": "fc767459ecc8",
-   "secao": "desastres",
-   "tipo_evento": "deslizamento",
-   "titulo": "Deslizamento interdita a RJ-157 em Barra Mansa (RJ)",
-   "resumo": "Um deslizamento de terra no bairro Km 4, em Barra Mansa, interditou totalmente um trecho da RJ-157 na noite de domingo (6). A via segue bloqueada, com desobstrução prevista para a manhã de segunda (7), e outras rodovias da região também têm bloqueios após as chuvas.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Barra Mansa",
-   "uf": "RJ",
-   "cod_ibge": "3300407",
-   "lat": -22.5058,
-   "lon": -44.1883,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T07:30:04-03:00",
-   "atualizado_em": "2026-12-08T07:19:30-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Chuvas provocam interdições e afetam rodovias do Sul Fluminense",
-     "veiculo": "www.correiodamanha.com.br",
-     "url": "https://www.correiodamanha.com.br/sul-fluminense/cidades/2026/12/amp/341538-chuvas-provocam-interdicoes-e-afetam-rodovias-do-sul-fluminense.html",
-     "publicado_rss": "2026-12-08T03:01:00+00:00",
-     "visto_em": "2026-12-08T07:00:06-03:00",
-     "evidencia": "A RJ-157, que liga Barra Mansa a Bananal, em São Paulo, está totalmente bloqueada desde a noite de domingo (6), quando um deslizamento de grandes proporções atingiu a rodovia na altura do bairro Km 4."
-    },
-    {
-     "titulo": "Chuvas interditam rodovias e deixam trechos em meia pista no Sul do estado",
-     "veiculo": "Agenda do Poder",
-     "url": "https://agendadopoder.com.br/rj-151-rj-157-chuvas/",
-     "publicado_rss": "2026-12-07T20:28:00+00:00",
-     "visto_em": "2026-12-07T18:00:06-03:00",
-     "evidencia": "Na RJ-157, o deslizamento ocorreu na noite de domingo (6), na altura do bairro Km 4."
-    },
-    {
-     "titulo": "VÍDEO: Deslizamento de terra interdita a RJ-157 em Barra Mansa após chuva",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/07/video-deslizamento-de-terra-interdita-a-rj-157-em-barra-mansa-apos-chuva.ghtml",
-     "publicado_rss": "2026-12-07T10:22:02+00:00",
-     "visto_em": "2026-12-07T07:30:04-03:00",
-     "evidencia": "Um trecho da RJ-157, rodovia que liga Barra Mansa (RJ) a Bananal (SP), foi totalmente interditado na noite de domingo (6) após um deslizamento de terra atingir o bairro Km 4."
-    }
-   ]
-  },
-  {
-   "id": "2b21bf3da082",
+   "id": "e21562c0429e",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga ruas do bairro Tirol, no Barreiro, em Belo Horizonte",
-   "resumo": "A forte chuva na tarde de 7/12 provocou alagamentos em ruas do bairro Tirol, na região do Barreiro, em Belo Horizonte, segundo vídeos de moradores. Mais cedo, a Defesa Civil havia emitido alerta de chuvas intensas com risco de enxurradas e alagamentos para o Barreiro.",
+   "titulo": "Chuva de 92 mm causa alagamentos e deslizamentos em Jundiaí e interrompe água em Salto (SP)",
+   "resumo": "Jundiaí registrou 92 mm de chuva em 12 horas, com alagamentos, quedas de árvores e deslizamentos que atingiram duas residências, sem vítimas. Em Salto, a inundação atingiu a ETA Jabor e o SAAE interrompeu o abastecimento na região noroeste.",
    "gravidade": 3,
    "urgencia": "imediata",
-   "municipio": "Belo Horizonte",
-   "uf": "MG",
-   "cod_ibge": "3106200",
-   "lat": -19.9027,
-   "lon": -43.96,
+   "municipio": "Jundiaí",
+   "uf": "SP",
+   "cod_ibge": "3525904",
+   "lat": -23.1946,
+   "lon": -46.913,
    "localizacao": "município",
    "corpo_hidrico": null,
    "data_evento": "2026-12-07",
@@ -4709,41 +4623,57 @@
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-07T18:00:06-03:00",
-   "atualizado_em": "2026-12-08T07:18:29-03:00",
+   "primeiro_visto_em": "2026-12-07T12:00:05-03:00",
+   "atualizado_em": "2026-12-08T09:04:21-03:00",
    "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 2,
+   "n_fontes": 5,
+   "n_veiculos": 4,
    "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
+   "com_evidencia": 5,
+   "com_texto": 5,
    "fontes": [
     {
-     "titulo": "Alagamentos no Tirol, em BH, após forte chuva; veja vídeos",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios-veja-video/",
-     "publicado_rss": "2026-12-08T08:38:07+00:00",
-     "visto_em": "2026-12-08T07:00:06-03:00",
-     "evidencia": "Uma forte chuva atingiu Belo Horizonte na tarde desta segunda-feira (7/12), resultando em alagamentos nas ruas do bairro Tirol, localizado na região do Barreiro."
+     "titulo": "Jundiaí registra 92 mm de chuva em 12 horas. Força-tarefa atua em diversos pontos da cidade",
+     "veiculo": "TVTEC Jundiaí",
+     "url": "https://tvtecjundiai.com.br/news/2026/12/08/jundiai-registra-92-mm-de-chuva-em-12-horas-forca-tarefa-atua-em-diversos-pontos-da-cidade/",
+     "publicado_rss": "2026-12-08T11:53:00+00:00",
+     "visto_em": "2026-12-08T09:00:05-03:00",
+     "evidencia": "De acordo com a Defesa Civil, Jundiaí registrou 92 milímetros de chuva nas últimas 12 horas, sendo o Jardim Tamoio o bairro com maior volume de precipitação."
     },
     {
-     "titulo": "Temporal em BH causa alagamentos no Tirol, no Barreiro; assista!",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/7/temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios-veja-video",
-     "publicado_rss": "2026-12-07T20:39:08+00:00",
+     "titulo": "Chuva provoca alagamentos, deslizamentos e interdições em Jundiaí",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/jundiai/noticias/amp/3023777/jundiai/2026/12/chuva-provoca-alagamentos-deslizamentos-e-interdicoes-em-jundiai",
+     "publicado_rss": "2026-12-07T19:49:23+00:00",
      "visto_em": "2026-12-07T18:00:06-03:00",
-     "evidencia": "A forte chuva que atinge Belo Horizonte na tarde desta segunda-feira (7/12) provocou alagamentos em ruas do bairro Tirol, na região do Barreiro."
+     "evidencia": "A chuva que atingiu a Região Metropolitana de Jundiaí (RMJ) entre a noite de domingo (6) e a manhã de segunda provocou alagamentos, transbordamento de rios, deslizamentos de terra, quedas de árvores e danos em imóveis."
     },
     {
-     "titulo": "VÍDEO: temporal no Barreiro, em BH, provoca alagamentos e transforma ruas do Tirol em rios",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/7/video-temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios",
-     "publicado_rss": "2026-12-07T20:39:08+00:00",
-     "visto_em": "2026-12-07T18:00:06-03:00",
-     "evidencia": "provocou alagamentos em ruas do bairro Tirol, na região do Barreiro"
+     "titulo": "JJ: Chuva provoca alagamentos, deslizamentos e interdições em Jundiaí",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/jundiai/noticias/3023777/jundiai/2026/12/chuva-provoca-alagamentos-deslizamentos-e-interdicoes-em-jundiai",
+     "publicado_rss": "2026-12-07T19:49:23+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": "Em Jundiaí, o volume chegou a 92 milímetros em 12 horas, segundo a Defesa Civil."
+    },
+    {
+     "titulo": "Chuvas intensas provocam alagamentos e deslizamentos em cidades da região",
+     "veiculo": "TVS+ SBT",
+     "url": "https://www.tvsmais.com.br/chuvas-intensas-provocam-alagamentos-e-deslizamentos-em-cidades-da-regiao/",
+     "publicado_rss": "2026-12-07T19:32:30+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": "As fortes chuvas que atingiram a região na madrugada desta segunda-feira (7) provocaram alagamentos, quedas de árvores e deslizamentos em Jundiaí, Sorocaba e Salto."
+    },
+    {
+     "titulo": "Chuva em Jundiaí: confira os locais com registros de alagamentos, quedas de árvores e deslizamentos",
+     "veiculo": "Tribuna de Jundiaí",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/chuva-jundiai-alagamentos-quedas-arvores-dezembro/",
+     "publicado_rss": "2026-12-07T14:04:43+00:00",
+     "visto_em": "2026-12-07T12:00:05-03:00",
+     "evidencia": "Na Rua Benedito Basílio Filho, no Jardim São Camilo, foi registrado movimentação de terra com comprometimento estrutural, sendo que duas residências foram atingidas."
     }
    ]
   },
@@ -4751,8 +4681,8 @@
    "id": "90c5fa7cbe49",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Rio Piracicaba transborda e alaga pontos de Piracicaba (SP)",
-   "resumo": "O Rio Piracicaba chegou a 5,50 metros na Rua do Porto, 80 cm acima da cota de extravasamento, e houve alagamentos em bairros de Piracicaba na manhã de 7/12. O Corumbataí também subiu, e a região da Avenida Beira Rio e da Rua do Porto registra transtornos com a cheia.",
+   "titulo": "Rio Piracicaba transborda e chuva alaga bairros em Piracicaba (SP)",
+   "resumo": "O Rio Piracicaba chegou a 5,50 m na Rua do Porto na manhã de 7/12, 80 cm acima da cota de extravasamento, e córregos transbordaram na zona oeste, com alagamentos e ônibus sem passar. A região da Avenida Beira Rio e da Rua do Porto registra transtornos com a cheia.",
    "gravidade": 3,
    "urgencia": "imediata",
    "municipio": "Piracicaba",
@@ -4766,24 +4696,32 @@
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1062,
+    "desabrigados_ou_desalojados": 35,
     "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
-    "abastecimento_interrompido": true,
+    "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
-   "atualizado_em": "2026-12-08T07:18:09-03:00",
+   "atualizado_em": "2026-12-08T09:04:11-03:00",
    "outros_locais": null,
-   "n_fontes": 58,
+   "n_fontes": 59,
    "n_veiculos": 22,
    "fonte_unica": false,
-   "com_evidencia": 57,
-   "com_texto": 55,
+   "com_evidencia": 58,
+   "com_texto": 56,
    "fontes": [
+    {
+     "titulo": "Tarcísio de Freitas se reúne com prefeitos de cidades atingidas por enchentes nesta terça (8)",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/rmp-regiao-metropolitana-de-piracicaba/tarcisio-de-freitas-se-reune-com-prefeitos-de-cidades-atingidas-por-enchentes-nesta-terca-8/",
+     "publicado_rss": "2026-12-08T11:32:41+00:00",
+     "visto_em": "2026-12-08T09:00:05-03:00",
+     "evidencia": "Em decorrência da elevação dos níveis do Rio Piracicaba e do Ribeirão Piracicamirim, foram registradas inundações em diversos bairros e localidades do município, atingindo aproximadamente 350 residências."
+    },
     {
      "titulo": "Enchentes atingem Piracicaba e cidades da região após fortes chuvas; famílias deixam casas e equipes de emergência são mobilizadas",
      "veiculo": "Portal Dia Dia News",
@@ -5247,6 +5185,345 @@
      "publicado_rss": "2026-12-04T15:00:00+00:00",
      "visto_em": "2026-12-04T12:00:06-03:00",
      "evidencia": "Em aproximadamente duas horas, foram registrados 94,83 milímetros de precipitação, volume que causou enxurradas, arrastou veículos e lixeiras, danificou imóveis e arrancou parte do asfalto da Avenida Armando de Sales Oliveira."
+    }
+   ]
+  },
+  {
+   "id": "6ea4d1b3d496",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Erosão do Ribeirão dos Motas força cinco famílias a deixar casas em Guaratinguetá (SP)",
+   "resumo": "A chuva forte de segunda-feira (7) causou alagamentos, deslizamentos e erosão às margens do Ribeirão dos Motas, no Jardim Tamandaré, em Guaratinguetá. Cinco famílias deixaram as casas preventivamente e a Prefeitura prevê aluguel social.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Guaratinguetá",
+   "uf": "SP",
+   "cod_ibge": "3518404",
+   "lat": -22.7935,
+   "lon": -45.2328,
+   "localizacao": "município",
+   "corpo_hidrico": "Ribeirão dos Motas",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 5,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-08T08:00:04-03:00",
+   "atualizado_em": "2026-12-08T08:03:21-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Chuva forte provoca quedas de árvores, alagamentos e deslizamentos no Vale do Paraíba",
+     "veiculo": "www.band.com.br",
+     "url": "https://www.band.com.br/nacional/sp/vale-do-paraiba/chuva-forte-provoca-quedas-de-arvores-alagamentos-e-deslizamentos-no-vale-do-paraiba",
+     "publicado_rss": "2026-12-08T10:43:29+00:00",
+     "visto_em": "2026-12-08T08:00:04-03:00",
+     "evidencia": "Cinco famílias precisaram deixar suas casas preventivamente."
+    }
+   ]
+  },
+  {
+   "id": "3b954a42b490",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga imóveis e vias e desaloja família em Campinas (SP)",
+   "resumo": "A chuva entre 6 e 7/12 causou alagamentos, queda de árvores e um imóvel em risco em Campinas, e a cheia do Rio Atibaia voltou a atingir moradias em Sousas. Uma família de três pessoas ficou desalojada no Jardim Campineiro, e a Prefeitura fechou 20 parques após acumulado acima de 80 mm em 72 horas.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Campinas",
+   "uf": "SP",
+   "cod_ibge": "3509502",
+   "lat": -22.8838,
+   "lon": -47.0438,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 57,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-07T09:30:05-03:00",
+   "atualizado_em": "2026-12-08T08:03:15-03:00",
+   "outros_locais": null,
+   "n_fontes": 8,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 8,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Temporais ainda podem atingir o interior de SP nesta terça",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporais-ainda-podem-atingir-o-interior-de-sp-nesta-terca/",
+     "publicado_rss": "2026-12-08T10:52:01+00:00",
+     "visto_em": "2026-12-08T08:00:04-03:00",
+     "evidencia": "Os rios Piracicaba e Capivari transbordaram, inundaram ruas, avenidas e imóveis e obrigaram famílias a deixarem suas casas."
+    },
+    {
+     "titulo": "Chuva na região de Campinas é ‘histórica’, diz Defesa Civil",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/chuva-na-regiao-de-campinas-e-historica-diz-defesa-civil/",
+     "publicado_rss": "2026-12-07T23:53:39+00:00",
+     "visto_em": "2026-12-07T21:30:06-03:00",
+     "evidencia": "Chuvas atingiram ao menos 17 cidades das regiões de Campinas e Piracicaba e afetaram mais de 2 mil pessoas"
+    },
+    {
+     "titulo": "Chuva em Campinas fecha 20 parques e alaga cidades da região",
+     "veiculo": "Diário de São Paulo",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05OFJqSE0zMjRSenNiaU9JYkp2Q28wOUhHNWFHY2U3ZTBnOXhqeWNxTnA1ZmIzWUdWSG9lalVsY2ZSRkpSbFZZRXY1dzRWbVRGRHB3LVlqSXZ2UzBQU1hGdG8tVllDM1dTeGh0ZlBsUktLTEh4Z3FwcE5MYUQxZm_SAX9BVV95cUxNOThSakhNMzI0UnpzYmlPSWJKdkNvMDlIRzVhR2NlN2UwZzl4anljcU5wNWZiM1lHVkhvZWpVbGNmUkZKUmxWWUV2NXc0Vm1URkRwdy1Zakl2dlMwUFNYRnRvLVZZQzNXU3hodGZQbFJLS0xIeGdxcHBOTGFEMWZv?oc=5",
+     "publicado_rss": "2026-12-07T22:38:02+00:00",
+     "visto_em": "2026-12-07T21:00:06-03:00",
+     "evidencia": "Chuva em Campinas fecha 20 parques e alaga cidades da região"
+    },
+    {
+     "titulo": "Rios da região de Campinas e Piracicaba atingem faixa de extravasamento após fortes chuvas",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/89681/rios-da-regiao-de-campinas-e-piracicaba-atingem-faixa-de-extravasamento-apos-fortes-chuvas",
+     "publicado_rss": "2026-12-07T22:58:26+00:00",
+     "visto_em": "2026-12-07T20:30:06-03:00",
+     "evidencia": "Sumaré (SP), o nível do Ribeirão Quilombo passou de 1,85 metros para 3,79 metros entre domingo e segunda-feira."
+    },
+    {
+     "titulo": "Chuva alaga casa, vias, desaloja família e derruba árvores",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/chuva-alaga-casa-vias-desaloja-familia-e-derruba-arvores//amp",
+     "publicado_rss": "2026-12-07T16:34:35+00:00",
+     "visto_em": "2026-12-07T14:00:05-03:00",
+     "evidencia": "No Jardim Campineiro, a Defesa Civil identificou uma família formada por uma gestante e duas crianças que ficou desabrigada em razão do alagamento."
+    },
+    {
+     "titulo": "Sampi Campinas: Chuva deixa gestante e duas crianças desabrigadas em Campinas",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/campinas/noticias/3023719/campinas/2026/12/chuva-deixa-gestante-e-duas-criancas-desabrigadas-em-campinas",
+     "publicado_rss": "2026-12-07T16:17:06+00:00",
+     "visto_em": "2026-12-07T14:00:05-03:00",
+     "evidencia": "A água avançou sobre residências na região do Beco Mokarzel, área que historicamente sofre com as cheias do rio."
+    },
+    {
+     "titulo": "Chuva provoca alagamentos, quedas de árvores e fecha 20 parques em Campinas; trânsito tem bloqueio de vias",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/campinas/chuva-provoca-alagamentos-quedas-de-arvores-e-fecha-20-parques-em-campinas-transito-tem-bloqueio-de-vias/",
+     "publicado_rss": "2026-12-07T12:42:43+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "A chuva provocou sete ocorrências em Campinas até a manhã desta segunda-feira (7), incluindo quedas de árvores, alagamentos e um imóvel em situação de risco."
+    },
+    {
+     "titulo": "Chuva causa alagamentos, derruba árvores e fecha 20 parques",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/chuva-causa-alagamentos-derruba-arvores-e-fecha-20-parques/",
+     "publicado_rss": "2026-12-07T11:20:00+00:00",
+     "visto_em": "2026-12-07T09:30:05-03:00",
+     "evidencia": "Até as 8h desta segunda-feira, a Prefeitura havia registrado sete ocorrências relacionadas à chuva:"
+    }
+   ]
+  },
+  {
+   "id": "58c810bdb1b8",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Chuva alaga ruas e eleva rio em Itupeva (SP); aulas suspensas em quatro escolas",
+   "resumo": "A Prefeitura de Itupeva suspendeu aulas em quatro escolas municipais nesta segunda-feira (7) por causa das chuvas, de pontos de alagamento e da elevação do nível do rio. A prefeitura monitora a situação e a suspensão pode ser prorrogada.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Itupeva",
+   "uf": "SP",
+   "cod_ibge": "3524006",
+   "lat": -23.1465,
+   "lon": -47.0684,
+   "localizacao": "município",
+   "corpo_hidrico": "rio (não nomeado)",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T15:00:07-03:00",
+   "atualizado_em": "2026-12-08T07:33:40-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Prefeitura de Itupeva suspende aulas devido à alta do nível do rio",
+     "veiculo": "Novo Dia Notícias",
+     "url": "https://novodianoticias.com.br/2026/12/prefeitura-de-itupeva-suspende-aulas-devido-a-alta-do-nivel-do-rio/",
+     "publicado_rss": "2026-12-08T10:03:38+00:00",
+     "visto_em": "2026-12-08T07:30:04-03:00",
+     "evidencia": "Ruas das regiões afetadas apresentam pontos de acúmulo de água, dificultando o acesso de pais, alunos e funcionários às unidades escolares."
+    },
+    {
+     "titulo": "Itupeva suspende aulas em unidades escolares devido a rio",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/jundiai/noticias/amp/3023740/regiao/2026/12/itupeva-suspende-aulas-em-unidades-escolares-devido-a-rio",
+     "publicado_rss": "2026-12-07T17:39:04+00:00",
+     "visto_em": "2026-12-07T16:00:06-03:00",
+     "evidencia": "Ruas das regiões afetadas apresentam pontos de acúmulo de água, dificultando o acesso de pais, alunos e funcionários às unidades escolares."
+    },
+    {
+     "titulo": "Itupeva suspende aulas em quatro escolas após chuvas e elevação do nível do rio",
+     "veiculo": "Tribuna de Jundiaí",
+     "url": "https://tribunadejundiai.com.br/cidades/itupeva/suspensao-aulas-itupeva/",
+     "publicado_rss": "2026-12-07T17:40:42+00:00",
+     "visto_em": "2026-12-07T15:00:07-03:00",
+     "evidencia": "A decisão ocorre devido às chuvas, aos pontos de alagamento e à elevação do nível do rio."
+    }
+   ]
+  },
+  {
+   "id": "fc767459ecc8",
+   "secao": "desastres",
+   "tipo_evento": "deslizamento",
+   "titulo": "Deslizamento interdita a RJ-157 em Barra Mansa (RJ)",
+   "resumo": "Um deslizamento de terra no bairro Km 4, em Barra Mansa, interditou totalmente um trecho da RJ-157 na noite de domingo (6). A via segue bloqueada, com desobstrução prevista para a manhã de segunda (7), e outras rodovias da região também têm bloqueios após as chuvas.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Barra Mansa",
+   "uf": "RJ",
+   "cod_ibge": "3300407",
+   "lat": -22.5058,
+   "lon": -44.1883,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T07:30:04-03:00",
+   "atualizado_em": "2026-12-08T07:19:30-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Chuvas provocam interdições e afetam rodovias do Sul Fluminense",
+     "veiculo": "www.correiodamanha.com.br",
+     "url": "https://www.correiodamanha.com.br/sul-fluminense/cidades/2026/12/amp/341538-chuvas-provocam-interdicoes-e-afetam-rodovias-do-sul-fluminense.html",
+     "publicado_rss": "2026-12-08T03:01:00+00:00",
+     "visto_em": "2026-12-08T07:00:06-03:00",
+     "evidencia": "A RJ-157, que liga Barra Mansa a Bananal, em São Paulo, está totalmente bloqueada desde a noite de domingo (6), quando um deslizamento de grandes proporções atingiu a rodovia na altura do bairro Km 4."
+    },
+    {
+     "titulo": "Chuvas interditam rodovias e deixam trechos em meia pista no Sul do estado",
+     "veiculo": "Agenda do Poder",
+     "url": "https://agendadopoder.com.br/rj-151-rj-157-chuvas/",
+     "publicado_rss": "2026-12-07T20:28:00+00:00",
+     "visto_em": "2026-12-07T18:00:06-03:00",
+     "evidencia": "Na RJ-157, o deslizamento ocorreu na noite de domingo (6), na altura do bairro Km 4."
+    },
+    {
+     "titulo": "VÍDEO: Deslizamento de terra interdita a RJ-157 em Barra Mansa após chuva",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/07/video-deslizamento-de-terra-interdita-a-rj-157-em-barra-mansa-apos-chuva.ghtml",
+     "publicado_rss": "2026-12-07T10:22:02+00:00",
+     "visto_em": "2026-12-07T07:30:04-03:00",
+     "evidencia": "Um trecho da RJ-157, rodovia que liga Barra Mansa (RJ) a Bananal (SP), foi totalmente interditado na noite de domingo (6) após um deslizamento de terra atingir o bairro Km 4."
+    }
+   ]
+  },
+  {
+   "id": "2b21bf3da082",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga ruas do bairro Tirol, no Barreiro, em Belo Horizonte",
+   "resumo": "A forte chuva na tarde de 7/12 provocou alagamentos em ruas do bairro Tirol, na região do Barreiro, em Belo Horizonte, segundo vídeos de moradores. Mais cedo, a Defesa Civil havia emitido alerta de chuvas intensas com risco de enxurradas e alagamentos para o Barreiro.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Belo Horizonte",
+   "uf": "MG",
+   "cod_ibge": "3106200",
+   "lat": -19.9027,
+   "lon": -43.96,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-07T18:00:06-03:00",
+   "atualizado_em": "2026-12-08T07:18:29-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Alagamentos no Tirol, em BH, após forte chuva; veja vídeos",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios-veja-video/",
+     "publicado_rss": "2026-12-08T08:38:07+00:00",
+     "visto_em": "2026-12-08T07:00:06-03:00",
+     "evidencia": "Uma forte chuva atingiu Belo Horizonte na tarde desta segunda-feira (7/12), resultando em alagamentos nas ruas do bairro Tirol, localizado na região do Barreiro."
+    },
+    {
+     "titulo": "Temporal em BH causa alagamentos no Tirol, no Barreiro; assista!",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/7/temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios-veja-video",
+     "publicado_rss": "2026-12-07T20:39:08+00:00",
+     "visto_em": "2026-12-07T18:00:06-03:00",
+     "evidencia": "A forte chuva que atinge Belo Horizonte na tarde desta segunda-feira (7/12) provocou alagamentos em ruas do bairro Tirol, na região do Barreiro."
+    },
+    {
+     "titulo": "VÍDEO: temporal no Barreiro, em BH, provoca alagamentos e transforma ruas do Tirol em rios",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/7/video-temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios",
+     "publicado_rss": "2026-12-07T20:39:08+00:00",
+     "visto_em": "2026-12-07T18:00:06-03:00",
+     "evidencia": "provocou alagamentos em ruas do bairro Tirol, na região do Barreiro"
     }
    ]
   },
@@ -5889,125 +6166,6 @@
    ]
   },
   {
-   "id": "8ead22e978ee",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva forte alaga ruas e casas no bairro Santa Cecília, em Rio Branco (AC)",
-   "resumo": "A chuva da tarde de 3 de dezembro inundou várias ruas e casas do bairro Santa Cecília, em Rio Branco. Moradores atribuem o agravamento a obra de pavimentação da Prefeitura que teria rompido a rede de água.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Rio Branco",
-   "uf": "AC",
-   "cod_ibge": "1200401",
-   "lat": -10.0661,
-   "lon": -68.3711,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-03T21:00:04-03:00",
-   "atualizado_em": "2026-12-08T07:06:47-03:00",
-   "outros_locais": null,
-   "n_fontes": 10,
-   "n_veiculos": 6,
-   "fonte_unica": false,
-   "com_evidencia": 10,
-   "com_texto": 10,
-   "fontes": [
-    {
-     "titulo": "Davi Friale prevê semana de calor e chuvas no Acre; Rio Juruá se aproxima da cota de alerta.",
-     "veiculo": "Juruá 24 horas",
-     "url": "https://jurua24horas.com/noticia/davi-friale-preve-semana-de-calor-e-chuvas-no-acre-rio-jurua-se-aproxima-da-cota-de-alerta",
-     "publicado_rss": "2026-12-07T21:04:12+00:00",
-     "visto_em": "2026-12-07T18:30:06-03:00",
-     "evidencia": "Já em Rio Branco, o Rio Acre ultrapassou a marca de cinco metros, movimento que, segundo Friale, já estava previsto devido às precipitações ocorridas na parte alta da bacia."
-    },
-    {
-     "titulo": "Rio Acre volta a subir após mínima histórica e Defesa Civil reforça preparação para possíveis enchentes em Rio Branco",
-     "veiculo": "Jornal Opinião",
-     "url": "https://jornalopiniao.net/rio-acre-volta-a-subir-apos-minima-historica-e-defesa-civil-reforca-preparacao-para-possiveis-enchentes-em-rio-branco/",
-     "publicado_rss": "2026-12-07T19:49:14+00:00",
-     "visto_em": "2026-12-07T17:00:06-03:00",
-     "evidencia": "Entre domingo (6) e segunda-feira (7), o nível das águas subiu aproximadamente 98 centímetros, indicando uma tendência de elevação."
-    },
-    {
-     "titulo": "Rio Acre sobe quase um metro em 24 horas e ultrapassa os 4 metros em Rio Branco",
-     "veiculo": "A Gazeta do Acre",
-     "url": "https://agazetadoacre.com/2026/12/noticias/geral/rio-acre-sobe-quase-um-metro-em-24-horas-e-atinge-485-metros-em-rio-branco/",
-     "publicado_rss": "2026-12-07T15:33:03+00:00",
-     "visto_em": "2026-12-07T13:00:08-03:00",
-     "evidencia": "O rio permanece bem abaixo dos limites críticos estabelecidos pela Defesa Civil, que são de 13,50 metros para a cota de alerta e de 14,00 metros para a cota de transbordo."
-    },
-    {
-     "titulo": "Rio Acre sobe 98 centímetros em 24 horas e alcança 4,85 metros em Rio Branco nesta segunda (7)",
-     "veiculo": "Ecos da Notícia",
-     "url": "https://ecosdanoticia.net/2026/12/rio-acre-sobe-98-centimetros-em-24-horas-e-alcanca-485-metros-em-rio-branco-nesta-segunda-7/",
-     "publicado_rss": "2026-12-07T12:18:37+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "O nível do Rio Acre subiu 98 centímetros em 24 horas e alcançou 4,85 metros às 5h36 desta segunda-feira (7), em Rio Branco."
-    },
-    {
-     "titulo": "Rio Acre sobe 98 centímetros em 24 horas e chega a 4,85 metros nesta segunda-feira",
-     "veiculo": "ac24horas",
-     "url": "https://ac24horas.com/2026/12/07/rio-acre-sobe-98-centimetros-em-24-horas-e-chega-a-485-metros-nesta-segunda-feira/",
-     "publicado_rss": "2026-12-07T12:07:35+00:00",
-     "visto_em": "2026-12-07T09:30:05-03:00",
-     "evidencia": "O nível do Rio Acre continua subindo na capital acreana e atingiu a marca de 4,85 metros às 5h36 desta segunda-feira, 7, segundo o boletim divulgado pela Defesa Civil Municipal de Rio Branco."
-    },
-    {
-     "titulo": "Chuvas no interior elevam nível do Rio Acre em quase um metro em 24 horas",
-     "veiculo": "Ecos da Notícia",
-     "url": "https://ecosdanoticia.net/2026/12/chuvas-no-interior-elevam-nivel-do-rio-acre-em-quase-um-metro-em-24-horas/",
-     "publicado_rss": "2026-12-06T12:29:07+00:00",
-     "visto_em": "2026-12-06T10:30:06-03:00",
-     "evidencia": "O nível do Rio Acre apresentou uma elevação acentuada de 97 centímetros no intervalo de apenas 24 horas em Rio Branco"
-    },
-    {
-     "titulo": "Rio Acre sobe quase um metro em 24 horas e chega a 3,87 metros em Rio Branco",
-     "veiculo": "ac24horas",
-     "url": "https://ac24horas.com/2026/12/06/rio-acre-sobe-quase-um-metro-em-24-horas-e-chega-a-387-metros-em-rio-branco/",
-     "publicado_rss": "2026-12-06T11:40:42+00:00",
-     "visto_em": "2026-12-06T10:30:06-03:00",
-     "evidencia": "O nível do Rio Acre voltou a subir na capital acreana e atingiu 3,87 metros às 6h12 deste domingo, 6, segundo o boletim divulgado pela Defesa Civil Municipal de Rio Branco."
-    },
-    {
-     "titulo": "Rio Acre sobe e chega a 2,90 metros em Rio Branco neste sábado",
-     "veiculo": "YacoNews",
-     "url": "https://yaconews.com/acre/rio-acre-sobe-nivel-rio-branco/",
-     "publicado_rss": "2026-12-05T12:54:11+00:00",
-     "visto_em": "2026-12-05T10:00:07-03:00",
-     "evidencia": "O nível do Rio Acre apresentou elevação e atingiu 2,90 metros na manhã deste sábado (5), em Rio Branco."
-    },
-    {
-     "titulo": "Chuvas passam de 100 mm no interior e nível do Rio Acre pode ultrapassar 5 metros até domingo",
-     "veiculo": "Ecos da Notícia",
-     "url": "https://ecosdanoticia.net/2026/12/chuvas-passam-de-100-mm-no-interior-e-nivel-do-rio-acre-pode-ultrapassar-5-metros-ate-domingo/",
-     "publicado_rss": "2026-12-04T21:35:15+00:00",
-     "visto_em": "2026-12-04T19:00:05-03:00",
-     "evidencia": "Em Rio Branco, o manancial registrava 2,92 metros por volta das 15h desta sexta-feira, 4, podendo superar os cinco metros até domingo, 6."
-    },
-    {
-     "titulo": "Moradores do bairro Santa Cecília sofrem com alagamentos após forte chuva em Rio Branco",
-     "veiculo": "Jornal Opinião",
-     "url": "https://jornalopiniao.net/moradores-do-bairro-santa-cecilia-sofrem-com-alagamentos-apos-forte-chuva-em-rio-branco/",
-     "publicado_rss": "2026-12-03T23:18:12+00:00",
-     "visto_em": "2026-12-03T21:00:04-03:00",
-     "evidencia": "Várias casas foram inundadas, causando transtornos e prejuízos aos moradores."
-    }
-   ]
-  },
-  {
    "id": "25e1b8bb6c75",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -6106,77 +6264,6 @@
      "publicado_rss": "2026-12-07T20:30:19+00:00",
      "visto_em": "2026-12-07T18:00:06-03:00",
      "evidencia": "gravou imagens mostrando áreas alagadas"
-    }
-   ]
-  },
-  {
-   "id": "e21562c0429e",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva de 92 mm causa alagamentos e deslizamentos em Jundiaí e interrompe água em Salto (SP)",
-   "resumo": "Jundiaí registrou 92 mm de chuva em 12 horas, com alagamentos, quedas de árvores e deslizamentos que atingiram duas residências, sem vítimas. Em Salto, a inundação atingiu a ETA Jabor e o SAAE interrompeu o abastecimento na região noroeste.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Jundiaí",
-   "uf": "SP",
-   "cod_ibge": "3525904",
-   "lat": -23.1946,
-   "lon": -46.913,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T12:00:05-03:00",
-   "atualizado_em": "2026-12-07T18:05:14-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Chuva provoca alagamentos, deslizamentos e interdições em Jundiaí",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/jundiai/noticias/amp/3023777/jundiai/2026/12/chuva-provoca-alagamentos-deslizamentos-e-interdicoes-em-jundiai",
-     "publicado_rss": "2026-12-07T19:49:23+00:00",
-     "visto_em": "2026-12-07T18:00:06-03:00",
-     "evidencia": "A chuva que atingiu a Região Metropolitana de Jundiaí (RMJ) entre a noite de domingo (6) e a manhã de segunda provocou alagamentos, transbordamento de rios, deslizamentos de terra, quedas de árvores e danos em imóveis."
-    },
-    {
-     "titulo": "JJ: Chuva provoca alagamentos, deslizamentos e interdições em Jundiaí",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/jundiai/noticias/3023777/jundiai/2026/12/chuva-provoca-alagamentos-deslizamentos-e-interdicoes-em-jundiai",
-     "publicado_rss": "2026-12-07T19:49:23+00:00",
-     "visto_em": "2026-12-07T17:00:06-03:00",
-     "evidencia": "Em Jundiaí, o volume chegou a 92 milímetros em 12 horas, segundo a Defesa Civil."
-    },
-    {
-     "titulo": "Chuvas intensas provocam alagamentos e deslizamentos em cidades da região",
-     "veiculo": "TVS+ SBT",
-     "url": "https://www.tvsmais.com.br/chuvas-intensas-provocam-alagamentos-e-deslizamentos-em-cidades-da-regiao/",
-     "publicado_rss": "2026-12-07T19:32:30+00:00",
-     "visto_em": "2026-12-07T17:00:06-03:00",
-     "evidencia": "As fortes chuvas que atingiram a região na madrugada desta segunda-feira (7) provocaram alagamentos, quedas de árvores e deslizamentos em Jundiaí, Sorocaba e Salto."
-    },
-    {
-     "titulo": "Chuva em Jundiaí: confira os locais com registros de alagamentos, quedas de árvores e deslizamentos",
-     "veiculo": "Tribuna de Jundiaí",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/chuva-jundiai-alagamentos-quedas-arvores-dezembro/",
-     "publicado_rss": "2026-12-07T14:04:43+00:00",
-     "visto_em": "2026-12-07T12:00:05-03:00",
-     "evidencia": "Na Rua Benedito Basílio Filho, no Jardim São Camilo, foi registrado movimentação de terra com comprometimento estrutural, sendo que duas residências foram atingidas."
     }
    ]
   },
@@ -9751,53 +9838,6 @@
    ]
   },
   {
-   "id": "05f01744fc65",
-   "secao": "agua_barragens",
-   "tipo_evento": "barragem",
-   "titulo": "Barragem B5 da DDZ Mineração em Itaituba (PA) tem nível de emergência reduzido para 1",
-   "resumo": "A ANM informou, em boletim divulgado em 3 de dezembro, que a Barragem B5 passou do Nível de Emergência 2 para o 1, mas segue em situação de emergência. As barragens B1 e B2 da mesma empresa também estão no Nível de Emergência 1.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Itaituba",
-   "uf": "PA",
-   "cod_ibge": "1503606",
-   "lat": -5.8711,
-   "lon": -56.4967,
-   "localizacao": "município",
-   "corpo_hidrico": "Barragem B5 (DDZ Mineração)",
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-05T08:30:05-03:00",
-   "atualizado_em": "2026-12-05T08:33:19-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Barragem de mineração tem nível de emergência reduzido em Itaituba, aponta ANM",
-     "veiculo": "Jornal Folha do Progresso",
-     "url": "https://news.folhadoprogresso.com.br/barragem-de-mineracao-tem-nivel-de-emergencia-reduzido-em-itaituba-aponta-anm/",
-     "publicado_rss": "2026-12-05T11:13:45+00:00",
-     "visto_em": "2026-12-05T08:30:05-03:00",
-     "evidencia": "Apesar da redução na classificação da B5, a estrutura continua em situação de emergência e sujeita às medidas de segurança previstas pela legislação."
-    }
-   ]
-  },
-  {
    "id": "17a158da0c1c",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -9826,14 +9866,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-07T23:00:05-03:00",
-   "atualizado_em": "2026-12-08T07:19:01-03:00",
+   "atualizado_em": "2026-12-08T09:04:06-03:00",
    "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
+   "n_fontes": 3,
+   "n_veiculos": 3,
    "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
+   "com_evidencia": 3,
+   "com_texto": 3,
    "fontes": [
+    {
+     "titulo": "Alagamentos e queda de muro: Porto Alegre tem quase um terço da chuva prevista para o mês em poucas horas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/08/chuva-forte-causa-alagamentos-porto-alegre.ghtml",
+     "publicado_rss": "2026-12-08T11:31:36+00:00",
+     "visto_em": "2026-12-08T09:00:05-03:00",
+     "evidencia": "Entre as 18h e as 21h30, a Defesa Civil registrou dez ocorrências."
+    },
     {
      "titulo": "Hospital alagado, deslizamentos e falta de luz: Porto Alegre registra transtornos após temporal",
      "veiculo": "GZH",
@@ -10091,39 +10139,40 @@
  "contagem": {
   "publicados": 116,
   "em_acompanhamento": 17,
-  "aguardando": 25
+  "aguardando": 26
  },
  "rodada": {
-  "ultima_rodada": "2026-12-08T08:30:05-03:00",
+  "ultima_rodada": "2026-12-08T09:00:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 65,
-   "itens_unicos": 42,
+   "itens_brutos": 73,
+   "itens_unicos": 50,
    "completa": true,
-   "novos": 15,
-   "descartes_filtro": 0
+   "novos": 21,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
-   "na_fila": 15,
-   "passaram_passo1": 5,
-   "lidas_passo2": 5,
-   "eventos_extraidos": 5,
-   "eventos_decididos": 1,
+   "na_fila": 21,
+   "passaram_passo1": 13,
+   "lidas_passo2": 13,
+   "eventos_extraidos": 10,
+   "eventos_decididos": 4,
    "pendentes": 0,
-   "custo_rodada_usd": 0.0042,
-   "chamadas": 6,
+   "custo_rodada_usd": 0.062599,
+   "chamadas": 18,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.0042
+    "claude-haiku-5-5": 0.008689,
+    "claude-sonnet-5-5": 0.05391
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.6319,
-  "mes_usd": 5.0056,
+  "hoje_usd": 0.6945,
+  "mes_usd": 5.0682,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
