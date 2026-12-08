@@ -445,7 +445,7 @@
   "resumo": "Fortes chuvas em Cedral (SP) na segunda-feira (7) causaram enxurrada que arrastou asfalto e abriu buracos no bairro Estância Trevo, e um muro caiu sobre um carro. Ninguém ficou ferido, e em Rio Preto o rio subiu e a água tomou uma rua.",
   "titulo": "Enxurrada abre buracos e derruba muro sobre carro em Cedral (SP)",
   "primeiro_visto_em": "2026-12-08T10:00:09-03:00",
-  "atualizado_em": "2026-12-08T10:04:54-03:00",
+  "atualizado_em": "2026-12-08T10:35:10-03:00",
   "fontes": [
    {
     "id": "f6d70d3a3c86",
@@ -456,6 +456,17 @@
     "publicado_rss": "2026-12-08T12:43:14+00:00",
     "visto_em": "2026-12-08T10:00:09-03:00",
     "evidencia": "No bairro Estância Trevo, a enxurrada arrastou o asfalto e abriu buracos nas ruas.",
+    "tem_texto": true
+   },
+   {
+    "id": "2cf305cdddb6",
+    "titulo": "Chuva forte provoca desabamento de muro e faz represas transbordarem na região",
+    "veiculo": "Região Noroeste",
+    "site": "https://regiaonoroeste.com",
+    "url": "https://regiaonoroeste.com/chuva-forte-provoca-desabamento-de-muro-e-faz-represas-transbordarem-na-regiao/",
+    "publicado_rss": "2026-12-08T13:25:00+00:00",
+    "visto_em": "2026-12-08T10:30:05-03:00",
+    "evidencia": "Já em Nova Granada, a represa municipal chegou a transbordar.",
     "tem_texto": true
    }
   ],
@@ -516,6 +527,318 @@
    "em": "2026-12-08T10:07:18-03:00",
    "publicar": true,
    "motivo": "A notícia relata desabastecimento de água em várias regiões de Santa Bárbara d'Oeste (SP) desde 07/12, com filas por água no poço do clube em 08/12. O fato é real, atual e no Brasil, e não é pontual nem manutenção programada. O texto não informa a causa nem a abrangência exata, então a gravidade fica em 3 e não em 4. Não é o mesmo evento de nenhum dos publicados.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "816f26354ef5",
+  "chave": "cheia|3535507",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Paraguaçu Paulista",
+  "uf": "SP",
+  "cod_ibge": "3535507",
+  "lat": -22.4591,
+  "lon": -50.6266,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-08",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Após o transbordamento de um rio, o acúmulo de água em uma faixa da Raposo Tavares (SP-270), na altura do km 485, levou à implantação de desvio no sentido oeste a partir das 00h10 de terça-feira (8). O tráfego segue pela SP-284 e, às 9h14, não havia mais fila no local, segundo a concessionária CART.",
+  "titulo": "Transbordamento de rio alaga SP-270 e causa desvio em Paraguaçu Paulista (SP)",
+  "primeiro_visto_em": "2026-12-08T10:30:05-03:00",
+  "atualizado_em": "2026-12-08T10:34:23-03:00",
+  "fontes": [
+   {
+    "id": "0aaa186a61f0",
+    "titulo": "Alagamento na SP-270 provoca desvio em Paraguaçu Paulista",
+    "veiculo": "Assiscity",
+    "site": "https://www.assiscity.com",
+    "url": "https://www.assiscity.com/alagamento-sp-270-desvio-paraguacu-paulista/",
+    "publicado_rss": "2026-12-08T13:25:26+00:00",
+    "visto_em": "2026-12-08T10:30:05-03:00",
+    "evidencia": "Um alagamento na Rodovia Raposo Tavares (SP-270), em Paraguaçu Paulista, provocou a implantação de um desvio no sentido oeste, na altura do km 485.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-08T10:36:50-03:00",
+   "publicar": true,
+   "motivo": "A notícia relata fato ocorrido e em curso em 08/12/2026: transbordamento de rio alagou faixa da SP-270 em Paraguaçu Paulista, com desvio pela SP-284 (impacto local). O evento é distinto do nº 6, que trata do alagamento de 06/12 na Raposo Tavares, e não há vítimas nem desalojados.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "3713ab732a49",
+  "chave": "barragem|3538709",
+  "secao": "agua_barragens",
+  "tipo_evento": "barragem",
+  "municipio": "Piracicaba",
+  "uf": "SP",
+  "cod_ibge": "3538709",
+  "lat": -22.7265,
+  "lon": -47.784,
+  "localizacao": "município",
+  "corpo_hidrico": "Ribeirão Piracicamirim",
+  "data_evento": "2026-12-07",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": true,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Duas represas ou lagoas romperam durante a chuva forte de segunda-feira (7) em Piracicaba e teriam contribuído para a elevação do Ribeirão Piracicamirim e o alagamento de residências. O texto diz que a relação entre o rompimento e a extensão dos alagamentos ainda depende de apuração técnica.",
+  "titulo": "Duas represas rompem durante chuva e alagam casas em Piracicaba (SP)",
+  "primeiro_visto_em": "2026-12-08T10:30:05-03:00",
+  "atualizado_em": "2026-12-08T10:34:28-03:00",
+  "fontes": [
+   {
+    "id": "cc4a28ccd0cf",
+    "titulo": "Vídeo revela uma das represas que romperam e contribuíram para enchentes em Piracicaba",
+    "veiculo": "PIRANOT",
+    "site": "https://www.piranot.com.br",
+    "url": "https://www.piranot.com.br/2026/12/08/noticias/brasil/estado-sao-paulo/interior/rmp/piracicaba-noticias/video-revela-uma-das-represas-que-romperam-e-contribuiram-para/",
+    "publicado_rss": "2026-12-08T13:18:42+00:00",
+    "visto_em": "2026-12-08T10:30:05-03:00",
+    "evidencia": "O rompimento de duas represas ocorreu em meio ao grande volume de chuva registrado na cidade.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-08T10:36:55-03:00",
+   "publicar": true,
+   "motivo": "O texto relata, como ocorrido em 07/12/2026 (menos de 72 h), o rompimento de duas represas/lagoas em Piracicaba (SP) durante chuva forte, com alagamento de residências. Cabe na rubrica de barragem/reservatório com rompimento e impacto a jusante. O próprio texto ressalva que a relação técnica com a cheia ainda precisa de apuração. Não há mortes, desabrigados, decreto ou evacuação informados e o porte das estruturas não é dado (parecem pequenas), então a gravidade 5 do primeiro leitor não se sustenta. O evento não é o mesmo do item 2, que trata do transbordamento do Rio Piracicaba.",
+   "gravidade_primeiro_leitor": 5
+  }
+ },
+ {
+  "id": "0c7c892cb2a0",
+  "chave": "cheia|sem-local|fd189fe2ff83",
+  "secao": "desastres",
+  "tipo_evento": "cheia_inundacao",
+  "municipio": "Fátima do Sul",
+  "uf": null,
+  "cod_ibge": null,
+  "lat": null,
+  "lon": null,
+  "localizacao": "sem localização",
+  "corpo_hidrico": "Rio Dourados",
+  "data_evento": "2026-11-26",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": true,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "dias",
+  "resumo": "Famílias da Vila dos Navegantes continuam abrigadas no Ginásio Poliesportivo de Fátima do Sul, mais de dez dias após a inundação do Rio Dourados, em 26 de novembro. A prefeitura removeu os moradores e fornece alimentação e acesso aos banheiros no local.",
+  "titulo": "Famílias seguem desabrigadas em Fátima do Sul após cheia do Rio Dourados",
+  "primeiro_visto_em": "2026-12-08T10:30:05-03:00",
+  "atualizado_em": "2026-12-08T10:35:01-03:00",
+  "fontes": [
+   {
+    "id": "fd189fe2ff83",
+    "titulo": "Famílias seguem desabrigadas em Fátima do Sul",
+    "veiculo": "REDE JOTA FM",
+    "site": "https://www.radiojotafm.com.br",
+    "url": "https://www.radiojotafm.com.br/ivinhema/2026/12/08/familias-da-vila-dos-navegantes-seguem-desabrigadas-em-fatima-do-sul.html",
+    "publicado_rss": "2026-12-08T13:07:53+00:00",
+    "visto_em": "2026-12-08T10:30:05-03:00",
+    "evidencia": "A retirada dos moradores aconteceu na madrugada de 26 de novembro, quando a água subiu rapidamente e invadiu residências da comunidade.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-08T10:36:57-03:00",
+   "publicar": true,
+   "motivo": "A notícia, de 08/12, relata como situação em curso que famílias da Vila dos Navegantes seguem desabrigadas no ginásio de Fátima do Sul após a cheia do Rio Dourados. A inundação ocorreu em 26/11, há mais de 72 horas, mas o desabrigo continua e é o fato atual da notícia. Não há evento igual já publicado no estado.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "ae6cb27aa443",
+  "chave": "seca|2702553",
+  "secao": "agua_barragens",
+  "tipo_evento": "seca_estiagem",
+  "municipio": "Estrela de Alagoas",
+  "uf": "AL",
+  "cod_ibge": "2702553",
+  "lat": -9.3934,
+  "lon": -36.7703,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-08",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "situacao_de_emergencia",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "acompanhamento",
+  "resumo": "A Portaria nº 4.339, da Secretaria Nacional de Proteção e Defesa Civil, publicada no DOU em 8 de dezembro, reconheceu situação de emergência por estiagem em Estrela de Alagoas, Inhapi, Maravilha e Palestina. A portaria abrange 19 municípios de cinco estados do Nordeste e não informa valores de recursos nem medidas de assistência.",
+  "titulo": "União reconhece emergência por estiagem em quatro municípios de Alagoas",
+  "primeiro_visto_em": "2026-12-08T10:30:05-03:00",
+  "atualizado_em": "2026-12-08T10:35:19-03:00",
+  "fontes": [
+   {
+    "id": "526372a33575",
+    "titulo": "União reconhece emergência por estiagem em quatro municípios de Alagoas",
+    "veiculo": "Jornal Extra Alagoas",
+    "site": "https://ojornalextra.com.br",
+    "url": "https://ojornalextra.com.br/noticias/alagoas/2026/12/134423-uniao-reconhece-emergencia-por-estiagem-em-quatro-municipios-de-alagoas",
+    "publicado_rss": "2026-12-08T12:57:00+00:00",
+    "visto_em": "2026-12-08T10:30:05-03:00",
+    "evidencia": "O Governo Federal reconheceu a situação de emergência por estiagem em quatro municípios de Alagoas.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-08T10:37:01-03:00",
+   "publicar": true,
+   "motivo": "O texto relata o reconhecimento federal de situação de emergência por estiagem em quatro municípios de Alagoas, com portaria publicada no DOU em 08/12/2026. É um fato recente, no Brasil, e se enquadra em seca ou estiagem com situação de emergência. Os decretos municipais são de 29/10 a 18/11, mas o reconhecimento é de hoje. Não é o mesmo evento dos itens 1 e 2, que tratam de barragem seca em Palmeira dos Índios e desabastecimento por caminhões-pipa. O impacto concreto não é detalhado, então a gravidade fica em 3.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "26721d1a8276",
+  "chave": "cheia|3542206",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Rancharia",
+  "uf": "SP",
+  "cod_ibge": "3542206",
+  "lat": -22.2828,
+  "lon": -50.9283,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-06",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 5,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "A chuva entre domingo (6) e segunda (7) causou alagamentos em Rancharia, onde cinco famílias ficaram desalojadas, e um talude cedeu na SP-284. Em Flórida Paulista duas galerias se romperam e em Pirapozinho uma ponte foi levada pela água e uma casa desabou, sem feridos.",
+  "titulo": "Chuva alaga ruas e leva ponte em Rancharia, Pirapozinho e Flórida Paulista (SP)",
+  "primeiro_visto_em": "2026-12-08T10:30:05-03:00",
+  "atualizado_em": "2026-12-08T10:35:40-03:00",
+  "fontes": [
+   {
+    "id": "ff0b5b6c6264",
+    "titulo": "Temporal rompe galerias, danifica estradas e leva ponte no oeste paulista",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/google/amp/sp/presidente-prudente-e-regiao/noticia/2026/12/08/temporal-rompe-galerias-danifica-estradas-e-leva-ponte-no-oeste-paulista.ghtml",
+    "publicado_rss": "2026-12-08T12:12:53+00:00",
+    "visto_em": "2026-12-08T10:30:05-03:00",
+    "evidencia": "Cinco famílias tiveram suas residências atingidas pela água e ficaram desalojadas, sendo acolhidas por parentes.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-08T10:37:05-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta um evento real e recente (chuva de 6 e 7/12/2026 no oeste paulista) com alagamentos, galerias rompidas, ponte levada, talude cedido e cinco famílias desalojadas em Rancharia. Impacto local com desalojados, sem decreto nem vítimas. A gravidade 4 do primeiro leitor foi rebaixada para 3 porque são só cinco famílias, sem emergência decretada. Não é o mesmo evento dos itens 6 e 8: eles tratam de Marília, Paraguaçu Paulista, Martinópolis e Regente Feijó, e este trata de Rancharia, Flórida Paulista e Pirapozinho.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "421663635702",
+  "chave": "agua|2918308",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Jitaúna",
+  "uf": "BA",
+  "cod_ibge": "2918308",
+  "lat": -13.958,
+  "lon": -39.8667,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": null,
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Moradores de Jitaúna relatam falta de água há vários dias e dois dias seguidos sem energia elétrica, com prejuízos a famílias e comerciantes. A população reclama da ausência de informações oficiais sobre as causas e a previsão de normalização.",
+  "titulo": "Jitaúna (BA) enfrenta falta de água e de energia elétrica",
+  "primeiro_visto_em": "2026-12-08T10:30:05-03:00",
+  "atualizado_em": "2026-12-08T10:35:45-03:00",
+  "fontes": [
+   {
+    "id": "1b3946a8720d",
+    "titulo": "Moradores de Jitaúna enfrentam falta de água e energia elétrica e cobram providências",
+    "veiculo": "Marcos Cangussu",
+    "site": "https://marcoscangussu.com.br",
+    "url": "https://marcoscangussu.com.br/moradores-de-jitauna-enfrentam-falta-de-agua-e-energia-eletrica-e-cobram-providencias/",
+    "publicado_rss": "2026-12-08T13:09:07+00:00",
+    "visto_em": "2026-12-08T10:30:05-03:00",
+    "evidencia": "Segundo relatos da população, o abastecimento de água está comprometido há vários dias, deixando moradores sem água nas torneiras.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-08T10:37:08-03:00",
+   "publicar": true,
+   "motivo": "O texto relata falta de água há vários dias e dois dias sem energia em Jitaúna (BA), publicado hoje, sem data de início precisa mas em curso. É falta de abastecimento para o município todo, não pontual. Não há dado de escala oficial nem causa informada, então a gravidade é moderada. O evento de Ipiaú/Japomirim é de outro município, com causa distinta e captação no Rio de Contas, e não há confirmação de ligação.",
    "gravidade_primeiro_leitor": 4
   }
  }
