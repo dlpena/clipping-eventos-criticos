@@ -39,7 +39,8 @@ def _site(f: dict) -> str:
 
 def incorporar(eventos: list[dict], it: dict, extr: dict, local: dict) -> tuple[dict, bool]:
     """Acrescenta a notícia a um evento aberto com a mesma chave, ou cria o evento. Devolve
-    (evento, precisa_confirmar): verdadeiro para evento novo ou cuja gravidade pela regra subiu."""
+    (evento, precisa_confirmar): verdadeiro para evento novo ou cuja gravidade pela regra passou da que o
+    confirmador já julgou."""
     agora_iso = agora().isoformat(timespec="seconds")
     nid = id_noticia(it["link_google"])
     chave = chave_evento(extr, local, nid)
@@ -68,7 +69,11 @@ def incorporar(eventos: list[dict], it: dict, extr: dict, local: dict) -> tuple[
         return ev, False
     ev["fontes"].append(fonte)
     ev["atualizado_em"] = agora_iso
-    subiu = extr["gravidade_regra"] > ev["gravidade"]
+    # Gravidade que o confirmador já julgou. Quando ele rebaixa o evento (de 4 para 3, por exemplo), as notícias
+    # seguintes chegam com a gravidade antiga e reabririam a confirmação a cada rodada. Só volta a ele a
+    # notícia que trouxer gravidade acima da que ele já avaliou. Decisão de 08/12/2026, por custo.
+    ja_julgada = max(ev["gravidade"], (ev.get("confirmacao") or {}).get("gravidade_primeiro_leitor") or 0)
+    subiu = extr["gravidade_regra"] > ja_julgada
     if subiu:
         ev["gravidade"] = extr["gravidade_regra"]
         ev["indicadores"] = extr["indicadores"]

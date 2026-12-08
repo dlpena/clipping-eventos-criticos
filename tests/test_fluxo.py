@@ -206,6 +206,22 @@ class Fluxo(unittest.TestCase):
         self.assertEqual(len(painel["eventos"]), 1)
         self.assertEqual((painel["eventos"][0]["n_veiculos"], painel["eventos"][0]["gravidade"]), (2, 4))
 
+    def test_evento_rebaixado_pelo_sonnet_nao_volta_a_ele_com_a_mesma_gravidade(self):
+        desal = {**IND0, "desabrigados_ou_desalojados": 300}  # a regra dá 4
+        r2 = {"Além Paraíba": _extr(indicadores=desal)}
+        self._rodar([_item("Rio sobe e desaloja 300 em Além Paraíba", "Jornal A", 1)],
+                    ClienteFalso(r2, {**SIM, "gravidade": 3}))  # o Sonnet rebaixa para 3
+
+        cliente2 = ClienteFalso(r2, [])
+        painel = self._rodar([_item("Além Paraíba segue com 300 desalojados", "Jornal B", 2)], cliente2)
+        self.assertNotIn("passo3", [p for p, _ in cliente2.chamadas], "mesma gravidade já julgada: sem Sonnet")
+        self.assertEqual((painel["eventos"][0]["gravidade"], painel["eventos"][0]["n_veiculos"]), (3, 2))
+
+        cliente3 = ClienteFalso({"Além Paraíba": _extr(indicadores={**desal, "mortes": 2})}, [{**SIM, "gravidade": 5}])
+        painel = self._rodar([_item("Cheia deixa dois mortos em Além Paraíba", "Jornal C", 3)], cliente3)
+        self.assertEqual([p for p, _ in cliente3.chamadas].count("passo3"), 1, "gravidade nova: volta ao Sonnet")
+        self.assertEqual(painel["eventos"][0]["gravidade"], 5)
+
     def test_teto_de_custo_para_a_triagem_e_guarda_pendentes(self):
         (self.d / "custo.json").write_text(json.dumps(
             {"dias": {agora().date().isoformat(): {"usd": 99.0, "chamadas": 1, "por_modelo": {}}}}), encoding="utf-8")
