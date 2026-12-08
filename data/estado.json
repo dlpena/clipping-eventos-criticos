@@ -1,31 +1,31 @@
 {
- "ultima_rodada": "2026-12-08T17:00:05-03:00",
- "janela_horas": 2,
+ "ultima_rodada": "2026-12-08T17:30:07-03:00",
+ "janela_horas": 3,
  "ultima_coleta_completa": "2026-12-08T16:30:06-03:00",
- "duracao_s": 240,
+ "duracao_s": 181,
  "coleta": {
-  "janela_horas": 2,
+  "janela_horas": 3,
   "buscas": 34,
-  "itens_brutos": 100,
-  "itens_unicos": 72,
+  "itens_brutos": 120,
+  "itens_unicos": 95,
   "completa": false,
   "novos": 14,
-  "descartes_filtro": 3
+  "descartes_filtro": 4
  },
  "triagem": {
   "executada": true,
-  "na_fila": 127,
+  "na_fila": 141,
   "passaram_passo1": 0,
   "lidas_passo2": 0,
   "eventos_extraidos": 0,
   "eventos_decididos": 1,
-  "pendentes": 127,
+  "pendentes": 141,
   "custo_rodada_usd": 0.0,
   "chamadas": 0,
   "custo_por_modelo_usd": {}
  },
  "avisos": [
-  "busca 'barragem \"risco de rompimento\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+  "busca '\"escassez hídrica\" energia OR reservatórios': 404 Client Error: Not Found for url: https://news.google.com/rss/search?q=%22esc",
   "triagem interrompida: teto diário de US$ 1.50 atingido"
  ]
 }
