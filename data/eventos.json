@@ -4101,21 +4101,21 @@
   "indicadores": {
    "mortes": 0,
    "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 35,
+   "desabrigados_ou_desalojados": 908,
    "decreto": "nenhum",
    "rompimento_de_barragem": false,
    "risco_de_rompimento": false,
    "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": false,
+   "cota": "inundacao",
+   "abastecimento_interrompido": true,
    "alerta": "nenhum"
   },
   "gravidade": 3,
   "urgencia": "imediata",
-  "resumo": "O Rio Piracicaba chegou a 5,50 m na Rua do Porto na manhã de 7/12, 80 cm acima da cota de extravasamento, e córregos transbordaram na zona oeste, com alagamentos e ônibus sem passar. A região da Avenida Beira Rio e da Rua do Porto registra transtornos com a cheia.",
-  "titulo": "Rio Piracicaba transborda e chuva alaga bairros em Piracicaba (SP)",
+  "resumo": "O Rio Piracicaba passou da cota de extravasamento na manhã de 7/12, com 5,50 m na Rua do Porto, e houve alagamentos na cidade, com ônibus sem conseguir passar na zona oeste. Em 4/12, uma chuva de 94,83 mm em cerca de duas horas já havia causado enxurradas e danos em Piracicaba.",
+  "titulo": "Rio Piracicaba transborda e alaga pontos de Piracicaba (SP)",
   "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
-  "atualizado_em": "2026-12-08T09:04:11-03:00",
+  "atualizado_em": "2026-12-08T09:33:22-03:00",
   "fontes": [
    {
     "id": "f25ba40b5a77",
@@ -4765,13 +4765,35 @@
     "visto_em": "2026-12-08T09:00:05-03:00",
     "evidencia": "Em decorrência da elevação dos níveis do Rio Piracicaba e do Ribeirão Piracicamirim, foram registradas inundações em diversos bairros e localidades do município, atingindo aproximadamente 350 residências.",
     "tem_texto": true
+   },
+   {
+    "id": "676bbcab696a",
+    "titulo": "Após enchentes, Piracicaba mantém 35 famílias em abrigo; Nova Odessa tem 200 casas atingidas",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/08/apos-enchentes-piracicaba-mantem-35-familias-em-abrigo-nova-odessa-tem-200-casas-atingidas.ghtml",
+    "publicado_rss": "2026-12-08T12:11:05+00:00",
+    "visto_em": "2026-12-08T09:30:05-03:00",
+    "evidencia": "Em Piracicaba, o extravasamento do Ribeirão Piracicamirim provocou alagamentos em diferentes bairros e deixou 140 pessoas desabrigadas, segundo balanço da Defesa Civil estadual divulgado nesta terça-feira (8).",
+    "tem_texto": true
+   },
+   {
+    "id": "0005c7761a51",
+    "titulo": "Terminal de ônibus tem funcionamento alterado após transbordamento de rios em Piracicaba",
+    "veiculo": "vtvnews.com.br",
+    "site": "https://vtvnews.com.br",
+    "url": "https://vtvnews.com.br/piracicaba-e-regiao/aguas-de-rio-e-ribeirao-transbordam-alagam-casas-e-terminal-de-onibus-mj/",
+    "publicado_rss": "2026-12-08T12:15:00+00:00",
+    "visto_em": "2026-12-08T09:30:05-03:00",
+    "evidencia": "Com o avanço da água, moradias e o terminal de ônibus da cidade foram inundados, e a Defesa Civil mantém monitoramento constante da situação.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-08T09:05:56-03:00",
+   "em": "2026-12-08T09:35:04-03:00",
    "publicar": true,
-   "motivo": "Os textos sustentam um evento real e recente em Piracicaba (SP). A chuva de 6 a 7/12 elevou o Rio Piracicaba a 5,42-5,50 m, acima da cota de extravasamento, com alagamentos e córrego transbordando. A ficha cita 350 residências e 35 famílias acolhidas, mas isso não consta nas notícias lidas, então a gravidade 4 não é sustentada; ajustei para 3 (cheia acima da cota, impacto local, sem desabrigados confirmados). A notícia de 4/12 trata de outro episódio e diz que não houve desabrigados.",
+   "motivo": "Os textos sustentam cheia real e recente em Piracicaba (SP): o Rio Piracicaba transbordou em 7/12, acima da cota de extravasamento, com alagamentos em vários pontos da cidade. A ficha cita 908 desalojados, 140 desabrigados e captação interrompida em Capivari, mas as notícias fornecidas não trazem esses números e uma delas diz que não houve desabrigados. Por isso a gravidade fica em 3. Não é o mesmo evento de nenhum item da lista: o item 10 trata de Mombuca e Capivari, e não há item de Piracicaba.",
    "gravidade_primeiro_leitor": 4
   }
  },
@@ -5838,7 +5860,7 @@
   "resumo": "Rio Juruá sobe 2,18 m em cinco dias e chega a 6,27 m em Cruzeiro do Sul (AC), com previsão de nova alta nos próximos dias.",
   "titulo": "Rio Juruá sobe mais de dois metros em cinco dias e recebe alerta de nova elevação",
   "primeiro_visto_em": "2026-12-05T13:30:05-03:00",
-  "atualizado_em": "2026-12-08T07:08:10-03:00",
+  "atualizado_em": "2026-12-08T09:33:45-03:00",
   "fontes": [
    {
     "id": "064c93938530",
@@ -5882,6 +5904,17 @@
     "publicado_rss": "2026-12-07T20:46:18+00:00",
     "visto_em": "2026-12-07T19:00:06-03:00",
     "evidencia": "O nível do Rio Juruá em Cruzeiro do Sul subiu mais de cinco metros entre os dias 1º e 7 de dezembro, após o aumento das chuvas na região.",
+    "tem_texto": true
+   },
+   {
+    "id": "767b3d75ccda",
+    "titulo": "Rio Juruá chega a 10,86 metros em Cruzeiro do Sul se aproxima da cota de alerta",
+    "veiculo": "ac24horas",
+    "site": "https://ac24horas.com",
+    "url": "https://ac24horas.com/2026/12/08/rio-jurua-chega-a-1086-metros-em-cruzeiro-do-sul-se-aproxima-da-cota-de-alerta/",
+    "publicado_rss": "2026-12-08T12:16:39+00:00",
+    "visto_em": "2026-12-08T09:30:05-03:00",
+    "evidencia": "O Rio Juruá segue em elevação em Cruzeiro do Sul e nesta terça-feira, 8, está com 10,86 metros, faltando 94 centímetros para atingir a cota de alerta",
     "tem_texto": true
    }
   ],
@@ -9126,7 +9159,7 @@
   "resumo": "Temporal em Tarumã provocou alagamentos, e um carro com quatro pessoas foi arrastado pela água na estrada TAR-060; três foram resgatadas e uma mulher segue desaparecida, com buscas a retomar. A estrada está bloqueada e o principal curso d'água da cidade transbordou sobre a barragem perto do Paço Municipal.",
   "titulo": "Mulher desaparece após carro ser arrastado por correnteza em Tarumã (SP)",
   "primeiro_visto_em": "2026-12-07T07:30:04-03:00",
-  "atualizado_em": "2026-12-08T08:03:09-03:00",
+  "atualizado_em": "2026-12-08T09:34:13-03:00",
   "fontes": [
    {
     "id": "93ac7c5ee4ef",
@@ -9621,6 +9654,17 @@
     "publicado_rss": "2026-12-08T10:31:58+00:00",
     "visto_em": "2026-12-08T08:00:04-03:00",
     "evidencia": "Com essas ocorrências, o centro-oeste paulista passa a concentrar sete das 18 mortes relacionadas às chuvas em todo o estado de São Paulo desde 15 de outubro",
+    "tem_texto": true
+   },
+   {
+    "id": "23f45b6e4a85",
+    "titulo": "Chuva provoca morte, deixa centenas de árvores caídas e causa destruição em cidades paulistas",
+    "veiculo": "Francês News",
+    "site": "https://francesnews.com.br",
+    "url": "https://francesnews.com.br/post/2026/12/08/48811-chuva-provoca-morte-deixa-centenas-de-arvores-caidas-e-causa-destruicao-em-cidades-paulistas",
+    "publicado_rss": "2026-12-08T12:15:00+00:00",
+    "visto_em": "2026-12-08T09:30:05-03:00",
+    "evidencia": "Em Tarumã, no interior paulista, uma mulher morreu depois que o carro em que estava foi arrastado por uma enxurrada.",
     "tem_texto": true
    }
   ],
@@ -10464,23 +10508,23 @@
   "corpo_hidrico": null,
   "data_evento": "2026-12-07",
   "indicadores": {
-   "mortes": 6,
+   "mortes": 1,
    "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 5,
+   "desabrigados_ou_desalojados": 0,
    "decreto": "nenhum",
    "rompimento_de_barragem": false,
    "risco_de_rompimento": false,
    "evacuacao": false,
    "cota": "nao_informada",
    "abastecimento_interrompido": false,
-   "alerta": "aviso_meteorologico"
+   "alerta": "nenhum"
   },
   "gravidade": 4,
   "urgencia": "imediata",
-  "resumo": "Ventos de até 75 km/h ligados a um ciclone extratropical deixaram 739.159 clientes da Enel sem energia na Grande SP em 7/12, com Ribeirão Pires 100% afetada. Às 15h ainda havia 438.992 sem eletricidade e sem previsão de normalização total.",
-  "titulo": "Ventania deixa 739 mil clientes sem luz na Grande São Paulo",
+  "resumo": "Ventos de até 75 km/h ligados a um ciclone extratropical deixaram 739.159 clientes da Enel sem luz na manhã de 7/12, e Ribeirão Pires teve 100% dos clientes afetados. Às 15h ainda havia 438.992 sem eletricidade, e a Enel não informou prazo para a normalização completa.",
+  "titulo": "Temporal e ventania deixam cerca de 739 mil clientes sem energia na Grande São Paulo",
   "primeiro_visto_em": "2026-12-07T09:30:05-03:00",
-  "atualizado_em": "2026-12-08T07:22:16-03:00",
+  "atualizado_em": "2026-12-08T09:35:34-03:00",
   "fontes": [
    {
     "id": "ffce24f626de",
@@ -10646,23 +10690,47 @@
     "visto_em": "2026-12-07T20:30:06-03:00",
     "evidencia": "Uma mulher morreu na cidade de Tarumã, após o carro em que ela estava ser arrastado pela enxurrada.",
     "tem_texto": true
+   },
+   {
+    "id": "b04eacf6bdc7",
+    "titulo": "Apagão em SP: um dia após vendaval, 50 mil imóveis seguem sem energia",
+    "veiculo": "Metrópoles",
+    "site": "https://www.metropoles.com",
+    "url": "https://www.metropoles.com/sao-paulo/apagao-em-sp-um-dia-apos-vendaval-50-mil-imoveis-seguem-sem-energia",
+    "publicado_rss": "2026-12-08T12:03:00+00:00",
+    "visto_em": "2026-12-08T09:30:05-03:00",
+    "evidencia": "Segundo informações da Defesa Civil, a vítima estava em um carro com outras três pessoas quando o veículo foi arrastado pela força da água na Rua Jasmin, no domingo (6/12).",
+    "tem_texto": true
+   },
+   {
+    "id": "1f45f1a22b4d",
+    "titulo": "Grande SP ainda tem 50 mil sem luz um dia depois de temporal, diz Enel",
+    "veiculo": "Revista Oeste",
+    "site": "https://revistaoeste.com",
+    "url": "https://revistaoeste.com/brasil/grande-sp-ainda-tem-50-mil-sem-luz-um-dia-depois-de-temporal/",
+    "publicado_rss": "2026-12-08T12:00:01+00:00",
+    "visto_em": "2026-12-08T09:30:05-03:00",
+    "evidencia": "Cerca de 50 mil clientes continuam sem energia elétrica na Grande São Paulo na manhã desta terça-feira, 8, um dia depois do temporal que castigou a região metropolitana, derrubou árvores, danificou a rede e atrapalhou o trânsito.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-08T07:22:36-03:00",
+   "em": "2026-12-08T09:35:25-03:00",
    "publicar": true,
-   "motivo": "Os textos sustentam um apagão de grande alcance na Grande São Paulo em 07/12/2026: 739 mil clientes da Enel sem luz às 8h50 e cerca de 439 mil ainda às 15h, com Ribeirão Pires 100% sem energia, e 191 ocorrências dos Bombeiros. Enquadra-se em apagão de grande alcance (abastecimento_energia). A ficha do primeiro leitor está distorcida: as 6 mortes e a gravidade 5 vêm de chuvas em outras cidades já cobertas por outros eventos, e o apagão em si não registra mortes. Gravidade 4 pelo alcance e pela duração. Não é o mesmo evento de nenhum publicado, pois nenhum trata do apagão na região metropolitana.",
+   "motivo": "Os textos sustentam um apagão de grande alcance na Grande São Paulo em 07/12/2026, com cerca de 739 mil a 853 mil clientes da Enel sem energia e Ribeirão Pires 100% afetada. O evento cabe em abastecimento_energia. É distinto dos eventos já publicados, que tratam de chuvas e alagamentos em outros municípios. A morte em Tarumã já consta no evento 8, mas o apagão é outro acontecimento. A gravidade 5 da ficha não se sustenta: as notícias não trazem morte ligada ao apagão nem calamidade, e o corte de energia é temporário. Fica em 4.",
    "gravidade_primeiro_leitor": 5
   },
   "chaves_extras": [
    "cheia|3550308",
    "outro|3547809",
-   "energia|3553955"
+   "energia|3553955",
+   "energia|SP|grande sao paulo"
   ],
   "outros_locais": [
    "Santo André",
-   "Tarumã"
+   "Tarumã",
+   "Grande São Paulo"
   ]
  },
  {
@@ -11501,7 +11569,7 @@
   "resumo": "O Rio Capivari chegou a 4,48 m na medição das 11h de 7/12, acima da cota de extravasamento de 2,35 m, com 50 pontos de alagamento na cidade. A Defesa Civil pediu que moradores de áreas de risco deixem as casas imediatamente e as aulas da rede municipal foram suspensas até quarta (9).",
   "titulo": "Rio Capivari transborda e deixa 50 pontos de alagamento em Capivari (SP)",
   "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
-  "atualizado_em": "2026-12-08T09:04:16-03:00",
+  "atualizado_em": "2026-12-08T09:33:39-03:00",
   "fontes": [
    {
     "id": "717ba6f6aecb",
@@ -12117,6 +12185,39 @@
     "publicado_rss": "2026-12-08T11:51:10+00:00",
     "visto_em": "2026-12-08T09:00:05-03:00",
     "evidencia": "Em Tarumã, uma mulher morreu após ter o carro arrastado pela correnteza.",
+    "tem_texto": true
+   },
+   {
+    "id": "c7598e835504",
+    "titulo": "Chuvas deixam mais de 300 desabrigados em 13 cidades",
+    "veiculo": "ACidade ON",
+    "site": "https://www.acidadeon.com",
+    "url": "https://www.acidadeon.com/campinas/cotidiano/chuvas-mais-de-300-desabrigados-em-13-cidades/",
+    "publicado_rss": "2026-12-08T12:05:50+00:00",
+    "visto_em": "2026-12-08T09:30:05-03:00",
+    "evidencia": "Mais de 300 pessoas estão desabrigadas em 13 cidades, segundo levantamento da Defesa Civil estadual.",
+    "tem_texto": true
+   },
+   {
+    "id": "2f4f6536a3dc",
+    "titulo": "Região de Campinas: 6 cidades recebem ajuda após fortes chuvas",
+    "veiculo": "vtvnews.com.br",
+    "site": "https://vtvnews.com.br",
+    "url": "https://vtvnews.com.br/campinas-e-regiao/regiao-de-campinas-6-cidades-recebem-ajuda-apos-fortes-chuvas-ls/",
+    "publicado_rss": "2026-12-08T12:00:00+00:00",
+    "visto_em": "2026-12-08T09:30:05-03:00",
+    "evidencia": "Cerca de 30 famílias, que somam 120 pessoas, precisaram deixar suas casas e foram encaminhadas para um abrigo municipal.",
+    "tem_texto": true
+   },
+   {
+    "id": "a184a1e771f4",
+    "titulo": "Rio Capivari supera cota de extravasamento; região tem 1,290 desalojados",
+    "veiculo": "SBT News",
+    "site": "https://sbtnews.sbt.com.br",
+    "url": "https://sbtnews.sbt.com.br/noticia/brasil/rio-capivari-supera-cota-de-extravasamento-regiao-tem-1-290-desalojados",
+    "publicado_rss": "2026-12-08T12:01:07+00:00",
+    "visto_em": "2026-12-08T09:30:05-03:00",
+    "evidencia": "O nível do Rio Capivari voltou a subir e chegou a 3,90 metros às 8h07 desta terça-feira (8), segundo a Defesa Civil do município de Capivari.",
     "tem_texto": true
    }
   ],
@@ -17516,5 +17617,213 @@
   ],
   "status": "aguardando segunda fonte",
   "confirmacao": null
+ },
+ {
+  "id": "f310f85f3bf1",
+  "chave": "decreto|3526803",
+  "secao": "desastres",
+  "tipo_evento": "decreto_emergencia_calamidade",
+  "municipio": "Lençóis Paulista",
+  "uf": "SP",
+  "cod_ibge": "3526803",
+  "lat": -22.6761,
+  "lon": -48.825,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-08",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "situacao_de_emergencia",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "imediata",
+  "resumo": "A enchente deixou Lençóis Paulista em estado de emergência, com problemas no abastecimento de água. Aulas foram suspensas em duas escolas e duas creches, e o terminal urbano segue fechado por segurança.",
+  "titulo": "Enchente deixa Lençóis Paulista (SP) em situação de emergência",
+  "primeiro_visto_em": "2026-12-08T09:30:05-03:00",
+  "atualizado_em": "2026-12-08T09:33:17-03:00",
+  "fontes": [
+   {
+    "id": "6a0365b47ace",
+    "titulo": "Enchente deixa Lençóis Paulista em emergência e suspende aulas em 4 unidades de ensino",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/sp/bauru-marilia/videos-bom-dia-cidade/video/enchente-deixa-lencois-paulista-em-emergencia-e-suspende-aulas-em-4-unidades-de-ensino-15316500.ghtml",
+    "publicado_rss": "2026-12-08T11:49:44+00:00",
+    "visto_em": "2026-12-08T09:30:05-03:00",
+    "evidencia": "Problemas no abastecimento de água provocados pela enchente suspenderam as aulas em duas escolas e duas creches nesta terça-feira (8) em Lençóis Paulista, na região de Bauru.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-08T09:35:07-03:00",
+   "publicar": true,
+   "motivo": "O G1 relata enchente em Lençóis Paulista (SP) nesta terça (8), com município em estado de emergência, problemas no abastecimento de água, aulas suspensas e terminal urbano fechado. É evento real, atual, no Brasil, dentro da rubrica. Não corresponde a nenhum evento já publicado.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "9e1739578a00",
+  "chave": "decreto|sem-local|49ef0cade17e",
+  "secao": "desastres",
+  "tipo_evento": "decreto_emergencia_calamidade",
+  "municipio": null,
+  "uf": null,
+  "cod_ibge": null,
+  "lat": null,
+  "lon": null,
+  "localizacao": "sem localização",
+  "corpo_hidrico": null,
+  "data_evento": null,
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "situacao_de_emergencia",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "dias",
+  "resumo": "A Secretaria Nacional de Proteção e Defesa Civil publicou em 8 de dezembro a Portaria nº 4.340, que reconhece situação de emergência em 4 municípios do Paraná, 18 do Rio Grande do Sul e 8 de Santa Catarina. Os desastres reconhecidos são chuvas intensas, vendavais, granizo e enxurradas, com decretos locais editados entre 27 de outubro e 16 de novembro.",
+  "titulo": "Defesa Civil Nacional reconhece emergência em 30 municípios do PR, RS e SC",
+  "primeiro_visto_em": "2026-12-08T09:30:05-03:00",
+  "atualizado_em": "2026-12-08T09:33:56-03:00",
+  "fontes": [
+   {
+    "id": "49ef0cade17e",
+    "titulo": "Secretaria Nacional de Defesa Civil reconhece emergência em 30 municípios do PR, RS e SC",
+    "veiculo": "atlaspublico.com.br",
+    "site": "https://atlaspublico.com.br",
+    "url": "https://atlaspublico.com.br/noticias/secretaria-nacional-de-defesa-civil-reconhece-emergencia-em-108524",
+    "publicado_rss": "2026-12-08T11:23:20+00:00",
+    "visto_em": "2026-12-08T09:30:05-03:00",
+    "evidencia": "Secretaria Nacional de Proteção e Defesa Civil publicou nesta terça-feira (8 de dezembro de 2026) a Portaria nº 4.340, que reconhece situação de emergência em 30 municípios: 4 no Paraná, 18 no Rio Grande do Sul e 8 em Santa Catarina.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-08T09:35:28-03:00",
+   "publicar": true,
+   "motivo": "A notícia relata ato federal publicado em 08/12/2026 (Portaria nº 4.340) que reconhece situação de emergência em 30 municípios do PR, RS e SC por desastres naturais, o que enquadra o evento como emergência decretada por causa natural. Os desastres em si ocorreram entre fins de outubro e meados de novembro, mas o reconhecimento federal é fato novo e recente. Não há mortes, desabrigados ou calamidade informados, então a gravidade fica em 4 pelo critério de situação de emergência.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "230c57b9d6b1",
+  "chave": "agua|sem-local|f8b65e863129",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Cabrobó",
+  "uf": null,
+  "cod_ibge": null,
+  "lat": null,
+  "lon": null,
+  "localizacao": "sem localização",
+  "corpo_hidrico": null,
+  "data_evento": null,
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Moradores de Cabrobó relatam falta de água em diversos pontos da cidade, como Centro e Avenida Conrado Ferraz, com cobrança à concessionária Vita Sertão.",
+  "titulo": "Moradores de Cabrobó reclamam de falta de água enquanto vídeo mostra desperdício e cobram explicações da Vita Sertão",
+  "primeiro_visto_em": "2026-12-08T09:30:05-03:00",
+  "atualizado_em": "2026-12-08T09:34:22-03:00",
+  "fontes": [
+   {
+    "id": "f8b65e863129",
+    "titulo": "Moradores de Cabrobó reclamam de falta de água enquanto vídeo mostra desperdício e cobram explicações da Vita Sertão",
+    "veiculo": "Blog do Didi Galvão",
+    "site": "https://didigalvao.com.br",
+    "url": "https://didigalvao.com.br/moradores-de-cabrobo-reclamam-de-falta-de-agua-enquanto-video-mostra-desperdicio-e-cobram-explicacoes-da-vita-sertao/",
+    "publicado_rss": "2026-12-08T12:22:09+00:00",
+    "visto_em": "2026-12-08T09:30:05-03:00",
+    "evidencia": "A falta de água nas torneiras voltou a gerar reclamações em Cabrobó.",
+    "tem_texto": true
+   }
+  ],
+  "status": "barrado na confirmação",
+  "confirmacao": {
+   "em": "2026-12-08T09:35:31-03:00",
+   "publicar": false,
+   "motivo": "Reclamações de moradores em um único blog, sem confirmação de colapso ou interrupção de captação, sem decreto, racionamento anunciado ou alcance comprovado; o relato de falta de água é difuso (alguns pontos, um comunicador sem água desde quinta) e não sustenta evento crítico da rubrica. Na dúvida, descarta.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "2a380e6004af",
+  "chave": "energia|SP|grande sao paulo",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "energia",
+  "municipio": "Grande São Paulo",
+  "uf": "SP",
+  "cod_ibge": null,
+  "lat": -22.1395,
+  "lon": -48.648,
+  "localizacao": "aproximada (UF)",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-07",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "imediata",
+  "resumo": "Temporal na Grande São Paulo deixou cerca de 900 mil clientes sem energia no pico de 7/12 e ainda cerca de 50 mil sem luz na manhã de 8/12, com queda de árvores e danos à rede.",
+  "titulo": "Grande SP ainda tem 50 mil sem luz um dia depois de temporal, diz Enel",
+  "primeiro_visto_em": "2026-12-08T09:30:05-03:00",
+  "atualizado_em": "2026-12-08T09:34:30-03:00",
+  "fontes": [
+   {
+    "id": "1f45f1a22b4d",
+    "titulo": "Grande SP ainda tem 50 mil sem luz um dia depois de temporal, diz Enel",
+    "veiculo": "Revista Oeste",
+    "site": "https://revistaoeste.com",
+    "url": "https://revistaoeste.com/brasil/grande-sp-ainda-tem-50-mil-sem-luz-um-dia-depois-de-temporal/",
+    "publicado_rss": "2026-12-08T12:00:01+00:00",
+    "visto_em": "2026-12-08T09:30:05-03:00",
+    "evidencia": "Cerca de 50 mil clientes continuam sem energia elétrica na Grande São Paulo na manhã desta terça-feira, 8, um dia depois do temporal que castigou a região metropolitana, derrubou árvores, danificou a rede e atrapalhou o trânsito.",
+    "tem_texto": true
+   }
+  ],
+  "status": "fundido em e214485e30a8",
+  "confirmacao": {
+   "em": "2026-12-08T09:35:34-03:00",
+   "publicar": true,
+   "motivo": "Temporal de 7/12 na Grande São Paulo com cerca de 900 mil clientes sem energia no pico e cerca de 50 mil ainda sem luz em 8/12, segundo a Enel. É apagão de grande alcance, real, recente e em curso. Trata-se do mesmo evento do item 14, já publicado.",
+   "gravidade_primeiro_leitor": 4
+  }
  }
 ]
