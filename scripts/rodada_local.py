@@ -19,6 +19,10 @@ LOG = RAIZ / "data" / "rodada_local.log"
 TRAVA = RAIZ / "data" / ".rodada.trava"
 SEM_JANELA = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 PYTHON = RAIZ / ".venv" / "Scripts" / "python.exe"
+# Notícias triadas por rodada; o resto da fila fica pendente para a seguinte. Em 09/12/2026 a fila acumulada
+# pelo teto de custo (cerca de 300 notícias, uns 18 s cada) estourou o tempo-limite de 25 minutos em todas as
+# rodadas, que caíram sem gravar nada. Rodada normal tem de 10 a 30 notícias e não chega ao limite.
+LIMITE_PADRAO = "40"
 
 
 def registrar(texto: str) -> None:
@@ -59,7 +63,8 @@ def main() -> int:
     try:
         registrar(f"==== {dt.datetime.now():%d/%m/%Y %H:%M:%S} ====")
         rodar("git", "pull", "--rebase", "--autostash", "origin", "main")
-        rodar(str(PYTHON), "-m", "clipping.main", *sys.argv[1:])
+        args = sys.argv[1:] if "--limite" in sys.argv else [*sys.argv[1:], "--limite", LIMITE_PADRAO]
+        rodar(str(PYTHON), "-m", "clipping.main", *args)
         rodar("git", "add", "data", "site/dados")
         if rodar("git", "diff", "--cached", "--quiet") != 0:
             rodar("git", "commit", "-m", f"Rodada {dt.datetime.now():%d/%m/%Y %H:%M}")
