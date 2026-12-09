@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T14:35:43-03:00",
+ "gerado_em": "2026-12-09T15:07:04-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,53 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "6c9e6c045f4c",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Adolescente morre arrastado por enxurrada em córrego de Pérola (PR)",
+   "resumo": "Adolescente de 16 anos foi arrastado pela correnteza de um córrego durante forte temporal na tarde de terça-feira (8), em Pérola. O corpo foi encontrado sem vida na manhã de quarta-feira (9), preso entre galhadas.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Pérola",
+   "uf": "PR",
+   "cod_ibge": "4118907",
+   "lat": -23.8325,
+   "lon": -53.7063,
+   "localizacao": "município",
+   "corpo_hidrico": "córrego",
+   "data_evento": "2026-12-08",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
+   "atualizado_em": "2026-12-09T15:05:39-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Corpo de adolescente de 16 anos arrastado por enxurrada é encontrado em Pérola",
+     "veiculo": "Portal da Cidade - Umuarama / PR",
+     "url": "https://umuarama.portaldacidade.com/noticias/regiao/perola/corpo-de-adolescente-de-16-anos-arrastado-por-enxurrada-e-encontrado-em-perola-2522",
+     "publicado_rss": "2026-12-09T11:25:00+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "O corpo de um adolescente de 16 anos, que estava desaparecido desde a tarde de terça-feira (8), foi encontrado na manhã desta quarta-feira (9)"
+    }
+   ]
+  },
   {
    "id": "b8fad4b9da14",
    "secao": "desastres",
@@ -1081,15 +1128,15 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-07T09:30:05-03:00",
-   "atualizado_em": "2026-12-09T14:35:37-03:00",
+   "atualizado_em": "2026-12-09T15:06:16-03:00",
    "outros_locais": [
     "Nova Odessa, Sumaré e Monte Mor"
    ],
-   "n_fontes": 17,
-   "n_veiculos": 8,
+   "n_fontes": 19,
+   "n_veiculos": 10,
    "fonte_unica": false,
-   "com_evidencia": 17,
-   "com_texto": 16,
+   "com_evidencia": 19,
+   "com_texto": 18,
    "fontes": [
     {
      "titulo": "Sumaré decreta situação de emergência e aprova auxílios para famílias atingidas por enchentes",
@@ -1098,6 +1145,22 @@
      "publicado_rss": "2026-12-09T10:25:45+00:00",
      "visto_em": "2026-12-09T11:00:07-03:00",
      "evidencia": "Segundo a Defesa Civil do Estado, aproximadamente 500 residências foram atingidas e 40 pessoas ficaram desabrigadas, sendo encaminhadas para um abrigo municipal."
+    },
+    {
+     "titulo": "Sumaré protocola medidas emergenciais para famílias atingidas por enchentes e apresenta quatro projetos de piscinões",
+     "veiculo": "Portal Veloz",
+     "url": "https://portalveloz.com.br/sumare-protocola-medidas-emergenciais-para-familias-atingidas-por-enchentes-e-apresenta-quatro-projetos-de-piscinoes/",
+     "publicado_rss": "2026-12-09T12:05:00+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "A Prefeitura de Sumaré protocolou na Câmara Municipal um pacote de projetos de lei voltados ao atendimento imediato das famílias atingidas por enchentes e alagamentos na cidade."
+    },
+    {
+     "titulo": "Governo de SP distribui 1.250 refeições do Bom Prato a cidades atingidas pelas chuvas na região de Campinas",
+     "veiculo": "Chumbo Grosso Manaus",
+     "url": "https://chumbogrossomanaus.com.br/destaques/governo-de-sp-distribui-1-250-refeicoes-do-bom-prato-a-cidades-atingidas-pelas-chuvas-na-regiao-de-campinas/",
+     "publicado_rss": "2026-12-09T00:53:24+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "atingidas pelos alagamentos causados pelas fortes chuvas das últimas semanas"
     },
     {
      "titulo": "Governo de SP envia 1.250 marmitas do Bom Prato para cidades atingidas por chuvas em SP",
@@ -1230,157 +1293,6 @@
    ]
   },
   {
-   "id": "9fb2abb93429",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Lençóis transborda e Lençóis Paulista entra em estado de emergência",
-   "resumo": "Chuva de 119,4 mm em 24 h fez o Rio Lençóis transbordar em Lençóis Paulista, que entrou em estado de emergência, com retirada de moradores de áreas de risco. A água atingiu o Parque do Paradão e o SAAE, e a estação de tratamento de água foi paralisada, com pedido de economia à população.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Lençóis Paulista",
-   "uf": "SP",
-   "cod_ibge": "3526803",
-   "lat": -22.6761,
-   "lon": -48.825,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Lençóis",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
-   "atualizado_em": "2026-12-09T14:35:34-03:00",
-   "outros_locais": [],
-   "n_fontes": 14,
-   "n_veiculos": 8,
-   "fonte_unica": false,
-   "com_evidencia": 14,
-   "com_texto": 12,
-   "fontes": [
-    {
-     "titulo": "Lençóis Paulista segue sem água após enchente inundar estação e suspende aulas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/videos-bom-dia-cidade/video/lencois-paulista-segue-sem-agua-apos-enchente-inundar-estacao-e-suspende-aulas-15319711.ghtml",
-     "publicado_rss": "2026-12-09T12:04:01+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "Lençóis Paulista permanece sem tratamento e distribuição de água nesta quarta-feira (9), sem previsão de retorno, após o Rio Lençóis transbordar e inundar a estação do Saae durante as chuvas do fim de semana."
-    },
-    {
-     "titulo": "Defesa Civil alerta para risco de novos temporais nesta quarta-feira no Oeste Paulista",
-     "veiculo": "Visão Notícias",
-     "url": "https://www.visaonoticias.com/noticia/defesa-civil-alerta-para-risco-de-novos-temporais-nesta-quarta-feira-no-oeste-paulista-66718",
-     "publicado_rss": "2026-12-08T21:00:00+00:00",
-     "visto_em": "2026-12-08T18:30:06-03:00",
-     "evidencia": "Depois de provocar mortes, inundações, interdições de rodovias e deixar centenas de famílias fora de suas casas no interior paulista, a chuva não deve dar trégua."
-    },
-    {
-     "titulo": "Enchente deixa Lençóis Paulista em emergência e suspende aulas em quatro unidades",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/videos-tem-noticias-1-edicao/video/enchente-deixa-lencois-paulista-em-emergencia-e-suspende-aulas-em-quatro-unidades-15317553.ghtml",
-     "publicado_rss": "2026-12-08T16:22:20+00:00",
-     "visto_em": "2026-12-08T14:00:06-03:00",
-     "evidencia": "Enchente deixa Lençóis Paulista em emergência e suspende aulas em quatro unidades G1"
-    },
-    {
-     "titulo": "Rio Lençóis recua e Prefeitura inicia recuperação de áreas atingidas",
-     "veiculo": "Jornal O ECO",
-     "url": "https://jornaloeco.com.br/cidade/rio-lencois-recua-e-prefeitura-inicia-recuperacao-de-areas-atingidas/",
-     "publicado_rss": "2026-12-08T12:55:21+00:00",
-     "visto_em": "2026-12-08T10:00:09-03:00",
-     "evidencia": "Diante da situação, o SAAE orienta a população a utilizar água apenas em atividades essenciais, evitando principalmente a lavagem de carros e calçadas."
-    },
-    {
-     "titulo": "Cheia de rio afeta abastecimento de água, suspende aulas e mantém terminal fechado em Lençóis Paulista",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/08/cheia-de-rio-afeta-abastecimento-de-agua-suspende-aulas-e-mantem-terminal-fechado-em-lencois-paulista.ghtml",
-     "publicado_rss": "2026-12-08T12:33:16+00:00",
-     "visto_em": "2026-12-08T10:00:09-03:00",
-     "evidencia": "A cidade entrou em estado de emergência após o Rio Lençóis transbordar durante a chuva, que registrou um acumulado de 112 milímetros em 24 horas."
-    },
-    {
-     "titulo": "Rio transborda, suspende aulas e fecha terminal em Lençóis Paulista",
-     "veiculo": "UOL Notícias",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/08/rio-transborda-suspende-aulas-e-fecha-terminal-em-lencois-paulista.ghtm",
-     "publicado_rss": "2026-12-08T12:48:37+00:00",
-     "visto_em": "2026-12-08T10:00:09-03:00",
-     "evidencia": "Rio transborda, suspende aulas e fecha terminal em Lençóis Paulista"
-    },
-    {
-     "titulo": "Temporais deixam cidades debaixo d'água, derrubam pontes e interditam rodovias",
-     "veiculo": "Visão Notícias",
-     "url": "https://www.visaonoticias.com/noticia/temporais-deixam-cidades-debaixo-d-agua-derrubam-pontes-e-interditam-rodovias-66710",
-     "publicado_rss": "2026-12-07T23:11:00+00:00",
-     "visto_em": "2026-12-07T21:00:06-03:00",
-     "evidencia": "Lençóis Paulista e Piracicaba estão entre os municípios mais atingidos."
-    },
-    {
-     "titulo": "Terminal Urbano de Lençóis Paulista suspende atendimento temporariamente após elevação do rio",
-     "veiculo": "www.jornalatitude.com.br",
-     "url": "https://www.jornalatitude.com.br/noticia/terminal-urbano-de-lencois-paulista-suspende-atendimento-temporariamente-apos-elevacao-do-rio",
-     "publicado_rss": "2026-12-07T23:31:00+00:00",
-     "visto_em": "2026-12-07T21:00:06-03:00",
-     "evidencia": "O atendimento no Terminal Urbano de Lençóis Paulista está temporariamente suspenso por medida de segurança devido à elevação do nível do Rio Lençóis."
-    },
-    {
-     "titulo": "Rio Lençóis apresenta redução do nível da água, mas situação de emergência continua",
-     "veiculo": "Rádio FM Integração",
-     "url": "https://fmintegracao.com.br/rio-lencois-apresenta-reducao-do-nivel-da-agua-mas-situacao-de-emergencia-continua",
-     "publicado_rss": "2026-12-07T22:21:32+00:00",
-     "visto_em": "2026-12-07T19:30:05-03:00",
-     "evidencia": "A Prefeitura mantém o Plano de Contingência integralmente acionado, com equipes mobilizadas durante a noite, interdições e atendimento às famílias atingidas."
-    },
-    {
-     "titulo": "Rio Lençóis começa a baixar, mas Defesa Civil mantém situação de emergência",
-     "veiculo": "Jornal O ECO",
-     "url": "https://jornaloeco.com.br/cidade/rio-lencois-comeca-a-baixar-mas-situacao-de-emergencia-permanece/",
-     "publicado_rss": "2026-12-07T21:23:57+00:00",
-     "visto_em": "2026-12-07T18:30:06-03:00",
-     "evidencia": "Lençóis Paulista permanece em estado de emergência nesta segunda-feira (7) em decorrência das fortes chuvas registradas nas últimas horas."
-    },
-    {
-     "titulo": "Rio Lençóis transborda e retira moradores de casas",
-     "veiculo": "96FM Bauru",
-     "url": "https://96fmbauru.com.br/rio-lencois-transborda-e-retira-moradores-de-casas",
-     "publicado_rss": "2026-12-07T17:00:00+00:00",
-     "visto_em": "2026-12-07T14:30:05-03:00",
-     "evidencia": "Lençóis Paulista (43 quilômetros de Bauru) entrou em estado de emergência nesta segunda-feira (7) após o transbordamento do Rio Lençóis"
-    },
-    {
-     "titulo": "Rios transbordam e alagam ruas durante fortes chuvas no interior de SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/07/rios-transbordam-e-alagam-ruas-durante-fortes-chuvas-no-interior-de-sp.ghtml",
-     "publicado_rss": "2026-12-07T14:45:26+00:00",
-     "visto_em": "2026-12-07T12:00:05-03:00",
-     "evidencia": "A cidade está em estado de emergência."
-    },
-    {
-     "titulo": "JCNET: Rio Lençóis transborda e retira moradores de casas; VÍDEO",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/bauru/noticias/3023674/regional/2026/12/rio-lencois-transborda-e-retira-moradores-de-casas-video",
-     "publicado_rss": "2026-12-07T13:32:46+00:00",
-     "visto_em": "2026-12-07T11:00:05-03:00",
-     "evidencia": "Lençóis Paulista (43 quilômetros de Bauru) entrou em estado de emergência nesta segunda-feira (7) após o transbordamento do Rio Lençóis"
-    },
-    {
-     "titulo": "Com diversos pontos de alagamento, Defesa Civil aciona Plano de Contingência",
-     "veiculo": "Jornal O ECO",
-     "url": "https://jornaloeco.com.br/cidade/com-diversos-pontos-de-alagamento-defesa-civil-aciona-plano-de-contingencia/",
-     "publicado_rss": "2026-12-07T12:48:10+00:00",
-     "visto_em": "2026-12-07T10:30:05-03:00",
-     "evidencia": "Lençóis Paulista entrou em estado de emergência na manhã desta segunda-feira (7) em decorrência das fortes chuvas registradas nas últimas horas."
-    }
-   ]
-  },
-  {
    "id": "e58263adaace",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -1409,13 +1321,13 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
-   "atualizado_em": "2026-12-09T14:35:15-03:00",
+   "atualizado_em": "2026-12-09T15:05:56-03:00",
    "outros_locais": null,
-   "n_fontes": 95,
+   "n_fontes": 96,
    "n_veiculos": 51,
    "fonte_unica": false,
-   "com_evidencia": 94,
-   "com_texto": 90,
+   "com_evidencia": 95,
+   "com_texto": 91,
    "fontes": [
     {
      "titulo": "Enchente em Capivari: 254 pessoas continuam fora de casa, enquanto nível do rio volta a subir",
@@ -1440,6 +1352,14 @@
      "publicado_rss": "2026-12-09T12:20:50+00:00",
      "visto_em": "2026-12-09T11:00:07-03:00",
      "evidencia": "Segundo a Defesa Civil, 120 pessoas estão desabrigadas e 500 desalojadas; não há registro de mortes."
+    },
+    {
+     "titulo": "Sampi Campinas: Tarcísio anuncia R$ 200 milhões para socorrer cidades da região",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/campinas/noticias/3024140/campinas/2026/12/tarcisio-anuncia-r-200-milhoes-para-socorrer-cidades-da-regiao",
+     "publicado_rss": "2026-12-09T11:25:56+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "Defesa Civil Estadual às 8h15 desta terça-feira contabilizava 402 pessoas desabrigadas e outras 1.290 desalojadas, totalizando 1.692 moradores que precisaram deixar suas casas."
     },
     {
      "titulo": "No interior de São Paulo, famílias tentam recuperar o que perderam para a chuva",
@@ -2180,6 +2100,260 @@
    ]
   },
   {
+   "id": "6a289a51d5da",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Ribeirão dos Toledos transborda e alaga bairros de Santa Bárbara d'Oeste (SP)",
+   "resumo": "Chuva de 124 mm entre domingo e segunda (7) fez o Ribeirão dos Toledos transbordar em Santa Bárbara d'Oeste, com alagamentos em vários bairros e famílias deixando as casas, atendidas com tratores e barcos. O DAE desligou as bombas da captação por precaução e o abastecimento está prejudicado na região central e em bairros do entorno.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Santa Bárbara d'Oeste",
+   "uf": "SP",
+   "cod_ibge": "3545803",
+   "lat": -22.8006,
+   "lon": -47.4281,
+   "localizacao": "município",
+   "corpo_hidrico": "Represinha do Jardim Santa Alice",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 1,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T12:30:05-03:00",
+   "atualizado_em": "2026-12-09T15:05:48-03:00",
+   "outros_locais": null,
+   "n_fontes": 8,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 8,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Câmara pede sobras do duodécimo para vítimas das enchentes em Santa Bárbara",
+     "veiculo": "SB24Horas",
+     "url": "https://sb24horas.com.br/camara-sobras-duodecimo-vitimas-enchentes-santa-barbara/",
+     "publicado_rss": "2026-12-09T13:32:00+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "De acordo com os dados apresentados no ofício, cerca de 203 residências foram atingidas, quatro pessoas ficaram desabrigadas e aproximadamente 400 moradores foram desalojados."
+    },
+    {
+     "titulo": "Em Santa Bárbara d'Oeste, cerca de 800 pessoas estão desalojadas por conta das chuvas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/videos-jornal-da-eptv-2-edicao-campinas-e-piracicaba/video/em-santa-barbara-doeste-cerca-de-800-pessoas-estao-desalojadas-por-conta-das-chuvas-15318874.ghtml",
+     "publicado_rss": "2026-12-08T23:03:02+00:00",
+     "visto_em": "2026-12-08T21:00:05-03:00",
+     "evidencia": "Em Santa Bárbara d'Oeste, cerca de 800 pessoas estão desalojadas por conta das chuvas"
+    },
+    {
+     "titulo": "Alagamento toma Avenida Corifeu, no Conceição, e aulas da rede municipal são suspensas em Santa Bárbara",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/santa-barbara-d-oeste/alagamento-toma-avenida-corifeu-no-conceicao-e-aulas-da-rede-municipal-sao-suspensas-em-santa-barbara/",
+     "publicado_rss": "2026-12-08T16:35:34+00:00",
+     "visto_em": "2026-12-08T14:00:06-03:00",
+     "evidencia": "A Prefeitura suspendeu as aulas da rede municipal de ensino nesta terça-feira (8), em razão dos problemas no abastecimento de água provocados pelas chuvas."
+    },
+    {
+     "titulo": "Enchente: Santa Bárbara d'Oeste tem 400 desalojados e 203 casas atingidas",
+     "veiculo": "SB24Horas",
+     "url": "https://sb24horas.com.br/enchente-santa-barbara-doeste-400-desalojados-203-casas-governo-100-milhoes/",
+     "publicado_rss": "2026-12-08T16:51:00+00:00",
+     "visto_em": "2026-12-08T14:00:06-03:00",
+     "evidencia": "Santa Bárbara d’Oeste tem cerca de 400 pessoas desalojadas e 203 moradias atingidas pelo transbordamento do Ribeirão dos Toledos, após a chuva forte desta segunda-feira (7)."
+    },
+    {
+     "titulo": "Cerca de 400 pessoas estão desalojadas em Santa Bárbara; alagamento atingiu 200 moradias",
+     "veiculo": "SB Notícias",
+     "url": "https://sbnoticias.com.br/noticia/Cerca-de-400-pessoas-estao-desalojadas-em-Santa-Barbara-alagamento-atingiu-200-moradias/233584",
+     "publicado_rss": "2026-12-08T13:21:00+00:00",
+     "visto_em": "2026-12-08T10:30:05-03:00",
+     "evidencia": "O extravasamento do Ribeirão dos Toledos com as chuvas registradas no fim de semana em Santa Bárbara d’ Oeste e região, atingiu cerca de 200 moradias e deixou cerca de 400 pessoas desalojadas"
+    },
+    {
+     "titulo": "Prefeitura mobiliza equipes para atender famílias atingidas pelas enchentes",
+     "veiculo": "Novo Momento",
+     "url": "https://novomomento.com.br/prefeitura-equipes-familias-atingidas-enchentes/",
+     "publicado_rss": "2026-12-08T00:10:30+00:00",
+     "visto_em": "2026-12-07T22:30:06-03:00",
+     "evidencia": "Na região do Jardim Conceição, as equipes prestam auxílio às famílias que optaram por deixar suas residências, inclusive com o transporte de móveis e eletrodomésticos."
+    },
+    {
+     "titulo": "Chuva provoca alagamentos em Santa Bárbara; Ribeirão dos Toledos transborda e abastecimento pode ser afetado",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/santa-barbara-d-oeste/chuva-provoca-alagamentos-em-santa-barbara-ribeirao-dos-toledos-transborda-e-abastecimento-pode-ser-afetado/",
+     "publicado_rss": "2026-12-07T21:22:12+00:00",
+     "visto_em": "2026-12-07T18:30:06-03:00",
+     "evidencia": "As chuvas fortes que atingiram Santa Bárbara d’Oeste nesta segunda-feira (7) provocaram alagamentos em diferentes regiões e fizeram o Ribeirão dos Toledos transbordar."
+    },
+    {
+     "titulo": "Santa Bárbara registra 124 mm de chuva no fim de semana; DAE monitora ponto de captação na Represinha do Jd. Santa Alice",
+     "veiculo": "SB Notícias",
+     "url": "https://sbnoticias.com.br/noticia/Santa-Barbara-registra-124-mm-de-chuva-no-fim-de-semana-DAE-monitora-ponto-de-captacao-na-Represinha-do-Jd-Santa-Alice/233555",
+     "publicado_rss": "2026-12-07T15:15:00+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "Alguns bairros registram falta de água."
+    }
+   ]
+  },
+  {
+   "id": "9fb2abb93429",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Lençóis transborda e Lençóis Paulista entra em estado de emergência",
+   "resumo": "Chuva de 119,4 mm em 24 h fez o Rio Lençóis transbordar em Lençóis Paulista, que entrou em estado de emergência, com retirada de moradores de áreas de risco. A água atingiu o Parque do Paradão e o SAAE, e a estação de tratamento de água foi paralisada, com pedido de economia à população.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Lençóis Paulista",
+   "uf": "SP",
+   "cod_ibge": "3526803",
+   "lat": -22.6761,
+   "lon": -48.825,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Lençóis",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 1,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
+   "atualizado_em": "2026-12-09T14:35:34-03:00",
+   "outros_locais": [],
+   "n_fontes": 14,
+   "n_veiculos": 8,
+   "fonte_unica": false,
+   "com_evidencia": 14,
+   "com_texto": 12,
+   "fontes": [
+    {
+     "titulo": "Lençóis Paulista segue sem água após enchente inundar estação e suspende aulas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/bauru-marilia/videos-bom-dia-cidade/video/lencois-paulista-segue-sem-agua-apos-enchente-inundar-estacao-e-suspende-aulas-15319711.ghtml",
+     "publicado_rss": "2026-12-09T12:04:01+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "Lençóis Paulista permanece sem tratamento e distribuição de água nesta quarta-feira (9), sem previsão de retorno, após o Rio Lençóis transbordar e inundar a estação do Saae durante as chuvas do fim de semana."
+    },
+    {
+     "titulo": "Defesa Civil alerta para risco de novos temporais nesta quarta-feira no Oeste Paulista",
+     "veiculo": "Visão Notícias",
+     "url": "https://www.visaonoticias.com/noticia/defesa-civil-alerta-para-risco-de-novos-temporais-nesta-quarta-feira-no-oeste-paulista-66718",
+     "publicado_rss": "2026-12-08T21:00:00+00:00",
+     "visto_em": "2026-12-08T18:30:06-03:00",
+     "evidencia": "Depois de provocar mortes, inundações, interdições de rodovias e deixar centenas de famílias fora de suas casas no interior paulista, a chuva não deve dar trégua."
+    },
+    {
+     "titulo": "Enchente deixa Lençóis Paulista em emergência e suspende aulas em quatro unidades",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/bauru-marilia/videos-tem-noticias-1-edicao/video/enchente-deixa-lencois-paulista-em-emergencia-e-suspende-aulas-em-quatro-unidades-15317553.ghtml",
+     "publicado_rss": "2026-12-08T16:22:20+00:00",
+     "visto_em": "2026-12-08T14:00:06-03:00",
+     "evidencia": "Enchente deixa Lençóis Paulista em emergência e suspende aulas em quatro unidades G1"
+    },
+    {
+     "titulo": "Rio Lençóis recua e Prefeitura inicia recuperação de áreas atingidas",
+     "veiculo": "Jornal O ECO",
+     "url": "https://jornaloeco.com.br/cidade/rio-lencois-recua-e-prefeitura-inicia-recuperacao-de-areas-atingidas/",
+     "publicado_rss": "2026-12-08T12:55:21+00:00",
+     "visto_em": "2026-12-08T10:00:09-03:00",
+     "evidencia": "Diante da situação, o SAAE orienta a população a utilizar água apenas em atividades essenciais, evitando principalmente a lavagem de carros e calçadas."
+    },
+    {
+     "titulo": "Cheia de rio afeta abastecimento de água, suspende aulas e mantém terminal fechado em Lençóis Paulista",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/08/cheia-de-rio-afeta-abastecimento-de-agua-suspende-aulas-e-mantem-terminal-fechado-em-lencois-paulista.ghtml",
+     "publicado_rss": "2026-12-08T12:33:16+00:00",
+     "visto_em": "2026-12-08T10:00:09-03:00",
+     "evidencia": "A cidade entrou em estado de emergência após o Rio Lençóis transbordar durante a chuva, que registrou um acumulado de 112 milímetros em 24 horas."
+    },
+    {
+     "titulo": "Rio transborda, suspende aulas e fecha terminal em Lençóis Paulista",
+     "veiculo": "UOL Notícias",
+     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/08/rio-transborda-suspende-aulas-e-fecha-terminal-em-lencois-paulista.ghtm",
+     "publicado_rss": "2026-12-08T12:48:37+00:00",
+     "visto_em": "2026-12-08T10:00:09-03:00",
+     "evidencia": "Rio transborda, suspende aulas e fecha terminal em Lençóis Paulista"
+    },
+    {
+     "titulo": "Temporais deixam cidades debaixo d'água, derrubam pontes e interditam rodovias",
+     "veiculo": "Visão Notícias",
+     "url": "https://www.visaonoticias.com/noticia/temporais-deixam-cidades-debaixo-d-agua-derrubam-pontes-e-interditam-rodovias-66710",
+     "publicado_rss": "2026-12-07T23:11:00+00:00",
+     "visto_em": "2026-12-07T21:00:06-03:00",
+     "evidencia": "Lençóis Paulista e Piracicaba estão entre os municípios mais atingidos."
+    },
+    {
+     "titulo": "Terminal Urbano de Lençóis Paulista suspende atendimento temporariamente após elevação do rio",
+     "veiculo": "www.jornalatitude.com.br",
+     "url": "https://www.jornalatitude.com.br/noticia/terminal-urbano-de-lencois-paulista-suspende-atendimento-temporariamente-apos-elevacao-do-rio",
+     "publicado_rss": "2026-12-07T23:31:00+00:00",
+     "visto_em": "2026-12-07T21:00:06-03:00",
+     "evidencia": "O atendimento no Terminal Urbano de Lençóis Paulista está temporariamente suspenso por medida de segurança devido à elevação do nível do Rio Lençóis."
+    },
+    {
+     "titulo": "Rio Lençóis apresenta redução do nível da água, mas situação de emergência continua",
+     "veiculo": "Rádio FM Integração",
+     "url": "https://fmintegracao.com.br/rio-lencois-apresenta-reducao-do-nivel-da-agua-mas-situacao-de-emergencia-continua",
+     "publicado_rss": "2026-12-07T22:21:32+00:00",
+     "visto_em": "2026-12-07T19:30:05-03:00",
+     "evidencia": "A Prefeitura mantém o Plano de Contingência integralmente acionado, com equipes mobilizadas durante a noite, interdições e atendimento às famílias atingidas."
+    },
+    {
+     "titulo": "Rio Lençóis começa a baixar, mas Defesa Civil mantém situação de emergência",
+     "veiculo": "Jornal O ECO",
+     "url": "https://jornaloeco.com.br/cidade/rio-lencois-comeca-a-baixar-mas-situacao-de-emergencia-permanece/",
+     "publicado_rss": "2026-12-07T21:23:57+00:00",
+     "visto_em": "2026-12-07T18:30:06-03:00",
+     "evidencia": "Lençóis Paulista permanece em estado de emergência nesta segunda-feira (7) em decorrência das fortes chuvas registradas nas últimas horas."
+    },
+    {
+     "titulo": "Rio Lençóis transborda e retira moradores de casas",
+     "veiculo": "96FM Bauru",
+     "url": "https://96fmbauru.com.br/rio-lencois-transborda-e-retira-moradores-de-casas",
+     "publicado_rss": "2026-12-07T17:00:00+00:00",
+     "visto_em": "2026-12-07T14:30:05-03:00",
+     "evidencia": "Lençóis Paulista (43 quilômetros de Bauru) entrou em estado de emergência nesta segunda-feira (7) após o transbordamento do Rio Lençóis"
+    },
+    {
+     "titulo": "Rios transbordam e alagam ruas durante fortes chuvas no interior de SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/07/rios-transbordam-e-alagam-ruas-durante-fortes-chuvas-no-interior-de-sp.ghtml",
+     "publicado_rss": "2026-12-07T14:45:26+00:00",
+     "visto_em": "2026-12-07T12:00:05-03:00",
+     "evidencia": "A cidade está em estado de emergência."
+    },
+    {
+     "titulo": "JCNET: Rio Lençóis transborda e retira moradores de casas; VÍDEO",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/bauru/noticias/3023674/regional/2026/12/rio-lencois-transborda-e-retira-moradores-de-casas-video",
+     "publicado_rss": "2026-12-07T13:32:46+00:00",
+     "visto_em": "2026-12-07T11:00:05-03:00",
+     "evidencia": "Lençóis Paulista (43 quilômetros de Bauru) entrou em estado de emergência nesta segunda-feira (7) após o transbordamento do Rio Lençóis"
+    },
+    {
+     "titulo": "Com diversos pontos de alagamento, Defesa Civil aciona Plano de Contingência",
+     "veiculo": "Jornal O ECO",
+     "url": "https://jornaloeco.com.br/cidade/com-diversos-pontos-de-alagamento-defesa-civil-aciona-plano-de-contingencia/",
+     "publicado_rss": "2026-12-07T12:48:10+00:00",
+     "visto_em": "2026-12-07T10:30:05-03:00",
+     "evidencia": "Lençóis Paulista entrou em estado de emergência na manhã desta segunda-feira (7) em decorrência das fortes chuvas registradas nas últimas horas."
+    }
+   ]
+  },
+  {
    "id": "544bec5ea156",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -2358,101 +2532,6 @@
      "publicado_rss": "2026-12-07T13:18:31+00:00",
      "visto_em": "2026-12-07T12:00:05-03:00",
      "evidencia": "Enchente atinge Rafard, 28 famílias deixam suas casas e duas escolas são transformadas em pontos de acolhimento"
-    }
-   ]
-  },
-  {
-   "id": "6a289a51d5da",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Ribeirão dos Toledos transborda e alaga bairros de Santa Bárbara d'Oeste (SP)",
-   "resumo": "Chuva de 124 mm entre domingo e segunda (7) fez o Ribeirão dos Toledos transbordar em Santa Bárbara d'Oeste, com alagamentos em vários bairros e famílias deixando as casas, atendidas com tratores e barcos. O DAE desligou as bombas da captação por precaução e o abastecimento está prejudicado na região central e em bairros do entorno.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Santa Bárbara d'Oeste",
-   "uf": "SP",
-   "cod_ibge": "3545803",
-   "lat": -22.8006,
-   "lon": -47.4281,
-   "localizacao": "município",
-   "corpo_hidrico": "Represinha do Jardim Santa Alice",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T12:30:05-03:00",
-   "atualizado_em": "2026-12-09T14:04:26-03:00",
-   "outros_locais": null,
-   "n_fontes": 7,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 7,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Em Santa Bárbara d'Oeste, cerca de 800 pessoas estão desalojadas por conta das chuvas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/videos-jornal-da-eptv-2-edicao-campinas-e-piracicaba/video/em-santa-barbara-doeste-cerca-de-800-pessoas-estao-desalojadas-por-conta-das-chuvas-15318874.ghtml",
-     "publicado_rss": "2026-12-08T23:03:02+00:00",
-     "visto_em": "2026-12-08T21:00:05-03:00",
-     "evidencia": "Em Santa Bárbara d'Oeste, cerca de 800 pessoas estão desalojadas por conta das chuvas"
-    },
-    {
-     "titulo": "Alagamento toma Avenida Corifeu, no Conceição, e aulas da rede municipal são suspensas em Santa Bárbara",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/santa-barbara-d-oeste/alagamento-toma-avenida-corifeu-no-conceicao-e-aulas-da-rede-municipal-sao-suspensas-em-santa-barbara/",
-     "publicado_rss": "2026-12-08T16:35:34+00:00",
-     "visto_em": "2026-12-08T14:00:06-03:00",
-     "evidencia": "A Prefeitura suspendeu as aulas da rede municipal de ensino nesta terça-feira (8), em razão dos problemas no abastecimento de água provocados pelas chuvas."
-    },
-    {
-     "titulo": "Enchente: Santa Bárbara d'Oeste tem 400 desalojados e 203 casas atingidas",
-     "veiculo": "SB24Horas",
-     "url": "https://sb24horas.com.br/enchente-santa-barbara-doeste-400-desalojados-203-casas-governo-100-milhoes/",
-     "publicado_rss": "2026-12-08T16:51:00+00:00",
-     "visto_em": "2026-12-08T14:00:06-03:00",
-     "evidencia": "Santa Bárbara d’Oeste tem cerca de 400 pessoas desalojadas e 203 moradias atingidas pelo transbordamento do Ribeirão dos Toledos, após a chuva forte desta segunda-feira (7)."
-    },
-    {
-     "titulo": "Cerca de 400 pessoas estão desalojadas em Santa Bárbara; alagamento atingiu 200 moradias",
-     "veiculo": "SB Notícias",
-     "url": "https://sbnoticias.com.br/noticia/Cerca-de-400-pessoas-estao-desalojadas-em-Santa-Barbara-alagamento-atingiu-200-moradias/233584",
-     "publicado_rss": "2026-12-08T13:21:00+00:00",
-     "visto_em": "2026-12-08T10:30:05-03:00",
-     "evidencia": "O extravasamento do Ribeirão dos Toledos com as chuvas registradas no fim de semana em Santa Bárbara d’ Oeste e região, atingiu cerca de 200 moradias e deixou cerca de 400 pessoas desalojadas"
-    },
-    {
-     "titulo": "Prefeitura mobiliza equipes para atender famílias atingidas pelas enchentes",
-     "veiculo": "Novo Momento",
-     "url": "https://novomomento.com.br/prefeitura-equipes-familias-atingidas-enchentes/",
-     "publicado_rss": "2026-12-08T00:10:30+00:00",
-     "visto_em": "2026-12-07T22:30:06-03:00",
-     "evidencia": "Na região do Jardim Conceição, as equipes prestam auxílio às famílias que optaram por deixar suas residências, inclusive com o transporte de móveis e eletrodomésticos."
-    },
-    {
-     "titulo": "Chuva provoca alagamentos em Santa Bárbara; Ribeirão dos Toledos transborda e abastecimento pode ser afetado",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/santa-barbara-d-oeste/chuva-provoca-alagamentos-em-santa-barbara-ribeirao-dos-toledos-transborda-e-abastecimento-pode-ser-afetado/",
-     "publicado_rss": "2026-12-07T21:22:12+00:00",
-     "visto_em": "2026-12-07T18:30:06-03:00",
-     "evidencia": "As chuvas fortes que atingiram Santa Bárbara d’Oeste nesta segunda-feira (7) provocaram alagamentos em diferentes regiões e fizeram o Ribeirão dos Toledos transbordar."
-    },
-    {
-     "titulo": "Santa Bárbara registra 124 mm de chuva no fim de semana; DAE monitora ponto de captação na Represinha do Jd. Santa Alice",
-     "veiculo": "SB Notícias",
-     "url": "https://sbnoticias.com.br/noticia/Santa-Barbara-registra-124-mm-de-chuva-no-fim-de-semana-DAE-monitora-ponto-de-captacao-na-Represinha-do-Jd-Santa-Alice/233555",
-     "publicado_rss": "2026-12-07T15:15:00+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "Alguns bairros registram falta de água."
     }
    ]
   },
@@ -4540,6 +4619,61 @@
    ]
   },
   {
+   "id": "65c83ddb2784",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Temporais levam 19 a 20 municípios de MS a decretos de emergência ou calamidade",
+   "resumo": "Segundo Midiamax e Capital News, 19 a 20 municípios de Mato Grosso do Sul estão em situação de emergência ou calamidade após temporais. O Midiamax diz que isso equivale a 25% do estado.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": null,
+   "uf": "MS",
+   "cod_ibge": null,
+   "lat": -21.1878,
+   "lon": -54.4729,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "calamidade_publica",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
+   "atualizado_em": "2026-12-09T15:05:52-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 0,
+   "fontes": [
+    {
+     "titulo": "Com decretos em 20 cidades, temporais levam 25% de MS à emergência ou calamidade",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/decretos-20-cidades-temporais-levam-25-ms-emergencia-calamidade/",
+     "publicado_rss": "2026-12-09T09:57:00+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "Com decretos em 20 cidades, temporais levam 25% de MS à emergência ou calamidade"
+    },
+    {
+     "titulo": "Mato Grosso do Sul chega a 19 municípios em emergência ou calamidade após temporais",
+     "veiculo": "Capital News",
+     "url": "https://www.capitalnews.com.br/politica-e-poder/executivo/mato-grosso-do-sul-chega-a-19-municipios-em-emergencia-ou-calamidade-apos-temporais/451325",
+     "publicado_rss": "2026-12-09T11:25:00+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "Mato Grosso do Sul chega a 19 municípios em emergência ou calamidade após temporais"
+    }
+   ]
+  },
+  {
    "id": "468fe993f1d9",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -6275,53 +6409,6 @@
    ]
   },
   {
-   "id": "6b9a5a3bbb7d",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga avenida central de Itaquiraí (MS)",
-   "resumo": "O município acumulou 91,4 mm de chuva em seis horas na noite de terça-feira (8), segundo o Cemaden, e uma das principais avenidas ficou tomada pela água, que alcançou a frente de comércios. Ainda não há informações sobre imóveis atingidos ou famílias desalojadas.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Itaquiraí",
-   "uf": "MS",
-   "cod_ibge": "5004601",
-   "lat": -23.3416,
-   "lon": -54.1192,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-08",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-09T14:34:54-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Itaquiraí registra 91 mm de chuva em seis horas e temporal alaga avenida",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/meio-ambiente/itaquirai-registra-91-mm-de-chuva-em-seis-horas-e-temporal-alaga-avenida",
-     "publicado_rss": "2026-12-09T02:33:00+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "O forte volume de chuva registrado na noite desta terça-feira (8) provocou alagamentos em Itaquiraí, no sul de Mato Grosso do Sul."
-    }
-   ]
-  },
-  {
    "id": "90c5fa7cbe49",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -6350,13 +6437,13 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
-   "atualizado_em": "2026-12-09T14:34:49-03:00",
+   "atualizado_em": "2026-12-09T15:06:11-03:00",
    "outros_locais": null,
-   "n_fontes": 103,
-   "n_veiculos": 30,
+   "n_fontes": 104,
+   "n_veiculos": 31,
    "fonte_unica": false,
-   "com_evidencia": 102,
-   "com_texto": 95,
+   "com_evidencia": 103,
+   "com_texto": 96,
    "fontes": [
     {
      "titulo": "'Devastada': irmã relata drama após jovem com paralisia cerebral perder equipamentos de saúde em enchentes no interior de SP",
@@ -6373,6 +6460,14 @@
      "publicado_rss": "2026-12-09T13:07:23+00:00",
      "visto_em": "2026-12-09T11:00:07-03:00",
      "evidencia": "As famílias atendidas tiveram imóveis invadidos pela água e sofreram perdas de móveis, eletrodomésticos e outros pertences."
+    },
+    {
+     "titulo": "César Rincon distribui água e cestas básicas a vítimas de enchentes em Piracicaba e região",
+     "veiculo": "BH 24 Horas",
+     "url": "https://bh24horas.com.br/entretenimento/cesar-rincon-distribui-agua-e-cestas-basicas-a-vitimas-de-enchentes-em-piracicaba-e-regiao/",
+     "publicado_rss": "2026-12-09T13:48:15+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "A cidade registrou alagamentos na segunda-feira (7/12), e moradores tiveram as casas invadidas pela água, com perdas de móveis, eletrodomésticos e outros pertences."
     },
     {
      "titulo": "Mãe se inspira em sorriso do filho bebê para superar prejuízos após enchentes em Piracicaba: 'Erguer a cabeça e lutar'",
@@ -7181,6 +7276,249 @@
      "publicado_rss": "2026-12-04T15:00:00+00:00",
      "visto_em": "2026-12-04T12:00:06-03:00",
      "evidencia": "Em aproximadamente duas horas, foram registrados 94,83 milímetros de precipitação, volume que causou enxurradas, arrastou veículos e lixeiras, danificou imóveis e arrancou parte do asfalto da Avenida Armando de Sales Oliveira."
+    }
+   ]
+  },
+  {
+   "id": "0266f0c94b99",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuvas fazem rios transbordar e isolam Flórida do Ivaí, em Grandes Rios",
+   "resumo": "Fortes chuvas provocaram o transbordamento dos rios locais e a ponte principal que liga Flórida do Ivaí à sede de Grandes Rios ficou completamente encoberta, interrompendo a passagem de veículos. Outras comunidades rurais do município também registraram transtornos e prejuízos, e as autoridades ainda contabilizam os danos.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Grandes Rios",
+   "uf": null,
+   "cod_ibge": null,
+   "lat": null,
+   "lon": null,
+   "localizacao": "sem localização",
+   "corpo_hidrico": "rios locais",
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
+   "atualizado_em": "2026-12-09T15:04:37-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Fortes chuvas deixam Flórida do Ivaí isolada em Grandes Rios",
+     "veiculo": "Nova Era News",
+     "url": "https://novaeranews.com.br/fortes-chuvas-deixam-florida-do-ivai-isolada-em-grandes-rios/",
+     "publicado_rss": "2026-12-09T13:54:00+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "A principal ponte que liga a comunidade à sede do município ficou completamente encoberta."
+    }
+   ]
+  },
+  {
+   "id": "6ada0177a70a",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal causa enxurradas e alagamentos em Manhuaçu (MG)",
+   "resumo": "A chuva forte na noite de 8/12 provocou enxurradas e alagamentos em Manhuaçu, com residências invadidas por água e lama no distrito de Vila Nova. Não havia balanço oficial de danos, feridos ou desalojados, e o Simge prevê novas pancadas de chuva em 9/12.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Manhuaçu",
+   "uf": "MG",
+   "cod_ibge": "3139409",
+   "lat": -20.1953,
+   "lon": -42.1068,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Manhuaçu",
+   "data_evento": "2026-12-08",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
+   "atualizado_em": "2026-12-09T15:04:27-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Temporal provoca enxurradas e alagamentos em Manhuaçu; região pode ter novas chuvas fortes nesta quarta-feira",
+     "veiculo": "Plox",
+     "url": "https://plox.com.br/noticia/09/12/2026/temporal-enxurradas-alagamentos-manhuacu-novas-chuvas-fortes-quarta-feira",
+     "publicado_rss": "2026-12-09T10:27:00+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "A forte chuva que atingiu Manhuaçu, na Zona da Mata mineira, na noite dessa terça-feira (8), provocou enxurradas, alagamentos e transtornos para moradores."
+    }
+   ]
+  },
+  {
+   "id": "36e094ed5dbe",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rios transbordam e causam alagamentos em Manoel Ribas (PR)",
+   "resumo": "Rios transbordaram em Manoel Ribas nesta quarta-feira (9), com alagamentos principalmente na zona rural, e o Rio Jacutinga extravasou na região do Bairro Santa Salete. Segundo relatos preliminares, a água invadiu propriedades rurais e teria atingido algumas residências; a extensão dos prejuízos ainda não é conhecida.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Manoel Ribas",
+   "uf": "PR",
+   "cod_ibge": "4114500",
+   "lat": -24.4893,
+   "lon": -51.6404,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Jacutinga",
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
+   "atualizado_em": "2026-12-09T15:04:22-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "MANOEL RIBAS – Rios transbordaram e provocaram alagamentos nas regiões do Pinheirinho e Santa Salete",
+     "veiculo": "blog do berimbau",
+     "url": "https://blogdoberimbau.com/manoel-ribas-rios-transbordaram-e-provocaram-alagamentos-nas-regioes-do-pinheirinho-e-santa-salete/",
+     "publicado_rss": "2026-12-09T13:52:38+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "Nossa reportagem também recebeu informações de que o Rio Jacutinga transbordou na região do Bairro Santa Salete."
+    }
+   ]
+  },
+  {
+   "id": "9789af32f1c2",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga comunidade rural e submerge estrada em Arapuã (PR)",
+   "resumo": "Chuvas na madrugada de quarta-feira (9) alagaram a comunidade rural Rio da Bulha, em Arapuã, e deixaram a capela da Diaconia São João Batista invadida pela água. A elevação do rio também cobriu a estrada de acesso ao Alto Lajeado, dificultando o deslocamento dos moradores.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Arapuã",
+   "uf": "PR",
+   "cod_ibge": "4101655",
+   "lat": -24.344,
+   "lon": -51.8153,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
+   "atualizado_em": "2026-12-09T15:04:18-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Arapuã registra alagamentos",
+     "veiculo": "Jornal Paraná Centro",
+     "url": "https://jornal.paranacentro.com.br/noticia/55177/arapua-registra-alagamentos",
+     "publicado_rss": "2026-12-09T13:36:29+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "Arapuã registra alagamentos"
+    },
+    {
+     "titulo": "Temporal alaga diaconia e transforma estrada em rio no Paraná; veja imagens - TNOnline",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/vale-do-ivai/temporal-alaga-diaconia-e-transforma-estrada-em-rio-no-parana-veja-imagens-1180530",
+     "publicado_rss": "2026-12-09T13:04:30+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "As fortes chuvas que atingiram Arapuã na madrugada desta quarta-feira (9) provocaram alagamentos na comunidade rural Rio da Bulha e deixaram a capela da Diaconia São João Batista invadida pela água."
+    }
+   ]
+  },
+  {
+   "id": "6b9a5a3bbb7d",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga avenida central de Itaquiraí (MS)",
+   "resumo": "O município acumulou 91,4 mm de chuva em seis horas na noite de terça-feira (8), segundo o Cemaden, e uma das principais avenidas ficou tomada pela água, que alcançou a frente de comércios. Ainda não há informações sobre imóveis atingidos ou famílias desalojadas.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Itaquiraí",
+   "uf": "MS",
+   "cod_ibge": "5004601",
+   "lat": -23.3416,
+   "lon": -54.1192,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-08",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
+   "atualizado_em": "2026-12-09T14:34:54-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Itaquiraí registra 91 mm de chuva em seis horas e temporal alaga avenida",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/meio-ambiente/itaquirai-registra-91-mm-de-chuva-em-seis-horas-e-temporal-alaga-avenida",
+     "publicado_rss": "2026-12-09T02:33:00+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "O forte volume de chuva registrado na noite desta terça-feira (8) provocou alagamentos em Itaquiraí, no sul de Mato Grosso do Sul."
     }
    ]
   },
@@ -10952,6 +11290,85 @@
    ]
   },
   {
+   "id": "119919bf437d",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Rio Pardo atinge ranchos às margens em Jurucê, Jardinópolis (SP)",
+   "resumo": "A cheia do Rio Pardo invadiu desde 2/12 casas e ranchos às margens em Jurucê, distrito de Jardinópolis, e uma família passou quatro dias em um caminhão. A água começou a baixar em 8/12, e a Defesa Civil segue em alerta; a prefeitura diz não haver desabrigados, vítimas nem danos graves.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Jardinópolis",
+   "uf": "SP",
+   "cod_ibge": "3525102",
+   "lat": -20.9921,
+   "lon": -47.826,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Pardo",
+   "data_evento": "2026-12-02",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 1,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-08T13:30:07-03:00",
+   "atualizado_em": "2026-12-09T15:06:38-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Família passa quatro dias abrigada em caminhão após cheia do rio Pardo em Jurucê",
+     "veiculo": "CBN Ribeirão",
+     "url": "https://cbnribeirao.com.br/familia-passa-quatro-dias-abrigada-em-caminhao-apos-cheia-do-rio-pardo-em-juruce/",
+     "publicado_rss": "2026-12-09T13:42:22+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "Uma família precisou passar quatro dias abrigada na carroceria de um caminhão para escapar da cheia do rio Pardo, no distrito de Jurucê, em Jardinópolis."
+    },
+    {
+     "titulo": "Família transforma carroceria de caminhão em abrigo durante cheia do Rio Pardo",
+     "veiculo": "Portal Pop Mundi",
+     "url": "https://popmundi.com.br/2026/12/familia-transforma-carroceria-de-caminhao-em-abrigo-durante-cheia-do-rio-pardo/",
+     "publicado_rss": "2026-12-09T12:39:00+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "Uma família de quatro pessoas precisou passar quatro dias na carroceria de um caminhão para escapar da cheia do Rio Pardo, em Jurucê, distrito de Jardinópolis, na região de Ribeirão Preto."
+    },
+    {
+     "titulo": "Famílias ficam no prejuízo após enchentes do Rio Pardo em Jardinópolis, SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/videos-jornal-da-eptv-1-edicao/video/familias-ficam-no-prejuizo-apos-enchentes-do-rio-pardo-em-jardinopolis-sp-15317240.ghtml",
+     "publicado_rss": "2026-12-08T15:31:32+00:00",
+     "visto_em": "2026-12-08T15:00:07-03:00",
+     "evidencia": "Famílias ficam no prejuízo após enchentes do Rio Pardo em Jardinópolis, SP"
+    },
+    {
+     "titulo": "Família mora 4 dias em caminhão após cheia do Rio Pardo em Jardinópolis, SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/video/familia-mora-4-dias-em-caminhao-apos-cheia-do-rio-pardo-em-jardinopolis-sp-15317406.ghtml",
+     "publicado_rss": "2026-12-08T15:59:02+00:00",
+     "visto_em": "2026-12-08T15:00:07-03:00",
+     "evidencia": "Família mora 4 dias em caminhão após cheia do Rio Pardo em Jardinópolis, SP"
+    },
+    {
+     "titulo": "Família passa 4 dias em caminhão para escapar da cheia do Rio Pardo em Jardinópolis, SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/08/familia-passa-4-dias-em-caminhao-para-escapar-da-cheia-do-rio-pardo-em-jardinopolis-sp.ghtml",
+     "publicado_rss": "2026-12-08T16:00:55+00:00",
+     "visto_em": "2026-12-08T13:30:07-03:00",
+     "evidencia": "A água começou a invadir a casa, que fica às margens do rio, na última quarta-feira (2)."
+    }
+   ]
+  },
+  {
    "id": "8e3a0f13d593",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -10980,14 +11397,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-08T19:30:05-03:00",
-   "atualizado_em": "2026-12-09T13:35:46-03:00",
+   "atualizado_em": "2026-12-09T15:06:33-03:00",
    "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 2,
+   "n_fontes": 4,
+   "n_veiculos": 3,
    "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 2,
+   "com_evidencia": 4,
+   "com_texto": 3,
    "fontes": [
+    {
+     "titulo": "Festa de Natal em Porto Feliz é transferida para Praça da Matriz após cheia do Rio Tietê",
+     "veiculo": "Portal Sorocaba.com",
+     "url": "https://sorocaba.com.br/sorocaba-hoje/festa-de-natal-em-porto-feliz-e-transferida-para-praca-da-matriz-apos-cheia-do-rio-tiete",
+     "publicado_rss": "2026-12-09T08:59:00+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "As decorações instaladas no Parque das Monções foram inundadas pela cheia, o que motivou a transferência do evento para garantir a segurança e a continuidade das apresentações."
+    },
     {
      "titulo": "Porto Feliz (SP): decoração natalina submersa após cheia do Tietê; eventos mudam de lugar",
      "veiculo": "Diário do Estado",
@@ -11018,8 +11443,8 @@
    "id": "c648a42f820d",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva forte causa alagamentos, enxurrada e desabamento em Ipuiúna (MG)",
-   "resumo": "Chuva forte em Ipuiúna (MG) provocou enxurrada, alagamentos, queda de três árvores e desabamento de um barracão sobre uma residência, segundo a Defesa Civil. Casas do bairro Ádga foram atingidas pela água e equipes avaliam os danos e atendem as famílias afetadas.",
+   "titulo": "Temporal causa alagamentos e desabamentos em Ipuiúna (MG)",
+   "resumo": "Chuva forte na tarde de 8/12 causou enxurradas, alagamentos, queda de árvores e desabamento de muro e barracão em Ipuiúna (MG). Uma família ficou desalojada e cerca de 15 famílias foram afetadas, segundo a Defesa Civil.",
    "gravidade": 3,
    "urgencia": "dias",
    "municipio": "Ipuiúna",
@@ -11033,7 +11458,7 @@
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
+    "desabrigados_ou_desalojados": 1,
     "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
@@ -11043,14 +11468,30 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-08T19:00:05-03:00",
-   "atualizado_em": "2026-12-09T13:35:41-03:00",
+   "atualizado_em": "2026-12-09T15:05:01-03:00",
    "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 2,
-   "com_texto": 1,
+   "n_fontes": 4,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 3,
    "fontes": [
+    {
+     "titulo": "Temporal causa alagamentos, desabamentos e quedas de árvores em Ipuiúna",
+     "veiculo": "Terra do Mandu",
+     "url": "https://terradomandu.com.br/index.php/2026/12/09/temporal-causa-alagamentos-desabamentos-e-quedas-de-arvores-ipuiuna/",
+     "publicado_rss": "2026-12-09T12:46:07+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "Barracão desabou sobre uma casa e imóveis foram invadidos pela água; chuva deixou um cenário de destruição em diferentes regiões do município."
+    },
+    {
+     "titulo": "Chuva volta a causar danos em Ipuiuna em menos de 10 dias",
+     "veiculo": "PocosCom",
+     "url": "https://pocoscom.com/chuva-volta-a-causar-danos-em-ipuiuna-em-menos-de-10-dias/",
+     "publicado_rss": "2026-12-09T13:26:28+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "Uma chuva forte na tarde desta terça-feira, 8, voltou a causar danos em Ipuíuna."
+    },
     {
      "titulo": "Chuva forte provoca alagamentos, queda de árvores e desabamento em Ipuiúna (MG)",
      "veiculo": "G1",
@@ -11286,69 +11727,6 @@
      "publicado_rss": "2026-12-08T12:43:14+00:00",
      "visto_em": "2026-12-08T10:00:09-03:00",
      "evidencia": "No bairro Estância Trevo, a enxurrada arrastou o asfalto e abriu buracos nas ruas."
-    }
-   ]
-  },
-  {
-   "id": "119919bf437d",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do Rio Pardo atinge ranchos às margens em Jurucê, Jardinópolis (SP)",
-   "resumo": "A cheia do Rio Pardo invadiu desde 2/12 casas e ranchos às margens em Jurucê, distrito de Jardinópolis, e uma família passou quatro dias em um caminhão. A água começou a baixar em 8/12, e a Defesa Civil segue em alerta; a prefeitura diz não haver desabrigados, vítimas nem danos graves.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Jardinópolis",
-   "uf": "SP",
-   "cod_ibge": "3525102",
-   "lat": -20.9921,
-   "lon": -47.826,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Pardo",
-   "data_evento": "2026-12-02",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-08T13:30:07-03:00",
-   "atualizado_em": "2026-12-09T11:04:22-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 3,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Famílias ficam no prejuízo após enchentes do Rio Pardo em Jardinópolis, SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/videos-jornal-da-eptv-1-edicao/video/familias-ficam-no-prejuizo-apos-enchentes-do-rio-pardo-em-jardinopolis-sp-15317240.ghtml",
-     "publicado_rss": "2026-12-08T15:31:32+00:00",
-     "visto_em": "2026-12-08T15:00:07-03:00",
-     "evidencia": "Famílias ficam no prejuízo após enchentes do Rio Pardo em Jardinópolis, SP"
-    },
-    {
-     "titulo": "Família mora 4 dias em caminhão após cheia do Rio Pardo em Jardinópolis, SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/video/familia-mora-4-dias-em-caminhao-apos-cheia-do-rio-pardo-em-jardinopolis-sp-15317406.ghtml",
-     "publicado_rss": "2026-12-08T15:59:02+00:00",
-     "visto_em": "2026-12-08T15:00:07-03:00",
-     "evidencia": "Família mora 4 dias em caminhão após cheia do Rio Pardo em Jardinópolis, SP"
-    },
-    {
-     "titulo": "Família passa 4 dias em caminhão para escapar da cheia do Rio Pardo em Jardinópolis, SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/08/familia-passa-4-dias-em-caminhao-para-escapar-da-cheia-do-rio-pardo-em-jardinopolis-sp.ghtml",
-     "publicado_rss": "2026-12-08T16:00:55+00:00",
-     "visto_em": "2026-12-08T13:30:07-03:00",
-     "evidencia": "A água começou a invadir a casa, que fica às margens do rio, na última quarta-feira (2)."
     }
    ]
   },
@@ -12249,42 +12627,42 @@
   }
  ],
  "contagem": {
-  "publicados": 141,
-  "em_acompanhamento": 17,
-  "aguardando": 38
+  "publicados": 147,
+  "em_acompanhamento": 19,
+  "aguardando": 40
  },
  "rodada": {
-  "ultima_rodada": "2026-12-09T14:30:05-03:00",
+  "ultima_rodada": "2026-12-09T15:00:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 110,
-   "itens_unicos": 87,
+   "itens_brutos": 104,
+   "itens_unicos": 81,
    "completa": true,
-   "novos": 27,
-   "descartes_filtro": 6
+   "novos": 15,
+   "descartes_filtro": 5
   },
   "triagem": {
    "executada": true,
    "na_fila": 40,
-   "passaram_passo1": 22,
-   "lidas_passo2": 22,
-   "eventos_extraidos": 21,
-   "eventos_decididos": 12,
-   "pendentes": 293,
-   "custo_rodada_usd": 0.109257,
-   "chamadas": 33,
+   "passaram_passo1": 26,
+   "lidas_passo2": 26,
+   "eventos_extraidos": 24,
+   "eventos_decididos": 13,
+   "pendentes": 268,
+   "custo_rodada_usd": 0.088728,
+   "chamadas": 36,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.011887,
-    "claude-sonnet-5-5": 0.09737
+    "claude-haiku-5-5": 0.014049,
+    "claude-sonnet-5-5": 0.074679
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.637,
-  "mes_usd": 6.5153,
+  "hoje_usd": 0.7257,
+  "mes_usd": 6.604,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
