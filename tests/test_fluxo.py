@@ -222,6 +222,47 @@ class Fluxo(unittest.TestCase):
         self.assertEqual([p for p, _ in cliente3.chamadas].count("passo3"), 1, "gravidade nova: volta ao Sonnet")
         self.assertEqual(painel["eventos"][0]["gravidade"], 5)
 
+    def test_rodada_derrubada_no_meio_guarda_o_que_ja_foi_pago(self):
+        # caso real de 09/12/2026: rodadas encerradas pelo tempo-limite perdiam tudo, inclusive o registro do custo
+        itens = [_item("Rio sobe e desaloja 300 em Além Paraíba", "Jornal A", 1),
+                 _item("Temporal alaga Volta Grande e desaloja famílias", "Jornal B", 2)]
+        desal = {**IND0, "desabrigados_ou_desalojados": 300}
+        r2 = {"Rio sobe": _extr(indicadores=desal),
+              "Volta Grande": _extr(municipio="Volta Grande", tipo_evento="deslizamento", indicadores=desal)}
+
+        class Derrubada(Exception):
+            pass
+
+        cliente = ClienteFalso(r2, SIM)
+        original = cliente._create
+
+        def cai_na_segunda_leitura(**kw):
+            if "extrair os fatos" in kw["system"][0]["text"] and "Volta Grande" in kw["messages"][0]["content"]:
+                raise Derrubada()
+            return original(**kw)
+
+        cliente.messages.create = cai_na_segunda_leitura
+        with self.assertRaises(Derrubada):
+            self._rodar(itens, cliente)
+
+        custo = json.loads((self.d / "custo.json").read_text(encoding="utf-8"))["dias"][agora().date().isoformat()]
+        self.assertEqual(custo["chamadas"], 2, "o passo 1 e a primeira leitura ficam no registro de custo")
+        pendentes = json.loads((self.d / "pendentes.json").read_text(encoding="utf-8"))
+        self.assertEqual([p["titulo"] for p in pendentes], [itens[1]["titulo"]], "só a notícia interrompida fica")
+        eventos = json.loads((self.d / "eventos.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(eventos), 1)
+        self.assertTrue(eventos[0]["a_confirmar"], "a decisão que ficou para trás está marcada")
+
+        # a rodada seguinte não paga de novo pela primeira notícia e termina o que faltou
+        cliente2 = ClienteFalso(r2, [SIM, SIM])
+        painel = self._rodar(itens, cliente2)
+        lidas = [c for c in cliente2.chamadas if c[0] == "passo2"]
+        self.assertEqual(len(lidas), 1, "só a notícia interrompida volta a ser lida")
+        self.assertEqual([p for p, _ in cliente2.chamadas].count("passo3"), 2, "as duas decisões pendentes saem")
+        self.assertEqual(len(painel["eventos"]), 2)
+        eventos = json.loads((self.d / "eventos.json").read_text(encoding="utf-8"))
+        self.assertFalse(any(e.get("a_confirmar") for e in eventos))
+
     def test_teto_de_custo_para_a_triagem_e_guarda_pendentes(self):
         (self.d / "custo.json").write_text(json.dumps(
             {"dias": {agora().date().isoformat(): {"usd": 99.0, "chamadas": 1, "por_modelo": {}}}}), encoding="utf-8")

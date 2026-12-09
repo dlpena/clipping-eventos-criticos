@@ -98,6 +98,21 @@ def rodar(args) -> int:
 
     eventos = publica.carregar_eventos()
     tri, res_tri, pendentes = None, {"executada": False}, fila
+    n_descartes_gravados = 0
+
+    def salvar_parcial(restantes: list[dict]) -> None:
+        """Grava o que a rodada já fez, para que uma rodada derrubada no meio (tempo-limite, queda de energia)
+        não perca o que já foi pago. Em 09/12/2026 sete rodadas caíram aos 25 minutos e perderam tudo, porque
+        só gravavam no fim. Ordem: custo, pendentes, vistos, eventos e descartes. A página só muda no fim."""
+        nonlocal n_descartes_gravados
+        tri.custo.gravar()
+        gravar_json(publica.ARQ_PENDENTES, [{k: v for k, v in p.items() if k not in ("texto", "url")}
+                                            for p in restantes])
+        filtro.registrar_vistos(vistos, itens)
+        gravar_json(publica.ARQ_EVENTOS, eventos)
+        publica.gravar_descartes(descartes[n_descartes_gravados:])
+        n_descartes_gravados = len(descartes)
+
     if not args.sem_claude:
         try:
             tri = triagem.Triagem(teste=args.teste)
@@ -106,13 +121,16 @@ def rodar(args) -> int:
             return 2
         agora_fila, pendentes = fila[: args.limite or None], fila[args.limite:] if args.limite else []
         textos: dict[str, str] = {}
-        a_confirmar: dict[str, dict] = {e["id"]: e for e in eventos if e["status"].startswith("aguardando conf")}
+        # 'a_confirmar' marca, no próprio evento, a decisão que ficou para trás numa rodada derrubada
+        a_confirmar: dict[str, dict] = {e["id"]: e for e in eventos
+                                        if e["status"].startswith("aguardando conf") or e.get("a_confirmar")}
 
         seguem, desc1, pend1 = tri.passo1(agora_fila)
         descartes += desc1
         pendentes = pend1 + pendentes
         n_extraidas = n_evento = 0
         for i, it in enumerate(seguem):
+            salvar_parcial(seguem[i:] + pendentes)
             if tri.orcamento_esgotado:
                 pendentes = seguem[i:] + pendentes
                 break
@@ -136,9 +154,13 @@ def rodar(args) -> int:
             textos[agrupa.id_noticia(it["link_google"])] = it.get("texto", "")
             if precisa or ev["status"].startswith(("aguardando", "monitorar", "barrado: trecho")):
                 a_confirmar[ev["id"]] = ev
+                ev["a_confirmar"] = True
 
+        salvar_parcial(pendentes)
         for ev in a_confirmar.values():
             _decidir(ev, tri, textos, descartes, eventos)
+            ev.pop("a_confirmar", None)
+            salvar_parcial(pendentes)
 
         tri.custo.gravar()
         if tri.orcamento_esgotado:
@@ -161,7 +183,7 @@ def rodar(args) -> int:
               "coleta": {k: v for k, v in res_coleta.items() if k != "falhas"} | {
                   "novos": len(novos), "descartes_filtro": sum(1 for d in descartes if d["etapa"] == "filtro")},
               "triagem": res_tri, "avisos": avisos}
-    publica.gravar_descartes(descartes)
+    publica.gravar_descartes(descartes[n_descartes_gravados:])
     gravar_json(publica.ARQ_PENDENTES, [{k: v for k, v in p.items() if k not in ("texto", "url")} for p in pendentes]
                 if not args.sem_claude else pendentes_ant)
     if not args.sem_claude or args.registrar:
