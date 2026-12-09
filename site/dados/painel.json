@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T20:32:57-03:00",
+ "gerado_em": "2026-12-08T21:04:00-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -10727,69 +10727,6 @@
    ]
   },
   {
-   "id": "2a80737fe760",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Tromba d'água alaga casas e isola áreas rurais em Carmo (RJ)",
-   "resumo": "Uma tromba d'água em 3 de dezembro alagou o bairro Valparaíso, em Carmo, atingindo de 18 a 20 casas, destruiu uma ponte em Estreia e deixou moradores rurais isolados. Em Porto Velho do Cunha, a cheia do Paraíba do Sul havia atingido 68 residências, e o rio já recuava, com limpeza iniciada em 4 de dezembro.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Carmo",
-   "uf": "RJ",
-   "cod_ibge": "3301207",
-   "lat": -21.8954,
-   "lon": -42.5664,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Paraíba do Sul",
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-04T09:30:05-03:00",
-   "atualizado_em": "2026-12-05T20:33:04-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Chuva forte causa alagamentos e isola áreas rurais em Carmo",
-     "veiculo": "portalfluminense.com.br",
-     "url": "https://portalfluminense.com.br/2026/12/05/tromba-dagua-atinge-carmo-e-deixa-ruas-e-casas-alagadas/",
-     "publicado_rss": "2026-12-05T22:58:08+00:00",
-     "visto_em": "2026-12-05T20:30:06-03:00",
-     "evidencia": "O fenômeno causou inundações em vias públicas e atingiu cerca de 20 residências, complicando o cenário no município, que já lidava com a cheia do Rio Paraíba do Sul."
-    },
-    {
-     "titulo": "Tromba d’água atinge Carmo e deixa cerca ruas e casas alagadas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/04/tromba-dagua-atinge-carmo-e-deixa-cerca-ruas-e-casas-alagadas.ghtml",
-     "publicado_rss": "2026-12-04T13:56:48+00:00",
-     "visto_em": "2026-12-04T11:30:05-03:00",
-     "evidencia": "Uma tromba d’água provocou alagamentos em bairros de Carmo, na Região Serrana do Rio, e deixou cerca de 20 residências atingidas nesta quinta-feira (3)."
-    },
-    {
-     "titulo": "Bairro Valparaíso, no Carmo, é atingido por tromba d’àgua",
-     "veiculo": "jornaldaregiao.com",
-     "url": "https://jornaldaregiao.com/bairro-valparaiso-no-carmo-e-atingido-por-tromba-dagua/",
-     "publicado_rss": "2026-12-04T12:19:21+00:00",
-     "visto_em": "2026-12-04T09:30:05-03:00",
-     "evidencia": "Uma tromba d’água atingiu o bairro Valparaíso, em Carmo, na tarde desta quinta-feira, dia 3 de dezembro."
-    }
-   ]
-  },
-  {
    "id": "d8a1cdc45178",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -11152,35 +11089,36 @@
   }
  ],
  "contagem": {
-  "publicados": 128,
+  "publicados": 127,
   "em_acompanhamento": 14,
   "aguardando": 32
  },
  "rodada": {
-  "ultima_rodada": "2026-12-08T20:30:05-03:00",
+  "ultima_rodada": "2026-12-08T21:00:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
-   "buscas": 35,
-   "itens_brutos": 79,
-   "itens_unicos": 58,
-   "completa": true,
-   "novos": 9,
-   "descartes_filtro": 10
+   "buscas": 34,
+   "itens_brutos": 71,
+   "itens_unicos": 54,
+   "completa": false,
+   "novos": 12,
+   "descartes_filtro": 4
   },
   "triagem": {
    "executada": true,
-   "na_fila": 241,
+   "na_fila": 253,
    "passaram_passo1": 0,
    "lidas_passo2": 0,
    "eventos_extraidos": 0,
    "eventos_decididos": 1,
-   "pendentes": 241,
+   "pendentes": 253,
    "custo_rodada_usd": 0.0,
    "chamadas": 0,
    "custo_por_modelo_usd": {}
   },
   "avisos": [
+   "busca 'acidente \"usina hidrelétrica\" OR PCH': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "triagem interrompida: teto diário de US$ 1.50 atingido"
   ]
  },
