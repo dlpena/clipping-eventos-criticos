@@ -1,31 +1,33 @@
 {
- "ultima_rodada": "2026-12-09T16:30:06-03:00",
+ "ultima_rodada": "2026-12-09T17:00:06-03:00",
  "janela_horas": 2,
  "ultima_coleta_completa": "2026-12-09T16:30:06-03:00",
- "duracao_s": 373,
+ "duracao_s": 421,
  "coleta": {
   "janela_horas": 2,
-  "buscas": 35,
-  "itens_brutos": 112,
-  "itens_unicos": 95,
-  "completa": true,
-  "novos": 25,
-  "descartes_filtro": 4
+  "buscas": 34,
+  "itens_brutos": 114,
+  "itens_unicos": 94,
+  "completa": false,
+  "novos": 23,
+  "descartes_filtro": 5
  },
  "triagem": {
   "executada": true,
   "na_fila": 40,
-  "passaram_passo1": 23,
-  "lidas_passo2": 23,
-  "eventos_extraidos": 18,
-  "eventos_decididos": 4,
-  "pendentes": 233,
-  "custo_rodada_usd": 0.060791,
-  "chamadas": 29,
+  "passaram_passo1": 24,
+  "lidas_passo2": 24,
+  "eventos_extraidos": 21,
+  "eventos_decididos": 9,
+  "pendentes": 216,
+  "custo_rodada_usd": 0.099633,
+  "chamadas": 33,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.014742,
-   "claude-sonnet-5-5": 0.046049
+   "claude-haiku-5-5": 0.015661,
+   "claude-sonnet-5-5": 0.083972
   }
  },
- "avisos": []
+ "avisos": [
+  "busca 'barragem \"risco de rompimento\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+ ]
 }
