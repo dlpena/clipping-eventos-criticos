@@ -1,31 +1,30 @@
 {
- "ultima_rodada": "2026-12-08T21:00:05-03:00",
- "janela_horas": 2,
- "ultima_coleta_completa": "2026-12-08T20:30:05-03:00",
- "duracao_s": 235,
+ "ultima_rodada": "2026-12-08T21:30:05-03:00",
+ "janela_horas": 3,
+ "ultima_coleta_completa": "2026-12-08T21:30:05-03:00",
+ "duracao_s": 170,
  "coleta": {
-  "janela_horas": 2,
-  "buscas": 34,
-  "itens_brutos": 71,
-  "itens_unicos": 54,
-  "completa": false,
-  "novos": 12,
+  "janela_horas": 3,
+  "buscas": 35,
+  "itens_brutos": 96,
+  "itens_unicos": 74,
+  "completa": true,
+  "novos": 6,
   "descartes_filtro": 4
  },
  "triagem": {
   "executada": true,
-  "na_fila": 253,
+  "na_fila": 259,
   "passaram_passo1": 0,
   "lidas_passo2": 0,
   "eventos_extraidos": 0,
   "eventos_decididos": 1,
-  "pendentes": 253,
+  "pendentes": 259,
   "custo_rodada_usd": 0.0,
   "chamadas": 0,
   "custo_por_modelo_usd": {}
  },
  "avisos": [
-  "busca 'acidente \"usina hidrelétrica\" OR PCH': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
   "triagem interrompida: teto diário de US$ 1.50 atingido"
  ]
 }
