@@ -1,16 +1,16 @@
 {
- "ultima_rodada": "2026-12-10T18:30:06-03:00",
+ "ultima_rodada": "2026-12-10T19:00:06-03:00",
  "janela_horas": 2,
  "ultima_coleta_completa": "2026-12-10T18:00:07-03:00",
- "duracao_s": 227,
+ "duracao_s": 174,
  "coleta": {
   "janela_horas": 2,
   "buscas": 34,
-  "itens_brutos": 77,
-  "itens_unicos": 63,
+  "itens_brutos": 79,
+  "itens_unicos": 62,
   "completa": false,
-  "novos": 10,
-  "descartes_filtro": 1
+  "novos": 20,
+  "descartes_filtro": 3
  },
  "triagem": {
   "executada": true,
@@ -19,13 +19,13 @@
   "lidas_passo2": 0,
   "eventos_extraidos": 0,
   "eventos_decididos": 2,
-  "pendentes": 94,
+  "pendentes": 114,
   "custo_rodada_usd": 0.0,
   "chamadas": 0,
   "custo_por_modelo_usd": {}
  },
  "avisos": [
-  "busca 'enchente rio': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+  "busca 'acidente \"usina hidrelétrica\" OR PCH': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
   "triagem interrompida: teto diário de US$ 1.50 atingido"
  ]
 }
