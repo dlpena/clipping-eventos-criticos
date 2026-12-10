@@ -1,33 +1,33 @@
 {
- "ultima_rodada": "2026-12-10T13:00:05-03:00",
- "janela_horas": 2,
+ "ultima_rodada": "2026-12-10T13:30:05-03:00",
+ "janela_horas": 3,
  "ultima_coleta_completa": "2026-12-10T12:30:05-03:00",
- "duracao_s": 381,
+ "duracao_s": 347,
  "coleta": {
-  "janela_horas": 2,
+  "janela_horas": 3,
   "buscas": 34,
-  "itens_brutos": 121,
-  "itens_unicos": 94,
+  "itens_brutos": 181,
+  "itens_unicos": 133,
   "completa": false,
-  "novos": 19,
-  "descartes_filtro": 2
+  "novos": 20,
+  "descartes_filtro": 4
  },
  "triagem": {
   "executada": true,
-  "na_fila": 40,
-  "passaram_passo1": 27,
-  "lidas_passo2": 27,
-  "eventos_extraidos": 25,
-  "eventos_decididos": 8,
-  "pendentes": 16,
-  "custo_rodada_usd": 0.087744,
-  "chamadas": 36,
+  "na_fila": 36,
+  "passaram_passo1": 25,
+  "lidas_passo2": 25,
+  "eventos_extraidos": 22,
+  "eventos_decididos": 6,
+  "pendentes": 0,
+  "custo_rodada_usd": 0.064243,
+  "chamadas": 31,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.016312,
-   "claude-sonnet-5-5": 0.071432
+   "claude-haiku-5-5": 0.012778,
+   "claude-sonnet-5-5": 0.051465
   }
  },
  "avisos": [
-  "busca 'desalojados chuva': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+  "busca 'acidente \"usina hidrelétrica\" OR PCH': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
  ]
 }

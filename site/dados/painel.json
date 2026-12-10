@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T13:06:26-03:00",
+ "gerado_em": "2026-12-10T13:35:52-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -8,92 +8,185 @@
  },
  "eventos": [
   {
-   "id": "908f75d680cc",
-   "secao": "agua_barragens",
-   "tipo_evento": "barragem",
-   "titulo": "Rompimento de barragem em represa deixa gestante desaparecida entre Ivaté e Icaraíma (PR)",
-   "resumo": "Segundo informações preliminares dos bombeiros, o rompimento da barragem de uma represa provocou enxurrada que arrastou uma caminhonete na madrugada de quarta-feira (9), entre Ivaté e Icaraíma. Uma mulher de 37 anos, grávida de 26 semanas, está desaparecida e as buscas continuam; um homem que estava no veículo escapou.",
+   "id": "a7bf8dec29e9",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Cheia do Rio Caratinga alaga o Centro e deixa um morto em Caratinga (MG)",
+   "resumo": "A cheia do Rio Caratinga na noite de 8/12 e na madrugada de 9/12 alagou ruas, comércios e casas em Caratinga, e a Defesa Civil acionou a sirene três vezes. A PM encontrou um homem morto por afogamento no subsolo de um imóvel na Praça Dom Pedro II.",
    "gravidade": 5,
    "urgencia": "imediata",
-   "municipio": "Ivaté",
-   "uf": "PR",
-   "cod_ibge": "4111555",
-   "lat": -23.354,
-   "lon": -53.4244,
+   "municipio": "Caratinga",
+   "uf": "MG",
+   "cod_ibge": "3113404",
+   "lat": -19.7121,
+   "lon": -42.102,
    "localizacao": "município",
-   "corpo_hidrico": "represa",
-   "data_evento": "2026-12-09",
+   "corpo_hidrico": "Rio Caratinga",
+   "data_evento": "2026-12-08",
    "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 1,
+    "mortes": 1,
+    "desaparecidos": 0,
     "desabrigados_ou_desalojados": 0,
     "decreto": "nenhum",
-    "rompimento_de_barragem": true,
+    "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
     "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-09T14:00:05-03:00",
-   "atualizado_em": "2026-12-10T13:06:05-03:00",
-   "outros_locais": [
-    "Umuarama",
-    "Icaraíma"
-   ],
-   "n_fontes": 6,
-   "n_veiculos": 6,
+   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
+   "atualizado_em": "2026-12-10T13:35:18-03:00",
+   "outros_locais": null,
+   "n_fontes": 18,
+   "n_veiculos": 12,
    "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 6,
+   "com_evidencia": 18,
+   "com_texto": 18,
    "fontes": [
     {
-     "titulo": "A enxurrada arrastou a caminhonete",
-     "veiculo": "NP Expresso",
-     "url": "https://npexpresso.com.br/geral/a-enxurrada-arrastou-a-caminhonete",
-     "publicado_rss": "2026-12-10T15:23:59+00:00",
-     "visto_em": "2026-12-10T12:30:05-03:00",
-     "evidencia": "Os bombeiros acessaram uma caminhonete arrastada pela correnteza na PR-082, mas não encontraram Andiara Dal Pizzol, de 37 anos, no interior do veículo."
+     "titulo": "Sobe para 5 o número de mortos pelas chuvas em Minas Gerais",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/minas-gerais/sobe-para-5-o-numero-de-mortos-pelas-chuvas-em-minas-gerais",
+     "publicado_rss": "2026-12-10T16:09:00+00:00",
+     "visto_em": "2026-12-10T13:30:05-03:00",
+     "evidencia": "Cinco pessoas morreram em decorrência das chuvas em Minas Gerais desde o início do período chuvoso."
     },
     {
-     "titulo": "Grávida de SC é encontrada morta após barragem romper e enxurrada arrastar caminhonete no Paraná",
-     "veiculo": "Jornal Razão",
-     "url": "https://jornalrazao.com/seguranca/andiara-dal-pizzol-concordia-gestante-encontrada-morta-enxurrada-parana",
-     "publicado_rss": "2026-12-10T12:17:44+00:00",
-     "visto_em": "2026-12-10T09:30:05-03:00",
-     "evidencia": "Andiara Dal Pizzol, de 37 anos, natural de Concórdia, no Oeste de Santa Catarina, foi encontrada sem vida no Noroeste do Paraná, segundo familiares e amigos próximos."
+     "titulo": "Prefeitura de Caratinga anuncia estudos para prevenir novos alagamentos",
+     "veiculo": "Diário de Caratinga",
+     "url": "https://diariodecaratinga.com.br/cidade/prefeitura-de-caratinga-anuncia-estudos-para-prevenir-novos-alagamentos/",
+     "publicado_rss": "2026-12-10T13:41:00+00:00",
+     "visto_em": "2026-12-10T11:00:05-03:00",
+     "evidencia": "Entre as ocorrências mais graves está a situação de nove famílias da Rua Inácio Tomé, conhecida como Cantinho do Céu, que ficaram desabrigadas."
     },
     {
-     "titulo": "Bombeiro fala sobre buscas por concordiense desaparecida ao ser levada pela enchente",
-     "veiculo": "Atual FM",
-     "url": "https://atualfm.com.br/bombeiro-fala-sobre-buscas-por-concordiense-desaparecida-ao-ser-levada-pela-enchente/",
-     "publicado_rss": "2026-12-09T20:02:22+00:00",
+     "titulo": "Tragédia na chuva: homem morre afogado após inundação atingir residência",
+     "veiculo": "Diário de Caratinga",
+     "url": "https://diariodecaratinga.com.br/cidade/tragedia-na-chuva-homem-morre-afogado-apos-inundacao-atingir-residencia/",
+     "publicado_rss": "2026-12-10T00:40:00+00:00",
+     "visto_em": "2026-12-09T22:00:06-03:00",
+     "evidencia": "Um homem conhecido como Marquinho morreu afogado dentro da residência onde morava, às margens do Rio Caratinga, nas proximidades da Praça Dom Pedro II, na região do Camelódromo."
+    },
+    {
+     "titulo": "Homem morre afogado após inundação em Caratinga, MG",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/homem-morre-afogado-apos-nivel-de-rio-subir-e-invadir-seu-imovel-em-caratinga/",
+     "publicado_rss": "2026-12-09T23:39:55+00:00",
+     "visto_em": "2026-12-09T21:00:05-03:00",
+     "evidencia": "Um homem morreu afogado em Caratinga, no Vale do Rio Doce, após ficar preso em seu imóvel invadido pela água."
+    },
+    {
+     "titulo": "Transbordamento de rio mata homem dentro de casa em Minas",
+     "veiculo": "Estado de Minas",
+     "url": "https://www.em.com.br/gerais/2026/12/7551946-transbordamento-de-rio-mata-homem-dentro-de-casa-em-minas.html",
+     "publicado_rss": "2026-12-09T23:19:00+00:00",
+     "visto_em": "2026-12-09T20:30:06-03:00",
+     "evidencia": "A súbita elevação do nível das águas do Rio Caratinga matou um homem, de aproximadamente 40 anos, no município homônimo, no Vale do Rio Doce."
+    },
+    {
+     "titulo": "Homem é encontrado morto dentro de imóvel tomado pela água do Rio Caratinga",
+     "veiculo": "BH 24 Horas",
+     "url": "https://bh24horas.com.br/minas-gerais/homem-e-encontrado-morto-dentro-de-imovel-tomado-pela-agua-do-rio-caratinga/",
+     "publicado_rss": "2026-12-09T23:16:50+00:00",
+     "visto_em": "2026-12-09T20:30:06-03:00",
+     "evidencia": "Um homem foi encontrado morto dentro de uma casa atingida pela inundação do Rio Caratinga, em Caratinga, na Zona da Mata de Minas Gerais."
+    },
+    {
+     "titulo": "Homem morre afogado após ficar preso em imóvel inundado em Caratinga",
+     "veiculo": "n3news.com.br",
+     "url": "https://www.n3news.com.br/2026/12/caratinga-registra-morte-por-afogamento-em-inundacao",
+     "publicado_rss": "2026-12-09T20:33:00+00:00",
+     "visto_em": "2026-12-09T18:00:05-03:00",
+     "evidencia": "Um homem morreu afogado após ficar preso em um imóvel atingido por uma inundação provocada pelas fortes chuvas em Caratinga, no Vale do Rio Doce."
+    },
+    {
+     "titulo": "Homem morre afogado após cheia repentina do Rio Caratinga, em Minas Gerais",
+     "veiculo": "Plox",
+     "url": "https://plox.com.br/noticia/09/12/2026/homem-morre-afogado-apos-elevar-rio-caratinga",
+     "publicado_rss": "2026-12-09T20:09:00+00:00",
      "visto_em": "2026-12-09T17:30:05-03:00",
-     "evidencia": "A enxurrada arrastou a caminhonete durante a madrugada."
+     "evidencia": "Um homem morreu afogado após a elevação repentina do Rio Caratinga, causada pelas fortes chuvas registradas na região na noite anterior."
     },
     {
-     "titulo": "Grávida de 26 semanas desaparece após rompimento de barragem na região",
-     "veiculo": "Portal da Cidade - Cruzeiro do Oeste / PR",
-     "url": "https://cruzeirodooeste.portaldacidade.com/noticias/regiao/gravida-de-26-semanas-desaparece-apos-rompimento-de-barragem-na-regiao-5216",
-     "publicado_rss": "2026-12-09T16:50:00+00:00",
+     "titulo": "Homem morre afogado após imóvel ser atingido por inundação em Caratinga",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-morre-afogado-apos-imovel-ser-atingido-por-inundacao-em-caratinga/",
+     "publicado_rss": "2026-12-09T18:45:53+00:00",
+     "visto_em": "2026-12-09T16:00:05-03:00",
+     "evidencia": "Um homem morreu após ficar preso em um imóvel atingido por uma inundação provocada pelas fortes chuvas em Caratinga, no Vale do Rio Doce."
+    },
+    {
+     "titulo": "Corpo de homem é encontrado em casa inundada no Rio Caratinga",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/corpo-de-homem-e-encontrado-dentro-de-casa-inundada-pelo-rio-caratinga-em-minas/",
+     "publicado_rss": "2026-12-09T16:38:04+00:00",
+     "visto_em": "2026-12-09T15:30:07-03:00",
+     "evidencia": "Na manhã desta quarta-feira (9/12), a Polícia Militar localizou o corpo de um homem dentro de uma casa inundada pelo Rio Caratinga, na cidade de Caratinga, na Zona da Mata mineira."
+    },
+    {
+     "titulo": "Corpo de homem é encontrado dentro de casa inundada pelo Rio Caratinga em Minas",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/9/corpo-de-homem-e-encontrado-dentro-de-casa-inundada-pelo-rio-caratinga-em-minas",
+     "publicado_rss": "2026-12-09T15:47:35+00:00",
      "visto_em": "2026-12-09T14:00:05-03:00",
-     "evidencia": "após o rompimento da barragem de uma represa nas proximidades"
+     "evidencia": "A vítima foi localizada na manhã desta quarta-feira (9/12) após o curso d’água encher e inundar o local."
     },
     {
-     "titulo": "Bombeiros buscam gestante após enxurrada no Paraná",
-     "veiculo": "aRede",
-     "url": "https://arede.info/cotidiano/698493/bombeiros-buscam-gestante-apos-enxurrada-no-parana",
-     "publicado_rss": "2026-12-09T16:19:58+00:00",
-     "visto_em": "2026-12-09T14:00:05-03:00",
-     "evidencia": "Mulher de 37 anos estava em caminhonete atingida por enxurrada após rompimento de barragem."
+     "titulo": "Cheia do Rio Caratinga provoca morte de morador dentro de casa",
+     "veiculo": "drd.com.br",
+     "url": "https://drd.com.br/cheia-do-rio-caratinga-provoca-morte-de-morador-dentro-de-casa/",
+     "publicado_rss": "2026-12-09T15:21:16+00:00",
+     "visto_em": "2026-12-09T12:30:06-03:00",
+     "evidencia": "Um homem de aproximadamente 40 anos, conhecido pelo apelido de “Marquinho”, morreu afogado na madrugada desta quarta-feira (9), em Caratinga, depois que a enchente do Rio Caratinga invadiu a casa onde ele morava."
     },
     {
-     "titulo": "Temporal provoca alagamentos, bloqueia estradas e arrasta veículos em Umuarama e região",
-     "veiculo": "OBemdito",
-     "url": "https://obemdito.com.br/noticia/479792/temporal-provoca-alagamentos-bloqueia-estradas-e-arrasta-veiculos-em-umuarama-e-regiao",
-     "publicado_rss": "2026-12-07T14:29:00+00:00",
-     "visto_em": "2026-12-07T12:00:05-03:00",
-     "evidencia": "Pelo menos 12 veículos foram arrastados pela força da água, sendo o Jardim Ouro Branco uma das regiões mais afetadas."
+     "titulo": "Homem é encontrado morto dentro de casa sob ponte atingida por enchente",
+     "veiculo": "Estado de Minas",
+     "url": "https://www.em.com.br/gerais/2026/12/7551445-homem-e-encontrado-morto-dentro-de-casa-sob-ponte-atingida-por-enchente.html",
+     "publicado_rss": "2026-12-09T14:43:00+00:00",
+     "visto_em": "2026-12-09T12:00:08-03:00",
+     "evidencia": "Ele teria se afogado depois que o nível do rio subiu rapidamente durante a madrugada, em meio às fortes chuvas que atingiram a região."
+    },
+    {
+     "titulo": "Homem morre afogado após forte chuva fazer rio subir e invadir casa em MG",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/09/homem-morre-afogado-apos-forte-chuva-fazer-rio-subir-e-invadir-casa-em-mg.ghtml",
+     "publicado_rss": "2026-12-09T14:09:04+00:00",
+     "visto_em": "2026-12-09T12:00:08-03:00",
+     "evidencia": "Um homem foi encontrado morto dentro de casa na manhã desta quarta-feira (9), após a rápida elevação do nível do Rio Caratinga durante as fortes chuvas que atingiram a região na noite anterior."
+    },
+    {
+     "titulo": "Homem é encontrado morto após cheia do Rio Caratinga invadir casa durante a madrugada",
+     "veiculo": "radioeducadoramg.com.br",
+     "url": "https://radioeducadoramg.com.br/homem-e-encontrado-morto-apos-cheia-do-rio-caratinga-invadir-casa-durante-a-madrugada/",
+     "publicado_rss": "2026-12-09T14:26:02+00:00",
+     "visto_em": "2026-12-09T11:30:05-03:00",
+     "evidencia": "o óbito foi atribuído a afogamento."
+    },
+    {
+     "titulo": "Comerciantes retiram lama e tentam retomar atividades após enchente em Caratinga",
+     "veiculo": "Plox",
+     "url": "https://plox.com.br/noticia/09/12/2026/comerciantes-retiram-lama-apos-enchente-caratinga",
+     "publicado_rss": "2026-12-09T13:19:00+00:00",
+     "visto_em": "2026-12-09T11:30:05-03:00",
+     "evidencia": "Comerciantes e trabalhadores iniciaram, na manhã desta quarta-feira (9), a limpeza dos estabelecimentos atingidos pela forte enchente que castigou Caratinga, no Leste de Minas Gerais, na noite de terça-feira (8)."
+    },
+    {
+     "titulo": "MG: temporal alaga ruas de cidades da Zona da Mata e Vale do Rio Doce",
+     "veiculo": "Estado de Minas",
+     "url": "https://www.em.com.br/gerais/2026/12/7551327-mg-temporal-alaga-ruas-de-cidades-da-zona-da-mata-e-vale-do-rio-doce.html",
+     "publicado_rss": "2026-12-09T09:15:00+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "As ruas Coronel Antônio da Silva e Dona Julica, no Centro da cidade, foram tomadas pela água e chegaram a cobrir veículos estacionados pela via."
+    },
+    {
+     "titulo": "Chuva intensa em Santa Rita de Minas provoca rápida cheia do Rio Caratinga",
+     "veiculo": "Diário de Caratinga",
+     "url": "https://diariodecaratinga.com.br/padrao/chuva-intensa-em-santa-rita-de-minas-provoca-rapida-cheia-do-rio-caratinga/",
+     "publicado_rss": "2026-12-09T11:58:00+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "Rua Inácio Tomé (Cantinho do Céu): imóveis em cota mais baixa foram invadidos pela água, resultando em perdas materiais."
     }
    ]
   },
@@ -126,16 +219,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-10T13:05:25-03:00",
+   "atualizado_em": "2026-12-10T13:34:02-03:00",
    "outros_locais": [
     "Ivaté"
    ],
-   "n_fontes": 55,
-   "n_veiculos": 36,
+   "n_fontes": 56,
+   "n_veiculos": 37,
    "fonte_unica": false,
-   "com_evidencia": 53,
-   "com_texto": 54,
+   "com_evidencia": 54,
+   "com_texto": 55,
    "fontes": [
+    {
+     "titulo": "Corpo de grávida desaparecida após ponte cair no Paraná é encontrado",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/google/amp/pr/norte-noroeste/noticia/2026/12/10/mulher-encontrada-ponte-parana.ghtml",
+     "publicado_rss": "2026-12-10T14:06:21+00:00",
+     "visto_em": "2026-12-10T13:00:05-03:00",
+     "evidencia": "O corpo de Andiara Dal Pizzol foi encontrado na manhã desta quinta-feira (10)."
+    },
     {
      "titulo": "Corpo de grávida desaparecida em temporal é encontrado; Paraná soma 14 vítimas das chuvas em 2026",
      "veiculo": "Bem Paraná",
@@ -579,6 +680,104 @@
    ]
   },
   {
+   "id": "908f75d680cc",
+   "secao": "agua_barragens",
+   "tipo_evento": "barragem",
+   "titulo": "Rompimento de barragem em represa deixa gestante desaparecida entre Ivaté e Icaraíma (PR)",
+   "resumo": "Segundo informações preliminares dos bombeiros, o rompimento da barragem de uma represa provocou enxurrada que arrastou uma caminhonete na madrugada de quarta-feira (9), entre Ivaté e Icaraíma. Uma mulher de 37 anos, grávida de 26 semanas, está desaparecida e as buscas continuam; um homem que estava no veículo escapou.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Ivaté",
+   "uf": "PR",
+   "cod_ibge": "4111555",
+   "lat": -23.354,
+   "lon": -53.4244,
+   "localizacao": "município",
+   "corpo_hidrico": "represa",
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 1,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": true,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T14:00:05-03:00",
+   "atualizado_em": "2026-12-10T13:33:58-03:00",
+   "outros_locais": [
+    "Umuarama",
+    "Icaraíma"
+   ],
+   "n_fontes": 7,
+   "n_veiculos": 7,
+   "fonte_unica": false,
+   "com_evidencia": 7,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Engenheira de SC que morreu arrastada por enxurrada após rompimento de barragem estava grávida de 6 meses: “Que essa mãe descanse”",
+     "veiculo": "NSC Total",
+     "url": "https://www.nsctotal.com.br/cotidiano/engenheira-de-sc-que-morreu-arrastada-por-enxurrada-apos-rompimento-de-barragem-estava-gravida-de-6-meses-que-essa-mae-descanse",
+     "publicado_rss": "2026-12-10T15:40:13+00:00",
+     "visto_em": "2026-12-10T13:00:05-03:00",
+     "evidencia": "Andiara Dal Pizzol tinha 37 anos e era engenheira."
+    },
+    {
+     "titulo": "A enxurrada arrastou a caminhonete",
+     "veiculo": "NP Expresso",
+     "url": "https://npexpresso.com.br/geral/a-enxurrada-arrastou-a-caminhonete",
+     "publicado_rss": "2026-12-10T15:23:59+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "Os bombeiros acessaram uma caminhonete arrastada pela correnteza na PR-082, mas não encontraram Andiara Dal Pizzol, de 37 anos, no interior do veículo."
+    },
+    {
+     "titulo": "Grávida de SC é encontrada morta após barragem romper e enxurrada arrastar caminhonete no Paraná",
+     "veiculo": "Jornal Razão",
+     "url": "https://jornalrazao.com/seguranca/andiara-dal-pizzol-concordia-gestante-encontrada-morta-enxurrada-parana",
+     "publicado_rss": "2026-12-10T12:17:44+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "Andiara Dal Pizzol, de 37 anos, natural de Concórdia, no Oeste de Santa Catarina, foi encontrada sem vida no Noroeste do Paraná, segundo familiares e amigos próximos."
+    },
+    {
+     "titulo": "Bombeiro fala sobre buscas por concordiense desaparecida ao ser levada pela enchente",
+     "veiculo": "Atual FM",
+     "url": "https://atualfm.com.br/bombeiro-fala-sobre-buscas-por-concordiense-desaparecida-ao-ser-levada-pela-enchente/",
+     "publicado_rss": "2026-12-09T20:02:22+00:00",
+     "visto_em": "2026-12-09T17:30:05-03:00",
+     "evidencia": "A enxurrada arrastou a caminhonete durante a madrugada."
+    },
+    {
+     "titulo": "Grávida de 26 semanas desaparece após rompimento de barragem na região",
+     "veiculo": "Portal da Cidade - Cruzeiro do Oeste / PR",
+     "url": "https://cruzeirodooeste.portaldacidade.com/noticias/regiao/gravida-de-26-semanas-desaparece-apos-rompimento-de-barragem-na-regiao-5216",
+     "publicado_rss": "2026-12-09T16:50:00+00:00",
+     "visto_em": "2026-12-09T14:00:05-03:00",
+     "evidencia": "após o rompimento da barragem de uma represa nas proximidades"
+    },
+    {
+     "titulo": "Bombeiros buscam gestante após enxurrada no Paraná",
+     "veiculo": "aRede",
+     "url": "https://arede.info/cotidiano/698493/bombeiros-buscam-gestante-apos-enxurrada-no-parana",
+     "publicado_rss": "2026-12-09T16:19:58+00:00",
+     "visto_em": "2026-12-09T14:00:05-03:00",
+     "evidencia": "Mulher de 37 anos estava em caminhonete atingida por enxurrada após rompimento de barragem."
+    },
+    {
+     "titulo": "Temporal provoca alagamentos, bloqueia estradas e arrasta veículos em Umuarama e região",
+     "veiculo": "OBemdito",
+     "url": "https://obemdito.com.br/noticia/479792/temporal-provoca-alagamentos-bloqueia-estradas-e-arrasta-veiculos-em-umuarama-e-regiao",
+     "publicado_rss": "2026-12-07T14:29:00+00:00",
+     "visto_em": "2026-12-07T12:00:05-03:00",
+     "evidencia": "Pelo menos 12 veículos foram arrastados pela força da água, sendo o Jardim Ouro Branco uma das regiões mais afetadas."
+    }
+   ]
+  },
+  {
    "id": "6c9e6c045f4c",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -678,181 +877,6 @@
      "publicado_rss": "2026-12-09T11:25:00+00:00",
      "visto_em": "2026-12-09T11:00:07-03:00",
      "evidencia": "O corpo de um adolescente de 16 anos, que estava desaparecido desde a tarde de terça-feira (8), foi encontrado na manhã desta quarta-feira (9)"
-    }
-   ]
-  },
-  {
-   "id": "a7bf8dec29e9",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Cheia do Rio Caratinga alaga o Centro e deixa um morto em Caratinga (MG)",
-   "resumo": "A cheia do Rio Caratinga na noite de 8/12 e na madrugada de 9/12 alagou ruas, comércios e casas em Caratinga, e a Defesa Civil acionou a sirene três vezes. A PM encontrou um homem morto por afogamento no subsolo de um imóvel na Praça Dom Pedro II.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Caratinga",
-   "uf": "MG",
-   "cod_ibge": "3113404",
-   "lat": -19.7121,
-   "lon": -42.102,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Caratinga",
-   "data_evento": "2026-12-08",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-10T12:05:10-03:00",
-   "outros_locais": null,
-   "n_fontes": 17,
-   "n_veiculos": 11,
-   "fonte_unica": false,
-   "com_evidencia": 17,
-   "com_texto": 17,
-   "fontes": [
-    {
-     "titulo": "Prefeitura de Caratinga anuncia estudos para prevenir novos alagamentos",
-     "veiculo": "Diário de Caratinga",
-     "url": "https://diariodecaratinga.com.br/cidade/prefeitura-de-caratinga-anuncia-estudos-para-prevenir-novos-alagamentos/",
-     "publicado_rss": "2026-12-10T13:41:00+00:00",
-     "visto_em": "2026-12-10T11:00:05-03:00",
-     "evidencia": "Entre as ocorrências mais graves está a situação de nove famílias da Rua Inácio Tomé, conhecida como Cantinho do Céu, que ficaram desabrigadas."
-    },
-    {
-     "titulo": "Tragédia na chuva: homem morre afogado após inundação atingir residência",
-     "veiculo": "Diário de Caratinga",
-     "url": "https://diariodecaratinga.com.br/cidade/tragedia-na-chuva-homem-morre-afogado-apos-inundacao-atingir-residencia/",
-     "publicado_rss": "2026-12-10T00:40:00+00:00",
-     "visto_em": "2026-12-09T22:00:06-03:00",
-     "evidencia": "Um homem conhecido como Marquinho morreu afogado dentro da residência onde morava, às margens do Rio Caratinga, nas proximidades da Praça Dom Pedro II, na região do Camelódromo."
-    },
-    {
-     "titulo": "Homem morre afogado após inundação em Caratinga, MG",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/homem-morre-afogado-apos-nivel-de-rio-subir-e-invadir-seu-imovel-em-caratinga/",
-     "publicado_rss": "2026-12-09T23:39:55+00:00",
-     "visto_em": "2026-12-09T21:00:05-03:00",
-     "evidencia": "Um homem morreu afogado em Caratinga, no Vale do Rio Doce, após ficar preso em seu imóvel invadido pela água."
-    },
-    {
-     "titulo": "Transbordamento de rio mata homem dentro de casa em Minas",
-     "veiculo": "Estado de Minas",
-     "url": "https://www.em.com.br/gerais/2026/12/7551946-transbordamento-de-rio-mata-homem-dentro-de-casa-em-minas.html",
-     "publicado_rss": "2026-12-09T23:19:00+00:00",
-     "visto_em": "2026-12-09T20:30:06-03:00",
-     "evidencia": "A súbita elevação do nível das águas do Rio Caratinga matou um homem, de aproximadamente 40 anos, no município homônimo, no Vale do Rio Doce."
-    },
-    {
-     "titulo": "Homem é encontrado morto dentro de imóvel tomado pela água do Rio Caratinga",
-     "veiculo": "BH 24 Horas",
-     "url": "https://bh24horas.com.br/minas-gerais/homem-e-encontrado-morto-dentro-de-imovel-tomado-pela-agua-do-rio-caratinga/",
-     "publicado_rss": "2026-12-09T23:16:50+00:00",
-     "visto_em": "2026-12-09T20:30:06-03:00",
-     "evidencia": "Um homem foi encontrado morto dentro de uma casa atingida pela inundação do Rio Caratinga, em Caratinga, na Zona da Mata de Minas Gerais."
-    },
-    {
-     "titulo": "Homem morre afogado após ficar preso em imóvel inundado em Caratinga",
-     "veiculo": "n3news.com.br",
-     "url": "https://www.n3news.com.br/2026/12/caratinga-registra-morte-por-afogamento-em-inundacao",
-     "publicado_rss": "2026-12-09T20:33:00+00:00",
-     "visto_em": "2026-12-09T18:00:05-03:00",
-     "evidencia": "Um homem morreu afogado após ficar preso em um imóvel atingido por uma inundação provocada pelas fortes chuvas em Caratinga, no Vale do Rio Doce."
-    },
-    {
-     "titulo": "Homem morre afogado após cheia repentina do Rio Caratinga, em Minas Gerais",
-     "veiculo": "Plox",
-     "url": "https://plox.com.br/noticia/09/12/2026/homem-morre-afogado-apos-elevar-rio-caratinga",
-     "publicado_rss": "2026-12-09T20:09:00+00:00",
-     "visto_em": "2026-12-09T17:30:05-03:00",
-     "evidencia": "Um homem morreu afogado após a elevação repentina do Rio Caratinga, causada pelas fortes chuvas registradas na região na noite anterior."
-    },
-    {
-     "titulo": "Homem morre afogado após imóvel ser atingido por inundação em Caratinga",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-morre-afogado-apos-imovel-ser-atingido-por-inundacao-em-caratinga/",
-     "publicado_rss": "2026-12-09T18:45:53+00:00",
-     "visto_em": "2026-12-09T16:00:05-03:00",
-     "evidencia": "Um homem morreu após ficar preso em um imóvel atingido por uma inundação provocada pelas fortes chuvas em Caratinga, no Vale do Rio Doce."
-    },
-    {
-     "titulo": "Corpo de homem é encontrado em casa inundada no Rio Caratinga",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/corpo-de-homem-e-encontrado-dentro-de-casa-inundada-pelo-rio-caratinga-em-minas/",
-     "publicado_rss": "2026-12-09T16:38:04+00:00",
-     "visto_em": "2026-12-09T15:30:07-03:00",
-     "evidencia": "Na manhã desta quarta-feira (9/12), a Polícia Militar localizou o corpo de um homem dentro de uma casa inundada pelo Rio Caratinga, na cidade de Caratinga, na Zona da Mata mineira."
-    },
-    {
-     "titulo": "Corpo de homem é encontrado dentro de casa inundada pelo Rio Caratinga em Minas",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/9/corpo-de-homem-e-encontrado-dentro-de-casa-inundada-pelo-rio-caratinga-em-minas",
-     "publicado_rss": "2026-12-09T15:47:35+00:00",
-     "visto_em": "2026-12-09T14:00:05-03:00",
-     "evidencia": "A vítima foi localizada na manhã desta quarta-feira (9/12) após o curso d’água encher e inundar o local."
-    },
-    {
-     "titulo": "Cheia do Rio Caratinga provoca morte de morador dentro de casa",
-     "veiculo": "drd.com.br",
-     "url": "https://drd.com.br/cheia-do-rio-caratinga-provoca-morte-de-morador-dentro-de-casa/",
-     "publicado_rss": "2026-12-09T15:21:16+00:00",
-     "visto_em": "2026-12-09T12:30:06-03:00",
-     "evidencia": "Um homem de aproximadamente 40 anos, conhecido pelo apelido de “Marquinho”, morreu afogado na madrugada desta quarta-feira (9), em Caratinga, depois que a enchente do Rio Caratinga invadiu a casa onde ele morava."
-    },
-    {
-     "titulo": "Homem é encontrado morto dentro de casa sob ponte atingida por enchente",
-     "veiculo": "Estado de Minas",
-     "url": "https://www.em.com.br/gerais/2026/12/7551445-homem-e-encontrado-morto-dentro-de-casa-sob-ponte-atingida-por-enchente.html",
-     "publicado_rss": "2026-12-09T14:43:00+00:00",
-     "visto_em": "2026-12-09T12:00:08-03:00",
-     "evidencia": "Ele teria se afogado depois que o nível do rio subiu rapidamente durante a madrugada, em meio às fortes chuvas que atingiram a região."
-    },
-    {
-     "titulo": "Homem morre afogado após forte chuva fazer rio subir e invadir casa em MG",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/09/homem-morre-afogado-apos-forte-chuva-fazer-rio-subir-e-invadir-casa-em-mg.ghtml",
-     "publicado_rss": "2026-12-09T14:09:04+00:00",
-     "visto_em": "2026-12-09T12:00:08-03:00",
-     "evidencia": "Um homem foi encontrado morto dentro de casa na manhã desta quarta-feira (9), após a rápida elevação do nível do Rio Caratinga durante as fortes chuvas que atingiram a região na noite anterior."
-    },
-    {
-     "titulo": "Homem é encontrado morto após cheia do Rio Caratinga invadir casa durante a madrugada",
-     "veiculo": "radioeducadoramg.com.br",
-     "url": "https://radioeducadoramg.com.br/homem-e-encontrado-morto-apos-cheia-do-rio-caratinga-invadir-casa-durante-a-madrugada/",
-     "publicado_rss": "2026-12-09T14:26:02+00:00",
-     "visto_em": "2026-12-09T11:30:05-03:00",
-     "evidencia": "o óbito foi atribuído a afogamento."
-    },
-    {
-     "titulo": "Comerciantes retiram lama e tentam retomar atividades após enchente em Caratinga",
-     "veiculo": "Plox",
-     "url": "https://plox.com.br/noticia/09/12/2026/comerciantes-retiram-lama-apos-enchente-caratinga",
-     "publicado_rss": "2026-12-09T13:19:00+00:00",
-     "visto_em": "2026-12-09T11:30:05-03:00",
-     "evidencia": "Comerciantes e trabalhadores iniciaram, na manhã desta quarta-feira (9), a limpeza dos estabelecimentos atingidos pela forte enchente que castigou Caratinga, no Leste de Minas Gerais, na noite de terça-feira (8)."
-    },
-    {
-     "titulo": "MG: temporal alaga ruas de cidades da Zona da Mata e Vale do Rio Doce",
-     "veiculo": "Estado de Minas",
-     "url": "https://www.em.com.br/gerais/2026/12/7551327-mg-temporal-alaga-ruas-de-cidades-da-zona-da-mata-e-vale-do-rio-doce.html",
-     "publicado_rss": "2026-12-09T09:15:00+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "As ruas Coronel Antônio da Silva e Dona Julica, no Centro da cidade, foram tomadas pela água e chegaram a cobrir veículos estacionados pela via."
-    },
-    {
-     "titulo": "Chuva intensa em Santa Rita de Minas provoca rápida cheia do Rio Caratinga",
-     "veiculo": "Diário de Caratinga",
-     "url": "https://diariodecaratinga.com.br/padrao/chuva-intensa-em-santa-rita-de-minas-provoca-rapida-cheia-do-rio-caratinga/",
-     "publicado_rss": "2026-12-09T11:58:00+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "Rua Inácio Tomé (Cantinho do Céu): imóveis em cota mais baixa foram invadidos pela água, resultando em perdas materiais."
     }
    ]
   },
@@ -1959,6 +1983,483 @@
      "publicado_rss": "2026-12-08T14:59:36+00:00",
      "visto_em": "2026-12-08T12:30:06-03:00",
      "evidencia": "São Paulo registrou seis mortes relacionadas às fortes chuvas apenas nos primeiros sete dias de dezembro."
+    }
+   ]
+  },
+  {
+   "id": "6a289a51d5da",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Ribeirão dos Toledos transborda e alaga bairros de Santa Bárbara d'Oeste (SP)",
+   "resumo": "Chuva de 124 mm entre domingo e segunda (7) fez o Ribeirão dos Toledos transbordar em Santa Bárbara d'Oeste, com alagamentos em vários bairros e famílias deixando as casas, atendidas com tratores e barcos. O DAE desligou as bombas da captação por precaução e o abastecimento está prejudicado na região central e em bairros do entorno.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Santa Bárbara d'Oeste",
+   "uf": "SP",
+   "cod_ibge": "3545803",
+   "lat": -22.8006,
+   "lon": -47.4281,
+   "localizacao": "município",
+   "corpo_hidrico": "Represinha do Jardim Santa Alice",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 1,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T12:30:05-03:00",
+   "atualizado_em": "2026-12-10T13:35:02-03:00",
+   "outros_locais": null,
+   "n_fontes": 16,
+   "n_veiculos": 8,
+   "fonte_unica": false,
+   "com_evidencia": 16,
+   "com_texto": 15,
+   "fontes": [
+    {
+     "titulo": "Voluntários resgatam cão em casa alagada em Santa Bárbara",
+     "veiculo": "bntonline.com.br",
+     "url": "https://bntonline.com.br/voluntarios-resgatam-cao-em-casa-alagada-em-santa-barbara/",
+     "publicado_rss": "2026-12-10T16:17:00+00:00",
+     "visto_em": "2026-12-10T13:30:05-03:00",
+     "evidencia": "Entre domingo (6) e segunda-feira (7), Santa Bárbara d’Oeste registrou 124 milímetros de chuva."
+    },
+    {
+     "titulo": "Prefeitura anuncia adesão ao decreto de emergência do Estado",
+     "veiculo": "Novo Momento",
+     "url": "https://novomomento.com.br/prefeitura-adesao-decreto-emergencia-estado/",
+     "publicado_rss": "2026-12-09T23:21:29+00:00",
+     "visto_em": "2026-12-09T20:30:06-03:00",
+     "evidencia": "cerca de 200 moradias foram atingidas pelo extravasamento do Ribeirão dos Toledos na última segunda-feira (7)"
+    },
+    {
+     "titulo": "Prefeitura de Santa Bárbara d'Oeste adere a decreto de situação de emergência do Estado",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/90255/prefeitura-de-santa-barbara-d-oeste-adere-a-decreto-de-situacao-de-emergencia-do-estado",
+     "publicado_rss": "2026-12-09T21:31:54+00:00",
+     "visto_em": "2026-12-09T19:00:06-03:00",
+     "evidencia": "Cerca de 200 moradias foram atingidas pelo extravasamento do Ribeirão dos Toledos na última segunda-feira (7)."
+    },
+    {
+     "titulo": "Santa Bárbara adere ao decreto de emergência do Estado",
+     "veiculo": "SB24Horas",
+     "url": "https://sb24horas.com.br/prefeitura-de-santa-barbara-anuncia-adesao-ao-decreto-de-emergencia-do-estado/",
+     "publicado_rss": "2026-12-09T21:00:00+00:00",
+     "visto_em": "2026-12-09T18:30:06-03:00",
+     "evidencia": "Em Santa Bárbara d’Oeste, cerca de 200 moradias foram atingidas pelo extravasamento do Ribeirão dos Toledos na última segunda-feira (7), após fortes chuvas que causaram prejuízos em diversas cidades da região."
+    },
+    {
+     "titulo": "Prefeitura de Santa Bárbara adere ao decreto de emergência do Estado e lança campanha para auxiliar famílias atingidas pelas chuvas",
+     "veiculo": "SB Notícias",
+     "url": "https://sbnoticias.com.br/noticia/Prefeitura-de-Santa-Barbara-adere-ao-decreto-de-emergencia-do-Estado-e-lanca-campanha-para-auxiliar-familias-atingidas-pelas-chuvas/233622",
+     "publicado_rss": "2026-12-09T19:44:00+00:00",
+     "visto_em": "2026-12-09T17:30:05-03:00",
+     "evidencia": "No município foram registradas cerca de 200 moradias atingidas pelo extravasamento do Ribeirão dos Toledos com as fortes chuvas de segunda-feira (7)"
+    },
+    {
+     "titulo": "União Barbarense e XV de Piracicaba promovem ações de ajuda às vítimas das enchentes na região",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/esportes/uniao-barbarense-e-xv-de-piracicaba-promovem-acoes-de-ajuda-as-vitimas-das-enchentes-na-regiao/",
+     "publicado_rss": "2026-12-09T18:38:56+00:00",
+     "visto_em": "2026-12-09T16:00:05-03:00",
+     "evidencia": "o transbordamento do Ribeirão dos Toledos e a interrupção preventiva no fornecimento de água na cidade"
+    },
+    {
+     "titulo": "Voluntários salvam cão de mulher que perdeu tudo em enchente no interior de SP; vídeo",
+     "veiculo": "Só Notícia Boa",
+     "url": "https://www.sonoticiaboa.com.br/2026/12/09/voluntarios-salvam-cao-enchente-santa-barbara",
+     "publicado_rss": "2026-12-09T15:21:00+00:00",
+     "visto_em": "2026-12-09T12:30:06-03:00",
+     "evidencia": "Segundo dados da Defesa Civil divulgados nesta terça-feira (8), aproximadamente 203 residências foram atingidas, 400 pessoas ficaram desalojadas e outras quatro precisaram ser acolhidas em um abrigo municipal."
+    },
+    {
+     "titulo": "Sartori mais 8 bairros ainda em alerta em Santa Bárbara",
+     "veiculo": "Novo Momento",
+     "url": "https://novomomento.com.br/sartori-8-bairros-ainda-alerta-em-santa-barbara/",
+     "publicado_rss": "2026-12-09T14:04:09+00:00",
+     "visto_em": "2026-12-09T11:30:05-03:00",
+     "evidencia": "De acordo com estimativa da Secretaria de Desenvolvimento Social, cerca de 200 residências foram atingidas pelas enchentes."
+    },
+    {
+     "titulo": "Câmara pede sobras do duodécimo para vítimas das enchentes em Santa Bárbara",
+     "veiculo": "SB24Horas",
+     "url": "https://sb24horas.com.br/camara-sobras-duodecimo-vitimas-enchentes-santa-barbara/",
+     "publicado_rss": "2026-12-09T13:32:00+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "De acordo com os dados apresentados no ofício, cerca de 203 residências foram atingidas, quatro pessoas ficaram desabrigadas e aproximadamente 400 moradores foram desalojados."
+    },
+    {
+     "titulo": "Em Santa Bárbara d'Oeste, cerca de 800 pessoas estão desalojadas por conta das chuvas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/videos-jornal-da-eptv-2-edicao-campinas-e-piracicaba/video/em-santa-barbara-doeste-cerca-de-800-pessoas-estao-desalojadas-por-conta-das-chuvas-15318874.ghtml",
+     "publicado_rss": "2026-12-08T23:03:02+00:00",
+     "visto_em": "2026-12-08T21:00:05-03:00",
+     "evidencia": "Em Santa Bárbara d'Oeste, cerca de 800 pessoas estão desalojadas por conta das chuvas"
+    },
+    {
+     "titulo": "Alagamento toma Avenida Corifeu, no Conceição, e aulas da rede municipal são suspensas em Santa Bárbara",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/santa-barbara-d-oeste/alagamento-toma-avenida-corifeu-no-conceicao-e-aulas-da-rede-municipal-sao-suspensas-em-santa-barbara/",
+     "publicado_rss": "2026-12-08T16:35:34+00:00",
+     "visto_em": "2026-12-08T14:00:06-03:00",
+     "evidencia": "A Prefeitura suspendeu as aulas da rede municipal de ensino nesta terça-feira (8), em razão dos problemas no abastecimento de água provocados pelas chuvas."
+    },
+    {
+     "titulo": "Enchente: Santa Bárbara d'Oeste tem 400 desalojados e 203 casas atingidas",
+     "veiculo": "SB24Horas",
+     "url": "https://sb24horas.com.br/enchente-santa-barbara-doeste-400-desalojados-203-casas-governo-100-milhoes/",
+     "publicado_rss": "2026-12-08T16:51:00+00:00",
+     "visto_em": "2026-12-08T14:00:06-03:00",
+     "evidencia": "Santa Bárbara d’Oeste tem cerca de 400 pessoas desalojadas e 203 moradias atingidas pelo transbordamento do Ribeirão dos Toledos, após a chuva forte desta segunda-feira (7)."
+    },
+    {
+     "titulo": "Cerca de 400 pessoas estão desalojadas em Santa Bárbara; alagamento atingiu 200 moradias",
+     "veiculo": "SB Notícias",
+     "url": "https://sbnoticias.com.br/noticia/Cerca-de-400-pessoas-estao-desalojadas-em-Santa-Barbara-alagamento-atingiu-200-moradias/233584",
+     "publicado_rss": "2026-12-08T13:21:00+00:00",
+     "visto_em": "2026-12-08T10:30:05-03:00",
+     "evidencia": "O extravasamento do Ribeirão dos Toledos com as chuvas registradas no fim de semana em Santa Bárbara d’ Oeste e região, atingiu cerca de 200 moradias e deixou cerca de 400 pessoas desalojadas"
+    },
+    {
+     "titulo": "Prefeitura mobiliza equipes para atender famílias atingidas pelas enchentes",
+     "veiculo": "Novo Momento",
+     "url": "https://novomomento.com.br/prefeitura-equipes-familias-atingidas-enchentes/",
+     "publicado_rss": "2026-12-08T00:10:30+00:00",
+     "visto_em": "2026-12-07T22:30:06-03:00",
+     "evidencia": "Na região do Jardim Conceição, as equipes prestam auxílio às famílias que optaram por deixar suas residências, inclusive com o transporte de móveis e eletrodomésticos."
+    },
+    {
+     "titulo": "Chuva provoca alagamentos em Santa Bárbara; Ribeirão dos Toledos transborda e abastecimento pode ser afetado",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/santa-barbara-d-oeste/chuva-provoca-alagamentos-em-santa-barbara-ribeirao-dos-toledos-transborda-e-abastecimento-pode-ser-afetado/",
+     "publicado_rss": "2026-12-07T21:22:12+00:00",
+     "visto_em": "2026-12-07T18:30:06-03:00",
+     "evidencia": "As chuvas fortes que atingiram Santa Bárbara d’Oeste nesta segunda-feira (7) provocaram alagamentos em diferentes regiões e fizeram o Ribeirão dos Toledos transbordar."
+    },
+    {
+     "titulo": "Santa Bárbara registra 124 mm de chuva no fim de semana; DAE monitora ponto de captação na Represinha do Jd. Santa Alice",
+     "veiculo": "SB Notícias",
+     "url": "https://sbnoticias.com.br/noticia/Santa-Barbara-registra-124-mm-de-chuva-no-fim-de-semana-DAE-monitora-ponto-de-captacao-na-Represinha-do-Jd-Santa-Alice/233555",
+     "publicado_rss": "2026-12-07T15:15:00+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "Alguns bairros registram falta de água."
+    }
+   ]
+  },
+  {
+   "id": "64ab8db39cee",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Rio Capivari transborda e inunda bairros de Monte Mor (SP)",
+   "resumo": "Chuva de 191 mm em 24 h em Monte Mor elevou o Rio Capivari 88 cm acima da cota de extravasamento e inundou bairros, com a Defesa Civil alertando moradores com sirenes. Também houve alagamentos e bloqueios de vias em Americana e Sumaré; a prefeitura de Monte Mor ainda não tinha levantamento de imóveis atingidos ou desalojados.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Monte Mor",
+   "uf": "SP",
+   "cod_ibge": "3531803",
+   "lat": -22.9532,
+   "lon": -47.3073,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Capivari",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T10:00:05-03:00",
+   "atualizado_em": "2026-12-10T13:34:39-03:00",
+   "outros_locais": [],
+   "n_fontes": 16,
+   "n_veiculos": 7,
+   "fonte_unica": false,
+   "com_evidencia": 16,
+   "com_texto": 14,
+   "fontes": [
+    {
+     "titulo": "Temporais em 9 cidades elevam rio em SP e empilham 4 carros na capital",
+     "veiculo": "www.meteored.com.br",
+     "url": "https://www.meteored.com.br/noticias/actualidade/temporais-em-9-cidades-elevam-rio-em-sp-e-empilham-4-carros-na-capital.html",
+     "publicado_rss": "2026-12-10T16:03:00+00:00",
+     "visto_em": "2026-12-10T13:30:05-03:00",
+     "evidencia": "Em Monte Mor, o nível do Rio Capivari avançou durante a madrugada e permaneceu acima da cota de extravasamento."
+    },
+    {
+     "titulo": "Chuva forte causa danos em Serra Negra e eleva nível do Rio Capivari em Monte Mor",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/90429/chuva-forte-causa-danos-em-serra-negra-e-eleva-nivel-do-rio-capivari-em-monte-mor",
+     "publicado_rss": "2026-12-10T11:22:45+00:00",
+     "visto_em": "2026-12-10T08:30:05-03:00",
+     "evidencia": "No ponto de monitoramento da Rua Siqueira Campos, o rio estava 63 centímetros acima do limite às 5h50 desta quinta-feira"
+    },
+    {
+     "titulo": "Chuva forte provoca estragos em Serra Negra e eleva nível do Rio Capivari em Monte Mor",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/chuva-forte-provoca-estragos-em-serra-negra-e-eleva-nivel-do-rio-capivari-em-monte-mor.ghtml",
+     "publicado_rss": "2026-12-10T10:59:09+00:00",
+     "visto_em": "2026-12-10T08:30:05-03:00",
+     "evidencia": "Em Monte Mor, o Rio Capivari subiu 47 centímetros durante a madrugada e permanecia acima da cota de extravasamento na manhã desta quinta-feira (10)."
+    },
+    {
+     "titulo": "Fenômenos meteorológicos causaram alagamentos na região de Campinas",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/90134/fenomenos-meteorologicos-causaram-alagamentos-na-regiao-de-campinas",
+     "publicado_rss": "2026-12-09T16:32:16+00:00",
+     "visto_em": "2026-12-09T14:00:05-03:00",
+     "evidencia": "Em Monte Mor, o transbordamento do Rio Capivari atingiu bairros e imóveis, resultando no desalojamento de cerca de 750 pessoas e danos em 250 propriedades."
+    },
+    {
+     "titulo": "Frente fria e ciclone extratropical: entenda o que provocou chuva que alagou cidades da região de Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/frente-fria-e-ciclone-extratropical-entenda-o-que-provocou-chuva-que-alagou-cidades-da-regiao-de-campinas.ghtml",
+     "publicado_rss": "2026-12-09T16:11:46+00:00",
+     "visto_em": "2026-12-09T13:30:07-03:00",
+     "evidencia": "Monte Mor concentrou os maiores impactos, com cerca de 750 moradores desalojados e 250 imóveis atingidos pelas inundações."
+    },
+    {
+     "titulo": "Bom Prato envia 1,2 mil refeições a cidades afetadas por chuvas",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/bom-prato-envia-12-mil-refeicoes-a-cidades-afetadas-por-chuvas/",
+     "publicado_rss": "2026-12-08T20:45:53+00:00",
+     "visto_em": "2026-12-08T19:30:05-03:00",
+     "evidencia": "Monte Mor tem 750 pessoas desalojadas"
+    },
+    {
+     "titulo": "Região de Campinas segue com alagamentos após temporais",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/regiao-de-campinas-segue-com-alagamentos-apos-temporais/",
+     "publicado_rss": "2026-12-08T18:04:32+00:00",
+     "visto_em": "2026-12-08T15:30:06-03:00",
+     "evidencia": "Monte Mor tem 750 pessoas desalojadas"
+    },
+    {
+     "titulo": "Monte Mor tem 750 desalojados após chuva e transbordamento do Rio Capivari",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/videos-jornal-da-eptv-1-edicao-campinas-e-piracicaba/video/monte-mor-tem-750-desalojados-apos-chuva-e-transbordamento-do-rio-capivari-15317852.ghtml",
+     "publicado_rss": "2026-12-08T17:11:51+00:00",
+     "visto_em": "2026-12-08T15:00:07-03:00",
+     "evidencia": "Monte Mor tem 750 desalojados após chuva e transbordamento do Rio Capivari G1"
+    },
+    {
+     "titulo": "Temporais em São Paulo deixam centenas fora de casa",
+     "veiculo": "40graus.com.br",
+     "url": "https://40graus.com.br/temporais-sao-paulo-inundacoes-desalojados/",
+     "publicado_rss": "2026-12-08T14:51:26+00:00",
+     "visto_em": "2026-12-08T12:00:07-03:00",
+     "evidencia": "Uma família de cinco pessoas, incluindo um recém-nascido, precisou de acolhimento emergencial."
+    },
+    {
+     "titulo": "Monte Mor registra 750 pessoas desalojadas após enchentes",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/monte-mor-registra-750-pessoas-desalojadas-apos-enchentes",
+     "publicado_rss": "2026-12-08T13:08:40+00:00",
+     "visto_em": "2026-12-08T10:30:05-03:00",
+     "evidencia": "A cidade conta com 750 pessoas desalojadas."
+    },
+    {
+     "titulo": "Região de Campinas soma desalojados, casas alagadas e pontes danificadas após temporais",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/08/regiao-de-campinas-soma-desalojados-casas-alagadas-e-pontes-danificadas-apos-temporais.ghtml",
+     "publicado_rss": "2026-12-08T10:58:38+00:00",
+     "visto_em": "2026-12-08T08:30:05-03:00",
+     "evidencia": "Aproximadamente 750 pessoas precisaram deixar temporariamente suas casas, segundo a prefeitura."
+    },
+    {
+     "titulo": "Após chuvas, Monte Mor registra pontos de alagamento e alerta população",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/apos-chuvas-monte-mor-registra-pontos-de-alagamento-e-alerta-populacao",
+     "publicado_rss": "2026-12-07T15:17:42+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "gerando inundações em diferentes regiões do município e levando à interdição de duas pontes."
+    },
+    {
+     "titulo": "VÍDEO: Chuvas abrem cratera e poste é \"engolido\" em Monte Mor",
+     "veiculo": "THMais",
+     "url": "https://thmais.com.br/cidades/campinas/cotidiano-campinas/video-chuvas-abrem-cratera-e-poste-e-engolido-em-monte-mor/",
+     "publicado_rss": "2026-12-07T15:32:39+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "Uma cratera de grandes proporções foi aberta após temporais atingirem a região de Monte Mor na manhã desta segunda-feira (07), no bairro de Jardim São Domingos."
+    },
+    {
+     "titulo": "Monte Mor registra 191 mm de chuva; temporal causa alagamentos e bloqueios em Americana e Sumaré",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/07/monte-mor-registra-191-mm-de-chuva-temporal-causa-alagamentos-e-bloqueios-em-americana-e-sumare.ghtml",
+     "publicado_rss": "2026-12-07T12:29:13+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "O volume elevou o nível do Rio Capivari, que ficou acima da cota de extravasamento."
+    },
+    {
+     "titulo": "Chuvas provocam alagamentos e bloqueios de vias em Americana, Monte Mor e Sumaré",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/89518/chuvas-provocam-alagamentos-e-bloqueios-de-vias-em-americana-monte-mor-e-sumare",
+     "publicado_rss": "2026-12-07T12:43:21+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "O volume elevou o nível do Rio Capivari, que ficou 88 centímetros acima da cota de extravasamento na medição realizada às 5h09 desta segunda-feira, na Rua Siqueira Campos."
+    },
+    {
+     "titulo": "Defesa Civil alerta moradores após rio subir e ameaçar áreas de Monte Mor",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/videos-bom-dia-cidade-campinas-e-piracicaba/video/defesa-civil-alerta-moradores-apos-rio-subir-e-ameacar-areas-de-monte-mor-15313546.ghtml",
+     "publicado_rss": "2026-12-07T12:50:04+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "Defesa Civil alerta moradores após rio subir e ameaçar áreas de Monte Mor"
+    }
+   ]
+  },
+  {
+   "id": "0a19eccb001f",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga Martinópolis e Regente Feijó (SP) e deixa 15 desalojados",
+   "resumo": "A chuva da noite de domingo (6) alagou cerca de 30 famílias em Martinópolis, onde 10 pessoas ficaram desalojadas. Em Regente Feijó, sete casas foram alagadas e cinco pessoas ficaram desalojadas após a interdição de um imóvel; não há feridos, segundo a Defesa Civil.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Martinópolis",
+   "uf": "SP",
+   "cod_ibge": "3529203",
+   "lat": -22.1723,
+   "lon": -51.1234,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 15,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-07T08:30:05-03:00",
+   "atualizado_em": "2026-12-10T13:34:20-03:00",
+   "outros_locais": [],
+   "n_fontes": 13,
+   "n_veiculos": 7,
+   "fonte_unica": false,
+   "com_evidencia": 12,
+   "com_texto": 12,
+   "fontes": [
+    {
+     "titulo": "Martinópolis decreta situação de emergência por 180 dias após estragos provocados por fortes chuvas",
+     "veiculo": "Diário de Prudente",
+     "url": "https://www.diariodeprudente.com/martinopolis-decreta-situacao-de-emergencia-por-180-dias-apos-estragos-provocados-por-fortes-chuvas/",
+     "publicado_rss": "2026-12-10T15:28:35+00:00",
+     "visto_em": "2026-12-10T13:00:05-03:00",
+     "evidencia": "A medida foi oficializada pelo Decreto nº 7.752, de 9 de dezembro de 2026, e terá validade de 180 dias."
+    },
+    {
+     "titulo": "Martinópolis decreta situação de emergência após temporal causar diversos danos na cidade",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/09/martinopolis-decreta-situacao-de-emergencia-apos-temporal-causar-diversos-danos-na-cidade.ghtml",
+     "publicado_rss": "2026-12-09T21:10:27+00:00",
+     "visto_em": "2026-12-09T18:30:06-03:00",
+     "evidencia": "A Prefeitura de Martinópolis (SP) decretou situação de emergência após a cidade ser atingida por chuvas intensas que causaram diversos danos entre domingo (6) e segunda-feira (7)."
+    },
+    {
+     "titulo": "Martinópolis decreta situação de emergência após chuvas que afetaram mais de 30 famílias",
+     "veiculo": "sentidohorario.com.br",
+     "url": "https://sentidohorario.com.br/martinopolis-decreta-situacao-de-emergencia-apos-chuvas-que-afetaram-mais-de-30-familias/",
+     "publicado_rss": "2026-12-09T21:07:44+00:00",
+     "visto_em": "2026-12-09T18:30:06-03:00",
+     "evidencia": "Não há registro de desabrigados."
+    },
+    {
+     "titulo": "Martinópolis decreta situação de emergência após fortes chuvas",
+     "veiculo": "www.imparcial.com.br",
+     "url": "https://www.imparcial.com.br/noticias/martinopolis-decreta-situacao-de-emergencia-apos-fortes-chuvas,85159",
+     "publicado_rss": "2026-12-09T20:19:50+00:00",
+     "visto_em": "2026-12-09T18:30:06-03:00",
+     "evidencia": "A Prefeitura de Martinópolis decretou situação de emergência no município, por meio do decreto nº 7.752, em decorrência das fortes chuvas registradas entre domingo e segunda-feira."
+    },
+    {
+     "titulo": "Martinópolis recebe ajuda humanitária após temporal atingir a região, 30 famílias foram atendidas",
+     "veiculo": "Portal Regional",
+     "url": "https://portalregional.net.br/2026/12/martinopolis-recebe-ajuda-humanitaria-apos-temporal-atingir-a-regiao-30-familias-foram-atendidas/",
+     "publicado_rss": "2026-12-09T10:56:59+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "Segundo a Defesa Civil regional, 30 famílias afetadas pelos alagamentos foram atendidas com a entrega de 30 cestas básicas, 30 kits de limpeza e higiene pessoal, além de 20 kits compostos por colchão, cobertor e travesseiro."
+    },
+    {
+     "titulo": "Martinópolis recebe ajuda humanitária após temporal atingir a região; 30 famílias foram atendidas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/08/martinopolis-recebe-ajuda-humanitaria-apos-temporal-atingir-a-regiao-30-familias-foram-atendidas.ghtml",
+     "publicado_rss": "2026-12-08T21:03:04+00:00",
+     "visto_em": "2026-12-08T18:30:06-03:00",
+     "evidencia": "Segundo a Defesa Civil regional, 30 famílias afetadas pelos alagamentos foram atendidas com a entrega de 30 cestas básicas, 30 kits de limpeza e higiene pessoal, além de 20 kits compostos por colchão, cobertor e travesseiro."
+    },
+    {
+     "titulo": "Chuvas deixam 800 alunos sem aula, desabrigados e interditam rodovia em Martinópolis",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/bauru-marilia/videos-bom-dia-cidade/video/chuvas-deixam-800-alunos-sem-aula-desabrigados-e-interditam-rodovia-em-martinopolis-15316641.ghtml",
+     "publicado_rss": "2026-12-08T12:17:09+00:00",
+     "visto_em": "2026-12-08T11:00:05-03:00",
+     "evidencia": "Chuvas deixam 800 alunos sem aula, desabrigados e interditam rodovia em Martinópolis"
+    },
+    {
+     "titulo": "Chuvas interditam rodovias no Oeste Paulista e causam alagamentos",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovopenedo.com.br/noticia/2026/12/07/chuvas-interditam-rodovias-no-oeste-paulista-e-causam-alagamentos",
+     "publicado_rss": "2026-12-07T19:52:03+00:00",
+     "visto_em": "2026-12-07T17:00:06-03:00",
+     "evidencia": null
+    },
+    {
+     "titulo": "Chuvas interditam trechos da SP-272, em Tarabai, e da Raposo Tavares, em Regente Feijó",
+     "veiculo": "sentidohorario.com.br",
+     "url": "https://sentidohorario.com.br/chuvas-interditam-trechos-da-sp-272-em-tarabai-e-da-raposo-tavares-em-regente-feijo/",
+     "publicado_rss": "2026-12-07T17:02:03+00:00",
+     "visto_em": "2026-12-07T14:30:05-03:00",
+     "evidencia": "Na Rua José Teodoro, as águas danificaram a pavimentação asfáltica, e o muro do campo de futebol do Martins colapsou, ocasionando o alagamento de residências vizinhas."
+    },
+    {
+     "titulo": "Elevação do Rio Laranja Doce provoca alagamento na Raposo Tavares, em Martinópolis",
+     "veiculo": "Portal Bueno",
+     "url": "https://www.portalbueno.com.br/post.php?id=56314&t=elevacao-do-rio-laranja-doce-provoca-alagamento-na-raposo-tavares-em-martinopolis",
+     "publicado_rss": "2026-12-07T15:04:33+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "Em Martinópolis, o município registrou áreas inundadas e famílias desalojadas, conforme balanço divulgado pela Defesa Civil estadual nesta segunda-feira (7)."
+    },
+    {
+     "titulo": "Temporal deixa 15 desalojados em Martinópolis e Regente Feijó e causa alagamentos em Presidente Prudente",
+     "veiculo": "sentidohorario.com.br",
+     "url": "https://sentidohorario.com.br/temporal-deixa-15-desalojados-em-martinopolis-e-regente-feijo-e-causa-alagamentos-em-presidente-prudente/",
+     "publicado_rss": "2026-12-07T15:03:57+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "Ao menos 15 pessoas ficaram desalojadas em Martinópolis e Regente Feijó, e houve pontos isolados de acúmulo de água na área urbana de Presidente Prudente"
+    },
+    {
+     "titulo": "Chuva forte no Oeste Paulista deixa desalojados, alaga escola e interdita via em Presidente Prudente",
+     "veiculo": "sentidohorario.com.br",
+     "url": "https://sentidohorario.com.br/chuva-forte-no-oeste-paulista-deixa-desalojados-alaga-escola-e-interdita-via-em-presidente-prudente/",
+     "publicado_rss": "2026-12-07T13:05:30+00:00",
+     "visto_em": "2026-12-07T10:30:05-03:00",
+     "evidencia": "Martinópolis foi o município com a situação mais crítica."
+    },
+    {
+     "titulo": "Chuva forte provoca alagamentos, interdições e deixa pessoas desalojadas no Oeste Paulista",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/07/chuva-forte-provoca-alagamentos-interdicoes-e-deixa-pessoas-desalojadas-no-oeste-paulista.ghtml",
+     "publicado_rss": "2026-12-07T11:06:08+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "Martinópolis foi o ponto mais crítico."
     }
    ]
   },
@@ -4746,165 +5247,6 @@
    ]
   },
   {
-   "id": "64ab8db39cee",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Rio Capivari transborda e inunda bairros de Monte Mor (SP)",
-   "resumo": "Chuva de 191 mm em 24 h em Monte Mor elevou o Rio Capivari 88 cm acima da cota de extravasamento e inundou bairros, com a Defesa Civil alertando moradores com sirenes. Também houve alagamentos e bloqueios de vias em Americana e Sumaré; a prefeitura de Monte Mor ainda não tinha levantamento de imóveis atingidos ou desalojados.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Monte Mor",
-   "uf": "SP",
-   "cod_ibge": "3531803",
-   "lat": -22.9532,
-   "lon": -47.3073,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Capivari",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T10:00:05-03:00",
-   "atualizado_em": "2026-12-10T10:33:57-03:00",
-   "outros_locais": [],
-   "n_fontes": 15,
-   "n_veiculos": 6,
-   "fonte_unica": false,
-   "com_evidencia": 15,
-   "com_texto": 13,
-   "fontes": [
-    {
-     "titulo": "Chuva forte causa danos em Serra Negra e eleva nível do Rio Capivari em Monte Mor",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/90429/chuva-forte-causa-danos-em-serra-negra-e-eleva-nivel-do-rio-capivari-em-monte-mor",
-     "publicado_rss": "2026-12-10T11:22:45+00:00",
-     "visto_em": "2026-12-10T08:30:05-03:00",
-     "evidencia": "No ponto de monitoramento da Rua Siqueira Campos, o rio estava 63 centímetros acima do limite às 5h50 desta quinta-feira"
-    },
-    {
-     "titulo": "Chuva forte provoca estragos em Serra Negra e eleva nível do Rio Capivari em Monte Mor",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/chuva-forte-provoca-estragos-em-serra-negra-e-eleva-nivel-do-rio-capivari-em-monte-mor.ghtml",
-     "publicado_rss": "2026-12-10T10:59:09+00:00",
-     "visto_em": "2026-12-10T08:30:05-03:00",
-     "evidencia": "Em Monte Mor, o Rio Capivari subiu 47 centímetros durante a madrugada e permanecia acima da cota de extravasamento na manhã desta quinta-feira (10)."
-    },
-    {
-     "titulo": "Fenômenos meteorológicos causaram alagamentos na região de Campinas",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/90134/fenomenos-meteorologicos-causaram-alagamentos-na-regiao-de-campinas",
-     "publicado_rss": "2026-12-09T16:32:16+00:00",
-     "visto_em": "2026-12-09T14:00:05-03:00",
-     "evidencia": "Em Monte Mor, o transbordamento do Rio Capivari atingiu bairros e imóveis, resultando no desalojamento de cerca de 750 pessoas e danos em 250 propriedades."
-    },
-    {
-     "titulo": "Frente fria e ciclone extratropical: entenda o que provocou chuva que alagou cidades da região de Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/frente-fria-e-ciclone-extratropical-entenda-o-que-provocou-chuva-que-alagou-cidades-da-regiao-de-campinas.ghtml",
-     "publicado_rss": "2026-12-09T16:11:46+00:00",
-     "visto_em": "2026-12-09T13:30:07-03:00",
-     "evidencia": "Monte Mor concentrou os maiores impactos, com cerca de 750 moradores desalojados e 250 imóveis atingidos pelas inundações."
-    },
-    {
-     "titulo": "Bom Prato envia 1,2 mil refeições a cidades afetadas por chuvas",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/bom-prato-envia-12-mil-refeicoes-a-cidades-afetadas-por-chuvas/",
-     "publicado_rss": "2026-12-08T20:45:53+00:00",
-     "visto_em": "2026-12-08T19:30:05-03:00",
-     "evidencia": "Monte Mor tem 750 pessoas desalojadas"
-    },
-    {
-     "titulo": "Região de Campinas segue com alagamentos após temporais",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/regiao-de-campinas-segue-com-alagamentos-apos-temporais/",
-     "publicado_rss": "2026-12-08T18:04:32+00:00",
-     "visto_em": "2026-12-08T15:30:06-03:00",
-     "evidencia": "Monte Mor tem 750 pessoas desalojadas"
-    },
-    {
-     "titulo": "Monte Mor tem 750 desalojados após chuva e transbordamento do Rio Capivari",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/videos-jornal-da-eptv-1-edicao-campinas-e-piracicaba/video/monte-mor-tem-750-desalojados-apos-chuva-e-transbordamento-do-rio-capivari-15317852.ghtml",
-     "publicado_rss": "2026-12-08T17:11:51+00:00",
-     "visto_em": "2026-12-08T15:00:07-03:00",
-     "evidencia": "Monte Mor tem 750 desalojados após chuva e transbordamento do Rio Capivari G1"
-    },
-    {
-     "titulo": "Temporais em São Paulo deixam centenas fora de casa",
-     "veiculo": "40graus.com.br",
-     "url": "https://40graus.com.br/temporais-sao-paulo-inundacoes-desalojados/",
-     "publicado_rss": "2026-12-08T14:51:26+00:00",
-     "visto_em": "2026-12-08T12:00:07-03:00",
-     "evidencia": "Uma família de cinco pessoas, incluindo um recém-nascido, precisou de acolhimento emergencial."
-    },
-    {
-     "titulo": "Monte Mor registra 750 pessoas desalojadas após enchentes",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/monte-mor-registra-750-pessoas-desalojadas-apos-enchentes",
-     "publicado_rss": "2026-12-08T13:08:40+00:00",
-     "visto_em": "2026-12-08T10:30:05-03:00",
-     "evidencia": "A cidade conta com 750 pessoas desalojadas."
-    },
-    {
-     "titulo": "Região de Campinas soma desalojados, casas alagadas e pontes danificadas após temporais",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/08/regiao-de-campinas-soma-desalojados-casas-alagadas-e-pontes-danificadas-apos-temporais.ghtml",
-     "publicado_rss": "2026-12-08T10:58:38+00:00",
-     "visto_em": "2026-12-08T08:30:05-03:00",
-     "evidencia": "Aproximadamente 750 pessoas precisaram deixar temporariamente suas casas, segundo a prefeitura."
-    },
-    {
-     "titulo": "Após chuvas, Monte Mor registra pontos de alagamento e alerta população",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/apos-chuvas-monte-mor-registra-pontos-de-alagamento-e-alerta-populacao",
-     "publicado_rss": "2026-12-07T15:17:42+00:00",
-     "visto_em": "2026-12-07T13:00:08-03:00",
-     "evidencia": "gerando inundações em diferentes regiões do município e levando à interdição de duas pontes."
-    },
-    {
-     "titulo": "VÍDEO: Chuvas abrem cratera e poste é \"engolido\" em Monte Mor",
-     "veiculo": "THMais",
-     "url": "https://thmais.com.br/cidades/campinas/cotidiano-campinas/video-chuvas-abrem-cratera-e-poste-e-engolido-em-monte-mor/",
-     "publicado_rss": "2026-12-07T15:32:39+00:00",
-     "visto_em": "2026-12-07T13:00:08-03:00",
-     "evidencia": "Uma cratera de grandes proporções foi aberta após temporais atingirem a região de Monte Mor na manhã desta segunda-feira (07), no bairro de Jardim São Domingos."
-    },
-    {
-     "titulo": "Monte Mor registra 191 mm de chuva; temporal causa alagamentos e bloqueios em Americana e Sumaré",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/07/monte-mor-registra-191-mm-de-chuva-temporal-causa-alagamentos-e-bloqueios-em-americana-e-sumare.ghtml",
-     "publicado_rss": "2026-12-07T12:29:13+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "O volume elevou o nível do Rio Capivari, que ficou acima da cota de extravasamento."
-    },
-    {
-     "titulo": "Chuvas provocam alagamentos e bloqueios de vias em Americana, Monte Mor e Sumaré",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/89518/chuvas-provocam-alagamentos-e-bloqueios-de-vias-em-americana-monte-mor-e-sumare",
-     "publicado_rss": "2026-12-07T12:43:21+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "O volume elevou o nível do Rio Capivari, que ficou 88 centímetros acima da cota de extravasamento na medição realizada às 5h09 desta segunda-feira, na Rua Siqueira Campos."
-    },
-    {
-     "titulo": "Defesa Civil alerta moradores após rio subir e ameaçar áreas de Monte Mor",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/videos-bom-dia-cidade-campinas-e-piracicaba/video/defesa-civil-alerta-moradores-apos-rio-subir-e-ameacar-areas-de-monte-mor-15313546.ghtml",
-     "publicado_rss": "2026-12-07T12:50:04+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "Defesa Civil alerta moradores após rio subir e ameaçar áreas de Monte Mor"
-    }
-   ]
-  },
-  {
    "id": "b9182bd71eec",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -5312,300 +5654,6 @@
      "publicado_rss": "2026-12-09T23:42:00+00:00",
      "visto_em": "2026-12-09T21:00:05-03:00",
      "evidencia": "Também houve registro de extravasamento de rios nas cidades de Cajuru, Mogi das Cruzes, Mariápolis, Itatiba, Piracicaba, Atibaia, Jaguariúna e Ribeirão Pires."
-    }
-   ]
-  },
-  {
-   "id": "6a289a51d5da",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Ribeirão dos Toledos transborda e alaga bairros de Santa Bárbara d'Oeste (SP)",
-   "resumo": "Chuva de 124 mm entre domingo e segunda (7) fez o Ribeirão dos Toledos transbordar em Santa Bárbara d'Oeste, com alagamentos em vários bairros e famílias deixando as casas, atendidas com tratores e barcos. O DAE desligou as bombas da captação por precaução e o abastecimento está prejudicado na região central e em bairros do entorno.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Santa Bárbara d'Oeste",
-   "uf": "SP",
-   "cod_ibge": "3545803",
-   "lat": -22.8006,
-   "lon": -47.4281,
-   "localizacao": "município",
-   "corpo_hidrico": "Represinha do Jardim Santa Alice",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T12:30:05-03:00",
-   "atualizado_em": "2026-12-10T08:05:24-03:00",
-   "outros_locais": null,
-   "n_fontes": 15,
-   "n_veiculos": 7,
-   "fonte_unica": false,
-   "com_evidencia": 15,
-   "com_texto": 14,
-   "fontes": [
-    {
-     "titulo": "Prefeitura anuncia adesão ao decreto de emergência do Estado",
-     "veiculo": "Novo Momento",
-     "url": "https://novomomento.com.br/prefeitura-adesao-decreto-emergencia-estado/",
-     "publicado_rss": "2026-12-09T23:21:29+00:00",
-     "visto_em": "2026-12-09T20:30:06-03:00",
-     "evidencia": "cerca de 200 moradias foram atingidas pelo extravasamento do Ribeirão dos Toledos na última segunda-feira (7)"
-    },
-    {
-     "titulo": "Prefeitura de Santa Bárbara d'Oeste adere a decreto de situação de emergência do Estado",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/90255/prefeitura-de-santa-barbara-d-oeste-adere-a-decreto-de-situacao-de-emergencia-do-estado",
-     "publicado_rss": "2026-12-09T21:31:54+00:00",
-     "visto_em": "2026-12-09T19:00:06-03:00",
-     "evidencia": "Cerca de 200 moradias foram atingidas pelo extravasamento do Ribeirão dos Toledos na última segunda-feira (7)."
-    },
-    {
-     "titulo": "Santa Bárbara adere ao decreto de emergência do Estado",
-     "veiculo": "SB24Horas",
-     "url": "https://sb24horas.com.br/prefeitura-de-santa-barbara-anuncia-adesao-ao-decreto-de-emergencia-do-estado/",
-     "publicado_rss": "2026-12-09T21:00:00+00:00",
-     "visto_em": "2026-12-09T18:30:06-03:00",
-     "evidencia": "Em Santa Bárbara d’Oeste, cerca de 200 moradias foram atingidas pelo extravasamento do Ribeirão dos Toledos na última segunda-feira (7), após fortes chuvas que causaram prejuízos em diversas cidades da região."
-    },
-    {
-     "titulo": "Prefeitura de Santa Bárbara adere ao decreto de emergência do Estado e lança campanha para auxiliar famílias atingidas pelas chuvas",
-     "veiculo": "SB Notícias",
-     "url": "https://sbnoticias.com.br/noticia/Prefeitura-de-Santa-Barbara-adere-ao-decreto-de-emergencia-do-Estado-e-lanca-campanha-para-auxiliar-familias-atingidas-pelas-chuvas/233622",
-     "publicado_rss": "2026-12-09T19:44:00+00:00",
-     "visto_em": "2026-12-09T17:30:05-03:00",
-     "evidencia": "No município foram registradas cerca de 200 moradias atingidas pelo extravasamento do Ribeirão dos Toledos com as fortes chuvas de segunda-feira (7)"
-    },
-    {
-     "titulo": "União Barbarense e XV de Piracicaba promovem ações de ajuda às vítimas das enchentes na região",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/esportes/uniao-barbarense-e-xv-de-piracicaba-promovem-acoes-de-ajuda-as-vitimas-das-enchentes-na-regiao/",
-     "publicado_rss": "2026-12-09T18:38:56+00:00",
-     "visto_em": "2026-12-09T16:00:05-03:00",
-     "evidencia": "o transbordamento do Ribeirão dos Toledos e a interrupção preventiva no fornecimento de água na cidade"
-    },
-    {
-     "titulo": "Voluntários salvam cão de mulher que perdeu tudo em enchente no interior de SP; vídeo",
-     "veiculo": "Só Notícia Boa",
-     "url": "https://www.sonoticiaboa.com.br/2026/12/09/voluntarios-salvam-cao-enchente-santa-barbara",
-     "publicado_rss": "2026-12-09T15:21:00+00:00",
-     "visto_em": "2026-12-09T12:30:06-03:00",
-     "evidencia": "Segundo dados da Defesa Civil divulgados nesta terça-feira (8), aproximadamente 203 residências foram atingidas, 400 pessoas ficaram desalojadas e outras quatro precisaram ser acolhidas em um abrigo municipal."
-    },
-    {
-     "titulo": "Sartori mais 8 bairros ainda em alerta em Santa Bárbara",
-     "veiculo": "Novo Momento",
-     "url": "https://novomomento.com.br/sartori-8-bairros-ainda-alerta-em-santa-barbara/",
-     "publicado_rss": "2026-12-09T14:04:09+00:00",
-     "visto_em": "2026-12-09T11:30:05-03:00",
-     "evidencia": "De acordo com estimativa da Secretaria de Desenvolvimento Social, cerca de 200 residências foram atingidas pelas enchentes."
-    },
-    {
-     "titulo": "Câmara pede sobras do duodécimo para vítimas das enchentes em Santa Bárbara",
-     "veiculo": "SB24Horas",
-     "url": "https://sb24horas.com.br/camara-sobras-duodecimo-vitimas-enchentes-santa-barbara/",
-     "publicado_rss": "2026-12-09T13:32:00+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "De acordo com os dados apresentados no ofício, cerca de 203 residências foram atingidas, quatro pessoas ficaram desabrigadas e aproximadamente 400 moradores foram desalojados."
-    },
-    {
-     "titulo": "Em Santa Bárbara d'Oeste, cerca de 800 pessoas estão desalojadas por conta das chuvas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/videos-jornal-da-eptv-2-edicao-campinas-e-piracicaba/video/em-santa-barbara-doeste-cerca-de-800-pessoas-estao-desalojadas-por-conta-das-chuvas-15318874.ghtml",
-     "publicado_rss": "2026-12-08T23:03:02+00:00",
-     "visto_em": "2026-12-08T21:00:05-03:00",
-     "evidencia": "Em Santa Bárbara d'Oeste, cerca de 800 pessoas estão desalojadas por conta das chuvas"
-    },
-    {
-     "titulo": "Alagamento toma Avenida Corifeu, no Conceição, e aulas da rede municipal são suspensas em Santa Bárbara",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/santa-barbara-d-oeste/alagamento-toma-avenida-corifeu-no-conceicao-e-aulas-da-rede-municipal-sao-suspensas-em-santa-barbara/",
-     "publicado_rss": "2026-12-08T16:35:34+00:00",
-     "visto_em": "2026-12-08T14:00:06-03:00",
-     "evidencia": "A Prefeitura suspendeu as aulas da rede municipal de ensino nesta terça-feira (8), em razão dos problemas no abastecimento de água provocados pelas chuvas."
-    },
-    {
-     "titulo": "Enchente: Santa Bárbara d'Oeste tem 400 desalojados e 203 casas atingidas",
-     "veiculo": "SB24Horas",
-     "url": "https://sb24horas.com.br/enchente-santa-barbara-doeste-400-desalojados-203-casas-governo-100-milhoes/",
-     "publicado_rss": "2026-12-08T16:51:00+00:00",
-     "visto_em": "2026-12-08T14:00:06-03:00",
-     "evidencia": "Santa Bárbara d’Oeste tem cerca de 400 pessoas desalojadas e 203 moradias atingidas pelo transbordamento do Ribeirão dos Toledos, após a chuva forte desta segunda-feira (7)."
-    },
-    {
-     "titulo": "Cerca de 400 pessoas estão desalojadas em Santa Bárbara; alagamento atingiu 200 moradias",
-     "veiculo": "SB Notícias",
-     "url": "https://sbnoticias.com.br/noticia/Cerca-de-400-pessoas-estao-desalojadas-em-Santa-Barbara-alagamento-atingiu-200-moradias/233584",
-     "publicado_rss": "2026-12-08T13:21:00+00:00",
-     "visto_em": "2026-12-08T10:30:05-03:00",
-     "evidencia": "O extravasamento do Ribeirão dos Toledos com as chuvas registradas no fim de semana em Santa Bárbara d’ Oeste e região, atingiu cerca de 200 moradias e deixou cerca de 400 pessoas desalojadas"
-    },
-    {
-     "titulo": "Prefeitura mobiliza equipes para atender famílias atingidas pelas enchentes",
-     "veiculo": "Novo Momento",
-     "url": "https://novomomento.com.br/prefeitura-equipes-familias-atingidas-enchentes/",
-     "publicado_rss": "2026-12-08T00:10:30+00:00",
-     "visto_em": "2026-12-07T22:30:06-03:00",
-     "evidencia": "Na região do Jardim Conceição, as equipes prestam auxílio às famílias que optaram por deixar suas residências, inclusive com o transporte de móveis e eletrodomésticos."
-    },
-    {
-     "titulo": "Chuva provoca alagamentos em Santa Bárbara; Ribeirão dos Toledos transborda e abastecimento pode ser afetado",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/santa-barbara-d-oeste/chuva-provoca-alagamentos-em-santa-barbara-ribeirao-dos-toledos-transborda-e-abastecimento-pode-ser-afetado/",
-     "publicado_rss": "2026-12-07T21:22:12+00:00",
-     "visto_em": "2026-12-07T18:30:06-03:00",
-     "evidencia": "As chuvas fortes que atingiram Santa Bárbara d’Oeste nesta segunda-feira (7) provocaram alagamentos em diferentes regiões e fizeram o Ribeirão dos Toledos transbordar."
-    },
-    {
-     "titulo": "Santa Bárbara registra 124 mm de chuva no fim de semana; DAE monitora ponto de captação na Represinha do Jd. Santa Alice",
-     "veiculo": "SB Notícias",
-     "url": "https://sbnoticias.com.br/noticia/Santa-Barbara-registra-124-mm-de-chuva-no-fim-de-semana-DAE-monitora-ponto-de-captacao-na-Represinha-do-Jd-Santa-Alice/233555",
-     "publicado_rss": "2026-12-07T15:15:00+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "Alguns bairros registram falta de água."
-    }
-   ]
-  },
-  {
-   "id": "0a19eccb001f",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga Martinópolis e Regente Feijó (SP) e deixa 15 desalojados",
-   "resumo": "A chuva da noite de domingo (6) alagou cerca de 30 famílias em Martinópolis, onde 10 pessoas ficaram desalojadas. Em Regente Feijó, sete casas foram alagadas e cinco pessoas ficaram desalojadas após a interdição de um imóvel; não há feridos, segundo a Defesa Civil.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Martinópolis",
-   "uf": "SP",
-   "cod_ibge": "3529203",
-   "lat": -22.1723,
-   "lon": -51.1234,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 15,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-07T08:30:05-03:00",
-   "atualizado_em": "2026-12-10T07:07:09-03:00",
-   "outros_locais": [],
-   "n_fontes": 12,
-   "n_veiculos": 6,
-   "fonte_unica": false,
-   "com_evidencia": 11,
-   "com_texto": 11,
-   "fontes": [
-    {
-     "titulo": "Martinópolis decreta situação de emergência após temporal causar diversos danos na cidade",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/09/martinopolis-decreta-situacao-de-emergencia-apos-temporal-causar-diversos-danos-na-cidade.ghtml",
-     "publicado_rss": "2026-12-09T21:10:27+00:00",
-     "visto_em": "2026-12-09T18:30:06-03:00",
-     "evidencia": "A Prefeitura de Martinópolis (SP) decretou situação de emergência após a cidade ser atingida por chuvas intensas que causaram diversos danos entre domingo (6) e segunda-feira (7)."
-    },
-    {
-     "titulo": "Martinópolis decreta situação de emergência após chuvas que afetaram mais de 30 famílias",
-     "veiculo": "sentidohorario.com.br",
-     "url": "https://sentidohorario.com.br/martinopolis-decreta-situacao-de-emergencia-apos-chuvas-que-afetaram-mais-de-30-familias/",
-     "publicado_rss": "2026-12-09T21:07:44+00:00",
-     "visto_em": "2026-12-09T18:30:06-03:00",
-     "evidencia": "Não há registro de desabrigados."
-    },
-    {
-     "titulo": "Martinópolis decreta situação de emergência após fortes chuvas",
-     "veiculo": "www.imparcial.com.br",
-     "url": "https://www.imparcial.com.br/noticias/martinopolis-decreta-situacao-de-emergencia-apos-fortes-chuvas,85159",
-     "publicado_rss": "2026-12-09T20:19:50+00:00",
-     "visto_em": "2026-12-09T18:30:06-03:00",
-     "evidencia": "A Prefeitura de Martinópolis decretou situação de emergência no município, por meio do decreto nº 7.752, em decorrência das fortes chuvas registradas entre domingo e segunda-feira."
-    },
-    {
-     "titulo": "Martinópolis recebe ajuda humanitária após temporal atingir a região, 30 famílias foram atendidas",
-     "veiculo": "Portal Regional",
-     "url": "https://portalregional.net.br/2026/12/martinopolis-recebe-ajuda-humanitaria-apos-temporal-atingir-a-regiao-30-familias-foram-atendidas/",
-     "publicado_rss": "2026-12-09T10:56:59+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "Segundo a Defesa Civil regional, 30 famílias afetadas pelos alagamentos foram atendidas com a entrega de 30 cestas básicas, 30 kits de limpeza e higiene pessoal, além de 20 kits compostos por colchão, cobertor e travesseiro."
-    },
-    {
-     "titulo": "Martinópolis recebe ajuda humanitária após temporal atingir a região; 30 famílias foram atendidas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/08/martinopolis-recebe-ajuda-humanitaria-apos-temporal-atingir-a-regiao-30-familias-foram-atendidas.ghtml",
-     "publicado_rss": "2026-12-08T21:03:04+00:00",
-     "visto_em": "2026-12-08T18:30:06-03:00",
-     "evidencia": "Segundo a Defesa Civil regional, 30 famílias afetadas pelos alagamentos foram atendidas com a entrega de 30 cestas básicas, 30 kits de limpeza e higiene pessoal, além de 20 kits compostos por colchão, cobertor e travesseiro."
-    },
-    {
-     "titulo": "Chuvas deixam 800 alunos sem aula, desabrigados e interditam rodovia em Martinópolis",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/videos-bom-dia-cidade/video/chuvas-deixam-800-alunos-sem-aula-desabrigados-e-interditam-rodovia-em-martinopolis-15316641.ghtml",
-     "publicado_rss": "2026-12-08T12:17:09+00:00",
-     "visto_em": "2026-12-08T11:00:05-03:00",
-     "evidencia": "Chuvas deixam 800 alunos sem aula, desabrigados e interditam rodovia em Martinópolis"
-    },
-    {
-     "titulo": "Chuvas interditam rodovias no Oeste Paulista e causam alagamentos",
-     "veiculo": "Correio do Povo Penedo",
-     "url": "https://correiodopovopenedo.com.br/noticia/2026/12/07/chuvas-interditam-rodovias-no-oeste-paulista-e-causam-alagamentos",
-     "publicado_rss": "2026-12-07T19:52:03+00:00",
-     "visto_em": "2026-12-07T17:00:06-03:00",
-     "evidencia": null
-    },
-    {
-     "titulo": "Chuvas interditam trechos da SP-272, em Tarabai, e da Raposo Tavares, em Regente Feijó",
-     "veiculo": "sentidohorario.com.br",
-     "url": "https://sentidohorario.com.br/chuvas-interditam-trechos-da-sp-272-em-tarabai-e-da-raposo-tavares-em-regente-feijo/",
-     "publicado_rss": "2026-12-07T17:02:03+00:00",
-     "visto_em": "2026-12-07T14:30:05-03:00",
-     "evidencia": "Na Rua José Teodoro, as águas danificaram a pavimentação asfáltica, e o muro do campo de futebol do Martins colapsou, ocasionando o alagamento de residências vizinhas."
-    },
-    {
-     "titulo": "Elevação do Rio Laranja Doce provoca alagamento na Raposo Tavares, em Martinópolis",
-     "veiculo": "Portal Bueno",
-     "url": "https://www.portalbueno.com.br/post.php?id=56314&t=elevacao-do-rio-laranja-doce-provoca-alagamento-na-raposo-tavares-em-martinopolis",
-     "publicado_rss": "2026-12-07T15:04:33+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "Em Martinópolis, o município registrou áreas inundadas e famílias desalojadas, conforme balanço divulgado pela Defesa Civil estadual nesta segunda-feira (7)."
-    },
-    {
-     "titulo": "Temporal deixa 15 desalojados em Martinópolis e Regente Feijó e causa alagamentos em Presidente Prudente",
-     "veiculo": "sentidohorario.com.br",
-     "url": "https://sentidohorario.com.br/temporal-deixa-15-desalojados-em-martinopolis-e-regente-feijo-e-causa-alagamentos-em-presidente-prudente/",
-     "publicado_rss": "2026-12-07T15:03:57+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "Ao menos 15 pessoas ficaram desalojadas em Martinópolis e Regente Feijó, e houve pontos isolados de acúmulo de água na área urbana de Presidente Prudente"
-    },
-    {
-     "titulo": "Chuva forte no Oeste Paulista deixa desalojados, alaga escola e interdita via em Presidente Prudente",
-     "veiculo": "sentidohorario.com.br",
-     "url": "https://sentidohorario.com.br/chuva-forte-no-oeste-paulista-deixa-desalojados-alaga-escola-e-interdita-via-em-presidente-prudente/",
-     "publicado_rss": "2026-12-07T13:05:30+00:00",
-     "visto_em": "2026-12-07T10:30:05-03:00",
-     "evidencia": "Martinópolis foi o município com a situação mais crítica."
-    },
-    {
-     "titulo": "Chuva forte provoca alagamentos, interdições e deixa pessoas desalojadas no Oeste Paulista",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/07/chuva-forte-provoca-alagamentos-interdicoes-e-deixa-pessoas-desalojadas-no-oeste-paulista.ghtml",
-     "publicado_rss": "2026-12-07T11:06:08+00:00",
-     "visto_em": "2026-12-07T08:30:05-03:00",
-     "evidencia": "Martinópolis foi o ponto mais crítico."
     }
    ]
   },
@@ -6529,6 +6577,219 @@
    ]
   },
   {
+   "id": "e3dc6e6f59a7",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Governo de SP decreta situação de emergência em dez cidades da região de Campinas após chuvas",
+   "resumo": "O governador Tarcísio de Freitas assinou em 9/12 decreto de situação de emergência, válido por 180 dias, em dez municípios atingidos pelas chuvas de 6 e 7 de dezembro. A Defesa Civil do Estado contabiliza 402 desabrigados e 1.290 desalojados na região.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Campinas",
+   "uf": "SP",
+   "cod_ibge": "3509502",
+   "lat": -22.8838,
+   "lon": -47.0438,
+   "localizacao": "município",
+   "corpo_hidrico": "Ribeirão dos Toledos",
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 1692,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T09:30:05-03:00",
+   "atualizado_em": "2026-12-10T13:35:28-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Governo de SP decreta emergência em 10 cidades atingidas por chuvas na região de Campinas",
+     "veiculo": "MT HOJE",
+     "url": "https://www.mthoje.com.br/cidades/id-742268/governo_de_sp_decreta_emergencia_em_10_cidades_atingidas_por_chuvas_na_regiao_de_campinas",
+     "publicado_rss": "2026-12-10T15:10:27+00:00",
+     "visto_em": "2026-12-10T13:30:05-03:00",
+     "evidencia": "Fortes chuvas nos dias 6 e 7 de dezembro deixaram centenas de famílias desabrigadas na região de Campinas e Piracicaba."
+    },
+    {
+     "titulo": "10 cidades em SP têm situação de emergência decretada após fortes chuvas",
+     "veiculo": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/10-cidades-em-sp-tem-situacao-de-emergencia-decretada-apos-fortes-chuvas",
+     "publicado_rss": "2026-12-10T14:12:44+00:00",
+     "visto_em": "2026-12-10T11:30:06-03:00",
+     "evidencia": "Segundo balanço da Defesa Civil estadual, os temporais deixaram 402 pessoas desabrigadas e 1.290 desalojadas na região de Campinas."
+    },
+    {
+     "titulo": "Governo de São Paulo decreta situação de emergência em dez cidades atingidas pelas chuvas na região de Campinas",
+     "veiculo": "agenciasp.sp.gov.br",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sao-paulo-decreta-situacao-de-emergencia-em-dez-cidades-atingidas-pelas-chuvas-nas-regioes-de-campinas-e-piracicaba/",
+     "publicado_rss": "2026-12-10T10:13:31+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "O governador Tarcísio de Freitas assinou nesta quarta-feira (9) um decreto que declara situação de emergência em dez municípios do estado de São Paulo afetados por fortes chuvas nos dias 6 e 7 de dezembro."
+    }
+   ]
+  },
+  {
+   "id": "ba8fe059ee2c",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Governo de SP decreta emergência em dez cidades atingidas pela chuva",
+   "resumo": "O governo paulista decretou situação de emergência por 180 dias em dez municípios, entre eles Capivari, Monte Mor, Piracicaba e Sumaré, atingidos pelas chuvas de 6 e 7 de dezembro. Segundo o governo, são 402 desabrigados e 1.290 desalojados na região de Campinas, e uma mulher foi encontrada morta em Tarumã.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Capivari",
+   "uf": "SP",
+   "cod_ibge": "3510401",
+   "lat": -22.9807,
+   "lon": -47.478,
+   "localizacao": "município",
+   "corpo_hidrico": "Ribeirão dos Toledos",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 2000,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T08:30:05-03:00",
+   "atualizado_em": "2026-12-10T13:35:23-03:00",
+   "outros_locais": null,
+   "n_fontes": 8,
+   "n_veiculos": 8,
+   "fonte_unica": false,
+   "com_evidencia": 8,
+   "com_texto": 8,
+   "fontes": [
+    {
+     "titulo": "Sampi Campinas: Tarcísio decreta emergência em dez cidades atingidas pelas chuvas",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/campinas/noticias/3024483/campinas/2026/12/tarcisio-decreta-emergencia-em-dez-cidades-atingidas-pelas-chuvas",
+     "publicado_rss": "2026-12-10T16:09:20+00:00",
+     "visto_em": "2026-12-10T13:30:05-03:00",
+     "evidencia": "O governador Tarcísio de Freitas (Republicanos) decretou situação de emergência em dez municípios paulistas atingidos pelas fortes chuvas dos dias 6 e 7 de dezembro."
+    },
+    {
+     "titulo": "SP decreta emergência em 10 cidades por chuvas na região de Campinas",
+     "veiculo": "www.band.com.br",
+     "url": "https://www.band.com.br/nacional/sp/sp-decreta-emergencia-em-10-cidades-por-chuvas-na-regiao-de-campinas",
+     "publicado_rss": "2026-12-10T15:44:42+00:00",
+     "visto_em": "2026-12-10T13:00:05-03:00",
+     "evidencia": "O governador de São Paulo Tarcísio de Freitas (Republicanos) assinou nesta quarta-feira (9) um decreto que declara situação de emergência em dez cidades na região de Campinas (SP) atingidos por fortes tempestades."
+    },
+    {
+     "titulo": "Chuvas: SP decreta emergência em 10 cidades da região; veja a lista",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/chuvas-sp-decreta-emergencia-em-10-cidades-da-regiao-veja-a-lista/",
+     "publicado_rss": "2026-12-10T15:32:05+00:00",
+     "visto_em": "2026-12-10T13:00:05-03:00",
+     "evidencia": "O Governo de São Paulo decretou situação de emergência em municípios das regiões de Campinas e Piracicaba atingidos pelas fortes chuvas dos últimos dias."
+    },
+    {
+     "titulo": "Governo de SP decreta emergência em 10 cidades após fortes chuvas; veja lista",
+     "veiculo": "Gazeta Brasil",
+     "url": "https://gazetabrasil.com.br/brasil/sao-paulo-brasil/2026/12/10/governo-de-sp-decreta-emergencia-em-10-cidades-apos-fortes-chuvas-veja-lista/",
+     "publicado_rss": "2026-12-10T13:52:41+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "O governo de São Paulo decretou nesta quinta-feira (10) situação de emergência em 10 municípios do interior paulista castigados pelos temporais e enchentes dos dias 6 e 7 de dezembro."
+    },
+    {
+     "titulo": "Governo de SP decreta situação de emergência em 10 cidades após fortes chuvas – RedeTV! Evoluindo com você",
+     "veiculo": "Howl.Link",
+     "url": "https://t.co/TEvtE7Jnll",
+     "publicado_rss": "2026-12-10T14:19:54+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "O governo de São Paulo decretou situação de emergência em dez municípios do interior paulista atingidos pelas fortes chuvas dos dias 6 e 7 de dezembro."
+    },
+    {
+     "titulo": "Governo de SP decreta emergência em 10 cidades atingidas pela chuva",
+     "veiculo": "BNews SP",
+     "url": "https://www.bnewssaopaulo.com.br/noticias/policia/governo-de-sp-decreta-emergencia-em-10-cidades-atingidas-pela-chuva.html",
+     "publicado_rss": "2026-12-10T13:00:43+00:00",
+     "visto_em": "2026-12-10T11:00:05-03:00",
+     "evidencia": "De acordo com o governo estadual, as fortes chuvas que atingem São Paulo desde segunda-feira (7) deixaram 402 pessoas desabrigadas e outras 1.290 desalojadas na região de Campinas."
+    },
+    {
+     "titulo": "São Paulo decreta emergência em 10 cidades após enchentes e prepara auxílio de R$ 1 mil por família",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/10/sao-paulo-decreta-emergencia-em-10-cidades-apos-enchentes-e-prepara-auxilio-de-r-1-mil-por-familia/",
+     "publicado_rss": "2026-12-10T11:59:09+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "O Governo de São Paulo decretou situação de emergência em dez municípios atingidos pelas fortes chuvas registradas entre domingo (6) e segunda-feira (7)."
+    },
+    {
+     "titulo": "Governo de SP decreta emergência em 10 cidades afetadas pela chuva",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/governo-de-sp-decreta-emergencia-em-10-cidades-afetadas-pela-chuva",
+     "publicado_rss": "2026-12-10T11:19:00+00:00",
+     "visto_em": "2026-12-10T08:30:05-03:00",
+     "evidencia": "Uma mulher foi encontrada morta, vítima de uma enxurrada, em Tarumã, no interior paulista."
+    }
+   ]
+  },
+  {
+   "id": "89aa123692a6",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Regente Feijó (SP) decreta situação de emergência após tempestade",
+   "resumo": "A prefeitura decretou situação de emergência em 10/12 por causa da tempestade de 6/12, que provocou alagamentos, enxurradas e danos em pontes e na estrada RGF-020. Levantamento preliminar aponta 148 pessoas atingidas, 5 desalojadas e 35 imóveis com alagamento substancial.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Regente Feijó",
+   "uf": "SP",
+   "cod_ibge": "3542404",
+   "lat": -22.2525,
+   "lon": -51.2941,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 5,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T13:00:05-03:00",
+   "atualizado_em": "2026-12-10T13:33:25-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Após fortes chuvas, Regente Feijó decreta situação de emergência",
+     "veiculo": "Ifronteira",
+     "url": "https://ifronteira.com/regiao/3159/apos-fortes-chuvas-regente-feijo-decreta-situacao-de-emergencia",
+     "publicado_rss": "2026-12-10T15:45:00+00:00",
+     "visto_em": "2026-12-10T13:00:05-03:00",
+     "evidencia": "A Prefeitura de Regente Feijó decretou nesta quinta-feira (10) situação de emergência em razão das fortes chuvas e enxurradas ocorridas no município."
+    }
+   ]
+  },
+  {
    "id": "f519e9edadbd",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -6778,85 +7039,6 @@
      "publicado_rss": "2026-12-10T15:27:30+00:00",
      "visto_em": "2026-12-10T12:30:05-03:00",
      "evidencia": "A Prefeitura de Vera Cruz decretou situação de emergência nas áreas do município afetadas pelas chuvas intensas."
-    }
-   ]
-  },
-  {
-   "id": "ba8fe059ee2c",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Governo de SP decreta emergência em dez cidades atingidas pela chuva",
-   "resumo": "O governo paulista decretou situação de emergência por 180 dias em dez municípios, entre eles Capivari, Monte Mor, Piracicaba e Sumaré, atingidos pelas chuvas de 6 e 7 de dezembro. Segundo o governo, são 402 desabrigados e 1.290 desalojados na região de Campinas, e uma mulher foi encontrada morta em Tarumã.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Capivari",
-   "uf": "SP",
-   "cod_ibge": "3510401",
-   "lat": -22.9807,
-   "lon": -47.478,
-   "localizacao": "município",
-   "corpo_hidrico": "Ribeirão dos Toledos",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 2000,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-10T08:30:05-03:00",
-   "atualizado_em": "2026-12-10T13:05:14-03:00",
-   "outros_locais": null,
-   "n_fontes": 5,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "Governo de SP decreta emergência em 10 cidades após fortes chuvas; veja lista",
-     "veiculo": "Gazeta Brasil",
-     "url": "https://gazetabrasil.com.br/brasil/sao-paulo-brasil/2026/12/10/governo-de-sp-decreta-emergencia-em-10-cidades-apos-fortes-chuvas-veja-lista/",
-     "publicado_rss": "2026-12-10T13:52:41+00:00",
-     "visto_em": "2026-12-10T12:30:05-03:00",
-     "evidencia": "O governo de São Paulo decretou nesta quinta-feira (10) situação de emergência em 10 municípios do interior paulista castigados pelos temporais e enchentes dos dias 6 e 7 de dezembro."
-    },
-    {
-     "titulo": "Governo de SP decreta situação de emergência em 10 cidades após fortes chuvas – RedeTV! Evoluindo com você",
-     "veiculo": "Howl.Link",
-     "url": "https://t.co/TEvtE7Jnll",
-     "publicado_rss": "2026-12-10T14:19:54+00:00",
-     "visto_em": "2026-12-10T12:00:05-03:00",
-     "evidencia": "O governo de São Paulo decretou situação de emergência em dez municípios do interior paulista atingidos pelas fortes chuvas dos dias 6 e 7 de dezembro."
-    },
-    {
-     "titulo": "Governo de SP decreta emergência em 10 cidades atingidas pela chuva",
-     "veiculo": "BNews SP",
-     "url": "https://www.bnewssaopaulo.com.br/noticias/policia/governo-de-sp-decreta-emergencia-em-10-cidades-atingidas-pela-chuva.html",
-     "publicado_rss": "2026-12-10T13:00:43+00:00",
-     "visto_em": "2026-12-10T11:00:05-03:00",
-     "evidencia": "De acordo com o governo estadual, as fortes chuvas que atingem São Paulo desde segunda-feira (7) deixaram 402 pessoas desabrigadas e outras 1.290 desalojadas na região de Campinas."
-    },
-    {
-     "titulo": "São Paulo decreta emergência em 10 cidades após enchentes e prepara auxílio de R$ 1 mil por família",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/10/sao-paulo-decreta-emergencia-em-10-cidades-apos-enchentes-e-prepara-auxilio-de-r-1-mil-por-familia/",
-     "publicado_rss": "2026-12-10T11:59:09+00:00",
-     "visto_em": "2026-12-10T09:30:05-03:00",
-     "evidencia": "O Governo de São Paulo decretou situação de emergência em dez municípios atingidos pelas fortes chuvas registradas entre domingo (6) e segunda-feira (7)."
-    },
-    {
-     "titulo": "Governo de SP decreta emergência em 10 cidades afetadas pela chuva",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/sao-paulo/governo-de-sp-decreta-emergencia-em-10-cidades-afetadas-pela-chuva",
-     "publicado_rss": "2026-12-10T11:19:00+00:00",
-     "visto_em": "2026-12-10T08:30:05-03:00",
-     "evidencia": "Uma mulher foi encontrada morta, vítima de uma enxurrada, em Tarumã, no interior paulista."
     }
    ]
   },
@@ -7141,61 +7323,6 @@
      "publicado_rss": "2026-12-08T21:41:08+00:00",
      "visto_em": "2026-12-08T20:00:05-03:00",
      "evidencia": "Desde o final de novembro, Americana vem sofrendo com sucessivos transbordamentos do Ribeirão Quilombo, que têm provocado alagamentos em importantes vias públicas, atingido residências, estabelecimentos comerciais e equipamentos públicos."
-    }
-   ]
-  },
-  {
-   "id": "e3dc6e6f59a7",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Governo de SP decreta situação de emergência em dez cidades da região de Campinas após chuvas",
-   "resumo": "O governador Tarcísio de Freitas assinou em 9/12 decreto de situação de emergência, válido por 180 dias, em dez municípios atingidos pelas chuvas de 6 e 7 de dezembro. A Defesa Civil do Estado contabiliza 402 desabrigados e 1.290 desalojados na região.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Campinas",
-   "uf": "SP",
-   "cod_ibge": "3509502",
-   "lat": -22.8838,
-   "lon": -47.0438,
-   "localizacao": "município",
-   "corpo_hidrico": "Ribeirão dos Toledos",
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1692,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-10T09:30:05-03:00",
-   "atualizado_em": "2026-12-10T12:34:41-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "10 cidades em SP têm situação de emergência decretada após fortes chuvas",
-     "veiculo": "SBT News",
-     "url": "https://sbtnews.sbt.com.br/noticia/brasil/10-cidades-em-sp-tem-situacao-de-emergencia-decretada-apos-fortes-chuvas",
-     "publicado_rss": "2026-12-10T14:12:44+00:00",
-     "visto_em": "2026-12-10T11:30:06-03:00",
-     "evidencia": "Segundo balanço da Defesa Civil estadual, os temporais deixaram 402 pessoas desabrigadas e 1.290 desalojadas na região de Campinas."
-    },
-    {
-     "titulo": "Governo de São Paulo decreta situação de emergência em dez cidades atingidas pelas chuvas na região de Campinas",
-     "veiculo": "agenciasp.sp.gov.br",
-     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sao-paulo-decreta-situacao-de-emergencia-em-dez-cidades-atingidas-pelas-chuvas-nas-regioes-de-campinas-e-piracicaba/",
-     "publicado_rss": "2026-12-10T10:13:31+00:00",
-     "visto_em": "2026-12-10T09:30:05-03:00",
-     "evidencia": "O governador Tarcísio de Freitas assinou nesta quarta-feira (9) um decreto que declara situação de emergência em dez municípios do estado de São Paulo afetados por fortes chuvas nos dias 6 e 7 de dezembro."
     }
    ]
   },
@@ -7897,69 +8024,6 @@
      "publicado_rss": "2026-12-05T09:10:13+00:00",
      "visto_em": "2026-12-05T07:00:04-03:00",
      "evidencia": "O governo da Bahia reconheceu a situação de emergência em seis municípios por causa da seca e das chuvas fortes."
-    }
-   ]
-  },
-  {
-   "id": "da3af623bec4",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do Rio Pardo deixa até 20 desalojados em Serra Azul (SP)",
-   "resumo": "O transbordamento do Rio Pardo, na quinta-feira (3), deixou entre 15 e 20 pessoas desalojadas na área rural Lagoa Preta, em Serra Azul, segundo a Defesa Civil municipal. O nível do rio já baixa e alguns moradores voltam para casa, mas o levantamento dos danos segue em andamento.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Serra Azul",
-   "uf": "SP",
-   "cod_ibge": "3551405",
-   "lat": -21.3161,
-   "lon": -47.5497,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Pardo",
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 20,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T10:00:05-03:00",
-   "atualizado_em": "2026-12-07T13:03:22-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Defesa Civil alerta para risco de alagamentos e deslizamentos após chuva forte na região de Ribeirão Preto",
-     "veiculo": "CBN Ribeirão",
-     "url": "https://cbnribeirao.com.br/defesa-civil-alerta-para-risco-de-alagamentos-e-deslizamentos-apos-chuva-forte-na-regiao-de-ribeirao-preto/",
-     "publicado_rss": "2026-12-07T15:41:08+00:00",
-     "visto_em": "2026-12-07T13:00:08-03:00",
-     "evidencia": "Na área rural conhecida como Lagoa Preta, o transbordamento do rio Pardo provocou alagamentos e deixou entre 15 e 20 pessoas desalojadas."
-    },
-    {
-     "titulo": "Chuvas provocam enxurradas e alagamentos em cidades da região e colocam Defesa Civil em alerta",
-     "veiculo": "Portal Pop Mundi",
-     "url": "https://popmundi.com.br/2026/12/chuvas-provocam-enxurradas-e-alagamentos-em-cidades-da-regiao-e-colocam-defesa-civil-em-alerta/",
-     "publicado_rss": "2026-12-07T13:11:00+00:00",
-     "visto_em": "2026-12-07T10:30:05-03:00",
-     "evidencia": "Em Serra Azul, aproximadamente 70 moradores foram afetados pela cheia, que invadiu cerca de 30 residências e deixou 20 pessoas desalojadas."
-    },
-    {
-     "titulo": "Cheia do Rio Pardo deixa até 20 pessoas desalojadas em área rural de Serra Azul, SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/07/cheia-do-rio-pardo-deixa-ate-20-pessoas-desalojadas-em-area-rural-de-serra-azul-sp.ghtml",
-     "publicado_rss": "2026-12-07T12:51:52+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "O transbordamento, na quinta-feira (3), deixou entre 15 e 20 pessoas desalojadas, segundo a Defesa Civil do município."
     }
    ]
   },
@@ -10022,6 +10086,322 @@
    ]
   },
   {
+   "id": "03400a505c94",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Chuvas interrompem captação e afetam abastecimento de água em bairros de Sumaré (SP)",
+   "resumo": "A BRK Ambiental interrompeu a captação nas represas Marcelo, Horto I e Horto II por causa da turbidez após as chuvas, comprometendo o abastecimento em dezenas de bairros de Sumaré atendidos pela ETA I, cerca de 30% do município. Segundo a BRK, o tratamento foi retomado em 10/12 e o abastecimento está em normalização, com possíveis oscilações em alguns bairros.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Sumaré",
+   "uf": "SP",
+   "cod_ibge": "3552403",
+   "lat": -22.8419,
+   "lon": -47.263,
+   "localizacao": "município",
+   "corpo_hidrico": "represas Marcelo, Horto I e Horto II",
+   "data_evento": "2026-12-10",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T11:30:06-03:00",
+   "atualizado_em": "2026-12-10T13:35:13-03:00",
+   "outros_locais": null,
+   "n_fontes": 4,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Chuvas fortes paralisam captação em três represas e deixam dezenas de bairros de Sumaré sem água",
+     "veiculo": "Zatum",
+     "url": "https://www.zatum.com.br/noticia/44391/chuvas-fortes-paralisam-captacao-em-tres-represas-e-deixam-dezenas-de-bairros-de-sumare-sem-agua",
+     "publicado_rss": "2026-12-10T14:38:25+00:00",
+     "visto_em": "2026-12-10T13:30:05-03:00",
+     "evidencia": "Por medida de segurança operacional e para garantir os padrões de potabilidade, a empresa precisou interromper temporariamente a captação em três represas: Marcelo, Horto I e Horto II."
+    },
+    {
+     "titulo": "Chuvas comprometem abastecimento de água em dezenas de bairros de Sumaré",
+     "veiculo": "Portal Veloz",
+     "url": "https://portalveloz.com.br/chuvas-comprometem-abastecimento-de-agua-em-dezenas-de-bairros-de-sumare/",
+     "publicado_rss": "2026-12-10T14:01:00+00:00",
+     "visto_em": "2026-12-10T11:30:06-03:00",
+     "evidencia": "Elevação da turbidez da água bruta obrigou a BRK Ambiental a interromper temporariamente a captação em três represas"
+    },
+    {
+     "titulo": "Chuvas comprometem abastecimento de água em bairros da Região Central, em de Sumaré",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/sumare/chuvas-comprometem-abastecimento-de-agua-em-bairros-da-regiao-central-em-de-sumare/",
+     "publicado_rss": "2026-12-10T14:24:07+00:00",
+     "visto_em": "2026-12-10T11:30:06-03:00",
+     "evidencia": "Moradores de diversos bairros da Região Central de Sumaré ainda estão com o abastecimento de água tratada comprometido, confirmou nesta quinta-feira (10) a Prefeitura de Sumaré."
+    },
+    {
+     "titulo": "Chuvas interrompem captação de água e afetam abastecimento em bairros de Sumaré",
+     "veiculo": "liberal.com.br",
+     "url": "https://liberal.com.br/cidades/sumare/chuvas-interrompem-captacao-de-agua-e-afetam-abastecimento-em-bairros-de-sumare",
+     "publicado_rss": "2026-12-10T12:52:00+00:00",
+     "visto_em": "2026-12-10T11:30:06-03:00",
+     "evidencia": "A BRK Ambiental, concessionária responsável pelo serviço, precisou interromper temporariamente a captação em três represas — Marcelo, Horto I e Horto II — após o aumento da turbidez da água, que ultrapassou os limites adequados para o tratamento."
+    }
+   ]
+  },
+  {
+   "id": "0a3b55986798",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga cinco imóveis e deixa seis desalojados em Itapetininga (SP)",
+   "resumo": "As chuvas de quarta-feira (9) alagaram cinco imóveis na Rua Pilar do Sul, em Itapetininga, e seis pessoas foram para casas de familiares, segundo a Defesa Civil. A SP-127, na altura do km 132, também ficou alagada, sem registro de feridos ou desabrigados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Itapetininga",
+   "uf": "SP",
+   "cod_ibge": "3522307",
+   "lat": -23.6455,
+   "lon": -48.1233,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 6,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T08:00:05-03:00",
+   "atualizado_em": "2026-12-10T13:35:08-03:00",
+   "outros_locais": null,
+   "n_fontes": 8,
+   "n_veiculos": 7,
+   "fonte_unica": false,
+   "com_evidencia": 8,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Tempestade causa transbordamento de ribeirão e deixa seis famílias desalojadas em Itapetininga",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/tempestade-causa-transbordamento-de-ribeirao-e-deixa-seis-familias-desalojadas-em-itapetininga.ghtml",
+     "publicado_rss": "2026-12-10T16:16:25+00:00",
+     "visto_em": "2026-12-10T13:30:05-03:00",
+     "evidencia": "O Ribeirão Ponte Alta transbordou e alagou pontos da Rua Pilar do Sul, fazendo com que 13 pessoas fossem obrigadas a deixar as casas onde vivem."
+    },
+    {
+     "titulo": "Temporais deixam moradores fora de casa em cidades paulistas",
+     "veiculo": "correiodobrasil.com.br",
+     "url": "https://correiodobrasil.com.br/a/temporais-deixam-moradores-casa-cidades-paulistas",
+     "publicado_rss": "2026-12-10T14:10:00+00:00",
+     "visto_em": "2026-12-10T11:30:06-03:00",
+     "evidencia": "Em Itapetininga, na região metropolitana de Sorocaba, cinco casas foram atingidas por inundações, fazendo com que seis pessoas tivessem que buscar alojamento na casa de parentes."
+    },
+    {
+     "titulo": "Chuvas provocam alagamentos e interdições em municípios de São Paulo",
+     "veiculo": "Canal Rural",
+     "url": "https://www.canalrural.com.br/diversos/chuvas-provocam-alagamentos-e-interdicoes-em-municipios-de-sao-paulo/",
+     "publicado_rss": "2026-12-10T11:14:24+00:00",
+     "visto_em": "2026-12-10T09:00:05-03:00",
+     "evidencia": "As chuvas que atingiram São Paulo nesta quarta-feira (9) provocaram alagamentos, interdições de casas e atendimentos a moradores em pelo menos quatro municípios, segundo a Defesa Civil Estadual."
+    },
+    {
+     "titulo": "Chuva alaga casas, interdita trecho da SP-127 e deixa seis desalojados em Itapetininga",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/itapetininga-regiao/videos-bom-dia-cidade/video/chuva-alaga-casas-interdita-trecho-da-sp-127-e-deixa-seis-desalojados-em-itapetininga-15322812.ghtml",
+     "publicado_rss": "2026-12-10T11:40:01+00:00",
+     "visto_em": "2026-12-10T09:00:05-03:00",
+     "evidencia": "Chuva alaga casas, interdita trecho da SP-127 e deixa seis desalojados em Itapetininga"
+    },
+    {
+     "titulo": "Chuvas deixam moradores desalojados em municípios paulistas",
+     "veiculo": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuvas-deixam-moradores-desalojados-em-municipios-paulistas",
+     "publicado_rss": "2026-12-10T11:00:00+00:00",
+     "visto_em": "2026-12-10T08:30:05-03:00",
+     "evidencia": "Ontem (9), o governo do estado decretou situação de emergência por causa das chuvas que atingiram a região de Campinas entre o domingo e a segunda-feira desta semana (dias 6 e 7)."
+    },
+    {
+     "titulo": "Chuvas causam alagamentos e interdições em várias cidades de SP",
+     "veiculo": "boca.com.br",
+     "url": "https://boca.com.br/clima/chuvas-causam-alagamentos-e-interdicoes-em-varias-cidades-de-sp",
+     "publicado_rss": "2026-12-10T11:26:58+00:00",
+     "visto_em": "2026-12-10T08:30:05-03:00",
+     "evidencia": "Em Itapetininga, na região metropolitana de Sorocaba, cinco casas foram afetadas por inundações, levando seis pessoas a procurar abrigo em casas de parentes."
+    },
+    {
+     "titulo": "Chuvas deixam famílias desalojadas em quatro cidades de SP",
+     "veiculo": "SpaceMoney",
+     "url": "https://www.spacemoney.com.br/noticias/chuvas-sao-paulo-alagamentos-desalojados/",
+     "publicado_rss": "2026-12-10T11:28:00+00:00",
+     "visto_em": "2026-12-10T08:30:05-03:00",
+     "evidencia": "Em Itapetininga, cinco imóveis ficaram inundados e seis moradores foram abrigados por parentes."
+    },
+    {
+     "titulo": "Chuva alaga cinco imóveis e deixa seis pessoas desalojadas em Itapetininga",
+     "veiculo": "TVS+ SBT",
+     "url": "https://www.tvsmais.com.br/chuva-alaga-cinco-imoveis-e-deixa-seis-pessoas-desalojadas-em-itapetininga/",
+     "publicado_rss": "2026-12-10T10:44:00+00:00",
+     "visto_em": "2026-12-10T08:00:05-03:00",
+     "evidencia": "seis pessoas precisaram deixar suas casas e foram encaminhadas para residências de familiares."
+    }
+   ]
+  },
+  {
+   "id": "9b900259b42b",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga vias e bombeiros resgatam mulher e criança de carro em Taubaté (SP)",
+   "resumo": "A forte chuva de quarta-feira (9) causou pontos de alagamento em Taubaté, e o túnel do Estoril ficou interditado no sentido Independência. Bombeiros resgataram em segurança uma mulher e uma criança ilhadas em um carro na Avenida Independência.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Taubaté",
+   "uf": "SP",
+   "cod_ibge": "3554102",
+   "lat": -23.0871,
+   "lon": -45.5024,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 1,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T21:30:06-03:00",
+   "atualizado_em": "2026-12-10T13:34:56-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Bombeiros resgatam mulher e criança de carro ilhado em alagamento em Taubaté",
+     "veiculo": "Guia Taubaté",
+     "url": "https://guiataubate.com.br/noticias/2026/12/bombeiros-resgatam-mulher-e-crianca-de-carro-ilhado-em-alagamento-em-taubate",
+     "publicado_rss": "2026-12-10T16:00:00+00:00",
+     "visto_em": "2026-12-10T13:30:05-03:00",
+     "evidencia": "Uma mulher e uma criança de 6 anos foram resgatadas pelo Corpo de Bombeiros após o carro em que estavam ficar ilhado em um alagamento na Avenida Independência, em Taubaté, nesta quarta-feira (9)."
+    },
+    {
+     "titulo": "Mulher e criança são resgatadas após carro ficar ilhado durante temporal em Taubaté",
+     "veiculo": "Portal AquiVale",
+     "url": "https://portalaquivale.com.br/mulher-e-crianca-sao-resgatadas-apos-carro-ficar-ilhado-durante-temporal-em-taubate",
+     "publicado_rss": "2026-12-10T14:09:00+00:00",
+     "visto_em": "2026-12-10T11:30:06-03:00",
+     "evidencia": "Uma mulher e uma criança de 6 anos foram resgatadas pelo Corpo de Bombeiros após ficarem ilhadas dentro de um carro durante um alagamento na Avenida Independência, em Taubaté, nesta quarta-feira (9)."
+    },
+    {
+     "titulo": "Chuva em Taubaté: Bombeiros resgatam mulher e criança de carro preso em alagamento",
+     "veiculo": "Metrovale Notícias",
+     "url": "https://metrovalenoticias.com.br/noticias/chuva-taubate-bombeiros-resgatam-mulher-crianca-carro-alagamento/",
+     "publicado_rss": "2026-12-10T12:03:53+00:00",
+     "visto_em": "2026-12-10T11:00:05-03:00",
+     "evidencia": "Os bombeiros resgataram uma mulher e uma criança de um carro que ficou preso em um trecho alagado em Taubaté, na noite de quarta-feira (9), durante a chuva forte que atingiu a cidade."
+    },
+    {
+     "titulo": "VÍDEO: Bombeiros resgatam mulher e criança em carro após alagamento, em Taubaté",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/video-bombeiros-resgatam-mulher-e-crianca-em-carro-apos-alagamento-em-taubate.ghtml",
+     "publicado_rss": "2026-12-10T11:38:17+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "Mãe e filho são resgatados após ficarem ilhados em alagamento, em Taubaté"
+    },
+    {
+     "titulo": "Alagamentos recorrentes no túnel do Estoril provocam mudanças no trânsito e obrigam motoristas a buscar rotas alternativas em Taubaté",
+     "veiculo": "T7news",
+     "url": "https://t7news.com.br/noticia/alagamentos-recorrentes-no-tunel-do-estoril-provocam-mudancas-no-transito-e-obrigam-motoristas-a-buscar-rotas-alternativas-em-taubate",
+     "publicado_rss": "2026-12-10T00:04:00+00:00",
+     "visto_em": "2026-12-09T21:30:06-03:00",
+     "evidencia": "Com o acúmulo de água, a passagem pelo túnel ficou completamente comprometida, impedindo o tráfego no sentido Independência."
+    }
+   ]
+  },
+  {
+   "id": "5b839f254c65",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Rio transborda e alaga Rio Branco do Ivaí (PR)",
+   "resumo": "Chuvas fortes em 09/12 causaram alagamentos em diferentes regiões de Rio Branco do Ivaí após transbordamento de rio, e o vice-prefeito disse que a cidade está toda alagada e que os danos foram significativos. Equipes municipais atuam nas ocorrências, com pelo menos dez bueiros entupidos.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Rio Branco do Ivaí",
+   "uf": "PR",
+   "cod_ibge": "4122172",
+   "lat": -24.3464,
+   "lon": -51.3363,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T21:30:06-03:00",
+   "atualizado_em": "2026-12-10T13:33:19-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "RIO BRANCO – Família que perdeu praticamente tudo na enchente pede ajuda para recomeçar",
+     "veiculo": "blog do berimbau",
+     "url": "https://blogdoberimbau.com/rio-branco-familia-que-perdeu-praticamente-tudo-na-enchente-pede-ajuda-para-recomecar/",
+     "publicado_rss": "2026-12-10T15:49:01+00:00",
+     "visto_em": "2026-12-10T13:00:05-03:00",
+     "evidencia": "a residência da família ficou completamente alagada, com a água chegando próximo ao teto."
+    },
+    {
+     "titulo": "Chuvas fortes alagam rodovias, interditam pontes e deixam comunidades isoladas",
+     "veiculo": "Cambira Notícias",
+     "url": "https://cambiranoticias.com.br/chuvas-fortes-alagam-rodovias-interditam-pontes-e-deixam-comunidades-isoladas/",
+     "publicado_rss": "2026-12-10T12:14:38+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "O grande volume de água alagou ruas, invadiu residências e atingiu outros imóveis."
+    },
+    {
+     "titulo": "Rio Branco do Ivaí sofre alagamentos após rio transbordar nesta quarta; veja fotos - TNOnline",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/vale-do-ivai/rio-branco-do-ivai-sofre-alagamentos-apos-rio-transbordar-nesta-quarta-veja-fotos-1180704",
+     "publicado_rss": "2026-12-09T23:51:29+00:00",
+     "visto_em": "2026-12-09T21:30:06-03:00",
+     "evidencia": "O município de Rio Branco do Ivaí (PR) registrou alagamentos em diferentes regiões após as fortes chuvas que atingiram o município nesta quarta-feira (09)."
+    }
+   ]
+  },
+  {
    "id": "c0b34b6abaf8",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -10227,69 +10607,6 @@
    ]
   },
   {
-   "id": "03400a505c94",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Chuvas interrompem captação e afetam abastecimento de água em bairros de Sumaré (SP)",
-   "resumo": "A BRK Ambiental interrompeu a captação nas represas Marcelo, Horto I e Horto II por causa da turbidez após as chuvas, comprometendo o abastecimento em dezenas de bairros de Sumaré atendidos pela ETA I, cerca de 30% do município. Segundo a BRK, o tratamento foi retomado em 10/12 e o abastecimento está em normalização, com possíveis oscilações em alguns bairros.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Sumaré",
-   "uf": "SP",
-   "cod_ibge": "3552403",
-   "lat": -22.8419,
-   "lon": -47.263,
-   "localizacao": "município",
-   "corpo_hidrico": "represas Marcelo, Horto I e Horto II",
-   "data_evento": "2026-12-10",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-10T11:30:06-03:00",
-   "atualizado_em": "2026-12-10T12:36:33-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Chuvas comprometem abastecimento de água em dezenas de bairros de Sumaré",
-     "veiculo": "Portal Veloz",
-     "url": "https://portalveloz.com.br/chuvas-comprometem-abastecimento-de-agua-em-dezenas-de-bairros-de-sumare/",
-     "publicado_rss": "2026-12-10T14:01:00+00:00",
-     "visto_em": "2026-12-10T11:30:06-03:00",
-     "evidencia": "Elevação da turbidez da água bruta obrigou a BRK Ambiental a interromper temporariamente a captação em três represas"
-    },
-    {
-     "titulo": "Chuvas comprometem abastecimento de água em bairros da Região Central, em de Sumaré",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/sumare/chuvas-comprometem-abastecimento-de-agua-em-bairros-da-regiao-central-em-de-sumare/",
-     "publicado_rss": "2026-12-10T14:24:07+00:00",
-     "visto_em": "2026-12-10T11:30:06-03:00",
-     "evidencia": "Moradores de diversos bairros da Região Central de Sumaré ainda estão com o abastecimento de água tratada comprometido, confirmou nesta quinta-feira (10) a Prefeitura de Sumaré."
-    },
-    {
-     "titulo": "Chuvas interrompem captação de água e afetam abastecimento em bairros de Sumaré",
-     "veiculo": "liberal.com.br",
-     "url": "https://liberal.com.br/cidades/sumare/chuvas-interrompem-captacao-de-agua-e-afetam-abastecimento-em-bairros-de-sumare",
-     "publicado_rss": "2026-12-10T12:52:00+00:00",
-     "visto_em": "2026-12-10T11:30:06-03:00",
-     "evidencia": "A BRK Ambiental, concessionária responsável pelo serviço, precisou interromper temporariamente a captação em três represas — Marcelo, Horto I e Horto II — após o aumento da turbidez da água, que ultrapassou os limites adequados para o tratamento."
-    }
-   ]
-  },
-  {
    "id": "495f6ec5410b",
    "secao": "desastres",
    "tipo_evento": "deslizamento",
@@ -10375,172 +10692,6 @@
      "publicado_rss": "2026-12-07T10:22:02+00:00",
      "visto_em": "2026-12-07T07:30:04-03:00",
      "evidencia": "Um trecho da RJ-157, rodovia que liga Barra Mansa (RJ) a Bananal (SP), foi totalmente interditado na noite de domingo (6) após um deslizamento de terra atingir o bairro Km 4."
-    }
-   ]
-  },
-  {
-   "id": "9b900259b42b",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga vias e bombeiros resgatam mulher e criança de carro em Taubaté (SP)",
-   "resumo": "A forte chuva de quarta-feira (9) causou pontos de alagamento em Taubaté, e o túnel do Estoril ficou interditado no sentido Independência. Bombeiros resgataram em segurança uma mulher e uma criança ilhadas em um carro na Avenida Independência.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Taubaté",
-   "uf": "SP",
-   "cod_ibge": "3554102",
-   "lat": -23.0871,
-   "lon": -45.5024,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T21:30:06-03:00",
-   "atualizado_em": "2026-12-10T12:34:47-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Mulher e criança são resgatadas após carro ficar ilhado durante temporal em Taubaté",
-     "veiculo": "Portal AquiVale",
-     "url": "https://portalaquivale.com.br/mulher-e-crianca-sao-resgatadas-apos-carro-ficar-ilhado-durante-temporal-em-taubate",
-     "publicado_rss": "2026-12-10T14:09:00+00:00",
-     "visto_em": "2026-12-10T11:30:06-03:00",
-     "evidencia": "Uma mulher e uma criança de 6 anos foram resgatadas pelo Corpo de Bombeiros após ficarem ilhadas dentro de um carro durante um alagamento na Avenida Independência, em Taubaté, nesta quarta-feira (9)."
-    },
-    {
-     "titulo": "Chuva em Taubaté: Bombeiros resgatam mulher e criança de carro preso em alagamento",
-     "veiculo": "Metrovale Notícias",
-     "url": "https://metrovalenoticias.com.br/noticias/chuva-taubate-bombeiros-resgatam-mulher-crianca-carro-alagamento/",
-     "publicado_rss": "2026-12-10T12:03:53+00:00",
-     "visto_em": "2026-12-10T11:00:05-03:00",
-     "evidencia": "Os bombeiros resgataram uma mulher e uma criança de um carro que ficou preso em um trecho alagado em Taubaté, na noite de quarta-feira (9), durante a chuva forte que atingiu a cidade."
-    },
-    {
-     "titulo": "VÍDEO: Bombeiros resgatam mulher e criança em carro após alagamento, em Taubaté",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/video-bombeiros-resgatam-mulher-e-crianca-em-carro-apos-alagamento-em-taubate.ghtml",
-     "publicado_rss": "2026-12-10T11:38:17+00:00",
-     "visto_em": "2026-12-10T09:30:05-03:00",
-     "evidencia": "Mãe e filho são resgatados após ficarem ilhados em alagamento, em Taubaté"
-    },
-    {
-     "titulo": "Alagamentos recorrentes no túnel do Estoril provocam mudanças no trânsito e obrigam motoristas a buscar rotas alternativas em Taubaté",
-     "veiculo": "T7news",
-     "url": "https://t7news.com.br/noticia/alagamentos-recorrentes-no-tunel-do-estoril-provocam-mudancas-no-transito-e-obrigam-motoristas-a-buscar-rotas-alternativas-em-taubate",
-     "publicado_rss": "2026-12-10T00:04:00+00:00",
-     "visto_em": "2026-12-09T21:30:06-03:00",
-     "evidencia": "Com o acúmulo de água, a passagem pelo túnel ficou completamente comprometida, impedindo o tráfego no sentido Independência."
-    }
-   ]
-  },
-  {
-   "id": "0a3b55986798",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga cinco imóveis e deixa seis desalojados em Itapetininga (SP)",
-   "resumo": "As chuvas de quarta-feira (9) alagaram cinco imóveis na Rua Pilar do Sul, em Itapetininga, e seis pessoas foram para casas de familiares, segundo a Defesa Civil. A SP-127, na altura do km 132, também ficou alagada, sem registro de feridos ou desabrigados.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Itapetininga",
-   "uf": "SP",
-   "cod_ibge": "3522307",
-   "lat": -23.6455,
-   "lon": -48.1233,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 6,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-10T08:00:05-03:00",
-   "atualizado_em": "2026-12-10T12:34:37-03:00",
-   "outros_locais": null,
-   "n_fontes": 7,
-   "n_veiculos": 7,
-   "fonte_unica": false,
-   "com_evidencia": 7,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Temporais deixam moradores fora de casa em cidades paulistas",
-     "veiculo": "correiodobrasil.com.br",
-     "url": "https://correiodobrasil.com.br/a/temporais-deixam-moradores-casa-cidades-paulistas",
-     "publicado_rss": "2026-12-10T14:10:00+00:00",
-     "visto_em": "2026-12-10T11:30:06-03:00",
-     "evidencia": "Em Itapetininga, na região metropolitana de Sorocaba, cinco casas foram atingidas por inundações, fazendo com que seis pessoas tivessem que buscar alojamento na casa de parentes."
-    },
-    {
-     "titulo": "Chuvas provocam alagamentos e interdições em municípios de São Paulo",
-     "veiculo": "Canal Rural",
-     "url": "https://www.canalrural.com.br/diversos/chuvas-provocam-alagamentos-e-interdicoes-em-municipios-de-sao-paulo/",
-     "publicado_rss": "2026-12-10T11:14:24+00:00",
-     "visto_em": "2026-12-10T09:00:05-03:00",
-     "evidencia": "As chuvas que atingiram São Paulo nesta quarta-feira (9) provocaram alagamentos, interdições de casas e atendimentos a moradores em pelo menos quatro municípios, segundo a Defesa Civil Estadual."
-    },
-    {
-     "titulo": "Chuva alaga casas, interdita trecho da SP-127 e deixa seis desalojados em Itapetininga",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/itapetininga-regiao/videos-bom-dia-cidade/video/chuva-alaga-casas-interdita-trecho-da-sp-127-e-deixa-seis-desalojados-em-itapetininga-15322812.ghtml",
-     "publicado_rss": "2026-12-10T11:40:01+00:00",
-     "visto_em": "2026-12-10T09:00:05-03:00",
-     "evidencia": "Chuva alaga casas, interdita trecho da SP-127 e deixa seis desalojados em Itapetininga"
-    },
-    {
-     "titulo": "Chuvas deixam moradores desalojados em municípios paulistas",
-     "veiculo": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuvas-deixam-moradores-desalojados-em-municipios-paulistas",
-     "publicado_rss": "2026-12-10T11:00:00+00:00",
-     "visto_em": "2026-12-10T08:30:05-03:00",
-     "evidencia": "Ontem (9), o governo do estado decretou situação de emergência por causa das chuvas que atingiram a região de Campinas entre o domingo e a segunda-feira desta semana (dias 6 e 7)."
-    },
-    {
-     "titulo": "Chuvas causam alagamentos e interdições em várias cidades de SP",
-     "veiculo": "boca.com.br",
-     "url": "https://boca.com.br/clima/chuvas-causam-alagamentos-e-interdicoes-em-varias-cidades-de-sp",
-     "publicado_rss": "2026-12-10T11:26:58+00:00",
-     "visto_em": "2026-12-10T08:30:05-03:00",
-     "evidencia": "Em Itapetininga, na região metropolitana de Sorocaba, cinco casas foram afetadas por inundações, levando seis pessoas a procurar abrigo em casas de parentes."
-    },
-    {
-     "titulo": "Chuvas deixam famílias desalojadas em quatro cidades de SP",
-     "veiculo": "SpaceMoney",
-     "url": "https://www.spacemoney.com.br/noticias/chuvas-sao-paulo-alagamentos-desalojados/",
-     "publicado_rss": "2026-12-10T11:28:00+00:00",
-     "visto_em": "2026-12-10T08:30:05-03:00",
-     "evidencia": "Em Itapetininga, cinco imóveis ficaram inundados e seis moradores foram abrigados por parentes."
-    },
-    {
-     "titulo": "Chuva alaga cinco imóveis e deixa seis pessoas desalojadas em Itapetininga",
-     "veiculo": "TVS+ SBT",
-     "url": "https://www.tvsmais.com.br/chuva-alaga-cinco-imoveis-e-deixa-seis-pessoas-desalojadas-em-itapetininga/",
-     "publicado_rss": "2026-12-10T10:44:00+00:00",
-     "visto_em": "2026-12-10T08:00:05-03:00",
-     "evidencia": "seis pessoas precisaram deixar suas casas e foram encaminhadas para residências de familiares."
     }
    ]
   },
@@ -12323,61 +12474,6 @@
      "publicado_rss": "2026-12-09T19:57:07+00:00",
      "visto_em": "2026-12-09T17:30:05-03:00",
      "evidencia": "Não há informações sobre o estado de saúde dele."
-    }
-   ]
-  },
-  {
-   "id": "5b839f254c65",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Rio transborda e alaga Rio Branco do Ivaí (PR)",
-   "resumo": "Chuvas fortes em 09/12 causaram alagamentos em diferentes regiões de Rio Branco do Ivaí após transbordamento de rio, e o vice-prefeito disse que a cidade está toda alagada e que os danos foram significativos. Equipes municipais atuam nas ocorrências, com pelo menos dez bueiros entupidos.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Rio Branco do Ivaí",
-   "uf": "PR",
-   "cod_ibge": "4122172",
-   "lat": -24.3464,
-   "lon": -51.3363,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T21:30:06-03:00",
-   "atualizado_em": "2026-12-10T11:04:33-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Chuvas fortes alagam rodovias, interditam pontes e deixam comunidades isoladas",
-     "veiculo": "Cambira Notícias",
-     "url": "https://cambiranoticias.com.br/chuvas-fortes-alagam-rodovias-interditam-pontes-e-deixam-comunidades-isoladas/",
-     "publicado_rss": "2026-12-10T12:14:38+00:00",
-     "visto_em": "2026-12-10T09:30:05-03:00",
-     "evidencia": "O grande volume de água alagou ruas, invadiu residências e atingiu outros imóveis."
-    },
-    {
-     "titulo": "Rio Branco do Ivaí sofre alagamentos após rio transbordar nesta quarta; veja fotos - TNOnline",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/vale-do-ivai/rio-branco-do-ivai-sofre-alagamentos-apos-rio-transbordar-nesta-quarta-veja-fotos-1180704",
-     "publicado_rss": "2026-12-09T23:51:29+00:00",
-     "visto_em": "2026-12-09T21:30:06-03:00",
-     "evidencia": "O município de Rio Branco do Ivaí (PR) registrou alagamentos em diferentes regiões após as fortes chuvas que atingiram o município nesta quarta-feira (09)."
     }
    ]
   },
@@ -16588,6 +16684,163 @@
    ]
   },
   {
+   "id": "0a344f4909b4",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva intensa causa alagamentos em Santa Cruz do Sul (RS)",
+   "resumo": "A chuva da noite de 9/12, com 87,3 mm em cerca de uma hora e meia, alagou ruas e invadiu casas em Santa Cruz do Sul. Segundo a Defesa Civil Estadual, 15 pessoas foram afetadas e duas vias ficaram obstruídas, já liberadas, sem registro de desabrigados, mortos ou feridos.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Santa Cruz do Sul",
+   "uf": "RS",
+   "cod_ibge": "4316808",
+   "lat": -29.6462,
+   "lon": -52.4072,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-10T13:30:05-03:00",
+   "atualizado_em": "2026-12-10T13:34:34-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Alagamentos afetaram 15 pessoas em Santa Cruz, afirma Defesa Civil",
+     "veiculo": "GAZ",
+     "url": "https://www.gaz.com.br/alagamentos-afetaram-15-pessoas-em-santa-cruz-afirma-defesa-civil/",
+     "publicado_rss": "2026-12-10T16:06:00+00:00",
+     "visto_em": "2026-12-10T13:30:05-03:00",
+     "evidencia": "Os alagamentos provocados pela chuva intensa da noite dessa quarta-feira, 9, em Santa Cruz do Sul, afetaram, ao todo, 15 pessoas."
+    }
+   ]
+  },
+  {
+   "id": "d2e37466851a",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva destrói pontes e estradas rurais e isola família em Barbosa Ferraz (PR)",
+   "resumo": "Fortes chuvas destruíram pontes, bueiros e trechos de estradas na zona rural de Barbosa Ferraz, e uma família ficou praticamente isolada após a cheia do Rio Arurão arrastar a ponte de acesso. A prefeitura avalia decretar situação de emergência, e as equipes seguem em alerta com previsão de mais chuva.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Barbosa Ferraz",
+   "uf": "PR",
+   "cod_ibge": "4102505",
+   "lat": -24.0824,
+   "lon": -52.0467,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Arurão",
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T13:00:05-03:00",
+   "atualizado_em": "2026-12-10T13:33:48-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "BARBOSA FERRAZ: município pode decretar situação de emergência após estragos provocados pelas fortes chuvas",
+     "veiculo": "Coluna News",
+     "url": "https://www.colunanews.com.br/noticia/barbosa-ferraz-municipio-pode-decretar-situacao-de-emergencia-apos-estragos-provocados-pelas-fortes-chuvas",
+     "publicado_rss": "2026-12-10T15:10:00+00:00",
+     "visto_em": "2026-12-10T13:00:05-03:00",
+     "evidencia": "Uma família ficou praticamente isolada após a ponte que servia como principal acesso à propriedade ser arrastada pela cheia do Rio Arurão."
+    }
+   ]
+  },
+  {
+   "id": "420dbfcbb98a",
+   "secao": "desastres",
+   "tipo_evento": "deslizamento",
+   "titulo": "Parede de casa desaba durante chuva na Zona Leste de São Paulo e deixa quatro desalojados",
+   "resumo": "Parede de uma residência na Zona Leste de São Paulo desabou parcialmente durante a chuva da noite de domingo (6). Quatro pessoas ficaram desalojadas, ninguém se feriu e o imóvel foi interditado.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "São Paulo",
+   "uf": "SP",
+   "cod_ibge": "3550308",
+   "lat": -23.6501,
+   "lon": -46.6481,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 4,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T18:00:06-03:00",
+   "atualizado_em": "2026-12-10T13:33:33-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "São Paulo tem alerta para chuva forte um dia após temporal causar estragos",
+     "veiculo": "InfoMoney",
+     "url": "https://www.infomoney.com.br/brasil/sao-paulo-tem-alerta-para-chuva-forte-um-dia-apos-temporal-causar-estragos/",
+     "publicado_rss": "2026-12-10T15:43:04+00:00",
+     "visto_em": "2026-12-10T13:00:05-03:00",
+     "evidencia": "O Corpo de Bombeiros registrou pelo menos dois desabamentos."
+    },
+    {
+     "titulo": "Pancadas de chuva persistem em SP um dia após temporal causar desabamentos",
+     "veiculo": "Terra",
+     "url": "https://www.terra.com.br/noticias/brasil/cidades/pancadas-de-chuva-persistem-em-sp-um-dia-apos-temporal-causar-desabamentos,00f9ea5b8fe4cdf5c0b9ef63c2124f9dlp5k8l4u.html",
+     "publicado_rss": "2026-12-10T14:51:00+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "Segundo a corporação, parte de uma casa desmoronou e deixou uma idosa, que morava ao lado, presa."
+    },
+    {
+     "titulo": "Parede de casa desaba e arrasta cama com morador durante chuva em São Paulo",
+     "veiculo": "Tribuna do Agreste",
+     "url": "https://www.tribunadoagreste.com.br/geral/2026/12/07/1039141-parede-de-casa-desaba-e-arrasta-cama-com-morador-durante-chuva-em-sao-paulo",
+     "publicado_rss": "2026-12-07T20:22:00+00:00",
+     "visto_em": "2026-12-07T18:00:06-03:00",
+     "evidencia": "Quatro pessoas ficaram desalojadas e ninguém ficou ferido."
+    }
+   ]
+  },
+  {
    "id": "1c8b9010ad89",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -16631,61 +16884,6 @@
      "publicado_rss": "2026-12-10T14:54:19+00:00",
      "visto_em": "2026-12-10T12:00:05-03:00",
      "evidencia": "A força das águas provocou desmoronamentos, rompimento de rodovias, danos em pontes e destruição de estradas rurais."
-    }
-   ]
-  },
-  {
-   "id": "420dbfcbb98a",
-   "secao": "desastres",
-   "tipo_evento": "deslizamento",
-   "titulo": "Parede de casa desaba durante chuva na Zona Leste de São Paulo e deixa quatro desalojados",
-   "resumo": "Parede de uma residência na Zona Leste de São Paulo desabou parcialmente durante a chuva da noite de domingo (6). Quatro pessoas ficaram desalojadas, ninguém se feriu e o imóvel foi interditado.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "São Paulo",
-   "uf": "SP",
-   "cod_ibge": "3550308",
-   "lat": -23.6501,
-   "lon": -46.6481,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 4,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T18:00:06-03:00",
-   "atualizado_em": "2026-12-10T12:37:04-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Pancadas de chuva persistem em SP um dia após temporal causar desabamentos",
-     "veiculo": "Terra",
-     "url": "https://www.terra.com.br/noticias/brasil/cidades/pancadas-de-chuva-persistem-em-sp-um-dia-apos-temporal-causar-desabamentos,00f9ea5b8fe4cdf5c0b9ef63c2124f9dlp5k8l4u.html",
-     "publicado_rss": "2026-12-10T14:51:00+00:00",
-     "visto_em": "2026-12-10T12:00:05-03:00",
-     "evidencia": "Segundo a corporação, parte de uma casa desmoronou e deixou uma idosa, que morava ao lado, presa."
-    },
-    {
-     "titulo": "Parede de casa desaba e arrasta cama com morador durante chuva em São Paulo",
-     "veiculo": "Tribuna do Agreste",
-     "url": "https://www.tribunadoagreste.com.br/geral/2026/12/07/1039141-parede-de-casa-desaba-e-arrasta-cama-com-morador-durante-chuva-em-sao-paulo",
-     "publicado_rss": "2026-12-07T20:22:00+00:00",
-     "visto_em": "2026-12-07T18:00:06-03:00",
-     "evidencia": "Quatro pessoas ficaram desalojadas e ninguém ficou ferido."
     }
    ]
   },
@@ -18639,44 +18837,44 @@
   }
  ],
  "contagem": {
-  "publicados": 217,
+  "publicados": 219,
   "em_acompanhamento": 28,
-  "aguardando": 45
+  "aguardando": 46
  },
  "rodada": {
-  "ultima_rodada": "2026-12-10T13:00:05-03:00",
-  "janela_horas": 2,
+  "ultima_rodada": "2026-12-10T13:30:05-03:00",
+  "janela_horas": 3,
   "coleta": {
-   "janela_horas": 2,
+   "janela_horas": 3,
    "buscas": 34,
-   "itens_brutos": 121,
-   "itens_unicos": 94,
+   "itens_brutos": 181,
+   "itens_unicos": 133,
    "completa": false,
-   "novos": 19,
-   "descartes_filtro": 2
+   "novos": 20,
+   "descartes_filtro": 4
   },
   "triagem": {
    "executada": true,
-   "na_fila": 40,
-   "passaram_passo1": 27,
-   "lidas_passo2": 27,
-   "eventos_extraidos": 25,
-   "eventos_decididos": 8,
-   "pendentes": 16,
-   "custo_rodada_usd": 0.087744,
-   "chamadas": 36,
+   "na_fila": 36,
+   "passaram_passo1": 25,
+   "lidas_passo2": 25,
+   "eventos_extraidos": 22,
+   "eventos_decididos": 6,
+   "pendentes": 0,
+   "custo_rodada_usd": 0.064243,
+   "chamadas": 31,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.016312,
-    "claude-sonnet-5-5": 0.071432
+    "claude-haiku-5-5": 0.012778,
+    "claude-sonnet-5-5": 0.051465
    }
   },
   "avisos": [
-   "busca 'desalojados chuva': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "busca 'acidente \"usina hidrelétrica\" OR PCH': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ]
  },
  "custo": {
-  "hoje_usd": 1.2351,
-  "mes_usd": 8.6138,
+  "hoje_usd": 1.2994,
+  "mes_usd": 8.678,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
