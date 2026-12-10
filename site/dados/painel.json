@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T10:36:58-03:00",
+ "gerado_em": "2026-12-10T11:07:33-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,88 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "908f75d680cc",
+   "secao": "agua_barragens",
+   "tipo_evento": "barragem",
+   "titulo": "Rompimento de barragem em represa deixa gestante desaparecida entre Ivaté e Icaraíma (PR)",
+   "resumo": "Segundo informações preliminares dos bombeiros, o rompimento da barragem de uma represa provocou enxurrada que arrastou uma caminhonete na madrugada de quarta-feira (9), entre Ivaté e Icaraíma. Uma mulher de 37 anos, grávida de 26 semanas, está desaparecida e as buscas continuam; um homem que estava no veículo escapou.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Ivaté",
+   "uf": "PR",
+   "cod_ibge": "4111555",
+   "lat": -23.354,
+   "lon": -53.4244,
+   "localizacao": "município",
+   "corpo_hidrico": "represa",
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 1,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": true,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T14:00:05-03:00",
+   "atualizado_em": "2026-12-10T11:07:22-03:00",
+   "outros_locais": [
+    "Umuarama",
+    "Icaraíma"
+   ],
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Grávida de SC é encontrada morta após barragem romper e enxurrada arrastar caminhonete no Paraná",
+     "veiculo": "Jornal Razão",
+     "url": "https://jornalrazao.com/seguranca/andiara-dal-pizzol-concordia-gestante-encontrada-morta-enxurrada-parana",
+     "publicado_rss": "2026-12-10T12:17:44+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "Andiara Dal Pizzol, de 37 anos, natural de Concórdia, no Oeste de Santa Catarina, foi encontrada sem vida no Noroeste do Paraná, segundo familiares e amigos próximos."
+    },
+    {
+     "titulo": "Bombeiro fala sobre buscas por concordiense desaparecida ao ser levada pela enchente",
+     "veiculo": "Atual FM",
+     "url": "https://atualfm.com.br/bombeiro-fala-sobre-buscas-por-concordiense-desaparecida-ao-ser-levada-pela-enchente/",
+     "publicado_rss": "2026-12-09T20:02:22+00:00",
+     "visto_em": "2026-12-09T17:30:05-03:00",
+     "evidencia": "A enxurrada arrastou a caminhonete durante a madrugada."
+    },
+    {
+     "titulo": "Grávida de 26 semanas desaparece após rompimento de barragem na região",
+     "veiculo": "Portal da Cidade - Cruzeiro do Oeste / PR",
+     "url": "https://cruzeirodooeste.portaldacidade.com/noticias/regiao/gravida-de-26-semanas-desaparece-apos-rompimento-de-barragem-na-regiao-5216",
+     "publicado_rss": "2026-12-09T16:50:00+00:00",
+     "visto_em": "2026-12-09T14:00:05-03:00",
+     "evidencia": "após o rompimento da barragem de uma represa nas proximidades"
+    },
+    {
+     "titulo": "Bombeiros buscam gestante após enxurrada no Paraná",
+     "veiculo": "aRede",
+     "url": "https://arede.info/cotidiano/698493/bombeiros-buscam-gestante-apos-enxurrada-no-parana",
+     "publicado_rss": "2026-12-09T16:19:58+00:00",
+     "visto_em": "2026-12-09T14:00:05-03:00",
+     "evidencia": "Mulher de 37 anos estava em caminhonete atingida por enxurrada após rompimento de barragem."
+    },
+    {
+     "titulo": "Temporal provoca alagamentos, bloqueia estradas e arrasta veículos em Umuarama e região",
+     "veiculo": "OBemdito",
+     "url": "https://obemdito.com.br/noticia/479792/temporal-provoca-alagamentos-bloqueia-estradas-e-arrasta-veiculos-em-umuarama-e-regiao",
+     "publicado_rss": "2026-12-07T14:29:00+00:00",
+     "visto_em": "2026-12-07T12:00:05-03:00",
+     "evidencia": "Pelo menos 12 veículos foram arrastados pela força da água, sendo o Jardim Ouro Branco uma das regiões mais afetadas."
+    }
+   ]
+  },
   {
    "id": "bfce7d191e03",
    "secao": "desastres",
@@ -36,16 +118,40 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-10T10:36:36-03:00",
+   "atualizado_em": "2026-12-10T11:06:22-03:00",
    "outros_locais": [
     "Ivaté"
    ],
-   "n_fontes": 36,
-   "n_veiculos": 26,
+   "n_fontes": 39,
+   "n_veiculos": 27,
    "fonte_unica": false,
-   "com_evidencia": 35,
-   "com_texto": 35,
+   "com_evidencia": 38,
+   "com_texto": 38,
    "fontes": [
+    {
+     "titulo": "Gestante desaparecida em enxurrada é identificada; buscas continuam no Paraná",
+     "veiculo": "Portal da Cidade - Cruzeiro do Oeste / PR",
+     "url": "https://cruzeirodooeste.portaldacidade.com/noticias/regiao/gestante-desaparecida-em-enxurrada-e-identificada-buscas-continuam-no-parana-5308",
+     "publicado_rss": "2026-12-10T11:51:00+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "Andiara Dal Pizzol, de 37 anos e grávida de 26 semanas, estava em caminhonete arrastada pela água entre Ivaté e Icaraíma."
+    },
+    {
+     "titulo": "Engenheira civil de Concórdia é a gestante desaparecida após enxurrada no Paraná",
+     "veiculo": "Oeste Mais",
+     "url": "https://www.oestemais.com/cotidiano/2026/12/10/engenheira-civil-de-concordia-e-a-gestante-desaparecida-apos-enxurrada-no-parana/",
+     "publicado_rss": "2026-12-10T12:11:43+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "O corpo da mulher foi encontrado pouco tempo depois."
+    },
+    {
+     "titulo": "Caminhonete arrastada por enxurrada é retirada de área de alagamento entre Ivaté e Icaraíma",
+     "veiculo": "Portal Alto Piquiri",
+     "url": "https://www.portalaltopiquiri.com.br/noticia/45616/caminhonete-arrastada-por-enxurrada-e-retirada-de-area-de-alagamento-entre-ivate-e-icaraima",
+     "publicado_rss": "2026-12-10T12:15:00+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "Ela estava no veículo no momento em que a força da água o arrastou."
+    },
     {
      "titulo": "Mulher desaparecida em enxurrada é identificada como Andiara Dal Pizzol, de 37 anos",
      "veiculo": "Portal da Cidade - Umuarama / PR",
@@ -1004,79 +1110,6 @@
    ]
   },
   {
-   "id": "908f75d680cc",
-   "secao": "agua_barragens",
-   "tipo_evento": "barragem",
-   "titulo": "Rompimento de barragem em represa deixa gestante desaparecida entre Ivaté e Icaraíma (PR)",
-   "resumo": "Segundo informações preliminares dos bombeiros, o rompimento da barragem de uma represa provocou enxurrada que arrastou uma caminhonete na madrugada de quarta-feira (9), entre Ivaté e Icaraíma. Uma mulher de 37 anos, grávida de 26 semanas, está desaparecida e as buscas continuam; um homem que estava no veículo escapou.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Ivaté",
-   "uf": "PR",
-   "cod_ibge": "4111555",
-   "lat": -23.354,
-   "lon": -53.4244,
-   "localizacao": "município",
-   "corpo_hidrico": "represa",
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 1,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": true,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T14:00:05-03:00",
-   "atualizado_em": "2026-12-09T20:06:31-03:00",
-   "outros_locais": [
-    "Umuarama"
-   ],
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Bombeiro fala sobre buscas por concordiense desaparecida ao ser levada pela enchente",
-     "veiculo": "Atual FM",
-     "url": "https://atualfm.com.br/bombeiro-fala-sobre-buscas-por-concordiense-desaparecida-ao-ser-levada-pela-enchente/",
-     "publicado_rss": "2026-12-09T20:02:22+00:00",
-     "visto_em": "2026-12-09T17:30:05-03:00",
-     "evidencia": "A enxurrada arrastou a caminhonete durante a madrugada."
-    },
-    {
-     "titulo": "Grávida de 26 semanas desaparece após rompimento de barragem na região",
-     "veiculo": "Portal da Cidade - Cruzeiro do Oeste / PR",
-     "url": "https://cruzeirodooeste.portaldacidade.com/noticias/regiao/gravida-de-26-semanas-desaparece-apos-rompimento-de-barragem-na-regiao-5216",
-     "publicado_rss": "2026-12-09T16:50:00+00:00",
-     "visto_em": "2026-12-09T14:00:05-03:00",
-     "evidencia": "após o rompimento da barragem de uma represa nas proximidades"
-    },
-    {
-     "titulo": "Bombeiros buscam gestante após enxurrada no Paraná",
-     "veiculo": "aRede",
-     "url": "https://arede.info/cotidiano/698493/bombeiros-buscam-gestante-apos-enxurrada-no-parana",
-     "publicado_rss": "2026-12-09T16:19:58+00:00",
-     "visto_em": "2026-12-09T14:00:05-03:00",
-     "evidencia": "Mulher de 37 anos estava em caminhonete atingida por enxurrada após rompimento de barragem."
-    },
-    {
-     "titulo": "Temporal provoca alagamentos, bloqueia estradas e arrasta veículos em Umuarama e região",
-     "veiculo": "OBemdito",
-     "url": "https://obemdito.com.br/noticia/479792/temporal-provoca-alagamentos-bloqueia-estradas-e-arrasta-veiculos-em-umuarama-e-regiao",
-     "publicado_rss": "2026-12-07T14:29:00+00:00",
-     "visto_em": "2026-12-07T12:00:05-03:00",
-     "evidencia": "Pelo menos 12 veículos foram arrastados pela força da água, sendo o Jardim Ouro Branco uma das regiões mais afetadas."
-    }
-   ]
-  },
-  {
    "id": "c5b7b59b719b",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -1758,6 +1791,404 @@
      "publicado_rss": "2026-12-08T14:59:36+00:00",
      "visto_em": "2026-12-08T12:30:06-03:00",
      "evidencia": "São Paulo registrou seis mortes relacionadas às fortes chuvas apenas nos primeiros sete dias de dezembro."
+    }
+   ]
+  },
+  {
+   "id": "9fb2abb93429",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Lençóis transborda e Lençóis Paulista entra em estado de emergência",
+   "resumo": "Chuva de 119,4 mm em 24 h fez o Rio Lençóis transbordar em Lençóis Paulista, que entrou em estado de emergência, com retirada de moradores de áreas de risco. A água atingiu o Parque do Paradão e o SAAE, e a estação de tratamento de água foi paralisada, com pedido de economia à população.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Lençóis Paulista",
+   "uf": "SP",
+   "cod_ibge": "3526803",
+   "lat": -22.6761,
+   "lon": -48.825,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Lençóis",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 1,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
+   "atualizado_em": "2026-12-10T11:06:52-03:00",
+   "outros_locais": [],
+   "n_fontes": 18,
+   "n_veiculos": 10,
+   "fonte_unica": false,
+   "com_evidencia": 18,
+   "com_texto": 16,
+   "fontes": [
+    {
+     "titulo": "Jovem de 19 anos enfrenta correnteza em enchente para salvar cachorro e gesto heroico viraliza na web",
+     "veiculo": "Caderno de Notícias",
+     "url": "https://cadernodenoticias.com.br/noticias/jovem-de-19-anos-enfrenta-correnteza-em-enchente-para-salvar-cachorro-e-gesto-heroico-viraliza-na-web/",
+     "publicado_rss": "2026-12-10T12:45:00+00:00",
+     "visto_em": "2026-12-10T10:00:05-03:00",
+     "evidencia": "Segundo a Defesa Civil, o Rio Lençóis atingiu 3,86 metros no pico da cheia, ultrapassando a cota operacional de 2,80 metros."
+    },
+    {
+     "titulo": "Jovem entra em enchente para salvar cachorro e vídeo emociona",
+     "veiculo": "Mais Novela",
+     "url": "https://www.maisnovela.com.br/famosos/jovem-entra-em-enchente-para-salvar-cachorro-e-video-emociona.phtml",
+     "publicado_rss": "2026-12-09T23:04:15+00:00",
+     "visto_em": "2026-12-09T20:30:06-03:00",
+     "evidencia": "Segundo a Defesa Civil, o rio atingiu 3,86 metros no pico da cheia, acima da cota operacional de 2,80 metros."
+    },
+    {
+     "titulo": "Jovem entra em área alagada e salva cachorro durante enchente em Lençóis Paulista; VÍDEO",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/09/jovem-entra-em-area-alagada-e-salva-cachorro-durante-enchente-em-lencois-paulista-video.ghtml",
+     "publicado_rss": "2026-12-09T21:45:31+00:00",
+     "visto_em": "2026-12-09T19:00:06-03:00",
+     "evidencia": "A cidade está em estado de emergência."
+    },
+    {
+     "titulo": "Defesa Civil alerta para risco de tempestade nas próximas horas",
+     "veiculo": "Jornal O ECO",
+     "url": "https://jornaloeco.com.br/cidade/defesa-civil-alerta-para-possibilidade-de-tempestade-nas-proximas-horas/",
+     "publicado_rss": "2026-12-09T17:22:58+00:00",
+     "visto_em": "2026-12-09T14:30:05-03:00",
+     "evidencia": "O balanço divulgado posteriormente, apontou que 136 pessoas foram diretamente afetadas pela enchente, incluindo 56 desalojadas e 25 desabrigadas."
+    },
+    {
+     "titulo": "Lençóis Paulista segue sem água após enchente inundar estação e suspende aulas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/bauru-marilia/videos-bom-dia-cidade/video/lencois-paulista-segue-sem-agua-apos-enchente-inundar-estacao-e-suspende-aulas-15319711.ghtml",
+     "publicado_rss": "2026-12-09T12:04:01+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "Lençóis Paulista permanece sem tratamento e distribuição de água nesta quarta-feira (9), sem previsão de retorno, após o Rio Lençóis transbordar e inundar a estação do Saae durante as chuvas do fim de semana."
+    },
+    {
+     "titulo": "Defesa Civil alerta para risco de novos temporais nesta quarta-feira no Oeste Paulista",
+     "veiculo": "Visão Notícias",
+     "url": "https://www.visaonoticias.com/noticia/defesa-civil-alerta-para-risco-de-novos-temporais-nesta-quarta-feira-no-oeste-paulista-66718",
+     "publicado_rss": "2026-12-08T21:00:00+00:00",
+     "visto_em": "2026-12-08T18:30:06-03:00",
+     "evidencia": "Depois de provocar mortes, inundações, interdições de rodovias e deixar centenas de famílias fora de suas casas no interior paulista, a chuva não deve dar trégua."
+    },
+    {
+     "titulo": "Enchente deixa Lençóis Paulista em emergência e suspende aulas em quatro unidades",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/bauru-marilia/videos-tem-noticias-1-edicao/video/enchente-deixa-lencois-paulista-em-emergencia-e-suspende-aulas-em-quatro-unidades-15317553.ghtml",
+     "publicado_rss": "2026-12-08T16:22:20+00:00",
+     "visto_em": "2026-12-08T14:00:06-03:00",
+     "evidencia": "Enchente deixa Lençóis Paulista em emergência e suspende aulas em quatro unidades G1"
+    },
+    {
+     "titulo": "Rio Lençóis recua e Prefeitura inicia recuperação de áreas atingidas",
+     "veiculo": "Jornal O ECO",
+     "url": "https://jornaloeco.com.br/cidade/rio-lencois-recua-e-prefeitura-inicia-recuperacao-de-areas-atingidas/",
+     "publicado_rss": "2026-12-08T12:55:21+00:00",
+     "visto_em": "2026-12-08T10:00:09-03:00",
+     "evidencia": "Diante da situação, o SAAE orienta a população a utilizar água apenas em atividades essenciais, evitando principalmente a lavagem de carros e calçadas."
+    },
+    {
+     "titulo": "Cheia de rio afeta abastecimento de água, suspende aulas e mantém terminal fechado em Lençóis Paulista",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/08/cheia-de-rio-afeta-abastecimento-de-agua-suspende-aulas-e-mantem-terminal-fechado-em-lencois-paulista.ghtml",
+     "publicado_rss": "2026-12-08T12:33:16+00:00",
+     "visto_em": "2026-12-08T10:00:09-03:00",
+     "evidencia": "A cidade entrou em estado de emergência após o Rio Lençóis transbordar durante a chuva, que registrou um acumulado de 112 milímetros em 24 horas."
+    },
+    {
+     "titulo": "Rio transborda, suspende aulas e fecha terminal em Lençóis Paulista",
+     "veiculo": "UOL Notícias",
+     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/08/rio-transborda-suspende-aulas-e-fecha-terminal-em-lencois-paulista.ghtm",
+     "publicado_rss": "2026-12-08T12:48:37+00:00",
+     "visto_em": "2026-12-08T10:00:09-03:00",
+     "evidencia": "Rio transborda, suspende aulas e fecha terminal em Lençóis Paulista"
+    },
+    {
+     "titulo": "Temporais deixam cidades debaixo d'água, derrubam pontes e interditam rodovias",
+     "veiculo": "Visão Notícias",
+     "url": "https://www.visaonoticias.com/noticia/temporais-deixam-cidades-debaixo-d-agua-derrubam-pontes-e-interditam-rodovias-66710",
+     "publicado_rss": "2026-12-07T23:11:00+00:00",
+     "visto_em": "2026-12-07T21:00:06-03:00",
+     "evidencia": "Lençóis Paulista e Piracicaba estão entre os municípios mais atingidos."
+    },
+    {
+     "titulo": "Terminal Urbano de Lençóis Paulista suspende atendimento temporariamente após elevação do rio",
+     "veiculo": "www.jornalatitude.com.br",
+     "url": "https://www.jornalatitude.com.br/noticia/terminal-urbano-de-lencois-paulista-suspende-atendimento-temporariamente-apos-elevacao-do-rio",
+     "publicado_rss": "2026-12-07T23:31:00+00:00",
+     "visto_em": "2026-12-07T21:00:06-03:00",
+     "evidencia": "O atendimento no Terminal Urbano de Lençóis Paulista está temporariamente suspenso por medida de segurança devido à elevação do nível do Rio Lençóis."
+    },
+    {
+     "titulo": "Rio Lençóis apresenta redução do nível da água, mas situação de emergência continua",
+     "veiculo": "Rádio FM Integração",
+     "url": "https://fmintegracao.com.br/rio-lencois-apresenta-reducao-do-nivel-da-agua-mas-situacao-de-emergencia-continua",
+     "publicado_rss": "2026-12-07T22:21:32+00:00",
+     "visto_em": "2026-12-07T19:30:05-03:00",
+     "evidencia": "A Prefeitura mantém o Plano de Contingência integralmente acionado, com equipes mobilizadas durante a noite, interdições e atendimento às famílias atingidas."
+    },
+    {
+     "titulo": "Rio Lençóis começa a baixar, mas Defesa Civil mantém situação de emergência",
+     "veiculo": "Jornal O ECO",
+     "url": "https://jornaloeco.com.br/cidade/rio-lencois-comeca-a-baixar-mas-situacao-de-emergencia-permanece/",
+     "publicado_rss": "2026-12-07T21:23:57+00:00",
+     "visto_em": "2026-12-07T18:30:06-03:00",
+     "evidencia": "Lençóis Paulista permanece em estado de emergência nesta segunda-feira (7) em decorrência das fortes chuvas registradas nas últimas horas."
+    },
+    {
+     "titulo": "Rio Lençóis transborda e retira moradores de casas",
+     "veiculo": "96FM Bauru",
+     "url": "https://96fmbauru.com.br/rio-lencois-transborda-e-retira-moradores-de-casas",
+     "publicado_rss": "2026-12-07T17:00:00+00:00",
+     "visto_em": "2026-12-07T14:30:05-03:00",
+     "evidencia": "Lençóis Paulista (43 quilômetros de Bauru) entrou em estado de emergência nesta segunda-feira (7) após o transbordamento do Rio Lençóis"
+    },
+    {
+     "titulo": "Rios transbordam e alagam ruas durante fortes chuvas no interior de SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/07/rios-transbordam-e-alagam-ruas-durante-fortes-chuvas-no-interior-de-sp.ghtml",
+     "publicado_rss": "2026-12-07T14:45:26+00:00",
+     "visto_em": "2026-12-07T12:00:05-03:00",
+     "evidencia": "A cidade está em estado de emergência."
+    },
+    {
+     "titulo": "JCNET: Rio Lençóis transborda e retira moradores de casas; VÍDEO",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/bauru/noticias/3023674/regional/2026/12/rio-lencois-transborda-e-retira-moradores-de-casas-video",
+     "publicado_rss": "2026-12-07T13:32:46+00:00",
+     "visto_em": "2026-12-07T11:00:05-03:00",
+     "evidencia": "Lençóis Paulista (43 quilômetros de Bauru) entrou em estado de emergência nesta segunda-feira (7) após o transbordamento do Rio Lençóis"
+    },
+    {
+     "titulo": "Com diversos pontos de alagamento, Defesa Civil aciona Plano de Contingência",
+     "veiculo": "Jornal O ECO",
+     "url": "https://jornaloeco.com.br/cidade/com-diversos-pontos-de-alagamento-defesa-civil-aciona-plano-de-contingencia/",
+     "publicado_rss": "2026-12-07T12:48:10+00:00",
+     "visto_em": "2026-12-07T10:30:05-03:00",
+     "evidencia": "Lençóis Paulista entrou em estado de emergência na manhã desta segunda-feira (7) em decorrência das fortes chuvas registradas nas últimas horas."
+    }
+   ]
+  },
+  {
+   "id": "3b954a42b490",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga Campinas (SP), desaloja família e Rio Atibaia atinge casas em Sousas",
+   "resumo": "A chuva entre domingo (6) e segunda (7) provocou alagamentos em Campinas, deixou uma família desalojada no Jardim Campineiro e fez a cheia do Rio Atibaia atingir moradias no Beco Mokarzel, em Sousas. A Prefeitura registrou sete ocorrências, um imóvel em risco no Centro e fechou 20 parques, com 157 mm em 72 h na região Sul.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Campinas",
+   "uf": "SP",
+   "cod_ibge": "3509502",
+   "lat": -22.8838,
+   "lon": -47.0438,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 1,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T09:30:05-03:00",
+   "atualizado_em": "2026-12-10T11:05:51-03:00",
+   "outros_locais": null,
+   "n_fontes": 22,
+   "n_veiculos": 12,
+   "fonte_unica": false,
+   "com_evidencia": 22,
+   "com_texto": 21,
+   "fontes": [
+    {
+     "titulo": "Governo de SP monta Gabinete de Crise e envia ajuda a cidades atingidas por chuvas",
+     "veiculo": "MT HOJE",
+     "url": "https://www.mthoje.com.br/cidades/id-742270/governo_de_sp_monta_gabinete_de_crise_e_envia_ajuda_a_cidades_atingidas_por_chuvas",
+     "publicado_rss": "2026-12-10T12:10:37+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "As chuvas já deixaram 402 pessoas desabrigadas e 1.290 desalojadas na região de Campinas."
+    },
+    {
+     "titulo": "Chuvas fortes no estado de SP deixam milhares de desabrigados e cidade recebe 678 descargas de raios",
+     "veiculo": "MT HOJE",
+     "url": "https://www.mthoje.com.br/cidades/id-742271/chuvas_fortes_no_estado_de_sp_deixam_milhares_de_desabrigados_e_cidade_recebe_678_descargas_de_raios",
+     "publicado_rss": "2026-12-10T12:10:46+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "Fortes chuvas que atingem o estado de São Paulo desde segunda-feira já deixam 402 desabrigados e 1.290 desalojados na região de Campinas."
+    },
+    {
+     "titulo": "Defesa Civil emite 51 alertas de temporal e mantém gabinete mobilizado diante de enchentes",
+     "veiculo": "Região Noroeste",
+     "url": "https://regiaonoroeste.com/defesa-civil-emite-51-alertas-de-temporal-e-mantem-gabinete-mobilizado-diante-de-enchentes/",
+     "publicado_rss": "2026-12-10T01:16:00+00:00",
+     "visto_em": "2026-12-10T07:00:04-03:00",
+     "evidencia": "Na região de Campinas, os temporais registrados desde segunda-feira deixaram 402 pessoas desabrigadas e 1.290 desalojadas."
+    },
+    {
+     "titulo": "Gabinete de Crise do Governo de SP mobiliza ajuda às cidades afetadas pelas chuvas",
+     "veiculo": "vamos adiante",
+     "url": "https://vamosadiante.com.br/noticia/169344/gabinete-de-crise-do-governo-de-sp-mobiliza-ajuda-as-cidades-afetadas-pelas-chuvas",
+     "publicado_rss": "2026-12-10T03:12:11+00:00",
+     "visto_em": "2026-12-10T07:00:04-03:00",
+     "evidencia": "As fortes chuvas que caem desde segunda-feira (7) já deixaram 402 pessoas desabrigadas e 1.290 desalojadas na região de Campinas."
+    },
+    {
+     "titulo": "Gabinete de Crise do Governo de SP coordena envio de ajuda às cidades atingidas pelas chuvas",
+     "veiculo": "Região Noroeste",
+     "url": "https://regiaonoroeste.com/gabinete-de-crise-do-governo-de-sp-coordena-envio-de-ajuda-as-cidades-atingidas-pelas-chuvas/",
+     "publicado_rss": "2026-12-10T01:18:00+00:00",
+     "visto_em": "2026-12-09T22:30:06-03:00",
+     "evidencia": "No balanço acumulado desde segunda-feira (7), a região de Campinas contabiliza 402 pessoas desabrigadas e 1.290 desalojadas."
+    },
+    {
+     "titulo": "Defesa Civil emite 51 alertas de temporal e mantém gabinete de emergência mobilizado em SP",
+     "veiculo": "Correio Paulista",
+     "url": "https://correiopaulista.com/defesa-civil-emite-51-alertas-de-temporal-e-mantem-gabinete-de-emergencia-mobilizado-em-sp/",
+     "publicado_rss": "2026-12-09T22:51:08+00:00",
+     "visto_em": "2026-12-09T20:00:05-03:00",
+     "evidencia": "As fortes chuvas que atingem o estado desde segunda-feira (7) já deixaram 402 pessoas desabrigadas e 1.290 desalojadas na região de Campinas."
+    },
+    {
+     "titulo": "Defesa Civil envia 51 alertas de temporal nesta quarta-feira (9) e mantém Gabinete da Operação El Niño mobilizado",
+     "veiculo": "Diário de Suzano",
+     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/09/defesa-civil-envia-51-alertas-de-temporal-nesta-quarta-feira-9-e-mantem-gabinete-da-operacao-el-nino-mobilizado.html",
+     "publicado_rss": "2026-12-09T22:43:00+00:00",
+     "visto_em": "2026-12-09T20:00:05-03:00",
+     "evidencia": "As fortes chuvas que caem desde segunda-feira já deixaram 402 pessoas desabrigadas e 1.290 desalojadas na região de Campinas."
+    },
+    {
+     "titulo": "Chuva provoca quedas de árvores, alagamentos e enxurradas na região de Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/chuva-provoca-quedas-de-arvores-alagamentos-e-enxurradas-na-regiao-de-campinas.ghtml",
+     "publicado_rss": "2026-12-09T20:37:03+00:00",
+     "visto_em": "2026-12-09T18:00:05-03:00",
+     "evidencia": "A Defesa Civil registrou duas quedas de árvores e dois pontos de alagamento, segundo a prefeitura."
+    },
+    {
+     "titulo": "Homem e criança são resgatados do Rio Atibaia durante operação em Campinas",
+     "veiculo": "vtvnews.com.br",
+     "url": "https://vtvnews.com.br/campinas-e-regiao/homem-crianca-resgatados-rio-atibaia-campinas-cc/",
+     "publicado_rss": "2026-12-09T14:30:00+00:00",
+     "visto_em": "2026-12-09T11:30:05-03:00",
+     "evidencia": "O levantamento divulgado pela Defesa Civil estadual às 8h15 de terça-feira (8) contabilizou 402 pessoas desabrigadas e 1.290 desalojadas na região de Campinas."
+    },
+    {
+     "titulo": "Jovem desaparecido em córrego de Campinas salvou dois amigos antes de ser arrastado pela correnteza",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/google/amp/sp/campinas-regiao/noticia/2026/12/09/jovem-desaparecido-em-corrego-de-campinas-salvou-dois-amigos-antes-de-ser-arrastado-pela-correnteza.ghtml",
+     "publicado_rss": "2026-12-09T11:43:51+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "O jovem Cauã Henrique da Silva Ferreira de Souza, de 18 anos, desaparecido no Córrego Piçarrão, em Campinas (SP), teria salvado dois adolescentes que começaram a se afogar antes de ser arrastado pela correnteza."
+    },
+    {
+     "titulo": "Falta de água afeta bairro hoje; veja região e horário",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/falta-de-agua-afeta-bairro-hoje-veja-regiao-e-horario/",
+     "publicado_rss": "2026-12-09T13:29:04+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "O Governo de São Paulo anunciou, nesta terça-feira (8), um pacote de R$ 200 milhões para auxiliar os municípios atingidos pelas enchentes na região de Campinas."
+    },
+    {
+     "titulo": "Bombeiros buscam jovem de 18 anos arrastado pela água no Córrego Piçarrão em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/08/bombeiros-buscam-jovem-de-18-anos-arrastado-pela-agua-no-corrego-picarrao-em-campinas.ghtml",
+     "publicado_rss": "2026-12-08T22:08:10+00:00",
+     "visto_em": "2026-12-08T19:30:05-03:00",
+     "evidencia": "Ele teria se agarrado em uma árvore, mas foi levado pela força da água, afundou e não foi mais visto."
+    },
+    {
+     "titulo": "Estado lança pacote para Campinas com R$ 100 milhões em crédito após chuvas",
+     "veiculo": "Diário de São Paulo",
+     "url": "https://spdiario.com.br/noticias/noticias-de-sp/pacote-para-campinas.html",
+     "publicado_rss": "2026-12-08T14:42:04+00:00",
+     "visto_em": "2026-12-08T12:30:06-03:00",
+     "evidencia": "O balanço da Defesa Civil estadual das 8h15 aponta 402 desabrigados e 1.290 desalojados."
+    },
+    {
+     "titulo": "Ponto de ônibus é atingido por deslizamento após chuvas",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/ponto-de-onibus-e-atingido-por-terra-apos-chuvas-em-campinas/",
+     "publicado_rss": "2026-12-08T13:02:34+00:00",
+     "visto_em": "2026-12-08T10:30:05-03:00",
+     "evidencia": "Mais de 300 pessoas estão desabrigadas em 13 cidades, segundo levantamento da Defesa Civil estadual."
+    },
+    {
+     "titulo": "Temporais ainda podem atingir o interior de SP nesta terça",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporais-ainda-podem-atingir-o-interior-de-sp-nesta-terca/",
+     "publicado_rss": "2026-12-08T10:52:01+00:00",
+     "visto_em": "2026-12-08T08:00:04-03:00",
+     "evidencia": "Os rios Piracicaba e Capivari transbordaram, inundaram ruas, avenidas e imóveis e obrigaram famílias a deixarem suas casas."
+    },
+    {
+     "titulo": "Chuva na região de Campinas é ‘histórica’, diz Defesa Civil",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/chuva-na-regiao-de-campinas-e-historica-diz-defesa-civil/",
+     "publicado_rss": "2026-12-07T23:53:39+00:00",
+     "visto_em": "2026-12-07T21:30:06-03:00",
+     "evidencia": "Chuvas atingiram ao menos 17 cidades das regiões de Campinas e Piracicaba e afetaram mais de 2 mil pessoas"
+    },
+    {
+     "titulo": "Chuva em Campinas fecha 20 parques e alaga cidades da região",
+     "veiculo": "Diário de São Paulo",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05OFJqSE0zMjRSenNiaU9JYkp2Q28wOUhHNWFHY2U3ZTBnOXhqeWNxTnA1ZmIzWUdWSG9lalVsY2ZSRkpSbFZZRXY1dzRWbVRGRHB3LVlqSXZ2UzBQU1hGdG8tVllDM1dTeGh0ZlBsUktLTEh4Z3FwcE5MYUQxZm_SAX9BVV95cUxNOThSakhNMzI0UnpzYmlPSWJKdkNvMDlIRzVhR2NlN2UwZzl4anljcU5wNWZiM1lHVkhvZWpVbGNmUkZKUmxWWUV2NXc0Vm1URkRwdy1Zakl2dlMwUFNYRnRvLVZZQzNXU3hodGZQbFJLS0xIeGdxcHBOTGFEMWZv?oc=5",
+     "publicado_rss": "2026-12-07T22:38:02+00:00",
+     "visto_em": "2026-12-07T21:00:06-03:00",
+     "evidencia": "Chuva em Campinas fecha 20 parques e alaga cidades da região"
+    },
+    {
+     "titulo": "Rios da região de Campinas e Piracicaba atingem faixa de extravasamento após fortes chuvas",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/89681/rios-da-regiao-de-campinas-e-piracicaba-atingem-faixa-de-extravasamento-apos-fortes-chuvas",
+     "publicado_rss": "2026-12-07T22:58:26+00:00",
+     "visto_em": "2026-12-07T20:30:06-03:00",
+     "evidencia": "Sumaré (SP), o nível do Ribeirão Quilombo passou de 1,85 metros para 3,79 metros entre domingo e segunda-feira."
+    },
+    {
+     "titulo": "Chuva alaga casa, vias, desaloja família e derruba árvores",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/chuva-alaga-casa-vias-desaloja-familia-e-derruba-arvores//amp",
+     "publicado_rss": "2026-12-07T16:34:35+00:00",
+     "visto_em": "2026-12-07T14:00:05-03:00",
+     "evidencia": "No Jardim Campineiro, a Defesa Civil identificou uma família formada por uma gestante e duas crianças que ficou desabrigada em razão do alagamento."
+    },
+    {
+     "titulo": "Sampi Campinas: Chuva deixa gestante e duas crianças desabrigadas em Campinas",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/campinas/noticias/3023719/campinas/2026/12/chuva-deixa-gestante-e-duas-criancas-desabrigadas-em-campinas",
+     "publicado_rss": "2026-12-07T16:17:06+00:00",
+     "visto_em": "2026-12-07T14:00:05-03:00",
+     "evidencia": "A água avançou sobre residências na região do Beco Mokarzel, área que historicamente sofre com as cheias do rio."
+    },
+    {
+     "titulo": "Chuva provoca alagamentos, quedas de árvores e fecha 20 parques em Campinas; trânsito tem bloqueio de vias",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/campinas/chuva-provoca-alagamentos-quedas-de-arvores-e-fecha-20-parques-em-campinas-transito-tem-bloqueio-de-vias/",
+     "publicado_rss": "2026-12-07T12:42:43+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "A chuva provocou sete ocorrências em Campinas até a manhã desta segunda-feira (7), incluindo quedas de árvores, alagamentos e um imóvel em situação de risco."
+    },
+    {
+     "titulo": "Chuva causa alagamentos, derruba árvores e fecha 20 parques",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/chuva-causa-alagamentos-derruba-arvores-e-fecha-20-parques/",
+     "publicado_rss": "2026-12-07T11:20:00+00:00",
+     "visto_em": "2026-12-07T09:30:05-03:00",
+     "evidencia": "Até as 8h desta segunda-feira, a Prefeitura havia registrado sete ocorrências relacionadas à chuva:"
     }
    ]
   },
@@ -4042,205 +4473,6 @@
    ]
   },
   {
-   "id": "3b954a42b490",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga Campinas (SP), desaloja família e Rio Atibaia atinge casas em Sousas",
-   "resumo": "A chuva entre domingo (6) e segunda (7) provocou alagamentos em Campinas, deixou uma família desalojada no Jardim Campineiro e fez a cheia do Rio Atibaia atingir moradias no Beco Mokarzel, em Sousas. A Prefeitura registrou sete ocorrências, um imóvel em risco no Centro e fechou 20 parques, com 157 mm em 72 h na região Sul.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Campinas",
-   "uf": "SP",
-   "cod_ibge": "3509502",
-   "lat": -22.8838,
-   "lon": -47.0438,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 1,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T09:30:05-03:00",
-   "atualizado_em": "2026-12-10T09:33:48-03:00",
-   "outros_locais": null,
-   "n_fontes": 20,
-   "n_veiculos": 11,
-   "fonte_unica": false,
-   "com_evidencia": 20,
-   "com_texto": 19,
-   "fontes": [
-    {
-     "titulo": "Defesa Civil emite 51 alertas de temporal e mantém gabinete mobilizado diante de enchentes",
-     "veiculo": "Região Noroeste",
-     "url": "https://regiaonoroeste.com/defesa-civil-emite-51-alertas-de-temporal-e-mantem-gabinete-mobilizado-diante-de-enchentes/",
-     "publicado_rss": "2026-12-10T01:16:00+00:00",
-     "visto_em": "2026-12-10T07:00:04-03:00",
-     "evidencia": "Na região de Campinas, os temporais registrados desde segunda-feira deixaram 402 pessoas desabrigadas e 1.290 desalojadas."
-    },
-    {
-     "titulo": "Gabinete de Crise do Governo de SP mobiliza ajuda às cidades afetadas pelas chuvas",
-     "veiculo": "vamos adiante",
-     "url": "https://vamosadiante.com.br/noticia/169344/gabinete-de-crise-do-governo-de-sp-mobiliza-ajuda-as-cidades-afetadas-pelas-chuvas",
-     "publicado_rss": "2026-12-10T03:12:11+00:00",
-     "visto_em": "2026-12-10T07:00:04-03:00",
-     "evidencia": "As fortes chuvas que caem desde segunda-feira (7) já deixaram 402 pessoas desabrigadas e 1.290 desalojadas na região de Campinas."
-    },
-    {
-     "titulo": "Gabinete de Crise do Governo de SP coordena envio de ajuda às cidades atingidas pelas chuvas",
-     "veiculo": "Região Noroeste",
-     "url": "https://regiaonoroeste.com/gabinete-de-crise-do-governo-de-sp-coordena-envio-de-ajuda-as-cidades-atingidas-pelas-chuvas/",
-     "publicado_rss": "2026-12-10T01:18:00+00:00",
-     "visto_em": "2026-12-09T22:30:06-03:00",
-     "evidencia": "No balanço acumulado desde segunda-feira (7), a região de Campinas contabiliza 402 pessoas desabrigadas e 1.290 desalojadas."
-    },
-    {
-     "titulo": "Defesa Civil emite 51 alertas de temporal e mantém gabinete de emergência mobilizado em SP",
-     "veiculo": "Correio Paulista",
-     "url": "https://correiopaulista.com/defesa-civil-emite-51-alertas-de-temporal-e-mantem-gabinete-de-emergencia-mobilizado-em-sp/",
-     "publicado_rss": "2026-12-09T22:51:08+00:00",
-     "visto_em": "2026-12-09T20:00:05-03:00",
-     "evidencia": "As fortes chuvas que atingem o estado desde segunda-feira (7) já deixaram 402 pessoas desabrigadas e 1.290 desalojadas na região de Campinas."
-    },
-    {
-     "titulo": "Defesa Civil envia 51 alertas de temporal nesta quarta-feira (9) e mantém Gabinete da Operação El Niño mobilizado",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/09/defesa-civil-envia-51-alertas-de-temporal-nesta-quarta-feira-9-e-mantem-gabinete-da-operacao-el-nino-mobilizado.html",
-     "publicado_rss": "2026-12-09T22:43:00+00:00",
-     "visto_em": "2026-12-09T20:00:05-03:00",
-     "evidencia": "As fortes chuvas que caem desde segunda-feira já deixaram 402 pessoas desabrigadas e 1.290 desalojadas na região de Campinas."
-    },
-    {
-     "titulo": "Chuva provoca quedas de árvores, alagamentos e enxurradas na região de Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/chuva-provoca-quedas-de-arvores-alagamentos-e-enxurradas-na-regiao-de-campinas.ghtml",
-     "publicado_rss": "2026-12-09T20:37:03+00:00",
-     "visto_em": "2026-12-09T18:00:05-03:00",
-     "evidencia": "A Defesa Civil registrou duas quedas de árvores e dois pontos de alagamento, segundo a prefeitura."
-    },
-    {
-     "titulo": "Homem e criança são resgatados do Rio Atibaia durante operação em Campinas",
-     "veiculo": "vtvnews.com.br",
-     "url": "https://vtvnews.com.br/campinas-e-regiao/homem-crianca-resgatados-rio-atibaia-campinas-cc/",
-     "publicado_rss": "2026-12-09T14:30:00+00:00",
-     "visto_em": "2026-12-09T11:30:05-03:00",
-     "evidencia": "O levantamento divulgado pela Defesa Civil estadual às 8h15 de terça-feira (8) contabilizou 402 pessoas desabrigadas e 1.290 desalojadas na região de Campinas."
-    },
-    {
-     "titulo": "Jovem desaparecido em córrego de Campinas salvou dois amigos antes de ser arrastado pela correnteza",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/google/amp/sp/campinas-regiao/noticia/2026/12/09/jovem-desaparecido-em-corrego-de-campinas-salvou-dois-amigos-antes-de-ser-arrastado-pela-correnteza.ghtml",
-     "publicado_rss": "2026-12-09T11:43:51+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "O jovem Cauã Henrique da Silva Ferreira de Souza, de 18 anos, desaparecido no Córrego Piçarrão, em Campinas (SP), teria salvado dois adolescentes que começaram a se afogar antes de ser arrastado pela correnteza."
-    },
-    {
-     "titulo": "Falta de água afeta bairro hoje; veja região e horário",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/falta-de-agua-afeta-bairro-hoje-veja-regiao-e-horario/",
-     "publicado_rss": "2026-12-09T13:29:04+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "O Governo de São Paulo anunciou, nesta terça-feira (8), um pacote de R$ 200 milhões para auxiliar os municípios atingidos pelas enchentes na região de Campinas."
-    },
-    {
-     "titulo": "Bombeiros buscam jovem de 18 anos arrastado pela água no Córrego Piçarrão em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/08/bombeiros-buscam-jovem-de-18-anos-arrastado-pela-agua-no-corrego-picarrao-em-campinas.ghtml",
-     "publicado_rss": "2026-12-08T22:08:10+00:00",
-     "visto_em": "2026-12-08T19:30:05-03:00",
-     "evidencia": "Ele teria se agarrado em uma árvore, mas foi levado pela força da água, afundou e não foi mais visto."
-    },
-    {
-     "titulo": "Estado lança pacote para Campinas com R$ 100 milhões em crédito após chuvas",
-     "veiculo": "Diário de São Paulo",
-     "url": "https://spdiario.com.br/noticias/noticias-de-sp/pacote-para-campinas.html",
-     "publicado_rss": "2026-12-08T14:42:04+00:00",
-     "visto_em": "2026-12-08T12:30:06-03:00",
-     "evidencia": "O balanço da Defesa Civil estadual das 8h15 aponta 402 desabrigados e 1.290 desalojados."
-    },
-    {
-     "titulo": "Ponto de ônibus é atingido por deslizamento após chuvas",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/ponto-de-onibus-e-atingido-por-terra-apos-chuvas-em-campinas/",
-     "publicado_rss": "2026-12-08T13:02:34+00:00",
-     "visto_em": "2026-12-08T10:30:05-03:00",
-     "evidencia": "Mais de 300 pessoas estão desabrigadas em 13 cidades, segundo levantamento da Defesa Civil estadual."
-    },
-    {
-     "titulo": "Temporais ainda podem atingir o interior de SP nesta terça",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporais-ainda-podem-atingir-o-interior-de-sp-nesta-terca/",
-     "publicado_rss": "2026-12-08T10:52:01+00:00",
-     "visto_em": "2026-12-08T08:00:04-03:00",
-     "evidencia": "Os rios Piracicaba e Capivari transbordaram, inundaram ruas, avenidas e imóveis e obrigaram famílias a deixarem suas casas."
-    },
-    {
-     "titulo": "Chuva na região de Campinas é ‘histórica’, diz Defesa Civil",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/chuva-na-regiao-de-campinas-e-historica-diz-defesa-civil/",
-     "publicado_rss": "2026-12-07T23:53:39+00:00",
-     "visto_em": "2026-12-07T21:30:06-03:00",
-     "evidencia": "Chuvas atingiram ao menos 17 cidades das regiões de Campinas e Piracicaba e afetaram mais de 2 mil pessoas"
-    },
-    {
-     "titulo": "Chuva em Campinas fecha 20 parques e alaga cidades da região",
-     "veiculo": "Diário de São Paulo",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05OFJqSE0zMjRSenNiaU9JYkp2Q28wOUhHNWFHY2U3ZTBnOXhqeWNxTnA1ZmIzWUdWSG9lalVsY2ZSRkpSbFZZRXY1dzRWbVRGRHB3LVlqSXZ2UzBQU1hGdG8tVllDM1dTeGh0ZlBsUktLTEh4Z3FwcE5MYUQxZm_SAX9BVV95cUxNOThSakhNMzI0UnpzYmlPSWJKdkNvMDlIRzVhR2NlN2UwZzl4anljcU5wNWZiM1lHVkhvZWpVbGNmUkZKUmxWWUV2NXc0Vm1URkRwdy1Zakl2dlMwUFNYRnRvLVZZQzNXU3hodGZQbFJLS0xIeGdxcHBOTGFEMWZv?oc=5",
-     "publicado_rss": "2026-12-07T22:38:02+00:00",
-     "visto_em": "2026-12-07T21:00:06-03:00",
-     "evidencia": "Chuva em Campinas fecha 20 parques e alaga cidades da região"
-    },
-    {
-     "titulo": "Rios da região de Campinas e Piracicaba atingem faixa de extravasamento após fortes chuvas",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/89681/rios-da-regiao-de-campinas-e-piracicaba-atingem-faixa-de-extravasamento-apos-fortes-chuvas",
-     "publicado_rss": "2026-12-07T22:58:26+00:00",
-     "visto_em": "2026-12-07T20:30:06-03:00",
-     "evidencia": "Sumaré (SP), o nível do Ribeirão Quilombo passou de 1,85 metros para 3,79 metros entre domingo e segunda-feira."
-    },
-    {
-     "titulo": "Chuva alaga casa, vias, desaloja família e derruba árvores",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/chuva-alaga-casa-vias-desaloja-familia-e-derruba-arvores//amp",
-     "publicado_rss": "2026-12-07T16:34:35+00:00",
-     "visto_em": "2026-12-07T14:00:05-03:00",
-     "evidencia": "No Jardim Campineiro, a Defesa Civil identificou uma família formada por uma gestante e duas crianças que ficou desabrigada em razão do alagamento."
-    },
-    {
-     "titulo": "Sampi Campinas: Chuva deixa gestante e duas crianças desabrigadas em Campinas",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/campinas/noticias/3023719/campinas/2026/12/chuva-deixa-gestante-e-duas-criancas-desabrigadas-em-campinas",
-     "publicado_rss": "2026-12-07T16:17:06+00:00",
-     "visto_em": "2026-12-07T14:00:05-03:00",
-     "evidencia": "A água avançou sobre residências na região do Beco Mokarzel, área que historicamente sofre com as cheias do rio."
-    },
-    {
-     "titulo": "Chuva provoca alagamentos, quedas de árvores e fecha 20 parques em Campinas; trânsito tem bloqueio de vias",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/campinas/chuva-provoca-alagamentos-quedas-de-arvores-e-fecha-20-parques-em-campinas-transito-tem-bloqueio-de-vias/",
-     "publicado_rss": "2026-12-07T12:42:43+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "A chuva provocou sete ocorrências em Campinas até a manhã desta segunda-feira (7), incluindo quedas de árvores, alagamentos e um imóvel em situação de risco."
-    },
-    {
-     "titulo": "Chuva causa alagamentos, derruba árvores e fecha 20 parques",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/chuva-causa-alagamentos-derruba-arvores-e-fecha-20-parques/",
-     "publicado_rss": "2026-12-07T11:20:00+00:00",
-     "visto_em": "2026-12-07T09:30:05-03:00",
-     "evidencia": "Até as 8h desta segunda-feira, a Prefeitura havia registrado sete ocorrências relacionadas à chuva:"
-    }
-   ]
-  },
-  {
    "id": "9ad44f0ca641",
    "secao": "agua_barragens",
    "tipo_evento": "enxurrada_alagamento",
@@ -4696,181 +4928,6 @@
      "publicado_rss": "2026-12-07T15:15:00+00:00",
      "visto_em": "2026-12-07T12:30:05-03:00",
      "evidencia": "Alguns bairros registram falta de água."
-    }
-   ]
-  },
-  {
-   "id": "9fb2abb93429",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Lençóis transborda e Lençóis Paulista entra em estado de emergência",
-   "resumo": "Chuva de 119,4 mm em 24 h fez o Rio Lençóis transbordar em Lençóis Paulista, que entrou em estado de emergência, com retirada de moradores de áreas de risco. A água atingiu o Parque do Paradão e o SAAE, e a estação de tratamento de água foi paralisada, com pedido de economia à população.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Lençóis Paulista",
-   "uf": "SP",
-   "cod_ibge": "3526803",
-   "lat": -22.6761,
-   "lon": -48.825,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Lençóis",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
-   "atualizado_em": "2026-12-10T08:04:21-03:00",
-   "outros_locais": [],
-   "n_fontes": 17,
-   "n_veiculos": 9,
-   "fonte_unica": false,
-   "com_evidencia": 17,
-   "com_texto": 15,
-   "fontes": [
-    {
-     "titulo": "Jovem entra em enchente para salvar cachorro e vídeo emociona",
-     "veiculo": "Mais Novela",
-     "url": "https://www.maisnovela.com.br/famosos/jovem-entra-em-enchente-para-salvar-cachorro-e-video-emociona.phtml",
-     "publicado_rss": "2026-12-09T23:04:15+00:00",
-     "visto_em": "2026-12-09T20:30:06-03:00",
-     "evidencia": "Segundo a Defesa Civil, o rio atingiu 3,86 metros no pico da cheia, acima da cota operacional de 2,80 metros."
-    },
-    {
-     "titulo": "Jovem entra em área alagada e salva cachorro durante enchente em Lençóis Paulista; VÍDEO",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/09/jovem-entra-em-area-alagada-e-salva-cachorro-durante-enchente-em-lencois-paulista-video.ghtml",
-     "publicado_rss": "2026-12-09T21:45:31+00:00",
-     "visto_em": "2026-12-09T19:00:06-03:00",
-     "evidencia": "A cidade está em estado de emergência."
-    },
-    {
-     "titulo": "Defesa Civil alerta para risco de tempestade nas próximas horas",
-     "veiculo": "Jornal O ECO",
-     "url": "https://jornaloeco.com.br/cidade/defesa-civil-alerta-para-possibilidade-de-tempestade-nas-proximas-horas/",
-     "publicado_rss": "2026-12-09T17:22:58+00:00",
-     "visto_em": "2026-12-09T14:30:05-03:00",
-     "evidencia": "O balanço divulgado posteriormente, apontou que 136 pessoas foram diretamente afetadas pela enchente, incluindo 56 desalojadas e 25 desabrigadas."
-    },
-    {
-     "titulo": "Lençóis Paulista segue sem água após enchente inundar estação e suspende aulas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/videos-bom-dia-cidade/video/lencois-paulista-segue-sem-agua-apos-enchente-inundar-estacao-e-suspende-aulas-15319711.ghtml",
-     "publicado_rss": "2026-12-09T12:04:01+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "Lençóis Paulista permanece sem tratamento e distribuição de água nesta quarta-feira (9), sem previsão de retorno, após o Rio Lençóis transbordar e inundar a estação do Saae durante as chuvas do fim de semana."
-    },
-    {
-     "titulo": "Defesa Civil alerta para risco de novos temporais nesta quarta-feira no Oeste Paulista",
-     "veiculo": "Visão Notícias",
-     "url": "https://www.visaonoticias.com/noticia/defesa-civil-alerta-para-risco-de-novos-temporais-nesta-quarta-feira-no-oeste-paulista-66718",
-     "publicado_rss": "2026-12-08T21:00:00+00:00",
-     "visto_em": "2026-12-08T18:30:06-03:00",
-     "evidencia": "Depois de provocar mortes, inundações, interdições de rodovias e deixar centenas de famílias fora de suas casas no interior paulista, a chuva não deve dar trégua."
-    },
-    {
-     "titulo": "Enchente deixa Lençóis Paulista em emergência e suspende aulas em quatro unidades",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/videos-tem-noticias-1-edicao/video/enchente-deixa-lencois-paulista-em-emergencia-e-suspende-aulas-em-quatro-unidades-15317553.ghtml",
-     "publicado_rss": "2026-12-08T16:22:20+00:00",
-     "visto_em": "2026-12-08T14:00:06-03:00",
-     "evidencia": "Enchente deixa Lençóis Paulista em emergência e suspende aulas em quatro unidades G1"
-    },
-    {
-     "titulo": "Rio Lençóis recua e Prefeitura inicia recuperação de áreas atingidas",
-     "veiculo": "Jornal O ECO",
-     "url": "https://jornaloeco.com.br/cidade/rio-lencois-recua-e-prefeitura-inicia-recuperacao-de-areas-atingidas/",
-     "publicado_rss": "2026-12-08T12:55:21+00:00",
-     "visto_em": "2026-12-08T10:00:09-03:00",
-     "evidencia": "Diante da situação, o SAAE orienta a população a utilizar água apenas em atividades essenciais, evitando principalmente a lavagem de carros e calçadas."
-    },
-    {
-     "titulo": "Cheia de rio afeta abastecimento de água, suspende aulas e mantém terminal fechado em Lençóis Paulista",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/08/cheia-de-rio-afeta-abastecimento-de-agua-suspende-aulas-e-mantem-terminal-fechado-em-lencois-paulista.ghtml",
-     "publicado_rss": "2026-12-08T12:33:16+00:00",
-     "visto_em": "2026-12-08T10:00:09-03:00",
-     "evidencia": "A cidade entrou em estado de emergência após o Rio Lençóis transbordar durante a chuva, que registrou um acumulado de 112 milímetros em 24 horas."
-    },
-    {
-     "titulo": "Rio transborda, suspende aulas e fecha terminal em Lençóis Paulista",
-     "veiculo": "UOL Notícias",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/08/rio-transborda-suspende-aulas-e-fecha-terminal-em-lencois-paulista.ghtm",
-     "publicado_rss": "2026-12-08T12:48:37+00:00",
-     "visto_em": "2026-12-08T10:00:09-03:00",
-     "evidencia": "Rio transborda, suspende aulas e fecha terminal em Lençóis Paulista"
-    },
-    {
-     "titulo": "Temporais deixam cidades debaixo d'água, derrubam pontes e interditam rodovias",
-     "veiculo": "Visão Notícias",
-     "url": "https://www.visaonoticias.com/noticia/temporais-deixam-cidades-debaixo-d-agua-derrubam-pontes-e-interditam-rodovias-66710",
-     "publicado_rss": "2026-12-07T23:11:00+00:00",
-     "visto_em": "2026-12-07T21:00:06-03:00",
-     "evidencia": "Lençóis Paulista e Piracicaba estão entre os municípios mais atingidos."
-    },
-    {
-     "titulo": "Terminal Urbano de Lençóis Paulista suspende atendimento temporariamente após elevação do rio",
-     "veiculo": "www.jornalatitude.com.br",
-     "url": "https://www.jornalatitude.com.br/noticia/terminal-urbano-de-lencois-paulista-suspende-atendimento-temporariamente-apos-elevacao-do-rio",
-     "publicado_rss": "2026-12-07T23:31:00+00:00",
-     "visto_em": "2026-12-07T21:00:06-03:00",
-     "evidencia": "O atendimento no Terminal Urbano de Lençóis Paulista está temporariamente suspenso por medida de segurança devido à elevação do nível do Rio Lençóis."
-    },
-    {
-     "titulo": "Rio Lençóis apresenta redução do nível da água, mas situação de emergência continua",
-     "veiculo": "Rádio FM Integração",
-     "url": "https://fmintegracao.com.br/rio-lencois-apresenta-reducao-do-nivel-da-agua-mas-situacao-de-emergencia-continua",
-     "publicado_rss": "2026-12-07T22:21:32+00:00",
-     "visto_em": "2026-12-07T19:30:05-03:00",
-     "evidencia": "A Prefeitura mantém o Plano de Contingência integralmente acionado, com equipes mobilizadas durante a noite, interdições e atendimento às famílias atingidas."
-    },
-    {
-     "titulo": "Rio Lençóis começa a baixar, mas Defesa Civil mantém situação de emergência",
-     "veiculo": "Jornal O ECO",
-     "url": "https://jornaloeco.com.br/cidade/rio-lencois-comeca-a-baixar-mas-situacao-de-emergencia-permanece/",
-     "publicado_rss": "2026-12-07T21:23:57+00:00",
-     "visto_em": "2026-12-07T18:30:06-03:00",
-     "evidencia": "Lençóis Paulista permanece em estado de emergência nesta segunda-feira (7) em decorrência das fortes chuvas registradas nas últimas horas."
-    },
-    {
-     "titulo": "Rio Lençóis transborda e retira moradores de casas",
-     "veiculo": "96FM Bauru",
-     "url": "https://96fmbauru.com.br/rio-lencois-transborda-e-retira-moradores-de-casas",
-     "publicado_rss": "2026-12-07T17:00:00+00:00",
-     "visto_em": "2026-12-07T14:30:05-03:00",
-     "evidencia": "Lençóis Paulista (43 quilômetros de Bauru) entrou em estado de emergência nesta segunda-feira (7) após o transbordamento do Rio Lençóis"
-    },
-    {
-     "titulo": "Rios transbordam e alagam ruas durante fortes chuvas no interior de SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/07/rios-transbordam-e-alagam-ruas-durante-fortes-chuvas-no-interior-de-sp.ghtml",
-     "publicado_rss": "2026-12-07T14:45:26+00:00",
-     "visto_em": "2026-12-07T12:00:05-03:00",
-     "evidencia": "A cidade está em estado de emergência."
-    },
-    {
-     "titulo": "JCNET: Rio Lençóis transborda e retira moradores de casas; VÍDEO",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/bauru/noticias/3023674/regional/2026/12/rio-lencois-transborda-e-retira-moradores-de-casas-video",
-     "publicado_rss": "2026-12-07T13:32:46+00:00",
-     "visto_em": "2026-12-07T11:00:05-03:00",
-     "evidencia": "Lençóis Paulista (43 quilômetros de Bauru) entrou em estado de emergência nesta segunda-feira (7) após o transbordamento do Rio Lençóis"
-    },
-    {
-     "titulo": "Com diversos pontos de alagamento, Defesa Civil aciona Plano de Contingência",
-     "veiculo": "Jornal O ECO",
-     "url": "https://jornaloeco.com.br/cidade/com-diversos-pontos-de-alagamento-defesa-civil-aciona-plano-de-contingencia/",
-     "publicado_rss": "2026-12-07T12:48:10+00:00",
-     "visto_em": "2026-12-07T10:30:05-03:00",
-     "evidencia": "Lençóis Paulista entrou em estado de emergência na manhã desta segunda-feira (7) em decorrência das fortes chuvas registradas nas últimas horas."
     }
    ]
   },
@@ -6269,61 +6326,6 @@
    ]
   },
   {
-   "id": "22c3c449eaae",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Governo de SP decreta situação de emergência em dez cidades das regiões de Campinas e Piracicaba",
-   "resumo": "O governador Tarcísio de Freitas assinou em 9/12 decreto de situação de emergência, válido por 180 dias, para dez municípios atingidos por chuvas em 6 e 7/12, entre eles Americana, Capivari, Monte Mor, Piracicaba e Sumaré. O governo anunciou R$ 100 milhões em crédito e auxílio de R$ 1.000 por família, e enviou ajuda humanitária a cinco cidades.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Americana, Capivari, Corumbataí, Mombuca, Monte Mor, Nova Odessa, Piracicaba, Rafard, Santa Bárbara D’Oeste e Sumaré",
-   "uf": "SP",
-   "cod_ibge": null,
-   "lat": -22.1395,
-   "lon": -48.648,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-10T07:30:05-03:00",
-   "atualizado_em": "2026-12-10T10:35:13-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Chuvas fazem SP decretar situação de emergência em dez cidades do interior",
-     "veiculo": "O GLOBO",
-     "url": "https://oglobo.globo.com/brasil/sao-paulo/noticia/2026/12/10/chuvas-fazem-sp-decretar-situacao-de-emergencia-em-dez-cidades-do-interior.ghtml",
-     "publicado_rss": "2026-12-10T11:48:27+00:00",
-     "visto_em": "2026-12-10T09:00:05-03:00",
-     "evidencia": "O Governo do Estado de São Paulo decretou hoje situação de emergência em dez municípios do interior por conta do excesso de chuvas."
-    },
-    {
-     "titulo": "Governo de São Paulo decreta situação de emergência em dez cidades atingidas pelas chuvas nas regiões de Campinas e Piracicaba",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/90416/governo-de-sao-paulo-decreta-situacao-de-emergencia-em-dez-cidades-atingidas-pelas-chuvas-nas-regioes-de-campinas-e-piracicaba",
-     "publicado_rss": "2026-12-10T10:20:12+00:00",
-     "visto_em": "2026-12-10T07:30:05-03:00",
-     "evidencia": "O governador Tarcísio de Freitas assinou nesta quarta-feira (9) um decreto que declara situação de emergência em dez municípios do Estado de São Paulo afetados por fortes chuvas nos dias 6 e 7 de dezembro."
-    }
-   ]
-  },
-  {
    "id": "65c83ddb2784",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -6352,14 +6354,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-10T10:34:02-03:00",
+   "atualizado_em": "2026-12-10T11:06:08-03:00",
    "outros_locais": null,
-   "n_fontes": 6,
-   "n_veiculos": 4,
+   "n_fontes": 7,
+   "n_veiculos": 5,
    "fonte_unica": false,
-   "com_evidencia": 6,
+   "com_evidencia": 7,
    "com_texto": 2,
    "fontes": [
+    {
+     "titulo": "Saúde de MS mobiliza apoio a cidades em emergência por chuvas",
+     "veiculo": "mrnews.com.br",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeVdQYWlDSnpYQlBZbmx6NkR2QnZ3OVNPMjBpb1FNbll5TE9mQUhJQncwNWVGUlVibTIwRWpxcnRVQjhTaGljLVhlNk9aYTVGTWxmZnJuQzRrdzdDYUlGWU5JMGtEREM3Y0xLUVYzTmN1UUN0YXB6RE9vaUd6UFlsTnY1ZHk1cXdtQ3pzOXB4UFhIUmVjc2NsN0U3WEJ6SzBvNnItMDBNMFg?oc=5",
+     "publicado_rss": "2026-12-10T12:08:01+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "Saúde de MS mobiliza apoio a cidades em emergência por chuvas"
+    },
     {
      "titulo": "Tempestades causadas pelo El Niño levam 21ª cidade de MS a decretar estado de emergência",
      "veiculo": "Midiamax",
@@ -6411,6 +6421,171 @@
    ]
   },
   {
+   "id": "22c3c449eaae",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Governo de SP decreta situação de emergência em dez cidades das regiões de Campinas e Piracicaba",
+   "resumo": "O governador Tarcísio de Freitas assinou em 9/12 decreto de situação de emergência, válido por 180 dias, para dez municípios atingidos por chuvas em 6 e 7/12, entre eles Americana, Capivari, Monte Mor, Piracicaba e Sumaré. O governo anunciou R$ 100 milhões em crédito e auxílio de R$ 1.000 por família, e enviou ajuda humanitária a cinco cidades.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Americana, Capivari, Corumbataí, Mombuca, Monte Mor, Nova Odessa, Piracicaba, Rafard, Santa Bárbara D’Oeste e Sumaré",
+   "uf": "SP",
+   "cod_ibge": null,
+   "lat": -22.1395,
+   "lon": -48.648,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T07:30:05-03:00",
+   "atualizado_em": "2026-12-10T11:06:01-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "SP decreta emergência por chuvas em dez cidades do interior paulista",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sp-decreta-emergencia-por-chuvas-em-dez-cidades-do-interior-paulista/",
+     "publicado_rss": "2026-12-10T12:24:22+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "O governo de São Paulo decretou situação de emergência em dez municípios atingidos pelas fortes chuvas registradas nos dias 6 e 7 de dezembro nas regiões de Campinas e Piracicaba, no interior do estado."
+    },
+    {
+     "titulo": "Chuvas fazem SP decretar situação de emergência em dez cidades do interior",
+     "veiculo": "O GLOBO",
+     "url": "https://oglobo.globo.com/brasil/sao-paulo/noticia/2026/12/10/chuvas-fazem-sp-decretar-situacao-de-emergencia-em-dez-cidades-do-interior.ghtml",
+     "publicado_rss": "2026-12-10T11:48:27+00:00",
+     "visto_em": "2026-12-10T09:00:05-03:00",
+     "evidencia": "O Governo do Estado de São Paulo decretou hoje situação de emergência em dez municípios do interior por conta do excesso de chuvas."
+    },
+    {
+     "titulo": "Governo de São Paulo decreta situação de emergência em dez cidades atingidas pelas chuvas nas regiões de Campinas e Piracicaba",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/90416/governo-de-sao-paulo-decreta-situacao-de-emergencia-em-dez-cidades-atingidas-pelas-chuvas-nas-regioes-de-campinas-e-piracicaba",
+     "publicado_rss": "2026-12-10T10:20:12+00:00",
+     "visto_em": "2026-12-10T07:30:05-03:00",
+     "evidencia": "O governador Tarcísio de Freitas assinou nesta quarta-feira (9) um decreto que declara situação de emergência em dez municípios do Estado de São Paulo afetados por fortes chuvas nos dias 6 e 7 de dezembro."
+    }
+   ]
+  },
+  {
+   "id": "e3dc6e6f59a7",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Governo de SP decreta situação de emergência em dez cidades da região de Campinas após chuvas",
+   "resumo": "O governador Tarcísio de Freitas assinou em 9/12 decreto de situação de emergência, válido por 180 dias, em dez municípios atingidos pelas chuvas de 6 e 7 de dezembro. A Defesa Civil do Estado contabiliza 402 desabrigados e 1.290 desalojados na região.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Campinas",
+   "uf": "SP",
+   "cod_ibge": "3509502",
+   "lat": -22.8838,
+   "lon": -47.0438,
+   "localizacao": "município",
+   "corpo_hidrico": "Ribeirão dos Toledos",
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 1692,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T09:30:05-03:00",
+   "atualizado_em": "2026-12-10T11:05:56-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Governo de São Paulo decreta situação de emergência em dez cidades atingidas pelas chuvas na região de Campinas",
+     "veiculo": "agenciasp.sp.gov.br",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sao-paulo-decreta-situacao-de-emergencia-em-dez-cidades-atingidas-pelas-chuvas-nas-regioes-de-campinas-e-piracicaba/",
+     "publicado_rss": "2026-12-10T10:13:31+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "O governador Tarcísio de Freitas assinou nesta quarta-feira (9) um decreto que declara situação de emergência em dez municípios do estado de São Paulo afetados por fortes chuvas nos dias 6 e 7 de dezembro."
+    }
+   ]
+  },
+  {
+   "id": "ba8fe059ee2c",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Governo de SP decreta emergência em dez cidades atingidas pela chuva",
+   "resumo": "O governo paulista decretou situação de emergência por 180 dias em dez municípios, entre eles Capivari, Monte Mor, Piracicaba e Sumaré, atingidos pelas chuvas de 6 e 7 de dezembro. Segundo o governo, são 402 desabrigados e 1.290 desalojados na região de Campinas, e uma mulher foi encontrada morta em Tarumã.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Capivari",
+   "uf": "SP",
+   "cod_ibge": "3510401",
+   "lat": -22.9807,
+   "lon": -47.478,
+   "localizacao": "município",
+   "corpo_hidrico": "Ribeirão dos Toledos",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 2000,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T08:30:05-03:00",
+   "atualizado_em": "2026-12-10T11:04:52-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "São Paulo decreta emergência em 10 cidades após enchentes e prepara auxílio de R$ 1 mil por família",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/10/sao-paulo-decreta-emergencia-em-10-cidades-apos-enchentes-e-prepara-auxilio-de-r-1-mil-por-familia/",
+     "publicado_rss": "2026-12-10T11:59:09+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "O Governo de São Paulo decretou situação de emergência em dez municípios atingidos pelas fortes chuvas registradas entre domingo (6) e segunda-feira (7)."
+    },
+    {
+     "titulo": "Governo de SP decreta emergência em 10 cidades afetadas pela chuva",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/governo-de-sp-decreta-emergencia-em-10-cidades-afetadas-pela-chuva",
+     "publicado_rss": "2026-12-10T11:19:00+00:00",
+     "visto_em": "2026-12-10T08:30:05-03:00",
+     "evidencia": "Uma mulher foi encontrada morta, vítima de uma enxurrada, em Tarumã, no interior paulista."
+    }
+   ]
+  },
+  {
    "id": "39a03fb8a843",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -6454,53 +6629,6 @@
      "publicado_rss": "2026-12-10T11:12:29+00:00",
      "visto_em": "2026-12-10T08:30:05-03:00",
      "evidencia": "O governo de São Paulo decretou situação de emergência em 10 municípios do estado após as fortes chuvas registradas nos dias 6 e 7 de dezembro."
-    }
-   ]
-  },
-  {
-   "id": "ba8fe059ee2c",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Governo de SP decreta emergência em dez cidades atingidas pela chuva",
-   "resumo": "O governo paulista decretou situação de emergência por 180 dias em dez municípios, entre eles Capivari, Monte Mor, Piracicaba e Sumaré, atingidos pelas chuvas de 6 e 7 de dezembro. Segundo o governo, são 402 desabrigados e 1.290 desalojados na região de Campinas, e uma mulher foi encontrada morta em Tarumã.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Capivari",
-   "uf": "SP",
-   "cod_ibge": "3510401",
-   "lat": -22.9807,
-   "lon": -47.478,
-   "localizacao": "município",
-   "corpo_hidrico": "Ribeirão dos Toledos",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 2000,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-10T08:30:05-03:00",
-   "atualizado_em": "2026-12-10T10:33:21-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Governo de SP decreta emergência em 10 cidades afetadas pela chuva",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/sao-paulo/governo-de-sp-decreta-emergencia-em-10-cidades-afetadas-pela-chuva",
-     "publicado_rss": "2026-12-10T11:19:00+00:00",
-     "visto_em": "2026-12-10T08:30:05-03:00",
-     "evidencia": "Uma mulher foi encontrada morta, vítima de uma enxurrada, em Tarumã, no interior paulista."
     }
    ]
   },
@@ -7128,6 +7256,104 @@
    ]
   },
   {
+   "id": "db41eb997584",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Governo federal reconhece emergência por estiagem em Acará e outras quatro cidades do Pará",
+   "resumo": "O Ministério da Integração reconheceu em 9 de dezembro situação de emergência por estiagem em Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra. Baião e Itaituba tiveram reconhecimento por incêndio florestal, e as prefeituras ficam aptas a pedir recursos federais para defesa civil.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Acará",
+   "uf": "PA",
+   "cod_ibge": "1500206",
+   "lat": -2.0354,
+   "lon": -48.4115,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T20:30:06-03:00",
+   "atualizado_em": "2026-12-10T11:07:25-03:00",
+   "outros_locais": [
+    "Acará; Medicilândia; Nova Esperança do Piriá; Oeiras do Pará; Salvaterra; Baião; Itaituba; Vitória do Xingu",
+    "múltiplos (8 municípios reconhecidos, incluindo Acará, Medicilândia, Baião e Itaituba)"
+   ],
+   "n_fontes": 7,
+   "n_veiculos": 7,
+   "fonte_unica": false,
+   "com_evidencia": 7,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Governo Federal Reconhece Emergência Em Mais Oito Municípios Do Pará",
+     "veiculo": "Portal & TV Gurupi",
+     "url": "https://portalgurupi.com.br/governo-federal-reconhece-emergencia-em-mais-oito-municipios-do-para/",
+     "publicado_rss": "2026-12-10T12:10:52+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu, nesta quarta-feira (9), a situação de emergência em mais oito municípios do Pará afetados por diferentes desastres."
+    },
+    {
+     "titulo": "Governo reconhece emergência em 8 cidades do Pará por desastres naturais e atinge marca de 109 municípios afetados",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/norte/pa/governo-reconhece-emergencia-em-8-cidades-do-para-por-desastres-naturais-e-atinge-marca-de-109-municipios-afetados/",
+     "publicado_rss": "2026-12-10T10:01:15+00:00",
+     "visto_em": "2026-12-10T07:30:05-03:00",
+     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu, nesta quarta-feira (9), a situação de emergência em mais oito municípios do Pará atingidos por desastres."
+    },
+    {
+     "titulo": "Governo reconhece situação de emergência em oito cidades do Pará |…",
+     "veiculo": "Gazeta News Guarulhos",
+     "url": "https://gazetanewsguarulhos.com.br/governo-reconhece-situacao-de-emergencia-em-oito-cidades-do-para/",
+     "publicado_rss": "2026-12-10T03:04:31+00:00",
+     "visto_em": "2026-12-10T07:00:04-03:00",
+     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional reconheceu a situação de emergência em oito cidades paraenses atingidas por desastres naturais."
+    },
+    {
+     "titulo": "Governo reconhece emergência em mais oito cidades do Pará afetadas por desastres",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/governo-reconhece-emergencia-em-mais-oito-cidades-do-para-afetadas-por-desastres-1.1771837",
+     "publicado_rss": "2026-12-09T23:48:45+00:00",
+     "visto_em": "2026-12-09T22:30:06-03:00",
+     "evidencia": "Os municípios com reconhecimento por estiagem são: Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra."
+    },
+    {
+     "titulo": "Ministério da Integração reconhece situação de emergência em mais oito municípios do Pará",
+     "veiculo": "Fato Paulista",
+     "url": "https://fatopaulista.com.br/emergencia-governo-reconhece-mais-oito-cidades-do-para-afetadas-por/",
+     "publicado_rss": "2026-12-10T00:03:38+00:00",
+     "visto_em": "2026-12-09T21:30:06-03:00",
+     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu nesta quarta-feira (9) a situação de emergência em mais oito cidades paraenses afetadas por desastres."
+    },
+    {
+     "titulo": "Governo reconhece emergência em oito municípios do Pará afetados por desastres",
+     "veiculo": "YacoNews",
+     "url": "https://yaconews.com/geral/emergencia-em-oito-cidades-do-para-por-desastres/",
+     "publicado_rss": "2026-12-09T23:55:45+00:00",
+     "visto_em": "2026-12-09T21:00:05-03:00",
+     "evidencia": "Já as cidades de Baião e Itaituba tiveram a situação de emergência reconhecida devido a ocorrências de incêndios florestais."
+    },
+    {
+     "titulo": "Governo reconhece mais oito cidades do Pará afetadas por desastres",
+     "veiculo": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres",
+     "publicado_rss": "2026-12-09T23:16:00+00:00",
+     "visto_em": "2026-12-09T20:30:06-03:00",
+     "evidencia": "Os municípios com reconhecimento por estiagem são: Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra."
+    }
+   ]
+  },
+  {
    "id": "0fa56c7cb3f1",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -7156,16 +7382,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:56:49-03:00",
-   "atualizado_em": "2026-12-10T10:35:57-03:00",
+   "atualizado_em": "2026-12-10T11:05:21-03:00",
    "outros_locais": [
     "Manaus"
    ],
-   "n_fontes": 60,
-   "n_veiculos": 43,
+   "n_fontes": 61,
+   "n_veiculos": 44,
    "fonte_unica": false,
-   "com_evidencia": 60,
-   "com_texto": 60,
+   "com_evidencia": 61,
+   "com_texto": 61,
    "fontes": [
+    {
+     "titulo": "Nível do rio Negro sobe 8 centímetros em Manaus e marca início da cheia",
+     "veiculo": "Portal Barelândia",
+     "url": "https://barelandia.com.br/amazonas/nivel-do-rio-negro-sobe-8-centimetros-em-manaus-e-marca-inicio-da-cheia/",
+     "publicado_rss": "2026-12-10T12:03:49+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "Ao todo, 55 municípios seguem em situação de emergência e outros sete, incluindo Manaus, permanecem em estado de alerta, exigindo monitoramento contínuo até que os rios recuperem seus níveis normais."
+    },
     {
      "titulo": "Rio Negro sobe oito centímetros após estiagem, mas seca ainda afeta mais de 180 mil famílias no Amazonas",
      "veiculo": "Portal do Zacarias",
@@ -7708,96 +7942,6 @@
      "publicado_rss": "2026-12-07T10:57:39+00:00",
      "visto_em": "2026-12-07T08:00:05-03:00",
      "evidencia": "A Prefeitura de Rorainópolis decretou situação de emergência de nível II em razão da estiagem que atinge o município."
-    }
-   ]
-  },
-  {
-   "id": "db41eb997584",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Governo federal reconhece emergência por estiagem em Acará e outras quatro cidades do Pará",
-   "resumo": "O Ministério da Integração reconheceu em 9 de dezembro situação de emergência por estiagem em Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra. Baião e Itaituba tiveram reconhecimento por incêndio florestal, e as prefeituras ficam aptas a pedir recursos federais para defesa civil.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Acará",
-   "uf": "PA",
-   "cod_ibge": "1500206",
-   "lat": -2.0354,
-   "lon": -48.4115,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T20:30:06-03:00",
-   "atualizado_em": "2026-12-10T10:06:07-03:00",
-   "outros_locais": [
-    "Acará; Medicilândia; Nova Esperança do Piriá; Oeiras do Pará; Salvaterra; Baião; Itaituba; Vitória do Xingu",
-    "múltiplos (8 municípios reconhecidos, incluindo Acará, Medicilândia, Baião e Itaituba)"
-   ],
-   "n_fontes": 6,
-   "n_veiculos": 6,
-   "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Governo reconhece emergência em 8 cidades do Pará por desastres naturais e atinge marca de 109 municípios afetados",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/norte/pa/governo-reconhece-emergencia-em-8-cidades-do-para-por-desastres-naturais-e-atinge-marca-de-109-municipios-afetados/",
-     "publicado_rss": "2026-12-10T10:01:15+00:00",
-     "visto_em": "2026-12-10T07:30:05-03:00",
-     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu, nesta quarta-feira (9), a situação de emergência em mais oito municípios do Pará atingidos por desastres."
-    },
-    {
-     "titulo": "Governo reconhece situação de emergência em oito cidades do Pará |…",
-     "veiculo": "Gazeta News Guarulhos",
-     "url": "https://gazetanewsguarulhos.com.br/governo-reconhece-situacao-de-emergencia-em-oito-cidades-do-para/",
-     "publicado_rss": "2026-12-10T03:04:31+00:00",
-     "visto_em": "2026-12-10T07:00:04-03:00",
-     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional reconheceu a situação de emergência em oito cidades paraenses atingidas por desastres naturais."
-    },
-    {
-     "titulo": "Governo reconhece emergência em mais oito cidades do Pará afetadas por desastres",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/governo-reconhece-emergencia-em-mais-oito-cidades-do-para-afetadas-por-desastres-1.1771837",
-     "publicado_rss": "2026-12-09T23:48:45+00:00",
-     "visto_em": "2026-12-09T22:30:06-03:00",
-     "evidencia": "Os municípios com reconhecimento por estiagem são: Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra."
-    },
-    {
-     "titulo": "Ministério da Integração reconhece situação de emergência em mais oito municípios do Pará",
-     "veiculo": "Fato Paulista",
-     "url": "https://fatopaulista.com.br/emergencia-governo-reconhece-mais-oito-cidades-do-para-afetadas-por/",
-     "publicado_rss": "2026-12-10T00:03:38+00:00",
-     "visto_em": "2026-12-09T21:30:06-03:00",
-     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu nesta quarta-feira (9) a situação de emergência em mais oito cidades paraenses afetadas por desastres."
-    },
-    {
-     "titulo": "Governo reconhece emergência em oito municípios do Pará afetados por desastres",
-     "veiculo": "YacoNews",
-     "url": "https://yaconews.com/geral/emergencia-em-oito-cidades-do-para-por-desastres/",
-     "publicado_rss": "2026-12-09T23:55:45+00:00",
-     "visto_em": "2026-12-09T21:00:05-03:00",
-     "evidencia": "Já as cidades de Baião e Itaituba tiveram a situação de emergência reconhecida devido a ocorrências de incêndios florestais."
-    },
-    {
-     "titulo": "Governo reconhece mais oito cidades do Pará afetadas por desastres",
-     "veiculo": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres",
-     "publicado_rss": "2026-12-09T23:16:00+00:00",
-     "visto_em": "2026-12-09T20:30:06-03:00",
-     "evidencia": "Os municípios com reconhecimento por estiagem são: Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra."
     }
    ]
   },
@@ -9052,6 +9196,336 @@
      "publicado_rss": "2026-12-07T20:45:51+00:00",
      "visto_em": "2026-12-07T18:00:06-03:00",
      "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu a situação de emergência em Conceição do Lago-Açu e Presidente Sarney, cidades do interior do Maranhão, por causa da estiagem."
+    }
+   ]
+  },
+  {
+   "id": "6abb2cbea412",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga 12 residências em Jacareí (SP)",
+   "resumo": "A chuva da noite de 9/12 alagou 12 residências em Jacareí, 10 na Rua Salvador, no bairro Rio Comprido, perto de um córrego, e duas no Parque dos Príncipes. A Defesa Civil não registrou feridos, desabrigados nem desalojados e presta atendimento às famílias.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Jacareí",
+   "uf": "SP",
+   "cod_ibge": "3524402",
+   "lat": -23.2989,
+   "lon": -45.9905,
+   "localizacao": "município",
+   "corpo_hidrico": "córrego que passa pelo bairro Rio Comprido",
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T09:30:05-03:00",
+   "atualizado_em": "2026-12-10T11:06:45-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Defesa Civil presta atendimento às famílias após chuva provocar alagamentos em 12 residências de Jacareí",
+     "veiculo": "AgoraVale",
+     "url": "https://agoravale.com.br/noticias/previsao-do-tempo/defesa-civil-presta-atendimento-as-familias-apos-chuva-provocar-alagamentos-em-12-residencias-de-jacarei",
+     "publicado_rss": "2026-12-10T12:52:25+00:00",
+     "visto_em": "2026-12-10T10:00:05-03:00",
+     "evidencia": "As fortes chuvas que atingiram Jacareí na noite de quarta-feira (9) provocaram alagamentos em 12 residências, mobilizando equipes da Defesa Civil municipal e da Assistência Social para atender os moradores afetados."
+    },
+    {
+     "titulo": "Chuva provoca alagamentos em casas em Jacareí",
+     "veiculo": "THMais",
+     "url": "https://thmais.com.br/cidades/vale/cotidiano-vale/chuva-provoca-alagamentos-em-casas-em-jacarei/",
+     "publicado_rss": "2026-12-10T12:13:24+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "As fortes chuvas registradas na noite de quarta-feira (9) provocaram alagamentos em 12 residências em Jacareí."
+    }
+   ]
+  },
+  {
+   "id": "875fdfed5a4a",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva causa alagamentos, enxurradas e destrói ponte em Andradas (MG)",
+   "resumo": "A chuva de 9/12 em Andradas registrou 40 mm, segundo a Defesa Civil, com alagamentos e enxurradas em vários pontos. Uma ponte no bairro Macuco foi destruída e três imóveis foram atingidos na região da Bauxita.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Andradas",
+   "uf": "MG",
+   "cod_ibge": "3102605",
+   "lat": -22.0758,
+   "lon": -46.5548,
+   "localizacao": "município",
+   "corpo_hidrico": "rio",
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T09:30:05-03:00",
+   "atualizado_em": "2026-12-10T11:04:42-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "[VÍDEO] Chuva forte volta a provocar alagamentos, enxurradas e destruir ponte Andradas",
+     "veiculo": "Portal da Cidade - Andradas / MG",
+     "url": "https://andradas.portaldacidade.com/noticias/cidade/video-chuva-forte-volta-a-provocar-alagamentos-enxurradas-e-destruir-ponte-andradas-5358",
+     "publicado_rss": "2026-12-10T12:00:00+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "No bairro Macuco, uma ponte que havia passado por reconstrução foi novamente destruída pela força da água."
+    }
+   ]
+  },
+  {
+   "id": "bd42f00a6ee6",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal com enxurrada em Agudos (SP) arrasta homem e derruba árvores",
+   "resumo": "Temporal de cerca de 24,5 mm em três horas provocou enxurrada em Agudos, onde um homem arrastado foi resgatado por vizinhos, além de acúmulo de água, queda de árvores e danos na rede elétrica. Em Botucatu um carro foi arrastado e em Ibitinga cerca de 100 árvores caíram, com pontos sem energia; não há registro oficial de feridos.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Agudos",
+   "uf": "SP",
+   "cod_ibge": "3500709",
+   "lat": -22.5719,
+   "lon": -49.1088,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-09T17:30:05-03:00",
+   "atualizado_em": "2026-12-10T11:04:38-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Homem é resgatado por vizinhos após ser arrastado por enxurrada durante temporal em Agudos",
+     "veiculo": "TV Paraguaçu",
+     "url": "https://www.tvparaguacu.com.br/noticia/23168/homem-e-resgatado-por-vizinhos-apos-ser-arrastado-por-enxurrada-durante-temporal-em-agudos",
+     "publicado_rss": "2026-12-10T12:05:10+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "Um homem foi resgatado por vizinhos depois de ser arrastado por uma enxurrada na Rua 15 de Novembro durante a forte chuva que atingiu Agudos (SP), na tarde desta quarta-feira (9)."
+    },
+    {
+     "titulo": "Homem é resgatado por vizinhos após ser arrastado por enxurrada em Agudos",
+     "veiculo": "www.jornalatitude.com.br",
+     "url": "https://www.jornalatitude.com.br/noticia/homem-e-resgatado-por-vizinhos-apos-ser-arrastado-por-enxurrada-em-agudos",
+     "publicado_rss": "2026-12-09T21:55:00+00:00",
+     "visto_em": "2026-12-09T19:30:05-03:00",
+     "evidencia": "Um homem foi resgatado por vizinhos na tarde desta quarta-feira (9) depois de ser arrastado por uma enxurrada na Rua 15 de Novembro, durante um forte temporal em Agudos."
+    },
+    {
+     "titulo": "Homem é resgatado por vizinhos após ser arrastado por enxurrada durante temporal em Agudos; VÍDEO",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/09/resgatado-apos-ser-arrastado-por-enxurrada-durante-temporal-em-agudos.ghtml",
+     "publicado_rss": "2026-12-09T19:57:07+00:00",
+     "visto_em": "2026-12-09T17:30:05-03:00",
+     "evidencia": "Não há informações sobre o estado de saúde dele."
+    }
+   ]
+  },
+  {
+   "id": "5b839f254c65",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Rio transborda e alaga Rio Branco do Ivaí (PR)",
+   "resumo": "Chuvas fortes em 09/12 causaram alagamentos em diferentes regiões de Rio Branco do Ivaí após transbordamento de rio, e o vice-prefeito disse que a cidade está toda alagada e que os danos foram significativos. Equipes municipais atuam nas ocorrências, com pelo menos dez bueiros entupidos.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Rio Branco do Ivaí",
+   "uf": "PR",
+   "cod_ibge": "4122172",
+   "lat": -24.3464,
+   "lon": -51.3363,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T21:30:06-03:00",
+   "atualizado_em": "2026-12-10T11:04:33-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Chuvas fortes alagam rodovias, interditam pontes e deixam comunidades isoladas",
+     "veiculo": "Cambira Notícias",
+     "url": "https://cambiranoticias.com.br/chuvas-fortes-alagam-rodovias-interditam-pontes-e-deixam-comunidades-isoladas/",
+     "publicado_rss": "2026-12-10T12:14:38+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "O grande volume de água alagou ruas, invadiu residências e atingiu outros imóveis."
+    },
+    {
+     "titulo": "Rio Branco do Ivaí sofre alagamentos após rio transbordar nesta quarta; veja fotos - TNOnline",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/vale-do-ivai/rio-branco-do-ivai-sofre-alagamentos-apos-rio-transbordar-nesta-quarta-veja-fotos-1180704",
+     "publicado_rss": "2026-12-09T23:51:29+00:00",
+     "visto_em": "2026-12-09T21:30:06-03:00",
+     "evidencia": "O município de Rio Branco do Ivaí (PR) registrou alagamentos em diferentes regiões após as fortes chuvas que atingiram o município nesta quarta-feira (09)."
+    }
+   ]
+  },
+  {
+   "id": "9b900259b42b",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga vias em Taubaté (SP) e bombeiros resgatam mãe e filho ilhados em carro",
+   "resumo": "A forte chuva de quarta-feira (9) causou pontos de alagamento em Taubaté, segundo a Defesa Civil. Bombeiros resgataram em segurança uma mulher e uma criança ilhadas em carro na Avenida Independência, e o túnel do Estoril ficou interditado no sentido Independência.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Taubaté",
+   "uf": "SP",
+   "cod_ibge": "3554102",
+   "lat": -23.0871,
+   "lon": -45.5024,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T21:30:06-03:00",
+   "atualizado_em": "2026-12-10T11:04:26-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "VÍDEO: Bombeiros resgatam mulher e criança em carro após alagamento, em Taubaté",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/video-bombeiros-resgatam-mulher-e-crianca-em-carro-apos-alagamento-em-taubate.ghtml",
+     "publicado_rss": "2026-12-10T11:38:17+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "Mãe e filho são resgatados após ficarem ilhados em alagamento, em Taubaté"
+    },
+    {
+     "titulo": "Alagamentos recorrentes no túnel do Estoril provocam mudanças no trânsito e obrigam motoristas a buscar rotas alternativas em Taubaté",
+     "veiculo": "T7news",
+     "url": "https://t7news.com.br/noticia/alagamentos-recorrentes-no-tunel-do-estoril-provocam-mudancas-no-transito-e-obrigam-motoristas-a-buscar-rotas-alternativas-em-taubate",
+     "publicado_rss": "2026-12-10T00:04:00+00:00",
+     "visto_em": "2026-12-09T21:30:06-03:00",
+     "evidencia": "Com o acúmulo de água, a passagem pelo túnel ficou completamente comprometida, impedindo o tráfego no sentido Independência."
+    }
+   ]
+  },
+  {
+   "id": "73a9bf6d2b3a",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "ETA de Bauru (SP) pausa por turbidez do Rio Batalha e bairros têm risco de falta de água",
+   "resumo": "A alta turbidez do Rio Batalha após chuvas fez o DAE pausar a ETA em 7/12 e novamente na madrugada de 10/12. A captação foi parcialmente retomada, mas os reservatórios estão baixos e há risco de oscilação ou falta de água em dezenas de bairros, com normalização gradativa prevista.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Bauru",
+   "uf": "SP",
+   "cod_ibge": "3506003",
+   "lat": -22.254,
+   "lon": -49.1261,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Batalha",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T19:00:06-03:00",
+   "atualizado_em": "2026-12-10T11:04:12-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "JCNET: Volume de chuva em Bauru afeta abastecimento em vários bairros",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/bauru/noticias/3024413/bauru-e-regiao/2026/12/volume-de-chuva-em-bauru-afeta-abastecimento-em-varios-bairros",
+     "publicado_rss": "2026-12-10T11:48:21+00:00",
+     "visto_em": "2026-12-10T09:00:05-03:00",
+     "evidencia": "A alta turbidez na lagoa de captação do Rio Batalha, provocada pelas chuvas da tarde de quarta-feira (9), obrigou o Departamento de Água e Esgoto (DAE) a pausar temporariamente a Estação de Tratamento de Água (ETA) durante a madrugada desta quinta-feira (10)."
+    },
+    {
+     "titulo": "JCNET: Após chuvas, 14 bairros de Bauru têm alerta de falta de água",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/bauru/noticias/3023788/bauru-e-regiao/2026/12/apos-chuvas-14-bairros-de-bauru-tem-alerta-de-falta-de-agua",
+     "publicado_rss": "2026-12-07T21:30:59+00:00",
+     "visto_em": "2026-12-07T19:00:06-03:00",
+     "evidencia": "A unidade interrompeu o tratamento durante a madrugada devido à alta turbidez do Rio Batalha, provocada pelas chuvas dos últimos dias."
     }
    ]
   },
@@ -10891,53 +11365,6 @@
    ]
   },
   {
-   "id": "5b839f254c65",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Rio transborda e alaga Rio Branco do Ivaí (PR)",
-   "resumo": "Chuvas fortes em 09/12 causaram alagamentos em diferentes regiões de Rio Branco do Ivaí após transbordamento de rio, e o vice-prefeito disse que a cidade está toda alagada e que os danos foram significativos. Equipes municipais atuam nas ocorrências, com pelo menos dez bueiros entupidos.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Rio Branco do Ivaí",
-   "uf": "PR",
-   "cod_ibge": "4122172",
-   "lat": -24.3464,
-   "lon": -51.3363,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T21:30:06-03:00",
-   "atualizado_em": "2026-12-10T08:33:22-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Rio Branco do Ivaí sofre alagamentos após rio transbordar nesta quarta; veja fotos - TNOnline",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/vale-do-ivai/rio-branco-do-ivai-sofre-alagamentos-apos-rio-transbordar-nesta-quarta-veja-fotos-1180704",
-     "publicado_rss": "2026-12-09T23:51:29+00:00",
-     "visto_em": "2026-12-09T21:30:06-03:00",
-     "evidencia": "O município de Rio Branco do Ivaí (PR) registrou alagamentos em diferentes regiões após as fortes chuvas que atingiram o município nesta quarta-feira (09)."
-    }
-   ]
-  },
-  {
    "id": "4d369ed20328",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -11177,61 +11604,6 @@
      "publicado_rss": "2026-12-09T22:06:55+00:00",
      "visto_em": "2026-12-09T19:30:05-03:00",
      "evidencia": "já há registros concretos do avanço das águas sobre instalações situadas nas proximidades da margem do rio."
-    }
-   ]
-  },
-  {
-   "id": "bd42f00a6ee6",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal com enxurrada em Agudos (SP) arrasta homem e derruba árvores",
-   "resumo": "Temporal de cerca de 24,5 mm em três horas provocou enxurrada em Agudos, onde um homem arrastado foi resgatado por vizinhos, além de acúmulo de água, queda de árvores e danos na rede elétrica. Em Botucatu um carro foi arrastado e em Ibitinga cerca de 100 árvores caíram, com pontos sem energia; não há registro oficial de feridos.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Agudos",
-   "uf": "SP",
-   "cod_ibge": "3500709",
-   "lat": -22.5719,
-   "lon": -49.1088,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-09T17:30:05-03:00",
-   "atualizado_em": "2026-12-10T07:34:19-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Homem é resgatado por vizinhos após ser arrastado por enxurrada em Agudos",
-     "veiculo": "www.jornalatitude.com.br",
-     "url": "https://www.jornalatitude.com.br/noticia/homem-e-resgatado-por-vizinhos-apos-ser-arrastado-por-enxurrada-em-agudos",
-     "publicado_rss": "2026-12-09T21:55:00+00:00",
-     "visto_em": "2026-12-09T19:30:05-03:00",
-     "evidencia": "Um homem foi resgatado por vizinhos na tarde desta quarta-feira (9) depois de ser arrastado por uma enxurrada na Rua 15 de Novembro, durante um forte temporal em Agudos."
-    },
-    {
-     "titulo": "Homem é resgatado por vizinhos após ser arrastado por enxurrada durante temporal em Agudos; VÍDEO",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/09/resgatado-apos-ser-arrastado-por-enxurrada-durante-temporal-em-agudos.ghtml",
-     "publicado_rss": "2026-12-09T19:57:07+00:00",
-     "visto_em": "2026-12-09T17:30:05-03:00",
-     "evidencia": "Não há informações sobre o estado de saúde dele."
     }
    ]
   },
@@ -14237,53 +14609,6 @@
    ]
   },
   {
-   "id": "73a9bf6d2b3a",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "ETA Batalha opera reduzida e 14 bairros de Bauru (SP) têm risco de falta de água",
-   "resumo": "A ETA Batalha, em Bauru, interrompeu o tratamento na madrugada de segunda (7) por alta turbidez do Rio Batalha após as chuvas e retomou a operação com capacidade reduzida. O DAE alerta para risco de oscilações e desabastecimento em pelo menos 14 bairros e prevê retorno gradativo do fornecimento.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Bauru",
-   "uf": "SP",
-   "cod_ibge": "3506003",
-   "lat": -22.254,
-   "lon": -49.1261,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Batalha",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T19:00:06-03:00",
-   "atualizado_em": "2026-12-08T07:08:30-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "JCNET: Após chuvas, 14 bairros de Bauru têm alerta de falta de água",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/bauru/noticias/3023788/bauru-e-regiao/2026/12/apos-chuvas-14-bairros-de-bauru-tem-alerta-de-falta-de-agua",
-     "publicado_rss": "2026-12-07T21:30:59+00:00",
-     "visto_em": "2026-12-07T19:00:06-03:00",
-     "evidencia": "A unidade interrompeu o tratamento durante a madrugada devido à alta turbidez do Rio Batalha, provocada pelas chuvas dos últimos dias."
-    }
-   ]
-  },
-  {
    "id": "277cadb00acb",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -15214,53 +15539,6 @@
      "publicado_rss": "2026-12-07T14:23:00+00:00",
      "visto_em": "2026-12-07T11:30:06-03:00",
      "evidencia": "Durante a madrugada, um trecho da avenida XV de Agosto precisou ser temporariamente interditado em razão de um alagamento."
-    }
-   ]
-  },
-  {
-   "id": "71594943a666",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Rio Preto e represa transbordam e alagam vias em São José do Rio Preto, Nova Granada e Cedral (SP)",
-   "resumo": "A chuva forte da madrugada de segunda (7) fez o rio Preto transbordar na região Norte de São José do Rio Preto e a represa municipal de Nova Granada transbordar. A água tomou parte do anel viário no bairro Duas Vendas e atingiu trecho da rodovia João Neves, em Cedral.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "São José do Rio Preto",
-   "uf": "SP",
-   "cod_ibge": "3549805",
-   "lat": -20.7972,
-   "lon": -49.3581,
-   "localizacao": "município",
-   "corpo_hidrico": "rio Preto",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
-   "atualizado_em": "2026-12-07T10:34:40-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Chuva forte faz rio e represa transbordarem e provoca alagamentos na região",
-     "veiculo": "Gazeta do Interior",
-     "url": "https://gazetainterior.com.br/m/chuva-forte-faz-rio-e-represa-transbordarem-e-provoca-alagamentos-na-regiao.Vadr0",
-     "publicado_rss": "2026-12-07T13:13:34+00:00",
-     "visto_em": "2026-12-07T10:30:05-03:00",
-     "evidencia": "A chuva forte da madrugada desta segunda-feira (07/12/2026) fez o rio Preto transbordar na região Norte de São José do Rio Preto (SP) e provocou alagamentos em cidades da região."
     }
    ]
   },
@@ -16467,100 +16745,6 @@
    ]
   },
   {
-   "id": "83fcc84bf4c7",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva forte provoca alagamentos e abre cratera em Nova Esperança",
-   "resumo": "Chuva de mais de 40 mm em uma hora, entre 17h e 18h de domingo (6), causou alagamentos na Avenida Brasil, abriu cratera na Rua Emiliano Perneta e derrubou parte do muro do batalhão da PM. A Prefeitura já iniciou o reparo no trecho da cratera.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Nova Esperança",
-   "uf": null,
-   "cod_ibge": null,
-   "lat": null,
-   "lon": null,
-   "localizacao": "sem localização",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
-   "atualizado_em": "2026-12-07T10:35:22-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Chuva de mais de 40 milímetros em uma hora provoca alagamentos e abre cratera em Nova Esperança",
-     "veiculo": "Pinga Fogo Notícias",
-     "url": "https://www.pingafogo.com.br/noticias/chuva-de-mais-de-40-milimetros-em-uma-hora-provoca-alagamentos-e-abre-cratera-em-nova-esperanca",
-     "publicado_rss": "2026-12-07T13:02:00+00:00",
-     "visto_em": "2026-12-07T10:30:05-03:00",
-     "evidencia": "A forte chuva que atingiu Nova Esperança no fim da tarde deste domingo (6) provocou alagamentos e danos em diferentes pontos da cidade."
-    }
-   ]
-  },
-  {
-   "id": "b069af5de6b9",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva de 55 mm faz córregos transbordarem e alagar bairros em Dourados (MS)",
-   "resumo": "A chuva de 55 mm no domingo (6) fez os córregos Laranja Doce e Engano transbordarem, alagou ruas e invadiu casas em Dourados. A Defesa Civil diz que não precisou remover famílias e continua o levantamento dos danos nesta segunda-feira (7).",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Dourados",
-   "uf": "MS",
-   "cod_ibge": "5003702",
-   "lat": -22.1449,
-   "lon": -54.8389,
-   "localizacao": "município",
-   "corpo_hidrico": "Córrego Laranja Doce; Córrego Engano",
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
-   "atualizado_em": "2026-12-07T10:35:14-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Chuva de 55 milímetros causa alagamentos em bairros e chácaras de Dourados",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/chuva-de-55-milimetros-causa-alagamentos-em-bairros-e-chacaras-de-dourados",
-     "publicado_rss": "2026-12-07T12:21:00+00:00",
-     "visto_em": "2026-12-07T10:30:05-03:00",
-     "evidencia": "A chuva forte que atingiu Dourados neste domingo (6) provocou o transbordamento de córregos, alagou ruas e invadiu casas em diferentes regiões do município."
-    }
-   ]
-  },
-  {
    "id": "da206c5a8f7a",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -17269,42 +17453,42 @@
   }
  ],
  "contagem": {
-  "publicados": 203,
-  "em_acompanhamento": 28,
+  "publicados": 204,
+  "em_acompanhamento": 27,
   "aguardando": 48
  },
  "rodada": {
-  "ultima_rodada": "2026-12-10T10:30:04-03:00",
+  "ultima_rodada": "2026-12-10T11:00:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 127,
-   "itens_unicos": 102,
+   "itens_brutos": 133,
+   "itens_unicos": 96,
    "completa": true,
-   "novos": 23,
-   "descartes_filtro": 3
+   "novos": 25,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
    "na_fila": 40,
-   "passaram_passo1": 31,
-   "lidas_passo2": 31,
-   "eventos_extraidos": 30,
-   "eventos_decididos": 7,
-   "pendentes": 91,
-   "custo_rodada_usd": 0.087951,
+   "passaram_passo1": 30,
+   "lidas_passo2": 30,
+   "eventos_extraidos": 23,
+   "eventos_decididos": 10,
+   "pendentes": 76,
+   "custo_rodada_usd": 0.112403,
    "chamadas": 40,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.016619,
-    "claude-sonnet-5-5": 0.071332
+    "claude-haiku-5-5": 0.014744,
+    "claude-sonnet-5-5": 0.097659
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.7137,
-  "mes_usd": 8.0924,
+  "hoje_usd": 0.8261,
+  "mes_usd": 8.2048,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
