@@ -1,31 +1,33 @@
 {
- "ultima_rodada": "2026-12-10T11:30:06-03:00",
+ "ultima_rodada": "2026-12-10T12:00:05-03:00",
  "janela_horas": 2,
  "ultima_coleta_completa": "2026-12-10T11:30:06-03:00",
- "duracao_s": 409,
+ "duracao_s": 471,
  "coleta": {
   "janela_horas": 2,
-  "buscas": 35,
-  "itens_brutos": 146,
-  "itens_unicos": 104,
-  "completa": true,
-  "novos": 34,
-  "descartes_filtro": 4
+  "buscas": 34,
+  "itens_brutos": 131,
+  "itens_unicos": 98,
+  "completa": false,
+  "novos": 25,
+  "descartes_filtro": 6
  },
  "triagem": {
   "executada": true,
   "na_fila": 40,
-  "passaram_passo1": 33,
-  "lidas_passo2": 33,
-  "eventos_extraidos": 31,
-  "eventos_decididos": 8,
-  "pendentes": 70,
-  "custo_rodada_usd": 0.077413,
-  "chamadas": 41,
+  "passaram_passo1": 28,
+  "lidas_passo2": 28,
+  "eventos_extraidos": 26,
+  "eventos_decididos": 11,
+  "pendentes": 55,
+  "custo_rodada_usd": 0.125254,
+  "chamadas": 39,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.018488,
-   "claude-sonnet-5-5": 0.058925
+   "claude-haiku-5-5": 0.019964,
+   "claude-sonnet-5-5": 0.10529
   }
  },
- "avisos": []
+ "avisos": [
+  "busca '\"transbordamento\" rio': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+ ]
 }
