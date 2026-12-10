@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T12:38:10-03:00",
+ "gerado_em": "2026-12-10T13:06:26-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,96 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "908f75d680cc",
+   "secao": "agua_barragens",
+   "tipo_evento": "barragem",
+   "titulo": "Rompimento de barragem em represa deixa gestante desaparecida entre Ivaté e Icaraíma (PR)",
+   "resumo": "Segundo informações preliminares dos bombeiros, o rompimento da barragem de uma represa provocou enxurrada que arrastou uma caminhonete na madrugada de quarta-feira (9), entre Ivaté e Icaraíma. Uma mulher de 37 anos, grávida de 26 semanas, está desaparecida e as buscas continuam; um homem que estava no veículo escapou.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Ivaté",
+   "uf": "PR",
+   "cod_ibge": "4111555",
+   "lat": -23.354,
+   "lon": -53.4244,
+   "localizacao": "município",
+   "corpo_hidrico": "represa",
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 1,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": true,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T14:00:05-03:00",
+   "atualizado_em": "2026-12-10T13:06:05-03:00",
+   "outros_locais": [
+    "Umuarama",
+    "Icaraíma"
+   ],
+   "n_fontes": 6,
+   "n_veiculos": 6,
+   "fonte_unica": false,
+   "com_evidencia": 6,
+   "com_texto": 6,
+   "fontes": [
+    {
+     "titulo": "A enxurrada arrastou a caminhonete",
+     "veiculo": "NP Expresso",
+     "url": "https://npexpresso.com.br/geral/a-enxurrada-arrastou-a-caminhonete",
+     "publicado_rss": "2026-12-10T15:23:59+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "Os bombeiros acessaram uma caminhonete arrastada pela correnteza na PR-082, mas não encontraram Andiara Dal Pizzol, de 37 anos, no interior do veículo."
+    },
+    {
+     "titulo": "Grávida de SC é encontrada morta após barragem romper e enxurrada arrastar caminhonete no Paraná",
+     "veiculo": "Jornal Razão",
+     "url": "https://jornalrazao.com/seguranca/andiara-dal-pizzol-concordia-gestante-encontrada-morta-enxurrada-parana",
+     "publicado_rss": "2026-12-10T12:17:44+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "Andiara Dal Pizzol, de 37 anos, natural de Concórdia, no Oeste de Santa Catarina, foi encontrada sem vida no Noroeste do Paraná, segundo familiares e amigos próximos."
+    },
+    {
+     "titulo": "Bombeiro fala sobre buscas por concordiense desaparecida ao ser levada pela enchente",
+     "veiculo": "Atual FM",
+     "url": "https://atualfm.com.br/bombeiro-fala-sobre-buscas-por-concordiense-desaparecida-ao-ser-levada-pela-enchente/",
+     "publicado_rss": "2026-12-09T20:02:22+00:00",
+     "visto_em": "2026-12-09T17:30:05-03:00",
+     "evidencia": "A enxurrada arrastou a caminhonete durante a madrugada."
+    },
+    {
+     "titulo": "Grávida de 26 semanas desaparece após rompimento de barragem na região",
+     "veiculo": "Portal da Cidade - Cruzeiro do Oeste / PR",
+     "url": "https://cruzeirodooeste.portaldacidade.com/noticias/regiao/gravida-de-26-semanas-desaparece-apos-rompimento-de-barragem-na-regiao-5216",
+     "publicado_rss": "2026-12-09T16:50:00+00:00",
+     "visto_em": "2026-12-09T14:00:05-03:00",
+     "evidencia": "após o rompimento da barragem de uma represa nas proximidades"
+    },
+    {
+     "titulo": "Bombeiros buscam gestante após enxurrada no Paraná",
+     "veiculo": "aRede",
+     "url": "https://arede.info/cotidiano/698493/bombeiros-buscam-gestante-apos-enxurrada-no-parana",
+     "publicado_rss": "2026-12-09T16:19:58+00:00",
+     "visto_em": "2026-12-09T14:00:05-03:00",
+     "evidencia": "Mulher de 37 anos estava em caminhonete atingida por enxurrada após rompimento de barragem."
+    },
+    {
+     "titulo": "Temporal provoca alagamentos, bloqueia estradas e arrasta veículos em Umuarama e região",
+     "veiculo": "OBemdito",
+     "url": "https://obemdito.com.br/noticia/479792/temporal-provoca-alagamentos-bloqueia-estradas-e-arrasta-veiculos-em-umuarama-e-regiao",
+     "publicado_rss": "2026-12-07T14:29:00+00:00",
+     "visto_em": "2026-12-07T12:00:05-03:00",
+     "evidencia": "Pelo menos 12 veículos foram arrastados pela força da água, sendo o Jardim Ouro Branco uma das regiões mais afetadas."
+    }
+   ]
+  },
   {
    "id": "bfce7d191e03",
    "secao": "desastres",
@@ -36,16 +126,40 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-10T12:37:14-03:00",
+   "atualizado_em": "2026-12-10T13:05:25-03:00",
    "outros_locais": [
     "Ivaté"
    ],
-   "n_fontes": 50,
-   "n_veiculos": 33,
+   "n_fontes": 55,
+   "n_veiculos": 36,
    "fonte_unica": false,
-   "com_evidencia": 48,
-   "com_texto": 49,
+   "com_evidencia": 53,
+   "com_texto": 54,
    "fontes": [
+    {
+     "titulo": "Corpo de grávida desaparecida em temporal é encontrado; Paraná soma 14 vítimas das chuvas em 2026",
+     "veiculo": "Bem Paraná",
+     "url": "https://www.bemparana.com.br/noticias/parana/gravida-parana-vitimas-temporais/",
+     "publicado_rss": "2026-12-10T15:05:00+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "O corpo da mulher grávida, de 37 anos, desaparecida durante temporal da última terça-feira, 8 de dezembro, em Ivaté, Noroeste do Paraná, foi encontrado no final desta manhã de quinta-feira, 10 de dezembro."
+    },
+    {
+     "titulo": "Grávida de 26 semanas continua desaparecida após enxurrada no PR",
+     "veiculo": "Tarobá",
+     "url": "https://taroba.com.br/noticias/cidade/gravida-de-26-semanas-continua-desaparecida-apos-enxurrada-no-pr",
+     "publicado_rss": "2026-12-10T13:52:00+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "Uma mulher grávida de 26 semanas continua desaparecida após a caminhonete em que estava ser arrastada por uma enxurrada entre Ivaté e Icaraíma, no Noroeste do Paraná."
+    },
+    {
+     "titulo": "Corpo de mulher grávida desaparecida após queda de ponte é encontrado no Paraná",
+     "veiculo": "Rádio Paiquerê FM 98.9",
+     "url": "https://paiquerefm.com.br/corpo-de-mulher-gravida-desaparecida-apos-queda-de-ponte-e-encontrado-no-parana/",
+     "publicado_rss": "2026-12-10T15:12:00+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "Com o aumento do volume de água, uma barragem rompeu e uma caminhonete que passava pelo trecho foi arrastada."
+    },
     {
      "titulo": "Corpo de gestante desaparecida após enxurrada na PR-082 é encontrado em Ivaté",
      "veiculo": "Portal da Cidade - Umuarama / PR",
@@ -61,6 +175,22 @@
      "publicado_rss": "2026-12-10T14:29:00+00:00",
      "visto_em": "2026-12-10T12:00:05-03:00",
      "evidencia": "O corpo da engenheira civil Andiara Dal Pizzol, de 37 anos, moradora de Concórdia, no Oeste de Santa Catarina, foi encontrado na manhã desta quinta-feira (10)"
+    },
+    {
+     "titulo": "Corpo de grávida desaparecida após ser arrastada por enxurrada é encontrado em Ivaté",
+     "veiculo": "Banda B",
+     "url": "https://www.bandab.com.br/noticias-parana/corpo-de-gravida-desaparecida-apos-ser-arrastada-por-enxurrada-e-encontrado-em-ivate/",
+     "publicado_rss": "2026-12-10T14:36:00+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "A força da água arrastou a caminhonete durante o rompimento de uma barragem de represa nas proximidades."
+    },
+    {
+     "titulo": "Localizado o corpo de gestante que estava desaparecida após caminhonete ser arrastada por enxurrada no Paraná",
+     "veiculo": "GMC Online",
+     "url": "https://gmconline.com.br/noticias/parana/localizado-o-corpo-de-gestante-que-estava-desaparecida-apos-caminhonete-ser-arrastada-por-enxurrada-no-parana/",
+     "publicado_rss": "2026-12-10T14:46:00+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "Foi localizado o corpo de Andiara Dal Pizzol, de 37 anos, que estava desaparecida após uma caminhonete ser arrastada por uma enxurrada na região entre Ivaté e Icaraíma."
     },
     {
      "titulo": "Encontrado corpo de Andiara Dal Pizzol, gestante arrastada por enxurrada na rodovia PR-082",
@@ -449,6 +579,109 @@
    ]
   },
   {
+   "id": "6c9e6c045f4c",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Adolescente morre arrastado por enxurrada em córrego de Pérola (PR)",
+   "resumo": "Adolescente de 16 anos foi arrastado pela correnteza de um córrego durante forte temporal na tarde de terça-feira (8), em Pérola. O corpo foi encontrado sem vida na manhã de quarta-feira (9), preso entre galhadas.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Pérola",
+   "uf": "PR",
+   "cod_ibge": "4118907",
+   "lat": -23.8325,
+   "lon": -53.7063,
+   "localizacao": "município",
+   "corpo_hidrico": "córrego",
+   "data_evento": "2026-12-08",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
+   "atualizado_em": "2026-12-10T13:04:28-03:00",
+   "outros_locais": null,
+   "n_fontes": 8,
+   "n_veiculos": 8,
+   "fonte_unica": false,
+   "com_evidencia": 8,
+   "com_texto": 8,
+   "fontes": [
+    {
+     "titulo": "Grávida desaparece em temporal que deixou adolescente morto no Paraná",
+     "veiculo": "DOL",
+     "url": "https://dol.com.br/noticias/brasil/970701/gravida-desaparece-em-temporal-que-deixou-adolescente-morto-no-parana",
+     "publicado_rss": "2026-12-10T14:25:39+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "Um adolescente de 16 anos morreu após ser levado pela correnteza de um riacho em Pérola, no Noroeste do estado"
+    },
+    {
+     "titulo": "Grávida desaparece e adolescente morre após fortes chuvas no Paraná",
+     "veiculo": "Canoinhas Online",
+     "url": "https://canoinhasonline.com.br/2026/12/gravida-desaparece-e-adolescente-morre-apos-fortes-chuvas-no-parana.html",
+     "publicado_rss": "2026-12-09T23:12:13+00:00",
+     "visto_em": "2026-12-09T20:30:06-03:00",
+     "evidencia": "Na mesma região, houve o rompimento de uma barragem, e a força da enxurrada arrastou uma caminhonete onde estava uma mulher grávida."
+    },
+    {
+     "titulo": "Adolescente de 16 anos morre e grávida desaparece após fortes chuvas no Paraná",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sul/pr/adolescente-de-16-anos-morre-e-gravida-desaparece-apos-fortes-chuvas-no-parana/",
+     "publicado_rss": "2026-12-09T20:13:39+00:00",
+     "visto_em": "2026-12-09T17:30:05-03:00",
+     "evidencia": "Nessa terça (8), um adolescente de 16 anos morreu após ser levado pela correnteza de um riacho no município de Pérola."
+    },
+    {
+     "titulo": "Paraná - Grávida desaparece e adolescente morre após fortes chuvas derrubarem pontes e causarem enxurradas",
+     "veiculo": "Portal Guaíra",
+     "url": "https://portalguaira.com/parana-gravida-desaparece-e-adolescente-morre-apos-fortes-chuvas-derrubarem-pontes-e-causarem-enxurradas",
+     "publicado_rss": "2026-12-09T19:25:00+00:00",
+     "visto_em": "2026-12-09T17:00:06-03:00",
+     "evidencia": "o corpo de Vinícius foi encontrado a 200 metros de distância, por volta das 6h desta quarta-feira."
+    },
+    {
+     "titulo": "Adolescente morre em enxurrada em Pérola e gestante segue desaparecida após chuvas no Noroeste do Paraná",
+     "veiculo": "Folha de Curitiba",
+     "url": "https://folhadecuritiba.com.br/adolescente-enxurrada-perola-gestante-desaparecida/",
+     "publicado_rss": "2026-12-09T18:01:40+00:00",
+     "visto_em": "2026-12-09T16:00:05-03:00",
+     "evidencia": "Um adolescente de 16 anos morreu após ser arrastado pela enxurrada em Pérola, no Noroeste do Paraná, e uma gestante de 37 anos segue desaparecida"
+    },
+    {
+     "titulo": "Adolescente de 16 anos arrastado por enxurrada é encontrado sem vida em Pérola",
+     "veiculo": "Portal da Cidade - Cruzeiro do Oeste / PR",
+     "url": "https://cruzeirodooeste.portaldacidade.com/noticias/regiao/adolescente-de-16-anos-arrastado-por-enxurrada-e-encontrado-sem-vida-em-perola-1131",
+     "publicado_rss": "2026-12-09T16:10:00+00:00",
+     "visto_em": "2026-12-09T13:30:07-03:00",
+     "evidencia": "Adolescente de 16 anos arrastado por enxurrada é encontrado sem vida em Pérola"
+    },
+    {
+     "titulo": "Grávida desaparece e adolescente morre após fortes chuvas no Paraná derrubarem pontes e causarem enxurradas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/09/chuvas-parana-quedas-pontes.ghtml",
+     "publicado_rss": "2026-12-09T15:54:04+00:00",
+     "visto_em": "2026-12-09T13:30:07-03:00",
+     "evidencia": "As fortes chuvas no Paraná, entre esta terça (8) e quarta-feira (9), causaram a morte de um adolescente de 16 anos, a queda de duas pontes, o desaparecimento de uma pessoa e enxurradas."
+    },
+    {
+     "titulo": "Corpo de adolescente de 16 anos arrastado por enxurrada é encontrado em Pérola",
+     "veiculo": "Portal da Cidade - Umuarama / PR",
+     "url": "https://umuarama.portaldacidade.com/noticias/regiao/perola/corpo-de-adolescente-de-16-anos-arrastado-por-enxurrada-e-encontrado-em-perola-2522",
+     "publicado_rss": "2026-12-09T11:25:00+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "O corpo de um adolescente de 16 anos, que estava desaparecido desde a tarde de terça-feira (8), foi encontrado na manhã desta quarta-feira (9)"
+    }
+   ]
+  },
+  {
    "id": "a7bf8dec29e9",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -620,88 +853,6 @@
      "publicado_rss": "2026-12-09T11:58:00+00:00",
      "visto_em": "2026-12-09T11:00:07-03:00",
      "evidencia": "Rua Inácio Tomé (Cantinho do Céu): imóveis em cota mais baixa foram invadidos pela água, resultando em perdas materiais."
-    }
-   ]
-  },
-  {
-   "id": "908f75d680cc",
-   "secao": "agua_barragens",
-   "tipo_evento": "barragem",
-   "titulo": "Rompimento de barragem em represa deixa gestante desaparecida entre Ivaté e Icaraíma (PR)",
-   "resumo": "Segundo informações preliminares dos bombeiros, o rompimento da barragem de uma represa provocou enxurrada que arrastou uma caminhonete na madrugada de quarta-feira (9), entre Ivaté e Icaraíma. Uma mulher de 37 anos, grávida de 26 semanas, está desaparecida e as buscas continuam; um homem que estava no veículo escapou.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Ivaté",
-   "uf": "PR",
-   "cod_ibge": "4111555",
-   "lat": -23.354,
-   "lon": -53.4244,
-   "localizacao": "município",
-   "corpo_hidrico": "represa",
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 1,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": true,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T14:00:05-03:00",
-   "atualizado_em": "2026-12-10T11:07:22-03:00",
-   "outros_locais": [
-    "Umuarama",
-    "Icaraíma"
-   ],
-   "n_fontes": 5,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "Grávida de SC é encontrada morta após barragem romper e enxurrada arrastar caminhonete no Paraná",
-     "veiculo": "Jornal Razão",
-     "url": "https://jornalrazao.com/seguranca/andiara-dal-pizzol-concordia-gestante-encontrada-morta-enxurrada-parana",
-     "publicado_rss": "2026-12-10T12:17:44+00:00",
-     "visto_em": "2026-12-10T09:30:05-03:00",
-     "evidencia": "Andiara Dal Pizzol, de 37 anos, natural de Concórdia, no Oeste de Santa Catarina, foi encontrada sem vida no Noroeste do Paraná, segundo familiares e amigos próximos."
-    },
-    {
-     "titulo": "Bombeiro fala sobre buscas por concordiense desaparecida ao ser levada pela enchente",
-     "veiculo": "Atual FM",
-     "url": "https://atualfm.com.br/bombeiro-fala-sobre-buscas-por-concordiense-desaparecida-ao-ser-levada-pela-enchente/",
-     "publicado_rss": "2026-12-09T20:02:22+00:00",
-     "visto_em": "2026-12-09T17:30:05-03:00",
-     "evidencia": "A enxurrada arrastou a caminhonete durante a madrugada."
-    },
-    {
-     "titulo": "Grávida de 26 semanas desaparece após rompimento de barragem na região",
-     "veiculo": "Portal da Cidade - Cruzeiro do Oeste / PR",
-     "url": "https://cruzeirodooeste.portaldacidade.com/noticias/regiao/gravida-de-26-semanas-desaparece-apos-rompimento-de-barragem-na-regiao-5216",
-     "publicado_rss": "2026-12-09T16:50:00+00:00",
-     "visto_em": "2026-12-09T14:00:05-03:00",
-     "evidencia": "após o rompimento da barragem de uma represa nas proximidades"
-    },
-    {
-     "titulo": "Bombeiros buscam gestante após enxurrada no Paraná",
-     "veiculo": "aRede",
-     "url": "https://arede.info/cotidiano/698493/bombeiros-buscam-gestante-apos-enxurrada-no-parana",
-     "publicado_rss": "2026-12-09T16:19:58+00:00",
-     "visto_em": "2026-12-09T14:00:05-03:00",
-     "evidencia": "Mulher de 37 anos estava em caminhonete atingida por enxurrada após rompimento de barragem."
-    },
-    {
-     "titulo": "Temporal provoca alagamentos, bloqueia estradas e arrasta veículos em Umuarama e região",
-     "veiculo": "OBemdito",
-     "url": "https://obemdito.com.br/noticia/479792/temporal-provoca-alagamentos-bloqueia-estradas-e-arrasta-veiculos-em-umuarama-e-regiao",
-     "publicado_rss": "2026-12-07T14:29:00+00:00",
-     "visto_em": "2026-12-07T12:00:05-03:00",
-     "evidencia": "Pelo menos 12 veículos foram arrastados pela força da água, sendo o Jardim Ouro Branco uma das regiões mais afetadas."
     }
    ]
   },
@@ -1107,101 +1258,6 @@
      "publicado_rss": "2026-12-10T00:23:27+00:00",
      "visto_em": "2026-12-09T22:30:06-03:00",
      "evidencia": "Na região não houve registro de feridos, mas uma gestante de 37 anos desapareceu após uma caminhonete ser arrastada pela enxurrada na região de Serra Dourada"
-    }
-   ]
-  },
-  {
-   "id": "6c9e6c045f4c",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Adolescente morre arrastado por enxurrada em córrego de Pérola (PR)",
-   "resumo": "Adolescente de 16 anos foi arrastado pela correnteza de um córrego durante forte temporal na tarde de terça-feira (8), em Pérola. O corpo foi encontrado sem vida na manhã de quarta-feira (9), preso entre galhadas.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Pérola",
-   "uf": "PR",
-   "cod_ibge": "4118907",
-   "lat": -23.8325,
-   "lon": -53.7063,
-   "localizacao": "município",
-   "corpo_hidrico": "córrego",
-   "data_evento": "2026-12-08",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-10T08:05:33-03:00",
-   "outros_locais": null,
-   "n_fontes": 7,
-   "n_veiculos": 7,
-   "fonte_unica": false,
-   "com_evidencia": 7,
-   "com_texto": 7,
-   "fontes": [
-    {
-     "titulo": "Grávida desaparece e adolescente morre após fortes chuvas no Paraná",
-     "veiculo": "Canoinhas Online",
-     "url": "https://canoinhasonline.com.br/2026/12/gravida-desaparece-e-adolescente-morre-apos-fortes-chuvas-no-parana.html",
-     "publicado_rss": "2026-12-09T23:12:13+00:00",
-     "visto_em": "2026-12-09T20:30:06-03:00",
-     "evidencia": "Na mesma região, houve o rompimento de uma barragem, e a força da enxurrada arrastou uma caminhonete onde estava uma mulher grávida."
-    },
-    {
-     "titulo": "Adolescente de 16 anos morre e grávida desaparece após fortes chuvas no Paraná",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/sul/pr/adolescente-de-16-anos-morre-e-gravida-desaparece-apos-fortes-chuvas-no-parana/",
-     "publicado_rss": "2026-12-09T20:13:39+00:00",
-     "visto_em": "2026-12-09T17:30:05-03:00",
-     "evidencia": "Nessa terça (8), um adolescente de 16 anos morreu após ser levado pela correnteza de um riacho no município de Pérola."
-    },
-    {
-     "titulo": "Paraná - Grávida desaparece e adolescente morre após fortes chuvas derrubarem pontes e causarem enxurradas",
-     "veiculo": "Portal Guaíra",
-     "url": "https://portalguaira.com/parana-gravida-desaparece-e-adolescente-morre-apos-fortes-chuvas-derrubarem-pontes-e-causarem-enxurradas",
-     "publicado_rss": "2026-12-09T19:25:00+00:00",
-     "visto_em": "2026-12-09T17:00:06-03:00",
-     "evidencia": "o corpo de Vinícius foi encontrado a 200 metros de distância, por volta das 6h desta quarta-feira."
-    },
-    {
-     "titulo": "Adolescente morre em enxurrada em Pérola e gestante segue desaparecida após chuvas no Noroeste do Paraná",
-     "veiculo": "Folha de Curitiba",
-     "url": "https://folhadecuritiba.com.br/adolescente-enxurrada-perola-gestante-desaparecida/",
-     "publicado_rss": "2026-12-09T18:01:40+00:00",
-     "visto_em": "2026-12-09T16:00:05-03:00",
-     "evidencia": "Um adolescente de 16 anos morreu após ser arrastado pela enxurrada em Pérola, no Noroeste do Paraná, e uma gestante de 37 anos segue desaparecida"
-    },
-    {
-     "titulo": "Adolescente de 16 anos arrastado por enxurrada é encontrado sem vida em Pérola",
-     "veiculo": "Portal da Cidade - Cruzeiro do Oeste / PR",
-     "url": "https://cruzeirodooeste.portaldacidade.com/noticias/regiao/adolescente-de-16-anos-arrastado-por-enxurrada-e-encontrado-sem-vida-em-perola-1131",
-     "publicado_rss": "2026-12-09T16:10:00+00:00",
-     "visto_em": "2026-12-09T13:30:07-03:00",
-     "evidencia": "Adolescente de 16 anos arrastado por enxurrada é encontrado sem vida em Pérola"
-    },
-    {
-     "titulo": "Grávida desaparece e adolescente morre após fortes chuvas no Paraná derrubarem pontes e causarem enxurradas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/09/chuvas-parana-quedas-pontes.ghtml",
-     "publicado_rss": "2026-12-09T15:54:04+00:00",
-     "visto_em": "2026-12-09T13:30:07-03:00",
-     "evidencia": "As fortes chuvas no Paraná, entre esta terça (8) e quarta-feira (9), causaram a morte de um adolescente de 16 anos, a queda de duas pontes, o desaparecimento de uma pessoa e enxurradas."
-    },
-    {
-     "titulo": "Corpo de adolescente de 16 anos arrastado por enxurrada é encontrado em Pérola",
-     "veiculo": "Portal da Cidade - Umuarama / PR",
-     "url": "https://umuarama.portaldacidade.com/noticias/regiao/perola/corpo-de-adolescente-de-16-anos-arrastado-por-enxurrada-e-encontrado-em-perola-2522",
-     "publicado_rss": "2026-12-09T11:25:00+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "O corpo de um adolescente de 16 anos, que estava desaparecido desde a tarde de terça-feira (8), foi encontrado na manhã desta quarta-feira (9)"
     }
    ]
   },
@@ -6473,208 +6529,6 @@
    ]
   },
   {
-   "id": "ce4d7649451e",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Amapá tem os 16 municípios em situação de emergência por estiagem e incêndios",
-   "resumo": "Os 16 municípios do Amapá decretaram situação de emergência por estiagem severa e incêndios florestais sob influência do El Niño. O estado registrou 3.252 focos de fogo ativo até 1º de dezembro, contra 765 no mesmo período de 2025, e o governo federal aprovou 18 planos de ação de emergência, somando R$ 19,12 milhões.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": null,
-   "uf": "AP",
-   "cod_ibge": null,
-   "lat": 1.0529,
-   "lon": -51.5359,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-02",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-07T12:35:14-03:00",
-   "outros_locais": [
-    "Oiapoque",
-    "Macapá",
-    "Mazagão"
-   ],
-   "n_fontes": 11,
-   "n_veiculos": 10,
-   "fonte_unica": false,
-   "com_evidencia": 11,
-   "com_texto": 11,
-   "fontes": [
-    {
-     "titulo": "Bombeiros relatam rotina intensa durante crise de incêndios no AP: 'dormindo, em média, 4 horas'",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/google/amp/ap/amapa/noticia/2026/12/07/bombeiros-relatam-rotina-intensa-durante-crise-de-incendios-no-ap-dormindo-em-media-4-horas.ghtml",
-     "publicado_rss": "2026-12-07T14:38:46+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "o que levou todos os 16 municípios a decretarem situação de emergência"
-    },
-    {
-     "titulo": "Flagrantes de queimadas e prisão de homem com gasolina ampliam investigações em meio à pior crise de incêndios do Amapá",
-     "veiculo": "radioviramundo.com",
-     "url": "https://www.radioviramundo.com/news-flagrantes-de-queimadas-e-prisao-de-homem-com-gasolina-ampliam-investigacoes-em-meio-a-pior-crise-de-incendios-do-amapa",
-     "publicado_rss": "2026-12-05T18:33:56+00:00",
-     "visto_em": "2026-12-05T16:00:05-03:00",
-     "evidencia": "Os 16 municípios amapaenses estão sob situação de emergência reconhecida para enfrentamento dos incêndios e da estiagem."
-    },
-    {
-     "titulo": "Incêndios e estiagem colocam todos municípios do Amapá em situação de emergência",
-     "veiculo": "Alma Preta Jornalismo",
-     "url": "https://almapreta.com.br/sessao/cotidiano/incendios-municipios-amapa-emergencia/",
-     "publicado_rss": "2026-12-03T17:27:55+00:00",
-     "visto_em": "2026-12-03T15:00:04-03:00",
-     "evidencia": "Em decorrência dos incêndios e da estiagem, influenciados pelo El Niño, 16 municípios do Amapá declararam situação de emergência."
-    },
-    {
-     "titulo": "Amapá decreta emergência nos 16 municípios devido às queimadas",
-     "veiculo": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/amapa-decreta-emergencia-nos-16-municipios-devido-queimadas",
-     "publicado_rss": "2026-12-03T12:12:00+00:00",
-     "visto_em": "2026-12-03T11:56:49-03:00",
-     "evidencia": "Todos os 16 municípios do Amapá decretaram situação de emergência devido aos incêndios e à estiagem que atingem a Amazônia."
-    },
-    {
-     "titulo": "Amapá tem todos os 16 municípios em situação de emergência",
-     "veiculo": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/amapa-tem-todos-os-16-municipios-em-situacao-de-emergencia",
-     "publicado_rss": "2026-12-02T23:00:00+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A estiagem e os incêndios, sob influência do El Niño, que têm afetado a Amazônia levaram os 16 municípios do estado do Amapá a decretar situação de emergência."
-    },
-    {
-     "titulo": "Amapá decreta emergência em todos os 16 municípios por estiagem e incêndios",
-     "veiculo": "Canal Rural",
-     "url": "https://www.canalrural.com.br/politica/amapa-decreta-emergencia-em-todos-os-16-municipios-por-estiagem-e-incendios/",
-     "publicado_rss": "2026-12-02T23:11:40+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A estiagem e os incêndios florestais sob influência do El Niño levaram os 16 municípios do Amapá a decretar situação de emergência."
-    },
-    {
-     "titulo": "Amapá entra em alerta máximo: seca e incêndios colocam os 16 municípios em situação de emergência",
-     "veiculo": "ac24horas",
-     "url": "https://ac24horas.com/2026/12/03/amapa-entra-em-alerta-maximo-seca-e-incendios-colocam-os-16-municipios-em-situacao-de-emergencia/",
-     "publicado_rss": "2026-12-03T13:02:21+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "os 16 municípios do estado estão em situação de emergência devido à estiagem severa e aos incêndios florestais"
-    },
-    {
-     "titulo": "Estiagem e incêndio colocam todos os municípios do Amapá em situação de emergência",
-     "veiculo": "O GLOBO",
-     "url": "https://oglobo.globo.com/brasil/noticia/2026/12/02/estiagem-e-incendio-colocam-todos-os-municipios-do-amapa-em-situacao-de-emergencia.ghtml",
-     "publicado_rss": "2026-12-02T19:05:55+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Os 16 municípios do Amapá estão em situação de emergência por causa da estiagem, enquanto quatro deles sofrem com os incêndios que tomam a região."
-    },
-    {
-     "titulo": "Flagrante na AP-070 expõe urgência de unir Estado e prefeituras contra incêndios criminosos",
-     "veiculo": "ConectAmapa",
-     "url": "https://conectamapa.com/flagrante-na-ap-070-expoe-urgencia-de-unir-estado-e-prefeituras-contra-incendios-criminosos/",
-     "publicado_rss": "2026-12-03T12:55:01+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A estiagem levou os 16 municípios à situação de emergência."
-    },
-    {
-     "titulo": "Amapá decreta situação de emergência em todos os 16 municípios devido a incêndios florestais",
-     "veiculo": "Gazeta News Guarulhos",
-     "url": "https://gazetanewsguarulhos.com.br/amapa-decreta-situacao-de-emergencia-em-todos-os-16-municipios-devido-a-incendio/",
-     "publicado_rss": "2026-12-03T09:35:32+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Todos os 16 municípios do Amapá decretaram situação de emergência devido à estiagem e aos incêndios florestais, que afetam a região sob influência do El Niño."
-    },
-    {
-     "titulo": "Amapá decreta emergência nos 16 municípios por estiagem e avanço de incêndios",
-     "veiculo": "YacoNews",
-     "url": "https://yaconews.com/cidades/amapa-16-municipios-situacao-emergencia-estiagem-incendios/",
-     "publicado_rss": "2026-12-03T00:19:20+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Os 16 municípios do Amapá estão em situação de emergência devido à estiagem severa e ao avanço dos incêndios florestais que atingem a região amazônica."
-    }
-   ]
-  },
-  {
-   "id": "ba8fe059ee2c",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Governo de SP decreta emergência em dez cidades atingidas pela chuva",
-   "resumo": "O governo paulista decretou situação de emergência por 180 dias em dez municípios, entre eles Capivari, Monte Mor, Piracicaba e Sumaré, atingidos pelas chuvas de 6 e 7 de dezembro. Segundo o governo, são 402 desabrigados e 1.290 desalojados na região de Campinas, e uma mulher foi encontrada morta em Tarumã.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Capivari",
-   "uf": "SP",
-   "cod_ibge": "3510401",
-   "lat": -22.9807,
-   "lon": -47.478,
-   "localizacao": "município",
-   "corpo_hidrico": "Ribeirão dos Toledos",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 2000,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-10T08:30:05-03:00",
-   "atualizado_em": "2026-12-10T12:37:38-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Governo de SP decreta situação de emergência em 10 cidades após fortes chuvas – RedeTV! Evoluindo com você",
-     "veiculo": "Howl.Link",
-     "url": "https://t.co/TEvtE7Jnll",
-     "publicado_rss": "2026-12-10T14:19:54+00:00",
-     "visto_em": "2026-12-10T12:00:05-03:00",
-     "evidencia": "O governo de São Paulo decretou situação de emergência em dez municípios do interior paulista atingidos pelas fortes chuvas dos dias 6 e 7 de dezembro."
-    },
-    {
-     "titulo": "Governo de SP decreta emergência em 10 cidades atingidas pela chuva",
-     "veiculo": "BNews SP",
-     "url": "https://www.bnewssaopaulo.com.br/noticias/policia/governo-de-sp-decreta-emergencia-em-10-cidades-atingidas-pela-chuva.html",
-     "publicado_rss": "2026-12-10T13:00:43+00:00",
-     "visto_em": "2026-12-10T11:00:05-03:00",
-     "evidencia": "De acordo com o governo estadual, as fortes chuvas que atingem São Paulo desde segunda-feira (7) deixaram 402 pessoas desabrigadas e outras 1.290 desalojadas na região de Campinas."
-    },
-    {
-     "titulo": "São Paulo decreta emergência em 10 cidades após enchentes e prepara auxílio de R$ 1 mil por família",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/10/sao-paulo-decreta-emergencia-em-10-cidades-apos-enchentes-e-prepara-auxilio-de-r-1-mil-por-familia/",
-     "publicado_rss": "2026-12-10T11:59:09+00:00",
-     "visto_em": "2026-12-10T09:30:05-03:00",
-     "evidencia": "O Governo de São Paulo decretou situação de emergência em dez municípios atingidos pelas fortes chuvas registradas entre domingo (6) e segunda-feira (7)."
-    },
-    {
-     "titulo": "Governo de SP decreta emergência em 10 cidades afetadas pela chuva",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/sao-paulo/governo-de-sp-decreta-emergencia-em-10-cidades-afetadas-pela-chuva",
-     "publicado_rss": "2026-12-10T11:19:00+00:00",
-     "visto_em": "2026-12-10T08:30:05-03:00",
-     "evidencia": "Uma mulher foi encontrada morta, vítima de uma enxurrada, em Tarumã, no interior paulista."
-    }
-   ]
-  },
-  {
    "id": "f519e9edadbd",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -6703,14 +6557,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-10T09:30:05-03:00",
-   "atualizado_em": "2026-12-10T12:37:33-03:00",
+   "atualizado_em": "2026-12-10T13:06:00-03:00",
    "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
+   "n_fontes": 5,
+   "n_veiculos": 5,
    "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 3,
+   "com_evidencia": 5,
+   "com_texto": 4,
    "fontes": [
+    {
+     "titulo": "Reconhecida emergência em Deodápolis em razão dos temporais",
+     "veiculo": "JD1 Notícias",
+     "url": "https://www.jd1noticias.com/cidade/2026/12/10/reconhecida-emergencia-em-deodapolis-em-razao-dos-temporais.html",
+     "publicado_rss": "2026-12-10T15:11:00+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "O governador Eduardo Riedel reconheceu a situação de emergência em Deodápolis, em decorrência dos estragos provocados pelas fortes chuvas que atingiram o município em 21 de novembro."
+    },
     {
      "titulo": "Deodápolis têm emergência reconhecida após chuvas intensas",
      "veiculo": "Correio do Estado",
@@ -6746,77 +6608,6 @@
    ]
   },
   {
-   "id": "468fe993f1d9",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Americana (SP) adere a decreto de emergência após transbordamentos do Ribeirão Quilombo",
-   "resumo": "A Prefeitura de Americana aderiu ao decreto de emergência estadual e criou serviço de atendimento a famílias e comerciantes atingidos por enchentes. Desde o final de novembro, o Ribeirão Quilombo transborda sucessivamente, alagando vias, residências e comércios.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Americana",
-   "uf": "SP",
-   "cod_ibge": "3501608",
-   "lat": -22.7232,
-   "lon": -47.2891,
-   "localizacao": "município",
-   "corpo_hidrico": "Ribeirão Quilombo",
-   "data_evento": "2026-12-08",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-08T20:00:05-03:00",
-   "atualizado_em": "2026-12-10T12:36:52-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Chuvas em São Paulo levam dez cidades a decretar emergência",
-     "veiculo": "Correio do Povo Penedo",
-     "url": "https://correiodopovo-al.com.br/noticia/2026/12/10/chuvas-em-sao-paulo-levam-dez-cidades-a-decretar-emergencia",
-     "publicado_rss": "2026-12-10T14:35:04+00:00",
-     "visto_em": "2026-12-10T12:00:05-03:00",
-     "evidencia": "o governo estadual a decretar situação de emergência em dez cidades do interior"
-    },
-    {
-     "titulo": "Prefeitura de Americana adere ao decreto de emergência do Estado para atender vítimas de enchentes",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/90361/prefeitura-de-americana-adere-ao-decreto-de-emergencia-do-estado-para-atender-vitimas-de-enchentes",
-     "publicado_rss": "2026-12-10T00:07:59+00:00",
-     "visto_em": "2026-12-09T21:30:06-03:00",
-     "evidencia": "Desde o final de novembro, o município sofre com transbordamentos do Ribeirão Quilombo, que causaram alagamentos em vias públicas e imóveis."
-    },
-    {
-     "titulo": "Americana adere ao decreto de emergência do Estado e cria serviço especial de atendimento às vítimas das enchentes",
-     "veiculo": "SB Notícias",
-     "url": "https://sbnoticias.com.br/noticia/Americana-adere-ao-decreto-de-emergencia-do-Estado-e-cria-servico-especial-de-atendimento-as-vitimas-das-enchentes/233613",
-     "publicado_rss": "2026-12-09T13:44:00+00:00",
-     "visto_em": "2026-12-09T11:30:05-03:00",
-     "evidencia": "A Prefeitura de Americana aderiu ao decreto de emergência do Governo do Estado de São Paulo"
-    },
-    {
-     "titulo": "Americana cria serviço de atendimento às vítimas das enchentes",
-     "veiculo": "Keller Stocco",
-     "url": "https://kellerstocco.com.br/americana-cria-servico-de-atendimento-as-vitimas-das-enchentes/",
-     "publicado_rss": "2026-12-08T21:41:08+00:00",
-     "visto_em": "2026-12-08T20:00:05-03:00",
-     "evidencia": "Desde o final de novembro, Americana vem sofrendo com sucessivos transbordamentos do Ribeirão Quilombo, que têm provocado alagamentos em importantes vias públicas, atingido residências, estabelecimentos comerciais e equipamentos públicos."
-    }
-   ]
-  },
-  {
    "id": "65c83ddb2784",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -6845,14 +6636,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-10T12:35:59-03:00",
+   "atualizado_em": "2026-12-10T13:05:50-03:00",
    "outros_locais": null,
-   "n_fontes": 10,
-   "n_veiculos": 8,
+   "n_fontes": 11,
+   "n_veiculos": 9,
    "fonte_unica": false,
-   "com_evidencia": 10,
-   "com_texto": 5,
+   "com_evidencia": 11,
+   "com_texto": 6,
    "fontes": [
+    {
+     "titulo": "Saúde reforça ações nos municípios afetados com as chuvas intensas",
+     "veiculo": "Dourados Informa",
+     "url": "https://douradosinforma.com.br/noticias/saude/saude-reforca-acoes-nos-municipios-afetados-com-as-chuvas-intensas",
+     "publicado_rss": "2026-12-10T14:10:00+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "Foram convidados os 18 municípios que possuem decretos de situação de emergência ou calamidade pública: Amambai, Antônio João, Aral Moreira, Bodoquena, Caracol, Coronel Sapucaia, Costa Rica, Deodápolis, Glória de Dourados, Jateí, Naviraí, Paranhos, Ponta Porã, Porto Murtinho, Santa Rita do Pardo, Sete Quedas, Tacuru e Vicentina."
+    },
     {
      "titulo": "Governo de MS reforça ações de saúde nos municípios afetados com as chuvas intensas",
      "veiculo": "Idest",
@@ -6936,6 +6735,416 @@
    ]
   },
   {
+   "id": "15f69967f866",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Vera Cruz decreta situação de emergência após danos causados por chuvas",
+   "resumo": "A Prefeitura de Vera Cruz decretou situação de emergência (Decreto nº 4.718, de 7/12) por danos de chuvas em estradas rurais, pontes, galerias e drenagem, que comprometem o acesso a propriedades e comunidades rurais. O decreto vale por 120 dias e não especifica os locais atingidos.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Vera Cruz",
+   "uf": null,
+   "cod_ibge": null,
+   "lat": null,
+   "lon": null,
+   "localizacao": "sem localização",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T12:30:05-03:00",
+   "atualizado_em": "2026-12-10T13:05:33-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Vera Cruz decreta situação de emergência após estragos provocados pelas chuvas",
+     "veiculo": "Marília Notícia",
+     "url": "https://marilianoticia.com.br/mariliaeregiao/vera-cruz-decreta-situacao-de-emergencia-apos-estragos-provocados-pelas-chuvas/",
+     "publicado_rss": "2026-12-10T15:27:30+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "A Prefeitura de Vera Cruz decretou situação de emergência nas áreas do município afetadas pelas chuvas intensas."
+    }
+   ]
+  },
+  {
+   "id": "ba8fe059ee2c",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Governo de SP decreta emergência em dez cidades atingidas pela chuva",
+   "resumo": "O governo paulista decretou situação de emergência por 180 dias em dez municípios, entre eles Capivari, Monte Mor, Piracicaba e Sumaré, atingidos pelas chuvas de 6 e 7 de dezembro. Segundo o governo, são 402 desabrigados e 1.290 desalojados na região de Campinas, e uma mulher foi encontrada morta em Tarumã.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Capivari",
+   "uf": "SP",
+   "cod_ibge": "3510401",
+   "lat": -22.9807,
+   "lon": -47.478,
+   "localizacao": "município",
+   "corpo_hidrico": "Ribeirão dos Toledos",
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 2000,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T08:30:05-03:00",
+   "atualizado_em": "2026-12-10T13:05:14-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Governo de SP decreta emergência em 10 cidades após fortes chuvas; veja lista",
+     "veiculo": "Gazeta Brasil",
+     "url": "https://gazetabrasil.com.br/brasil/sao-paulo-brasil/2026/12/10/governo-de-sp-decreta-emergencia-em-10-cidades-apos-fortes-chuvas-veja-lista/",
+     "publicado_rss": "2026-12-10T13:52:41+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "O governo de São Paulo decretou nesta quinta-feira (10) situação de emergência em 10 municípios do interior paulista castigados pelos temporais e enchentes dos dias 6 e 7 de dezembro."
+    },
+    {
+     "titulo": "Governo de SP decreta situação de emergência em 10 cidades após fortes chuvas – RedeTV! Evoluindo com você",
+     "veiculo": "Howl.Link",
+     "url": "https://t.co/TEvtE7Jnll",
+     "publicado_rss": "2026-12-10T14:19:54+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "O governo de São Paulo decretou situação de emergência em dez municípios do interior paulista atingidos pelas fortes chuvas dos dias 6 e 7 de dezembro."
+    },
+    {
+     "titulo": "Governo de SP decreta emergência em 10 cidades atingidas pela chuva",
+     "veiculo": "BNews SP",
+     "url": "https://www.bnewssaopaulo.com.br/noticias/policia/governo-de-sp-decreta-emergencia-em-10-cidades-atingidas-pela-chuva.html",
+     "publicado_rss": "2026-12-10T13:00:43+00:00",
+     "visto_em": "2026-12-10T11:00:05-03:00",
+     "evidencia": "De acordo com o governo estadual, as fortes chuvas que atingem São Paulo desde segunda-feira (7) deixaram 402 pessoas desabrigadas e outras 1.290 desalojadas na região de Campinas."
+    },
+    {
+     "titulo": "São Paulo decreta emergência em 10 cidades após enchentes e prepara auxílio de R$ 1 mil por família",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/10/sao-paulo-decreta-emergencia-em-10-cidades-apos-enchentes-e-prepara-auxilio-de-r-1-mil-por-familia/",
+     "publicado_rss": "2026-12-10T11:59:09+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "O Governo de São Paulo decretou situação de emergência em dez municípios atingidos pelas fortes chuvas registradas entre domingo (6) e segunda-feira (7)."
+    },
+    {
+     "titulo": "Governo de SP decreta emergência em 10 cidades afetadas pela chuva",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/governo-de-sp-decreta-emergencia-em-10-cidades-afetadas-pela-chuva",
+     "publicado_rss": "2026-12-10T11:19:00+00:00",
+     "visto_em": "2026-12-10T08:30:05-03:00",
+     "evidencia": "Uma mulher foi encontrada morta, vítima de uma enxurrada, em Tarumã, no interior paulista."
+    }
+   ]
+  },
+  {
+   "id": "39a03fb8a843",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Governo de SP decreta situação de emergência em 10 cidades após chuvas de 6 e 7 de dezembro",
+   "resumo": "O Decreto nº 71.079, publicado em 10/12, declara situação de emergência por 180 dias em 10 municípios paulistas atingidos pelas chuvas de 6 e 7 de dezembro, entre eles Monte Mor, Capivari, Piracicaba e Sumaré. Os balanços da Defesa Civil de 8/12 citam desabrigados e desalojados, como 620 pessoas fora de casa em Capivari, e danos a pontes e vias.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Monte Mor",
+   "uf": "SP",
+   "cod_ibge": "3531803",
+   "lat": -22.9532,
+   "lon": -47.3073,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Capivari",
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 620,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T08:30:05-03:00",
+   "atualizado_em": "2026-12-10T13:04:53-03:00",
+   "outros_locais": null,
+   "n_fontes": 4,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "SP decreta emergência em 10 cidades após temporais e enchentes",
+     "veiculo": "Mercado e Eventos",
+     "url": "https://www.mercadoeeventos.com.br/noticias/clima/sp-decreta-emergencia-em-10-cidades-apos-temporais-e-enchentes/",
+     "publicado_rss": "2026-12-10T15:16:31+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "O governo de São Paulo decretou situação de emergência em dez municípios do interior paulista após as fortes chuvas registradas nos dias 6 e 7 de dezembro."
+    },
+    {
+     "titulo": "São Paulo decreta emergência em 10 cidades e prevê mais chuva",
+     "veiculo": "Exame",
+     "url": "https://exame.com/brasil/sao-paulo-decreta-emergencia-em-10-cidades-e-preve-mais-chuva/",
+     "publicado_rss": "2026-12-10T13:45:21+00:00",
+     "visto_em": "2026-12-10T11:00:05-03:00",
+     "evidencia": "Em Monte Mor, aproximadamente 750 pessoas precisaram deixar temporariamente suas residências, e cerca de 250 imóveis foram atingidos, segundo a prefeitura."
+    },
+    {
+     "titulo": "São Paulo decreta situação de emergência em dez cidades após temporais",
+     "veiculo": "Agenda do Poder",
+     "url": "https://agendadopoder.com.br/sao-paulo-decreta-situacao-de-emergencia-em-dez-cidades-apos-temporais/",
+     "publicado_rss": "2026-12-10T12:50:00+00:00",
+     "visto_em": "2026-12-10T10:00:05-03:00",
+     "evidencia": "O governo de São Paulo decretou situação de emergência em dez municípios do interior após os temporais de 6 e 7 de dezembro."
+    },
+    {
+     "titulo": "Governo de SP decreta situação de emergência em 10 cidades após fortes chuvas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/governo-de-sp-decreta-situacao-de-emergencia-em-10-cidades-apos-fortes-chuvas.ghtml",
+     "publicado_rss": "2026-12-10T11:12:29+00:00",
+     "visto_em": "2026-12-10T08:30:05-03:00",
+     "evidencia": "O governo de São Paulo decretou situação de emergência em 10 municípios do estado após as fortes chuvas registradas nos dias 6 e 7 de dezembro."
+    }
+   ]
+  },
+  {
+   "id": "c1831c0ba606",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Santo Anastácio decreta situação de emergência após chuvas e danos em estradas rurais",
+   "resumo": "A Prefeitura de Santo Anastácio decretou situação de emergência por causa dos temporais desde domingo. Seis trechos de estradas rurais foram danificados, com pontes colapsadas nas SAS-0345 e SAS-357, afetando cerca de 130 propriedades.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Santo Anastácio",
+   "uf": null,
+   "cod_ibge": null,
+   "lat": null,
+   "lon": null,
+   "localizacao": "sem localização",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T12:00:05-03:00",
+   "atualizado_em": "2026-12-10T13:04:08-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Santo Anastácio decreta situação de emergência após chuvas e danos em estradas rurais",
+     "veiculo": "sentidohorario.com.br",
+     "url": "https://sentidohorario.com.br/santo-anastacio-decreta-situacao-de-emergencia-apos-chuvas-e-danos-em-estradas-rurais/",
+     "publicado_rss": "2026-12-10T13:05:58+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "A Prefeitura de Santo Anastácio decretou situação de emergência nesta quarta-feira por causa dos temporais que atingem o município desde domingo."
+    }
+   ]
+  },
+  {
+   "id": "62900321365e",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "SP decreta situação de emergência em 10 cidades após chuvas, incluindo Piracicaba",
+   "resumo": "O governo de São Paulo decretou situação de emergência em 10 municípios, entre eles Piracicaba, Capivari, Monte Mor e Sumaré, após as chuvas de 6 e 7 de dezembro; o decreto vale por 180 dias. O estado anunciou auxílio de R$ 1.000 por família atingida e R$ 100 milhões em linhas de crédito.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Piracicaba",
+   "uf": "SP",
+   "cod_ibge": "3538709",
+   "lat": -22.7265,
+   "lon": -47.784,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T08:00:05-03:00",
+   "atualizado_em": "2026-12-10T13:04:00-03:00",
+   "outros_locais": null,
+   "n_fontes": 7,
+   "n_veiculos": 6,
+   "fonte_unica": false,
+   "com_evidencia": 7,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Decreto coloca cidades da região de Campinas e Piracicaba em emergência após chuvas",
+     "veiculo": "vtvnews.com.br",
+     "url": "https://vtvnews.com.br/noticias/brasil/decreto-cidades-regiao-piracicaba-campinas-emergencia-cc/",
+     "publicado_rss": "2026-12-10T14:45:00+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "Dez municípios do estado de São Paulo foram incluídos em um decreto que reconhece situação de emergência por causa dos estragos provocados pelas fortes chuvas dos dias 6 e 7 de dezembro."
+    },
+    {
+     "titulo": "Governo de SP decreta situação de emergência em cidades impactadas pela chuva na região",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/governo-de-sp-decreta-situacao-de-emergencia-em-cidades-impactadas-pela-chuva-na-regiao/",
+     "publicado_rss": "2026-12-10T14:21:24+00:00",
+     "visto_em": "2026-12-10T11:30:06-03:00",
+     "evidencia": "Em Piracicaba, o Governo do Estado reconheceu a situação de emergência em razão das enchentes provocadas pelas fortes chuvas do início de dezembro."
+    },
+    {
+     "titulo": "Governo de SP decreta emergência em Piracicaba e anuncia medidas de apoio às vítimas das enchentes",
+     "veiculo": "PIRANOT",
+     "url": "https://www.piranot.com.br/2026/12/10/noticias/brasil/estado-sao-paulo/interior/rmp/piracicaba-noticias/governo-de-sp-decreta-emergencia-em-piracicaba-e-anuncia-medidas-de1/",
+     "publicado_rss": "2026-12-10T13:05:18+00:00",
+     "visto_em": "2026-12-10T10:30:04-03:00",
+     "evidencia": "Piracicaba está entre os dez municípios paulistas incluídos no decreto de situação de emergência assinado pelo governador Tarcísio de Freitas nesta quinta-feira (10)."
+    },
+    {
+     "titulo": "JP1: Governo do Estado decreta situação de emergência em Piracicaba",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/piracicaba/noticias/3024431/cidade/2026/12/governo-do-estado-decreta-situacao-de-emergencia-em-piracicaba",
+     "publicado_rss": "2026-12-10T12:52:28+00:00",
+     "visto_em": "2026-12-10T10:00:05-03:00",
+     "evidencia": "O Governo do Estado de São Paulo decretou situação de emergência em Piracicaba em razão das enchentes provocadas pelas fortes chuvas registradas no início de dezembro."
+    },
+    {
+     "titulo": "A pedido da Prefeitura, Governo do Estado decreta situação de emergência em Piracicaba",
+     "veiculo": "Portal do Município de Piracicaba",
+     "url": "https://piracicaba.sp.gov.br/noticias/a-pedido-da-prefeitura-governo-do-estado-decreta-situacao-de-emergencia-em-piracicaba/",
+     "publicado_rss": "2026-12-10T11:53:24+00:00",
+     "visto_em": "2026-12-10T10:00:05-03:00",
+     "evidencia": "Piracicaba teve a situação de emergência reconhecida pelo Governo do Estado de São Paulo em razão das enchentes provocadas pelas fortes chuvas do início de dezembro."
+    },
+    {
+     "titulo": "Governo de São Paulo decreta situação de emergência em 10 cidades após chuvas",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/90428/governo-de-sao-paulo-decreta-situacao-de-emergencia-em-10-cidades-apos-chuvas",
+     "publicado_rss": "2026-12-10T11:21:42+00:00",
+     "visto_em": "2026-12-10T08:30:05-03:00",
+     "evidencia": "O governo de São Paulo decretou situação de emergência em 10 municípios do estado após fortes chuvas registradas nos dias 6 e 7 de dezembro."
+    },
+    {
+     "titulo": "SP decreta emergência por chuvas em 10 cidades, incluindo Piracicaba",
+     "veiculo": "PIRANOT",
+     "url": "https://www.piranot.com.br/2026/12/10/noticias/brasil/estado-sao-paulo/interior/rmp/piracicaba-noticias/sp-decreta-emergencia-chuvas-piracicaba/",
+     "publicado_rss": "2026-12-10T10:48:16+00:00",
+     "visto_em": "2026-12-10T08:00:05-03:00",
+     "evidencia": "O governo de São Paulo decretou situação de emergência em Piracicaba e outras nove cidades das regiões de Campinas e Piracicaba após as chuvas de 6 e 7 de dezembro."
+    }
+   ]
+  },
+  {
+   "id": "468fe993f1d9",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Americana (SP) adere a decreto de emergência após transbordamentos do Ribeirão Quilombo",
+   "resumo": "A Prefeitura de Americana aderiu ao decreto de emergência estadual e criou serviço de atendimento a famílias e comerciantes atingidos por enchentes. Desde o final de novembro, o Ribeirão Quilombo transborda sucessivamente, alagando vias, residências e comércios.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Americana",
+   "uf": "SP",
+   "cod_ibge": "3501608",
+   "lat": -22.7232,
+   "lon": -47.2891,
+   "localizacao": "município",
+   "corpo_hidrico": "Ribeirão Quilombo",
+   "data_evento": "2026-12-08",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-08T20:00:05-03:00",
+   "atualizado_em": "2026-12-10T12:36:52-03:00",
+   "outros_locais": null,
+   "n_fontes": 4,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Chuvas em São Paulo levam dez cidades a decretar emergência",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovo-al.com.br/noticia/2026/12/10/chuvas-em-sao-paulo-levam-dez-cidades-a-decretar-emergencia",
+     "publicado_rss": "2026-12-10T14:35:04+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "o governo estadual a decretar situação de emergência em dez cidades do interior"
+    },
+    {
+     "titulo": "Prefeitura de Americana adere ao decreto de emergência do Estado para atender vítimas de enchentes",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/90361/prefeitura-de-americana-adere-ao-decreto-de-emergencia-do-estado-para-atender-vitimas-de-enchentes",
+     "publicado_rss": "2026-12-10T00:07:59+00:00",
+     "visto_em": "2026-12-09T21:30:06-03:00",
+     "evidencia": "Desde o final de novembro, o município sofre com transbordamentos do Ribeirão Quilombo, que causaram alagamentos em vias públicas e imóveis."
+    },
+    {
+     "titulo": "Americana adere ao decreto de emergência do Estado e cria serviço especial de atendimento às vítimas das enchentes",
+     "veiculo": "SB Notícias",
+     "url": "https://sbnoticias.com.br/noticia/Americana-adere-ao-decreto-de-emergencia-do-Estado-e-cria-servico-especial-de-atendimento-as-vitimas-das-enchentes/233613",
+     "publicado_rss": "2026-12-09T13:44:00+00:00",
+     "visto_em": "2026-12-09T11:30:05-03:00",
+     "evidencia": "A Prefeitura de Americana aderiu ao decreto de emergência do Governo do Estado de São Paulo"
+    },
+    {
+     "titulo": "Americana cria serviço de atendimento às vítimas das enchentes",
+     "veiculo": "Keller Stocco",
+     "url": "https://kellerstocco.com.br/americana-cria-servico-de-atendimento-as-vitimas-das-enchentes/",
+     "publicado_rss": "2026-12-08T21:41:08+00:00",
+     "visto_em": "2026-12-08T20:00:05-03:00",
+     "evidencia": "Desde o final de novembro, Americana vem sofrendo com sucessivos transbordamentos do Ribeirão Quilombo, que têm provocado alagamentos em importantes vias públicas, atingido residências, estabelecimentos comerciais e equipamentos públicos."
+    }
+   ]
+  },
+  {
    "id": "e3dc6e6f59a7",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -6991,93 +7200,6 @@
    ]
   },
   {
-   "id": "62900321365e",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "SP decreta situação de emergência em 10 cidades após chuvas, incluindo Piracicaba",
-   "resumo": "O governo de São Paulo decretou situação de emergência em 10 municípios, entre eles Piracicaba, Capivari, Monte Mor e Sumaré, após as chuvas de 6 e 7 de dezembro; o decreto vale por 180 dias. O estado anunciou auxílio de R$ 1.000 por família atingida e R$ 100 milhões em linhas de crédito.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Piracicaba",
-   "uf": "SP",
-   "cod_ibge": "3538709",
-   "lat": -22.7265,
-   "lon": -47.784,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-10T08:00:05-03:00",
-   "atualizado_em": "2026-12-10T12:34:31-03:00",
-   "outros_locais": null,
-   "n_fontes": 6,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Governo de SP decreta situação de emergência em cidades impactadas pela chuva na região",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/governo-de-sp-decreta-situacao-de-emergencia-em-cidades-impactadas-pela-chuva-na-regiao/",
-     "publicado_rss": "2026-12-10T14:21:24+00:00",
-     "visto_em": "2026-12-10T11:30:06-03:00",
-     "evidencia": "Em Piracicaba, o Governo do Estado reconheceu a situação de emergência em razão das enchentes provocadas pelas fortes chuvas do início de dezembro."
-    },
-    {
-     "titulo": "Governo de SP decreta emergência em Piracicaba e anuncia medidas de apoio às vítimas das enchentes",
-     "veiculo": "PIRANOT",
-     "url": "https://www.piranot.com.br/2026/12/10/noticias/brasil/estado-sao-paulo/interior/rmp/piracicaba-noticias/governo-de-sp-decreta-emergencia-em-piracicaba-e-anuncia-medidas-de1/",
-     "publicado_rss": "2026-12-10T13:05:18+00:00",
-     "visto_em": "2026-12-10T10:30:04-03:00",
-     "evidencia": "Piracicaba está entre os dez municípios paulistas incluídos no decreto de situação de emergência assinado pelo governador Tarcísio de Freitas nesta quinta-feira (10)."
-    },
-    {
-     "titulo": "JP1: Governo do Estado decreta situação de emergência em Piracicaba",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/piracicaba/noticias/3024431/cidade/2026/12/governo-do-estado-decreta-situacao-de-emergencia-em-piracicaba",
-     "publicado_rss": "2026-12-10T12:52:28+00:00",
-     "visto_em": "2026-12-10T10:00:05-03:00",
-     "evidencia": "O Governo do Estado de São Paulo decretou situação de emergência em Piracicaba em razão das enchentes provocadas pelas fortes chuvas registradas no início de dezembro."
-    },
-    {
-     "titulo": "A pedido da Prefeitura, Governo do Estado decreta situação de emergência em Piracicaba",
-     "veiculo": "Portal do Município de Piracicaba",
-     "url": "https://piracicaba.sp.gov.br/noticias/a-pedido-da-prefeitura-governo-do-estado-decreta-situacao-de-emergencia-em-piracicaba/",
-     "publicado_rss": "2026-12-10T11:53:24+00:00",
-     "visto_em": "2026-12-10T10:00:05-03:00",
-     "evidencia": "Piracicaba teve a situação de emergência reconhecida pelo Governo do Estado de São Paulo em razão das enchentes provocadas pelas fortes chuvas do início de dezembro."
-    },
-    {
-     "titulo": "Governo de São Paulo decreta situação de emergência em 10 cidades após chuvas",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/90428/governo-de-sao-paulo-decreta-situacao-de-emergencia-em-10-cidades-apos-chuvas",
-     "publicado_rss": "2026-12-10T11:21:42+00:00",
-     "visto_em": "2026-12-10T08:30:05-03:00",
-     "evidencia": "O governo de São Paulo decretou situação de emergência em 10 municípios do estado após fortes chuvas registradas nos dias 6 e 7 de dezembro."
-    },
-    {
-     "titulo": "SP decreta emergência por chuvas em 10 cidades, incluindo Piracicaba",
-     "veiculo": "PIRANOT",
-     "url": "https://www.piranot.com.br/2026/12/10/noticias/brasil/estado-sao-paulo/interior/rmp/piracicaba-noticias/sp-decreta-emergencia-chuvas-piracicaba/",
-     "publicado_rss": "2026-12-10T10:48:16+00:00",
-     "visto_em": "2026-12-10T08:00:05-03:00",
-     "evidencia": "O governo de São Paulo decretou situação de emergência em Piracicaba e outras nove cidades das regiões de Campinas e Piracicaba após as chuvas de 6 e 7 de dezembro."
-    }
-   ]
-  },
-  {
    "id": "160d34ce26b1",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -7129,69 +7251,6 @@
      "publicado_rss": "2026-12-10T13:09:22+00:00",
      "visto_em": "2026-12-10T11:00:05-03:00",
      "evidencia": "Governo de SP decreta emergência em dez cidades do interior após chuvas"
-    }
-   ]
-  },
-  {
-   "id": "39a03fb8a843",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Governo de SP decreta situação de emergência em 10 cidades após chuvas de 6 e 7 de dezembro",
-   "resumo": "O Decreto nº 71.079, publicado em 10/12, declara situação de emergência por 180 dias em 10 municípios paulistas atingidos pelas chuvas de 6 e 7 de dezembro, entre eles Monte Mor, Capivari, Piracicaba e Sumaré. Os balanços da Defesa Civil de 8/12 citam desabrigados e desalojados, como 620 pessoas fora de casa em Capivari, e danos a pontes e vias.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Monte Mor",
-   "uf": "SP",
-   "cod_ibge": "3531803",
-   "lat": -22.9532,
-   "lon": -47.3073,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Capivari",
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 620,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-10T08:30:05-03:00",
-   "atualizado_em": "2026-12-10T12:05:37-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "São Paulo decreta emergência em 10 cidades e prevê mais chuva",
-     "veiculo": "Exame",
-     "url": "https://exame.com/brasil/sao-paulo-decreta-emergencia-em-10-cidades-e-preve-mais-chuva/",
-     "publicado_rss": "2026-12-10T13:45:21+00:00",
-     "visto_em": "2026-12-10T11:00:05-03:00",
-     "evidencia": "Em Monte Mor, aproximadamente 750 pessoas precisaram deixar temporariamente suas residências, e cerca de 250 imóveis foram atingidos, segundo a prefeitura."
-    },
-    {
-     "titulo": "São Paulo decreta situação de emergência em dez cidades após temporais",
-     "veiculo": "Agenda do Poder",
-     "url": "https://agendadopoder.com.br/sao-paulo-decreta-situacao-de-emergencia-em-dez-cidades-apos-temporais/",
-     "publicado_rss": "2026-12-10T12:50:00+00:00",
-     "visto_em": "2026-12-10T10:00:05-03:00",
-     "evidencia": "O governo de São Paulo decretou situação de emergência em dez municípios do interior após os temporais de 6 e 7 de dezembro."
-    },
-    {
-     "titulo": "Governo de SP decreta situação de emergência em 10 cidades após fortes chuvas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/governo-de-sp-decreta-situacao-de-emergencia-em-10-cidades-apos-fortes-chuvas.ghtml",
-     "publicado_rss": "2026-12-10T11:12:29+00:00",
-     "visto_em": "2026-12-10T08:30:05-03:00",
-     "evidencia": "O governo de São Paulo decretou situação de emergência em 10 municípios do estado após as fortes chuvas registradas nos dias 6 e 7 de dezembro."
     }
    ]
   },
@@ -7905,118 +7964,6 @@
    ]
   },
   {
-   "id": "717c4f396217",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Acre contrata R$ 4,96 milhões em cestas básicas para famílias afetadas pela seca",
-   "resumo": "O Governo do Acre contratou R$ 4.966.603,53 em cestas básicas, por dispensa de licitação, para famílias afetadas pela seca severa. A medida está vinculada ao decreto estadual de situação de emergência por seca e risco iminente de desabastecimento hídrico.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": null,
-   "uf": "AC",
-   "cod_ibge": null,
-   "lat": -9.4925,
-   "lon": -69.935,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": null,
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-10T11:00:05-03:00",
-   "atualizado_em": "2026-12-10T12:35:24-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Acre contrata quase R$ 5 milhões em cestas básicas para famílias afetadas pela seca",
-     "veiculo": "ac24horas",
-     "url": "https://ac24horas.com/2026/12/10/acre-contrata-quase-r-5-milhoes-em-cestas-basicas-para-familias-afetadas-pela-seca/",
-     "publicado_rss": "2026-12-10T14:01:08+00:00",
-     "visto_em": "2026-12-10T11:30:06-03:00",
-     "evidencia": "A medida está vinculada ao Decreto Estadual que declarou situação de emergência em razão da seca severa e do risco iminente de desabastecimento hídrico."
-    },
-    {
-     "titulo": "Com recursos federais, Acre contrata quase R$ 5 milhões em cestas básicas para vítimas da seca",
-     "veiculo": "A Gazeta do Acre",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQnpJT3I1c3pCUTZFS1oycUZzNlY0UDVBdFVzMGpINmlSUFpWUjBhV1VjWmRZekx0NG9iNU8yV1pYM3FQclhicEV5LUVldHpqUVlpYndXRXh1X1dXZ1dQX3N3N2hUbW81ei1IV0xvLVZ1V1AtaUM1c1ZaN3BwTU1pVlRDNXloRC0ySGhwWV9yRW92akJnd2V4c2N1M09iZk9ZVnJjS3lQamE0dzZ0MHNpQnVRUjBLNUR0bkY3dVQ5S2c1NWVjVGNnV0FSeUlRSFJBR1d2WHQ0a2lSeWgzRzlKWmpOOA?oc=5",
-     "publicado_rss": "2026-12-10T13:24:06+00:00",
-     "visto_em": "2026-12-10T11:00:05-03:00",
-     "evidencia": "Com recursos federais, Acre contrata quase R$ 5 milhões em cestas básicas para vítimas da seca"
-    }
-   ]
-  },
-  {
-   "id": "b6c6c4b5372d",
-   "secao": "desastres",
-   "tipo_evento": "outro",
-   "titulo": "Queimadas e estiagem severa no Marajó (PA) com emergência estadual decretada",
-   "resumo": "O governo do Pará decretou emergência ambiental e climática em todo o estado por 120 dias, por causa da estiagem severa e do risco de incêndios. Em Portel foram registrados 2.336 focos de fogo no último mês, e moradores do Marajó denunciam falta de assistência enquanto o fogo atinge vegetação, plantações e residências.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Portel",
-   "uf": "PA",
-   "cod_ibge": "1505809",
-   "lat": -2.5654,
-   "lon": -50.9556,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-08T15:00:07-03:00",
-   "atualizado_em": "2026-12-10T12:07:32-03:00",
-   "outros_locais": [
-    "Marajó"
-   ],
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Comunidades do Marajó cobram ações do poder público para conter avanço das queimadas",
-     "veiculo": "RomaNews.com.br",
-     "url": "https://www.romanews.com.br/a-boa-de-hoje/comunidades-do-marajo-cobram-acoes-do-poder-publico-para-conter-avanco-das-queimadas-1226",
-     "publicado_rss": "2026-12-10T13:19:00+00:00",
-     "visto_em": "2026-12-10T10:30:04-03:00",
-     "evidencia": "O cenário é considerado preocupante: 12 dos 13 municípios marajoaras estão em situação de emergência em decorrência dos incêndios florestais e da estiagem."
-    },
-    {
-     "titulo": "Governo do Pará decreta emergência climática, mas moradores do Marajó denunciam abandono durante queimadas",
-     "veiculo": "Amazonas1",
-     "url": "https://amazonas1.com.br/governo-do-para-decreta-emergencia-climatica-mas-moradores-do-marajo-denunciam-abandono-durante-queimadas/",
-     "publicado_rss": "2026-12-08T16:02:00+00:00",
-     "visto_em": "2026-12-08T15:00:07-03:00",
-     "evidencia": "Moradores relatam que precisam combater as chamas com recursos próprios, enquanto incêndios avançam sobre áreas de vegetação, plantações e residências."
-    }
-   ]
-  },
-  {
    "id": "db41eb997584",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -8045,17 +7992,26 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T20:30:06-03:00",
-   "atualizado_em": "2026-12-10T12:06:16-03:00",
+   "atualizado_em": "2026-12-10T13:06:08-03:00",
    "outros_locais": [
     "Acará; Medicilândia; Nova Esperança do Piriá; Oeiras do Pará; Salvaterra; Baião; Itaituba; Vitória do Xingu",
-    "múltiplos (8 municípios reconhecidos, incluindo Acará, Medicilândia, Baião e Itaituba)"
+    "múltiplos (8 municípios reconhecidos, incluindo Acará, Medicilândia, Baião e Itaituba)",
+    "Oeiras do Pará"
    ],
-   "n_fontes": 9,
-   "n_veiculos": 9,
+   "n_fontes": 10,
+   "n_veiculos": 10,
    "fonte_unica": false,
-   "com_evidencia": 9,
-   "com_texto": 8,
+   "com_evidencia": 10,
+   "com_texto": 9,
    "fontes": [
+    {
+     "titulo": "Oeiras do Pará e Salvaterra, no Marajó, têm situação de emergência reconhecida pelo Governo Federal",
+     "veiculo": "notícia marajó",
+     "url": "https://noticiamarajo.com.br/home/oeiras-do-para-e-salvaterra-no-marajo-tem-situacao-de-emergencia-reconhecida-pelo-governo-federal/",
+     "publicado_rss": "2026-12-10T14:32:04+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "Oeiras do Pará e Salvaterra, no Arquipélago do Marajó, tiveram a situação de emergência reconhecida pelo Governo Federal nesta quarta-feira (9), em razão da estiagem."
+    },
     {
      "titulo": "Mais oito cidades do Pará entram em situação de emergência por seca, fogo e infestações",
      "veiculo": "Pará Terra Boa",
@@ -8131,6 +8087,134 @@
    ]
   },
   {
+   "id": "717c4f396217",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Acre contrata R$ 4,96 milhões em cestas básicas para famílias afetadas pela seca",
+   "resumo": "O Governo do Acre contratou R$ 4.966.603,53 em cestas básicas, por dispensa de licitação, para famílias afetadas pela seca severa. A medida está vinculada ao decreto estadual de situação de emergência por seca e risco iminente de desabastecimento hídrico.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": null,
+   "uf": "AC",
+   "cod_ibge": null,
+   "lat": -9.4925,
+   "lon": -69.935,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": null,
+   "data_evento": null,
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T11:00:05-03:00",
+   "atualizado_em": "2026-12-10T13:03:54-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Acre terá distribuição de cestas básicas para famílias afetadas pela seca severa.",
+     "veiculo": "Juruá 24 horas",
+     "url": "https://jurua24horas.com/noticia/acre-tera-distribuicao-de-cestas-basicas-para-familias-afetadas-pela-seca-severa",
+     "publicado_rss": "2026-12-10T14:37:34+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "Apesar do valor milionário da contratação, o extrato publicado no Diário Oficial não especifica a quantidade de cestas básicas que serão adquiridas, o número de famílias beneficiadas nem quais municípios receberão os alimentos."
+    },
+    {
+     "titulo": "Acre contrata quase R$ 5 milhões em cestas básicas para famílias afetadas pela seca",
+     "veiculo": "ac24horas",
+     "url": "https://ac24horas.com/2026/12/10/acre-contrata-quase-r-5-milhoes-em-cestas-basicas-para-familias-afetadas-pela-seca/",
+     "publicado_rss": "2026-12-10T14:01:08+00:00",
+     "visto_em": "2026-12-10T11:30:06-03:00",
+     "evidencia": "A medida está vinculada ao Decreto Estadual que declarou situação de emergência em razão da seca severa e do risco iminente de desabastecimento hídrico."
+    },
+    {
+     "titulo": "Com recursos federais, Acre contrata quase R$ 5 milhões em cestas básicas para vítimas da seca",
+     "veiculo": "A Gazeta do Acre",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQnpJT3I1c3pCUTZFS1oycUZzNlY0UDVBdFVzMGpINmlSUFpWUjBhV1VjWmRZekx0NG9iNU8yV1pYM3FQclhicEV5LUVldHpqUVlpYndXRXh1X1dXZ1dQX3N3N2hUbW81ei1IV0xvLVZ1V1AtaUM1c1ZaN3BwTU1pVlRDNXloRC0ySGhwWV9yRW92akJnd2V4c2N1M09iZk9ZVnJjS3lQamE0dzZ0MHNpQnVRUjBLNUR0bkY3dVQ5S2c1NWVjVGNnV0FSeUlRSFJBR1d2WHQ0a2lSeWgzRzlKWmpOOA?oc=5",
+     "publicado_rss": "2026-12-10T13:24:06+00:00",
+     "visto_em": "2026-12-10T11:00:05-03:00",
+     "evidencia": "Com recursos federais, Acre contrata quase R$ 5 milhões em cestas básicas para vítimas da seca"
+    }
+   ]
+  },
+  {
+   "id": "b6c6c4b5372d",
+   "secao": "desastres",
+   "tipo_evento": "outro",
+   "titulo": "Queimadas e estiagem severa no Marajó (PA) com emergência estadual decretada",
+   "resumo": "O governo do Pará decretou emergência ambiental e climática em todo o estado por 120 dias, por causa da estiagem severa e do risco de incêndios. Em Portel foram registrados 2.336 focos de fogo no último mês, e moradores do Marajó denunciam falta de assistência enquanto o fogo atinge vegetação, plantações e residências.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Portel",
+   "uf": "PA",
+   "cod_ibge": "1505809",
+   "lat": -2.5654,
+   "lon": -50.9556,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-03",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-08T15:00:07-03:00",
+   "atualizado_em": "2026-12-10T13:03:44-03:00",
+   "outros_locais": [
+    "Marajó"
+   ],
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Comunidades tradicionais marajoaras denunciam omissão do Estado na prevenção e no combate aos incêndios no arquipélago",
+     "veiculo": "ponto de pauta",
+     "url": "https://pontodepauta.com/2026/12/10/comunidades-tradicionais-marajoaras-denunciam-omissao-do-estado-na-prevencao-e-no-combate-aos-incendios-no-arquipelago/",
+     "publicado_rss": "2026-12-10T14:33:04+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "Apontando que a ausência dessas políticas contribuíram para o cenário atual, onde 12 dos 13 municípios marajoaras estão em situação de emergência por incêndios florestais e estiagem."
+    },
+    {
+     "titulo": "Comunidades do Marajó cobram ações do poder público para conter avanço das queimadas",
+     "veiculo": "RomaNews.com.br",
+     "url": "https://www.romanews.com.br/a-boa-de-hoje/comunidades-do-marajo-cobram-acoes-do-poder-publico-para-conter-avanco-das-queimadas-1226",
+     "publicado_rss": "2026-12-10T13:19:00+00:00",
+     "visto_em": "2026-12-10T10:30:04-03:00",
+     "evidencia": "O cenário é considerado preocupante: 12 dos 13 municípios marajoaras estão em situação de emergência em decorrência dos incêndios florestais e da estiagem."
+    },
+    {
+     "titulo": "Governo do Pará decreta emergência climática, mas moradores do Marajó denunciam abandono durante queimadas",
+     "veiculo": "Amazonas1",
+     "url": "https://amazonas1.com.br/governo-do-para-decreta-emergencia-climatica-mas-moradores-do-marajo-denunciam-abandono-durante-queimadas/",
+     "publicado_rss": "2026-12-08T16:02:00+00:00",
+     "visto_em": "2026-12-08T15:00:07-03:00",
+     "evidencia": "Moradores relatam que precisam combater as chamas com recursos próprios, enquanto incêndios avançam sobre áreas de vegetação, plantações e residências."
+    }
+   ]
+  },
+  {
    "id": "0fa56c7cb3f1",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -8159,16 +8243,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:56:49-03:00",
-   "atualizado_em": "2026-12-10T11:05:21-03:00",
+   "atualizado_em": "2026-12-10T13:03:22-03:00",
    "outros_locais": [
     "Manaus"
    ],
-   "n_fontes": 61,
-   "n_veiculos": 44,
+   "n_fontes": 62,
+   "n_veiculos": 45,
    "fonte_unica": false,
-   "com_evidencia": 61,
-   "com_texto": 61,
+   "com_evidencia": 62,
+   "com_texto": 62,
    "fontes": [
+    {
+     "titulo": "Rio Negro sobe 13 centímetros após atingir mínima de 2026",
+     "veiculo": "Diário da Capital",
+     "url": "https://diariodacapital.com/materias/rio-negro-sobe-13-centimetros-apos-atingir-minima-de-2026/",
+     "publicado_rss": "2026-12-10T14:40:09+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "Segundo dados do Governo do Amazonas, mais de 170 mil famílias foram atingidas pela seca em 2026."
+    },
     {
      "titulo": "Nível do rio Negro sobe 8 centímetros em Manaus e marca início da cheia",
      "veiculo": "Portal Barelândia",
@@ -9926,6 +10018,140 @@
      "publicado_rss": "2026-12-07T20:45:51+00:00",
      "visto_em": "2026-12-07T18:00:06-03:00",
      "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu a situação de emergência em Conceição do Lago-Açu e Presidente Sarney, cidades do interior do Maranhão, por causa da estiagem."
+    }
+   ]
+  },
+  {
+   "id": "c0b34b6abaf8",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva interdita e alaga ao menos nove rodovias estaduais no Norte e Noroeste do Paraná",
+   "resumo": "O DER/PR informa interdições totais, alagamentos e erosões em pelo menos nove rodovias do Norte e Noroeste, com bloqueios completos na PR-082, PR-182, PR-477 e PR-650. Equipes foram mobilizadas para sinalização e limpeza, e os motoristas são orientados a evitar trechos alagados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": null,
+   "uf": "PR",
+   "cod_ibge": null,
+   "lat": -24.3857,
+   "lon": -51.8747,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Rio 215",
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T14:30:05-03:00",
+   "atualizado_em": "2026-12-10T13:06:20-03:00",
+   "outros_locais": [],
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Chuvas provocam 6 bloqueios totais em rodovias no Noroeste; trechos no Norte são liberados",
+     "veiculo": "Oeste Expresso",
+     "url": "https://oesteexpresso.com.br/noticia/42904/chuvas-provocam-6-bloqueios-totais-em-rodovias-no-noroeste-trechos-no-norte-sao-liberados",
+     "publicado_rss": "2026-12-10T15:08:00+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "Na Região Noroeste, seis rodovias permanecem com trechos totalmente interditados devido a erosões, alagamentos e danos em bueiros e cabeceiras de pontes."
+    },
+    {
+     "titulo": "CHUVAS PROVOCAM INTERDIÇÕES E ALAGAMENTOS EM RODOVIAS ESTADUAIS DO NORTE E NOROESTE DO PARANÁ",
+     "veiculo": "Canal 38",
+     "url": "https://canal38.com.br/chuvas-provocam-interdicoes-e-alagamentos-em-rodovias-estaduais-do-norte-e-noroeste-do-parana/",
+     "publicado_rss": "2026-12-09T17:06:43+00:00",
+     "visto_em": "2026-12-09T14:30:05-03:00",
+     "evidencia": "O grande volume de chuvas registrado nas últimas horas provocou interdições totais, alagamentos e erosões em pelo menos nove rodovias estaduais das regiões Norte e Noroeste do Paraná."
+    }
+   ]
+  },
+  {
+   "id": "2b21bf3da082",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga ruas do bairro Tirol, no Barreiro, em Belo Horizonte",
+   "resumo": "A forte chuva na tarde de 7/12 provocou alagamentos em ruas do bairro Tirol, na região do Barreiro, em Belo Horizonte, segundo vídeos de moradores. Mais cedo, a Defesa Civil havia emitido alerta de chuvas intensas com risco de enxurradas e alagamentos para o Barreiro.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Belo Horizonte",
+   "uf": "MG",
+   "cod_ibge": "3106200",
+   "lat": -19.9027,
+   "lon": -43.96,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-07T18:00:06-03:00",
+   "atualizado_em": "2026-12-10T13:04:59-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Alagamentos em Belo Horizonte devido à forte chuva na madrugada de quinta-feira",
+     "veiculo": "Metrô News Jornal",
+     "url": "https://metronews.com.br/alagamentos-em-belo-horizonte-devido-a-forte-chuva-na-madrugada-de-quinta-feira/",
+     "publicado_rss": "2026-12-10T15:02:00+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "A madrugada de quinta-feira (10) trouxe chuvas intensas para Belo Horizonte, resultando em alagamentos em várias áreas da cidade e aumentando os totais de precipitação do mês de dezembro."
+    },
+    {
+     "titulo": "Chuva forte atinge BH durante a madrugada e previsão é de temporais em Minas Gerais; VÍDEO",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/google/amp/mg/minas-gerais/bom-dia-minas/noticia/2026/12/10/chuva-forte-atinge-bh-durante-a-madrugada-e-previsao-e-de-temporais-em-minas-gerais-video.ghtml",
+     "publicado_rss": "2026-12-10T10:14:05+00:00",
+     "visto_em": "2026-12-10T09:00:05-03:00",
+     "evidencia": "A via ficou completamente alagada, com a água correndo como se fosse um rio"
+    },
+    {
+     "titulo": "Alagamentos no Tirol, em BH, após forte chuva; veja vídeos",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios-veja-video/",
+     "publicado_rss": "2026-12-08T08:38:07+00:00",
+     "visto_em": "2026-12-08T07:00:06-03:00",
+     "evidencia": "Uma forte chuva atingiu Belo Horizonte na tarde desta segunda-feira (7/12), resultando em alagamentos nas ruas do bairro Tirol, localizado na região do Barreiro."
+    },
+    {
+     "titulo": "Temporal em BH causa alagamentos no Tirol, no Barreiro; assista!",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/7/temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios-veja-video",
+     "publicado_rss": "2026-12-07T20:39:08+00:00",
+     "visto_em": "2026-12-07T18:00:06-03:00",
+     "evidencia": "A forte chuva que atinge Belo Horizonte na tarde desta segunda-feira (7/12) provocou alagamentos em ruas do bairro Tirol, na região do Barreiro."
+    },
+    {
+     "titulo": "VÍDEO: temporal no Barreiro, em BH, provoca alagamentos e transforma ruas do Tirol em rios",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/7/video-temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios",
+     "publicado_rss": "2026-12-07T20:39:08+00:00",
+     "visto_em": "2026-12-07T18:00:06-03:00",
+     "evidencia": "provocou alagamentos em ruas do bairro Tirol, na região do Barreiro"
     }
    ]
   },
@@ -12266,77 +12492,6 @@
    ]
   },
   {
-   "id": "2b21bf3da082",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga ruas do bairro Tirol, no Barreiro, em Belo Horizonte",
-   "resumo": "A forte chuva na tarde de 7/12 provocou alagamentos em ruas do bairro Tirol, na região do Barreiro, em Belo Horizonte, segundo vídeos de moradores. Mais cedo, a Defesa Civil havia emitido alerta de chuvas intensas com risco de enxurradas e alagamentos para o Barreiro.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Belo Horizonte",
-   "uf": "MG",
-   "cod_ibge": "3106200",
-   "lat": -19.9027,
-   "lon": -43.96,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-07T18:00:06-03:00",
-   "atualizado_em": "2026-12-10T10:35:43-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Chuva forte atinge BH durante a madrugada e previsão é de temporais em Minas Gerais; VÍDEO",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/google/amp/mg/minas-gerais/bom-dia-minas/noticia/2026/12/10/chuva-forte-atinge-bh-durante-a-madrugada-e-previsao-e-de-temporais-em-minas-gerais-video.ghtml",
-     "publicado_rss": "2026-12-10T10:14:05+00:00",
-     "visto_em": "2026-12-10T09:00:05-03:00",
-     "evidencia": "A via ficou completamente alagada, com a água correndo como se fosse um rio"
-    },
-    {
-     "titulo": "Alagamentos no Tirol, em BH, após forte chuva; veja vídeos",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios-veja-video/",
-     "publicado_rss": "2026-12-08T08:38:07+00:00",
-     "visto_em": "2026-12-08T07:00:06-03:00",
-     "evidencia": "Uma forte chuva atingiu Belo Horizonte na tarde desta segunda-feira (7/12), resultando em alagamentos nas ruas do bairro Tirol, localizado na região do Barreiro."
-    },
-    {
-     "titulo": "Temporal em BH causa alagamentos no Tirol, no Barreiro; assista!",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/7/temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios-veja-video",
-     "publicado_rss": "2026-12-07T20:39:08+00:00",
-     "visto_em": "2026-12-07T18:00:06-03:00",
-     "evidencia": "A forte chuva que atinge Belo Horizonte na tarde desta segunda-feira (7/12) provocou alagamentos em ruas do bairro Tirol, na região do Barreiro."
-    },
-    {
-     "titulo": "VÍDEO: temporal no Barreiro, em BH, provoca alagamentos e transforma ruas do Tirol em rios",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/7/video-temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios",
-     "publicado_rss": "2026-12-07T20:39:08+00:00",
-     "visto_em": "2026-12-07T18:00:06-03:00",
-     "evidencia": "provocou alagamentos em ruas do bairro Tirol, na região do Barreiro"
-    }
-   ]
-  },
-  {
    "id": "642bf58909e6",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -13527,53 +13682,6 @@
      "publicado_rss": "2026-12-09T16:37:32+00:00",
      "visto_em": "2026-12-09T14:30:05-03:00",
      "evidencia": "O sistema do Calafate continua operando com capacidade reduzida."
-    }
-   ]
-  },
-  {
-   "id": "c0b34b6abaf8",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva interdita e alaga ao menos nove rodovias estaduais no Norte e Noroeste do Paraná",
-   "resumo": "O DER/PR informa interdições totais, alagamentos e erosões em pelo menos nove rodovias do Norte e Noroeste, com bloqueios completos na PR-082, PR-182, PR-477 e PR-650. Equipes foram mobilizadas para sinalização e limpeza, e os motoristas são orientados a evitar trechos alagados.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": null,
-   "uf": "PR",
-   "cod_ibge": null,
-   "lat": -24.3857,
-   "lon": -51.8747,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "Rio 215",
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T14:30:05-03:00",
-   "atualizado_em": "2026-12-09T18:05:49-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "CHUVAS PROVOCAM INTERDIÇÕES E ALAGAMENTOS EM RODOVIAS ESTADUAIS DO NORTE E NOROESTE DO PARANÁ",
-     "veiculo": "Canal 38",
-     "url": "https://canal38.com.br/chuvas-provocam-interdicoes-e-alagamentos-em-rodovias-estaduais-do-norte-e-noroeste-do-parana/",
-     "publicado_rss": "2026-12-09T17:06:43+00:00",
-     "visto_em": "2026-12-09T14:30:05-03:00",
-     "evidencia": "O grande volume de chuvas registrado nas últimas horas provocou interdições totais, alagamentos e erosões em pelo menos nove rodovias estaduais das regiões Norte e Noroeste do Paraná."
     }
    ]
   },
@@ -16480,6 +16588,53 @@
    ]
   },
   {
+   "id": "1c8b9010ad89",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Amerios pede reconhecimento de calamidade pública após chuvas no Noroeste do Paraná",
+   "resumo": "A Amerios enviou ofício ao governador pedindo medidas para reconhecer calamidade pública na região atingida pelas chuvas, que causaram desmoronamentos, rompimento de rodovias e danos em pontes, entre elas a do Rio do Veado, em Umuarama. O reconhecimento ainda depende de avaliação técnica e legal.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Umuarama",
+   "uf": "PR",
+   "cod_ibge": "4128104",
+   "lat": -23.6798,
+   "lon": -53.4141,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio do Veado",
+   "data_evento": "2026-12-10",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T12:00:05-03:00",
+   "atualizado_em": "2026-12-10T13:04:13-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Amerios pede reconhecimento de calamidade pública e socorro urgente ao Governo do Paraná",
+     "veiculo": "Umuarama News",
+     "url": "https://portalumuaramanews.com.br/2026/12/10/amerios-pede-reconhecimento-de-calamidade-publica-e-socorro-urgente-ao-governo-do-parana/",
+     "publicado_rss": "2026-12-10T14:54:19+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "A força das águas provocou desmoronamentos, rompimento de rodovias, danos em pontes e destruição de estradas rurais."
+    }
+   ]
+  },
+  {
    "id": "420dbfcbb98a",
    "secao": "desastres",
    "tipo_evento": "deslizamento",
@@ -17776,61 +17931,6 @@
    ]
   },
   {
-   "id": "d0167fff31e5",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Estado reconhece situação de emergência em Santa Rita do Pardo (MS) após vendaval",
-   "resumo": "O governo de MS reconheceu em 7 de dezembro, por 180 dias, a situação de emergência em Santa Rita do Pardo por causa do vendaval de 2 de novembro, com rajadas de 109 km/h que destelharam imóveis e afetaram energia e telefonia. Não houve feridos.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Santa Rita do Pardo",
-   "uf": "MS",
-   "cod_ibge": "5007554",
-   "lat": -21.3191,
-   "lon": -52.7745,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T10:00:05-03:00",
-   "atualizado_em": "2026-12-07T12:34:38-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Estado reconhece emergência em Santa Rita do Pardo após estragos de vendaval",
-     "veiculo": "JD1 Notícias",
-     "url": "https://www.jd1noticias.com/cidade/2026/12/07/estado-reconhece-emergencia-em-santa-rita-do-pardo-apos-estragos-de-vendaval.html",
-     "publicado_rss": "2026-12-07T15:11:00+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "Os ventos de forte intensidade provocaram danos materiais e sociais, atingindo imóveis públicos e particulares."
-    },
-    {
-     "titulo": "Estado reconhece situação de emergência em Santa Rita do Pardo por 6 meses",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/politica/transparencia/2026/estado-reconhece-situacao-emergencia-santa-rita-pardo-6-meses/",
-     "publicado_rss": "2026-12-07T11:25:00+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "Estado reconhece situação de emergência em Santa Rita do Pardo por 6 meses"
-    }
-   ]
-  },
-  {
    "id": "da206c5a8f7a",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -18539,42 +18639,44 @@
   }
  ],
  "contagem": {
-  "publicados": 216,
+  "publicados": 217,
   "em_acompanhamento": 28,
-  "aguardando": 44
+  "aguardando": 45
  },
  "rodada": {
-  "ultima_rodada": "2026-12-10T12:30:05-03:00",
+  "ultima_rodada": "2026-12-10T13:00:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
-   "buscas": 35,
-   "itens_brutos": 141,
-   "itens_unicos": 99,
-   "completa": true,
-   "novos": 22,
-   "descartes_filtro": 5
+   "buscas": 34,
+   "itens_brutos": 121,
+   "itens_unicos": 94,
+   "completa": false,
+   "novos": 19,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
    "na_fila": 40,
-   "passaram_passo1": 32,
-   "lidas_passo2": 32,
-   "eventos_extraidos": 31,
-   "eventos_decididos": 7,
-   "pendentes": 37,
-   "custo_rodada_usd": 0.118581,
-   "chamadas": 41,
+   "passaram_passo1": 27,
+   "lidas_passo2": 27,
+   "eventos_extraidos": 25,
+   "eventos_decididos": 8,
+   "pendentes": 16,
+   "custo_rodada_usd": 0.087744,
+   "chamadas": 36,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.020039,
-    "claude-sonnet-5-5": 0.098542
+    "claude-haiku-5-5": 0.016312,
+    "claude-sonnet-5-5": 0.071432
    }
   },
-  "avisos": []
+  "avisos": [
+   "busca 'desalojados chuva': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+  ]
  },
  "custo": {
-  "hoje_usd": 1.1474,
-  "mes_usd": 8.526,
+  "hoje_usd": 1.2351,
+  "mes_usd": 8.6138,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
