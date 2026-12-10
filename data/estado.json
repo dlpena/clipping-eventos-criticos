@@ -1,33 +1,31 @@
 {
- "ultima_rodada": "2026-12-10T14:00:05-03:00",
- "janela_horas": 3,
- "ultima_coleta_completa": "2026-12-10T12:30:05-03:00",
- "duracao_s": 313,
+ "ultima_rodada": "2026-12-10T14:30:05-03:00",
+ "janela_horas": 4,
+ "ultima_coleta_completa": "2026-12-10T14:30:05-03:00",
+ "duracao_s": 303,
  "coleta": {
-  "janela_horas": 3,
-  "buscas": 34,
-  "itens_brutos": 144,
-  "itens_unicos": 116,
-  "completa": false,
-  "novos": 22,
-  "descartes_filtro": 3
+  "janela_horas": 4,
+  "buscas": 35,
+  "itens_brutos": 212,
+  "itens_unicos": 155,
+  "completa": true,
+  "novos": 18,
+  "descartes_filtro": 4
  },
  "triagem": {
   "executada": true,
-  "na_fila": 22,
-  "passaram_passo1": 13,
-  "lidas_passo2": 13,
+  "na_fila": 18,
+  "passaram_passo1": 12,
+  "lidas_passo2": 12,
   "eventos_extraidos": 12,
-  "eventos_decididos": 4,
+  "eventos_decididos": 1,
   "pendentes": 0,
-  "custo_rodada_usd": 0.021021,
-  "chamadas": 16,
+  "custo_rodada_usd": 0.032606,
+  "chamadas": 14,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.007009,
-   "claude-sonnet-5-5": 0.014012
+   "claude-haiku-5-5": 0.007166,
+   "claude-sonnet-5-5": 0.02544
   }
  },
- "avisos": [
-  "busca 'enchente rio': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
- ]
+ "avisos": []
 }
