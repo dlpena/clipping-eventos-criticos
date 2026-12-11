@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T10:36:20-03:00",
+ "gerado_em": "2026-12-11T11:04:38-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,16 +36,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-11T10:35:33-03:00",
+   "atualizado_em": "2026-12-11T11:04:23-03:00",
    "outros_locais": [
     "Ivaté"
    ],
-   "n_fontes": 80,
+   "n_fontes": 81,
    "n_veiculos": 56,
    "fonte_unica": false,
-   "com_evidencia": 78,
-   "com_texto": 76,
+   "com_evidencia": 79,
+   "com_texto": 77,
    "fontes": [
+    {
+     "titulo": "Empresária grávida que morreu em enxurrada no Noroeste do Paraná será sepultada em Santa Catarina",
+     "veiculo": "Rádio Paiquerê FM 98.9",
+     "url": "https://paiquerefm.com.br/empresaria-gravida-que-morreu-em-enxurrada-no-noroeste-do-parana-sera-sepultada-em-santa-catarina/",
+     "publicado_rss": "2026-12-11T13:41:00+00:00",
+     "visto_em": "2026-12-11T11:00:06-03:00",
+     "evidencia": "Informações preliminares do Corpo de Bombeiros apontam que o rompimento de uma barragem de represa nas proximidades pode ter provocado a enxurrada."
+    },
     {
      "titulo": "Engenheira que morreu após ser arrastada em veículo por enxurrada no noroeste do Paraná será sepultada em SC",
      "veiculo": "Maringá Post",
@@ -689,6 +697,188 @@
    ]
   },
   {
+   "id": "1df1c759ad83",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Miranda (MS) decreta calamidade pública por 180 dias após cheia do Rio Miranda",
+   "resumo": "A Prefeitura de Miranda decretou calamidade pública por 180 dias após chuvas e alagamentos que danificaram pontes, estradas vicinais e lavouras. O Rio Miranda chegou a 7,29 m na quarta (9), acima da cota de emergência, e há previsão de novas pancadas na bacia até sábado (12).",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Miranda",
+   "uf": "MS",
+   "cod_ibge": "5005608",
+   "lat": -20.1212,
+   "lon": -56.5962,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Miranda",
+   "data_evento": "2026-12-10",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "calamidade_publica",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-11T07:00:07-03:00",
+   "atualizado_em": "2026-12-11T11:03:42-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Sobe para 22 o número de cidades em situação de emergência ou calamidade pelas chuvas",
+     "veiculo": "Fátima em Dia",
+     "url": "https://fatimaemdia.com.br/noticia/44839/sobe-para-22-o-numero-de-cidades-em-situacao-emergencia-ou-calamidade-pelas-chuvas/amp",
+     "publicado_rss": "2026-12-11T12:35:55+00:00",
+     "visto_em": "2026-12-11T11:00:06-03:00",
+     "evidencia": "Com decreto de calamidade pública no município de Miranda, publicado nesta sexta-feira (11), subiu para 22 o número de cidades em emergência ou calamidade em Mato Grosso do Sul, apenas entre novembro e dezembro."
+    },
+    {
+     "titulo": "Miranda decreta calamidade pública por chuvas, com rio acima da cota de emergência",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/meio-ambiente/miranda-calamidade-publica-chuvas-rio-cota-emergencia-decreto-4812/",
+     "publicado_rss": "2026-12-11T09:46:06+00:00",
+     "visto_em": "2026-12-11T07:00:07-03:00",
+     "evidencia": "Na quarta-feira (9), véspera da assinatura, o Rio Miranda chegou a 7,29 metros, 29 centímetros acima da cota de emergência."
+    }
+   ]
+  },
+  {
+   "id": "6c9e6c045f4c",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Adolescente morre arrastado por enxurrada em córrego de Pérola (PR)",
+   "resumo": "Adolescente de 16 anos foi arrastado pela correnteza de um córrego durante forte temporal na tarde de terça-feira (8), em Pérola. O corpo foi encontrado sem vida na manhã de quarta-feira (9), preso entre galhadas.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Pérola",
+   "uf": "PR",
+   "cod_ibge": "4118907",
+   "lat": -23.8325,
+   "lon": -53.7063,
+   "localizacao": "município",
+   "corpo_hidrico": "córrego",
+   "data_evento": "2026-12-08",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
+   "atualizado_em": "2026-12-11T11:03:37-03:00",
+   "outros_locais": null,
+   "n_fontes": 11,
+   "n_veiculos": 11,
+   "fonte_unica": false,
+   "com_evidencia": 11,
+   "com_texto": 11,
+   "fontes": [
+    {
+     "titulo": "Temporais deixam dois mortos no Paraná e mais de 7,7 mil pessoas afetadas no Rio Grande do Sul",
+     "veiculo": "ClicRDC",
+     "url": "https://clicrdc.com.br/tempo/temporais-deixam-dois-mortos-no-parana-e-mais-de-77-mil-pessoas-afetadas-no-rio-grande-do-sul/",
+     "publicado_rss": "2026-12-11T12:55:01+00:00",
+     "visto_em": "2026-12-11T10:30:07-03:00",
+     "evidencia": "O Corpo de Bombeiros Militar do Paraná confirmou duas mortes em decorrência de acidentes relacionados às fortes chuvas que atingiram o estado nesta semana."
+    },
+    {
+     "titulo": "Chuvas deixam duas mortes no Paraná e causam danos em dez cidades do RS",
+     "veiculo": "Canal Rural",
+     "url": "https://www.canalrural.com.br/diversos/chuvas-deixam-duas-mortes-no-parana-e-causam-danos-em-dez-cidades-do-rs/",
+     "publicado_rss": "2026-12-11T00:34:00+00:00",
+     "visto_em": "2026-12-11T07:30:05-03:00",
+     "evidencia": "Não houve mortos ou feridos."
+    },
+    {
+     "titulo": "Chuvas no Paraná deixam dois mortos; Sul segue em alerta",
+     "veiculo": "comunhao.com.br",
+     "url": "https://comunhao.com.br/chuvas-no-parana-deixam-dois-mortos-sul-alerta/",
+     "publicado_rss": "2026-12-11T03:02:06+00:00",
+     "visto_em": "2026-12-11T07:00:07-03:00",
+     "evidencia": "As chuvas no Paraná deixaram duas vítimas fatais em acidentes na região noroeste do estado, segundo o Corpo de Bombeiros Militares (CBMPR)."
+    },
+    {
+     "titulo": "Grávida desaparece em temporal que deixou adolescente morto no Paraná",
+     "veiculo": "DOL",
+     "url": "https://dol.com.br/noticias/brasil/970701/gravida-desaparece-em-temporal-que-deixou-adolescente-morto-no-parana",
+     "publicado_rss": "2026-12-10T14:25:39+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "Um adolescente de 16 anos morreu após ser levado pela correnteza de um riacho em Pérola, no Noroeste do estado"
+    },
+    {
+     "titulo": "Grávida desaparece e adolescente morre após fortes chuvas no Paraná",
+     "veiculo": "Canoinhas Online",
+     "url": "https://canoinhasonline.com.br/2026/12/gravida-desaparece-e-adolescente-morre-apos-fortes-chuvas-no-parana.html",
+     "publicado_rss": "2026-12-09T23:12:13+00:00",
+     "visto_em": "2026-12-09T20:30:06-03:00",
+     "evidencia": "Na mesma região, houve o rompimento de uma barragem, e a força da enxurrada arrastou uma caminhonete onde estava uma mulher grávida."
+    },
+    {
+     "titulo": "Adolescente de 16 anos morre e grávida desaparece após fortes chuvas no Paraná",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sul/pr/adolescente-de-16-anos-morre-e-gravida-desaparece-apos-fortes-chuvas-no-parana/",
+     "publicado_rss": "2026-12-09T20:13:39+00:00",
+     "visto_em": "2026-12-09T17:30:05-03:00",
+     "evidencia": "Nessa terça (8), um adolescente de 16 anos morreu após ser levado pela correnteza de um riacho no município de Pérola."
+    },
+    {
+     "titulo": "Paraná - Grávida desaparece e adolescente morre após fortes chuvas derrubarem pontes e causarem enxurradas",
+     "veiculo": "Portal Guaíra",
+     "url": "https://portalguaira.com/parana-gravida-desaparece-e-adolescente-morre-apos-fortes-chuvas-derrubarem-pontes-e-causarem-enxurradas",
+     "publicado_rss": "2026-12-09T19:25:00+00:00",
+     "visto_em": "2026-12-09T17:00:06-03:00",
+     "evidencia": "o corpo de Vinícius foi encontrado a 200 metros de distância, por volta das 6h desta quarta-feira."
+    },
+    {
+     "titulo": "Adolescente morre em enxurrada em Pérola e gestante segue desaparecida após chuvas no Noroeste do Paraná",
+     "veiculo": "Folha de Curitiba",
+     "url": "https://folhadecuritiba.com.br/adolescente-enxurrada-perola-gestante-desaparecida/",
+     "publicado_rss": "2026-12-09T18:01:40+00:00",
+     "visto_em": "2026-12-09T16:00:05-03:00",
+     "evidencia": "Um adolescente de 16 anos morreu após ser arrastado pela enxurrada em Pérola, no Noroeste do Paraná, e uma gestante de 37 anos segue desaparecida"
+    },
+    {
+     "titulo": "Adolescente de 16 anos arrastado por enxurrada é encontrado sem vida em Pérola",
+     "veiculo": "Portal da Cidade - Cruzeiro do Oeste / PR",
+     "url": "https://cruzeirodooeste.portaldacidade.com/noticias/regiao/adolescente-de-16-anos-arrastado-por-enxurrada-e-encontrado-sem-vida-em-perola-1131",
+     "publicado_rss": "2026-12-09T16:10:00+00:00",
+     "visto_em": "2026-12-09T13:30:07-03:00",
+     "evidencia": "Adolescente de 16 anos arrastado por enxurrada é encontrado sem vida em Pérola"
+    },
+    {
+     "titulo": "Grávida desaparece e adolescente morre após fortes chuvas no Paraná derrubarem pontes e causarem enxurradas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/09/chuvas-parana-quedas-pontes.ghtml",
+     "publicado_rss": "2026-12-09T15:54:04+00:00",
+     "visto_em": "2026-12-09T13:30:07-03:00",
+     "evidencia": "As fortes chuvas no Paraná, entre esta terça (8) e quarta-feira (9), causaram a morte de um adolescente de 16 anos, a queda de duas pontes, o desaparecimento de uma pessoa e enxurradas."
+    },
+    {
+     "titulo": "Corpo de adolescente de 16 anos arrastado por enxurrada é encontrado em Pérola",
+     "veiculo": "Portal da Cidade - Umuarama / PR",
+     "url": "https://umuarama.portaldacidade.com/noticias/regiao/perola/corpo-de-adolescente-de-16-anos-arrastado-por-enxurrada-e-encontrado-em-perola-2522",
+     "publicado_rss": "2026-12-09T11:25:00+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "O corpo de um adolescente de 16 anos, que estava desaparecido desde a tarde de terça-feira (8), foi encontrado na manhã desta quarta-feira (9)"
+    }
+   ]
+  },
+  {
    "id": "b8fad4b9da14",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -1310,125 +1500,6 @@
    ]
   },
   {
-   "id": "6c9e6c045f4c",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Adolescente morre arrastado por enxurrada em córrego de Pérola (PR)",
-   "resumo": "Adolescente de 16 anos foi arrastado pela correnteza de um córrego durante forte temporal na tarde de terça-feira (8), em Pérola. O corpo foi encontrado sem vida na manhã de quarta-feira (9), preso entre galhadas.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Pérola",
-   "uf": "PR",
-   "cod_ibge": "4118907",
-   "lat": -23.8325,
-   "lon": -53.7063,
-   "localizacao": "município",
-   "corpo_hidrico": "córrego",
-   "data_evento": "2026-12-08",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-11T09:35:42-03:00",
-   "outros_locais": null,
-   "n_fontes": 10,
-   "n_veiculos": 10,
-   "fonte_unica": false,
-   "com_evidencia": 10,
-   "com_texto": 10,
-   "fontes": [
-    {
-     "titulo": "Chuvas deixam duas mortes no Paraná e causam danos em dez cidades do RS",
-     "veiculo": "Canal Rural",
-     "url": "https://www.canalrural.com.br/diversos/chuvas-deixam-duas-mortes-no-parana-e-causam-danos-em-dez-cidades-do-rs/",
-     "publicado_rss": "2026-12-11T00:34:00+00:00",
-     "visto_em": "2026-12-11T07:30:05-03:00",
-     "evidencia": "Não houve mortos ou feridos."
-    },
-    {
-     "titulo": "Chuvas no Paraná deixam dois mortos; Sul segue em alerta",
-     "veiculo": "comunhao.com.br",
-     "url": "https://comunhao.com.br/chuvas-no-parana-deixam-dois-mortos-sul-alerta/",
-     "publicado_rss": "2026-12-11T03:02:06+00:00",
-     "visto_em": "2026-12-11T07:00:07-03:00",
-     "evidencia": "As chuvas no Paraná deixaram duas vítimas fatais em acidentes na região noroeste do estado, segundo o Corpo de Bombeiros Militares (CBMPR)."
-    },
-    {
-     "titulo": "Grávida desaparece em temporal que deixou adolescente morto no Paraná",
-     "veiculo": "DOL",
-     "url": "https://dol.com.br/noticias/brasil/970701/gravida-desaparece-em-temporal-que-deixou-adolescente-morto-no-parana",
-     "publicado_rss": "2026-12-10T14:25:39+00:00",
-     "visto_em": "2026-12-10T12:00:05-03:00",
-     "evidencia": "Um adolescente de 16 anos morreu após ser levado pela correnteza de um riacho em Pérola, no Noroeste do estado"
-    },
-    {
-     "titulo": "Grávida desaparece e adolescente morre após fortes chuvas no Paraná",
-     "veiculo": "Canoinhas Online",
-     "url": "https://canoinhasonline.com.br/2026/12/gravida-desaparece-e-adolescente-morre-apos-fortes-chuvas-no-parana.html",
-     "publicado_rss": "2026-12-09T23:12:13+00:00",
-     "visto_em": "2026-12-09T20:30:06-03:00",
-     "evidencia": "Na mesma região, houve o rompimento de uma barragem, e a força da enxurrada arrastou uma caminhonete onde estava uma mulher grávida."
-    },
-    {
-     "titulo": "Adolescente de 16 anos morre e grávida desaparece após fortes chuvas no Paraná",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/sul/pr/adolescente-de-16-anos-morre-e-gravida-desaparece-apos-fortes-chuvas-no-parana/",
-     "publicado_rss": "2026-12-09T20:13:39+00:00",
-     "visto_em": "2026-12-09T17:30:05-03:00",
-     "evidencia": "Nessa terça (8), um adolescente de 16 anos morreu após ser levado pela correnteza de um riacho no município de Pérola."
-    },
-    {
-     "titulo": "Paraná - Grávida desaparece e adolescente morre após fortes chuvas derrubarem pontes e causarem enxurradas",
-     "veiculo": "Portal Guaíra",
-     "url": "https://portalguaira.com/parana-gravida-desaparece-e-adolescente-morre-apos-fortes-chuvas-derrubarem-pontes-e-causarem-enxurradas",
-     "publicado_rss": "2026-12-09T19:25:00+00:00",
-     "visto_em": "2026-12-09T17:00:06-03:00",
-     "evidencia": "o corpo de Vinícius foi encontrado a 200 metros de distância, por volta das 6h desta quarta-feira."
-    },
-    {
-     "titulo": "Adolescente morre em enxurrada em Pérola e gestante segue desaparecida após chuvas no Noroeste do Paraná",
-     "veiculo": "Folha de Curitiba",
-     "url": "https://folhadecuritiba.com.br/adolescente-enxurrada-perola-gestante-desaparecida/",
-     "publicado_rss": "2026-12-09T18:01:40+00:00",
-     "visto_em": "2026-12-09T16:00:05-03:00",
-     "evidencia": "Um adolescente de 16 anos morreu após ser arrastado pela enxurrada em Pérola, no Noroeste do Paraná, e uma gestante de 37 anos segue desaparecida"
-    },
-    {
-     "titulo": "Adolescente de 16 anos arrastado por enxurrada é encontrado sem vida em Pérola",
-     "veiculo": "Portal da Cidade - Cruzeiro do Oeste / PR",
-     "url": "https://cruzeirodooeste.portaldacidade.com/noticias/regiao/adolescente-de-16-anos-arrastado-por-enxurrada-e-encontrado-sem-vida-em-perola-1131",
-     "publicado_rss": "2026-12-09T16:10:00+00:00",
-     "visto_em": "2026-12-09T13:30:07-03:00",
-     "evidencia": "Adolescente de 16 anos arrastado por enxurrada é encontrado sem vida em Pérola"
-    },
-    {
-     "titulo": "Grávida desaparece e adolescente morre após fortes chuvas no Paraná derrubarem pontes e causarem enxurradas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/09/chuvas-parana-quedas-pontes.ghtml",
-     "publicado_rss": "2026-12-09T15:54:04+00:00",
-     "visto_em": "2026-12-09T13:30:07-03:00",
-     "evidencia": "As fortes chuvas no Paraná, entre esta terça (8) e quarta-feira (9), causaram a morte de um adolescente de 16 anos, a queda de duas pontes, o desaparecimento de uma pessoa e enxurradas."
-    },
-    {
-     "titulo": "Corpo de adolescente de 16 anos arrastado por enxurrada é encontrado em Pérola",
-     "veiculo": "Portal da Cidade - Umuarama / PR",
-     "url": "https://umuarama.portaldacidade.com/noticias/regiao/perola/corpo-de-adolescente-de-16-anos-arrastado-por-enxurrada-e-encontrado-em-perola-2522",
-     "publicado_rss": "2026-12-09T11:25:00+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "O corpo de um adolescente de 16 anos, que estava desaparecido desde a tarde de terça-feira (8), foi encontrado na manhã desta quarta-feira (9)"
-    }
-   ]
-  },
-  {
    "id": "b5a4a835ec44",
    "secao": "desastres",
    "tipo_evento": "outro",
@@ -1504,53 +1575,6 @@
      "publicado_rss": "2026-12-08T23:09:05+00:00",
      "visto_em": "2026-12-08T20:30:05-03:00",
      "evidencia": "Segundo balanço do governo, as Forças Armadas já lançaram 996 mil litros de água na região do município de Santarém, mais afetada pelas chamas."
-    }
-   ]
-  },
-  {
-   "id": "1df1c759ad83",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Miranda (MS) decreta calamidade pública por 180 dias após cheia do Rio Miranda",
-   "resumo": "A Prefeitura de Miranda decretou calamidade pública por 180 dias após chuvas e alagamentos que danificaram pontes, estradas vicinais e lavouras. O Rio Miranda chegou a 7,29 m na quarta (9), acima da cota de emergência, e há previsão de novas pancadas na bacia até sábado (12).",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Miranda",
-   "uf": "MS",
-   "cod_ibge": "5005608",
-   "lat": -20.1212,
-   "lon": -56.5962,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Miranda",
-   "data_evento": "2026-12-10",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "calamidade_publica",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-11T07:00:07-03:00",
-   "atualizado_em": "2026-12-11T09:04:18-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Miranda decreta calamidade pública por chuvas, com rio acima da cota de emergência",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/meio-ambiente/miranda-calamidade-publica-chuvas-rio-cota-emergencia-decreto-4812/",
-     "publicado_rss": "2026-12-11T09:46:06+00:00",
-     "visto_em": "2026-12-11T07:00:07-03:00",
-     "evidencia": "Na quarta-feira (9), véspera da assinatura, o Rio Miranda chegou a 7,29 metros, 29 centímetros acima da cota de emergência."
     }
    ]
   },
@@ -8789,53 +8813,6 @@
    ]
   },
   {
-   "id": "0c7c892cb2a0",
-   "secao": "desastres",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Famílias seguem desabrigadas em Fátima do Sul após cheia do Rio Dourados",
-   "resumo": "Famílias da Vila dos Navegantes continuam abrigadas no Ginásio Poliesportivo de Fátima do Sul, mais de dez dias após a inundação do Rio Dourados, em 26 de novembro. A prefeitura removeu os moradores e fornece alimentação e acesso aos banheiros no local.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Fátima do Sul",
-   "uf": null,
-   "cod_ibge": null,
-   "lat": null,
-   "lon": null,
-   "localizacao": "sem localização",
-   "corpo_hidrico": "Rio Dourados",
-   "data_evento": "2026-11-26",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-08T10:30:05-03:00",
-   "atualizado_em": "2026-12-08T10:35:01-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Famílias seguem desabrigadas em Fátima do Sul",
-     "veiculo": "REDE JOTA FM",
-     "url": "https://www.radiojotafm.com.br/ivinhema/2026/12/08/familias-da-vila-dos-navegantes-seguem-desabrigadas-em-fatima-do-sul.html",
-     "publicado_rss": "2026-12-08T13:07:53+00:00",
-     "visto_em": "2026-12-08T10:30:05-03:00",
-     "evidencia": "A retirada dos moradores aconteceu na madrugada de 26 de novembro, quando a água subiu rapidamente e invadiu residências da comunidade."
-    }
-   ]
-  },
-  {
    "id": "03bbc1ac9d13",
    "secao": "abastecimento_energia",
    "tipo_evento": "seca_estiagem",
@@ -10657,6 +10634,204 @@
      "publicado_rss": "2026-12-07T14:57:22+00:00",
      "visto_em": "2026-12-07T12:00:05-03:00",
      "evidencia": "já são 23 municípios em situação de emergência"
+    }
+   ]
+  },
+  {
+   "id": "5af05cd34884",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Aquidauana sobe 177 cm em 24 horas e passa da cota de alerta em estação de Aquidauana (MS)",
+   "resumo": "Boletim do Imasul de 8 de dezembro mostra o Rio Aquidauana a 594 cm, perto da cota de alerta de 600 cm, e a estação Estrada MT-738 em 616 cm, acima da cota de alerta de 470 cm. O Rio Taquari, em Coxim, está a 495 cm, perto da cota de emergência de 500 cm, e há previsão de mais chuva até quinta-feira (10).",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Aquidauana",
+   "uf": "MS",
+   "cod_ibge": "5001102",
+   "lat": -19.7462,
+   "lon": -55.877,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Aquidauana",
+   "data_evento": "2026-12-08",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-08T13:00:06-03:00",
+   "atualizado_em": "2026-12-11T11:04:18-03:00",
+   "outros_locais": null,
+   "n_fontes": 14,
+   "n_veiculos": 11,
+   "fonte_unica": false,
+   "com_evidencia": 14,
+   "com_texto": 13,
+   "fontes": [
+    {
+     "titulo": "Rio Aquidauana sobe para 6,68 m e mantém alerta para transbordamento",
+     "veiculo": "O Pantaneiro",
+     "url": "https://www.opantaneiro.com.br/aquidauana/2026/12/11/rio-aquidauana-sobe-para-668-metros-e-mantem-alerta-para-transbordamento.html",
+     "publicado_rss": "2026-12-11T12:28:00+00:00",
+     "visto_em": "2026-12-11T11:00:06-03:00",
+     "evidencia": "O Rio Aquidauana amanheceu com 6,68 metros nesta sexta-feira (11), na região da Ponte Velha, ficando a apenas 32 centímetros da marca de referência para a possibilidade de transbordamento."
+    },
+    {
+     "titulo": "Rio Aquidauana atinge 6,68 metros e permanece em situação de atenção",
+     "veiculo": "Jornal Notícias do Estado",
+     "url": "https://jnediario.com.br/rio-aquidauana-atinge-668-metros-e-permanece-em-situacao-de-atencao/",
+     "publicado_rss": "2026-12-11T13:58:23+00:00",
+     "visto_em": "2026-12-11T11:00:06-03:00",
+     "evidencia": "O nível está a apenas 32 centímetros dos 7 metros, marca considerada de referência para o risco de transbordamento."
+    },
+    {
+     "titulo": "Rio Aquidauana amanhece com nível de 6,48 metros na Ponte Velha",
+     "veiculo": "O Pantaneiro",
+     "url": "https://www.opantaneiro.com.br/aquidauana/2026/12/10/rio-aquidauana-amanhece-com-nivel-de-648-metros-na-regiao-da-ponte-velha.html",
+     "publicado_rss": "2026-12-10T11:49:00+00:00",
+     "visto_em": "2026-12-10T10:00:05-03:00",
+     "evidencia": "O nível do Rio Aquidauana chegou a 6,48 metros (648 centímetros) na manhã desta quinta-feira (10), conforme medição da régua instalada nas proximidades da Ponte Velha, que liga os municípios vizinhos."
+    },
+    {
+     "titulo": "Rio Aquidauana passa da cota de alerta e Imasul monitora demais rios de MS",
+     "veiculo": "Jornal Imagem",
+     "url": "https://jornalimagem.com.br/rio-aquidauana-passa-da-cota-de-alerta-e-imasul-monitora-demais-rios-de-ms/",
+     "publicado_rss": "2026-12-10T02:54:26+00:00",
+     "visto_em": "2026-12-10T07:00:04-03:00",
+     "evidencia": "O Rio Aquidauana alcançou 618 centímetros nesta quarta-feira (9) e superou a cota de alerta, de acordo com boletim da Sala de Situação do Instituto de Meio Ambiente de Mato Grosso do Sul (Imasul)."
+    },
+    {
+     "titulo": "Rio Aquidauana chega a 6,18 metros e ultrapassa a cota de alerta em Mato Grosso do Sul",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/noticias/rio-aquidauana-supera-cota-de-alerta-e-miranda-permanece-em-nivel-de-emergencia/",
+     "publicado_rss": "2026-12-09T23:20:00+00:00",
+     "visto_em": "2026-12-09T20:30:06-03:00",
+     "evidencia": "Rio Aquidauana atingiu 6,18 metros nesta quarta-feira (9), 18 centímetros acima da cota de alerta."
+    },
+    {
+     "titulo": "Rio Aquidauana sobe 1,77 metro em 24 horas e Taquari se aproxima da cota de emergência",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/meio-ambiente/rio-aquidauana-sobe-177-metro-em-24-horas-e-taquari-se-aproxima-da-cota-de-emergencia/",
+     "publicado_rss": "2026-12-08T22:50:00+00:00",
+     "visto_em": "2026-12-08T20:00:05-03:00",
+     "evidencia": "o Rio Pardo atingiu 5,84 metros na estação Fazenda Buriti, superando em 54 centímetros a cota de alerta"
+    },
+    {
+     "titulo": "Rio Aquidauana sobe 1,77 metro em 24 horas e chega perto da cota de alerta",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/meio-ambiente/rio-aquidauana-sobe-177-cm-24-horas-cota-alerta-imasul/",
+     "publicado_rss": "2026-12-08T21:46:00+00:00",
+     "visto_em": "2026-12-08T19:00:05-03:00",
+     "evidencia": "Na estação Estrada MT-738, a água chegou a 616 centímetros e já passou da cota de alerta, de 470 centímetros."
+    },
+    {
+     "titulo": "Rios de MS sobem até 1,77 metro em 24 horas e entram em alerta para cheias",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/08/rios-de-ms-sobem-ate-177-metro-em-24-horas-e-entram-em-alerta-para-cheias.ghtml",
+     "publicado_rss": "2026-12-08T20:12:10+00:00",
+     "visto_em": "2026-12-08T17:30:07-03:00",
+     "evidencia": "O nível do rio Aquidauana subiu 1,77 metro nas últimas 24 horas e se aproximou da cota de alerta."
+    },
+    {
+     "titulo": "Nível do Rio Aquidauana sobe 177 cm em 24h e fica a 6 cm da cota de alerta",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/nivel-rio-aquidauana-sobe-177-cm-24h-fica-6-cm-cota-alerta/",
+     "publicado_rss": "2026-12-08T19:05:00+00:00",
+     "visto_em": "2026-12-08T17:30:07-03:00",
+     "evidencia": "Nível do Rio Aquidauana sobe 177 cm em 24h e fica a 6 cm da cota de alerta"
+    },
+    {
+     "titulo": "Rio Aquidauana sobe 1,77 metro em 24 horas e fica a seis centímetros da cota de alerta",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/08/rio-aquidauana-sobe-177-metro-cota-alerta/",
+     "publicado_rss": "2026-12-08T18:40:00+00:00",
+     "visto_em": "2026-12-08T16:00:06-03:00",
+     "evidencia": "O Rio Aquidauana subiu 1,77 metro em apenas 24 horas e chegou a 5,94 metros nesta terça-feira (8), ficando a seis centímetros da cota de alerta estabelecida para a estação de monitoramento de Aquidauana."
+    },
+    {
+     "titulo": "Rio de MS tem elevação expressiva e se aproxima da cota de alerta",
+     "veiculo": "diariodigital.com.br",
+     "url": "https://www.diariodigital.com.br/geral/rio-de-ms-tem-elevacao-expressiva-e-se-aproxima-da-cota-de-alerta",
+     "publicado_rss": "2026-12-08T17:32:00+00:00",
+     "visto_em": "2026-12-08T15:00:07-03:00",
+     "evidencia": "Na estação de monitoramento de Aquidauana, o nível do rio passou de 417 centímetros, na segunda-feira (7), para 594 centímetros nesta terça-feira (8), uma elevação de 177 centímetros em apenas 24 horas."
+    },
+    {
+     "titulo": "Rio Aquidauana sobe 1,77 metro em 24 horas e se aproxima do nível de alerta",
+     "veiculo": "Pix News MS",
+     "url": "https://www.pixnewsms.com.br/cidades/2026/12/08/rio-aquidauana-sobe-177-metro-em-24-horas-e-se-aproxima-do-nivel-de-alerta.html",
+     "publicado_rss": "2026-12-08T16:30:00+00:00",
+     "visto_em": "2026-12-08T15:00:07-03:00",
+     "evidencia": "O nível do Rio Aquidauana subiu 1,77 metro em apenas 24 horas e está próximo de atingir a cota de alerta."
+    },
+    {
+     "titulo": "Rio Aquidauana sobe 1,77 metro em 24 horas e se aproxima da cota de alerta",
+     "veiculo": "Idest",
+     "url": "https://idest.com.br/cidades/rio-aquidauana-sobe-177-metro-em-24-horas-e-se-aproxima-da-cota-de-alerta",
+     "publicado_rss": "2026-12-08T15:55:48+00:00",
+     "visto_em": "2026-12-08T13:00:06-03:00",
+     "evidencia": "Na estação de monitoramento de Aquidauana, o nível passou de 417 centímetros na segunda-feira (7) para 594 centímetros nesta terça-feira (8)."
+    },
+    {
+     "titulo": "Rio Aquidauana tem elevação expressiva e se aproxima da cota de alerta",
+     "veiculo": "msemfoco.com.br",
+     "url": "https://msemfoco.com.br/noticia/6766/rio-aquidauana-tem-elevacao-expressiva-e-se-aproxima-da-cota-de-alerta",
+     "publicado_rss": "2026-12-08T14:42:00+00:00",
+     "visto_em": "2026-12-08T13:00:06-03:00",
+     "evidencia": "A marca está próxima da cota de alerta, estabelecida em 600 centímetros."
+    }
+   ]
+  },
+  {
+   "id": "4bbc97325ef6",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga avenidas e ruas de Três Lagoas (MS)",
+   "resumo": "Temporal na tarde de 10 de dezembro alagou a Avenida Filinto Müller, no Bairro Bom Jesus da Lapa, e as ruas João Silva e Wilson C. Viana em Três Lagoas. A água dificultou a circulação de veículos, e o texto não menciona vítimas ou desabrigados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Três Lagoas",
+   "uf": "MS",
+   "cod_ibge": "5008305",
+   "lat": -20.4389,
+   "lon": -52.2112,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-10",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-11T11:00:06-03:00",
+   "atualizado_em": "2026-12-11T11:03:57-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Crianças mergulham e nadam em rua coberta por água após temporal",
+     "veiculo": "Bonito Informa",
+     "url": "https://www.bonitoinforma.com.br/cidades/criancas-mergulham-e-nadam-em-rua-coberta-por-agua-apos-temporal/1007965/",
+     "publicado_rss": "2026-12-11T13:42:03+00:00",
+     "visto_em": "2026-12-11T11:00:06-03:00",
+     "evidencia": "Duas crianças transformaram uma rua alagada em piscina depois do temporal que atingiu Três Lagoas na tarde desta quinta-feira (10)."
     }
    ]
   },
@@ -13790,141 +13965,6 @@
    ]
   },
   {
-   "id": "5af05cd34884",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Aquidauana sobe 177 cm em 24 horas e passa da cota de alerta em estação de Aquidauana (MS)",
-   "resumo": "Boletim do Imasul de 8 de dezembro mostra o Rio Aquidauana a 594 cm, perto da cota de alerta de 600 cm, e a estação Estrada MT-738 em 616 cm, acima da cota de alerta de 470 cm. O Rio Taquari, em Coxim, está a 495 cm, perto da cota de emergência de 500 cm, e há previsão de mais chuva até quinta-feira (10).",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Aquidauana",
-   "uf": "MS",
-   "cod_ibge": "5001102",
-   "lat": -19.7462,
-   "lon": -55.877,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Aquidauana",
-   "data_evento": "2026-12-08",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-08T13:00:06-03:00",
-   "atualizado_em": "2026-12-10T11:34:17-03:00",
-   "outros_locais": null,
-   "n_fontes": 12,
-   "n_veiculos": 10,
-   "fonte_unica": false,
-   "com_evidencia": 12,
-   "com_texto": 11,
-   "fontes": [
-    {
-     "titulo": "Rio Aquidauana amanhece com nível de 6,48 metros na Ponte Velha",
-     "veiculo": "O Pantaneiro",
-     "url": "https://www.opantaneiro.com.br/aquidauana/2026/12/10/rio-aquidauana-amanhece-com-nivel-de-648-metros-na-regiao-da-ponte-velha.html",
-     "publicado_rss": "2026-12-10T11:49:00+00:00",
-     "visto_em": "2026-12-10T10:00:05-03:00",
-     "evidencia": "O nível do Rio Aquidauana chegou a 6,48 metros (648 centímetros) na manhã desta quinta-feira (10), conforme medição da régua instalada nas proximidades da Ponte Velha, que liga os municípios vizinhos."
-    },
-    {
-     "titulo": "Rio Aquidauana passa da cota de alerta e Imasul monitora demais rios de MS",
-     "veiculo": "Jornal Imagem",
-     "url": "https://jornalimagem.com.br/rio-aquidauana-passa-da-cota-de-alerta-e-imasul-monitora-demais-rios-de-ms/",
-     "publicado_rss": "2026-12-10T02:54:26+00:00",
-     "visto_em": "2026-12-10T07:00:04-03:00",
-     "evidencia": "O Rio Aquidauana alcançou 618 centímetros nesta quarta-feira (9) e superou a cota de alerta, de acordo com boletim da Sala de Situação do Instituto de Meio Ambiente de Mato Grosso do Sul (Imasul)."
-    },
-    {
-     "titulo": "Rio Aquidauana chega a 6,18 metros e ultrapassa a cota de alerta em Mato Grosso do Sul",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/noticias/rio-aquidauana-supera-cota-de-alerta-e-miranda-permanece-em-nivel-de-emergencia/",
-     "publicado_rss": "2026-12-09T23:20:00+00:00",
-     "visto_em": "2026-12-09T20:30:06-03:00",
-     "evidencia": "Rio Aquidauana atingiu 6,18 metros nesta quarta-feira (9), 18 centímetros acima da cota de alerta."
-    },
-    {
-     "titulo": "Rio Aquidauana sobe 1,77 metro em 24 horas e Taquari se aproxima da cota de emergência",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/meio-ambiente/rio-aquidauana-sobe-177-metro-em-24-horas-e-taquari-se-aproxima-da-cota-de-emergencia/",
-     "publicado_rss": "2026-12-08T22:50:00+00:00",
-     "visto_em": "2026-12-08T20:00:05-03:00",
-     "evidencia": "o Rio Pardo atingiu 5,84 metros na estação Fazenda Buriti, superando em 54 centímetros a cota de alerta"
-    },
-    {
-     "titulo": "Rio Aquidauana sobe 1,77 metro em 24 horas e chega perto da cota de alerta",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/meio-ambiente/rio-aquidauana-sobe-177-cm-24-horas-cota-alerta-imasul/",
-     "publicado_rss": "2026-12-08T21:46:00+00:00",
-     "visto_em": "2026-12-08T19:00:05-03:00",
-     "evidencia": "Na estação Estrada MT-738, a água chegou a 616 centímetros e já passou da cota de alerta, de 470 centímetros."
-    },
-    {
-     "titulo": "Rios de MS sobem até 1,77 metro em 24 horas e entram em alerta para cheias",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/08/rios-de-ms-sobem-ate-177-metro-em-24-horas-e-entram-em-alerta-para-cheias.ghtml",
-     "publicado_rss": "2026-12-08T20:12:10+00:00",
-     "visto_em": "2026-12-08T17:30:07-03:00",
-     "evidencia": "O nível do rio Aquidauana subiu 1,77 metro nas últimas 24 horas e se aproximou da cota de alerta."
-    },
-    {
-     "titulo": "Nível do Rio Aquidauana sobe 177 cm em 24h e fica a 6 cm da cota de alerta",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/nivel-rio-aquidauana-sobe-177-cm-24h-fica-6-cm-cota-alerta/",
-     "publicado_rss": "2026-12-08T19:05:00+00:00",
-     "visto_em": "2026-12-08T17:30:07-03:00",
-     "evidencia": "Nível do Rio Aquidauana sobe 177 cm em 24h e fica a 6 cm da cota de alerta"
-    },
-    {
-     "titulo": "Rio Aquidauana sobe 1,77 metro em 24 horas e fica a seis centímetros da cota de alerta",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/08/rio-aquidauana-sobe-177-metro-cota-alerta/",
-     "publicado_rss": "2026-12-08T18:40:00+00:00",
-     "visto_em": "2026-12-08T16:00:06-03:00",
-     "evidencia": "O Rio Aquidauana subiu 1,77 metro em apenas 24 horas e chegou a 5,94 metros nesta terça-feira (8), ficando a seis centímetros da cota de alerta estabelecida para a estação de monitoramento de Aquidauana."
-    },
-    {
-     "titulo": "Rio de MS tem elevação expressiva e se aproxima da cota de alerta",
-     "veiculo": "diariodigital.com.br",
-     "url": "https://www.diariodigital.com.br/geral/rio-de-ms-tem-elevacao-expressiva-e-se-aproxima-da-cota-de-alerta",
-     "publicado_rss": "2026-12-08T17:32:00+00:00",
-     "visto_em": "2026-12-08T15:00:07-03:00",
-     "evidencia": "Na estação de monitoramento de Aquidauana, o nível do rio passou de 417 centímetros, na segunda-feira (7), para 594 centímetros nesta terça-feira (8), uma elevação de 177 centímetros em apenas 24 horas."
-    },
-    {
-     "titulo": "Rio Aquidauana sobe 1,77 metro em 24 horas e se aproxima do nível de alerta",
-     "veiculo": "Pix News MS",
-     "url": "https://www.pixnewsms.com.br/cidades/2026/12/08/rio-aquidauana-sobe-177-metro-em-24-horas-e-se-aproxima-do-nivel-de-alerta.html",
-     "publicado_rss": "2026-12-08T16:30:00+00:00",
-     "visto_em": "2026-12-08T15:00:07-03:00",
-     "evidencia": "O nível do Rio Aquidauana subiu 1,77 metro em apenas 24 horas e está próximo de atingir a cota de alerta."
-    },
-    {
-     "titulo": "Rio Aquidauana sobe 1,77 metro em 24 horas e se aproxima da cota de alerta",
-     "veiculo": "Idest",
-     "url": "https://idest.com.br/cidades/rio-aquidauana-sobe-177-metro-em-24-horas-e-se-aproxima-da-cota-de-alerta",
-     "publicado_rss": "2026-12-08T15:55:48+00:00",
-     "visto_em": "2026-12-08T13:00:06-03:00",
-     "evidencia": "Na estação de monitoramento de Aquidauana, o nível passou de 417 centímetros na segunda-feira (7) para 594 centímetros nesta terça-feira (8)."
-    },
-    {
-     "titulo": "Rio Aquidauana tem elevação expressiva e se aproxima da cota de alerta",
-     "veiculo": "msemfoco.com.br",
-     "url": "https://msemfoco.com.br/noticia/6766/rio-aquidauana-tem-elevacao-expressiva-e-se-aproxima-da-cota-de-alerta",
-     "publicado_rss": "2026-12-08T14:42:00+00:00",
-     "visto_em": "2026-12-08T13:00:06-03:00",
-     "evidencia": "A marca está próxima da cota de alerta, estabelecida em 600 centímetros."
-    }
-   ]
-  },
-  {
    "id": "d6bfce83e6b8",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -16306,100 +16346,6 @@
    ]
   },
   {
-   "id": "421663635702",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Jitaúna (BA) enfrenta falta de água e de energia elétrica",
-   "resumo": "Moradores de Jitaúna relatam falta de água há vários dias e dois dias seguidos sem energia elétrica, com prejuízos a famílias e comerciantes. A população reclama da ausência de informações oficiais sobre as causas e a previsão de normalização.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Jitaúna",
-   "uf": "BA",
-   "cod_ibge": "2918308",
-   "lat": -13.958,
-   "lon": -39.8667,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-08T10:30:05-03:00",
-   "atualizado_em": "2026-12-08T10:35:45-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Moradores de Jitaúna enfrentam falta de água e energia elétrica e cobram providências",
-     "veiculo": "Marcos Cangussu",
-     "url": "https://marcoscangussu.com.br/moradores-de-jitauna-enfrentam-falta-de-agua-e-energia-eletrica-e-cobram-providencias/",
-     "publicado_rss": "2026-12-08T13:09:07+00:00",
-     "visto_em": "2026-12-08T10:30:05-03:00",
-     "evidencia": "Segundo relatos da população, o abastecimento de água está comprometido há vários dias, deixando moradores sem água nas torneiras."
-    }
-   ]
-  },
-  {
-   "id": "3713ab732a49",
-   "secao": "agua_barragens",
-   "tipo_evento": "barragem",
-   "titulo": "Duas represas rompem durante chuva e alagam casas em Piracicaba (SP)",
-   "resumo": "Duas represas ou lagoas romperam durante a chuva forte de segunda-feira (7) em Piracicaba e teriam contribuído para a elevação do Ribeirão Piracicamirim e o alagamento de residências. O texto diz que a relação entre o rompimento e a extensão dos alagamentos ainda depende de apuração técnica.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Piracicaba",
-   "uf": "SP",
-   "cod_ibge": "3538709",
-   "lat": -22.7265,
-   "lon": -47.784,
-   "localizacao": "município",
-   "corpo_hidrico": "Ribeirão Piracicamirim",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": true,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-08T10:30:05-03:00",
-   "atualizado_em": "2026-12-08T10:34:28-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Vídeo revela uma das represas que romperam e contribuíram para enchentes em Piracicaba",
-     "veiculo": "PIRANOT",
-     "url": "https://www.piranot.com.br/2026/12/08/noticias/brasil/estado-sao-paulo/interior/rmp/piracicaba-noticias/video-revela-uma-das-represas-que-romperam-e-contribuiram-para/",
-     "publicado_rss": "2026-12-08T13:18:42+00:00",
-     "visto_em": "2026-12-08T10:30:05-03:00",
-     "evidencia": "O rompimento de duas represas ocorreu em meio ao grande volume de chuva registrado na cidade."
-    }
-   ]
-  },
-  {
    "id": "2b21bf3da082",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -18436,42 +18382,42 @@
   }
  ],
  "contagem": {
-  "publicados": 194,
-  "em_acompanhamento": 33,
-  "aguardando": 57
+  "publicados": 192,
+  "em_acompanhamento": 31,
+  "aguardando": 56
  },
  "rodada": {
-  "ultima_rodada": "2026-12-11T10:30:07-03:00",
-  "janela_horas": 3,
+  "ultima_rodada": "2026-12-11T11:00:06-03:00",
+  "janela_horas": 2,
   "coleta": {
-   "janela_horas": 3,
+   "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 109,
-   "itens_unicos": 85,
+   "itens_brutos": 74,
+   "itens_unicos": 56,
    "completa": true,
-   "novos": 33,
-   "descartes_filtro": 4
+   "novos": 16,
+   "descartes_filtro": 3
   },
   "triagem": {
    "executada": true,
-   "na_fila": 40,
-   "passaram_passo1": 20,
-   "lidas_passo2": 20,
-   "eventos_extraidos": 19,
-   "eventos_decididos": 7,
-   "pendentes": 8,
-   "custo_rodada_usd": 0.03902,
-   "chamadas": 24,
+   "na_fila": 24,
+   "passaram_passo1": 11,
+   "lidas_passo2": 11,
+   "eventos_extraidos": 9,
+   "eventos_decididos": 4,
+   "pendentes": 0,
+   "custo_rodada_usd": 0.032994,
+   "chamadas": 15,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.011167,
-    "claude-sonnet-5-5": 0.027853
+    "claude-haiku-5-5": 0.008069,
+    "claude-sonnet-5-5": 0.024925
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.4336,
-  "mes_usd": 9.3205,
+  "hoje_usd": 0.4666,
+  "mes_usd": 9.3535,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
