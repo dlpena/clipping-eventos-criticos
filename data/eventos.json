@@ -20038,14 +20038,14 @@
    "evacuacao": false,
    "cota": "nao_informada",
    "abastecimento_interrompido": false,
-   "alerta": "aviso_meteorologico"
+   "alerta": "risco_localizado"
   },
-  "gravidade": 2,
+  "gravidade": 3,
   "urgencia": "imediata",
-  "resumo": "Prefeitura de São Paulo colocou todas as regiões da cidade em estado de atenção para alagamentos, com chuva forte observada pelo radar em zonas Norte, Oeste e Sul, sem danos relatados.",
+  "resumo": "A Prefeitura de São Paulo entrou em estado de atenção para alagamentos em todas as regiões da capital após chuva forte, com rajadas de vento já registradas e risco de transbordamento de rios e córregos.",
   "titulo": "Cidade de SP entra em estado de atenção para alagamentos nesta quarta (9)",
   "primeiro_visto_em": "2026-12-09T14:00:05-03:00",
-  "atualizado_em": "2026-12-09T19:05:36-03:00",
+  "atualizado_em": "2026-12-11T18:34:07-03:00",
   "fontes": [
    {
     "id": "38df1dcb6b30",
@@ -20090,10 +20090,26 @@
     "visto_em": "2026-12-09T16:00:05-03:00",
     "evidencia": "A Defesa Civil do Estado de São Paulo emitiu um alerta severo para chuvas intensas na Região Metropolitana, afetando especialmente Suzano e Itaquaquecetuba, com previsão de raios, ventos fortes e possibilidade de granizo.",
     "tem_texto": true
+   },
+   {
+    "id": "a7e4012f3569",
+    "titulo": "São Paulo entra em estado de atenção para alagamentos em todas as regiões após chuva forte",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/sao-paulo-entra-em-estado-de-atencao-para-alagamentos-em-todas-as-regioes-apos-chuva-forte.ghtml",
+    "publicado_rss": "2026-12-11T21:14:35+00:00",
+    "visto_em": "2026-12-11T18:30:04-03:00",
+    "evidencia": "A cidade de São Paulo entrou em estado de atenção para alagamentos em todas as regiões às 17h43 desta sexta-feira (11), segundo o Centro de Gerenciamento de Emergências Climáticas (CGE) da Prefeitura.",
+    "tem_texto": true
    }
   ],
-  "status": "monitorar",
-  "confirmacao": null
+  "status": "barrado na confirmação",
+  "confirmacao": {
+   "em": "2026-12-11T18:34:41-03:00",
+   "publicar": false,
+   "motivo": "O evento é um estado de atenção para alagamentos do CGE, ou seja, aviso sem fato ocorrido na capital. Os textos dizem que a chuva perdeu força, que havia pouca chuva acumulada (cerca de 4,4 mm) e que não havia pontos de alagamento ativos. É aviso meteorológico de previsão (gravidade no máximo 2). O alagamento em São Bernardo (uma casa) e a menção a rios transbordados no estado são pontuais ou vagos, sem local nem impacto sustentados.",
+   "gravidade_primeiro_leitor": 3
+  }
  },
  {
   "id": "908f75d680cc",
@@ -24016,7 +24032,7 @@
   "resumo": "A forte chuva de quarta-feira (9) causou pontos de alagamento em Taubaté, e o túnel do Estoril ficou interditado no sentido Independência. Bombeiros resgataram em segurança uma mulher e uma criança ilhadas em um carro na Avenida Independência.",
   "titulo": "Chuva alaga vias e bombeiros resgatam mulher e criança de carro em Taubaté (SP)",
   "primeiro_visto_em": "2026-12-09T21:30:06-03:00",
-  "atualizado_em": "2026-12-11T10:35:37-03:00",
+  "atualizado_em": "2026-12-11T18:34:12-03:00",
   "fontes": [
    {
     "id": "a9d4285d0ac1",
@@ -24083,6 +24099,17 @@
     "visto_em": "2026-12-11T10:30:07-03:00",
     "evidencia": "Após alagamentos, Taubaté anuncia ações no túnel do Estoril",
     "tem_texto": false
+   },
+   {
+    "id": "6267b5d951b2",
+    "titulo": "Taubaté registra pontos de alagamento após temporal; Defesa Civil emite alerta de chuva severa na cidade",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/taubate-registra-pontos-de-alagamento-apos-temporal-defesa-civil-emite-alerta-de-chuva-severa-na-cidade.ghtml",
+    "publicado_rss": "2026-12-11T21:08:01+00:00",
+    "visto_em": "2026-12-11T18:30:04-03:00",
+    "evidencia": "Houve registro de alagamento na Rua Claudino Veloso Borges, próximo ao túnel do Joaquinzão.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -29990,7 +30017,7 @@
   "resumo": "Segundo os títulos, o corpo de uma engenheira grávida foi encontrado após a queda de uma ponte no Paraná e 12 cidades decretaram emergência. Outra notícia informa que quatro cidades entraram na lista de municípios em situação de emergência.",
   "titulo": "Cidades do Paraná decretam emergência após chuvas; engenheira morre em queda de ponte",
   "primeiro_visto_em": "2026-12-10T17:00:06-03:00",
-  "atualizado_em": "2026-12-11T10:02:58-03:00",
+  "atualizado_em": "2026-12-11T18:34:22-03:00",
   "fontes": [
    {
     "id": "7689b8c3b4d2",
@@ -30013,6 +30040,17 @@
     "visto_em": "2026-12-11T09:00:07-03:00",
     "evidencia": "Quatro cidades do Paraná entram na lista de municípios em situação de emergência",
     "tem_texto": false
+   },
+   {
+    "id": "5fdc17f9db51",
+    "titulo": "Moradores de 64 cidades do Paraná podem sacar até R$ 6,2 mil do FGTS após temporais; veja como",
+    "veiculo": "Banda B",
+    "site": "https://www.bandab.com.br",
+    "url": "https://www.bandab.com.br/noticias-parana/moradores-64-cidades-parana-podem-sacar-ate-6-2-mil-saque-calamidade-parana/",
+    "publicado_rss": "2026-12-11T20:52:00+00:00",
+    "visto_em": "2026-12-11T18:30:04-03:00",
+    "evidencia": "Moradores de 64 municípios do Paraná podem solicitar o Saque Calamidade do Fundo de Garantia do Tempo de Serviço (FGTS) após tempestades e enxurradas que atingiram diferentes regiões do estado.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -34485,5 +34523,57 @@
   ],
   "status": "aguardando segunda fonte",
   "confirmacao": null
+ },
+ {
+  "id": "2471fd1ba272",
+  "chave": "outro|3541000",
+  "secao": "desastres",
+  "tipo_evento": "outro",
+  "municipio": "Praia Grande",
+  "uf": "SP",
+  "cod_ibge": "3541000",
+  "lat": -24.0156,
+  "lon": -46.5227,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-11",
+  "indicadores": {
+   "mortes": 1,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "aviso_meteorologico"
+  },
+  "gravidade": 5,
+  "urgencia": "imediata",
+  "resumo": "Homem de 32 anos morreu após ser atingido por raio na praia do bairro Guilhermina, em Praia Grande, por volta das 11h30 de sexta (11). Duas outras pessoas ficaram feridas pelo vendaval e estão estáveis.",
+  "titulo": "Homem morre atingido por raio em Praia Grande (SP) durante temporal",
+  "primeiro_visto_em": "2026-12-11T18:30:04-03:00",
+  "atualizado_em": "2026-12-11T18:34:27-03:00",
+  "fontes": [
+   {
+    "id": "30548cdde183",
+    "titulo": "Homem morre atingido por raio em Praia Grande durante temporal",
+    "veiculo": "Portal Tela",
+    "site": "https://www.portaltela.com",
+    "url": "https://www.portaltela.com/brasil/2026/12/11/homem-morre-atingido-por-raio-em-praia-grande-durante-temporal/",
+    "publicado_rss": "2026-12-11T21:02:22+00:00",
+    "visto_em": "2026-12-11T18:30:04-03:00",
+    "evidencia": "Um homem de 32 anos morreu depois de ser atingido por um raio na faixa de areia em Praia Grande, no litoral de São Paulo",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-11T18:34:44-03:00",
+   "publicar": true,
+   "motivo": "Fato real, ocorrido hoje (11/12) no Brasil: morte por raio durante temporal/vendaval em Praia Grande, com feridos, confirmada pelo Corpo de Bombeiros. Enquadra-se em desastres com morte (gravidade 5 pela rubrica). O alerta da Defesa Civil é apenas contexto; o fato ocorrido sustenta a publicação. Não é o mesmo evento de nenhum dos já publicados (outros são chuvas e cheias em datas e municípios diferentes).",
+   "gravidade_primeiro_leitor": 5
+  }
  }
 ]
