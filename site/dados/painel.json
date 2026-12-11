@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T16:35:20-03:00",
+ "gerado_em": "2026-12-11T17:07:51-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,69 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "1df1c759ad83",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Miranda (MS) decreta calamidade pública por 180 dias após cheia do Rio Miranda",
+   "resumo": "A Prefeitura de Miranda decretou calamidade pública por 180 dias após chuvas e alagamentos que danificaram pontes, estradas vicinais e lavouras. O Rio Miranda chegou a 7,29 m na quarta (9), acima da cota de emergência, e há previsão de novas pancadas na bacia até sábado (12).",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Miranda",
+   "uf": "MS",
+   "cod_ibge": "5005608",
+   "lat": -20.1212,
+   "lon": -56.5962,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Miranda",
+   "data_evento": "2026-12-10",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "calamidade_publica",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-11T07:00:07-03:00",
+   "atualizado_em": "2026-12-11T17:06:03-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Sobe para 22 o número de cidades de MS com decretos de emergência ou calamidade pública",
+     "veiculo": "Notícias Agrícolas",
+     "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/432936-sobe-para-22-o-numero-de-cidades-de-ms-com-decretos-de-emergencia-ou-calamidade-publica.html",
+     "publicado_rss": "2026-12-11T18:11:59+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "O número de municípios de Mato Grosso do Sul em situação de emergência ou calamidade pública chegou a 22 após a publicação, nesta sexta-feira (11), do decreto de calamidade em Miranda."
+    },
+    {
+     "titulo": "Sobe para 22 o número de cidades em situação de emergência ou calamidade pelas chuvas",
+     "veiculo": "Fátima em Dia",
+     "url": "https://fatimaemdia.com.br/noticia/44839/sobe-para-22-o-numero-de-cidades-em-situacao-emergencia-ou-calamidade-pelas-chuvas/amp",
+     "publicado_rss": "2026-12-11T12:35:55+00:00",
+     "visto_em": "2026-12-11T11:00:06-03:00",
+     "evidencia": "Com decreto de calamidade pública no município de Miranda, publicado nesta sexta-feira (11), subiu para 22 o número de cidades em emergência ou calamidade em Mato Grosso do Sul, apenas entre novembro e dezembro."
+    },
+    {
+     "titulo": "Miranda decreta calamidade pública por chuvas, com rio acima da cota de emergência",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/meio-ambiente/miranda-calamidade-publica-chuvas-rio-cota-emergencia-decreto-4812/",
+     "publicado_rss": "2026-12-11T09:46:06+00:00",
+     "visto_em": "2026-12-11T07:00:07-03:00",
+     "evidencia": "Na quarta-feira (9), véspera da assinatura, o Rio Miranda chegou a 7,29 metros, 29 centímetros acima da cota de emergência."
+    }
+   ]
+  },
   {
    "id": "bfce7d191e03",
    "secao": "desastres",
@@ -725,61 +788,6 @@
      "publicado_rss": "2026-12-09T12:09:00+00:00",
      "visto_em": "2026-12-09T11:00:07-03:00",
      "evidencia": "A força da correnteza do Córrego 215 arrastou uma ponte sobre a rodovia PR-082, entre os municípios de Icaraíma e Ivaté, nas proximidades da usina, durante a madrugada desta quarta-feira (9)."
-    }
-   ]
-  },
-  {
-   "id": "1df1c759ad83",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Miranda (MS) decreta calamidade pública por 180 dias após cheia do Rio Miranda",
-   "resumo": "A Prefeitura de Miranda decretou calamidade pública por 180 dias após chuvas e alagamentos que danificaram pontes, estradas vicinais e lavouras. O Rio Miranda chegou a 7,29 m na quarta (9), acima da cota de emergência, e há previsão de novas pancadas na bacia até sábado (12).",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Miranda",
-   "uf": "MS",
-   "cod_ibge": "5005608",
-   "lat": -20.1212,
-   "lon": -56.5962,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Miranda",
-   "data_evento": "2026-12-10",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "calamidade_publica",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-11T07:00:07-03:00",
-   "atualizado_em": "2026-12-11T11:03:42-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Sobe para 22 o número de cidades em situação de emergência ou calamidade pelas chuvas",
-     "veiculo": "Fátima em Dia",
-     "url": "https://fatimaemdia.com.br/noticia/44839/sobe-para-22-o-numero-de-cidades-em-situacao-emergencia-ou-calamidade-pelas-chuvas/amp",
-     "publicado_rss": "2026-12-11T12:35:55+00:00",
-     "visto_em": "2026-12-11T11:00:06-03:00",
-     "evidencia": "Com decreto de calamidade pública no município de Miranda, publicado nesta sexta-feira (11), subiu para 22 o número de cidades em emergência ou calamidade em Mato Grosso do Sul, apenas entre novembro e dezembro."
-    },
-    {
-     "titulo": "Miranda decreta calamidade pública por chuvas, com rio acima da cota de emergência",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/meio-ambiente/miranda-calamidade-publica-chuvas-rio-cota-emergencia-decreto-4812/",
-     "publicado_rss": "2026-12-11T09:46:06+00:00",
-     "visto_em": "2026-12-11T07:00:07-03:00",
-     "evidencia": "Na quarta-feira (9), véspera da assinatura, o Rio Miranda chegou a 7,29 metros, 29 centímetros acima da cota de emergência."
     }
    ]
   },
@@ -2470,13 +2478,13 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
-   "atualizado_em": "2026-12-11T16:33:19-03:00",
+   "atualizado_em": "2026-12-11T17:04:03-03:00",
    "outros_locais": null,
-   "n_fontes": 119,
+   "n_fontes": 120,
    "n_veiculos": 54,
    "fonte_unica": false,
-   "com_evidencia": 118,
-   "com_texto": 113,
+   "com_evidencia": 119,
+   "com_texto": 114,
    "fontes": [
     {
      "titulo": "Corrente de solidariedade mobiliza cidades e reforça ajuda às famílias atingidas pelas enchentes em Capivari",
@@ -2493,6 +2501,14 @@
      "publicado_rss": "2026-12-11T17:22:42+00:00",
      "visto_em": "2026-12-11T16:30:07-03:00",
      "evidencia": "Segundo a prefeitura, 225 pessoas, integrantes de 76 famílias, seguem acolhidas em quatro pontos de atendimento do município em razão das enchentes."
+    },
+    {
+     "titulo": "Prefeitura de Capivari propõe isenção de IPTU e conta de água mínima após enchentes e anuncia plano para áreas de risco",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/google/amp/sp/piracicaba-regiao/noticia/2026/12/11/prefeitura-de-capivari-propoe-isencao-de-iptu-e-conta-de-agua-minima-apos-enchentes-e-anuncia-plano-para-areas-de-risco.ghtml",
+     "publicado_rss": "2026-12-11T16:29:01+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "Enchentes deixam 250 pessoas desalojadas em Capivari"
     },
     {
      "titulo": "Capivari propõe isenção de IPTU e conta de água mínima após enchentes e anuncia plano de desapropriação de áreas de risco",
@@ -3429,6 +3445,125 @@
      "publicado_rss": "2026-12-07T13:28:46+00:00",
      "visto_em": "2026-12-07T10:30:05-03:00",
      "evidencia": "O Rio Capivari atingiu 3,96 metros na medição realizada às 9h47 desta segunda-feira (7), ultrapassando em 1,61 metro a cota de extravasamento, estabelecida em 2,35 metros."
+    }
+   ]
+  },
+  {
+   "id": "b9182bd71eec",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Miranda acima da cota de emergência desaloja famílias em Miranda (MS)",
+   "resumo": "O Rio Miranda amanheceu com 7,38 metros em Miranda (MS), acima da cota de emergência de 6,58 m, e continuava subindo, segundo a Defesa Civil. Cinco famílias foram retiradas de suas casas na área urbana e a Defesa Civil teme novos pedidos de auxílio.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Miranda",
+   "uf": "MS",
+   "cod_ibge": "5005608",
+   "lat": -20.1212,
+   "lon": -56.5962,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Miranda",
+   "data_evento": "2026-12-05",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 5,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-05T14:30:05-03:00",
+   "atualizado_em": "2026-12-11T17:03:47-03:00",
+   "outros_locais": null,
+   "n_fontes": 10,
+   "n_veiculos": 8,
+   "fonte_unica": false,
+   "com_evidencia": 10,
+   "com_texto": 10,
+   "fontes": [
+    {
+     "titulo": "Rio Miranda chega a 7,5 metros e deixa 22 pessoas fora de casa",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/11/rio-miranda-chega-a-75-metros-e-deixa-22-pessoas-fora-de-casa.html",
+     "publicado_rss": "2026-12-11T19:15:00+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "A cheia do Rio Miranda já obrigou 22 pessoas, de oito famílias, a deixarem suas casas na área urbana de Miranda."
+    },
+    {
+     "titulo": "Rio Miranda ultrapassa cota de emergência e Imasul alerta para risco de danos em MS",
+     "veiculo": "Jornal Imagem",
+     "url": "https://jornalimagem.com.br/rio-miranda-ultrapassa-cota-de-emergencia-e-imasul-alerta-para-risco-de-danos-em-ms/",
+     "publicado_rss": "2026-12-10T02:54:25+00:00",
+     "visto_em": "2026-12-10T07:00:04-03:00",
+     "evidencia": "As águas já começaram a avançar sobre instalações localizadas às margens do curso hídrico, situação que pode se agravar caso as chuvas persistam."
+    },
+    {
+     "titulo": "Imasul emite alerta de emergência após Rio Miranda ultrapassar cota de segurança",
+     "veiculo": "JD1 Notícias",
+     "url": "https://www.jd1noticias.com/meio-ambiente/2026/12/09/imasul-emite-alerta-de-emergencia-apos-rio-miranda-ultrapassar-cota-de-seguranca.html",
+     "publicado_rss": "2026-12-09T22:47:00+00:00",
+     "visto_em": "2026-12-09T20:00:05-03:00",
+     "evidencia": "a água já avança sobre instalações próximas ao rio"
+    },
+    {
+     "titulo": "Imasul emite alerta de emergência devido elevação do Rio Miranda",
+     "veiculo": "www.pontaporaemdia.com.br",
+     "url": "https://www.pontaporaemdia.com.br/noticia/86912/imasul-emite-alerta-de-emergencia-devido-elevacao-do-rio-miranda",
+     "publicado_rss": "2026-12-09T22:16:11+00:00",
+     "visto_em": "2026-12-09T19:30:05-03:00",
+     "evidencia": "O nível do Rio Miranda chegou a 7,29 metros nesta quarta-feira (9), ultrapassando a cota de emergência estabelecida em 7 metros."
+    },
+    {
+     "titulo": "Rio avança sobre bairros e mantém Defesa Civil em alerta no feriado",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/rio-avanca-sobre-bairros-e-mantem-defesa-civil-em-alerta-no-feriado",
+     "publicado_rss": "2026-12-08T22:00:00+00:00",
+     "visto_em": "2026-12-08T19:00:05-03:00",
+     "evidencia": "O Rio Miranda já transbordou, avança sobre bairros e obrigou oito famílias a deixar suas casas."
+    },
+    {
+     "titulo": "Rio Aquidauana se aproxima dos 6 metros e cheia do Miranda desabriga famílias",
+     "veiculo": "Jornal Notícias do Estado",
+     "url": "https://jnediario.com.br/rio-aquidauana-se-aproxima-dos-6-metros-e-cheia-do-miranda-desabriga-familias/",
+     "publicado_rss": "2026-12-08T15:04:31+00:00",
+     "visto_em": "2026-12-08T12:30:06-03:00",
+     "evidencia": "cinco famílias da área urbana precisaram deixar suas residências entre quinta (3) e sexta-feira (4)"
+    },
+    {
+     "titulo": "Cheia do Miranda avança e Aquidauana beira os 6 metros",
+     "veiculo": "O Pantaneiro",
+     "url": "https://www.opantaneiro.com.br/aquidauana/2026/12/08/cheia-do-miranda-avanca-e-aquidauana-beira-os-6-metros.html",
+     "publicado_rss": "2026-12-08T10:06:00+00:00",
+     "visto_em": "2026-12-08T08:30:05-03:00",
+     "evidencia": "Lá, o rio está acima da cota de emergência desde terça-feira (1º), segundo a telemetria da Agência Nacional de Águas (ANA)."
+    },
+    {
+     "titulo": "Cheia do rio avança e já ameaça atingir áreas urbanas em Miranda",
+     "veiculo": "O Pantaneiro",
+     "url": "https://www.opantaneiro.com.br/miranda/2026/12/06/cheia-do-rio-avanca-e-ja-ameaca-atingir-areas-urbanas-em-miranda.html",
+     "publicado_rss": "2026-12-06T18:19:00+00:00",
+     "visto_em": "2026-12-06T17:00:03-03:00",
+     "evidencia": "Rio permanece acima da cota de emergência, Pantanal está alagado e água que desce da região de Águas do Miranda começa a chegar à cidade, aumentando o risco para famílias ribeirinhas."
+    },
+    {
+     "titulo": "Cheia no Pantanal de MS transforma estrada em rio e obriga ribeirinhos a trocar carros por barcos",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/06/cheia-no-pantanal-de-ms-transforma-estrada-em-rio-e-obriga-ribeirinhos-a-trocar-carros-por-barcos.ghtml",
+     "publicado_rss": "2026-12-06T17:06:10+00:00",
+     "visto_em": "2026-12-06T14:30:03-03:00",
+     "evidencia": "A cheia do Rio Miranda transformou estradas em rios no povoado de Salobra, no Pantanal de Mato Grosso do Sul."
+    },
+    {
+     "titulo": "Rio Miranda continua subindo e agora expulsa famílias em Miranda",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/05/rio-miranda-continua-subindo-e-agora-expulsa-familias-em-miranda.html",
+     "publicado_rss": "2026-12-05T17:15:00+00:00",
+     "visto_em": "2026-12-05T14:30:05-03:00",
+     "evidencia": "na quinta e sexta-feira foram retiradas cinco famílias de suas casas e o temor é de que novos pedidos de auxílio cheguem neste sábado"
     }
    ]
   },
@@ -6370,117 +6505,6 @@
    ]
   },
   {
-   "id": "b9182bd71eec",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Miranda acima da cota de emergência desaloja famílias em Miranda (MS)",
-   "resumo": "O Rio Miranda amanheceu com 7,38 metros em Miranda (MS), acima da cota de emergência de 6,58 m, e continuava subindo, segundo a Defesa Civil. Cinco famílias foram retiradas de suas casas na área urbana e a Defesa Civil teme novos pedidos de auxílio.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Miranda",
-   "uf": "MS",
-   "cod_ibge": "5005608",
-   "lat": -20.1212,
-   "lon": -56.5962,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Miranda",
-   "data_evento": "2026-12-05",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 5,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-05T14:30:05-03:00",
-   "atualizado_em": "2026-12-10T09:34:08-03:00",
-   "outros_locais": null,
-   "n_fontes": 9,
-   "n_veiculos": 8,
-   "fonte_unica": false,
-   "com_evidencia": 9,
-   "com_texto": 9,
-   "fontes": [
-    {
-     "titulo": "Rio Miranda ultrapassa cota de emergência e Imasul alerta para risco de danos em MS",
-     "veiculo": "Jornal Imagem",
-     "url": "https://jornalimagem.com.br/rio-miranda-ultrapassa-cota-de-emergencia-e-imasul-alerta-para-risco-de-danos-em-ms/",
-     "publicado_rss": "2026-12-10T02:54:25+00:00",
-     "visto_em": "2026-12-10T07:00:04-03:00",
-     "evidencia": "As águas já começaram a avançar sobre instalações localizadas às margens do curso hídrico, situação que pode se agravar caso as chuvas persistam."
-    },
-    {
-     "titulo": "Imasul emite alerta de emergência após Rio Miranda ultrapassar cota de segurança",
-     "veiculo": "JD1 Notícias",
-     "url": "https://www.jd1noticias.com/meio-ambiente/2026/12/09/imasul-emite-alerta-de-emergencia-apos-rio-miranda-ultrapassar-cota-de-seguranca.html",
-     "publicado_rss": "2026-12-09T22:47:00+00:00",
-     "visto_em": "2026-12-09T20:00:05-03:00",
-     "evidencia": "a água já avança sobre instalações próximas ao rio"
-    },
-    {
-     "titulo": "Imasul emite alerta de emergência devido elevação do Rio Miranda",
-     "veiculo": "www.pontaporaemdia.com.br",
-     "url": "https://www.pontaporaemdia.com.br/noticia/86912/imasul-emite-alerta-de-emergencia-devido-elevacao-do-rio-miranda",
-     "publicado_rss": "2026-12-09T22:16:11+00:00",
-     "visto_em": "2026-12-09T19:30:05-03:00",
-     "evidencia": "O nível do Rio Miranda chegou a 7,29 metros nesta quarta-feira (9), ultrapassando a cota de emergência estabelecida em 7 metros."
-    },
-    {
-     "titulo": "Rio avança sobre bairros e mantém Defesa Civil em alerta no feriado",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/rio-avanca-sobre-bairros-e-mantem-defesa-civil-em-alerta-no-feriado",
-     "publicado_rss": "2026-12-08T22:00:00+00:00",
-     "visto_em": "2026-12-08T19:00:05-03:00",
-     "evidencia": "O Rio Miranda já transbordou, avança sobre bairros e obrigou oito famílias a deixar suas casas."
-    },
-    {
-     "titulo": "Rio Aquidauana se aproxima dos 6 metros e cheia do Miranda desabriga famílias",
-     "veiculo": "Jornal Notícias do Estado",
-     "url": "https://jnediario.com.br/rio-aquidauana-se-aproxima-dos-6-metros-e-cheia-do-miranda-desabriga-familias/",
-     "publicado_rss": "2026-12-08T15:04:31+00:00",
-     "visto_em": "2026-12-08T12:30:06-03:00",
-     "evidencia": "cinco famílias da área urbana precisaram deixar suas residências entre quinta (3) e sexta-feira (4)"
-    },
-    {
-     "titulo": "Cheia do Miranda avança e Aquidauana beira os 6 metros",
-     "veiculo": "O Pantaneiro",
-     "url": "https://www.opantaneiro.com.br/aquidauana/2026/12/08/cheia-do-miranda-avanca-e-aquidauana-beira-os-6-metros.html",
-     "publicado_rss": "2026-12-08T10:06:00+00:00",
-     "visto_em": "2026-12-08T08:30:05-03:00",
-     "evidencia": "Lá, o rio está acima da cota de emergência desde terça-feira (1º), segundo a telemetria da Agência Nacional de Águas (ANA)."
-    },
-    {
-     "titulo": "Cheia do rio avança e já ameaça atingir áreas urbanas em Miranda",
-     "veiculo": "O Pantaneiro",
-     "url": "https://www.opantaneiro.com.br/miranda/2026/12/06/cheia-do-rio-avanca-e-ja-ameaca-atingir-areas-urbanas-em-miranda.html",
-     "publicado_rss": "2026-12-06T18:19:00+00:00",
-     "visto_em": "2026-12-06T17:00:03-03:00",
-     "evidencia": "Rio permanece acima da cota de emergência, Pantanal está alagado e água que desce da região de Águas do Miranda começa a chegar à cidade, aumentando o risco para famílias ribeirinhas."
-    },
-    {
-     "titulo": "Cheia no Pantanal de MS transforma estrada em rio e obriga ribeirinhos a trocar carros por barcos",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/06/cheia-no-pantanal-de-ms-transforma-estrada-em-rio-e-obriga-ribeirinhos-a-trocar-carros-por-barcos.ghtml",
-     "publicado_rss": "2026-12-06T17:06:10+00:00",
-     "visto_em": "2026-12-06T14:30:03-03:00",
-     "evidencia": "A cheia do Rio Miranda transformou estradas em rios no povoado de Salobra, no Pantanal de Mato Grosso do Sul."
-    },
-    {
-     "titulo": "Rio Miranda continua subindo e agora expulsa famílias em Miranda",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/05/rio-miranda-continua-subindo-e-agora-expulsa-familias-em-miranda.html",
-     "publicado_rss": "2026-12-05T17:15:00+00:00",
-     "visto_em": "2026-12-05T14:30:05-03:00",
-     "evidencia": "na quinta e sexta-feira foram retiradas cinco famílias de suas casas e o temor é de que novos pedidos de auxílio cheguem neste sábado"
-    }
-   ]
-  },
-  {
    "id": "9ad44f0ca641",
    "secao": "agua_barragens",
    "tipo_evento": "enxurrada_alagamento",
@@ -6949,6 +6973,101 @@
      "publicado_rss": "2026-12-08T22:15:00+00:00",
      "visto_em": "2026-12-08T19:30:05-03:00",
      "evidencia": "Mesmo com a normalização do rodízio, cerca de 34% da população fica sem água diariamente."
+    }
+   ]
+  },
+  {
+   "id": "f519e9edadbd",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Governo de MS reconhece situação de emergência em Deodápolis após chuvas",
+   "resumo": "O governo de Mato Grosso do Sul reconheceu, em decreto publicado em 10 de dezembro, situação de emergência em Deodápolis por 180 dias, após o temporal de 21 de novembro. O decreto cita danos humanos, materiais, econômicos e sociais na área urbana e rural.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Deodápolis",
+   "uf": "MS",
+   "cod_ibge": "5003454",
+   "lat": -22.1561,
+   "lon": -54.1521,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": null,
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T09:30:05-03:00",
+   "atualizado_em": "2026-12-11T17:03:24-03:00",
+   "outros_locais": null,
+   "n_fontes": 7,
+   "n_veiculos": 7,
+   "fonte_unica": false,
+   "com_evidencia": 7,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Trabalhadores de MS sacam R$ 2 milhões do FGTS após estragos causados pela chuva",
+     "veiculo": "AconteceuMS",
+     "url": "https://www.aconteceums.com.br/noticia/78624/trabalhadores-de-ms-sacam-r-2-milh-otilde-es-do-fgts-ap-oacute-s-estragos-causados-pela-chuva",
+     "publicado_rss": "2026-12-11T17:57:28+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "Na quinta-feira (10), o Governo do Estado reconheceu a situação de emergência no município."
+    },
+    {
+     "titulo": "Jornal Midiamax. . Em decreto publicado nesta quinta-feira (10), o Governo de Mato Grosso do Sul reconheceu a situação de emergência em Deodápolis, após os estragos provocados pelas fortes chuvas que atingiram o município em 21 de novembro. \n\nO reconhecimento consta em decreto publicado no DOE (Diário Oficial do Estado) e tem validade de 180 dias.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/em-decreto-publicado-nesta-quinta-feira-10-o-governo-de-mato-grosso-do-sul-recon/2325778398245010/",
+     "publicado_rss": "2026-12-10T16:49:02+00:00",
+     "visto_em": "2026-12-10T15:00:06-03:00",
+     "evidencia": "Em decreto publicado nesta quinta-feira (10), o Governo de Mato Grosso do Sul reconheceu a situação de emergência em Deodápolis, após os estragos provocados pelas fortes chuvas que atingiram o município em 21 de novembro."
+    },
+    {
+     "titulo": "Reconhecida emergência em Deodápolis em razão dos temporais",
+     "veiculo": "JD1 Notícias",
+     "url": "https://www.jd1noticias.com/cidade/2026/12/10/reconhecida-emergencia-em-deodapolis-em-razao-dos-temporais.html",
+     "publicado_rss": "2026-12-10T15:11:00+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "O governador Eduardo Riedel reconheceu a situação de emergência em Deodápolis, em decorrência dos estragos provocados pelas fortes chuvas que atingiram o município em 21 de novembro."
+    },
+    {
+     "titulo": "Deodápolis têm emergência reconhecida após chuvas intensas",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/10/deodapolis-tem-emergencia-reconhecida-apos-chuvas-intensas.html",
+     "publicado_rss": "2026-12-10T14:35:00+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "Deodápolis teve áreas urbanas e rurais atingidas por chuvas intensas em 21 de novembro."
+    },
+    {
+     "titulo": "Estado reconhece emergência em Deodápolis por estragos causados pela chuva",
+     "veiculo": "Fátima News",
+     "url": "https://www.fatimanews.com.br/mato-grosso-do-sul/estado-reconhece-emergencia-em-deodapolis-por-estragos-causados-pela-chuva/1008037/",
+     "publicado_rss": "2026-12-10T14:06:14+00:00",
+     "visto_em": "2026-12-10T11:30:06-03:00",
+     "evidencia": "Deodápolis é o mais recente deles, com decreto publicado nesta quinta-feira (10) no Diário Oficial do Estado."
+    },
+    {
+     "titulo": "Governo reconhece emergência em mais uma cidade de MS após estragos causados por chuva",
+     "veiculo": "Primeira Página",
+     "url": "https://primeirapagina.com.br/politica/governo-reconhece-emergencia-em-mais-uma-cidade-de-ms-apos-estragos-causados-por-chuva/",
+     "publicado_rss": "2026-12-10T13:10:25+00:00",
+     "visto_em": "2026-12-10T10:30:04-03:00",
+     "evidencia": "O Governo de Mato Grosso do Sul reconheceu oficialmente a situação de emergência em Deodápolis, município afetado por fortes chuvas registradas em novembro."
+    },
+    {
+     "titulo": "Governo de MS reconhece situação de emergência em Deodápolis após estragos das chuvas",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/governo-ms-reconhece-situacao-emergencia-deodapolis-apos-estragos-chuvas/",
+     "publicado_rss": "2026-12-10T11:21:00+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "Governo de MS reconhece situação de emergência em Deodápolis após estragos das chuvas"
     }
    ]
   },
@@ -8137,93 +8256,6 @@
    ]
   },
   {
-   "id": "f519e9edadbd",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Governo de MS reconhece situação de emergência em Deodápolis após chuvas",
-   "resumo": "O governo de Mato Grosso do Sul reconheceu, em decreto publicado em 10 de dezembro, situação de emergência em Deodápolis por 180 dias, após o temporal de 21 de novembro. O decreto cita danos humanos, materiais, econômicos e sociais na área urbana e rural.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Deodápolis",
-   "uf": "MS",
-   "cod_ibge": "5003454",
-   "lat": -22.1561,
-   "lon": -54.1521,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-10T09:30:05-03:00",
-   "atualizado_em": "2026-12-10T15:04:17-03:00",
-   "outros_locais": null,
-   "n_fontes": 6,
-   "n_veiculos": 6,
-   "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Jornal Midiamax. . Em decreto publicado nesta quinta-feira (10), o Governo de Mato Grosso do Sul reconheceu a situação de emergência em Deodápolis, após os estragos provocados pelas fortes chuvas que atingiram o município em 21 de novembro. \n\nO reconhecimento consta em decreto publicado no DOE (Diário Oficial do Estado) e tem validade de 180 dias.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/em-decreto-publicado-nesta-quinta-feira-10-o-governo-de-mato-grosso-do-sul-recon/2325778398245010/",
-     "publicado_rss": "2026-12-10T16:49:02+00:00",
-     "visto_em": "2026-12-10T15:00:06-03:00",
-     "evidencia": "Em decreto publicado nesta quinta-feira (10), o Governo de Mato Grosso do Sul reconheceu a situação de emergência em Deodápolis, após os estragos provocados pelas fortes chuvas que atingiram o município em 21 de novembro."
-    },
-    {
-     "titulo": "Reconhecida emergência em Deodápolis em razão dos temporais",
-     "veiculo": "JD1 Notícias",
-     "url": "https://www.jd1noticias.com/cidade/2026/12/10/reconhecida-emergencia-em-deodapolis-em-razao-dos-temporais.html",
-     "publicado_rss": "2026-12-10T15:11:00+00:00",
-     "visto_em": "2026-12-10T12:30:05-03:00",
-     "evidencia": "O governador Eduardo Riedel reconheceu a situação de emergência em Deodápolis, em decorrência dos estragos provocados pelas fortes chuvas que atingiram o município em 21 de novembro."
-    },
-    {
-     "titulo": "Deodápolis têm emergência reconhecida após chuvas intensas",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/10/deodapolis-tem-emergencia-reconhecida-apos-chuvas-intensas.html",
-     "publicado_rss": "2026-12-10T14:35:00+00:00",
-     "visto_em": "2026-12-10T12:00:05-03:00",
-     "evidencia": "Deodápolis teve áreas urbanas e rurais atingidas por chuvas intensas em 21 de novembro."
-    },
-    {
-     "titulo": "Estado reconhece emergência em Deodápolis por estragos causados pela chuva",
-     "veiculo": "Fátima News",
-     "url": "https://www.fatimanews.com.br/mato-grosso-do-sul/estado-reconhece-emergencia-em-deodapolis-por-estragos-causados-pela-chuva/1008037/",
-     "publicado_rss": "2026-12-10T14:06:14+00:00",
-     "visto_em": "2026-12-10T11:30:06-03:00",
-     "evidencia": "Deodápolis é o mais recente deles, com decreto publicado nesta quinta-feira (10) no Diário Oficial do Estado."
-    },
-    {
-     "titulo": "Governo reconhece emergência em mais uma cidade de MS após estragos causados por chuva",
-     "veiculo": "Primeira Página",
-     "url": "https://primeirapagina.com.br/politica/governo-reconhece-emergencia-em-mais-uma-cidade-de-ms-apos-estragos-causados-por-chuva/",
-     "publicado_rss": "2026-12-10T13:10:25+00:00",
-     "visto_em": "2026-12-10T10:30:04-03:00",
-     "evidencia": "O Governo de Mato Grosso do Sul reconheceu oficialmente a situação de emergência em Deodápolis, município afetado por fortes chuvas registradas em novembro."
-    },
-    {
-     "titulo": "Governo de MS reconhece situação de emergência em Deodápolis após estragos das chuvas",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/governo-ms-reconhece-situacao-emergencia-deodapolis-apos-estragos-chuvas/",
-     "publicado_rss": "2026-12-10T11:21:00+00:00",
-     "visto_em": "2026-12-10T09:30:05-03:00",
-     "evidencia": "Governo de MS reconhece situação de emergência em Deodápolis após estragos das chuvas"
-    }
-   ]
-  },
-  {
    "id": "22c3c449eaae",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -8766,6 +8798,77 @@
    ]
   },
   {
+   "id": "4d173802bb10",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Estiagem mantém 55 dos 62 municípios do Amazonas em emergência e queimadas crescem 166%",
+   "resumo": "A estiagem mantém 55 dos 62 municípios do Amazonas em situação de emergência, e o governo estadual aponta 170.233 famílias afetadas. Os focos de queimadas somaram 722 em novembro, contra 271 no mesmo mês de 2025, com Parintins na liderança (90 focos), segundo o Inpe.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Parintins",
+   "uf": "AM",
+   "cod_ibge": "1303403",
+   "lat": -2.6881,
+   "lon": -56.8546,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T15:30:07-03:00",
+   "atualizado_em": "2026-12-11T17:04:56-03:00",
+   "outros_locais": [],
+   "n_fontes": 4,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Rios da Amazônia entram na temporada de chuvas com níveis até 3 m abaixo do normal",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/brasil/2026/12/11/rios-da-amazonia-entram-na-temporada-de-chuvas-com-niveis-ate-3-m-abaixo-do-normal",
+     "publicado_rss": "2026-12-11T18:00:07+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "Segundo dados da Defesa Civil de novembro, 50 dos 62 municípios do Amazonas estavam em situação de emergência por causa da estiagem."
+    },
+    {
+     "titulo": "Rios da Amazônia ficam até 3 metros abaixo do nível normal e ameaçam transporte na região",
+     "veiculo": "MT HOJE",
+     "url": "https://www.mthoje.com.br/geral/id-743325/rios_da_amazonia_ficam_ate_3_metros_abaixo_do_nivel_normal_e_ameacam_transporte_na_regiao",
+     "publicado_rss": "2026-12-11T14:21:49+00:00",
+     "visto_em": "2026-12-11T11:30:07-03:00",
+     "evidencia": "Segundo dados da Defesa Civil de novembro, 50 dos 62 municípios do Amazonas estavam em situação de emergência por causa da estiagem."
+    },
+    {
+     "titulo": "Rios da amazônia entram na temporada de chuvas com níveis até 3 metros abaixo do normal",
+     "veiculo": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/ambiente/2026/12/rios-da-amazonia-entram-na-temporada-de-chuvas-com-niveis-ate-3-metros-abaixo-do-normal.shtml",
+     "publicado_rss": "2026-12-11T07:00:00+00:00",
+     "visto_em": "2026-12-11T07:00:07-03:00",
+     "evidencia": "Segundo dados da Defesa Civil de novembro, 50 dos 62 municípios do Amazonas estavam em situação de emergência por causa da estiagem."
+    },
+    {
+     "titulo": "Queimadas no Amazonas crescem 166% em novembro de 2026 segundo dados do Inpe",
+     "veiculo": "Paraná Urgente",
+     "url": "https://www.paranaurgente.com.br/noticia/queimadas-no-amazonas-crescem-166-em-novembro-de-2026-segundo-dados-do-inpe",
+     "publicado_rss": "2026-12-09T17:36:00+00:00",
+     "visto_em": "2026-12-09T15:30:07-03:00",
+     "evidencia": "O cenário é agravado pela estiagem, que mantém 55 dos 62 municípios do estado em situação de emergência."
+    }
+   ]
+  },
+  {
    "id": "db41eb997584",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -8918,69 +9021,6 @@
      "publicado_rss": "2026-12-09T23:16:00+00:00",
      "visto_em": "2026-12-09T20:30:06-03:00",
      "evidencia": "Os municípios com reconhecimento por estiagem são: Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra."
-    }
-   ]
-  },
-  {
-   "id": "4d173802bb10",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Estiagem mantém 55 dos 62 municípios do Amazonas em emergência e queimadas crescem 166%",
-   "resumo": "A estiagem mantém 55 dos 62 municípios do Amazonas em situação de emergência, e o governo estadual aponta 170.233 famílias afetadas. Os focos de queimadas somaram 722 em novembro, contra 271 no mesmo mês de 2025, com Parintins na liderança (90 focos), segundo o Inpe.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Parintins",
-   "uf": "AM",
-   "cod_ibge": "1303403",
-   "lat": -2.6881,
-   "lon": -56.8546,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T15:30:07-03:00",
-   "atualizado_em": "2026-12-11T11:35:53-03:00",
-   "outros_locais": [],
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Rios da Amazônia ficam até 3 metros abaixo do nível normal e ameaçam transporte na região",
-     "veiculo": "MT HOJE",
-     "url": "https://www.mthoje.com.br/geral/id-743325/rios_da_amazonia_ficam_ate_3_metros_abaixo_do_nivel_normal_e_ameacam_transporte_na_regiao",
-     "publicado_rss": "2026-12-11T14:21:49+00:00",
-     "visto_em": "2026-12-11T11:30:07-03:00",
-     "evidencia": "Segundo dados da Defesa Civil de novembro, 50 dos 62 municípios do Amazonas estavam em situação de emergência por causa da estiagem."
-    },
-    {
-     "titulo": "Rios da amazônia entram na temporada de chuvas com níveis até 3 metros abaixo do normal",
-     "veiculo": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/ambiente/2026/12/rios-da-amazonia-entram-na-temporada-de-chuvas-com-niveis-ate-3-metros-abaixo-do-normal.shtml",
-     "publicado_rss": "2026-12-11T07:00:00+00:00",
-     "visto_em": "2026-12-11T07:00:07-03:00",
-     "evidencia": "Segundo dados da Defesa Civil de novembro, 50 dos 62 municípios do Amazonas estavam em situação de emergência por causa da estiagem."
-    },
-    {
-     "titulo": "Queimadas no Amazonas crescem 166% em novembro de 2026 segundo dados do Inpe",
-     "veiculo": "Paraná Urgente",
-     "url": "https://www.paranaurgente.com.br/noticia/queimadas-no-amazonas-crescem-166-em-novembro-de-2026-segundo-dados-do-inpe",
-     "publicado_rss": "2026-12-09T17:36:00+00:00",
-     "visto_em": "2026-12-09T15:30:07-03:00",
-     "evidencia": "O cenário é agravado pela estiagem, que mantém 55 dos 62 municípios do estado em situação de emergência."
     }
    ]
   },
@@ -10603,6 +10643,369 @@
      "publicado_rss": "2026-12-08T12:57:00+00:00",
      "visto_em": "2026-12-08T10:30:05-03:00",
      "evidencia": "O Governo Federal reconheceu a situação de emergência por estiagem em quatro municípios de Alagoas."
+    }
+   ]
+  },
+  {
+   "id": "7c2b062db6f8",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Justiça manda BRK restabelecer água em Murici (AL) em 48 horas",
+   "resumo": "O Ministério Público ajuizou ação contra a BRK Ambiental por interrupções prolongadas no abastecimento nos conjuntos Olavo Calheiros I e II e em outras áreas de Murici. Decisão de 10 de dezembro determina o restabelecimento em 48 horas e abastecimento por caminhões-pipa enquanto o sistema não normalizar.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Murici",
+   "uf": "AL",
+   "cod_ibge": "2705507",
+   "lat": -9.2909,
+   "lon": -35.924,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-10",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-11T16:30:07-03:00",
+   "atualizado_em": "2026-12-11T17:06:09-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "MPAL aciona BRK por falta de água em Murici",
+     "veiculo": "Tribuna Hoje",
+     "url": "https://tribunahoje.com/noticias/interior/2026/12/11/200819-mpal-aciona-brk-por-falta-de-agua-em-murici",
+     "publicado_rss": "2026-12-11T17:38:00+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "relatos de moradores sobre interrupções prolongadas no abastecimento de água nos conjuntos Olavo Calheiros I e II"
+    }
+   ]
+  },
+  {
+   "id": "b59c6fa5cc13",
+   "secao": "agua_barragens",
+   "tipo_evento": "usina_hidreletrica",
+   "titulo": "Usina de Marimbondo abre comportas após chuvas no Rio Grande, entre Icém (SP) e Fronteira (MG)",
+   "resumo": "Chuvas intensas elevaram o nível dos reservatórios e a Usina Hidrelétrica de Marimbondo abriu as comportas nesta sexta-feira (11). A operação é descrita como controle preventivo de vazão e segurança da barragem.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Icém",
+   "uf": "SP",
+   "cod_ibge": "3519808",
+   "lat": -20.3672,
+   "lon": -49.1853,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Grande",
+   "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-11T16:30:07-03:00",
+   "atualizado_em": "2026-12-11T17:05:31-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Chuvas elevam nível do reservatório e Usina de Marimbondo abre comportas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/google/amp/sp/sao-jose-do-rio-preto-aracatuba/videos-tem-noticias-1-edicao/video/chuvas-elevam-nivel-do-reservatorio-e-usina-de-marimbondo-abre-comportas-15327362.ghtml",
+     "publicado_rss": "2026-12-11T16:31:30+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "levou à abertura das comportas da Usina Hidrelétrica de Marimbondo"
+    }
+   ]
+  },
+  {
+   "id": "20f72a1c31f1",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Miranda segue acima da cota de emergência em Anastácio (MS)",
+   "resumo": "Boletim do Imasul de 11 de dezembro mostra o Rio Miranda a 7,20 m, 20 cm acima da cota de emergência, e o Rio Aquidauana a 6,70 m e em elevação. A Defesa Civil de Anastácio monitora Águas do Miranda, onde a água atingiu ruas no lado de Bonito e se aproximava do Rancho Oásis.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Anastácio",
+   "uf": "MS",
+   "cod_ibge": "5000708",
+   "lat": -20.6962,
+   "lon": -55.7721,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Miranda",
+   "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-11T16:30:07-03:00",
+   "atualizado_em": "2026-12-11T17:04:29-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Estações do Imasul mantêm alerta para rios Miranda e Aquidauana",
+     "veiculo": "O Pantaneiro",
+     "url": "https://www.opantaneiro.com.br/meio-ambiente/2026/12/11/estacoes-do-imasul-mantem-alerta-para-rios-miranda-e-aquidauana.html",
+     "publicado_rss": "2026-12-11T18:10:00+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "O avanço do Rio Miranda atingiu ruas no lado pertencente a Bonito e se aproximava do Rancho Oásis, localizado em território anastaciano."
+    }
+   ]
+  },
+  {
+   "id": "f370f71e00aa",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rios de MS passam das cotas de alerta e emergência, com Miranda a 729 cm",
+   "resumo": "Boletim do Imasul de 9 de dezembro aponta o Rio Miranda a 729 cm, acima da cota de emergência de 700 cm, e os rios Aquidauana, Pardo e Taquari acima da cota de alerta ou perto dela. O Rio Dourados está a 390 cm, perto da cota de emergência de 400 cm, e o Cemtec prevê continuidade de temporais.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": null,
+   "uf": "MS",
+   "cod_ibge": null,
+   "lat": -21.1878,
+   "lon": -54.4729,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Rio Miranda",
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-10T07:00:04-03:00",
+   "atualizado_em": "2026-12-11T17:04:24-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Rios de MS seguem em alerta e rio Miranda permanece acima da cota de emergência",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/rios-ms-seguem-alerta-rio-miranda-permanece-acima-cota-emergencia/",
+     "publicado_rss": "2026-12-11T17:10:00+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "Rios de MS seguem em alerta e rio Miranda permanece acima da cota de emergência"
+    },
+    {
+     "titulo": "Níveis dos rios em MS sobem e geram alerta para inundações e alagamentos",
+     "veiculo": "Mauá Agora",
+     "url": "https://mauaagora.com.br/2026/12/09/niveis-dos-rios-em-ms-sobem-e-geram-alerta-para-inundacoes-e-alagamentos/",
+     "publicado_rss": "2026-12-10T01:06:40+00:00",
+     "visto_em": "2026-12-10T07:00:04-03:00",
+     "evidencia": "Rio Miranda: Registrou 729 centímetros, superando a cota de emergência, que é de 700 centímetros."
+    }
+   ]
+  },
+  {
+   "id": "029d1dca20b3",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada arrasta veículos em Paranavaí (PR)",
+   "resumo": "Forte chuva provocou alagamentos e enxurrada que arrastaram veículos perto da UBS do Jardim Ouro Branco, em Paranavaí, neste domingo (6). O Simepar registrou 40,8 mm de chuva na cidade, e a Defesa Civil estadual emitiu alerta de tempestade para a região.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Paranavaí",
+   "uf": "PR",
+   "cod_ibge": "4118402",
+   "lat": -22.9213,
+   "lon": -52.5106,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-06T19:00:03-03:00",
+   "atualizado_em": "2026-12-11T17:03:15-03:00",
+   "outros_locais": null,
+   "n_fontes": 16,
+   "n_veiculos": 10,
+   "fonte_unica": false,
+   "com_evidencia": 16,
+   "com_texto": 12,
+   "fontes": [
+    {
+     "titulo": "Enxurrada arrasta Onix recém-comprado e deixa carro submerso em reservatório",
+     "veiculo": "Portal da Cidade - Paranavaí / PR",
+     "url": "https://paranavai.portaldacidade.com/noticias/cidade/enxurrada-arrasta-onix-recem-comprado-e-deixa-carro-submerso-em-reservatorio-5824",
+     "publicado_rss": "2026-12-11T17:53:00+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "O Chevrolet Onix de Alcemar Pacheco de Sá foi arrastado pela enxurrada e acabou completamente inundado nas proximidades do Jardim Ouro Branco, na região da Unidade Básica de Saúde (UBS) do bairro."
+    },
+    {
+     "titulo": "Alagamentos em Paranavaí reforçam cobrança por obras de drenagem e prevenção",
+     "veiculo": "Portal da Cidade - Paranavaí / PR",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeW9TdzdJYUVxNjBjc2VnckdmcnU0bUJ5WWNiZ1hza1NXV3VVdTI1Z2w4cXJRemNXeVRXZi1LaEpQdlp2WHJ0eU00N0diQlR4MTk2R1ZVRlR2UDcxb3ZFWk5WS3RMYm1NRWlGQ3BoaW9hWFV6VnZnXzVEM2dyTXhiWExnWUJidkEwSmk4QWEtMUlNSGNmRlpNT3RKem1ubVhwd3k1bS0tMDdxRzVaYVFRY3BiZ0U2Y0NfRnVycmhjdzZ2ZjNqNC1RTXFST2tpbTA?oc=5",
+     "publicado_rss": "2026-12-11T12:40:00+00:00",
+     "visto_em": "2026-12-11T10:30:07-03:00",
+     "evidencia": "Alagamentos em Paranavaí reforçam cobrança por obras de drenagem e prevenção"
+    },
+    {
+     "titulo": "As chuvas desta quarta-feira (9) seguem causando estragos e transtornos em municípios da região Noroeste do Paraná. Em Paranavaí, a elevação do nível da água deixou a conhecida Ponte do 10, localizada na antiga estrada que liga o município a São Jo",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/reel/DgvODKUFKGk/",
+     "publicado_rss": "2026-12-09T18:26:44+00:00",
+     "visto_em": "2026-12-09T16:00:05-03:00",
+     "evidencia": "Em Paranavaí, a elevação do nível da água deixou a conhecida Ponte do 10, localizada na antiga estrada que liga o município a São Jo"
+    },
+    {
+     "titulo": "Temporal danifica 12 veículos após chuva intensa em Paranavaí",
+     "veiculo": "Rádio Paiquerê FM 98.9",
+     "url": "https://paiquerefm.com.br/temporal-danifica-12-veiculos-apos-chuva-intensa-em-paranavai/",
+     "publicado_rss": "2026-12-07T13:54:00+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "Quatro residências tiveram alagamentos confirmados."
+    },
+    {
+     "titulo": "A forte chuva que atingiu Paranavaí neste domingo (6) provocou alagamentos em vias públicas, atingiu residências e deixou veículos danificados. Segundo o diretor-geral da Defesa Civil do município, Ademir Giandotti Jr., o volume de precipitação ultrapass",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/reel/Dgpm0M-AbIP/",
+     "publicado_rss": "2026-12-07T14:07:54+00:00",
+     "visto_em": "2026-12-07T11:30:06-03:00",
+     "evidencia": "A forte chuva que atingiu Paranavaí neste domingo (6) provocou alagamentos em vias públicas, atingiu residências e deixou veículos danificados."
+    },
+    {
+     "titulo": "Chuva de 63 mm em 20 minutos provoca alagamentos, atinge casas e danifica veículos",
+     "veiculo": "Portal da Cidade - Paranavaí / PR",
+     "url": "https://paranavai.portaldacidade.com/noticias/cidade/chuva-de-63-mm-em-20-minutos-provoca-alagamentos-atinge-casas-e-danifica-veiculos-4733",
+     "publicado_rss": "2026-12-07T12:44:00+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "Uma chuva de aproximadamente 63 milímetros em apenas 20 minutos provocou alagamentos, enxurradas e prejuízos em diferentes regiões de Paranavaí, na tarde deste domingo (6)."
+    },
+    {
+     "titulo": "Temporal arrasta ao menos 12 veículos e provoca alagamentos em Paranavaí",
+     "veiculo": "Pinga Fogo Notícias",
+     "url": "https://www.pingafogo.com.br/noticias/temporal-arrasta-ao-menos-12-veiculos-e-provoca-alagamentos-em-paranavai",
+     "publicado_rss": "2026-12-07T12:32:00+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "Em Paranavaí, ao menos 12 veículos foram arrastados pela força da água, principalmente na região do Jardim Ouro Branco, nas proximidades do Parque Ouro Branco."
+    },
+    {
+     "titulo": "Chuva de 63 mm em 20 minutos provoca alagamentos, danos em veículos e atinge casas em Paranavaí",
+     "veiculo": "RoyNews",
+     "url": "https://roynews.com.br/noticia/13389/chuva-de-63-mm-em-20-minutos-provoca-alagamentos-danos-em-veiculos-e-atinge-casas-em-paranavai",
+     "publicado_rss": "2026-12-07T12:38:57+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "O temporal atingiu quatro residências, danificou 12 veículos estacionados em vias públicas e comprometeu trechos da infraestrutura urbana e rural."
+    },
+    {
+     "titulo": "A forte chuva que atingiu Paranavaí na tarde deste domingo (6) provocou alagamentos, arrastou veículos e deixou prejuízos materiais. Uma das situações mais impressionantes foi registrada no Jardim Ouro Branco, onde a força da enxurrada fez com que u",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/reel/DgpXBpEjJtC/",
+     "publicado_rss": "2026-12-07T11:49:56+00:00",
+     "visto_em": "2026-12-07T09:00:04-03:00",
+     "evidencia": "A forte chuva que atingiu Paranavaí na tarde deste domingo (6) provocou alagamentos, arrastou veículos e deixou prejuízos materiais."
+    },
+    {
+     "titulo": "VEJA VÍDEOS: Chuva forte provoca alagamentos e arrasta ao menos 12 veículos em Paranavaí",
+     "veiculo": "Portal da Cidade - Paranavaí / PR",
+     "url": "https://paranavai.portaldacidade.com/noticias/cidade/veja-videos-chuva-forte-provoca-alagamentos-e-arrasta-ao-menos-12-veiculos-em-paranavai-4804",
+     "publicado_rss": "2026-12-07T11:41:00+00:00",
+     "visto_em": "2026-12-07T09:00:04-03:00",
+     "evidencia": "Em Paranavaí, ao menos 12 veículos foram arrastados pela força da água, principalmente na região do Jardim Ouro Branco, nas proximidades do Parque Ouro Branco."
+    },
+    {
+     "titulo": "Chuva dá trégua em Goioerê nesta segunda-feira, enquanto temporais causam estragos no Paraná",
+     "veiculo": "Tribuna da Região",
+     "url": "https://tribunadaregiao.com.br/noticias/artigo/chuva-da-tregua-em-goioere-nesta-segunda-feira-enquanto-temporais-causam-estragos-no-parana",
+     "publicado_rss": "2026-12-07T11:12:56+00:00",
+     "visto_em": "2026-12-07T08:30:05-03:00",
+     "evidencia": "Em Paranavaí, uma enxurrada atingiu pelo menos cinco veículos."
+    },
+    {
+     "titulo": "Enxurrada arrasta veículos e deixa pontos de alagamento após forte chuva em Paranavaí",
+     "veiculo": "Maringá Post",
+     "url": "https://maringapost.com.br/2026/12/07/enxurrada-arrasta-veiculos-e-deixa-pontos-de-alagamento-apos-forte-chuva-em-paranavai/",
+     "publicado_rss": "2026-12-07T10:53:00+00:00",
+     "visto_em": "2026-12-07T08:00:05-03:00",
+     "evidencia": "A força de uma enxurrada arrastou automóveis que estavam estacionados na rua durante uma tempestade."
+    },
+    {
+     "titulo": "Enxurrada arrasta veículos e deixa carro sobre caminhonete no PR - aRede",
+     "veiculo": "aRede",
+     "url": "https://arede.info/cotidiano/697868/enxurrada-arrasta-veiculos-e-deixa-carro-sobre-caminhonete-no-pr",
+     "publicado_rss": "2026-12-07T00:42:30+00:00",
+     "visto_em": "2026-12-06T22:30:04-03:00",
+     "evidencia": "Uma forte enxurrada arrastou veículos e deixou um carro parado sobre uma caminhonete durante um temporal registrado neste domingo (6) em Paranavaí, no Noroeste do Paraná."
+    },
+    {
+     "titulo": "Enxurrada arrasta carros e danifica ao menos cinco veículos no Jardim Ouro Branco",
+     "veiculo": "Portal da Cidade - Paranavaí / PR",
+     "url": "https://paranavai.portaldacidade.com/noticias/cidade/enxurrada-arrasta-carros-e-danifica-ao-menos-cinco-veiculos-no-jardim-ouro-branco-1534",
+     "publicado_rss": "2026-12-07T00:14:00+00:00",
+     "visto_em": "2026-12-06T21:30:03-03:00",
+     "evidencia": "Pelo menos cinco carros sofreram danos."
+    },
+    {
+     "titulo": "Enxurrada arrasta veículos e deixa carro sobre caminhonete durante temporal no Paraná - TNOnline",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/parana/enxurrada-arrasta-veiculos-e-deixa-carro-sobre-caminhonete-durante-temporal-no-parana-1179708",
+     "publicado_rss": "2026-12-06T23:24:49+00:00",
+     "visto_em": "2026-12-06T21:00:04-03:00",
+     "evidencia": "Uma forte enxurrada arrastou veículos e deixou um carro em cima de uma caminhonete durante um temporal em Paranavaí"
+    },
+    {
+     "titulo": "Enxurrada arrasta veículos e carro vai parar em cima de caminhonete durante temporal na região de Maringá; veja o vídeo",
+     "veiculo": "GMC Online",
+     "url": "https://gmconline.com.br/noticias/parana/enxurrada-arrasta-veiculos-e-carro-vai-parar-em-cima-de-caminhonete-durante-temporal-na-regiao-de-maringa-veja-o-video/",
+     "publicado_rss": "2026-12-06T21:45:00+00:00",
+     "visto_em": "2026-12-06T19:00:03-03:00",
+     "evidencia": "Uma forte chuva provocou alagamentos e arrastou veículos nas proximidades da Unidade Básica de Saúde (UBS) do Jardim Ouro Branco, em Paranavaí, no Noroeste do Paraná, neste domingo, 6."
     }
    ]
   },
@@ -12897,165 +13300,6 @@
    ]
   },
   {
-   "id": "029d1dca20b3",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada arrasta veículos em Paranavaí (PR)",
-   "resumo": "Forte chuva provocou alagamentos e enxurrada que arrastaram veículos perto da UBS do Jardim Ouro Branco, em Paranavaí, neste domingo (6). O Simepar registrou 40,8 mm de chuva na cidade, e a Defesa Civil estadual emitiu alerta de tempestade para a região.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Paranavaí",
-   "uf": "PR",
-   "cod_ibge": "4118402",
-   "lat": -22.9213,
-   "lon": -52.5106,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-06T19:00:03-03:00",
-   "atualizado_em": "2026-12-11T10:35:11-03:00",
-   "outros_locais": null,
-   "n_fontes": 15,
-   "n_veiculos": 10,
-   "fonte_unica": false,
-   "com_evidencia": 15,
-   "com_texto": 11,
-   "fontes": [
-    {
-     "titulo": "Alagamentos em Paranavaí reforçam cobrança por obras de drenagem e prevenção",
-     "veiculo": "Portal da Cidade - Paranavaí / PR",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeW9TdzdJYUVxNjBjc2VnckdmcnU0bUJ5WWNiZ1hza1NXV3VVdTI1Z2w4cXJRemNXeVRXZi1LaEpQdlp2WHJ0eU00N0diQlR4MTk2R1ZVRlR2UDcxb3ZFWk5WS3RMYm1NRWlGQ3BoaW9hWFV6VnZnXzVEM2dyTXhiWExnWUJidkEwSmk4QWEtMUlNSGNmRlpNT3RKem1ubVhwd3k1bS0tMDdxRzVaYVFRY3BiZ0U2Y0NfRnVycmhjdzZ2ZjNqNC1RTXFST2tpbTA?oc=5",
-     "publicado_rss": "2026-12-11T12:40:00+00:00",
-     "visto_em": "2026-12-11T10:30:07-03:00",
-     "evidencia": "Alagamentos em Paranavaí reforçam cobrança por obras de drenagem e prevenção"
-    },
-    {
-     "titulo": "As chuvas desta quarta-feira (9) seguem causando estragos e transtornos em municípios da região Noroeste do Paraná. Em Paranavaí, a elevação do nível da água deixou a conhecida Ponte do 10, localizada na antiga estrada que liga o município a São Jo",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/reel/DgvODKUFKGk/",
-     "publicado_rss": "2026-12-09T18:26:44+00:00",
-     "visto_em": "2026-12-09T16:00:05-03:00",
-     "evidencia": "Em Paranavaí, a elevação do nível da água deixou a conhecida Ponte do 10, localizada na antiga estrada que liga o município a São Jo"
-    },
-    {
-     "titulo": "Temporal danifica 12 veículos após chuva intensa em Paranavaí",
-     "veiculo": "Rádio Paiquerê FM 98.9",
-     "url": "https://paiquerefm.com.br/temporal-danifica-12-veiculos-apos-chuva-intensa-em-paranavai/",
-     "publicado_rss": "2026-12-07T13:54:00+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "Quatro residências tiveram alagamentos confirmados."
-    },
-    {
-     "titulo": "A forte chuva que atingiu Paranavaí neste domingo (6) provocou alagamentos em vias públicas, atingiu residências e deixou veículos danificados. Segundo o diretor-geral da Defesa Civil do município, Ademir Giandotti Jr., o volume de precipitação ultrapass",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/reel/Dgpm0M-AbIP/",
-     "publicado_rss": "2026-12-07T14:07:54+00:00",
-     "visto_em": "2026-12-07T11:30:06-03:00",
-     "evidencia": "A forte chuva que atingiu Paranavaí neste domingo (6) provocou alagamentos em vias públicas, atingiu residências e deixou veículos danificados."
-    },
-    {
-     "titulo": "Chuva de 63 mm em 20 minutos provoca alagamentos, atinge casas e danifica veículos",
-     "veiculo": "Portal da Cidade - Paranavaí / PR",
-     "url": "https://paranavai.portaldacidade.com/noticias/cidade/chuva-de-63-mm-em-20-minutos-provoca-alagamentos-atinge-casas-e-danifica-veiculos-4733",
-     "publicado_rss": "2026-12-07T12:44:00+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "Uma chuva de aproximadamente 63 milímetros em apenas 20 minutos provocou alagamentos, enxurradas e prejuízos em diferentes regiões de Paranavaí, na tarde deste domingo (6)."
-    },
-    {
-     "titulo": "Temporal arrasta ao menos 12 veículos e provoca alagamentos em Paranavaí",
-     "veiculo": "Pinga Fogo Notícias",
-     "url": "https://www.pingafogo.com.br/noticias/temporal-arrasta-ao-menos-12-veiculos-e-provoca-alagamentos-em-paranavai",
-     "publicado_rss": "2026-12-07T12:32:00+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "Em Paranavaí, ao menos 12 veículos foram arrastados pela força da água, principalmente na região do Jardim Ouro Branco, nas proximidades do Parque Ouro Branco."
-    },
-    {
-     "titulo": "Chuva de 63 mm em 20 minutos provoca alagamentos, danos em veículos e atinge casas em Paranavaí",
-     "veiculo": "RoyNews",
-     "url": "https://roynews.com.br/noticia/13389/chuva-de-63-mm-em-20-minutos-provoca-alagamentos-danos-em-veiculos-e-atinge-casas-em-paranavai",
-     "publicado_rss": "2026-12-07T12:38:57+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "O temporal atingiu quatro residências, danificou 12 veículos estacionados em vias públicas e comprometeu trechos da infraestrutura urbana e rural."
-    },
-    {
-     "titulo": "A forte chuva que atingiu Paranavaí na tarde deste domingo (6) provocou alagamentos, arrastou veículos e deixou prejuízos materiais. Uma das situações mais impressionantes foi registrada no Jardim Ouro Branco, onde a força da enxurrada fez com que u",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/reel/DgpXBpEjJtC/",
-     "publicado_rss": "2026-12-07T11:49:56+00:00",
-     "visto_em": "2026-12-07T09:00:04-03:00",
-     "evidencia": "A forte chuva que atingiu Paranavaí na tarde deste domingo (6) provocou alagamentos, arrastou veículos e deixou prejuízos materiais."
-    },
-    {
-     "titulo": "VEJA VÍDEOS: Chuva forte provoca alagamentos e arrasta ao menos 12 veículos em Paranavaí",
-     "veiculo": "Portal da Cidade - Paranavaí / PR",
-     "url": "https://paranavai.portaldacidade.com/noticias/cidade/veja-videos-chuva-forte-provoca-alagamentos-e-arrasta-ao-menos-12-veiculos-em-paranavai-4804",
-     "publicado_rss": "2026-12-07T11:41:00+00:00",
-     "visto_em": "2026-12-07T09:00:04-03:00",
-     "evidencia": "Em Paranavaí, ao menos 12 veículos foram arrastados pela força da água, principalmente na região do Jardim Ouro Branco, nas proximidades do Parque Ouro Branco."
-    },
-    {
-     "titulo": "Chuva dá trégua em Goioerê nesta segunda-feira, enquanto temporais causam estragos no Paraná",
-     "veiculo": "Tribuna da Região",
-     "url": "https://tribunadaregiao.com.br/noticias/artigo/chuva-da-tregua-em-goioere-nesta-segunda-feira-enquanto-temporais-causam-estragos-no-parana",
-     "publicado_rss": "2026-12-07T11:12:56+00:00",
-     "visto_em": "2026-12-07T08:30:05-03:00",
-     "evidencia": "Em Paranavaí, uma enxurrada atingiu pelo menos cinco veículos."
-    },
-    {
-     "titulo": "Enxurrada arrasta veículos e deixa pontos de alagamento após forte chuva em Paranavaí",
-     "veiculo": "Maringá Post",
-     "url": "https://maringapost.com.br/2026/12/07/enxurrada-arrasta-veiculos-e-deixa-pontos-de-alagamento-apos-forte-chuva-em-paranavai/",
-     "publicado_rss": "2026-12-07T10:53:00+00:00",
-     "visto_em": "2026-12-07T08:00:05-03:00",
-     "evidencia": "A força de uma enxurrada arrastou automóveis que estavam estacionados na rua durante uma tempestade."
-    },
-    {
-     "titulo": "Enxurrada arrasta veículos e deixa carro sobre caminhonete no PR - aRede",
-     "veiculo": "aRede",
-     "url": "https://arede.info/cotidiano/697868/enxurrada-arrasta-veiculos-e-deixa-carro-sobre-caminhonete-no-pr",
-     "publicado_rss": "2026-12-07T00:42:30+00:00",
-     "visto_em": "2026-12-06T22:30:04-03:00",
-     "evidencia": "Uma forte enxurrada arrastou veículos e deixou um carro parado sobre uma caminhonete durante um temporal registrado neste domingo (6) em Paranavaí, no Noroeste do Paraná."
-    },
-    {
-     "titulo": "Enxurrada arrasta carros e danifica ao menos cinco veículos no Jardim Ouro Branco",
-     "veiculo": "Portal da Cidade - Paranavaí / PR",
-     "url": "https://paranavai.portaldacidade.com/noticias/cidade/enxurrada-arrasta-carros-e-danifica-ao-menos-cinco-veiculos-no-jardim-ouro-branco-1534",
-     "publicado_rss": "2026-12-07T00:14:00+00:00",
-     "visto_em": "2026-12-06T21:30:03-03:00",
-     "evidencia": "Pelo menos cinco carros sofreram danos."
-    },
-    {
-     "titulo": "Enxurrada arrasta veículos e deixa carro sobre caminhonete durante temporal no Paraná - TNOnline",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/parana/enxurrada-arrasta-veiculos-e-deixa-carro-sobre-caminhonete-durante-temporal-no-parana-1179708",
-     "publicado_rss": "2026-12-06T23:24:49+00:00",
-     "visto_em": "2026-12-06T21:00:04-03:00",
-     "evidencia": "Uma forte enxurrada arrastou veículos e deixou um carro em cima de uma caminhonete durante um temporal em Paranavaí"
-    },
-    {
-     "titulo": "Enxurrada arrasta veículos e carro vai parar em cima de caminhonete durante temporal na região de Maringá; veja o vídeo",
-     "veiculo": "GMC Online",
-     "url": "https://gmconline.com.br/noticias/parana/enxurrada-arrasta-veiculos-e-carro-vai-parar-em-cima-de-caminhonete-durante-temporal-na-regiao-de-maringa-veja-o-video/",
-     "publicado_rss": "2026-12-06T21:45:00+00:00",
-     "visto_em": "2026-12-06T19:00:03-03:00",
-     "evidencia": "Uma forte chuva provocou alagamentos e arrastou veículos nas proximidades da Unidade Básica de Saúde (UBS) do Jardim Ouro Branco, em Paranavaí, no Noroeste do Paraná, neste domingo, 6."
-    }
-   ]
-  },
-  {
    "id": "db5b962f32b3",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -14701,53 +14945,6 @@
      "publicado_rss": "2026-12-10T09:26:00+00:00",
      "visto_em": "2026-12-10T07:00:04-03:00",
      "evidencia": "A Defesa Civil de Belo Horizonte emitiu um alerta de risco geológico para as regionais Barreiro e Norte, pelo menos até segunda-feira (14/12)."
-    }
-   ]
-  },
-  {
-   "id": "f370f71e00aa",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rios de MS passam das cotas de alerta e emergência, com Miranda a 729 cm",
-   "resumo": "Boletim do Imasul de 9 de dezembro aponta o Rio Miranda a 729 cm, acima da cota de emergência de 700 cm, e os rios Aquidauana, Pardo e Taquari acima da cota de alerta ou perto dela. O Rio Dourados está a 390 cm, perto da cota de emergência de 400 cm, e o Cemtec prevê continuidade de temporais.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": null,
-   "uf": "MS",
-   "cod_ibge": null,
-   "lat": -21.1878,
-   "lon": -54.4729,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "Rio Miranda",
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-10T07:00:04-03:00",
-   "atualizado_em": "2026-12-10T09:33:18-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Níveis dos rios em MS sobem e geram alerta para inundações e alagamentos",
-     "veiculo": "Mauá Agora",
-     "url": "https://mauaagora.com.br/2026/12/09/niveis-dos-rios-em-ms-sobem-e-geram-alerta-para-inundacoes-e-alagamentos/",
-     "publicado_rss": "2026-12-10T01:06:40+00:00",
-     "visto_em": "2026-12-10T07:00:04-03:00",
-     "evidencia": "Rio Miranda: Registrou 729 centímetros, superando a cota de emergência, que é de 700 centímetros."
     }
    ]
   },
@@ -16422,7 +16619,86 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-11T14:00:07-03:00",
-   "atualizado_em": "2026-12-11T14:04:42-03:00",
+   "atualizado_em": "2026-12-11T17:07:33-03:00",
+   "outros_locais": [],
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Prefeitura de Estância cancela Réveillon na Praia do Abaís devido à crise hídrica",
+     "veiculo": "RO Acontece",
+     "url": "https://roacontece.com.br/2026/12/11/prefeitura-de-estancia-cancela-reveillon-na-praia-do-abais-devido-a-crise-hidrica/",
+     "publicado_rss": "2026-12-11T18:25:36+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "A decisão foi comunicada pelo prefeito André Graça durante uma coletiva de imprensa e está relacionada ao agravamento da crise hídrica enfrentada pelo município."
+    },
+    {
+     "titulo": "Estância cancela Réveillon da Praia do Abaís por causa da crise hídrica",
+     "veiculo": "Lagarto Como eu Vejo",
+     "url": "https://lagartocomoeuvejo.com.br/2026/12/11/estancia-cancela-reveillon-da-praia-do-abais-por-causa-da-crise-hidrica/",
+     "publicado_rss": "2026-12-11T19:23:45+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "Em nota divulgada pelo Fan F1, a Prefeitura informou que o cancelamento faz parte de um conjunto de medidas para conter despesas e evitar mais pressão sobre o abastecimento."
+    },
+    {
+     "titulo": "Estância cancela Réveillon do Abaís por crise hídrica",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/estancia-cancela-reveillon-do-abais-por-crise-hidrica/",
+     "publicado_rss": "2026-12-11T17:31:13+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "não há clima de festa enquanto famílias e indústrias enfrentam falta de água"
+    },
+    {
+     "titulo": "Crise hídrica em Estância: prefeitura cancela eventos públicos",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/crise-hidrica-em-estancia-prefeitura-cancela-eventos-publicos.ghtml",
+     "publicado_rss": "2026-12-11T16:45:19+00:00",
+     "visto_em": "2026-12-11T14:00:07-03:00",
+     "evidencia": "Ainda de acordo com a gestão, a partir da próxima segunda-feira (14), será publicado um Decreto Municipal de Emergência Hídrica."
+    },
+    {
+     "titulo": "Prefeito de Estância anuncia cancelamento da festa de Réveillon no Abaís devido à crise hídrica",
+     "veiculo": "Fan F1",
+     "url": "https://fanf1.com.br/2026/12/11/prefeito-de-estancia-anuncia-cancelamento-da-festa-de-reveillon-no-abais-devido-a-crise-hidrica/",
+     "publicado_rss": "2026-12-11T15:28:00+00:00",
+     "visto_em": "2026-12-11T13:00:07-03:00",
+     "evidencia": "Segundo a gestão municipal, serão adotadas medidas de contenção de despesas, incluindo o cancelamento de eventos e festividades públicas, além de atividades não essenciais que impliquem ônus aos cofres públicos ou comprometam ainda mais o abastecimento de água."
+    }
+   ]
+  },
+  {
+   "id": "e4e2b59aca1f",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Baixada Santista (SP) tem interrupções no abastecimento e água amarelada",
+   "resumo": "Moradores da Baixada Santista relatam cortes no abastecimento e água amarelada com resíduos nas torneiras. O governador Tarcísio de Freitas pediu desculpas e admitiu que novas interrupções podem ocorrer durante a troca de tubulações da Sabesp.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Baixada Santista",
+   "uf": "SP",
+   "cod_ibge": null,
+   "lat": -22.1395,
+   "lon": -48.648,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-11T16:30:07-03:00",
+   "atualizado_em": "2026-12-11T17:06:17-03:00",
    "outros_locais": null,
    "n_fontes": 1,
    "n_veiculos": 1,
@@ -16431,12 +16707,59 @@
    "com_texto": 1,
    "fontes": [
     {
-     "titulo": "Crise hídrica em Estância: prefeitura cancela eventos públicos",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/crise-hidrica-em-estancia-prefeitura-cancela-eventos-publicos.ghtml",
-     "publicado_rss": "2026-12-11T16:45:19+00:00",
-     "visto_em": "2026-12-11T14:00:07-03:00",
-     "evidencia": "Ainda de acordo com a gestão, a partir da próxima segunda-feira (14), será publicado um Decreto Municipal de Emergência Hídrica."
+     "titulo": "Tarcísio pede desculpas por falta de água na Baixada e promete 29 reservatórios",
+     "veiculo": "BPMoney",
+     "url": "https://bpmoney.com.br/politica/tarcisio-pede-desculpas-falta-agua-baixada-santista/",
+     "publicado_rss": "2026-12-11T19:29:36+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "A região vem acumulando queixas de falta d’água e de líquido amarelado, com resíduos, saindo das torneiras."
+    }
+   ]
+  },
+  {
+   "id": "578f0ec96d4b",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Rio Paraná dura 67 dias e Itaipu prevê 117 m na Ponte da Amizade",
+   "resumo": "O Rio Paraná completou 67 dias consecutivos acima de 108 m na régua da Ponte da Amizade, e a Comissão de Cheias da Itaipu prevê cerca de 117 m em 16 de dezembro. Áreas como o Porto de Areia e o Cataratas Iate Clube podem ser afetadas, e a Itaipu usará o reservatório para reduzir os impactos.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": null,
+   "uf": null,
+   "cod_ibge": null,
+   "lat": null,
+   "lon": null,
+   "localizacao": "sem localização",
+   "corpo_hidrico": "Rio Paraná",
+   "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-11T16:30:07-03:00",
+   "atualizado_em": "2026-12-11T17:04:38-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Rio Paraná pode atingir 117 metros nos próximos dias, alerta Itaipu",
+     "veiculo": "Mídia Sudoeste",
+     "url": "https://midiasudoeste.com.br/n/noticia/rio-parana-pode-atingir-117-metros-nos-proximos-dias-alerta-itaipu",
+     "publicado_rss": "2026-12-11T19:23:31+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "Na sexta-feira, 11 de dezembro, o Rio Paraná completou 67 dias consecutivos acima dos 108 metros na régua da Ponte da Amizade."
     }
    ]
   },
@@ -17848,6 +18171,108 @@
    ]
   },
   {
+   "id": "2f8a98165330",
+   "secao": "agua_barragens",
+   "tipo_evento": "barragem",
+   "titulo": "MPF acompanha barragem MANAH 1 em nível de emergência em Nossa Senhora do Livramento (MT)",
+   "resumo": "O MPF instaurou procedimento para acompanhar a segurança da barragem de rejeitos MANAH 1, com risco alto, dano potencial alto e Nível de Emergência 1, embargada pela ANM. O nível 1 indica anomalia que exige monitoramento, sem risco iminente de ruptura nem necessidade de evacuação.",
+   "gravidade": 3,
+   "urgencia": "acompanhamento",
+   "municipio": "Nossa Senhora do Livramento",
+   "uf": "MT",
+   "cod_ibge": "5106109",
+   "lat": -15.839,
+   "lon": -56.484,
+   "localizacao": "município",
+   "corpo_hidrico": "barragem MANAH 1",
+   "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": true,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-11T16:30:07-03:00",
+   "atualizado_em": "2026-12-11T17:05:49-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "MPF investiga barragem em Santo Antônio do Leverger com nível de emergência detectado",
+     "veiculo": "Olhar Direto",
+     "url": "https://www.olhardireto.com.br/juridico/noticias/mpf-investiga-barragem-em-santo-antonio-do-leverger-com-nivel-de-emergencia-detectado",
+     "publicado_rss": "2026-12-11T19:18:00+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "A MANAH 1 pertence ao empreendedor Aparecido Francisco da Silva e foi vistoriada pela ANM em janeiro, quando foi constatado o Nível de Emergência 1, que indica detecção de anomalia que exige monitoramento e ações corretivas, sem risco iminente de ruptura ou necessidade de evacuação da população."
+    },
+    {
+     "titulo": "Barragem em Livramento entra na mira do Ministério Publico Federal após alerta de risco elevado",
+     "veiculo": "Poconet Notícias",
+     "url": "https://www.poconet.com.br/noticia/ler/barragem-em-livramento-entra-na-mira-do-ministerio-publico-federal-apos-alerta-de-risco-elevado/46906",
+     "publicado_rss": "2026-12-11T16:03:49+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "A barragem está enquadrada na Política Nacional de Segurança de Barragens com classificação de risco alta, dano potencial associado alto e nível de emergência 1."
+    }
+   ]
+  },
+  {
+   "id": "0d6afe36c7b2",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Macapá (AP) está em situação de emergência por estiagem e amplia ações contra queimadas",
+   "resumo": "Macapá está em situação de emergência por causa da estiagem, e a prefeitura prepara plano contra queimadas e assistência a famílias afetadas. Foi dado aval para mais de 4 mil cestas básicas, e o decreto estadual proíbe o uso de fogo até 31 de dezembro.",
+   "gravidade": 3,
+   "urgencia": "acompanhamento",
+   "municipio": "Macapá",
+   "uf": "AP",
+   "cod_ibge": "1600303",
+   "lat": 0.5628,
+   "lon": -50.6918,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": null,
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-11T16:30:07-03:00",
+   "atualizado_em": "2026-12-11T17:04:47-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Prefeitura de Macapá intensifica ações contra queimadas e assistência a famílias afetadas",
+     "veiculo": "ConectAmapa",
+     "url": "https://conectamapa.com/prefeitura-de-macapa-intensifica-acoes-contra-queimadas-e-assistencia-a-familias-afetadas/",
+     "publicado_rss": "2026-12-11T16:10:59+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "Macapá está em situação de emergência por causa da estiagem."
+    }
+   ]
+  },
+  {
    "id": "0416fec51b8a",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -18571,42 +18996,42 @@
   }
  ],
  "contagem": {
-  "publicados": 195,
+  "publicados": 202,
   "em_acompanhamento": 29,
-  "aguardando": 58
+  "aguardando": 60
  },
  "rodada": {
-  "ultima_rodada": "2026-12-11T16:30:07-03:00",
-  "janela_horas": 4,
+  "ultima_rodada": "2026-12-11T17:00:03-03:00",
+  "janela_horas": 2,
   "coleta": {
-   "janela_horas": 4,
+   "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 161,
-   "itens_unicos": 130,
+   "itens_brutos": 77,
+   "itens_unicos": 68,
    "completa": true,
-   "novos": 85,
-   "descartes_filtro": 10
+   "novos": 27,
+   "descartes_filtro": 5
   },
   "triagem": {
    "executada": true,
    "na_fila": 40,
-   "passaram_passo1": 18,
-   "lidas_passo2": 18,
-   "eventos_extraidos": 12,
-   "eventos_decididos": 6,
-   "pendentes": 45,
-   "custo_rodada_usd": 0.054015,
-   "chamadas": 23,
+   "passaram_passo1": 30,
+   "lidas_passo2": 30,
+   "eventos_extraidos": 26,
+   "eventos_decididos": 13,
+   "pendentes": 32,
+   "custo_rodada_usd": 0.14348,
+   "chamadas": 43,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.011655,
-    "claude-sonnet-5-5": 0.04236
+    "claude-haiku-5-5": 0.020096,
+    "claude-sonnet-5-5": 0.123384
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.7317,
-  "mes_usd": 9.6187,
+  "hoje_usd": 0.8752,
+  "mes_usd": 9.7622,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
