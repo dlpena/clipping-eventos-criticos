@@ -1,31 +1,33 @@
 {
- "ultima_rodada": "2026-12-11T11:00:06-03:00",
+ "ultima_rodada": "2026-12-11T11:30:07-03:00",
  "janela_horas": 2,
  "ultima_coleta_completa": "2026-12-11T11:00:06-03:00",
- "duracao_s": 272,
+ "duracao_s": 353,
  "coleta": {
   "janela_horas": 2,
-  "buscas": 35,
-  "itens_brutos": 74,
-  "itens_unicos": 56,
-  "completa": true,
-  "novos": 16,
+  "buscas": 34,
+  "itens_brutos": 85,
+  "itens_unicos": 62,
+  "completa": false,
+  "novos": 23,
   "descartes_filtro": 3
  },
  "triagem": {
   "executada": true,
-  "na_fila": 24,
-  "passaram_passo1": 11,
-  "lidas_passo2": 11,
-  "eventos_extraidos": 9,
-  "eventos_decididos": 4,
+  "na_fila": 23,
+  "passaram_passo1": 12,
+  "lidas_passo2": 12,
+  "eventos_extraidos": 11,
+  "eventos_decididos": 6,
   "pendentes": 0,
-  "custo_rodada_usd": 0.032994,
-  "chamadas": 15,
+  "custo_rodada_usd": 0.065473,
+  "chamadas": 18,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.008069,
-   "claude-sonnet-5-5": 0.024925
+   "claude-haiku-5-5": 0.010138,
+   "claude-sonnet-5-5": 0.055335
   }
  },
- "avisos": []
+ "avisos": [
+  "busca 'deslizamento mortos OR soterrados OR desaparecidos': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+ ]
 }
