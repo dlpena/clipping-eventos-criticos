@@ -207,7 +207,7 @@
   "resumo": "A Prefeitura de Avaré decretou situação de emergência por 180 dias em áreas urbanas e rurais afetadas por chuvas que causaram alagamentos, enxurradas, erosões e deslizamentos. O decreto foi assinado em 8/12 e publicado em 9/12, e prevê instalação de abrigos provisórios e levantamento de danos em 72 horas.",
   "titulo": "Avaré (SP) decreta situação de emergência por 180 dias após chuvas",
   "primeiro_visto_em": "2026-12-11T09:30:07-03:00",
-  "atualizado_em": "2026-12-11T10:34:31-03:00",
+  "atualizado_em": "2026-12-11T13:03:58-03:00",
   "fontes": [
    {
     "id": "41baabd78a16",
@@ -218,6 +218,17 @@
     "publicado_rss": "2026-12-11T12:24:23+00:00",
     "visto_em": "2026-12-11T09:30:07-03:00",
     "evidencia": "A Prefeitura de Avaré (SP) decretou situação de emergência por 180 dias nas áreas urbanas e rurais do município afetadas pelas chuvas intensas registradas nos últimos dias.",
+    "tem_texto": true
+   },
+   {
+    "id": "4443073056b8",
+    "titulo": "Avaré decreta situação de emergência de180 dias após fortes chuvas",
+    "veiculo": "Metrópoles",
+    "site": "https://www.metropoles.com",
+    "url": "https://www.metropoles.com/sao-paulo/avare-decreta-situacao-de-emergencia-de180-dias-apos-fortes-chuvas",
+    "publicado_rss": "2026-12-11T15:40:00+00:00",
+    "visto_em": "2026-12-11T13:00:07-03:00",
+    "evidencia": "ocasionaram alagamentos, enxurradas, deslizamentos, interrupção de serviços essenciais e danos estruturais",
     "tem_texto": true
    }
   ],
@@ -434,6 +445,110 @@
    "em": "2026-12-11T12:05:11-03:00",
    "publicar": true,
    "motivo": "O texto afirma situação de emergência reconhecida nos 16 municípios do Amapá por estiagem e incêndios florestais, com recorde de focos em 2026. O fato está em curso, mas o cenário melhora (dois municípios saíram do alerta crítico e a umidade subiu). Tema incêndio com estiagem, gravidade 4 pela emergência decretada. É um evento estadual distinto dos eventos municipais já publicados.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "ba1670517c75",
+  "chave": "agua|3537107",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "contaminacao_de_agua",
+  "municipio": "Pedreira",
+  "uf": "SP",
+  "cod_ibge": "3537107",
+  "lat": -22.7547,
+  "lon": -46.8886,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Jaguari",
+  "data_evento": "2026-12-11",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "O Saae de Pedreira mantém suspensas a captação e o tratamento de água após espuma no Rio Jaguari, e casas sem reservatório já estão sem abastecimento. A retomada depende de análise laboratorial, e a normalização pode levar ao menos 24 horas após o retorno do sistema.",
+  "titulo": "Espuma no Rio Jaguari suspende captação e abastecimento em Pedreira (SP)",
+  "primeiro_visto_em": "2026-12-11T13:00:07-03:00",
+  "atualizado_em": "2026-12-11T13:04:08-03:00",
+  "fontes": [
+   {
+    "id": "c008ae661a65",
+    "titulo": "Espuma no Rio Jaguari provoca suspensão do abastecimento em Pedreira",
+    "veiculo": "Portal VV8",
+    "site": "https://portalvv8.com.br",
+    "url": "https://portalvv8.com.br/noticia/90834/espuma-no-rio-jaguari-provoca-suspensao-do-abastecimento-em-pedreira",
+    "publicado_rss": "2026-12-11T15:56:05+00:00",
+    "visto_em": "2026-12-11T13:00:07-03:00",
+    "evidencia": "Em Pedreira, a captação e o tratamento de água permanecem suspensos.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-11T13:04:24-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato real e atual (11/12/2026) em Pedreira (SP): captação e tratamento de água suspensos por espuma no Rio Jaguari, com casas já sem abastecimento. Cabe em abastecimento_energia. A causa da espuma ainda não foi confirmada, mas a interrupção do abastecimento é fato ocorrido. Não é o mesmo evento de nenhum dos publicados.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "5aa7d7bf2eaf",
+  "chave": "agua|3524709",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Jaguariúna",
+  "uf": "SP",
+  "cod_ibge": "3524709",
+  "lat": -22.692,
+  "lon": -47.0128,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Jaguari",
+  "data_evento": "2026-12-11",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Jaguariúna suspendeu a captação e o tratamento de água na manhã de 11/12 após a espuma chegar ao Rio Jaguari, e a população sem reservatório já é afetada. A prefeitura diz que a normalização pode levar ao menos 24 horas após a reabertura, e a causa não foi confirmada, com análise laboratorial prevista para hoje.",
+  "titulo": "Espuma no Rio Jaguari leva Jaguariúna (SP) a suspender captação de água",
+  "primeiro_visto_em": "2026-12-11T13:00:07-03:00",
+  "atualizado_em": "2026-12-11T13:04:13-03:00",
+  "fontes": [
+   {
+    "id": "f88961ce6895",
+    "titulo": "Jaguariúna (SP): espuma no Rio Jaguari afeta abastecimento; entenda a situação",
+    "veiculo": "Diário do Estado",
+    "site": "https://diariodoestadogo.com.br",
+    "url": "https://diariodoestadogo.com.br/jaguariuna-sp-espuma-no-rio-jaguari-afeta-abastecimento-entenda-a-situacao/",
+    "publicado_rss": "2026-12-11T16:00:27+00:00",
+    "visto_em": "2026-12-11T13:00:07-03:00",
+    "evidencia": "A prefeitura de Jaguariúna informou que a normalização do abastecimento pode levar pelo menos 24 horas após a reabertura do sistema.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-11T13:04:27-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato real e atual (11/12/2026): Jaguariúna (SP) suspendeu captação e tratamento de água por causa de espuma no Rio Jaguari, afetando moradores sem reservatório. Isso se enquadra em interrupção de captação. Não há evento igual entre os publicados. O alcance (bairros ou cidade inteira) não é detalhado, então a gravidade fica em 3.",
    "gravidade_primeiro_leitor": 4
   }
  }

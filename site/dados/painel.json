@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T12:34:54-03:00",
+ "gerado_em": "2026-12-11T13:04:27-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,16 +36,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-11T12:34:34-03:00",
+   "atualizado_em": "2026-12-11T13:04:03-03:00",
    "outros_locais": [
     "Ivaté"
    ],
-   "n_fontes": 82,
+   "n_fontes": 83,
    "n_veiculos": 56,
    "fonte_unica": false,
-   "com_evidencia": 80,
-   "com_texto": 78,
+   "com_evidencia": 81,
+   "com_texto": 79,
    "fontes": [
+    {
+     "titulo": "“Duas estrelas no céu”: marido lamenta morte de engenheira grávida após temporal no Paraná",
+     "veiculo": "Bem Paraná",
+     "url": "https://www.bemparana.com.br/noticias/parana/companheiro-lamenta-morte-engenheira-gravida-temporal-parana/",
+     "publicado_rss": "2026-12-11T15:24:00+00:00",
+     "visto_em": "2026-12-11T13:00:07-03:00",
+     "evidencia": "Segundo o Corpo de Bombeiros Militar do Paraná, o rompimento de uma barragem de uma represa próxima atingiu um trecho da estrada."
+    },
     {
      "titulo": "Rio Paraná sobe e avança sobre estruturas do balneário Porto Camargo, em Icaraíma",
      "veiculo": "OBemdito",
@@ -2418,23 +2426,23 @@
    ]
   },
   {
-   "id": "991708fb2fc5",
-   "secao": "desastres",
-   "tipo_evento": "deslizamento",
-   "titulo": "Temporais e ciclone deixam seis mortos em sete dias em SP",
-   "resumo": "A Defesa Civil de SP contabiliza seis mortes ligadas às chuvas nos sete primeiros dias de dezembro, com dez desabamentos e mais de 300 ocorrências na Grande São Paulo. Cerca de 50 mil clientes da Enel seguiam sem energia na manhã de 8/12, após o pico de cerca de 900 mil.",
-   "gravidade": 5,
-   "urgencia": "dias",
-   "municipio": null,
-   "uf": "SP",
-   "cod_ibge": null,
-   "lat": -22.1395,
-   "lon": -48.648,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-07",
+   "id": "3e0e173348a3",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Grande Aracaju entra na segunda fase do racionamento de água com Poxim a 17%",
+   "resumo": "A segunda fase do racionamento começou em 3 de dezembro na Grande Aracaju, com redução do abastecimento das 22h às 7h e inclusão de Barra dos Coqueiros. A medida decorre do nível da Barragem Jaime Umbelino de Souza (Poxim), em cerca de 17% do volume útil, e afeta cerca de 346 mil pessoas.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Aracaju",
+   "uf": "SE",
+   "cod_ibge": "2800308",
+   "lat": -10.9942,
+   "lon": -37.0949,
+   "localizacao": "município",
+   "corpo_hidrico": "Barragem do Poxim",
+   "data_evento": "2026-12-03",
    "indicadores": {
-    "mortes": 6,
+    "mortes": 0,
     "desaparecidos": 0,
     "desabrigados_ou_desalojados": 0,
     "decreto": "nenhum",
@@ -2442,200 +2450,468 @@
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-08T12:30:06-03:00",
-   "atualizado_em": "2026-12-08T12:36:32-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Temporais deixam seis mortos em sete dias em SP; desabamentos e alagamentos preocupam Defesa Civil",
-     "veiculo": "RNews",
-     "url": "https://rnews.com.br/temporais-sp-6-mortos-desabamento-alagamento-dezembro/",
-     "publicado_rss": "2026-12-08T14:59:36+00:00",
-     "visto_em": "2026-12-08T12:30:06-03:00",
-     "evidencia": "São Paulo registrou seis mortes relacionadas às fortes chuvas apenas nos primeiros sete dias de dezembro."
-    }
-   ]
-  },
-  {
-   "id": "a2663c6c625a",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Seca histórica no oeste do Pará: 108 dos 144 municípios em situação de emergência",
-   "resumo": "Força-tarefa federal reuniu-se em Santarém (PA) em 7 de dezembro para definir ações contra a estiagem e as queimadas, com 108 dos 144 municípios paraenses em situação de emergência reconhecida. A Defesa Civil de Santarém informa 6.080 famílias afetadas em parte da região do Lago Grande e do Arapixuna.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Santarém",
-   "uf": "PA",
-   "cod_ibge": "1506807",
-   "lat": -2.6793,
-   "lon": -55.2385,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
+    "abastecimento_interrompido": true,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-07T20:00:05-03:00",
-   "atualizado_em": "2026-12-11T12:34:41-03:00",
-   "outros_locais": [],
-   "n_fontes": 17,
-   "n_veiculos": 16,
+   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
+   "atualizado_em": "2026-12-11T13:03:46-03:00",
+   "outros_locais": [
+    "São Cristóvão",
+    "Região Metropolitana de Aracaju"
+   ],
+   "n_fontes": 56,
+   "n_veiculos": 20,
    "fonte_unica": false,
-   "com_evidencia": 17,
-   "com_texto": 17,
+   "com_evidencia": 56,
+   "com_texto": 52,
    "fontes": [
     {
-     "titulo": "Queimadas: 109 cidades do Pará têm situação de emergência reconhecida",
-     "veiculo": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/meio-ambiente/audio/2026-12/queimadas-109-cidades-do-para-tem-situacao-de-emergencia-reconhecida",
-     "publicado_rss": "2026-12-11T15:23:00+00:00",
-     "visto_em": "2026-12-11T12:30:06-03:00",
-     "evidencia": "No Pará, 109 municípios foram reconhecidos em situação de emergência em consequência da estiagem e dos incêndios florestais."
-    },
-    {
-     "titulo": "Governo Federal reconhece situação de emergência em oito municípios do Pará",
-     "veiculo": "O Liberal",
-     "url": "https://www.oliberal.com/para/governo-federal-reconhece-situacao-de-emergencia-em-oito-municipios-do-para-1.1203142",
-     "publicado_rss": "2026-12-10T19:34:46+00:00",
-     "visto_em": "2026-12-10T17:00:06-03:00",
-     "evidencia": "reconheceu, na quarta-feira (9/12), a situação de emergência em oito municípios do Pará que foram afetados por desastres"
-    },
-    {
-     "titulo": "Mais de 100 famílias quilombolas recebem ajuda humanitária após estiagem e incêndios no Pará",
-     "veiculo": "ClicRDC",
-     "url": "https://clicrdc.com.br/categoria-geral/mais-de-100-familias-quilombolas-recebem-ajuda-humanitaria-apos-estiagem-e-incendios-no-para/",
-     "publicado_rss": "2026-12-10T17:18:39+00:00",
-     "visto_em": "2026-12-10T14:30:05-03:00",
-     "evidencia": "Nesta quarta-feira (9), o Governo Federal também reconheceu a situação de emergência nos municípios de Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra."
-    },
-    {
-     "titulo": "Santarém cancela Réveillon e Parada de Natal devido à fumaça e estiagem",
-     "veiculo": "Gazeta Carajás",
-     "url": "https://www.gazetacarajas.com/noticia/santarem-cancela-reveillon-e-parada-de-natal-devido-a-fumaca-e-estiagem",
-     "publicado_rss": "2026-12-10T14:24:00+00:00",
-     "visto_em": "2026-12-10T11:30:06-03:00",
-     "evidencia": "No fim de novembro, o município decretou situação de emergência em saúde pública devido aos impactos da fumaça."
-    },
-    {
-     "titulo": "Governo federal reconhece situação de emergência em mais oito municípios do Pará",
-     "veiculo": "Estado do Pará Online",
-     "url": "https://estadodoparaonline.com/governo-federal-reconhece-situacao-de-emergencia-em-mais-oito-municipios-do-para/",
-     "publicado_rss": "2026-12-10T11:38:46+00:00",
-     "visto_em": "2026-12-10T09:00:05-03:00",
-     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu, nesta quarta-feira (9), a situação de emergência em mais oito municípios paraenses afetados por desastres."
-    },
-    {
-     "titulo": "Governo federal reconhece situação de emergência em oito novas cidades no Pará",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/10/governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres/",
-     "publicado_rss": "2026-12-10T10:11:12+00:00",
-     "visto_em": "2026-12-10T07:30:05-03:00",
-     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu nesta quarta-feira (9) a situação de emergência em mais oito cidades paraenses afetadas por desastres."
-    },
-    {
-     "titulo": "Governo federal reconhece emergência em mais oito cidades do Pará",
-     "veiculo": "mrnews.com.br",
-     "url": "https://mrnews.com.br/index.php/2026/12/09/governo-federal-reconhece-emergencia-em-mais-oito-cidades-do-para/",
-     "publicado_rss": "2026-12-10T00:08:16+00:00",
-     "visto_em": "2026-12-09T23:00:04-03:00",
-     "evidencia": "As prefeituras de Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra obtiveram o reconhecimento oficial devido aos impactos causados pela estiagem prolongada."
-    },
-    {
-     "titulo": "MIDR destina R$ 76 milhões para municípios do Pará",
-     "veiculo": "MINUTO MT",
-     "url": "https://minutomt.com.br/geral/midr-destina-r-76-milhoes-para-municipios-do-para/",
-     "publicado_rss": "2026-12-10T00:34:49+00:00",
-     "visto_em": "2026-12-09T22:30:06-03:00",
-     "evidencia": "Até essa data, o Pará contabilizava 109 municípios com reconhecimento federal vigente em razão da estiagem e dos incêndios."
-    },
-    {
-     "titulo": "Emergência no Pará: governo reconhece mais oito municípios atingidos",
-     "veiculo": "Agenda do Poder",
-     "url": "https://agendadopoder.com.br/emergencia-para-oito-municipios-desastres/",
-     "publicado_rss": "2026-12-09T23:36:00+00:00",
-     "visto_em": "2026-12-09T21:00:05-03:00",
-     "evidencia": "O governo federal reconheceu, nesta quarta-feira (9), a situação de emergência no Pará em mais oito municípios atingidos por desastres."
-    },
-    {
-     "titulo": "Governo reconhece emergência em mais oito cidades do Pará",
-     "veiculo": "CenárioMT",
-     "url": "https://cenariomt.com.br/mundo/governo-reconhece-emergencia-em-mais-oito-cidades-do-para/",
-     "publicado_rss": "2026-12-09T23:22:23+00:00",
-     "visto_em": "2026-12-09T20:30:06-03:00",
-     "evidencia": "O governo federal reconheceu a situação de emergência em mais oito municípios do Pará por causa de desastres ambientais."
-    },
-    {
-     "titulo": "Em Santarém, ministros anunciam ampliação da força-tarefa de combate aos incêndios no oeste do Pará",
-     "veiculo": "Prefeitura de Santarém",
-     "url": "https://santarem.pa.gov.br/noticias/governo-e-administracao/em-santarem-ministros-anunciam-ampliacao-da-forca-tarefa-de-combate-aos-incendios-no-oeste-do-para-ayqm22",
-     "publicado_rss": "2026-12-08T22:23:00+00:00",
-     "visto_em": "2026-12-08T19:30:05-03:00",
-     "evidencia": "Após a decretação de situação de emergência em saúde pública pela Prefeitura de Santarém, a Força Nacional do SUS chegou ao município na segunda-feira (7) e iniciou sua atuação nesta terça-feira (8)"
-    },
-    {
-     "titulo": "Anapu e Senador José Porfírio estão entre as cidades do Pará com emergência reconhecida",
-     "veiculo": "Confirma Notícia",
-     "url": "https://www.confirmanoticia.com.br/noticia/41979/anapu-e-senador-jose-porfirio-estao-entre-as-cidades-do-para-com-emergencia-reconhecida",
-     "publicado_rss": "2026-12-08T20:47:35+00:00",
-     "visto_em": "2026-12-08T18:00:06-03:00",
-     "evidencia": "Almeirim, Cachoeira do Arari e Mocajuba enfrentam situação de estiagem."
-    },
-    {
-     "titulo": "RN mobiliza militares e aeronave para combater fogo no Pará",
-     "veiculo": "Saiba Mais",
-     "url": "https://saibamais.jor.br/2026/12/rn-mobiliza-militares-e-aeronave-para-combater-fogo-no-para/",
-     "publicado_rss": "2026-12-08T15:43:54+00:00",
-     "visto_em": "2026-12-08T13:30:07-03:00",
-     "evidencia": "A prefeitura decretou situação de emergência em áreas atingidas pelo fogo e adotou medidas de prevenção, combate e recuperação."
-    },
-    {
-     "titulo": "Governo federal mobiliza força-tarefa nacional para conter avanço das chamas no Pará",
-     "veiculo": "www.plantaobrasil.net",
-     "url": "https://www.plantaobrasil.net/noticias/167832",
-     "publicado_rss": "2026-12-08T16:24:33+00:00",
-     "visto_em": "2026-12-08T13:30:07-03:00",
-     "evidencia": "O agravamento da estiagem levou o governo federal a reconhecer a situação de emergência em 108 dos 144 municípios paraenses."
-    },
-    {
-     "titulo": "Governo Federal amplia diálogo com prefeitos e autoridades do Pará para intensificar ações de apoio ao estado",
-     "veiculo": "Governo Federal",
-     "url": "https://www.gov.br/mma/pt-br/noticias/governo-federal-amplia-dialogo-com-prefeitos-e-autoridades-do-para-para-intensificar-acoes-de-apoio-ao-estado",
-     "publicado_rss": "2026-12-07T23:37:14+00:00",
-     "visto_em": "2026-12-07T22:30:06-03:00",
-     "evidencia": "Hoje temos, no estado do Pará, dos 144 municípios, 108 com decreto de situação de emergência reconhecido."
-    },
-    {
-     "titulo": "Santarém reúne representantes de 18 municípios e órgãos federais para discutir impactos do El Niño e avanço das queimadas | Meio Ambiente | Notícias",
-     "veiculo": "Prefeitura de Santarém",
-     "url": "https://santarem.pa.gov.br/noticias/meio-ambiente/santarem-reune-representantes-de-18-municipios-e-orgaos-federais-para-discutir-impactos-do-el-nino-e-avanco-das-queimadas-oykvlj",
-     "publicado_rss": "2026-12-07T23:51:00+00:00",
-     "visto_em": "2026-12-07T21:00:06-03:00",
-     "evidencia": "No dia 15 de outubro deste ano, decretamos situação de emergência por estiagem e, no dia seguinte, encaminhamos expedientes ao Governo do Estado e ao Governo Federal, dando conhecimento da situação que estávamos vivendo."
-    },
-    {
-     "titulo": "Força-tarefa contra queimadas: governo federal define envio de bombeiros e ajuda humanitária para o oeste do Pará",
+     "titulo": "Perfuração de poços e bombas flutuantes estão entre as medidas para evitar rodízio de água na Grande Aracaju",
      "veiculo": "G1",
-     "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/07/forca-tarefa-contra-queimadas-governo-federal-define-envio-de-bombeiros-e-ajuda-humanitaria-para-o-oeste-do-para.ghtml",
-     "publicado_rss": "2026-12-07T22:44:35+00:00",
-     "visto_em": "2026-12-07T20:00:05-03:00",
-     "evidencia": "Atualmente, dos 144 municípios do Pará, 108 já estão em situação de emergência reconhecida pelo governo federal."
+     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/el-nino-sergipe.ghtml",
+     "publicado_rss": "2026-12-11T15:35:22+00:00",
+     "visto_em": "2026-12-11T13:00:07-03:00",
+     "evidencia": "A Grande Aracaju está na segunda fase do racionamento de água, iniciada em 3 de dezembro."
+    },
+    {
+     "titulo": "Confira o boletim informativo do Governo de Sergipe com indicadores de monitoramento e enfrentamento aos efeitos do El Niño desta quinta-feira, 10",
+     "veiculo": "RO Acontece",
+     "url": "https://roacontece.com.br/2026/12/10/confira-o-boletim-informativo-do-governo-de-sergipe-com-indicadores-de-monitoramento-e-enfrentamento-aos-efeitos-do-el-nino-desta-quinta-feira-10/",
+     "publicado_rss": "2026-12-10T21:20:30+00:00",
+     "visto_em": "2026-12-10T20:00:05-03:00",
+     "evidencia": "a Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, em São Cristóvão, está com 15,7% do seu volume útil, permanecendo em situação de alerta."
+    },
+    {
+     "titulo": "Estiagem derruba Barragem do Poxim para 17,5% e Sergipe garante descontos na conta de água",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/estiagem-barragem-do-poxim-descontos-conta-de-agua-sergipe-dezembro-2026/",
+     "publicado_rss": "2026-12-10T17:04:12+00:00",
+     "visto_em": "2026-12-10T16:00:05-03:00",
+     "evidencia": "Quais cidades estão no racionamento de água na Grande Aracaju?"
+    },
+    {
+     "titulo": "Barragem do Poxim chega a nível crítico e opera com apenas 15,9% da capacidade útil",
+     "veiculo": "Hora News",
+     "url": "https://horanews.net/barragem-do-poxim-chega-a-nivel-critico-e-opera-com-apenas-159-da-capacidade-util/",
+     "publicado_rss": "2026-12-10T14:26:38+00:00",
+     "visto_em": "2026-12-10T11:30:06-03:00",
+     "evidencia": "A situação mais preocupante é registrada na Barragem do Poxim, que atingiu apenas 15,9% de sua capacidade útil, segundo boletim de monitoramento dos impactos do El Niño divulgado pelo Governo do Estado nesta quarta-feira (9)."
+    },
+    {
+     "titulo": "Barragem do Poxim cai a 15,9% e aproxima rodízio de água em Sergipe",
+     "veiculo": "O Cafezinho",
+     "url": "https://www.ocafezinho.com/2026-12-10/barragem-do-poxim-cai-a-159-e-aproxima-rodizio-de-agua-em-sergipe/",
+     "publicado_rss": "2026-12-10T11:20:00+00:00",
+     "visto_em": "2026-12-10T09:00:05-03:00",
+     "evidencia": "A Grande Aracaju já está na segunda fase do racionamento de água, iniciada em 3 de dezembro, depois de uma primeira etapa com interrupções programadas à noite desde 16 de novembro."
+    },
+    {
+     "titulo": "Volume da Barragem do Poxim continua caindo e chega a 15,9% da capacidade em Sergipe",
+     "veiculo": "Isto é Aracaju",
+     "url": "https://istoearacaju.com.br/volume-da-barragem-do-poxim-continua-caindo-e-chega-a-15-9-da-capacidade-em-sergipe/",
+     "publicado_rss": "2026-12-10T02:53:38+00:00",
+     "visto_em": "2026-12-10T07:00:04-03:00",
+     "evidencia": "O volume de água da Barragem do Poxim seguiu em queda e atingiu 15,9% da sua capacidade útil"
+    },
+    {
+     "titulo": "Estiagem faz Barragem do Poxim perder 5,5% do volume de água em um mês na Grande Aracaju; veja gráfico",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/09/barragem-poxim-volume-de-agua-grande-aracaju-grafico.ghtml",
+     "publicado_rss": "2026-12-09T21:42:32+00:00",
+     "visto_em": "2026-12-09T19:00:06-03:00",
+     "evidencia": "A Grande Aracaju está na segunda fase do racionamento de água, iniciada em 3 de dezembro."
+    },
+    {
+     "titulo": "Barragem do Poxim perde volume com estiagem e se aproxima de nível de rodízio",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/barragem-do-poxim-perde-volume-estiagem-aracaju/",
+     "publicado_rss": "2026-12-09T21:55:16+00:00",
+     "visto_em": "2026-12-09T19:00:06-03:00",
+     "evidencia": "O planejamento técnico estabelece que o rodízio de abastecimento na Grande Aracaju será acionado caso o volume útil da barragem atinja 13%."
+    },
+    {
+     "titulo": "Barragem do Poxim cai para 16,3% e boletim do El Niño coloca 23 municípios de Sergipe em emergência por seca",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/barragem-poxim-cai-16-3-boletim-el-nino-23-municipios-emergencia-sergipe/",
+     "publicado_rss": "2026-12-09T08:31:34+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "O dado consta no boletim de monitoramento do El Niño do Governo de Sergipe divulgado nesta segunda-feira (07/12/2026), que também contabiliza 23 municípios sergipanos com decreto de situação de emergência por seca ou estiagem."
+    },
+    {
+     "titulo": "Crise hídrica em Sergipe: Poxim chega a 16,3%; veja horários do racionamento",
+     "veiculo": "RS Notícia",
+     "url": "https://rsnoticia.com.br/crise-hidrica-em-sergipe-poxim-chega-a-163-veja-horarios-do-racionamento/",
+     "publicado_rss": "2026-12-08T21:24:02+00:00",
+     "visto_em": "2026-12-08T18:30:06-03:00",
+     "evidencia": "Estado tem 23 municípios em emergência por seca ou estiagem; redução noturna do abastecimento atinge cerca de 346 mil pessoas na Grande Aracaju."
+    },
+    {
+     "titulo": "Barragem do Poxim registra queda para 16,3% do volume útil e permanece em situação de alerta",
+     "veiculo": "AJN1",
+     "url": "https://ajn1.com.br/barragem-do-poxim-registra-queda-para-163-do-volume-util-e-permanece-em-situacao-de-alerta/",
+     "publicado_rss": "2026-12-08T14:35:34+00:00",
+     "visto_em": "2026-12-08T12:00:07-03:00",
+     "evidencia": "Na edição dessa segunda-feira, 7, o boletim de monitoramento e enfrentamento aos efeitos do El Niño do Governo de Sergipe informa que 23 municípios sergipanos estão com decreto de situação de emergência por seca ou estiagem."
+    },
+    {
+     "titulo": "Boletim aponta 23 municípios de Sergipe em situação de emergência por seca ou estiagem",
+     "veiculo": "Portal Imprensa 1",
+     "url": "https://imprensa1.com.br/boletim-aponta-23-municipios-de-sergipe-em-situacao-de-emergencia-por-seca-ou-estiagem/",
+     "publicado_rss": "2026-12-08T13:00:07+00:00",
+     "visto_em": "2026-12-08T10:30:05-03:00",
+     "evidencia": "O boletim de monitoramento do Governo de Sergipe, divulgado nesta segunda-feira, 7, aponta que 23 municípios estão em situação de emergência devido à seca ou estiagem."
+    },
+    {
+     "titulo": "Efeitos do El Niño: 23 municípios sergipanos estão em situação de emergência por seca; Barragem do Poxim opera com 16,3%",
+     "veiculo": "93 Notícias",
+     "url": "https://93noticias.com.br/efeitos-do-el-nino-23-municipios-sergipanos-estao-em/",
+     "publicado_rss": "2026-12-08T12:34:38+00:00",
+     "visto_em": "2026-12-08T10:00:09-03:00",
+     "evidencia": "Vinte e três municípios sergipanos estão com decreto de situação de emergência por seca ou estiagem."
+    },
+    {
+     "titulo": "Nível da Barragem do Poxim continua caindo e pode provocar ampliação do racionamento",
+     "veiculo": "Política de Fato",
+     "url": "https://politicadefato.com.br/noticia/5720/nivel-da-barragem-do-poxim-continua-caindo-e-pode-provocar-ampliacao-do-racionamento",
+     "publicado_rss": "2026-12-08T00:02:24+00:00",
+     "visto_em": "2026-12-07T21:30:06-03:00",
+     "evidencia": "A gente verifica que já são 23 municípios em situação de emergência, há anos que a gente não consegue isso."
+    },
+    {
+     "titulo": "El Niño: 23 municípios estão em situação de emergência por seca; Barragem do Poxim tem 16,3% do volume útil",
+     "veiculo": "Fan F1",
+     "url": "https://fanf1.com.br/2026/12/07/el-nino-23-municipios-estao-em-situacao-de-emergencia-por-seca-barragem-do-poxim-tem-163-do-volume-util/",
+     "publicado_rss": "2026-12-07T23:42:00+00:00",
+     "visto_em": "2026-12-07T21:00:06-03:00",
+     "evidencia": "Vinte e três municípios sergipanos estão com decreto de situação de emergência por seca ou estiagem"
+    },
+    {
+     "titulo": "Sergipe enfrenta avanço da seca e 23 municípios já estão em situação de emergência",
+     "veiculo": "Hora News",
+     "url": "https://horanews.net/sergipe-enfrenta-avanco-da-seca-e-23-municipios-ja-estao-em-situacao-de-emergencia/",
+     "publicado_rss": "2026-12-07T23:31:28+00:00",
+     "visto_em": "2026-12-07T20:30:06-03:00",
+     "evidencia": "23 municípios sergipanos estão sob decreto de situação de emergência em decorrência da seca ou da estiagem."
+    },
+    {
+     "titulo": "Nível da Barragem do Poxim cai para 16,4% e alerta autoridades em Sergipe",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/barragem-do-poxim-16-porcento-nivel-critico/",
+     "publicado_rss": "2026-12-07T15:20:36+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "A situação foi confirmada oficialmente pelo Governo de Sergipe nesta segunda-feira, 7."
+    },
+    {
+     "titulo": "Barragem do Poxim entra em alerta e Grande Aracaju pode enfrentar rodízio mais rigoroso de água",
+     "veiculo": "Hora News",
+     "url": "https://horanews.net/barragem-do-poxim-entra-em-alerta-e-aracaju-pode-enfrentar-rodizio-mais-rigoroso-de-agua/",
+     "publicado_rss": "2026-12-07T12:50:18+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "Atualmente, 23 cidades estão em situação de emergência por causa da falta de chuvas."
+    },
+    {
+     "titulo": "Barragem do Poxim chega a 16,4% e se aproxima de nível que pode ampliar racionamento",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/07/barragem-do-poxim-chega-a-164percent-e-se-aproxima-de-nivel-que-pode-ampliar-racionamento.ghtml",
+     "publicado_rss": "2026-12-07T12:27:54+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "A gente verifica que já são 23 municípios em situação de emergência, há anos que a gente não consegue isso."
+    },
+    {
+     "titulo": "São Cristóvão envia carros-pipa para comunidades rurais após dias sem água",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/sao-cristovao-envia-carros-pipa/",
+     "publicado_rss": "2026-12-05T19:42:31+00:00",
+     "visto_em": "2026-12-05T17:00:05-03:00",
+     "evidencia": "que registravam mais de 20 dias sem fornecimento regular de água"
+    },
+    {
+     "titulo": "Barragem do Poxim cai abaixo dos 17% pela primeira vez",
+     "veiculo": "www.sergipenoticias.com",
+     "url": "https://www.sergipenoticias.com/cotidiano/2026/12/45492/barragem-do-poxim-cai-abaixo-dos-17-pela-primeira-vez.html",
+     "publicado_rss": "2026-12-05T13:47:59+00:00",
+     "visto_em": "2026-12-05T11:00:05-03:00",
+     "evidencia": "A Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, atingiu 16,9% do seu volume útil, ficando, pela primeira vez, abaixo da marca de 17%."
+    },
+    {
+     "titulo": "Crise hídrica em Sergipe acende alerta para produção da indústria têxtil",
+     "veiculo": "Fan F1",
+     "url": "https://fanf1.com.br/2026/12/05/crise-hidrica-em-sergipe-acende-alerta-para-producao-da-industria-textil/",
+     "publicado_rss": "2026-12-05T12:34:00+00:00",
+     "visto_em": "2026-12-05T10:00:07-03:00",
+     "evidencia": "a Barragem do Poxim, que responde por cerca de 30% da água consumida em Aracaju, chegou a 16,9% do volume útil e ficou, pela primeira vez, abaixo de 17%."
+    },
+    {
+     "titulo": "Crise hídrica em Sergipe acende alerta para o setor têxtil e ameaça empregos",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/crise-hidrica-sergipe-industria-textil/",
+     "publicado_rss": "2026-12-05T12:42:14+00:00",
+     "visto_em": "2026-12-05T10:00:07-03:00",
+     "evidencia": "De acordo com o boletim divulgado na sexta-feira, 4, a Barragem do Poxim, responsável por cerca de 30% da água consumida em Aracaju, atingiu 16,9% do volume útil, ficando abaixo de 17% pela primeira vez."
+    },
+    {
+     "titulo": "Governo acompanha situação da Barragem do Poxim e reforça ações para garantir abastecimento de água",
+     "veiculo": "Jornal do Dia",
+     "url": "https://jornaldodiase.com.br/governo-acompanha-situacao-da-barragem-do-poxim-e-reforca-acoes-para-garantir-abastecimento-de-agua/",
+     "publicado_rss": "2026-12-05T12:15:06+00:00",
+     "visto_em": "2026-12-05T09:30:07-03:00",
+     "evidencia": "A ampliação do racionamento integra o planejamento do Comitê Estadual de Gestão de Eventos Climáticos Extremos (Cegec) e mantém as interrupções noturnas, das 22h às 7h, em calendários diferenciados entre os municípios."
+    },
+    {
+     "titulo": "Barragem do Poxim cai abaixo dos 17% pela primeira vez e atinge 16,9% do volume útil",
+     "veiculo": "Isto é Aracaju",
+     "url": "https://istoearacaju.com.br/barragem-do-poxim-cai-abaixo-dos-17-pela-primeira-vez-e-atinge-16-9-do-volume-util/",
+     "publicado_rss": "2026-12-05T04:15:07+00:00",
+     "visto_em": "2026-12-05T07:00:04-03:00",
+     "evidencia": "Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, atingiu 16,9% de seu volume útil, rompendo pela primeira vez a marca crítica de 17%."
+    },
+    {
+     "titulo": "Entrevista especial: Racionamento transforma reserva de água em questão de continuidade",
+     "veiculo": "AJN1",
+     "url": "https://ajn1.com.br/entrevista-especial-racionamento-transforma-reserva-de-agua-em-questao-de-continuidade/",
+     "publicado_rss": "2026-12-05T08:32:41+00:00",
+     "visto_em": "2026-12-05T07:00:04-03:00",
+     "evidencia": "No dia 18, o governo decretou situação de emergência em quatro municípios da Grande Aracaju por 180 dias."
+    },
+    {
+     "titulo": "Barragem do Poxim registra 17,1% do volume útil e preocupa autoridades em Sergipe",
+     "veiculo": "Portal Imprensa 1",
+     "url": "https://imprensa1.com.br/barragem-do-poxim-registra-171-do-volume-util-e-preocupa-autoridades-em-sergipe/",
+     "publicado_rss": "2026-12-05T09:10:04+00:00",
+     "visto_em": "2026-12-05T07:00:04-03:00",
+     "evidencia": "De acordo com o boletim divulgado na quinta-feira (3), a barragem registra 17,1% do volume útil e permanece em situação de alerta."
+    },
+    {
+     "titulo": "Barragem do Poxim cai abaixo dos 17% pela primeira vez – O que é notícia em Sergipe",
+     "veiculo": "O que é notícia em Sergipe",
+     "url": "https://infonet.com.br/noticias/cidade/barragem-do-poxim-cai-abaixo-dos-17-pela-primeira-vez/",
+     "publicado_rss": "2026-12-04T23:18:55+00:00",
+     "visto_em": "2026-12-04T21:30:05-03:00",
+     "evidencia": "A Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, atingiu 16,9% do seu volume útil, ficando, pela primeira vez, abaixo da marca de 17%."
+    },
+    {
+     "titulo": "Prefeitura reforça assistência hídrica a comunidades da zona rural",
+     "veiculo": "Prefeitura Municipal de São Cristóvão - SE",
+     "url": "https://www.saocristovao.se.gov.br/noticia/prefeitura-reforca-assistencia-hidrica-a-comunidades-da-zona-rural",
+     "publicado_rss": "2026-12-04T23:33:06+00:00",
+     "visto_em": "2026-12-04T21:00:05-03:00",
+     "evidencia": "que estavam há mais de 20 dias sem abastecimento de água"
+    },
+    {
+     "titulo": "Barragem do Poxim atinge menor nível histórico e fica abaixo dos 17%",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/barragem-do-poxim-abaixo-dos-17-por-cento/",
+     "publicado_rss": "2026-12-04T23:30:25+00:00",
+     "visto_em": "2026-12-04T21:00:05-03:00",
+     "evidencia": "A informação foi divulgada pelo Governo de Sergipe nesta sexta-feira, 4, por meio do boletim de monitoramento e enfrentamento aos efeitos do El Niño."
+    },
+    {
+     "titulo": "Nível da Barragem do Poxim continua caindo; veja situação de todos os reservatórios de Sergipe",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/04/nivel-da-barragem-do-poxim-continua-caindo-veja-situacao-de-todos-os-reservatorios-de-sergipe.ghtml",
+     "publicado_rss": "2026-12-04T23:06:01+00:00",
+     "visto_em": "2026-12-04T20:30:05-03:00",
+     "evidencia": "Dos 75 municípios sergipanos, 23 estão em situação de emergência em razão dos efeitos do El Niño."
+    },
+    {
+     "titulo": "Nível da Barragem do Poxim cai para 16,9% e governo de Sergipe pede economia",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/nivel-da-barragem-do-poxim-cai-e-governo-pede-economia/",
+     "publicado_rss": "2026-12-04T23:16:34+00:00",
+     "visto_em": "2026-12-04T20:30:05-03:00",
+     "evidencia": "23 dos 75 municípios do estado encontram-se em situação de emergência decretada devido aos efeitos climáticos."
+    },
+    {
+     "titulo": "Barragem do Poxim cai para 16,9% do volume útil e atinge menor nível histórico",
+     "veiculo": "RO Acontece",
+     "url": "https://roacontece.com.br/2026/12/04/barragem-do-poxim-cai-para-169-do-volume-util-e-atinge-menor-nivel-historico/",
+     "publicado_rss": "2026-12-04T19:34:53+00:00",
+     "visto_em": "2026-12-04T17:00:05-03:00",
+     "evidencia": "O índice é o menor já registrado desde o início do monitoramento e coloca o reservatório abaixo dos 17% pela primeira vez."
+    },
+    {
+     "titulo": "Governo de Sergipe acompanha situação da Barragem do Poxim e reforça ações para garantir abastecimento de água",
+     "veiculo": "REDE BRASIL DE TELEVISÃO",
+     "url": "https://rbtv.com.br/noticia/39234/governo-de-sergipe-acompanha-situacao-da-barragem-do-poxim-e-reforca-acoes-para-garantir-abastecimento-de-agua",
+     "publicado_rss": "2026-12-04T17:59:10+00:00",
+     "visto_em": "2026-12-04T15:30:06-03:00",
+     "evidencia": "A visita ocorre durante a segunda fase do racionamento, que ampliou as medidas de redução programada do fornecimento de água e incluiu a Barra dos Coqueiros."
+    },
+    {
+     "titulo": "Transparência ambiental ganha urgência em Sergipe diante da escassez de água",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/transparencia-ambiental-sergipe-crise-agua/",
+     "publicado_rss": "2026-12-04T15:49:13+00:00",
+     "visto_em": "2026-12-04T13:00:05-03:00",
+     "evidencia": "A situação de emergência na Região Metropolitana foi formalizada pelo Decreto Estadual 1.599, instaurando um sistema de rodízio no abastecimento."
+    },
+    {
+     "titulo": "Racionamento de Água na região do Grande Rosa Elze entra na fase 2",
+     "veiculo": "Prefeitura Municipal de São Cristóvão - SE",
+     "url": "https://www.saocristovao.se.gov.br/noticia/racionamento-de-agua-na-regiao-do-grande-rosa-elze-entra-na-fase-2",
+     "publicado_rss": "2026-12-04T15:11:17+00:00",
+     "visto_em": "2026-12-04T12:30:05-03:00",
+     "evidencia": "Em São Cristóvão, especificamente na região do Grande Rosa Elze, o fornecimento de água será interrompido em três dias por semana: às terças, quintas-feiras e aos sábados, das 22h às 07h."
+    },
+    {
+     "titulo": "Abastecimento de água em Aracaju tem racionamento diário para 346 mil moradores",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/racionamento-de-agua-em-aracaju-diario/",
+     "publicado_rss": "2026-12-04T09:51:17+00:00",
+     "visto_em": "2026-12-04T07:00:05-03:00",
+     "evidencia": "Aracaju e Nossa Senhora do Socorro entram no esquema de paralisação diariamente, com o fluxo suspenso das 22h às 7h."
+    },
+    {
+     "titulo": "Racionamento de água na Grande Aracaju entra na fase 2",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/videos-setv-2-edicao/video/racionamento-de-agua-na-grande-aracaju-entra-na-fase-2-15306587.ghtml",
+     "publicado_rss": "2026-12-04T00:20:00+00:00",
+     "visto_em": "2026-12-03T22:00:05-03:00",
+     "evidencia": "Racionamento de água na Grande Aracaju entra na fase 2"
+    },
+    {
+     "titulo": "Moradores de Aracaju enfrentam racionamento diário de água a partir desta quinta",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/racionamento-de-agua-em-aracaju-passa-a-ser-diario/",
+     "publicado_rss": "2026-12-03T23:58:23+00:00",
+     "visto_em": "2026-12-03T21:30:04-03:00",
+     "evidencia": "A partir desta quinta-feira, a região metropolitana de Aracaju entra na segunda fase do racionamento de água, tornando a medida diária para os moradores."
+    },
+    {
+     "titulo": "Racionamento de água em Aracaju será diário a partir desta quinta",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/03/racionamento-de-agua-em-aracaju.ghtml",
+     "publicado_rss": "2026-12-03T23:44:57+00:00",
+     "visto_em": "2026-12-03T21:00:04-03:00",
+     "evidencia": "O racionamento de água em Aracaju será diário a partir desta quinta-feira (3), quando começa a segunda fase do racionamento de água na região metropolitana, que deve impactar cerca de 346 mil pessoas."
+    },
+    {
+     "titulo": "Crise hídrica: confira o novo cronograma de racionamento de água que inicia nesta quinta-feira, 3, na Grande Aracaju",
+     "veiculo": "Fan F1",
+     "url": "https://fanf1.com.br/2026/12/03/crise-hidrica-confira-o-novo-cronograma-de-racionamento-de-agua-que-inicia-nesta-quinta-feira-3-na-grande-aracaju/",
+     "publicado_rss": "2026-12-03T10:36:00+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Inicia na noite desta quinta-feira, 3, a nova fase de racionamento de água na Grande Aracaju."
+    },
+    {
+     "titulo": "Crise hídrica se intensifica em Sergipe, e Iguá anuncia segunda fase do racionamento de água",
+     "veiculo": "Hora News",
+     "url": "https://horanews.net/crise-hidrica-se-intensifica-em-sergipe-e-igua-anuncia-segunda-fase-do-racionamento-de-agua/",
+     "publicado_rss": "2026-12-02T22:57:37+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A nova fase será iniciada a partir desta quinta-feira, 3, afetando cerca de 346 mil pessoas."
+    },
+    {
+     "titulo": "Segunda fase do racionamento de água começa nesta quinta e inclui Barra dos Coqueiros",
+     "veiculo": "AJN1",
+     "url": "https://ajn1.com.br/segunda-fase-do-racionamento-de-agua-comeca-nesta-quinta-e-inclui-barra-dos-coqueiros/",
+     "publicado_rss": "2026-12-03T11:11:41+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A segunda fase do racionamento de água na Grande Aracaju começa nesta quinta-feira (3), e passa a incluir Barra dos Coqueiros."
+    },
+    {
+     "titulo": "Racionamento de água será ampliado nesta quinta-feira, 3; veja os horários",
+     "veiculo": "Infonet",
+     "url": "https://infonet.com.br/noticias/cidade/racionamento-de-agua-sera-ampliado-nesta-quinta-feira-3-veja-os-horarios/",
+     "publicado_rss": "2026-12-03T10:11:24+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A segunda fase do racionamento de água na Grande Aracaju terá início nesta quinta-feira, 3, e afetará cerca de 346 mil pessoas."
+    },
+    {
+     "titulo": "2ª fase do racionamento de água na Grande Aracaju começa nesta quinta-feira",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/02/racionamento-de-agua-na-barra-dos-coqueiros-comeca-nesta-quinta-feira.ghtml",
+     "publicado_rss": "2026-12-02T21:50:15+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A partir da noite desta quinta-feira (3), começa a segunda fase do racionamento de água na Grande Aracaju, que deve impactar cerca de 346 mil pessoas."
+    },
+    {
+     "titulo": "Iguá amplia racionamento de água",
+     "veiculo": "Destaque Noticias",
+     "url": "https://www.destaquenoticias.com.br/igua-amplia-racionamento-de-agua/",
+     "publicado_rss": "2026-12-03T07:24:29+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Teve início nesta quinta-feirea (3) a segunda fase do racionamento de água na Grande Aracaju"
+    },
+    {
+     "titulo": "Racionamento de água entra em nova etapa na Grande Aracaju",
+     "veiculo": "A8SE",
+     "url": "https://a8se.com/tv-atalaia/jornal-do-estado/2026/12/02/247372-racionamento-de-agua-entra-em-nova-etapa-na-grande-aracaju",
+     "publicado_rss": "2026-12-03T00:12:00+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Racionamento de água entra em nova etapa na Grande Aracaju"
+    },
+    {
+     "titulo": "Racionamento de água será ampliado na Grande Aracaju a partir desta quinta-feira",
+     "veiculo": "RO Acontece",
+     "url": "https://roacontece.com.br/2026/12/02/racionamento-de-agua-sera-ampliado-na-grande-aracaju-a-partir-desta-quinta-feira/",
+     "publicado_rss": "2026-12-02T18:26:38+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A primeira fase do racionamento começou em 16 de novembro, atingindo localidades de Aracaju, Nossa Senhora do Socorro e São Cristóvão."
+    },
+    {
+     "titulo": "Fique informado sobre o racionamento de água na Grande Aracaju",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/videos-setv-1-edicao/video/fique-informado-sobre-o-racionamento-de-agua-na-grande-aracaju-15301271.ghtml",
+     "publicado_rss": "2026-12-02T18:09:10+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Fique informado sobre o racionamento de água na Grande Aracaju"
+    },
+    {
+     "titulo": "Racionamento de água é ampliado na Grande Aracaju",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/videos-setv-1-edicao/video/racionamento-de-agua-e-ampliado-na-grande-aracaju-15301275.ghtml",
+     "publicado_rss": "2026-12-02T18:12:30+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Racionamento de água é ampliado na Grande Aracaju"
+    },
+    {
+     "titulo": "Grande Aracaju inclui Barra dos Coqueiros no racionamento de água",
+     "veiculo": "O Cafezinho",
+     "url": "https://www.ocafezinho.com/2026-12-02/grande-aracaju-inclui-barra-dos-coqueiros-no-racionamento-de-agua/",
+     "publicado_rss": "2026-12-03T01:45:00+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A Grande Aracaju entra em uma etapa mais dura do racionamento de água já na noite desta quinta-feira (3), com quatro cidades sob rodízio."
+    },
+    {
+     "titulo": "Nova fase de racionamento de água altera abastecimento na Grande Aracaju",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/nova-fase-racionamento-agua-grande-aracaju/",
+     "publicado_rss": "2026-12-03T10:39:18+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Com a mudança, localidades que registravam interrupção no fornecimento em dois dias da semana passam a conviver com a suspensão por três dias."
+    },
+    {
+     "titulo": "Protesto contra falta de agua fecha rodovia federal em Sergipe",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/protesto-falta-agua-br-101-sergipe/",
+     "publicado_rss": "2026-12-03T11:56:34+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "O corte programado no fornecimento, que ocorre no período das 22h às 7h, já vinha afetando moradores de Aracaju, Nossa Senhora do Socorro e São Cristóvão."
+    },
+    {
+     "titulo": "Nova fase do racionamento de água afeta moradores da Grande Aracaju",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/racionamento-de-agua-grande-aracaju-nova-etapa/",
+     "publicado_rss": "2026-12-03T00:19:22+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A população da Grande Aracaju enfrenta uma nova fase nas medidas de restrição e distribuição de água."
+    },
+    {
+     "titulo": "Racionamento de água na Grande Aracaju é ampliado para incluir Barra dos Coqueiros",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/racionamento-de-agua-na-grande-aracaju-inclui-barra-dos-coqueiros/",
+     "publicado_rss": "2026-12-02T22:05:23+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A segunda fase do racionamento de água na Grande Aracaju tem início nesta quinta-feira, 3, atingindo diretamente cerca de 346 mil pessoas na região metropolitana."
+    },
+    {
+     "titulo": "Barragem do Poxim segue em alerta com 17,2% e Sergipe tem previsão de chuva até domingo",
+     "veiculo": "Lagarto Como eu Vejo",
+     "url": "https://lagartocomoeuvejo.com.br/2026/12/02/barragem-do-poxim-segue-em-alerta-com-172-e-sergipe-tem-previsao-de-chuva-ate-domingo/",
+     "publicado_rss": "2026-12-02T21:33:51+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "O levantamento aponta ainda que 23 municípios sergipanos têm decreto de situação de emergência por seca ou estiagem."
     }
    ]
   },
@@ -2668,14 +2944,22 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-07T10:30:05-03:00",
-   "atualizado_em": "2026-12-11T12:04:59-03:00",
+   "atualizado_em": "2026-12-11T13:03:20-03:00",
    "outros_locais": null,
-   "n_fontes": 115,
+   "n_fontes": 116,
    "n_veiculos": 54,
    "fonte_unica": false,
-   "com_evidencia": 114,
-   "com_texto": 109,
+   "com_evidencia": 115,
+   "com_texto": 110,
    "fontes": [
+    {
+     "titulo": "Nível do Rio Capivari baixa para 2,24 metros e sai da cota de inundação, mas famílias permanecem em abrigos",
+     "veiculo": "redeutv.com.br",
+     "url": "https://redeutv.com.br/nivel-do-rio-capivari-baixa-para-224-metros-e-sai-da-cota-de-inundacao-mas-familias-permanecem-em-abrigos",
+     "publicado_rss": "2026-12-11T15:50:00+00:00",
+     "visto_em": "2026-12-11T13:00:07-03:00",
+     "evidencia": "Enchentes deixam 250 pessoas desalojadas em Capivari"
+    },
     {
      "titulo": "Chuvas em SP: quanto da ajuda humanitária anunciada chegou às cidades?",
      "veiculo": "tmc.com.br",
@@ -3599,6 +3883,181 @@
    ]
   },
   {
+   "id": "a2663c6c625a",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Seca histórica no oeste do Pará: 108 dos 144 municípios em situação de emergência",
+   "resumo": "Força-tarefa federal reuniu-se em Santarém (PA) em 7 de dezembro para definir ações contra a estiagem e as queimadas, com 108 dos 144 municípios paraenses em situação de emergência reconhecida. A Defesa Civil de Santarém informa 6.080 famílias afetadas em parte da região do Lago Grande e do Arapixuna.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Santarém",
+   "uf": "PA",
+   "cod_ibge": "1506807",
+   "lat": -2.6793,
+   "lon": -55.2385,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-07T20:00:05-03:00",
+   "atualizado_em": "2026-12-11T12:34:41-03:00",
+   "outros_locais": [],
+   "n_fontes": 17,
+   "n_veiculos": 16,
+   "fonte_unica": false,
+   "com_evidencia": 17,
+   "com_texto": 17,
+   "fontes": [
+    {
+     "titulo": "Queimadas: 109 cidades do Pará têm situação de emergência reconhecida",
+     "veiculo": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/meio-ambiente/audio/2026-12/queimadas-109-cidades-do-para-tem-situacao-de-emergencia-reconhecida",
+     "publicado_rss": "2026-12-11T15:23:00+00:00",
+     "visto_em": "2026-12-11T12:30:06-03:00",
+     "evidencia": "No Pará, 109 municípios foram reconhecidos em situação de emergência em consequência da estiagem e dos incêndios florestais."
+    },
+    {
+     "titulo": "Governo Federal reconhece situação de emergência em oito municípios do Pará",
+     "veiculo": "O Liberal",
+     "url": "https://www.oliberal.com/para/governo-federal-reconhece-situacao-de-emergencia-em-oito-municipios-do-para-1.1203142",
+     "publicado_rss": "2026-12-10T19:34:46+00:00",
+     "visto_em": "2026-12-10T17:00:06-03:00",
+     "evidencia": "reconheceu, na quarta-feira (9/12), a situação de emergência em oito municípios do Pará que foram afetados por desastres"
+    },
+    {
+     "titulo": "Mais de 100 famílias quilombolas recebem ajuda humanitária após estiagem e incêndios no Pará",
+     "veiculo": "ClicRDC",
+     "url": "https://clicrdc.com.br/categoria-geral/mais-de-100-familias-quilombolas-recebem-ajuda-humanitaria-apos-estiagem-e-incendios-no-para/",
+     "publicado_rss": "2026-12-10T17:18:39+00:00",
+     "visto_em": "2026-12-10T14:30:05-03:00",
+     "evidencia": "Nesta quarta-feira (9), o Governo Federal também reconheceu a situação de emergência nos municípios de Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra."
+    },
+    {
+     "titulo": "Santarém cancela Réveillon e Parada de Natal devido à fumaça e estiagem",
+     "veiculo": "Gazeta Carajás",
+     "url": "https://www.gazetacarajas.com/noticia/santarem-cancela-reveillon-e-parada-de-natal-devido-a-fumaca-e-estiagem",
+     "publicado_rss": "2026-12-10T14:24:00+00:00",
+     "visto_em": "2026-12-10T11:30:06-03:00",
+     "evidencia": "No fim de novembro, o município decretou situação de emergência em saúde pública devido aos impactos da fumaça."
+    },
+    {
+     "titulo": "Governo federal reconhece situação de emergência em mais oito municípios do Pará",
+     "veiculo": "Estado do Pará Online",
+     "url": "https://estadodoparaonline.com/governo-federal-reconhece-situacao-de-emergencia-em-mais-oito-municipios-do-para/",
+     "publicado_rss": "2026-12-10T11:38:46+00:00",
+     "visto_em": "2026-12-10T09:00:05-03:00",
+     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu, nesta quarta-feira (9), a situação de emergência em mais oito municípios paraenses afetados por desastres."
+    },
+    {
+     "titulo": "Governo federal reconhece situação de emergência em oito novas cidades no Pará",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/10/governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres/",
+     "publicado_rss": "2026-12-10T10:11:12+00:00",
+     "visto_em": "2026-12-10T07:30:05-03:00",
+     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu nesta quarta-feira (9) a situação de emergência em mais oito cidades paraenses afetadas por desastres."
+    },
+    {
+     "titulo": "Governo federal reconhece emergência em mais oito cidades do Pará",
+     "veiculo": "mrnews.com.br",
+     "url": "https://mrnews.com.br/index.php/2026/12/09/governo-federal-reconhece-emergencia-em-mais-oito-cidades-do-para/",
+     "publicado_rss": "2026-12-10T00:08:16+00:00",
+     "visto_em": "2026-12-09T23:00:04-03:00",
+     "evidencia": "As prefeituras de Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra obtiveram o reconhecimento oficial devido aos impactos causados pela estiagem prolongada."
+    },
+    {
+     "titulo": "MIDR destina R$ 76 milhões para municípios do Pará",
+     "veiculo": "MINUTO MT",
+     "url": "https://minutomt.com.br/geral/midr-destina-r-76-milhoes-para-municipios-do-para/",
+     "publicado_rss": "2026-12-10T00:34:49+00:00",
+     "visto_em": "2026-12-09T22:30:06-03:00",
+     "evidencia": "Até essa data, o Pará contabilizava 109 municípios com reconhecimento federal vigente em razão da estiagem e dos incêndios."
+    },
+    {
+     "titulo": "Emergência no Pará: governo reconhece mais oito municípios atingidos",
+     "veiculo": "Agenda do Poder",
+     "url": "https://agendadopoder.com.br/emergencia-para-oito-municipios-desastres/",
+     "publicado_rss": "2026-12-09T23:36:00+00:00",
+     "visto_em": "2026-12-09T21:00:05-03:00",
+     "evidencia": "O governo federal reconheceu, nesta quarta-feira (9), a situação de emergência no Pará em mais oito municípios atingidos por desastres."
+    },
+    {
+     "titulo": "Governo reconhece emergência em mais oito cidades do Pará",
+     "veiculo": "CenárioMT",
+     "url": "https://cenariomt.com.br/mundo/governo-reconhece-emergencia-em-mais-oito-cidades-do-para/",
+     "publicado_rss": "2026-12-09T23:22:23+00:00",
+     "visto_em": "2026-12-09T20:30:06-03:00",
+     "evidencia": "O governo federal reconheceu a situação de emergência em mais oito municípios do Pará por causa de desastres ambientais."
+    },
+    {
+     "titulo": "Em Santarém, ministros anunciam ampliação da força-tarefa de combate aos incêndios no oeste do Pará",
+     "veiculo": "Prefeitura de Santarém",
+     "url": "https://santarem.pa.gov.br/noticias/governo-e-administracao/em-santarem-ministros-anunciam-ampliacao-da-forca-tarefa-de-combate-aos-incendios-no-oeste-do-para-ayqm22",
+     "publicado_rss": "2026-12-08T22:23:00+00:00",
+     "visto_em": "2026-12-08T19:30:05-03:00",
+     "evidencia": "Após a decretação de situação de emergência em saúde pública pela Prefeitura de Santarém, a Força Nacional do SUS chegou ao município na segunda-feira (7) e iniciou sua atuação nesta terça-feira (8)"
+    },
+    {
+     "titulo": "Anapu e Senador José Porfírio estão entre as cidades do Pará com emergência reconhecida",
+     "veiculo": "Confirma Notícia",
+     "url": "https://www.confirmanoticia.com.br/noticia/41979/anapu-e-senador-jose-porfirio-estao-entre-as-cidades-do-para-com-emergencia-reconhecida",
+     "publicado_rss": "2026-12-08T20:47:35+00:00",
+     "visto_em": "2026-12-08T18:00:06-03:00",
+     "evidencia": "Almeirim, Cachoeira do Arari e Mocajuba enfrentam situação de estiagem."
+    },
+    {
+     "titulo": "RN mobiliza militares e aeronave para combater fogo no Pará",
+     "veiculo": "Saiba Mais",
+     "url": "https://saibamais.jor.br/2026/12/rn-mobiliza-militares-e-aeronave-para-combater-fogo-no-para/",
+     "publicado_rss": "2026-12-08T15:43:54+00:00",
+     "visto_em": "2026-12-08T13:30:07-03:00",
+     "evidencia": "A prefeitura decretou situação de emergência em áreas atingidas pelo fogo e adotou medidas de prevenção, combate e recuperação."
+    },
+    {
+     "titulo": "Governo federal mobiliza força-tarefa nacional para conter avanço das chamas no Pará",
+     "veiculo": "www.plantaobrasil.net",
+     "url": "https://www.plantaobrasil.net/noticias/167832",
+     "publicado_rss": "2026-12-08T16:24:33+00:00",
+     "visto_em": "2026-12-08T13:30:07-03:00",
+     "evidencia": "O agravamento da estiagem levou o governo federal a reconhecer a situação de emergência em 108 dos 144 municípios paraenses."
+    },
+    {
+     "titulo": "Governo Federal amplia diálogo com prefeitos e autoridades do Pará para intensificar ações de apoio ao estado",
+     "veiculo": "Governo Federal",
+     "url": "https://www.gov.br/mma/pt-br/noticias/governo-federal-amplia-dialogo-com-prefeitos-e-autoridades-do-para-para-intensificar-acoes-de-apoio-ao-estado",
+     "publicado_rss": "2026-12-07T23:37:14+00:00",
+     "visto_em": "2026-12-07T22:30:06-03:00",
+     "evidencia": "Hoje temos, no estado do Pará, dos 144 municípios, 108 com decreto de situação de emergência reconhecido."
+    },
+    {
+     "titulo": "Santarém reúne representantes de 18 municípios e órgãos federais para discutir impactos do El Niño e avanço das queimadas | Meio Ambiente | Notícias",
+     "veiculo": "Prefeitura de Santarém",
+     "url": "https://santarem.pa.gov.br/noticias/meio-ambiente/santarem-reune-representantes-de-18-municipios-e-orgaos-federais-para-discutir-impactos-do-el-nino-e-avanco-das-queimadas-oykvlj",
+     "publicado_rss": "2026-12-07T23:51:00+00:00",
+     "visto_em": "2026-12-07T21:00:06-03:00",
+     "evidencia": "No dia 15 de outubro deste ano, decretamos situação de emergência por estiagem e, no dia seguinte, encaminhamos expedientes ao Governo do Estado e ao Governo Federal, dando conhecimento da situação que estávamos vivendo."
+    },
+    {
+     "titulo": "Força-tarefa contra queimadas: governo federal define envio de bombeiros e ajuda humanitária para o oeste do Pará",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/07/forca-tarefa-contra-queimadas-governo-federal-define-envio-de-bombeiros-e-ajuda-humanitaria-para-o-oeste-do-para.ghtml",
+     "publicado_rss": "2026-12-07T22:44:35+00:00",
+     "visto_em": "2026-12-07T20:00:05-03:00",
+     "evidencia": "Atualmente, dos 144 municípios do Pará, 108 já estão em situação de emergência reconhecida pelo governo federal."
+    }
+   ]
+  },
+  {
    "id": "64ab8db39cee",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -4515,488 +4974,6 @@
      "publicado_rss": "2026-12-06T18:50:55+00:00",
      "visto_em": "2026-12-06T16:30:03-03:00",
      "evidencia": "Chuva coloca SP em estado de atenção para alagamentos; há chamados para queda de árvores"
-    }
-   ]
-  },
-  {
-   "id": "3e0e173348a3",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Grande Aracaju entra na segunda fase do racionamento de água com Poxim a 17%",
-   "resumo": "A segunda fase do racionamento começou em 3 de dezembro na Grande Aracaju, com redução do abastecimento das 22h às 7h e inclusão de Barra dos Coqueiros. A medida decorre do nível da Barragem Jaime Umbelino de Souza (Poxim), em cerca de 17% do volume útil, e afeta cerca de 346 mil pessoas.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Aracaju",
-   "uf": "SE",
-   "cod_ibge": "2800308",
-   "lat": -10.9942,
-   "lon": -37.0949,
-   "localizacao": "município",
-   "corpo_hidrico": "Barragem do Poxim",
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-11T08:34:18-03:00",
-   "outros_locais": [
-    "São Cristóvão",
-    "Região Metropolitana de Aracaju"
-   ],
-   "n_fontes": 55,
-   "n_veiculos": 20,
-   "fonte_unica": false,
-   "com_evidencia": 55,
-   "com_texto": 51,
-   "fontes": [
-    {
-     "titulo": "Confira o boletim informativo do Governo de Sergipe com indicadores de monitoramento e enfrentamento aos efeitos do El Niño desta quinta-feira, 10",
-     "veiculo": "RO Acontece",
-     "url": "https://roacontece.com.br/2026/12/10/confira-o-boletim-informativo-do-governo-de-sergipe-com-indicadores-de-monitoramento-e-enfrentamento-aos-efeitos-do-el-nino-desta-quinta-feira-10/",
-     "publicado_rss": "2026-12-10T21:20:30+00:00",
-     "visto_em": "2026-12-10T20:00:05-03:00",
-     "evidencia": "a Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, em São Cristóvão, está com 15,7% do seu volume útil, permanecendo em situação de alerta."
-    },
-    {
-     "titulo": "Estiagem derruba Barragem do Poxim para 17,5% e Sergipe garante descontos na conta de água",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/estiagem-barragem-do-poxim-descontos-conta-de-agua-sergipe-dezembro-2026/",
-     "publicado_rss": "2026-12-10T17:04:12+00:00",
-     "visto_em": "2026-12-10T16:00:05-03:00",
-     "evidencia": "Quais cidades estão no racionamento de água na Grande Aracaju?"
-    },
-    {
-     "titulo": "Barragem do Poxim chega a nível crítico e opera com apenas 15,9% da capacidade útil",
-     "veiculo": "Hora News",
-     "url": "https://horanews.net/barragem-do-poxim-chega-a-nivel-critico-e-opera-com-apenas-159-da-capacidade-util/",
-     "publicado_rss": "2026-12-10T14:26:38+00:00",
-     "visto_em": "2026-12-10T11:30:06-03:00",
-     "evidencia": "A situação mais preocupante é registrada na Barragem do Poxim, que atingiu apenas 15,9% de sua capacidade útil, segundo boletim de monitoramento dos impactos do El Niño divulgado pelo Governo do Estado nesta quarta-feira (9)."
-    },
-    {
-     "titulo": "Barragem do Poxim cai a 15,9% e aproxima rodízio de água em Sergipe",
-     "veiculo": "O Cafezinho",
-     "url": "https://www.ocafezinho.com/2026-12-10/barragem-do-poxim-cai-a-159-e-aproxima-rodizio-de-agua-em-sergipe/",
-     "publicado_rss": "2026-12-10T11:20:00+00:00",
-     "visto_em": "2026-12-10T09:00:05-03:00",
-     "evidencia": "A Grande Aracaju já está na segunda fase do racionamento de água, iniciada em 3 de dezembro, depois de uma primeira etapa com interrupções programadas à noite desde 16 de novembro."
-    },
-    {
-     "titulo": "Volume da Barragem do Poxim continua caindo e chega a 15,9% da capacidade em Sergipe",
-     "veiculo": "Isto é Aracaju",
-     "url": "https://istoearacaju.com.br/volume-da-barragem-do-poxim-continua-caindo-e-chega-a-15-9-da-capacidade-em-sergipe/",
-     "publicado_rss": "2026-12-10T02:53:38+00:00",
-     "visto_em": "2026-12-10T07:00:04-03:00",
-     "evidencia": "O volume de água da Barragem do Poxim seguiu em queda e atingiu 15,9% da sua capacidade útil"
-    },
-    {
-     "titulo": "Estiagem faz Barragem do Poxim perder 5,5% do volume de água em um mês na Grande Aracaju; veja gráfico",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/09/barragem-poxim-volume-de-agua-grande-aracaju-grafico.ghtml",
-     "publicado_rss": "2026-12-09T21:42:32+00:00",
-     "visto_em": "2026-12-09T19:00:06-03:00",
-     "evidencia": "A Grande Aracaju está na segunda fase do racionamento de água, iniciada em 3 de dezembro."
-    },
-    {
-     "titulo": "Barragem do Poxim perde volume com estiagem e se aproxima de nível de rodízio",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/barragem-do-poxim-perde-volume-estiagem-aracaju/",
-     "publicado_rss": "2026-12-09T21:55:16+00:00",
-     "visto_em": "2026-12-09T19:00:06-03:00",
-     "evidencia": "O planejamento técnico estabelece que o rodízio de abastecimento na Grande Aracaju será acionado caso o volume útil da barragem atinja 13%."
-    },
-    {
-     "titulo": "Barragem do Poxim cai para 16,3% e boletim do El Niño coloca 23 municípios de Sergipe em emergência por seca",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/barragem-poxim-cai-16-3-boletim-el-nino-23-municipios-emergencia-sergipe/",
-     "publicado_rss": "2026-12-09T08:31:34+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "O dado consta no boletim de monitoramento do El Niño do Governo de Sergipe divulgado nesta segunda-feira (07/12/2026), que também contabiliza 23 municípios sergipanos com decreto de situação de emergência por seca ou estiagem."
-    },
-    {
-     "titulo": "Crise hídrica em Sergipe: Poxim chega a 16,3%; veja horários do racionamento",
-     "veiculo": "RS Notícia",
-     "url": "https://rsnoticia.com.br/crise-hidrica-em-sergipe-poxim-chega-a-163-veja-horarios-do-racionamento/",
-     "publicado_rss": "2026-12-08T21:24:02+00:00",
-     "visto_em": "2026-12-08T18:30:06-03:00",
-     "evidencia": "Estado tem 23 municípios em emergência por seca ou estiagem; redução noturna do abastecimento atinge cerca de 346 mil pessoas na Grande Aracaju."
-    },
-    {
-     "titulo": "Barragem do Poxim registra queda para 16,3% do volume útil e permanece em situação de alerta",
-     "veiculo": "AJN1",
-     "url": "https://ajn1.com.br/barragem-do-poxim-registra-queda-para-163-do-volume-util-e-permanece-em-situacao-de-alerta/",
-     "publicado_rss": "2026-12-08T14:35:34+00:00",
-     "visto_em": "2026-12-08T12:00:07-03:00",
-     "evidencia": "Na edição dessa segunda-feira, 7, o boletim de monitoramento e enfrentamento aos efeitos do El Niño do Governo de Sergipe informa que 23 municípios sergipanos estão com decreto de situação de emergência por seca ou estiagem."
-    },
-    {
-     "titulo": "Boletim aponta 23 municípios de Sergipe em situação de emergência por seca ou estiagem",
-     "veiculo": "Portal Imprensa 1",
-     "url": "https://imprensa1.com.br/boletim-aponta-23-municipios-de-sergipe-em-situacao-de-emergencia-por-seca-ou-estiagem/",
-     "publicado_rss": "2026-12-08T13:00:07+00:00",
-     "visto_em": "2026-12-08T10:30:05-03:00",
-     "evidencia": "O boletim de monitoramento do Governo de Sergipe, divulgado nesta segunda-feira, 7, aponta que 23 municípios estão em situação de emergência devido à seca ou estiagem."
-    },
-    {
-     "titulo": "Efeitos do El Niño: 23 municípios sergipanos estão em situação de emergência por seca; Barragem do Poxim opera com 16,3%",
-     "veiculo": "93 Notícias",
-     "url": "https://93noticias.com.br/efeitos-do-el-nino-23-municipios-sergipanos-estao-em/",
-     "publicado_rss": "2026-12-08T12:34:38+00:00",
-     "visto_em": "2026-12-08T10:00:09-03:00",
-     "evidencia": "Vinte e três municípios sergipanos estão com decreto de situação de emergência por seca ou estiagem."
-    },
-    {
-     "titulo": "Nível da Barragem do Poxim continua caindo e pode provocar ampliação do racionamento",
-     "veiculo": "Política de Fato",
-     "url": "https://politicadefato.com.br/noticia/5720/nivel-da-barragem-do-poxim-continua-caindo-e-pode-provocar-ampliacao-do-racionamento",
-     "publicado_rss": "2026-12-08T00:02:24+00:00",
-     "visto_em": "2026-12-07T21:30:06-03:00",
-     "evidencia": "A gente verifica que já são 23 municípios em situação de emergência, há anos que a gente não consegue isso."
-    },
-    {
-     "titulo": "El Niño: 23 municípios estão em situação de emergência por seca; Barragem do Poxim tem 16,3% do volume útil",
-     "veiculo": "Fan F1",
-     "url": "https://fanf1.com.br/2026/12/07/el-nino-23-municipios-estao-em-situacao-de-emergencia-por-seca-barragem-do-poxim-tem-163-do-volume-util/",
-     "publicado_rss": "2026-12-07T23:42:00+00:00",
-     "visto_em": "2026-12-07T21:00:06-03:00",
-     "evidencia": "Vinte e três municípios sergipanos estão com decreto de situação de emergência por seca ou estiagem"
-    },
-    {
-     "titulo": "Sergipe enfrenta avanço da seca e 23 municípios já estão em situação de emergência",
-     "veiculo": "Hora News",
-     "url": "https://horanews.net/sergipe-enfrenta-avanco-da-seca-e-23-municipios-ja-estao-em-situacao-de-emergencia/",
-     "publicado_rss": "2026-12-07T23:31:28+00:00",
-     "visto_em": "2026-12-07T20:30:06-03:00",
-     "evidencia": "23 municípios sergipanos estão sob decreto de situação de emergência em decorrência da seca ou da estiagem."
-    },
-    {
-     "titulo": "Nível da Barragem do Poxim cai para 16,4% e alerta autoridades em Sergipe",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/barragem-do-poxim-16-porcento-nivel-critico/",
-     "publicado_rss": "2026-12-07T15:20:36+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "A situação foi confirmada oficialmente pelo Governo de Sergipe nesta segunda-feira, 7."
-    },
-    {
-     "titulo": "Barragem do Poxim entra em alerta e Grande Aracaju pode enfrentar rodízio mais rigoroso de água",
-     "veiculo": "Hora News",
-     "url": "https://horanews.net/barragem-do-poxim-entra-em-alerta-e-aracaju-pode-enfrentar-rodizio-mais-rigoroso-de-agua/",
-     "publicado_rss": "2026-12-07T12:50:18+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "Atualmente, 23 cidades estão em situação de emergência por causa da falta de chuvas."
-    },
-    {
-     "titulo": "Barragem do Poxim chega a 16,4% e se aproxima de nível que pode ampliar racionamento",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/07/barragem-do-poxim-chega-a-164percent-e-se-aproxima-de-nivel-que-pode-ampliar-racionamento.ghtml",
-     "publicado_rss": "2026-12-07T12:27:54+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "A gente verifica que já são 23 municípios em situação de emergência, há anos que a gente não consegue isso."
-    },
-    {
-     "titulo": "São Cristóvão envia carros-pipa para comunidades rurais após dias sem água",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/sao-cristovao-envia-carros-pipa/",
-     "publicado_rss": "2026-12-05T19:42:31+00:00",
-     "visto_em": "2026-12-05T17:00:05-03:00",
-     "evidencia": "que registravam mais de 20 dias sem fornecimento regular de água"
-    },
-    {
-     "titulo": "Barragem do Poxim cai abaixo dos 17% pela primeira vez",
-     "veiculo": "www.sergipenoticias.com",
-     "url": "https://www.sergipenoticias.com/cotidiano/2026/12/45492/barragem-do-poxim-cai-abaixo-dos-17-pela-primeira-vez.html",
-     "publicado_rss": "2026-12-05T13:47:59+00:00",
-     "visto_em": "2026-12-05T11:00:05-03:00",
-     "evidencia": "A Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, atingiu 16,9% do seu volume útil, ficando, pela primeira vez, abaixo da marca de 17%."
-    },
-    {
-     "titulo": "Crise hídrica em Sergipe acende alerta para produção da indústria têxtil",
-     "veiculo": "Fan F1",
-     "url": "https://fanf1.com.br/2026/12/05/crise-hidrica-em-sergipe-acende-alerta-para-producao-da-industria-textil/",
-     "publicado_rss": "2026-12-05T12:34:00+00:00",
-     "visto_em": "2026-12-05T10:00:07-03:00",
-     "evidencia": "a Barragem do Poxim, que responde por cerca de 30% da água consumida em Aracaju, chegou a 16,9% do volume útil e ficou, pela primeira vez, abaixo de 17%."
-    },
-    {
-     "titulo": "Crise hídrica em Sergipe acende alerta para o setor têxtil e ameaça empregos",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/crise-hidrica-sergipe-industria-textil/",
-     "publicado_rss": "2026-12-05T12:42:14+00:00",
-     "visto_em": "2026-12-05T10:00:07-03:00",
-     "evidencia": "De acordo com o boletim divulgado na sexta-feira, 4, a Barragem do Poxim, responsável por cerca de 30% da água consumida em Aracaju, atingiu 16,9% do volume útil, ficando abaixo de 17% pela primeira vez."
-    },
-    {
-     "titulo": "Governo acompanha situação da Barragem do Poxim e reforça ações para garantir abastecimento de água",
-     "veiculo": "Jornal do Dia",
-     "url": "https://jornaldodiase.com.br/governo-acompanha-situacao-da-barragem-do-poxim-e-reforca-acoes-para-garantir-abastecimento-de-agua/",
-     "publicado_rss": "2026-12-05T12:15:06+00:00",
-     "visto_em": "2026-12-05T09:30:07-03:00",
-     "evidencia": "A ampliação do racionamento integra o planejamento do Comitê Estadual de Gestão de Eventos Climáticos Extremos (Cegec) e mantém as interrupções noturnas, das 22h às 7h, em calendários diferenciados entre os municípios."
-    },
-    {
-     "titulo": "Barragem do Poxim cai abaixo dos 17% pela primeira vez e atinge 16,9% do volume útil",
-     "veiculo": "Isto é Aracaju",
-     "url": "https://istoearacaju.com.br/barragem-do-poxim-cai-abaixo-dos-17-pela-primeira-vez-e-atinge-16-9-do-volume-util/",
-     "publicado_rss": "2026-12-05T04:15:07+00:00",
-     "visto_em": "2026-12-05T07:00:04-03:00",
-     "evidencia": "Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, atingiu 16,9% de seu volume útil, rompendo pela primeira vez a marca crítica de 17%."
-    },
-    {
-     "titulo": "Entrevista especial: Racionamento transforma reserva de água em questão de continuidade",
-     "veiculo": "AJN1",
-     "url": "https://ajn1.com.br/entrevista-especial-racionamento-transforma-reserva-de-agua-em-questao-de-continuidade/",
-     "publicado_rss": "2026-12-05T08:32:41+00:00",
-     "visto_em": "2026-12-05T07:00:04-03:00",
-     "evidencia": "No dia 18, o governo decretou situação de emergência em quatro municípios da Grande Aracaju por 180 dias."
-    },
-    {
-     "titulo": "Barragem do Poxim registra 17,1% do volume útil e preocupa autoridades em Sergipe",
-     "veiculo": "Portal Imprensa 1",
-     "url": "https://imprensa1.com.br/barragem-do-poxim-registra-171-do-volume-util-e-preocupa-autoridades-em-sergipe/",
-     "publicado_rss": "2026-12-05T09:10:04+00:00",
-     "visto_em": "2026-12-05T07:00:04-03:00",
-     "evidencia": "De acordo com o boletim divulgado na quinta-feira (3), a barragem registra 17,1% do volume útil e permanece em situação de alerta."
-    },
-    {
-     "titulo": "Barragem do Poxim cai abaixo dos 17% pela primeira vez – O que é notícia em Sergipe",
-     "veiculo": "O que é notícia em Sergipe",
-     "url": "https://infonet.com.br/noticias/cidade/barragem-do-poxim-cai-abaixo-dos-17-pela-primeira-vez/",
-     "publicado_rss": "2026-12-04T23:18:55+00:00",
-     "visto_em": "2026-12-04T21:30:05-03:00",
-     "evidencia": "A Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, atingiu 16,9% do seu volume útil, ficando, pela primeira vez, abaixo da marca de 17%."
-    },
-    {
-     "titulo": "Prefeitura reforça assistência hídrica a comunidades da zona rural",
-     "veiculo": "Prefeitura Municipal de São Cristóvão - SE",
-     "url": "https://www.saocristovao.se.gov.br/noticia/prefeitura-reforca-assistencia-hidrica-a-comunidades-da-zona-rural",
-     "publicado_rss": "2026-12-04T23:33:06+00:00",
-     "visto_em": "2026-12-04T21:00:05-03:00",
-     "evidencia": "que estavam há mais de 20 dias sem abastecimento de água"
-    },
-    {
-     "titulo": "Barragem do Poxim atinge menor nível histórico e fica abaixo dos 17%",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/barragem-do-poxim-abaixo-dos-17-por-cento/",
-     "publicado_rss": "2026-12-04T23:30:25+00:00",
-     "visto_em": "2026-12-04T21:00:05-03:00",
-     "evidencia": "A informação foi divulgada pelo Governo de Sergipe nesta sexta-feira, 4, por meio do boletim de monitoramento e enfrentamento aos efeitos do El Niño."
-    },
-    {
-     "titulo": "Nível da Barragem do Poxim continua caindo; veja situação de todos os reservatórios de Sergipe",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/04/nivel-da-barragem-do-poxim-continua-caindo-veja-situacao-de-todos-os-reservatorios-de-sergipe.ghtml",
-     "publicado_rss": "2026-12-04T23:06:01+00:00",
-     "visto_em": "2026-12-04T20:30:05-03:00",
-     "evidencia": "Dos 75 municípios sergipanos, 23 estão em situação de emergência em razão dos efeitos do El Niño."
-    },
-    {
-     "titulo": "Nível da Barragem do Poxim cai para 16,9% e governo de Sergipe pede economia",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/nivel-da-barragem-do-poxim-cai-e-governo-pede-economia/",
-     "publicado_rss": "2026-12-04T23:16:34+00:00",
-     "visto_em": "2026-12-04T20:30:05-03:00",
-     "evidencia": "23 dos 75 municípios do estado encontram-se em situação de emergência decretada devido aos efeitos climáticos."
-    },
-    {
-     "titulo": "Barragem do Poxim cai para 16,9% do volume útil e atinge menor nível histórico",
-     "veiculo": "RO Acontece",
-     "url": "https://roacontece.com.br/2026/12/04/barragem-do-poxim-cai-para-169-do-volume-util-e-atinge-menor-nivel-historico/",
-     "publicado_rss": "2026-12-04T19:34:53+00:00",
-     "visto_em": "2026-12-04T17:00:05-03:00",
-     "evidencia": "O índice é o menor já registrado desde o início do monitoramento e coloca o reservatório abaixo dos 17% pela primeira vez."
-    },
-    {
-     "titulo": "Governo de Sergipe acompanha situação da Barragem do Poxim e reforça ações para garantir abastecimento de água",
-     "veiculo": "REDE BRASIL DE TELEVISÃO",
-     "url": "https://rbtv.com.br/noticia/39234/governo-de-sergipe-acompanha-situacao-da-barragem-do-poxim-e-reforca-acoes-para-garantir-abastecimento-de-agua",
-     "publicado_rss": "2026-12-04T17:59:10+00:00",
-     "visto_em": "2026-12-04T15:30:06-03:00",
-     "evidencia": "A visita ocorre durante a segunda fase do racionamento, que ampliou as medidas de redução programada do fornecimento de água e incluiu a Barra dos Coqueiros."
-    },
-    {
-     "titulo": "Transparência ambiental ganha urgência em Sergipe diante da escassez de água",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/transparencia-ambiental-sergipe-crise-agua/",
-     "publicado_rss": "2026-12-04T15:49:13+00:00",
-     "visto_em": "2026-12-04T13:00:05-03:00",
-     "evidencia": "A situação de emergência na Região Metropolitana foi formalizada pelo Decreto Estadual 1.599, instaurando um sistema de rodízio no abastecimento."
-    },
-    {
-     "titulo": "Racionamento de Água na região do Grande Rosa Elze entra na fase 2",
-     "veiculo": "Prefeitura Municipal de São Cristóvão - SE",
-     "url": "https://www.saocristovao.se.gov.br/noticia/racionamento-de-agua-na-regiao-do-grande-rosa-elze-entra-na-fase-2",
-     "publicado_rss": "2026-12-04T15:11:17+00:00",
-     "visto_em": "2026-12-04T12:30:05-03:00",
-     "evidencia": "Em São Cristóvão, especificamente na região do Grande Rosa Elze, o fornecimento de água será interrompido em três dias por semana: às terças, quintas-feiras e aos sábados, das 22h às 07h."
-    },
-    {
-     "titulo": "Abastecimento de água em Aracaju tem racionamento diário para 346 mil moradores",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/racionamento-de-agua-em-aracaju-diario/",
-     "publicado_rss": "2026-12-04T09:51:17+00:00",
-     "visto_em": "2026-12-04T07:00:05-03:00",
-     "evidencia": "Aracaju e Nossa Senhora do Socorro entram no esquema de paralisação diariamente, com o fluxo suspenso das 22h às 7h."
-    },
-    {
-     "titulo": "Racionamento de água na Grande Aracaju entra na fase 2",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/videos-setv-2-edicao/video/racionamento-de-agua-na-grande-aracaju-entra-na-fase-2-15306587.ghtml",
-     "publicado_rss": "2026-12-04T00:20:00+00:00",
-     "visto_em": "2026-12-03T22:00:05-03:00",
-     "evidencia": "Racionamento de água na Grande Aracaju entra na fase 2"
-    },
-    {
-     "titulo": "Moradores de Aracaju enfrentam racionamento diário de água a partir desta quinta",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/racionamento-de-agua-em-aracaju-passa-a-ser-diario/",
-     "publicado_rss": "2026-12-03T23:58:23+00:00",
-     "visto_em": "2026-12-03T21:30:04-03:00",
-     "evidencia": "A partir desta quinta-feira, a região metropolitana de Aracaju entra na segunda fase do racionamento de água, tornando a medida diária para os moradores."
-    },
-    {
-     "titulo": "Racionamento de água em Aracaju será diário a partir desta quinta",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/03/racionamento-de-agua-em-aracaju.ghtml",
-     "publicado_rss": "2026-12-03T23:44:57+00:00",
-     "visto_em": "2026-12-03T21:00:04-03:00",
-     "evidencia": "O racionamento de água em Aracaju será diário a partir desta quinta-feira (3), quando começa a segunda fase do racionamento de água na região metropolitana, que deve impactar cerca de 346 mil pessoas."
-    },
-    {
-     "titulo": "Crise hídrica: confira o novo cronograma de racionamento de água que inicia nesta quinta-feira, 3, na Grande Aracaju",
-     "veiculo": "Fan F1",
-     "url": "https://fanf1.com.br/2026/12/03/crise-hidrica-confira-o-novo-cronograma-de-racionamento-de-agua-que-inicia-nesta-quinta-feira-3-na-grande-aracaju/",
-     "publicado_rss": "2026-12-03T10:36:00+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Inicia na noite desta quinta-feira, 3, a nova fase de racionamento de água na Grande Aracaju."
-    },
-    {
-     "titulo": "Crise hídrica se intensifica em Sergipe, e Iguá anuncia segunda fase do racionamento de água",
-     "veiculo": "Hora News",
-     "url": "https://horanews.net/crise-hidrica-se-intensifica-em-sergipe-e-igua-anuncia-segunda-fase-do-racionamento-de-agua/",
-     "publicado_rss": "2026-12-02T22:57:37+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A nova fase será iniciada a partir desta quinta-feira, 3, afetando cerca de 346 mil pessoas."
-    },
-    {
-     "titulo": "Segunda fase do racionamento de água começa nesta quinta e inclui Barra dos Coqueiros",
-     "veiculo": "AJN1",
-     "url": "https://ajn1.com.br/segunda-fase-do-racionamento-de-agua-comeca-nesta-quinta-e-inclui-barra-dos-coqueiros/",
-     "publicado_rss": "2026-12-03T11:11:41+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A segunda fase do racionamento de água na Grande Aracaju começa nesta quinta-feira (3), e passa a incluir Barra dos Coqueiros."
-    },
-    {
-     "titulo": "Racionamento de água será ampliado nesta quinta-feira, 3; veja os horários",
-     "veiculo": "Infonet",
-     "url": "https://infonet.com.br/noticias/cidade/racionamento-de-agua-sera-ampliado-nesta-quinta-feira-3-veja-os-horarios/",
-     "publicado_rss": "2026-12-03T10:11:24+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A segunda fase do racionamento de água na Grande Aracaju terá início nesta quinta-feira, 3, e afetará cerca de 346 mil pessoas."
-    },
-    {
-     "titulo": "2ª fase do racionamento de água na Grande Aracaju começa nesta quinta-feira",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/02/racionamento-de-agua-na-barra-dos-coqueiros-comeca-nesta-quinta-feira.ghtml",
-     "publicado_rss": "2026-12-02T21:50:15+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A partir da noite desta quinta-feira (3), começa a segunda fase do racionamento de água na Grande Aracaju, que deve impactar cerca de 346 mil pessoas."
-    },
-    {
-     "titulo": "Iguá amplia racionamento de água",
-     "veiculo": "Destaque Noticias",
-     "url": "https://www.destaquenoticias.com.br/igua-amplia-racionamento-de-agua/",
-     "publicado_rss": "2026-12-03T07:24:29+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Teve início nesta quinta-feirea (3) a segunda fase do racionamento de água na Grande Aracaju"
-    },
-    {
-     "titulo": "Racionamento de água entra em nova etapa na Grande Aracaju",
-     "veiculo": "A8SE",
-     "url": "https://a8se.com/tv-atalaia/jornal-do-estado/2026/12/02/247372-racionamento-de-agua-entra-em-nova-etapa-na-grande-aracaju",
-     "publicado_rss": "2026-12-03T00:12:00+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Racionamento de água entra em nova etapa na Grande Aracaju"
-    },
-    {
-     "titulo": "Racionamento de água será ampliado na Grande Aracaju a partir desta quinta-feira",
-     "veiculo": "RO Acontece",
-     "url": "https://roacontece.com.br/2026/12/02/racionamento-de-agua-sera-ampliado-na-grande-aracaju-a-partir-desta-quinta-feira/",
-     "publicado_rss": "2026-12-02T18:26:38+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A primeira fase do racionamento começou em 16 de novembro, atingindo localidades de Aracaju, Nossa Senhora do Socorro e São Cristóvão."
-    },
-    {
-     "titulo": "Fique informado sobre o racionamento de água na Grande Aracaju",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/videos-setv-1-edicao/video/fique-informado-sobre-o-racionamento-de-agua-na-grande-aracaju-15301271.ghtml",
-     "publicado_rss": "2026-12-02T18:09:10+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Fique informado sobre o racionamento de água na Grande Aracaju"
-    },
-    {
-     "titulo": "Racionamento de água é ampliado na Grande Aracaju",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/videos-setv-1-edicao/video/racionamento-de-agua-e-ampliado-na-grande-aracaju-15301275.ghtml",
-     "publicado_rss": "2026-12-02T18:12:30+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Racionamento de água é ampliado na Grande Aracaju"
-    },
-    {
-     "titulo": "Grande Aracaju inclui Barra dos Coqueiros no racionamento de água",
-     "veiculo": "O Cafezinho",
-     "url": "https://www.ocafezinho.com/2026-12-02/grande-aracaju-inclui-barra-dos-coqueiros-no-racionamento-de-agua/",
-     "publicado_rss": "2026-12-03T01:45:00+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A Grande Aracaju entra em uma etapa mais dura do racionamento de água já na noite desta quinta-feira (3), com quatro cidades sob rodízio."
-    },
-    {
-     "titulo": "Nova fase de racionamento de água altera abastecimento na Grande Aracaju",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/nova-fase-racionamento-agua-grande-aracaju/",
-     "publicado_rss": "2026-12-03T10:39:18+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Com a mudança, localidades que registravam interrupção no fornecimento em dois dias da semana passam a conviver com a suspensão por três dias."
-    },
-    {
-     "titulo": "Protesto contra falta de agua fecha rodovia federal em Sergipe",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/protesto-falta-agua-br-101-sergipe/",
-     "publicado_rss": "2026-12-03T11:56:34+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "O corte programado no fornecimento, que ocorre no período das 22h às 7h, já vinha afetando moradores de Aracaju, Nossa Senhora do Socorro e São Cristóvão."
-    },
-    {
-     "titulo": "Nova fase do racionamento de água afeta moradores da Grande Aracaju",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/racionamento-de-agua-grande-aracaju-nova-etapa/",
-     "publicado_rss": "2026-12-03T00:19:22+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A população da Grande Aracaju enfrenta uma nova fase nas medidas de restrição e distribuição de água."
-    },
-    {
-     "titulo": "Racionamento de água na Grande Aracaju é ampliado para incluir Barra dos Coqueiros",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/racionamento-de-agua-na-grande-aracaju-inclui-barra-dos-coqueiros/",
-     "publicado_rss": "2026-12-02T22:05:23+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A segunda fase do racionamento de água na Grande Aracaju tem início nesta quinta-feira, 3, atingindo diretamente cerca de 346 mil pessoas na região metropolitana."
-    },
-    {
-     "titulo": "Barragem do Poxim segue em alerta com 17,2% e Sergipe tem previsão de chuva até domingo",
-     "veiculo": "Lagarto Como eu Vejo",
-     "url": "https://lagartocomoeuvejo.com.br/2026/12/02/barragem-do-poxim-segue-em-alerta-com-172-e-sergipe-tem-previsao-de-chuva-ate-domingo/",
-     "publicado_rss": "2026-12-02T21:33:51+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "O levantamento aponta ainda que 23 municípios sergipanos têm decreto de situação de emergência por seca ou estiagem."
     }
    ]
   },
@@ -6936,6 +6913,61 @@
    ]
   },
   {
+   "id": "0e9aeb5ab33d",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Avaré (SP) decreta situação de emergência por 180 dias após chuvas",
+   "resumo": "A Prefeitura de Avaré decretou situação de emergência por 180 dias em áreas urbanas e rurais afetadas por chuvas que causaram alagamentos, enxurradas, erosões e deslizamentos. O decreto foi assinado em 8/12 e publicado em 9/12, e prevê instalação de abrigos provisórios e levantamento de danos em 72 horas.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Avaré",
+   "uf": "SP",
+   "cod_ibge": "3504503",
+   "lat": -23.0752,
+   "lon": -48.894,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-11T09:30:07-03:00",
+   "atualizado_em": "2026-12-11T13:03:58-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Avaré decreta situação de emergência de180 dias após fortes chuvas",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/avare-decreta-situacao-de-emergencia-de180-dias-apos-fortes-chuvas",
+     "publicado_rss": "2026-12-11T15:40:00+00:00",
+     "visto_em": "2026-12-11T13:00:07-03:00",
+     "evidencia": "ocasionaram alagamentos, enxurradas, deslizamentos, interrupção de serviços essenciais e danos estruturais"
+    },
+    {
+     "titulo": "Avaré decreta situação de emergência por 180 dias após estragos causados pelas chuvas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/11/avare-decreta-situacao-de-emergencia-por-180-dias-apos-estragos-causados-pelas-chuvas.ghtml",
+     "publicado_rss": "2026-12-11T12:24:23+00:00",
+     "visto_em": "2026-12-11T09:30:07-03:00",
+     "evidencia": "A Prefeitura de Avaré (SP) decretou situação de emergência por 180 dias nas áreas urbanas e rurais do município afetadas pelas chuvas intensas registradas nos últimos dias."
+    }
+   ]
+  },
+  {
    "id": "e90ba02939f8",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -7201,53 +7233,6 @@
      "publicado_rss": "2026-12-10T10:13:31+00:00",
      "visto_em": "2026-12-10T09:30:05-03:00",
      "evidencia": "O governador Tarcísio de Freitas assinou nesta quarta-feira (9) um decreto que declara situação de emergência em dez municípios do estado de São Paulo afetados por fortes chuvas nos dias 6 e 7 de dezembro."
-    }
-   ]
-  },
-  {
-   "id": "0e9aeb5ab33d",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Avaré (SP) decreta situação de emergência por 180 dias após chuvas",
-   "resumo": "A Prefeitura de Avaré decretou situação de emergência por 180 dias em áreas urbanas e rurais afetadas por chuvas que causaram alagamentos, enxurradas, erosões e deslizamentos. O decreto foi assinado em 8/12 e publicado em 9/12, e prevê instalação de abrigos provisórios e levantamento de danos em 72 horas.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Avaré",
-   "uf": "SP",
-   "cod_ibge": "3504503",
-   "lat": -23.0752,
-   "lon": -48.894,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-11T09:30:07-03:00",
-   "atualizado_em": "2026-12-11T10:34:31-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Avaré decreta situação de emergência por 180 dias após estragos causados pelas chuvas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/11/avare-decreta-situacao-de-emergencia-por-180-dias-apos-estragos-causados-pelas-chuvas.ghtml",
-     "publicado_rss": "2026-12-11T12:24:23+00:00",
-     "visto_em": "2026-12-11T09:30:07-03:00",
-     "evidencia": "A Prefeitura de Avaré (SP) decretou situação de emergência por 180 dias nas áreas urbanas e rurais do município afetadas pelas chuvas intensas registradas nos últimos dias."
     }
    ]
   },
@@ -10566,21 +10551,115 @@
    ]
   },
   {
-   "id": "94a2e3b49bc2",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva forte alaga rua e piscinão transborda em Maracaju (MS)",
-   "resumo": "Chuva de mais de 60 mm em cerca de uma hora alagou a Rua Lourdes de Fátima Mallmann, em Maracaju, e fez o piscinão do Alto Maracaju transbordar, com água descendo ao bairro Monte Verde. A Defesa Civil diz que nenhuma casa havia sido registrada como atingida até o momento, e o nível da água no piscinão já começou a baixar.",
+   "id": "5aa7d7bf2eaf",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Espuma no Rio Jaguari leva Jaguariúna (SP) a suspender captação de água",
+   "resumo": "Jaguariúna suspendeu a captação e o tratamento de água na manhã de 11/12 após a espuma chegar ao Rio Jaguari, e a população sem reservatório já é afetada. A prefeitura diz que a normalização pode levar ao menos 24 horas após a reabertura, e a causa não foi confirmada, com análise laboratorial prevista para hoje.",
    "gravidade": 3,
    "urgencia": "imediata",
-   "municipio": "Maracaju",
-   "uf": "MS",
-   "cod_ibge": "5005400",
-   "lat": -21.5434,
-   "lon": -55.3968,
+   "municipio": "Jaguariúna",
+   "uf": "SP",
+   "cod_ibge": "3524709",
+   "lat": -22.692,
+   "lon": -47.0128,
    "localizacao": "município",
-   "corpo_hidrico": "piscinão do Alto Maracaju",
+   "corpo_hidrico": "Rio Jaguari",
    "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-11T13:00:07-03:00",
+   "atualizado_em": "2026-12-11T13:04:13-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Jaguariúna (SP): espuma no Rio Jaguari afeta abastecimento; entenda a situação",
+     "veiculo": "Diário do Estado",
+     "url": "https://diariodoestadogo.com.br/jaguariuna-sp-espuma-no-rio-jaguari-afeta-abastecimento-entenda-a-situacao/",
+     "publicado_rss": "2026-12-11T16:00:27+00:00",
+     "visto_em": "2026-12-11T13:00:07-03:00",
+     "evidencia": "A prefeitura de Jaguariúna informou que a normalização do abastecimento pode levar pelo menos 24 horas após a reabertura do sistema."
+    }
+   ]
+  },
+  {
+   "id": "ba1670517c75",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "contaminacao_de_agua",
+   "titulo": "Espuma no Rio Jaguari suspende captação e abastecimento em Pedreira (SP)",
+   "resumo": "O Saae de Pedreira mantém suspensas a captação e o tratamento de água após espuma no Rio Jaguari, e casas sem reservatório já estão sem abastecimento. A retomada depende de análise laboratorial, e a normalização pode levar ao menos 24 horas após o retorno do sistema.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Pedreira",
+   "uf": "SP",
+   "cod_ibge": "3537107",
+   "lat": -22.7547,
+   "lon": -46.8886,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Jaguari",
+   "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-11T13:00:07-03:00",
+   "atualizado_em": "2026-12-11T13:04:08-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Espuma no Rio Jaguari provoca suspensão do abastecimento em Pedreira",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/90834/espuma-no-rio-jaguari-provoca-suspensao-do-abastecimento-em-pedreira",
+     "publicado_rss": "2026-12-11T15:56:05+00:00",
+     "visto_em": "2026-12-11T13:00:07-03:00",
+     "evidencia": "Em Pedreira, a captação e o tratamento de água permanecem suspensos."
+    }
+   ]
+  },
+  {
+   "id": "6b9a5a3bbb7d",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga avenida central de Itaquiraí (MS)",
+   "resumo": "O município acumulou 91,4 mm de chuva em seis horas na noite de terça-feira (8), segundo o Cemaden, e uma das principais avenidas ficou tomada pela água, que alcançou a frente de comércios. Ainda não há informações sobre imóveis atingidos ou famílias desalojadas.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Itaquiraí",
+   "uf": "MS",
+   "cod_ibge": "5004601",
+   "lat": -23.3416,
+   "lon": -54.1192,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-08",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
@@ -10593,22 +10672,38 @@
     "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-11T12:00:07-03:00",
-   "atualizado_em": "2026-12-11T12:04:39-03:00",
+   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
+   "atualizado_em": "2026-12-11T13:03:39-03:00",
    "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
+   "n_fontes": 3,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
    "fontes": [
     {
-     "titulo": "Defesa Civil vai ao Conjunto Napoleão após chuva forte alagar rua e invadir casas no Monte Verde e explica o que provocou enxurrada em Maracaju",
-     "veiculo": "Hoje Cidades",
-     "url": "https://hojecidades.com.br/defesa-civil-vai-ao-conjunto-napoleao-apos-chuva-forte-alagar-rua-e-invadir-casas-no-monte-verde-e-explica-o-que-provocou-enxurrada-em-maracaju/",
-     "publicado_rss": "2026-12-11T14:32:11+00:00",
-     "visto_em": "2026-12-11T12:00:07-03:00",
-     "evidencia": "Não tivemos nenhuma casa afetada até o momento."
+     "titulo": "Chuvas seguem destruindo estradas e abrindo crateras em rodovias de MS",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/chuvas-seguem-destruindo-estradas-e-abrindo-crateras-em-rodovias-de-ms",
+     "publicado_rss": "2026-12-11T15:35:00+00:00",
+     "visto_em": "2026-12-11T13:00:07-03:00",
+     "evidencia": "Em Itaquiraí, vídeo recebido pelo Campo Grande News nesta sexta-feira (11) mostra uma cratera aberta pela força da enxurrada."
+    },
+    {
+     "titulo": "Prefeitura de Itaquiraí estuda decreto de emergência após estragos causados pelas fortes chuvas",
+     "veiculo": "TáNaMídia Naviraí",
+     "url": "https://www.tanamidianavirai.com.br/noticia/66455/prefeitura-de-itaquirai-estuda-decreto-de-emergencia-apos-estragos-causados-pelas-fortes-chuvas",
+     "publicado_rss": "2026-12-11T08:36:23+00:00",
+     "visto_em": "2026-12-11T07:00:07-03:00",
+     "evidencia": "Na última terça-feira (08/12), foram registrados 131 milímetros de chuva na cidade, com algumas regiões chegando perto dos 150 milímetros."
+    },
+    {
+     "titulo": "Itaquiraí registra 91 mm de chuva em seis horas e temporal alaga avenida",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/meio-ambiente/itaquirai-registra-91-mm-de-chuva-em-seis-horas-e-temporal-alaga-avenida",
+     "publicado_rss": "2026-12-09T02:33:00+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "O forte volume de chuva registrado na noite desta terça-feira (8) provocou alagamentos em Itaquiraí, no sul de Mato Grosso do Sul."
     }
    ]
   },
@@ -10641,14 +10736,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
-   "atualizado_em": "2026-12-11T12:04:30-03:00",
+   "atualizado_em": "2026-12-11T13:03:28-03:00",
    "outros_locais": null,
-   "n_fontes": 155,
+   "n_fontes": 156,
    "n_veiculos": 39,
    "fonte_unica": false,
-   "com_evidencia": 153,
-   "com_texto": 143,
+   "com_evidencia": 154,
+   "com_texto": 144,
    "fontes": [
+    {
+     "titulo": "JP1: Enchentes levam Piracicaba ao noticiário nacional e internacional",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/piracicaba/noticias/3024743/cidade/2026/12/enchentes-levam-piracicaba-ao-noticiario-nacional-e-internacional",
+     "publicado_rss": "2026-12-11T15:23:32+00:00",
+     "visto_em": "2026-12-11T13:00:07-03:00",
+     "evidencia": "Temporal de 7 de dezembro colocou a cidade em evidência na imprensa, com imagens de bairros alagados, moradores ilhados e operações de resgate"
+    },
     {
      "titulo": "Havan doa 1,2 mil edredons para famílias atingidas pela enchente em Piracicaba",
      "veiculo": "TopElegance",
@@ -11892,6 +11995,53 @@
    ]
   },
   {
+   "id": "94a2e3b49bc2",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva forte alaga rua e piscinão transborda em Maracaju (MS)",
+   "resumo": "Chuva de mais de 60 mm em cerca de uma hora alagou a Rua Lourdes de Fátima Mallmann, em Maracaju, e fez o piscinão do Alto Maracaju transbordar, com água descendo ao bairro Monte Verde. A Defesa Civil diz que nenhuma casa havia sido registrada como atingida até o momento, e o nível da água no piscinão já começou a baixar.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Maracaju",
+   "uf": "MS",
+   "cod_ibge": "5005400",
+   "lat": -21.5434,
+   "lon": -55.3968,
+   "localizacao": "município",
+   "corpo_hidrico": "piscinão do Alto Maracaju",
+   "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-11T12:00:07-03:00",
+   "atualizado_em": "2026-12-11T12:04:39-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Defesa Civil vai ao Conjunto Napoleão após chuva forte alagar rua e invadir casas no Monte Verde e explica o que provocou enxurrada em Maracaju",
+     "veiculo": "Hoje Cidades",
+     "url": "https://hojecidades.com.br/defesa-civil-vai-ao-conjunto-napoleao-apos-chuva-forte-alagar-rua-e-invadir-casas-no-monte-verde-e-explica-o-que-provocou-enxurrada-em-maracaju/",
+     "publicado_rss": "2026-12-11T14:32:11+00:00",
+     "visto_em": "2026-12-11T12:00:07-03:00",
+     "evidencia": "Não tivemos nenhuma casa afetada até o momento."
+    }
+   ]
+  },
+  {
    "id": "85439cadd96c",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -12941,61 +13091,6 @@
      "publicado_rss": "2026-12-10T10:44:00+00:00",
      "visto_em": "2026-12-10T08:00:05-03:00",
      "evidencia": "seis pessoas precisaram deixar suas casas e foram encaminhadas para residências de familiares."
-    }
-   ]
-  },
-  {
-   "id": "6b9a5a3bbb7d",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga avenida central de Itaquiraí (MS)",
-   "resumo": "O município acumulou 91,4 mm de chuva em seis horas na noite de terça-feira (8), segundo o Cemaden, e uma das principais avenidas ficou tomada pela água, que alcançou a frente de comércios. Ainda não há informações sobre imóveis atingidos ou famílias desalojadas.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Itaquiraí",
-   "uf": "MS",
-   "cod_ibge": "5004601",
-   "lat": -23.3416,
-   "lon": -54.1192,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-08",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-11T09:34:37-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Prefeitura de Itaquiraí estuda decreto de emergência após estragos causados pelas fortes chuvas",
-     "veiculo": "TáNaMídia Naviraí",
-     "url": "https://www.tanamidianavirai.com.br/noticia/66455/prefeitura-de-itaquirai-estuda-decreto-de-emergencia-apos-estragos-causados-pelas-fortes-chuvas",
-     "publicado_rss": "2026-12-11T08:36:23+00:00",
-     "visto_em": "2026-12-11T07:00:07-03:00",
-     "evidencia": "Na última terça-feira (08/12), foram registrados 131 milímetros de chuva na cidade, com algumas regiões chegando perto dos 150 milímetros."
-    },
-    {
-     "titulo": "Itaquiraí registra 91 mm de chuva em seis horas e temporal alaga avenida",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/meio-ambiente/itaquirai-registra-91-mm-de-chuva-em-seis-horas-e-temporal-alaga-avenida",
-     "publicado_rss": "2026-12-09T02:33:00+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "O forte volume de chuva registrado na noite desta terça-feira (8) provocou alagamentos em Itaquiraí, no sul de Mato Grosso do Sul."
     }
    ]
   },
@@ -16290,53 +16385,6 @@
    ]
   },
   {
-   "id": "77b5144c3904",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Comunidades de Parnaíba (PI) protestam contra falta de água",
-   "resumo": "Moradores das comunidades Carpina e Olho d'Água, em Parnaíba (PI), fizeram protesto pelo segundo dia consecutivo contra a falta de abastecimento de água. Cobram providências da Águas do Piauí e das autoridades.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Parnaíba",
-   "uf": "PI",
-   "cod_ibge": "2207702",
-   "lat": -2.9592,
-   "lon": -41.7534,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-08T12:30:06-03:00",
-   "atualizado_em": "2026-12-08T12:36:42-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Comunidades do Carpina e Olho dágua voltam às ruas contra a falta de água em Parnaíba",
-     "veiculo": "Blog do B.Silva",
-     "url": "https://blogdobsilva.com.br/2026/12/08/comunidades-do-carpina-e-olho-dagua-voltam-as-ruas-contra-a-falta-de-agua-em-parnaiba/",
-     "publicado_rss": "2026-12-08T15:27:53+00:00",
-     "visto_em": "2026-12-08T12:30:06-03:00",
-     "evidencia": "Pelo segundo dia consecutivo, moradores das comunidades Carpina e Olho d’água realizaram um protesto para cobrar uma solução diante da falta de abastecimento de água"
-    }
-   ]
-  },
-  {
    "id": "2b21bf3da082",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -18319,41 +18367,41 @@
  ],
  "contagem": {
   "publicados": 192,
-  "em_acompanhamento": 31,
+  "em_acompanhamento": 30,
   "aguardando": 57
  },
  "rodada": {
-  "ultima_rodada": "2026-12-11T12:30:06-03:00",
-  "janela_horas": 3,
+  "ultima_rodada": "2026-12-11T13:00:07-03:00",
+  "janela_horas": 2,
   "coleta": {
-   "janela_horas": 3,
+   "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 110,
-   "itens_unicos": 85,
+   "itens_brutos": 70,
+   "itens_unicos": 55,
    "completa": true,
-   "novos": 10,
-   "descartes_filtro": 4
+   "novos": 22,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
-   "na_fila": 10,
-   "passaram_passo1": 7,
-   "lidas_passo2": 7,
-   "eventos_extraidos": 4,
-   "eventos_decididos": 2,
+   "na_fila": 22,
+   "passaram_passo1": 11,
+   "lidas_passo2": 11,
+   "eventos_extraidos": 10,
+   "eventos_decididos": 4,
    "pendentes": 0,
-   "custo_rodada_usd": 0.018633,
-   "chamadas": 9,
+   "custo_rodada_usd": 0.042563,
+   "chamadas": 16,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.004869,
-    "claude-sonnet-5-5": 0.013764
+    "claude-haiku-5-5": 0.007585,
+    "claude-sonnet-5-5": 0.034978
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.5857,
-  "mes_usd": 9.4727,
+  "hoje_usd": 0.6283,
+  "mes_usd": 9.5152,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
