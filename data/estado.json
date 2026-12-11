@@ -1,30 +1,34 @@
 {
- "ultima_rodada": "2026-12-10T23:30:05-03:00",
- "janela_horas": 2,
+ "ultima_rodada": "2026-12-11T07:00:07-03:00",
+ "janela_horas": 9,
  "ultima_coleta_completa": "2026-12-10T23:30:05-03:00",
- "duracao_s": 170,
+ "duracao_s": 470,
  "coleta": {
-  "janela_horas": 2,
-  "buscas": 35,
-  "itens_brutos": 23,
-  "itens_unicos": 18,
-  "completa": true,
-  "novos": 4,
-  "descartes_filtro": 1
+  "janela_horas": 9,
+  "buscas": 33,
+  "itens_brutos": 55,
+  "itens_unicos": 42,
+  "completa": false,
+  "novos": 31,
+  "descartes_filtro": 4
  },
  "triagem": {
   "executada": true,
   "na_fila": 40,
-  "passaram_passo1": 0,
-  "lidas_passo2": 0,
-  "eventos_extraidos": 0,
-  "eventos_decididos": 2,
-  "pendentes": 184,
-  "custo_rodada_usd": 0.0,
-  "chamadas": 0,
-  "custo_por_modelo_usd": {}
+  "passaram_passo1": 22,
+  "lidas_passo2": 22,
+  "eventos_extraidos": 20,
+  "eventos_decididos": 9,
+  "pendentes": 175,
+  "custo_rodada_usd": 0.069655,
+  "chamadas": 29,
+  "custo_por_modelo_usd": {
+   "claude-haiku-5-5": 0.015009,
+   "claude-sonnet-5-5": 0.054646
+  }
  },
  "avisos": [
-  "triagem interrompida: teto diário de US$ 1.50 atingido"
+  "busca 'enchente rio': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+  "busca 'inundação cidade': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
  ]
 }
