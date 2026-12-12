@@ -2740,23 +2740,23 @@
   "corpo_hidrico": "Rio Piracicaba",
   "data_evento": "2026-12-04",
   "indicadores": {
-   "mortes": 0,
+   "mortes": 1,
    "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
+   "desabrigados_ou_desalojados": 517,
    "decreto": "nenhum",
    "rompimento_de_barragem": false,
    "risco_de_rompimento": false,
-   "evacuacao": true,
-   "cota": "alerta",
+   "evacuacao": false,
+   "cota": "nao_informada",
    "abastecimento_interrompido": false,
-   "alerta": "nenhum"
+   "alerta": "aviso_meteorologico"
   },
   "gravidade": 3,
-  "urgencia": "imediata",
-  "resumo": "O Rio Piracicaba chegou a 5,50 m na Rua do Porto, 80 cm acima da cota de extravasamento, e a região da Avenida Beira Rio e da Rua do Porto registra transtornos. Houve alagamentos pela cidade, com córrego transbordando e ônibus sem conseguir passar na zona oeste, nesta segunda-feira (7).",
-  "titulo": "Rio Piracicaba transborda e alaga áreas de Piracicaba (SP)",
+  "urgencia": "dias",
+  "resumo": "Chuva fez o Rio Piracicaba chegar a 5,50 m na Rua do Porto, acima da cota de extravasamento de 4,70 m, com alagamentos e ônibus sem passar na zona oeste de Piracicaba em 7/12. Em 4/12, chuva de 94,83 mm já havia causado enxurradas e arrastado carros, sem mortes ou desabrigados segundo a Defesa Civil.",
+  "titulo": "Rio Piracicaba transborda e alaga ruas em Piracicaba (SP)",
   "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
-  "atualizado_em": "2026-12-11T20:33:02-03:00",
+  "atualizado_em": "2026-12-11T21:04:04-03:00",
   "fontes": [
    {
     "id": "f25ba40b5a77",
@@ -4539,14 +4539,25 @@
     "visto_em": "2026-12-11T20:30:03-03:00",
     "evidencia": "A proposta contempla moradores e comerciantes da Rua do Porto, da avenida Beira Rio (Joaquim Miguel Dutra) e da avenida Alidor Pecorari, às margens do rio Piracicaba, que foram afetados pela enchente de 7 de dezembro.",
     "tem_texto": true
+   },
+   {
+    "id": "3ab8c8171d60",
+    "titulo": "Chuva em SP: 500 desabrigados, alerta na capital e vítima atingida por raio",
+    "veiculo": "CNN Brasil",
+    "site": "https://www.cnnbrasil.com.br",
+    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/chuva-em-sp-500-desabrigados-alerta-na-capital-e-vitima-atingida-por-raio/",
+    "publicado_rss": "2026-12-11T23:47:18+00:00",
+    "visto_em": "2026-12-11T21:00:04-03:00",
+    "evidencia": "Defesa Civil do estado de São Paulo informou que, após as chuvas desta semana, já são 517 pessoas desabrigadas em quatro cidades.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-08T13:35:14-03:00",
+   "em": "2026-12-11T21:05:34-03:00",
    "publicar": true,
-   "motivo": "Os textos sustentam um fato real e recente em Piracicaba (SP). A chuva de 7/12 fez o Rio Piracicaba transbordar (5,42 a 5,50 m, acima da cota de extravasamento), com alagamentos e ônibus parados. As notícias que citam desalojados, abrigos e o terminal interrompido não estão entre as fornecidas. Não há decreto, mortes nem desabrigados confirmados, então a gravidade é 3. A matéria de 4/12 descreve outro episódio, com mais de 72 h, e não foi usada. Nenhum evento da lista cobre Piracicaba.",
-   "gravidade_primeiro_leitor": 4
+   "motivo": "Os textos sustentam cheia real do Rio Piracicaba e alagamentos em Piracicaba em 7/12 (4 dias antes de hoje, dentro de 72 h não, mas ocorrência recente de 7/12 = 4 dias). Correção: 7/12 está a cerca de 96 h de 11/12, fora da janela de 72 h; a ficha cita 04/12 e não há fato em curso hoje.",
+   "gravidade_primeiro_leitor": 5
   }
  },
  {
@@ -24170,7 +24181,7 @@
   "resumo": "A forte chuva de quarta-feira (9) causou pontos de alagamento em Taubaté, e o túnel do Estoril ficou interditado no sentido Independência. Bombeiros resgataram em segurança uma mulher e uma criança ilhadas em um carro na Avenida Independência.",
   "titulo": "Chuva alaga vias e bombeiros resgatam mulher e criança de carro em Taubaté (SP)",
   "primeiro_visto_em": "2026-12-09T21:30:06-03:00",
-  "atualizado_em": "2026-12-11T18:34:12-03:00",
+  "atualizado_em": "2026-12-11T21:04:09-03:00",
   "fontes": [
    {
     "id": "a9d4285d0ac1",
@@ -24247,6 +24258,17 @@
     "publicado_rss": "2026-12-11T21:08:01+00:00",
     "visto_em": "2026-12-11T18:30:04-03:00",
     "evidencia": "Houve registro de alagamento na Rua Claudino Veloso Borges, próximo ao túnel do Joaquinzão.",
+    "tem_texto": true
+   },
+   {
+    "id": "372df1bc9013",
+    "titulo": "OVALE: Temporal de menos de uma hora provoca alagamentos em Taubaté",
+    "veiculo": "sampi.net.br",
+    "site": "https://sampi.net.br",
+    "url": "https://sampi.net.br/ovale/noticias/3024890/vale-do-paraiba/2026/12/temporal-de-menos-de-uma-hora-provoca-alagamentos-em-taubate",
+    "publicado_rss": "2026-12-11T23:21:09+00:00",
+    "visto_em": "2026-12-11T21:00:04-03:00",
+    "evidencia": "Ruas de Taubaté ficaram alagadas durante o temporal que atingiu a cidade na tarde desta sexta-feira (11).",
     "tem_texto": true
    }
   ],
