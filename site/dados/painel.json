@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T11:33:42-03:00",
+ "gerado_em": "2026-12-12T12:03:44-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -2559,14 +2559,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-07T09:30:05-03:00",
-   "atualizado_em": "2026-12-12T11:03:00-03:00",
+   "atualizado_em": "2026-12-12T12:03:07-03:00",
    "outros_locais": null,
-   "n_fontes": 28,
+   "n_fontes": 29,
    "n_veiculos": 16,
    "fonte_unica": false,
-   "com_evidencia": 28,
-   "com_texto": 27,
+   "com_evidencia": 29,
+   "com_texto": 28,
    "fontes": [
+    {
+     "titulo": "Chuva alaga imóveis em Campinas e interdita trechos de avenida em Americana",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/12/chuva-alaga-imoveis-em-campinas-e-interdita-trechos-de-avenida-em-americana.ghtml",
+     "publicado_rss": "2026-12-12T14:43:57+00:00",
+     "visto_em": "2026-12-12T12:00:05-03:00",
+     "evidencia": "Em Monte Mor, o nível do rio estava 79 centímetros acima da cota de extravasamento no ponto de medição da Rua Siqueira Campos, segundo atualização da Defesa Civil às 6h."
+    },
     {
      "titulo": "Campinas registra quedas de árvores e alagamentos em imóveis devido às chuvas da noite de sexta",
      "veiculo": "Diário Campineiro",
@@ -11092,6 +11100,124 @@
    ]
   },
   {
+   "id": "487a915c0fcf",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falhas no sistema da Sanepar deixam regiões de Londrina e Cambé sem água",
+   "resumo": "Falhas em equipamentos do abastecimento, identificadas na sexta (11) após quedas de energia, afetam regiões de Londrina e Cambé (PR). A Sanepar envia caminhões-pipa a hospitais e unidades de saúde e não informou prazo para a normalização completa.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Londrina",
+   "uf": "PR",
+   "cod_ibge": "4113700",
+   "lat": -23.5143,
+   "lon": -51.1104,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-12",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-12T08:00:05-03:00",
+   "atualizado_em": "2026-12-12T12:03:43-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Londrina volta a registrar falta de água neste fim de semana",
+     "veiculo": "Tem Londrina",
+     "url": "https://temlondrina.com.br/cidade/londrina-volta-a-registrar-falta-de-agua-neste-fim-de-semana/",
+     "publicado_rss": "2026-12-12T14:49:48+00:00",
+     "visto_em": "2026-12-12T12:00:05-03:00",
+     "evidencia": "alguns bairros já enfrentam falta de água, enquanto outras localidades poderão registrar interrupções no abastecimento ao longo do dia."
+    },
+    {
+     "titulo": "Falhas em equipamentos podem deixar bairros de Londrina e Cambé sem água neste sábado",
+     "veiculo": "Rádio Paiquerê FM 98.9",
+     "url": "https://paiquerefm.com.br/falhas-em-equipamentos-podem-deixar-bairros-de-londrina-e-cambe-sem-agua-neste-sabado/",
+     "publicado_rss": "2026-12-12T11:50:00+00:00",
+     "visto_em": "2026-12-12T09:00:05-03:00",
+     "evidencia": "Segundo a Companhia de Saneamento do Paraná (Sanepar), falhas em equipamentos foram identificadas na sexta-feira (11), após quedas de energia elétrica registradas na região."
+    },
+    {
+     "titulo": "Falhas no sistema de abastecimento deixam regiões de Londrina e Cambé sem água neste sábado (12)",
+     "veiculo": "CBN Londrina",
+     "url": "https://cbnlondrina.com.br/materias/falhas-no-sistema-de-abastecimento-deixam-regioes-de-londrina-e-cambe-sem-agua-neste-sabado-12",
+     "publicado_rss": "2026-12-12T10:33:00+00:00",
+     "visto_em": "2026-12-12T08:00:05-03:00",
+     "evidencia": "Segundo a Companhia de Saneamento do Paraná (Sanepar), falhas em equipamentos do sistema de abastecimento foram identificadas na sexta-feira (11), depois de quedas no fornecimento de energia elétrica na região."
+    }
+   ]
+  },
+  {
+   "id": "f3d8ff0be3d4",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Alagamentos interditam trecho da BR-163 em Juti (MS) e causam pare e siga em Naviraí",
+   "resumo": "A chuva forte de sábado (12) alagou a BR-163/MS e levou à interdição temporária da pista nos dois sentidos no km 188, em Juti, e a operação pare e siga no km 114, em Naviraí, segundo a Motiva Pantanal. Nos demais pontos monitorados o nível da água já havia baixado e a chuva diminuía.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Juti",
+   "uf": "MS",
+   "cod_ibge": "5005152",
+   "lat": -22.7763,
+   "lon": -54.4889,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-12",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-12T11:30:05-03:00",
+   "atualizado_em": "2026-12-12T12:03:02-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Alagamento bloqueia totalmente a BR-163 em Juti após fortes chuvas",
+     "veiculo": "Capital do Pantanal",
+     "url": "https://www.capitaldopantanal.com.br/meio-ambiente/2026/12/12/alagamento-bloqueia-totalmente-a-br-163-em-juti-apos-fortes-chuvas",
+     "publicado_rss": "2026-12-12T13:33:00+00:00",
+     "visto_em": "2026-12-12T12:00:05-03:00",
+     "evidencia": "Àgua cobriu completamente o trecho (Foto: Reprodução)"
+    },
+    {
+     "titulo": "Alagamentos interditam trecho da BR-163 em Juti e provocam operação pare e siga em Naviraí",
+     "veiculo": "Portal da Cidade Caarapó / MS",
+     "url": "https://caarapo.portaldacidade.com/noticias/regiao/alagamentos-interditam-trecho-da-br-163-em-juti-e-provocam-operacao-pare-e-siga-em-navirai-0434",
+     "publicado_rss": "2026-12-12T14:01:00+00:00",
+     "visto_em": "2026-12-12T11:30:05-03:00",
+     "evidencia": "A situação mais crítica foi registrada no km 188, em Juti, onde o acúmulo de água sobre a pista levou à interdição temporária da rodovia nos dois sentidos."
+    }
+   ]
+  },
+  {
    "id": "f7b640b2f5a8",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -11135,53 +11261,6 @@
      "publicado_rss": "2026-12-12T14:14:39+00:00",
      "visto_em": "2026-12-12T11:30:05-03:00",
      "evidencia": "O Rio Ivaí subiu entre quatro e cinco metros em um intervalo de apenas 24 horas."
-    }
-   ]
-  },
-  {
-   "id": "f3d8ff0be3d4",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Alagamentos interditam trecho da BR-163 em Juti (MS) e causam pare e siga em Naviraí",
-   "resumo": "A chuva forte de sábado (12) alagou a BR-163/MS e levou à interdição temporária da pista nos dois sentidos no km 188, em Juti, e a operação pare e siga no km 114, em Naviraí, segundo a Motiva Pantanal. Nos demais pontos monitorados o nível da água já havia baixado e a chuva diminuía.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Juti",
-   "uf": "MS",
-   "cod_ibge": "5005152",
-   "lat": -22.7763,
-   "lon": -54.4889,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-12",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-12T11:30:05-03:00",
-   "atualizado_em": "2026-12-12T11:33:15-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Alagamentos interditam trecho da BR-163 em Juti e provocam operação pare e siga em Naviraí",
-     "veiculo": "Portal da Cidade Caarapó / MS",
-     "url": "https://caarapo.portaldacidade.com/noticias/regiao/alagamentos-interditam-trecho-da-br-163-em-juti-e-provocam-operacao-pare-e-siga-em-navirai-0434",
-     "publicado_rss": "2026-12-12T14:01:00+00:00",
-     "visto_em": "2026-12-12T11:30:05-03:00",
-     "evidencia": "A situação mais crítica foi registrada no km 188, em Juti, onde o acúmulo de água sobre a pista levou à interdição temporária da rodovia nos dois sentidos."
     }
    ]
   },
@@ -11459,61 +11538,6 @@
      "publicado_rss": "2026-12-12T12:50:00+00:00",
      "visto_em": "2026-12-12T11:00:05-03:00",
      "evidencia": "Chuva intensa já provocou alagamentos na cidade."
-    }
-   ]
-  },
-  {
-   "id": "487a915c0fcf",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falhas no sistema da Sanepar deixam regiões de Londrina e Cambé sem água",
-   "resumo": "Falhas em equipamentos do abastecimento, identificadas na sexta (11) após quedas de energia, afetam regiões de Londrina e Cambé (PR). A Sanepar envia caminhões-pipa a hospitais e unidades de saúde e não informou prazo para a normalização completa.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Londrina",
-   "uf": "PR",
-   "cod_ibge": "4113700",
-   "lat": -23.5143,
-   "lon": -51.1104,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-12",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-12T08:00:05-03:00",
-   "atualizado_em": "2026-12-12T09:03:23-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Falhas em equipamentos podem deixar bairros de Londrina e Cambé sem água neste sábado",
-     "veiculo": "Rádio Paiquerê FM 98.9",
-     "url": "https://paiquerefm.com.br/falhas-em-equipamentos-podem-deixar-bairros-de-londrina-e-cambe-sem-agua-neste-sabado/",
-     "publicado_rss": "2026-12-12T11:50:00+00:00",
-     "visto_em": "2026-12-12T09:00:05-03:00",
-     "evidencia": "Segundo a Companhia de Saneamento do Paraná (Sanepar), falhas em equipamentos foram identificadas na sexta-feira (11), após quedas de energia elétrica registradas na região."
-    },
-    {
-     "titulo": "Falhas no sistema de abastecimento deixam regiões de Londrina e Cambé sem água neste sábado (12)",
-     "veiculo": "CBN Londrina",
-     "url": "https://cbnlondrina.com.br/materias/falhas-no-sistema-de-abastecimento-deixam-regioes-de-londrina-e-cambe-sem-agua-neste-sabado-12",
-     "publicado_rss": "2026-12-12T10:33:00+00:00",
-     "visto_em": "2026-12-12T08:00:05-03:00",
-     "evidencia": "Segundo a Companhia de Saneamento do Paraná (Sanepar), falhas em equipamentos do sistema de abastecimento foram identificadas na sexta-feira (11), depois de quedas no fornecimento de energia elétrica na região."
     }
    ]
   },
@@ -19388,116 +19412,6 @@
    ]
   },
   {
-   "id": "22d6549e44f1",
-   "secao": "desastres",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do rio Novo cobre ponte e interdita vicinal entre Campos Novos Paulista e Ibirarema (SP)",
-   "resumo": "A cheia do rio Novo cobriu a ponte da vicinal Francisco Antunes Ribeiro, que foi interditada, impedindo a passagem de veículos e pedestres. As chuvas também causaram danos a outras estruturas viárias da região, segundo a prefeitura.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Campos Novos Paulista",
-   "uf": "SP",
-   "cod_ibge": "3509809",
-   "lat": -22.6109,
-   "lon": -50.0103,
-   "localizacao": "município",
-   "corpo_hidrico": "rio Novo",
-   "data_evento": "2026-12-08",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-08T15:30:06-03:00",
-   "atualizado_em": "2026-12-09T11:34:16-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "VÍDEO: Cheia do rio Novo provoca interdição da vicinal entre Campos Novos e Ibirarema",
-     "veiculo": "Jornal da Comarca",
-     "url": "https://jornaldacomarca.com.br/video-cheia-do-rio-novo-provoca-interdicao-da-vicinal-entre-campos-novos-e-ibirarema/",
-     "publicado_rss": "2026-12-08T18:00:00+00:00",
-     "visto_em": "2026-12-08T15:30:06-03:00",
-     "evidencia": "O nível da água subiu significativamente e chegou a cobrir a ponte, impossibilitando a passagem de veículos e pedestres."
-    }
-   ]
-  },
-  {
-   "id": "c4af17efeab0",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal de 150 mm alaga Cedral (SP) e rompe represa na zona rural",
-   "resumo": "Cedral registrou cerca de 150 mm de chuva na madrugada de 7/12, com alagamentos, enxurrada que danificou ruas e estradas rurais e atingiu lavouras. Uma represa se rompeu na zona rural, uma casa foi interditada após desmoronamento parcial e ninguém ficou ferido.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Cedral",
-   "uf": "SP",
-   "cod_ibge": "3511300",
-   "lat": -20.9139,
-   "lon": -49.2639,
-   "localizacao": "município",
-   "corpo_hidrico": "rio Preto",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": true,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-08T10:00:09-03:00",
-   "atualizado_em": "2026-12-09T11:33:20-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Chuva de 150 milímetros provoca alagamentos e danos em Cedral",
-     "veiculo": "Diário da Região",
-     "url": "https://www.diariodaregiao.com.br/m/chuva-de-150-milimetros-provoca-alagamentos-e-danos-em-cedral.1796265040776",
-     "publicado_rss": "2026-12-08T18:09:27+00:00",
-     "visto_em": "2026-12-08T15:30:06-03:00",
-     "evidencia": "Na zona rural, houve o rompimento de uma represa, além de alagamentos e danos em diversas estradas."
-    },
-    {
-     "titulo": "Chuva forte provoca desabamento de muro e faz represas transbordarem na região",
-     "veiculo": "Região Noroeste",
-     "url": "https://regiaonoroeste.com/chuva-forte-provoca-desabamento-de-muro-e-faz-represas-transbordarem-na-regiao/",
-     "publicado_rss": "2026-12-08T13:25:00+00:00",
-     "visto_em": "2026-12-08T10:30:05-03:00",
-     "evidencia": "Já em Nova Granada, a represa municipal chegou a transbordar."
-    },
-    {
-     "titulo": "Muro de casa desaba sobre carro durante as fortes chuvas em Cedral; veja previsão para a região",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/08/chuva-forte-noroeste-de-sp.ghtml",
-     "publicado_rss": "2026-12-08T12:43:14+00:00",
-     "visto_em": "2026-12-08T10:00:09-03:00",
-     "evidencia": "No bairro Estância Trevo, a enxurrada arrastou o asfalto e abriu buracos nas ruas."
-    }
-   ]
-  },
-  {
    "id": "da206c5a8f7a",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -20355,42 +20269,41 @@
   }
  ],
  "contagem": {
-  "publicados": 221,
-  "em_acompanhamento": 29,
+  "publicados": 219,
+  "em_acompanhamento": 28,
   "aguardando": 68
  },
  "rodada": {
-  "ultima_rodada": "2026-12-12T11:30:05-03:00",
+  "ultima_rodada": "2026-12-12T12:00:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 59,
-   "itens_unicos": 49,
+   "itens_brutos": 57,
+   "itens_unicos": 48,
    "completa": true,
-   "novos": 15,
-   "descartes_filtro": 4
+   "novos": 11,
+   "descartes_filtro": 0
   },
   "triagem": {
    "executada": true,
-   "na_fila": 15,
-   "passaram_passo1": 6,
-   "lidas_passo2": 6,
+   "na_fila": 11,
+   "passaram_passo1": 7,
+   "lidas_passo2": 7,
    "eventos_extraidos": 5,
-   "eventos_decididos": 4,
+   "eventos_decididos": 0,
    "pendentes": 0,
-   "custo_rodada_usd": 0.03793,
-   "chamadas": 9,
+   "custo_rodada_usd": 0.004645,
+   "chamadas": 8,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.003847,
-    "claude-sonnet-5-5": 0.034083
+    "claude-haiku-5-5": 0.004645
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.2533,
-  "mes_usd": 10.3159,
+  "hoje_usd": 0.258,
+  "mes_usd": 10.3205,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
