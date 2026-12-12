@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T14:03:22-03:00",
+ "gerado_em": "2026-12-12T14:33:37-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-12T13:04:20-03:00",
+   "atualizado_em": "2026-12-12T14:33:29-03:00",
    "outros_locais": [],
-   "n_fontes": 41,
-   "n_veiculos": 16,
+   "n_fontes": 42,
+   "n_veiculos": 17,
    "fonte_unica": false,
-   "com_evidencia": 41,
-   "com_texto": 35,
+   "com_evidencia": 42,
+   "com_texto": 36,
    "fontes": [
+    {
+     "titulo": "Sem acesso pela BR-267, moradores fazem corrente humana para levar cerveja até Porto Murtinho (vídeo)",
+     "veiculo": "Top Mídia News",
+     "url": "https://www.topmidianews.com.br/cidades/2026/12/12/sem-acesso-pela-br-267-moradores-fazem-corrente-humana-para-levar-cerveja-ate-porto-murtinho-video.html",
+     "publicado_rss": "2026-12-12T16:12:00+00:00",
+     "visto_em": "2026-12-12T14:30:06-03:00",
+     "evidencia": "Com a destruição das duas estruturas, Porto Murtinho voltou a ficar praticamente isolado por terra."
+    },
     {
      "titulo": "Solo saturado e El Niño explicam o estrago da chuva em estradas e cidades de MS",
      "veiculo": "A Crítica de Campo Grande",
@@ -10832,6 +10840,53 @@
    ]
   },
   {
+   "id": "2ac3b0f0644b",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada destrói MS-475 e isola Novo Horizonte do Sul (MS) sem energia",
+   "resumo": "Temporal com quase 300 mm destruiu a MS-475, único acesso pavimentado a Novo Horizonte do Sul, que está isolada e sem energia há 24h, e a prefeitura iniciou racionamento de água. Trecho da MS-141 também foi arrastado após rompimento de represa; não há decreto de emergência até o momento.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Novo Horizonte do Sul",
+   "uf": "MS",
+   "cod_ibge": "5006259",
+   "lat": -22.603,
+   "lon": -53.7819,
+   "localizacao": "município",
+   "corpo_hidrico": "rio próximo a Ivinhema; represa citada na MS-141",
+   "data_evento": "2026-12-12",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-12T14:30:06-03:00",
+   "atualizado_em": "2026-12-12T14:33:14-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Enxurrada destrói mais 3 rodovias em MS e isola Novo Horizonte do Sul",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/12/enxurrada-destroi-mais-3-rodovias-em-ms-e-isola-novo-horizonte-do-sul.html",
+     "publicado_rss": "2026-12-12T17:19:00+00:00",
+     "visto_em": "2026-12-12T14:30:06-03:00",
+     "evidencia": "O município está totalmente sem energia, e apenas na manhã deste sábado conseguiu acessar uma rede de internet via Starlink para acionar auxílio e ao Governo."
+    }
+   ]
+  },
+  {
    "id": "7e896d184c90",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -19834,108 +19889,45 @@
      "evidencia": "A estiagem prolongada tem comprometido o abastecimento de água, prejudicado a produção agrícola e aumentado o risco de incêndios na maior ilha do município."
     }
    ]
-  },
-  {
-   "id": "d8a1cdc45178",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Estiagem severa atinge 11 dos 15 municípios de Roraima e há racionamento em Pacaraima",
-   "resumo": "Segundo o Cemaden, 11 dos 15 municípios de Roraima estão em seca severa, e a ANA declarou situação crítica de escassez nos rios Tacutu e Maú até abril de 2027. Pacaraima iniciou racionamento de água, e parlamentares pediram apoio federal ao MIDR.",
-   "gravidade": 3,
-   "urgencia": "acompanhamento",
-   "municipio": null,
-   "uf": "RR",
-   "cod_ibge": null,
-   "lat": 2.3915,
-   "lon": -60.9294,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "rios Tacutu e Maú",
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-08T12:30:06-03:00",
-   "atualizado_em": "2026-12-09T14:05:52-03:00",
-   "outros_locais": [],
-   "n_fontes": 3,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Parlamentares pedem ajuda do governo federal para enfrentar estiagem em Roraima",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/08/parlamentares-pedem-ajuda-do-governo-federal-para-enfrentar-estiagem-em-roraima.ghtml",
-     "publicado_rss": "2026-12-09T01:07:59+00:00",
-     "visto_em": "2026-12-08T23:00:05-03:00",
-     "evidencia": "Atualmente, Roraima enfrenta uma seca atípica para o período, agravada pelo fenômeno El Niño, que provoca alterações no regime de chuvas e temperaturas mais elevadas."
-    },
-    {
-     "titulo": "Estiagem em Roraima: parlamentares pedem ajuda ao governo federal",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/08/parlamentares-pedem-ajuda-do-governo-federal-para-enfrentar-estiagem-em-roraima.ghtml",
-     "publicado_rss": "2026-12-09T01:07:59+00:00",
-     "visto_em": "2026-12-08T22:30:06-03:00",
-     "evidencia": "A seca começou em julho, quatro meses antes do período normalmente esperado, que costuma ocorrer entre outubro e março, e afeta o abastecimento de água, a agricultura, a criação de animais e a vida de comunidades do interior."
-    },
-    {
-     "titulo": "Parlamentares cobram apoio federal para enfrentamento da estiagem e queimadas em Roraima",
-     "veiculo": "Folha BV",
-     "url": "https://www.folhabv.com.br/politica/parlamentares-cobram-apoio-federal-para-enfrentar-estiagem-e-queimadas-em-roraima/",
-     "publicado_rss": "2026-12-08T15:01:18+00:00",
-     "visto_em": "2026-12-08T12:30:06-03:00",
-     "evidencia": "Em Pacaraima, foi iniciado um sistema de racionamento, enquanto São João da Baliza adotou medidas de controle da captação."
-    }
-   ]
   }
  ],
  "contagem": {
   "publicados": 210,
-  "em_acompanhamento": 26,
-  "aguardando": 65
+  "em_acompanhamento": 25,
+  "aguardando": 66
  },
  "rodada": {
-  "ultima_rodada": "2026-12-12T14:00:06-03:00",
+  "ultima_rodada": "2026-12-12T14:30:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 57,
-   "itens_unicos": 45,
+   "itens_brutos": 53,
+   "itens_unicos": 38,
    "completa": true,
-   "novos": 7,
-   "descartes_filtro": 1
+   "novos": 8,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
-   "na_fila": 7,
-   "passaram_passo1": 4,
-   "lidas_passo2": 4,
-   "eventos_extraidos": 4,
+   "na_fila": 8,
+   "passaram_passo1": 6,
+   "lidas_passo2": 6,
+   "eventos_extraidos": 3,
    "eventos_decididos": 2,
    "pendentes": 0,
-   "custo_rodada_usd": 0.021619,
-   "chamadas": 6,
+   "custo_rodada_usd": 0.023165,
+   "chamadas": 8,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.002439,
-    "claude-sonnet-5-5": 0.01918
+    "claude-haiku-5-5": 0.003973,
+    "claude-sonnet-5-5": 0.019192
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.3921,
-  "mes_usd": 10.4547,
+  "hoje_usd": 0.4153,
+  "mes_usd": 10.4778,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
