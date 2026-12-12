@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T13:04:50-03:00",
+ "gerado_em": "2026-12-12T13:34:51-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -10879,49 +10879,81 @@
    ]
   },
   {
-   "id": "7dcc69e7c93a",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Governo Federal reconhece emergência por seca em Gararu (SE)",
-   "resumo": "A Defesa Civil Nacional reconheceu situação de emergência em Gararu (SE), que enfrenta seca, por portaria publicada no DOU em 8 de dezembro. Com o reconhecimento, a prefeitura pode solicitar recursos federais para ações de defesa civil.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Gararu",
-   "uf": "SE",
-   "cod_ibge": "2802403",
-   "lat": -10.027,
-   "lon": -37.2034,
+   "id": "487a915c0fcf",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falhas no sistema da Sanepar deixam regiões de Londrina e Cambé sem água",
+   "resumo": "Falhas em equipamentos do abastecimento, identificadas na sexta (11) após quedas de energia, afetam regiões de Londrina e Cambé (PR). A Sanepar envia caminhões-pipa a hospitais e unidades de saúde e não informou prazo para a normalização completa.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Londrina",
+   "uf": "PR",
+   "cod_ibge": "4113700",
+   "lat": -23.5143,
+   "lon": -51.1104,
    "localizacao": "município",
    "corpo_hidrico": null,
-   "data_evento": "2026-12-08",
+   "data_evento": "2026-12-12",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
     "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
+    "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
-    "abastecimento_interrompido": false,
+    "abastecimento_interrompido": true,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-08T19:00:05-03:00",
-   "atualizado_em": "2026-12-09T13:05:57-03:00",
+   "primeiro_visto_em": "2026-12-12T08:00:05-03:00",
+   "atualizado_em": "2026-12-12T13:34:44-03:00",
    "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 4,
    "fontes": [
     {
-     "titulo": "Reconhecida emergência em cidade sergipana afetada pela seca",
-     "veiculo": "MINUTO MT",
-     "url": "https://minutomt.com.br/geral/reconhecida-emergencia-em-cidade-sergipana-afetada-pela-seca-2/",
-     "publicado_rss": "2026-12-08T21:04:46+00:00",
-     "visto_em": "2026-12-08T19:00:05-03:00",
-     "evidencia": "O município de Gararu enfrenta seca, período de ausência de chuva mais prolongado do que a estiagem."
+     "titulo": "Manutenção emergencial compromete abastecimento de água em Londrina e Cambé",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/pr/norte-noroeste/videos-meio-dia-parana-londrina/video/manutencao-emergencial-compromete-abastecimento-de-agua-em-londrina-e-cambe-15329696.ghtml",
+     "publicado_rss": "2026-12-12T15:51:50+00:00",
+     "visto_em": "2026-12-12T13:30:05-03:00",
+     "evidencia": "Manutenção emergencial compromete abastecimento de água em Londrina e Cambé"
+    },
+    {
+     "titulo": "Falta de água atinge bairros de Londrina após pane elétrica no Rio Tibagi",
+     "veiculo": "paranahoje.com.br",
+     "url": "https://paranahoje.com.br/falta-de-agua-atinge-bairros-de-londrina-apos-pane-eletrica-no-rio-tibagi/",
+     "publicado_rss": "2026-12-12T16:16:19+00:00",
+     "visto_em": "2026-12-12T13:30:05-03:00",
+     "evidencia": "Com a paralisação temporária dos equipamentos de bombeamento, o fluxo regular de tratamento e distribuição sofreu impactos expressivos."
+    },
+    {
+     "titulo": "Londrina volta a registrar falta de água neste fim de semana",
+     "veiculo": "Tem Londrina",
+     "url": "https://temlondrina.com.br/cidade/londrina-volta-a-registrar-falta-de-agua-neste-fim-de-semana/",
+     "publicado_rss": "2026-12-12T14:49:48+00:00",
+     "visto_em": "2026-12-12T12:00:05-03:00",
+     "evidencia": "alguns bairros já enfrentam falta de água, enquanto outras localidades poderão registrar interrupções no abastecimento ao longo do dia."
+    },
+    {
+     "titulo": "Falhas em equipamentos podem deixar bairros de Londrina e Cambé sem água neste sábado",
+     "veiculo": "Rádio Paiquerê FM 98.9",
+     "url": "https://paiquerefm.com.br/falhas-em-equipamentos-podem-deixar-bairros-de-londrina-e-cambe-sem-agua-neste-sabado/",
+     "publicado_rss": "2026-12-12T11:50:00+00:00",
+     "visto_em": "2026-12-12T09:00:05-03:00",
+     "evidencia": "Segundo a Companhia de Saneamento do Paraná (Sanepar), falhas em equipamentos foram identificadas na sexta-feira (11), após quedas de energia elétrica registradas na região."
+    },
+    {
+     "titulo": "Falhas no sistema de abastecimento deixam regiões de Londrina e Cambé sem água neste sábado (12)",
+     "veiculo": "CBN Londrina",
+     "url": "https://cbnlondrina.com.br/materias/falhas-no-sistema-de-abastecimento-deixam-regioes-de-londrina-e-cambe-sem-agua-neste-sabado-12",
+     "publicado_rss": "2026-12-12T10:33:00+00:00",
+     "visto_em": "2026-12-12T08:00:05-03:00",
+     "evidencia": "Segundo a Companhia de Saneamento do Paraná (Sanepar), falhas em equipamentos do sistema de abastecimento foram identificadas na sexta-feira (11), depois de quedas no fornecimento de energia elétrica na região."
     }
    ]
   },
@@ -11371,69 +11403,6 @@
      "publicado_rss": "2026-12-12T02:10:00+00:00",
      "visto_em": "2026-12-11T23:30:04-03:00",
      "evidencia": "O temporal causou transbordamento de rios, alagamentos, deslizamentos de terra e interdições de estradas, deixando moradores ilhados e dificultando até mesmo o deslocamento de veículos de emergência."
-    }
-   ]
-  },
-  {
-   "id": "487a915c0fcf",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falhas no sistema da Sanepar deixam regiões de Londrina e Cambé sem água",
-   "resumo": "Falhas em equipamentos do abastecimento, identificadas na sexta (11) após quedas de energia, afetam regiões de Londrina e Cambé (PR). A Sanepar envia caminhões-pipa a hospitais e unidades de saúde e não informou prazo para a normalização completa.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Londrina",
-   "uf": "PR",
-   "cod_ibge": "4113700",
-   "lat": -23.5143,
-   "lon": -51.1104,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-12",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-12T08:00:05-03:00",
-   "atualizado_em": "2026-12-12T12:03:43-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Londrina volta a registrar falta de água neste fim de semana",
-     "veiculo": "Tem Londrina",
-     "url": "https://temlondrina.com.br/cidade/londrina-volta-a-registrar-falta-de-agua-neste-fim-de-semana/",
-     "publicado_rss": "2026-12-12T14:49:48+00:00",
-     "visto_em": "2026-12-12T12:00:05-03:00",
-     "evidencia": "alguns bairros já enfrentam falta de água, enquanto outras localidades poderão registrar interrupções no abastecimento ao longo do dia."
-    },
-    {
-     "titulo": "Falhas em equipamentos podem deixar bairros de Londrina e Cambé sem água neste sábado",
-     "veiculo": "Rádio Paiquerê FM 98.9",
-     "url": "https://paiquerefm.com.br/falhas-em-equipamentos-podem-deixar-bairros-de-londrina-e-cambe-sem-agua-neste-sabado/",
-     "publicado_rss": "2026-12-12T11:50:00+00:00",
-     "visto_em": "2026-12-12T09:00:05-03:00",
-     "evidencia": "Segundo a Companhia de Saneamento do Paraná (Sanepar), falhas em equipamentos foram identificadas na sexta-feira (11), após quedas de energia elétrica registradas na região."
-    },
-    {
-     "titulo": "Falhas no sistema de abastecimento deixam regiões de Londrina e Cambé sem água neste sábado (12)",
-     "veiculo": "CBN Londrina",
-     "url": "https://cbnlondrina.com.br/materias/falhas-no-sistema-de-abastecimento-deixam-regioes-de-londrina-e-cambe-sem-agua-neste-sabado-12",
-     "publicado_rss": "2026-12-12T10:33:00+00:00",
-     "visto_em": "2026-12-12T08:00:05-03:00",
-     "evidencia": "Segundo a Companhia de Saneamento do Paraná (Sanepar), falhas em equipamentos do sistema de abastecimento foram identificadas na sexta-feira (11), depois de quedas no fornecimento de energia elétrica na região."
     }
    ]
   },
@@ -13066,53 +13035,6 @@
      "publicado_rss": "2026-12-11T14:32:11+00:00",
      "visto_em": "2026-12-11T12:00:07-03:00",
      "evidencia": "Não tivemos nenhuma casa afetada até o momento."
-    }
-   ]
-  },
-  {
-   "id": "f6db27144ce3",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Paraná sobe com comportas abertas e atinge áreas baixas em Porto Camargo (PR)",
-   "resumo": "A elevação do Rio Paraná, causada por chuvas e pelo aumento das descargas das usinas a montante, já atinge prainhas, rampas e áreas baixas entre Porto Figueira, Porto Camargo e Guaíra. Não há decreto de emergência nem cota oficial de inundação urbana confirmada até sexta-feira (11).",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Porto Camargo",
-   "uf": "PR",
-   "cod_ibge": null,
-   "lat": -24.3857,
-   "lon": -51.8747,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "Rio Paraná",
-   "data_evento": "2026-12-11",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-11T11:30:07-03:00",
-   "atualizado_em": "2026-12-11T11:34:33-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Comportas abertas e chuvas elevam Rio Paraná e exigem alerta em Porto Camargo e região",
-     "veiculo": "Portal da Cidade - Umuarama / PR",
-     "url": "https://umuarama.portaldacidade.com/noticias/regiao/comportas-abertas-e-chuvas-elevam-rio-parana-e-exigem-alerta-em-porto-camargo-e-regiao-5041",
-     "publicado_rss": "2026-12-11T14:09:00+00:00",
-     "visto_em": "2026-12-11T11:30:07-03:00",
-     "evidencia": "Aumento do nível das águas já atinge prainhas, rampas e áreas baixas frequentadas por pescadores e moradores"
     }
    ]
   },
@@ -16220,6 +16142,61 @@
    ]
   },
   {
+   "id": "f6db27144ce3",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Rio Paraná cobre trapiche e abre buraco na orla de Porto Camargo (PR)",
+   "resumo": "O Rio Paraná está quatro metros e meio acima do normal em Porto Camargo, distrito de Icaraíma, com erosão, buraco na calçada da orla e trapiche coberto. A elevação é atribuída às chuvas e à abertura de comportas de usinas a montante, sem decreto de emergência até 11/12.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Porto Camargo",
+   "uf": "PR",
+   "cod_ibge": null,
+   "lat": -24.3857,
+   "lon": -51.8747,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Rio Paraná",
+   "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-11T11:30:07-03:00",
+   "atualizado_em": "2026-12-12T13:33:51-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Cheia do Rio Paraná abre buraco na calçada da orla e cobre trapiche em Porto Camargo",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/pr/norte-noroeste/videos-meio-dia-parana-noroeste/video/cheia-do-rio-parana-abre-buraco-na-calcada-da-orla-e-cobre-trapiche-em-porto-camargo-15329565.ghtml",
+     "publicado_rss": "2026-12-12T15:25:19+00:00",
+     "visto_em": "2026-12-12T13:30:05-03:00",
+     "evidencia": "Cheia do Rio Paraná abre buraco na calçada da orla e cobre trapiche em Porto Camargo"
+    },
+    {
+     "titulo": "Comportas abertas e chuvas elevam Rio Paraná e exigem alerta em Porto Camargo e região",
+     "veiculo": "Portal da Cidade - Umuarama / PR",
+     "url": "https://umuarama.portaldacidade.com/noticias/regiao/comportas-abertas-e-chuvas-elevam-rio-parana-e-exigem-alerta-em-porto-camargo-e-regiao-5041",
+     "publicado_rss": "2026-12-11T14:09:00+00:00",
+     "visto_em": "2026-12-11T11:30:07-03:00",
+     "evidencia": "Aumento do nível das águas já atinge prainhas, rampas e áreas baixas frequentadas por pescadores e moradores"
+    }
+   ]
+  },
+  {
    "id": "90c5fa7cbe49",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -16248,14 +16225,30 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
-   "atualizado_em": "2026-12-12T11:02:43-03:00",
+   "atualizado_em": "2026-12-12T13:33:44-03:00",
    "outros_locais": null,
-   "n_fontes": 170,
+   "n_fontes": 172,
    "n_veiculos": 42,
    "fonte_unica": false,
-   "com_evidencia": 168,
-   "com_texto": 158,
+   "com_evidencia": 170,
+   "com_texto": 160,
    "fontes": [
+    {
+     "titulo": "Rio Piracicaba volta a transbordar e Rua do Porto inicia fim de semana com restaurantes fechados",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/rio-piracicaba-volta-a-transbordar-e-rua-do-porto-inicia-fim-de-semana-com-restaurantes-fechados.ghtml",
+     "publicado_rss": "2026-12-12T16:07:24+00:00",
+     "visto_em": "2026-12-12T13:30:05-03:00",
+     "evidencia": "A vazão do rio chegou a 5,52 metros na hora do almoço deste sábado (12), marca superior aos 4,78 metros que determinam o limite para o extravasamento da água."
+    },
+    {
+     "titulo": "JP1: Força da água arranca deck turístico às margens do Piracicaba",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/piracicaba/noticias/3024980/cidade/2026/12/forca-da-agua-arranca-deck-turistico-as-margens-do-piracicaba",
+     "publicado_rss": "2026-12-12T15:38:16+00:00",
+     "visto_em": "2026-12-12T13:30:05-03:00",
+     "evidencia": "O deck de observação que ficava atrás dos restaurantes da via foi arrancado pela força da água nesta sexta-feira (11), em Piracicaba (SP)."
+    },
     {
      "titulo": "Piracicaba inicia cadastro de famílias afetadas pelas enchentes para liberar auxílios",
      "veiculo": "vtvnews.com.br",
@@ -17615,6 +17608,53 @@
      "publicado_rss": "2026-12-04T15:00:00+00:00",
      "visto_em": "2026-12-04T12:00:06-03:00",
      "evidencia": "Em aproximadamente duas horas, foram registrados 94,83 milímetros de precipitação, volume que causou enxurradas, arrastou veículos e lixeiras, danificou imóveis e arrancou parte do asfalto da Avenida Armando de Sales Oliveira."
+    }
+   ]
+  },
+  {
+   "id": "ee0248446c69",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva causa alagamentos e deslizamentos em Cunha, Guaratinguetá e São Luiz do Paraitinga (SP)",
+   "resumo": "Entre sexta (11) e sábado (12), a chuva provocou inundações em sete localidades de Cunha, pontos de deslizamento em Guaratinguetá e transbordamento pontual do Rio Paraitinga em São Luiz do Paraitinga. Não há registro de feridos, desalojados ou desabrigados, e a Defesa Civil prevê chuva até domingo (13).",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Cunha, Guaratinguetá e São Luiz do Paraitinga",
+   "uf": "SP",
+   "cod_ibge": null,
+   "lat": -22.1395,
+   "lon": -48.648,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Rio Paraitinga",
+   "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-12T13:30:05-03:00",
+   "atualizado_em": "2026-12-12T13:33:39-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Chuva provoca alagamentos, interdições e deslizamentos em cidades do Vale do Paraíba",
+     "veiculo": "CBN São José dos Campos e Vale",
+     "url": "https://www.cbnvale.com.br/chuva-provoca-alagamentos-interdicoes-e-deslizamentos-em-cidades-do-vale-do-paraiba/",
+     "publicado_rss": "2026-12-12T16:09:28+00:00",
+     "visto_em": "2026-12-12T13:30:05-03:00",
+     "evidencia": "A chuva que atingiu o Vale do Paraíba provocou alagamentos, interdições de estradas e pontos de deslizamento em Cunha, Guaratinguetá e São Luiz do Paraitinga."
     }
    ]
   },
@@ -19995,16 +20035,16 @@
  "contagem": {
   "publicados": 213,
   "em_acompanhamento": 26,
-  "aguardando": 64
+  "aguardando": 66
  },
  "rodada": {
-  "ultima_rodada": "2026-12-12T13:00:06-03:00",
-  "janela_horas": 3,
+  "ultima_rodada": "2026-12-12T13:30:05-03:00",
+  "janela_horas": 2,
   "coleta": {
-   "janela_horas": 3,
+   "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 95,
-   "itens_unicos": 78,
+   "itens_brutos": 66,
+   "itens_unicos": 48,
    "completa": true,
    "novos": 19,
    "descartes_filtro": 3
@@ -20012,23 +20052,23 @@
   "triagem": {
    "executada": true,
    "na_fila": 19,
-   "passaram_passo1": 14,
-   "lidas_passo2": 14,
-   "eventos_extraidos": 13,
+   "passaram_passo1": 12,
+   "lidas_passo2": 12,
+   "eventos_extraidos": 10,
    "eventos_decididos": 5,
    "pendentes": 0,
-   "custo_rodada_usd": 0.068841,
-   "chamadas": 20,
+   "custo_rodada_usd": 0.039608,
+   "chamadas": 15,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.009231,
-    "claude-sonnet-5-5": 0.05961
+    "claude-haiku-5-5": 0.006747,
+    "claude-sonnet-5-5": 0.032861
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.3309,
-  "mes_usd": 10.3934,
+  "hoje_usd": 0.3705,
+  "mes_usd": 10.4331,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
