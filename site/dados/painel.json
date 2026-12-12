@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T07:33:22-03:00",
+ "gerado_em": "2026-12-12T08:03:13-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -2523,6 +2523,85 @@
    ]
   },
   {
+   "id": "46fc91aafc23",
+   "secao": "desastres",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Rio Apa desaloja famílias e danifica BR-060 em Bela Vista (MS)",
+   "resumo": "Após 87,1 mm de chuva em 24 horas, o Rio Apa subiu mais de seis metros em Bela Vista e três famílias saíram de casa na Baixa do Corinthiano. O aterro da BR-060 no Córrego Machorra foi danificado, com interdição parcial, e a aldeia Pirakuá corre risco de ficar isolada.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Bela Vista",
+   "uf": "MS",
+   "cod_ibge": "5002100",
+   "lat": -21.9346,
+   "lon": -56.5384,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Apa",
+   "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-11T17:00:03-03:00",
+   "atualizado_em": "2026-12-12T08:03:03-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Chuva provoca erosão sob ponte e interdita pista",
+     "veiculo": "MS Notícias",
+     "url": "https://www.msnoticias.com.br/interior-mato-grosso-sul/2026/12/12/chuva-provoca-erosao-sob-ponte-e-interdita-pista.html",
+     "publicado_rss": "2026-12-12T10:26:00+00:00",
+     "visto_em": "2026-12-12T08:00:05-03:00",
+     "evidencia": "Bela Vista decretou situação de emergência de Nível II nas áreas urbanas e rurais afetadas pelas chuvas."
+    },
+    {
+     "titulo": "Rio Apa sobe mais de 6 metros e Bela Vista prepara abrigos para famílias",
+     "veiculo": "Fronteira News",
+     "url": "http://fronteiranews.com/rio-apa-sobe-mais-de-6-metros-e-bela-vista-prepara-abrigos-para-familias/",
+     "publicado_rss": "2026-12-12T03:23:35+00:00",
+     "visto_em": "2026-12-12T07:00:06-03:00",
+     "evidencia": "O Rio Apa subiu mais de seis metros nesta sexta-feira (11), após novas chuvas atingirem o município na fronteira com o Paraguai."
+    },
+    {
+     "titulo": "Rio Apa sobe mais de seis metros e escolas de Bela Vista serão abrigo para moradores",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/noticias/rio-apa-sobe-mais-de-6-metros-e-bela-vista-prepara-abrigos-para-familias/",
+     "publicado_rss": "2026-12-12T00:30:00+00:00",
+     "visto_em": "2026-12-11T22:00:03-03:00",
+     "evidencia": "O Rio Apa subiu mais de seis metros nesta sexta-feira (11), após novas chuvas atingirem o município na fronteira com o Paraguai."
+    },
+    {
+     "titulo": "Cheia do Rio Apa deixa moradores desalojados e compromete trecho da BR-060",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/cheia-do-rio-apa-deixa-moradores-desalojados-e-compromete-trecho-da-br-060",
+     "publicado_rss": "2026-12-11T20:33:00+00:00",
+     "visto_em": "2026-12-11T18:00:03-03:00",
+     "evidencia": "A cheia do Rio Apa obrigou três famílias da região da Baixa do Corinthiano, em Bela Vista (MS), a deixarem suas casas nesta sexta-feira (11)."
+    },
+    {
+     "titulo": "Após chuva de 87,1 mm, Rio Apa sobe mais de seis metros e ameaça transbordar em Bela Vista",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/apos-chuva-de-871-mm-rio-apa-sobe-mais-de-seis-metros-e-ameaca-transbordar-em-bela-vista/",
+     "publicado_rss": "2026-12-11T18:33:26+00:00",
+     "visto_em": "2026-12-11T17:00:03-03:00",
+     "evidencia": null
+    }
+   ]
+  },
+  {
    "id": "3e0e173348a3",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -3033,77 +3112,6 @@
      "publicado_rss": "2026-12-02T21:33:51+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "O levantamento aponta ainda que 23 municípios sergipanos têm decreto de situação de emergência por seca ou estiagem."
-    }
-   ]
-  },
-  {
-   "id": "46fc91aafc23",
-   "secao": "desastres",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do Rio Apa desaloja famílias e danifica BR-060 em Bela Vista (MS)",
-   "resumo": "Após 87,1 mm de chuva em 24 horas, o Rio Apa subiu mais de seis metros em Bela Vista e três famílias saíram de casa na Baixa do Corinthiano. O aterro da BR-060 no Córrego Machorra foi danificado, com interdição parcial, e a aldeia Pirakuá corre risco de ficar isolada.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Bela Vista",
-   "uf": "MS",
-   "cod_ibge": "5002100",
-   "lat": -21.9346,
-   "lon": -56.5384,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Apa",
-   "data_evento": "2026-12-11",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-11T17:00:03-03:00",
-   "atualizado_em": "2026-12-12T07:04:39-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Rio Apa sobe mais de 6 metros e Bela Vista prepara abrigos para famílias",
-     "veiculo": "Fronteira News",
-     "url": "http://fronteiranews.com/rio-apa-sobe-mais-de-6-metros-e-bela-vista-prepara-abrigos-para-familias/",
-     "publicado_rss": "2026-12-12T03:23:35+00:00",
-     "visto_em": "2026-12-12T07:00:06-03:00",
-     "evidencia": "O Rio Apa subiu mais de seis metros nesta sexta-feira (11), após novas chuvas atingirem o município na fronteira com o Paraguai."
-    },
-    {
-     "titulo": "Rio Apa sobe mais de seis metros e escolas de Bela Vista serão abrigo para moradores",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/noticias/rio-apa-sobe-mais-de-6-metros-e-bela-vista-prepara-abrigos-para-familias/",
-     "publicado_rss": "2026-12-12T00:30:00+00:00",
-     "visto_em": "2026-12-11T22:00:03-03:00",
-     "evidencia": "O Rio Apa subiu mais de seis metros nesta sexta-feira (11), após novas chuvas atingirem o município na fronteira com o Paraguai."
-    },
-    {
-     "titulo": "Cheia do Rio Apa deixa moradores desalojados e compromete trecho da BR-060",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/cheia-do-rio-apa-deixa-moradores-desalojados-e-compromete-trecho-da-br-060",
-     "publicado_rss": "2026-12-11T20:33:00+00:00",
-     "visto_em": "2026-12-11T18:00:03-03:00",
-     "evidencia": "A cheia do Rio Apa obrigou três famílias da região da Baixa do Corinthiano, em Bela Vista (MS), a deixarem suas casas nesta sexta-feira (11)."
-    },
-    {
-     "titulo": "Após chuva de 87,1 mm, Rio Apa sobe mais de seis metros e ameaça transbordar em Bela Vista",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/apos-chuva-de-871-mm-rio-apa-sobe-mais-de-seis-metros-e-ameaca-transbordar-em-bela-vista/",
-     "publicado_rss": "2026-12-11T18:33:26+00:00",
-     "visto_em": "2026-12-11T17:00:03-03:00",
-     "evidencia": null
     }
    ]
   },
@@ -10946,6 +10954,53 @@
      "publicado_rss": "2026-12-08T12:57:00+00:00",
      "visto_em": "2026-12-08T10:30:05-03:00",
      "evidencia": "O Governo Federal reconheceu a situação de emergência por estiagem em quatro municípios de Alagoas."
+    }
+   ]
+  },
+  {
+   "id": "487a915c0fcf",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falhas no sistema da Sanepar deixam regiões de Londrina e Cambé sem água",
+   "resumo": "Falhas em equipamentos do abastecimento, identificadas na sexta (11) após quedas de energia, afetam regiões de Londrina e Cambé (PR). A Sanepar envia caminhões-pipa a hospitais e unidades de saúde e não informou prazo para a normalização completa.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Londrina",
+   "uf": "PR",
+   "cod_ibge": "4113700",
+   "lat": -23.5143,
+   "lon": -51.1104,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-12",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-12T08:00:05-03:00",
+   "atualizado_em": "2026-12-12T08:03:09-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Falhas no sistema de abastecimento deixam regiões de Londrina e Cambé sem água neste sábado (12)",
+     "veiculo": "CBN Londrina",
+     "url": "https://cbnlondrina.com.br/materias/falhas-no-sistema-de-abastecimento-deixam-regioes-de-londrina-e-cambe-sem-agua-neste-sabado-12",
+     "publicado_rss": "2026-12-12T10:33:00+00:00",
+     "visto_em": "2026-12-12T08:00:05-03:00",
+     "evidencia": "Segundo a Companhia de Saneamento do Paraná (Sanepar), falhas em equipamentos do sistema de abastecimento foram identificadas na sexta-feira (11), depois de quedas no fornecimento de energia elétrica na região."
     }
    ]
   },
@@ -19890,18 +19945,18 @@
   }
  ],
  "contagem": {
-  "publicados": 214,
+  "publicados": 215,
   "em_acompanhamento": 29,
   "aguardando": 67
  },
  "rodada": {
-  "ultima_rodada": "2026-12-12T07:30:07-03:00",
+  "ultima_rodada": "2026-12-12T08:00:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 16,
-   "itens_unicos": 15,
+   "itens_brutos": 18,
+   "itens_unicos": 16,
    "completa": true,
    "novos": 4,
    "descartes_filtro": 0
@@ -19909,23 +19964,23 @@
   "triagem": {
    "executada": true,
    "na_fila": 4,
-   "passaram_passo1": 3,
-   "lidas_passo2": 3,
+   "passaram_passo1": 2,
+   "lidas_passo2": 2,
    "eventos_extraidos": 2,
    "eventos_decididos": 1,
    "pendentes": 0,
-   "custo_rodada_usd": 0.019665,
-   "chamadas": 5,
+   "custo_rodada_usd": 0.019393,
+   "chamadas": 4,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.003037,
-    "claude-sonnet-5-5": 0.016628
+    "claude-haiku-5-5": 0.001815,
+    "claude-sonnet-5-5": 0.017578
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.0601,
-  "mes_usd": 10.1226,
+  "hoje_usd": 0.0795,
+  "mes_usd": 10.142,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
