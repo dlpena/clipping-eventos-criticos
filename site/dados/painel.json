@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T15:33:49-03:00",
+ "gerado_em": "2026-12-12T16:02:21-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -10809,49 +10809,73 @@
    ]
   },
   {
-   "id": "6c9fb27f770d",
+   "id": "f370f71e00aa",
    "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Amajari, Uiramutã e Iracema (RR) decretam emergência por estiagem",
-   "resumo": "Os três municípios de Roraima decretaram situação de emergência por falta de chuva, em decretos publicados em 9 de dezembro, com validade de 180 dias em Amajari e de 90 dias em Uiramutã e Iracema. Os decretos citam queda no nível de rios, igarapés e poços e comprometimento do abastecimento de água, principalmente em comunidades rurais e vicinais.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Amajari",
-   "uf": "RR",
-   "cod_ibge": "1400027",
-   "lat": 3.7329,
-   "lon": -62.437,
-   "localizacao": "município",
-   "corpo_hidrico": null,
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rios de MS passam das cotas de alerta e emergência, com Miranda a 729 cm",
+   "resumo": "Boletim do Imasul de 9 de dezembro aponta o Rio Miranda a 729 cm, acima da cota de emergência de 700 cm, e os rios Aquidauana, Pardo e Taquari acima da cota de alerta ou perto dela. O Rio Dourados está a 390 cm, perto da cota de emergência de 400 cm, e o Cemtec prevê continuidade de temporais.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": null,
+   "uf": "MS",
+   "cod_ibge": null,
+   "lat": -21.1878,
+   "lon": -54.4729,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Rio Miranda",
    "data_evento": "2026-12-09",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
     "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
+    "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
     "evacuacao": false,
-    "cota": "nao_informada",
+    "cota": "alerta",
     "abastecimento_interrompido": false,
-    "alerta": "nenhum"
+    "alerta": "risco_localizado"
    },
-   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-09T15:34:05-03:00",
+   "primeiro_visto_em": "2026-12-10T07:00:04-03:00",
+   "atualizado_em": "2026-12-12T16:02:12-03:00",
    "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
+   "n_fontes": 4,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 2,
    "fontes": [
     {
-     "titulo": "Três municípios de Roraima decretam emergência por falta de chuva",
-     "veiculo": "Roraima 1",
-     "url": "https://roraima1.com.br/tres-municipios-de-roraima-decretam-emergencia-por-falta-de-chuva/",
-     "publicado_rss": "2026-12-09T12:00:54+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "Em Amajari, a prefeitura atribui a estiagem aos efeitos do El Niño e aponta queda no nível de rios, igarapés, poços e reservatórios."
+     "titulo": "Rio Miranda ultrapassa cota de emergência e volta a subir em MS",
+     "veiculo": "Campo Grande News",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdVQ4SkN1TVhHMjcwVy1jblo0VTAzTl9aYjRqNjRHSnNNTHdXZ1hiWUREU3hwbG5HLW02T094ek9VRGdrODhQNnlDbmxtcmd0eDVPNGhfekUzRGR2b0ZnVU1MLWhMSWduMWNCWjRlSmd4aVFNT3Zjc2dFSndBcFRVNmxQRHZoMjRUbWNvYkNkTE5ZckUtTktuMk54dWxuc19Dak9VWmc2RUY4a3NwU2RlUVJB?oc=5",
+     "publicado_rss": "2026-12-12T18:36:00+00:00",
+     "visto_em": "2026-12-12T16:00:06-03:00",
+     "evidencia": "Rio Miranda ultrapassa cota de emergência e volta a subir em MS"
+    },
+    {
+     "titulo": "Rio Miranda permanece acima da cota de emergência e outros três rios preocupam em MS",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/11/rio-miranda-cota-emergencia-nivel-rios-ms/",
+     "publicado_rss": "2026-12-11T21:35:40+00:00",
+     "visto_em": "2026-12-11T19:00:03-03:00",
+     "evidencia": "O Rio Miranda permanece 20 centímetros acima da cota de emergência, apesar da redução registrada nos últimos dias."
+    },
+    {
+     "titulo": "Rios de MS seguem em alerta e rio Miranda permanece acima da cota de emergência",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/rios-ms-seguem-alerta-rio-miranda-permanece-acima-cota-emergencia/",
+     "publicado_rss": "2026-12-11T17:10:00+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "Rios de MS seguem em alerta e rio Miranda permanece acima da cota de emergência"
+    },
+    {
+     "titulo": "Níveis dos rios em MS sobem e geram alerta para inundações e alagamentos",
+     "veiculo": "Mauá Agora",
+     "url": "https://mauaagora.com.br/2026/12/09/niveis-dos-rios-em-ms-sobem-e-geram-alerta-para-inundacoes-e-alagamentos/",
+     "publicado_rss": "2026-12-10T01:06:40+00:00",
+     "visto_em": "2026-12-10T07:00:04-03:00",
+     "evidencia": "Rio Miranda: Registrou 729 centímetros, superando a cota de emergência, que é de 700 centímetros."
     }
    ]
   },
@@ -12637,69 +12661,6 @@
      "publicado_rss": "2026-12-11T21:41:24+00:00",
      "visto_em": "2026-12-11T19:30:03-03:00",
      "evidencia": "Durante um forte temporal em Goiânia nesta sexta-feira (11), uma escola teve o telhado arrancado, ruas ficaram alagadas e houve registro de queda de granizo."
-    }
-   ]
-  },
-  {
-   "id": "f370f71e00aa",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rios de MS passam das cotas de alerta e emergência, com Miranda a 729 cm",
-   "resumo": "Boletim do Imasul de 9 de dezembro aponta o Rio Miranda a 729 cm, acima da cota de emergência de 700 cm, e os rios Aquidauana, Pardo e Taquari acima da cota de alerta ou perto dela. O Rio Dourados está a 390 cm, perto da cota de emergência de 400 cm, e o Cemtec prevê continuidade de temporais.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": null,
-   "uf": "MS",
-   "cod_ibge": null,
-   "lat": -21.1878,
-   "lon": -54.4729,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "Rio Miranda",
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-10T07:00:04-03:00",
-   "atualizado_em": "2026-12-11T19:04:03-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Rio Miranda permanece acima da cota de emergência e outros três rios preocupam em MS",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/11/rio-miranda-cota-emergencia-nivel-rios-ms/",
-     "publicado_rss": "2026-12-11T21:35:40+00:00",
-     "visto_em": "2026-12-11T19:00:03-03:00",
-     "evidencia": "O Rio Miranda permanece 20 centímetros acima da cota de emergência, apesar da redução registrada nos últimos dias."
-    },
-    {
-     "titulo": "Rios de MS seguem em alerta e rio Miranda permanece acima da cota de emergência",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/rios-ms-seguem-alerta-rio-miranda-permanece-acima-cota-emergencia/",
-     "publicado_rss": "2026-12-11T17:10:00+00:00",
-     "visto_em": "2026-12-11T16:30:07-03:00",
-     "evidencia": "Rios de MS seguem em alerta e rio Miranda permanece acima da cota de emergência"
-    },
-    {
-     "titulo": "Níveis dos rios em MS sobem e geram alerta para inundações e alagamentos",
-     "veiculo": "Mauá Agora",
-     "url": "https://mauaagora.com.br/2026/12/09/niveis-dos-rios-em-ms-sobem-e-geram-alerta-para-inundacoes-e-alagamentos/",
-     "publicado_rss": "2026-12-10T01:06:40+00:00",
-     "visto_em": "2026-12-10T07:00:04-03:00",
-     "evidencia": "Rio Miranda: Registrou 729 centímetros, superando a cota de emergência, que é de 700 centímetros."
     }
    ]
   },
@@ -16190,6 +16151,61 @@
    ]
   },
   {
+   "id": "2611fe3c709a",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada rompe aterro e interdita estrada rural NV-28 em Naviraí (MS)",
+   "resumo": "A enxurrada de 9 de dezembro rompeu o aterro da estrada NV-28, na zona rural de Naviraí, abriu uma cratera e interrompeu totalmente o tráfego. A prefeitura não tem prazo para liberar a via, e a recuperação só começa quando o tempo melhorar.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Naviraí",
+   "uf": "MS",
+   "cod_ibge": "5005707",
+   "lat": -23.0225,
+   "lon": -54.0257,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-10T07:30:05-03:00",
+   "atualizado_em": "2026-12-12T16:02:06-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Fortes chuvas causam alagamentos e interditam totalmente quatro trechos da BR-163 em MS",
+     "veiculo": "Hoje Cidades",
+     "url": "https://hojecidades.com.br/fortes-chuvas-causam-alagamentos-e-interditam-totalmente-quatro-trechos-da-br-163-em-ms/",
+     "publicado_rss": "2026-12-12T18:51:13+00:00",
+     "visto_em": "2026-12-12T16:00:06-03:00",
+     "evidencia": "O trânsito na BR-163 está totalmente interditado em quatro pontos da região sul de Mato Grosso do Sul devido a alagamentos provocados pelas fortes chuvas."
+    },
+    {
+     "titulo": "Estrada NV-28 é interditada em Naviraí depois que chuva rompe aterro na zona rural",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/navirai-estrada-nv-28-interditada-chuva-aterro/",
+     "publicado_rss": "2026-12-10T10:09:10+00:00",
+     "visto_em": "2026-12-10T07:30:05-03:00",
+     "evidencia": "A enxurrada rompeu o aterro da pista no trecho entre as fazendas Novo Rumo e Santa Umbelina, abriu uma cratera e danificou as tubulações de drenagem."
+    }
+   ]
+  },
+  {
    "id": "f6db27144ce3",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -18689,53 +18705,6 @@
    ]
   },
   {
-   "id": "2611fe3c709a",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada rompe aterro e interdita estrada rural NV-28 em Naviraí (MS)",
-   "resumo": "A enxurrada de 9 de dezembro rompeu o aterro da estrada NV-28, na zona rural de Naviraí, abriu uma cratera e interrompeu totalmente o tráfego. A prefeitura não tem prazo para liberar a via, e a recuperação só começa quando o tempo melhorar.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Naviraí",
-   "uf": "MS",
-   "cod_ibge": "5005707",
-   "lat": -23.0225,
-   "lon": -54.0257,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-10T07:30:05-03:00",
-   "atualizado_em": "2026-12-10T10:04:22-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Estrada NV-28 é interditada em Naviraí depois que chuva rompe aterro na zona rural",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/navirai-estrada-nv-28-interditada-chuva-aterro/",
-     "publicado_rss": "2026-12-10T10:09:10+00:00",
-     "visto_em": "2026-12-10T07:30:05-03:00",
-     "evidencia": "A enxurrada rompeu o aterro da pista no trecho entre as fazendas Novo Rumo e Santa Umbelina, abriu uma cratera e danificou as tubulações de drenagem."
-    }
-   ]
-  },
-  {
    "id": "3a6009bf16ef",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -19842,62 +19811,15 @@
      "evidencia": "Em 2 de outubro, a gestão municipal decretou situação de emergência pelo quarto ano consecutivo."
     }
    ]
-  },
-  {
-   "id": "edc9e7f444a8",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Estiagem salga poços e compromete água na ilha João Pilatos, em Ananindeua (PA)",
-   "resumo": "A estiagem prolongada deixou salobra a água dos poços da ilha João Pilatos, em Ananindeua, e afetou a produção agrícola. O governo federal reconheceu em 23 de novembro a situação de emergência no município, onde a seca pode atingir 14.672 pessoas.",
-   "gravidade": 3,
-   "urgencia": "acompanhamento",
-   "municipio": "Ananindeua",
-   "uf": "PA",
-   "cod_ibge": "1500800",
-   "lat": -1.3341,
-   "lon": -48.3835,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-01",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-09T15:35:06-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Estiagem deixa água dos poços salgada na ilha de João Pilatos, em Ananindeua",
-     "veiculo": "O Liberal",
-     "url": "https://www.oliberal.com/ananindeua/estiagem-deixa-agua-dos-pocos-salgada-na-ilha-de-joao-pilatos-em-ananindeua-1.1201145",
-     "publicado_rss": "2026-12-09T12:09:16+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "A estiagem prolongada tem comprometido o abastecimento de água, prejudicado a produção agrícola e aumentado o risco de incêndios na maior ilha do município."
-    }
-   ]
   }
  ],
  "contagem": {
-  "publicados": 210,
-  "em_acompanhamento": 23,
+  "publicados": 208,
+  "em_acompanhamento": 22,
   "aguardando": 62
  },
  "rodada": {
-  "ultima_rodada": "2026-12-12T15:30:05-03:00",
+  "ultima_rodada": "2026-12-12T16:00:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
@@ -19905,29 +19827,29 @@
    "itens_brutos": 34,
    "itens_unicos": 26,
    "completa": true,
-   "novos": 9,
-   "descartes_filtro": 5
+   "novos": 6,
+   "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 9,
+   "na_fila": 6,
    "passaram_passo1": 4,
    "lidas_passo2": 4,
-   "eventos_extraidos": 4,
-   "eventos_decididos": 4,
+   "eventos_extraidos": 3,
+   "eventos_decididos": 1,
    "pendentes": 0,
-   "custo_rodada_usd": 0.056899,
-   "chamadas": 9,
+   "custo_rodada_usd": 0.015312,
+   "chamadas": 6,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.003464,
-    "claude-sonnet-5-5": 0.053435
+    "claude-haiku-5-5": 0.002186,
+    "claude-sonnet-5-5": 0.013126
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.4748,
-  "mes_usd": 10.5374,
+  "hoje_usd": 0.4902,
+  "mes_usd": 10.5527,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
