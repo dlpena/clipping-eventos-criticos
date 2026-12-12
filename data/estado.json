@@ -1,32 +1,30 @@
 {
- "ultima_rodada": "2026-12-11T22:00:03-03:00",
- "janela_horas": 2,
- "ultima_coleta_completa": "2026-12-11T21:30:03-03:00",
- "duracao_s": 251,
+ "ultima_rodada": "2026-12-11T22:30:04-03:00",
+ "janela_horas": 3,
+ "ultima_coleta_completa": "2026-12-11T22:30:04-03:00",
+ "duracao_s": 191,
  "coleta": {
-  "janela_horas": 2,
-  "buscas": 34,
-  "itens_brutos": 37,
-  "itens_unicos": 29,
-  "completa": false,
+  "janela_horas": 3,
+  "buscas": 35,
+  "itens_brutos": 61,
+  "itens_unicos": 47,
+  "completa": true,
   "novos": 7,
-  "descartes_filtro": 4
+  "descartes_filtro": 3
  },
  "triagem": {
   "executada": true,
   "na_fila": 7,
-  "passaram_passo1": 3,
-  "lidas_passo2": 3,
-  "eventos_extraidos": 3,
+  "passaram_passo1": 2,
+  "lidas_passo2": 2,
+  "eventos_extraidos": 2,
   "eventos_decididos": 0,
   "pendentes": 0,
-  "custo_rodada_usd": 0.002718,
-  "chamadas": 4,
+  "custo_rodada_usd": 0.002897,
+  "chamadas": 3,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.002718
+   "claude-haiku-5-5": 0.002897
   }
  },
- "avisos": [
-  "busca 'barragem \"nível de emergência\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
- ]
+ "avisos": []
 }
