@@ -1085,16 +1085,16 @@
    "rompimento_de_barragem": false,
    "risco_de_rompimento": false,
    "evacuacao": false,
-   "cota": "alerta",
+   "cota": "nao_informada",
    "abastecimento_interrompido": false,
    "alerta": "nenhum"
   },
   "gravidade": 3,
   "urgencia": "imediata",
-  "resumo": "O Paraíba do Sul subiu mais de 20 cm na manhã de sábado (12), transbordou em trecho da Avenida Argemiro de Paula Coutinho e causou retorno de água pela drenagem, com cota de 3,88 m. Furnas reduz a vazão do Funil e a Defesa Civil espera queda gradual ao longo da tarde, se não houver novas chuvas fortes a montante.",
-  "titulo": "Rio Paraíba do Sul transborda em trecho da Avenida Argemiro de Paula Coutinho, em Barra Mansa (RJ)",
+  "resumo": "O rio subiu mais de 20 cm na manhã de sábado (12), chegando a 3,88 m de cota, e transbordou na Avenida Argemiro de Paula Coutinho, com retorno de água pela drenagem na Estamparia. Furnas reduz a vazão da Represa do Funil e a Defesa Civil monitora o nível.",
+  "titulo": "Paraíba do Sul transborda em trecho do Centro de Barra Mansa (RJ)",
   "primeiro_visto_em": "2026-12-12T16:30:05-03:00",
-  "atualizado_em": "2026-12-12T16:33:32-03:00",
+  "atualizado_em": "2026-12-12T17:03:23-03:00",
   "fontes": [
    {
     "id": "26c9a77a505b",
@@ -1106,14 +1106,129 @@
     "visto_em": "2026-12-12T16:30:05-03:00",
     "evidencia": "provocando o transbordamento em um trecho da Avenida Argemiro de Paula Coutinho, no Centro, e o retorno de água pelo sistema de drenagem em pontos do município",
     "tem_texto": true
+   },
+   {
+    "id": "0cf2e50e406c",
+    "titulo": "Elevação do Paraíba do Sul provoca pontos de transbordamento em Barra Mansa",
+    "veiculo": "A Voz da Cidade",
+    "site": "https://avozdacidade.com",
+    "url": "https://avozdacidade.com/wp/elevacao-do-paraiba-do-sul-provoca-pontos-de-transbordamento-em-barra-mansa/",
+    "publicado_rss": "2026-12-12T19:32:27+00:00",
+    "visto_em": "2026-12-12T17:00:06-03:00",
+    "evidencia": "A situação provocou transbordamento em um trecho da Avenida Argemiro de Paula Coutinho, no Centro",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-12T16:33:44-03:00",
+   "em": "2026-12-12T17:03:41-03:00",
    "publicar": true,
-   "motivo": "A notícia, do dia 12/12/2026, descreve um fato ocorrido: o Paraíba do Sul transbordou em trecho da avenida no Centro de Barra Mansa, com retorno de água pela drenagem e cota em 3,88 m. Há impacto local e boletim da Defesa Civil. A previsão é de queda ao longo da tarde. O texto não fala em desabrigados nem em decreto, então a gravidade é 3. É um evento distinto dos deslizamentos de 06/12 (evento 1), embora ambos ocorram em Barra Mansa.",
+   "motivo": "Os dois veículos relatam fato ocorrido hoje (12/12): transbordamento do Paraíba do Sul em trecho de avenida no Centro de Barra Mansa e retorno de água pela drenagem, com Defesa Civil monitorando. O impacto é local, sem desabrigados, decreto ou vítimas, e a vazão está sendo reduzida, então a gravidade é 3 e não 4. É outro acontecimento em relação ao evento 1, que trata de deslizamentos em rodovias desde 06/12.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "6ccdf08768ae",
+  "chave": "deslizamento|3518404",
+  "secao": "desastres",
+  "tipo_evento": "deslizamento",
+  "municipio": "Guaratinguetá",
+  "uf": "SP",
+  "cod_ibge": "3518404",
+  "lat": -22.7935,
+  "lon": -45.2328,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Paraitinga",
+  "data_evento": "2026-12-11",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "aviso_meteorologico"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "A chuva entre a noite de 11/12 e a manhã de 12/12 provocou deslizamentos em Guaratinguetá, inundações em sete localidades de Cunha com moradores ilhados na zona rural e transbordamento do Rio Paraitinga em São Luiz do Paraitinga. A Defesa Civil não registra feridos, desalojados nem desabrigados até a última atualização.",
+  "titulo": "Chuva causa deslizamentos em Guaratinguetá e inundações em Cunha (SP)",
+  "primeiro_visto_em": "2026-12-12T17:00:06-03:00",
+  "atualizado_em": "2026-12-12T17:03:09-03:00",
+  "fontes": [
+   {
+    "id": "62b1269bd520",
+    "titulo": "Chuva em Guaratinguetá e Cunha: deslizamentos, estradas fechadas e moradores ilhados",
+    "veiculo": "Metrovale Notícias",
+    "site": "https://metrovalenoticias.com.br",
+    "url": "https://metrovalenoticias.com.br/noticias/chuva-guaratingueta-cunha-deslizamentos-moradores-ilhados-sao-luiz-paraitinga/",
+    "publicado_rss": "2026-12-12T19:44:38+00:00",
+    "visto_em": "2026-12-12T17:00:06-03:00",
+    "evidencia": "A chuva entre a noite de sexta-feira (11) e a manhã deste sábado (12) provocou deslizamentos de terra em Guaratinguetá, deixou moradores ilhados na zona rural de Cunha e fez o Rio Paraitinga transbordar em São Luiz do Paraitinga, segundo a Defesa Civil.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-12T17:03:38-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fatos ocorridos entre 11 e 12/12/2026, segundo a Defesa Civil: deslizamentos em Guaratinguetá, inundações em sete localidades de Cunha com moradores ilhados e transbordamento do Rio Paraitinga em São Luiz do Paraitinga. O impacto é local, sem feridos nem desalojados, o que sustenta gravidade 3. O aviso de chuva para o fim de semana é só previsão e não foi usado para elevar a gravidade. Não é o mesmo acontecimento de nenhum evento publicado, pois a lista trata de outras cidades e de datas anteriores.",
    "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "d70abe86e5e5",
+  "chave": "seca|1400456",
+  "secao": "agua_barragens",
+  "tipo_evento": "seca_estiagem",
+  "municipio": "Pacaraima",
+  "uf": "RR",
+  "cod_ibge": "1400456",
+  "lat": 4.1685,
+  "lon": -60.8394,
+  "localizacao": "município",
+  "corpo_hidrico": "igarapé Sargento Ávila",
+  "data_evento": "2026-12-11",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "situacao_de_emergencia",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "acompanhamento",
+  "resumo": "14 dos 15 municípios de Roraima decretaram situação de emergência por estiagem, e nove têm reconhecimento federal, com portarias no DOU de 10 e 11 de dezembro. Em Pacaraima, a redução do igarapé Sargento Ávila, responsável por cerca de 60% da produção para abastecimento urbano, afeta nove bairros.",
+  "titulo": "Estiagem leva 14 municípios de Roraima à emergência; Pacaraima tem nove bairros afetados",
+  "primeiro_visto_em": "2026-12-12T17:00:06-03:00",
+  "atualizado_em": "2026-12-12T17:03:29-03:00",
+  "fontes": [
+   {
+    "id": "4d4b6c6033a9",
+    "titulo": "VEJA: seca atinge 14 municípios de Roraima e nove têm situação de emergência reconhecida pelo Governo Federal",
+    "veiculo": "Imediato Online",
+    "site": "https://imediato.ncnews.com.br",
+    "url": "https://imediato.ncnews.com.br/2026/12/12/seca-atinge-14-municipios-emerge/",
+    "publicado_rss": "2026-12-12T19:47:54+00:00",
+    "visto_em": "2026-12-12T17:00:06-03:00",
+    "evidencia": "A estiagem já levou 14 dos 15 municípios de Roraima a decretarem situação de emergência.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-12T17:03:45-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta estiagem real e em curso em Roraima: 14 dos 15 municípios decretaram emergência, nove com reconhecimento federal por portarias do DOU de 10 e 11/12, dentro das 72 horas. Em Pacaraima, a queda do igarapé Sargento Ávila compromete o abastecimento de nove bairros. Há evento muito semelhante já publicado (nº 4, sobre os nove reconhecimentos), mas esta ficha foca em Pacaraima e no quadro estadual; como o enfoque e o município diferem, não trato como o mesmo evento.",
+   "gravidade_primeiro_leitor": 4
   }
  }
 ]
