@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T12:03:44-03:00",
+ "gerado_em": "2026-12-12T12:34:34-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,77 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "1df1c759ad83",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Miranda (MS) decreta calamidade pública por 180 dias após cheia do Rio Miranda",
+   "resumo": "A Prefeitura de Miranda decretou calamidade pública por 180 dias após chuvas e alagamentos que danificaram pontes, estradas vicinais e lavouras. O Rio Miranda chegou a 7,29 m na quarta (9), acima da cota de emergência, e há previsão de novas pancadas na bacia até sábado (12).",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Miranda",
+   "uf": "MS",
+   "cod_ibge": "5005608",
+   "lat": -20.1212,
+   "lon": -56.5962,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Miranda",
+   "data_evento": "2026-12-10",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "calamidade_publica",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-11T07:00:07-03:00",
+   "atualizado_em": "2026-12-12T12:34:34-03:00",
+   "outros_locais": null,
+   "n_fontes": 4,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Porto Murtinho enfrenta novas interdições e Miranda decreta Estado de calamidade",
+     "veiculo": "diariodigital.com.br",
+     "url": "https://www.diariodigital.com.br/porto-murtinho-enfrenta-novas-interdicoes-e-miranda-decreta-estado-de-calamidade",
+     "publicado_rss": "2026-12-12T13:51:00+00:00",
+     "visto_em": "2026-12-12T12:30:05-03:00",
+     "evidencia": "Porto Murtinho enfrenta novas interdições e Miranda decreta Estado de calamidade"
+    },
+    {
+     "titulo": "Sobe para 22 o número de cidades de MS com decretos de emergência ou calamidade pública",
+     "veiculo": "Notícias Agrícolas",
+     "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/432936-sobe-para-22-o-numero-de-cidades-de-ms-com-decretos-de-emergencia-ou-calamidade-publica.html",
+     "publicado_rss": "2026-12-11T18:11:59+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "O número de municípios de Mato Grosso do Sul em situação de emergência ou calamidade pública chegou a 22 após a publicação, nesta sexta-feira (11), do decreto de calamidade em Miranda."
+    },
+    {
+     "titulo": "Sobe para 22 o número de cidades em situação de emergência ou calamidade pelas chuvas",
+     "veiculo": "Fátima em Dia",
+     "url": "https://fatimaemdia.com.br/noticia/44839/sobe-para-22-o-numero-de-cidades-em-situacao-emergencia-ou-calamidade-pelas-chuvas/amp",
+     "publicado_rss": "2026-12-11T12:35:55+00:00",
+     "visto_em": "2026-12-11T11:00:06-03:00",
+     "evidencia": "Com decreto de calamidade pública no município de Miranda, publicado nesta sexta-feira (11), subiu para 22 o número de cidades em emergência ou calamidade em Mato Grosso do Sul, apenas entre novembro e dezembro."
+    },
+    {
+     "titulo": "Miranda decreta calamidade pública por chuvas, com rio acima da cota de emergência",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/meio-ambiente/miranda-calamidade-publica-chuvas-rio-cota-emergencia-decreto-4812/",
+     "publicado_rss": "2026-12-11T09:46:06+00:00",
+     "visto_em": "2026-12-11T07:00:07-03:00",
+     "evidencia": "Na quarta-feira (9), véspera da assinatura, o Rio Miranda chegou a 7,29 metros, 29 centímetros acima da cota de emergência."
+    }
+   ]
+  },
   {
    "id": "908f75d680cc",
    "secao": "agua_barragens",
@@ -1047,69 +1118,6 @@
      "publicado_rss": "2026-12-11T21:02:22+00:00",
      "visto_em": "2026-12-11T18:30:04-03:00",
      "evidencia": "Um homem de 32 anos morreu depois de ser atingido por um raio na faixa de areia em Praia Grande, no litoral de São Paulo"
-    }
-   ]
-  },
-  {
-   "id": "1df1c759ad83",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Miranda (MS) decreta calamidade pública por 180 dias após cheia do Rio Miranda",
-   "resumo": "A Prefeitura de Miranda decretou calamidade pública por 180 dias após chuvas e alagamentos que danificaram pontes, estradas vicinais e lavouras. O Rio Miranda chegou a 7,29 m na quarta (9), acima da cota de emergência, e há previsão de novas pancadas na bacia até sábado (12).",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Miranda",
-   "uf": "MS",
-   "cod_ibge": "5005608",
-   "lat": -20.1212,
-   "lon": -56.5962,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Miranda",
-   "data_evento": "2026-12-10",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "calamidade_publica",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-11T07:00:07-03:00",
-   "atualizado_em": "2026-12-11T17:06:03-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Sobe para 22 o número de cidades de MS com decretos de emergência ou calamidade pública",
-     "veiculo": "Notícias Agrícolas",
-     "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/432936-sobe-para-22-o-numero-de-cidades-de-ms-com-decretos-de-emergencia-ou-calamidade-publica.html",
-     "publicado_rss": "2026-12-11T18:11:59+00:00",
-     "visto_em": "2026-12-11T16:30:07-03:00",
-     "evidencia": "O número de municípios de Mato Grosso do Sul em situação de emergência ou calamidade pública chegou a 22 após a publicação, nesta sexta-feira (11), do decreto de calamidade em Miranda."
-    },
-    {
-     "titulo": "Sobe para 22 o número de cidades em situação de emergência ou calamidade pelas chuvas",
-     "veiculo": "Fátima em Dia",
-     "url": "https://fatimaemdia.com.br/noticia/44839/sobe-para-22-o-numero-de-cidades-em-situacao-emergencia-ou-calamidade-pelas-chuvas/amp",
-     "publicado_rss": "2026-12-11T12:35:55+00:00",
-     "visto_em": "2026-12-11T11:00:06-03:00",
-     "evidencia": "Com decreto de calamidade pública no município de Miranda, publicado nesta sexta-feira (11), subiu para 22 o número de cidades em emergência ou calamidade em Mato Grosso do Sul, apenas entre novembro e dezembro."
-    },
-    {
-     "titulo": "Miranda decreta calamidade pública por chuvas, com rio acima da cota de emergência",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/meio-ambiente/miranda-calamidade-publica-chuvas-rio-cota-emergencia-decreto-4812/",
-     "publicado_rss": "2026-12-11T09:46:06+00:00",
-     "visto_em": "2026-12-11T07:00:07-03:00",
-     "evidencia": "Na quarta-feira (9), véspera da assinatura, o Rio Miranda chegou a 7,29 metros, 29 centímetros acima da cota de emergência."
     }
    ]
   },
@@ -2559,14 +2567,30 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-07T09:30:05-03:00",
-   "atualizado_em": "2026-12-12T12:03:07-03:00",
+   "atualizado_em": "2026-12-12T12:34:20-03:00",
    "outros_locais": null,
-   "n_fontes": 29,
-   "n_veiculos": 16,
+   "n_fontes": 31,
+   "n_veiculos": 17,
    "fonte_unica": false,
-   "com_evidencia": 29,
-   "com_texto": 28,
+   "com_evidencia": 31,
+   "com_texto": 30,
    "fontes": [
+    {
+     "titulo": "Chuva na região de Campinas causa alagamentos e interdita vias em cidades vizinhas",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/91020/chuva-na-regiao-de-campinas-causa-alagamentos-e-interdita-vias-em-cidades-vizinhas",
+     "publicado_rss": "2026-12-12T15:04:39+00:00",
+     "visto_em": "2026-12-12T12:30:05-03:00",
+     "evidencia": "A chuva que atingiu a região de Campinas na noite de sexta-feira (11) causou alagamentos em imóveis, quedas de árvores e interdições no trânsito."
+    },
+    {
+     "titulo": "Campinas contabiliza prejuízos causados pelas chuvas e fecha parques",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/sp/campinas-contabiliza-prejuizos-causados-pelas-chuvas-e-fecha-parques/",
+     "publicado_rss": "2026-12-12T15:18:48+00:00",
+     "visto_em": "2026-12-12T12:30:05-03:00",
+     "evidencia": "Apenas nesta sexta-feira (11), a Defesa Civil de Campinas contabilizou oito ocorrências, três alagamentos de imóveis, duas erosões e outras tres ocorrências de quedas de árvores."
+    },
     {
      "titulo": "Chuva alaga imóveis em Campinas e interdita trechos de avenida em Americana",
      "veiculo": "G1",
@@ -9047,605 +9071,6 @@
    ]
   },
   {
-   "id": "4420f53f43d5",
-   "secao": "desastres",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cantagalo (RJ) decreta situação de emergência após enchente",
-   "resumo": "A Prefeitura de Cantagalo decretou situação de emergência de nível II, válida por 180 dias, após fortes chuvas e enchente. A Defesa Civil de Nova Friburgo apoia o mapeamento de áreas de risco e a avaliação dos danos, e não há balanço oficial de afetados.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Cantagalo",
-   "uf": "RJ",
-   "cod_ibge": "3301108",
-   "lat": -21.8684,
-   "lon": -42.3339,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-08T11:30:06-03:00",
-   "atualizado_em": "2026-12-09T12:06:07-03:00",
-   "outros_locais": [],
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Cantagalo e Cordeiro decretam situação de emergência após temporais",
-     "veiculo": "O Dia",
-     "url": "https://odia.ig.com.br/cantagalo/2026/12/7329758-cantagalo-e-cordeiro-decretam-situacao-de-emergencia-apos-temporais.html",
-     "publicado_rss": "2026-12-08T18:33:53+00:00",
-     "visto_em": "2026-12-08T16:00:06-03:00",
-     "evidencia": "Em atualização divulgada nesta terça-feira (8), a Prefeitura informou que foram contabilizadas 23 ocorrências de quedas de barreiras e deslizamentos em diferentes localidades."
-    },
-    {
-     "titulo": "Defesa Civil de Nova Friburgo auxilia Cantagalo após enchente",
-     "veiculo": "Serra News",
-     "url": "https://www.serranewsrj.com.br/2026/12/defesa-civil-de-nova-friburgo-auxilia-cantagalo-apos-enchente.html",
-     "publicado_rss": "2026-12-08T14:04:56+00:00",
-     "visto_em": "2026-12-08T11:30:06-03:00",
-     "evidencia": "A Prefeitura de Cantagalo decretou situação de emergência de nível II."
-    }
-   ]
-  },
-  {
-   "id": "475c08c0896d",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Alagamentos atingem 70% da área urbana de Porto Murtinho (MS) e governo libera R$ 256 mil",
-   "resumo": "Temporais provocaram alagamentos em cerca de 70% da área urbana de Porto Murtinho, com oito bairros atingidos e dezenas de famílias fora de casa. O Ministério da Integração e do Desenvolvimento Regional liberou R$ 256.776,15 para ações emergenciais de Defesa Civil, em portaria publicada em 8 de dezembro.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Porto Murtinho",
-   "uf": null,
-   "cod_ibge": null,
-   "lat": null,
-   "lon": null,
-   "localizacao": "sem localização",
-   "corpo_hidrico": null,
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-08T17:00:05-03:00",
-   "atualizado_em": "2026-12-09T12:05:44-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Governo federal libera R$ 256 mil para Porto Murtinho após alagamentos atingirem 70% da cidade",
-     "veiculo": "Primeira Página",
-     "url": "https://primeirapagina.com.br/infraestrutura/governo-federal-libera-r-256-mil-para-porto-murtinho-apos-alagamentos-atingirem-70-da-cidade/",
-     "publicado_rss": "2026-12-08T19:25:00+00:00",
-     "visto_em": "2026-12-08T17:00:05-03:00",
-     "evidencia": "A liberação ocorre após uma sequência de temporais que provocou alagamentos em aproximadamente 70% da área urbana de Porto Murtinho."
-    }
-   ]
-  },
-  {
-   "id": "c4301e7cf7fc",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Bahia homologa emergência por estiagem na zona rural de Muquém do São Francisco",
-   "resumo": "O governo da Bahia homologou, em decreto publicado em 12 de dezembro, a situação de emergência por estiagem na zona rural de Muquém do São Francisco, declarada pelo município em 19 de novembro. O decreto vale por 180 dias, com efeitos retroativos a 23 de novembro.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Muquém do São Francisco",
-   "uf": "BA",
-   "cod_ibge": "2922250",
-   "lat": -12.2118,
-   "lon": -43.4987,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-12",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-12T08:30:06-03:00",
-   "atualizado_em": "2026-12-12T08:34:25-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Governo da Bahia homologa emergência por estiagem na zona rural de Muquém do São Francisco",
-     "veiculo": "atlaspublico.com.br",
-     "url": "https://atlaspublico.com.br/estados/ba/noticias/governo-da-bahia-homologa-emergencia-por-estiagem-na-zona-110192",
-     "publicado_rss": "2026-12-12T10:30:35+00:00",
-     "visto_em": "2026-12-12T08:30:06-03:00",
-     "evidencia": "O governador Jerônimo Rodrigues homologou a situação de emergência na zona rural de Muquém do São Francisco, em razão dos danos causados pela estiagem."
-    }
-   ]
-  },
-  {
-   "id": "77a6cce9e74e",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Roraima tem nove municípios com emergência por estiagem reconhecida pelo Governo Federal",
-   "resumo": "Portarias publicadas no DOU entre 10 e 11 de dezembro incluíram Caroebe, Mucajaí e Rorainópolis entre os nove municípios de Roraima com emergência por estiagem reconhecida pela União. Os decretos citam queda dos rios e igarapés, dificuldades no abastecimento de água e perdas agropecuárias; 14 das 15 cidades do estado decretaram emergência.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": null,
-   "uf": "RR",
-   "cod_ibge": null,
-   "lat": 2.3915,
-   "lon": -60.9294,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "rios Jauaperi, Xeruini, Anauá e Branco; igarapé Sargento Ávila",
-   "data_evento": "2026-12-11",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-12T07:30:07-03:00",
-   "atualizado_em": "2026-12-12T07:33:11-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Roraima tem nove municípios com emergência por estiagem reconhecida pelo Governo Federal",
-     "veiculo": "Folha BV",
-     "url": "https://www.folhabv.com.br/cotidiano/roraima-tem-nove-municipios-com-emergencia-por-estiagem-reconhecida-pelo-governo-federal/",
-     "publicado_rss": "2026-12-12T10:00:00+00:00",
-     "visto_em": "2026-12-12T07:30:07-03:00",
-     "evidencia": "Roraima tem nove municípios com situação de emergência por estiagem reconhecida pelo Governo Federal."
-    }
-   ]
-  },
-  {
-   "id": "03bbc1ac9d13",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Estiagem inviabiliza captação e Caern suspende cobrança em Equador, Ipueira e Ouro Branco (RN)",
-   "resumo": "A Caern suspendeu o faturamento de água e esgoto em Equador, Ipueira e Ouro Branco, no Seridó potiguar, porque a queda de nível dos açudes Mamão e Martelo e a baixa vazão dos poços inviabilizaram a captação. O governo estadual prepara perfuração de poços e abastecimento por carros-pipa.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Equador",
-   "uf": "RN",
-   "cod_ibge": "2403400",
-   "lat": -6.882,
-   "lon": -36.6661,
-   "localizacao": "município",
-   "corpo_hidrico": "Açude Mamão",
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-11T19:33:16-03:00",
-   "outros_locais": [
-    "Equador, Ipueira e Ouro Branco"
-   ],
-   "n_fontes": 10,
-   "n_veiculos": 9,
-   "fonte_unica": false,
-   "com_evidencia": 10,
-   "com_texto": 10,
-   "fontes": [
-    {
-     "titulo": "Pedro Neto reúne equipe, enfrenta crise hídrica e se fortalece no cenário político de Equador-RN",
-     "veiculo": "Blog Jair Sampaio",
-     "url": "https://www.jairsampaio.com/pedro-neto-reune-equipe-enfrenta-crise-hidrica-e-se-fortalece-no-cenario-politico-de-equador/",
-     "publicado_rss": "2026-12-11T22:02:07+00:00",
-     "visto_em": "2026-12-11T19:30:03-03:00",
-     "evidencia": "O prefeito interino de Equador, Pedro Neto, realizou uma reunião de alinhamento com sua equipe de gestão para definir estratégias e ações de enfrentamento à crise hídrica que atinge o município."
-    },
-    {
-     "titulo": "Alerta: Caern suspende faturamento em três municípios do Seridó devido à escassez de água",
-     "veiculo": "Blog do Ismael Medeiros",
-     "url": "https://ismaelmedeiros.com.br/alerta-caern-suspende-faturamento-em-tres-municipios-do-serido-devido-a-escassez-de-agua/",
-     "publicado_rss": "2026-12-11T08:58:59+00:00",
-     "visto_em": "2026-12-11T07:00:07-03:00",
-     "evidencia": "Em Ouro Branco, a baixa vazão dos poços responsáveis pelo abastecimento inviabilizou a continuidade da operação do sistema da Caern."
-    },
-    {
-     "titulo": "Caern suspende cobrança de água e esgoto em três cidades do Seridó após agravamento da seca",
-     "veiculo": "Portal N10",
-     "url": "https://portaln10.com.br/meio-ambiente-clima/caern-suspende-cobranca-agua-esgoto-equador-ipueira-ouro-branco-359518/",
-     "publicado_rss": "2026-12-10T04:05:27+00:00",
-     "visto_em": "2026-12-10T07:00:04-03:00",
-     "evidencia": "Em Equador, a redução do volume do Açude Mamão inviabilizou a captação, levando à busca por poços e abastecimento rural por carros-pipa."
-    },
-    {
-     "titulo": "Caern suspende faturamento em três municípios do Seridó devido à escassez de água",
-     "veiculo": "DeFato.com",
-     "url": "https://defato.com/estado/130188/caern-suspende-faturamento-em-trs-municpios-do-serid-devido-escassez-de-gua",
-     "publicado_rss": "2026-12-09T16:11:03+00:00",
-     "visto_em": "2026-12-09T13:30:07-03:00",
-     "evidencia": "Em Equador, a redução do volume de água do Açude Mamão, manancial responsável pelo abastecimento do município, comprometeu o fornecimento à população."
-    },
-    {
-     "titulo": "Caern suspende cobrança de água em três municípios do Seridó devido à crise hídrica",
-     "veiculo": "Tribuna do Norte",
-     "url": "https://tribunadonorte.com.br/rio-grande-do-norte/caern-suspende-cobranca-de-agua-em-tres-municipios-do-serido-devido-a-crise-hidrica/",
-     "publicado_rss": "2026-12-09T13:29:47+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "Em Ouro Branco, a baixa vazão dos poços utilizados no abastecimento tornou inviável a continuidade da operação do sistema da Caern."
-    },
-    {
-     "titulo": "Caern suspende cobrança de contas de água em Equador, Ipueira e Ouro Branco devido à estiagem",
-     "veiculo": "Blog do Ismael Medeiros",
-     "url": "https://ismaelmedeiros.com.br/caern-suspende-cobranca-de-contas-de-agua-em-equador-ipueira-e-ouro-branco-devido-a-estiagem/",
-     "publicado_rss": "2026-12-09T13:18:39+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "A medida foi adotada após avaliações técnicas apontarem a inviabilidade de captação de água nos mananciais responsáveis pelo abastecimento dessas cidades."
-    },
-    {
-     "titulo": "Caern suspende cobrança de água em três cidades do Seridó atingidas pela seca",
-     "veiculo": "Agora RN",
-     "url": "https://agorarn.com.br/rn/caern-suspende-cobranca-agua-tres-cidades-serido-seca/",
-     "publicado_rss": "2026-12-09T13:23:29+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "A medida foi anunciada após a redução do volume dos reservatórios e da vazão de poços inviabilizar o fornecimento pela companhia nos três municípios."
-    },
-    {
-     "titulo": "Caern suspende cobrança de água em três municípios do Seridó potiguar",
-     "veiculo": "RN News",
-     "url": "https://rnnews.com.br/caern-suspende-cobranca-de-agua-em-tres-municipios-do-serido-potiguar/",
-     "publicado_rss": "2026-12-09T12:40:22+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "A Companhia de Águas e Esgotos do Rio Grande do Norte (Caern) suspendeu, a partir de dezembro, o faturamento das contas de água e esgoto nos municípios de Equador, Ipueira e Ouro Branco"
-    },
-    {
-     "titulo": "Caern suspende cobrança de água em três municípios do Seridó por causa da estiagem",
-     "veiculo": "Portal Diário do RN",
-     "url": "https://diariodorn.com.br/caern-suspende-cobranca-de-agua-em-tres-municipios-do-serido-por-causa-da-estiagem/",
-     "publicado_rss": "2026-12-09T11:35:53+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "A medida foi adotada diante da escassez de água nos mananciais e da impossibilidade de manter a captação para abastecer os municípios."
-    },
-    {
-     "titulo": "Cobrança de conta de água é suspensa em três municípios do Seridó potiguar",
-     "veiculo": "BNews RN",
-     "url": "https://www.bnewsrn.com.br/noticias/cidades/cobranca-de-conta-de-agua-e-suspensa-em-tres-municipios-do-serido-potiguar.html",
-     "publicado_rss": "2026-12-09T12:01:43+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "Equador, a redução do volume de água do Açude Mamão, manancial responsável pelo abastecimento do município, comprometeu o fornecimento à população."
-    }
-   ]
-  },
-  {
-   "id": "4d173802bb10",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Estiagem mantém 55 dos 62 municípios do Amazonas em emergência e queimadas crescem 166%",
-   "resumo": "A estiagem mantém 55 dos 62 municípios do Amazonas em situação de emergência, e o governo estadual aponta 170.233 famílias afetadas. Os focos de queimadas somaram 722 em novembro, contra 271 no mesmo mês de 2025, com Parintins na liderança (90 focos), segundo o Inpe.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Parintins",
-   "uf": "AM",
-   "cod_ibge": "1303403",
-   "lat": -2.6881,
-   "lon": -56.8546,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T15:30:07-03:00",
-   "atualizado_em": "2026-12-11T17:04:56-03:00",
-   "outros_locais": [],
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Rios da Amazônia entram na temporada de chuvas com níveis até 3 m abaixo do normal",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/brasil/2026/12/11/rios-da-amazonia-entram-na-temporada-de-chuvas-com-niveis-ate-3-m-abaixo-do-normal",
-     "publicado_rss": "2026-12-11T18:00:07+00:00",
-     "visto_em": "2026-12-11T16:30:07-03:00",
-     "evidencia": "Segundo dados da Defesa Civil de novembro, 50 dos 62 municípios do Amazonas estavam em situação de emergência por causa da estiagem."
-    },
-    {
-     "titulo": "Rios da Amazônia ficam até 3 metros abaixo do nível normal e ameaçam transporte na região",
-     "veiculo": "MT HOJE",
-     "url": "https://www.mthoje.com.br/geral/id-743325/rios_da_amazonia_ficam_ate_3_metros_abaixo_do_nivel_normal_e_ameacam_transporte_na_regiao",
-     "publicado_rss": "2026-12-11T14:21:49+00:00",
-     "visto_em": "2026-12-11T11:30:07-03:00",
-     "evidencia": "Segundo dados da Defesa Civil de novembro, 50 dos 62 municípios do Amazonas estavam em situação de emergência por causa da estiagem."
-    },
-    {
-     "titulo": "Rios da amazônia entram na temporada de chuvas com níveis até 3 metros abaixo do normal",
-     "veiculo": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/ambiente/2026/12/rios-da-amazonia-entram-na-temporada-de-chuvas-com-niveis-ate-3-metros-abaixo-do-normal.shtml",
-     "publicado_rss": "2026-12-11T07:00:00+00:00",
-     "visto_em": "2026-12-11T07:00:07-03:00",
-     "evidencia": "Segundo dados da Defesa Civil de novembro, 50 dos 62 municípios do Amazonas estavam em situação de emergência por causa da estiagem."
-    },
-    {
-     "titulo": "Queimadas no Amazonas crescem 166% em novembro de 2026 segundo dados do Inpe",
-     "veiculo": "Paraná Urgente",
-     "url": "https://www.paranaurgente.com.br/noticia/queimadas-no-amazonas-crescem-166-em-novembro-de-2026-segundo-dados-do-inpe",
-     "publicado_rss": "2026-12-09T17:36:00+00:00",
-     "visto_em": "2026-12-09T15:30:07-03:00",
-     "evidencia": "O cenário é agravado pela estiagem, que mantém 55 dos 62 municípios do estado em situação de emergência."
-    }
-   ]
-  },
-  {
-   "id": "db41eb997584",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Governo federal reconhece emergência por estiagem em Acará e outras quatro cidades do Pará",
-   "resumo": "O Ministério da Integração reconheceu em 9 de dezembro situação de emergência por estiagem em Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra. Baião e Itaituba tiveram reconhecimento por incêndio florestal, e as prefeituras ficam aptas a pedir recursos federais para defesa civil.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Acará",
-   "uf": "PA",
-   "cod_ibge": "1500206",
-   "lat": -2.0354,
-   "lon": -48.4115,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T20:30:06-03:00",
-   "atualizado_em": "2026-12-11T13:33:23-03:00",
-   "outros_locais": [
-    "Acará; Medicilândia; Nova Esperança do Piriá; Oeiras do Pará; Salvaterra; Baião; Itaituba; Vitória do Xingu",
-    "múltiplos (8 municípios reconhecidos, incluindo Acará, Medicilândia, Baião e Itaituba)",
-    "Oeiras do Pará",
-    "Acará e outros sete municípios"
-   ],
-   "n_fontes": 14,
-   "n_veiculos": 13,
-   "fonte_unica": false,
-   "com_evidencia": 14,
-   "com_texto": 13,
-   "fontes": [
-    {
-     "titulo": "Emergência no Pará: 109 municípios afetados por estiagem e incêndios florestais",
-     "veiculo": "Metrô News Jornal",
-     "url": "https://metronews.com.br/emergencia-no-para-109-municipios-afetados-por-estiagem-e-incendios-florestais/",
-     "publicado_rss": "2026-12-11T16:05:00+00:00",
-     "visto_em": "2026-12-11T13:30:06-03:00",
-     "evidencia": "Recentemente, 109 municípios do Pará foram declarados em estado de emergência devido à estiagem e aos incêndios florestais."
-    },
-    {
-     "titulo": "Governo federal destina R$ 81 mi para apoio humanitário no Pará",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/11/governo-aporta-r-813-mi-para-agua-higiene-roupas-e-colchoes-para-o-para/",
-     "publicado_rss": "2026-12-11T10:15:07+00:00",
-     "visto_em": "2026-12-11T07:30:05-03:00",
-     "evidencia": "Até esta quinta-feira (10/12), o Pará contabilizava 109 municípios com reconhecimento federal da situação de emergência vigente em razão de desastres relacionados à estiagem e aos incêndios florestais."
-    },
-    {
-     "titulo": "Governo libera R$ 81,3 milhões para municípios do Pará atingidos por incêndios",
-     "veiculo": "Rede Onda Digital",
-     "url": "https://redeondadigital.com.br/brasil/governo-libera-r-813-milhoes-para-municipios-do-para-atingidos-por-incendios",
-     "publicado_rss": "2026-12-11T01:40:00+00:00",
-     "visto_em": "2026-12-11T07:00:07-03:00",
-     "evidencia": "Atualmente, 109 municípios paraenses possuem reconhecimento federal de situação de emergência em razão dos desastres."
-    },
-    {
-     "titulo": "Governo Federal Reconhece Emergência Em Oito Municípios Do Pará",
-     "veiculo": "portalgurupi.com.br",
-     "url": "https://portalgurupi.com.br/governo-federal-reconhece-emergencia-em-oito-municipios-do-para/",
-     "publicado_rss": "2026-12-10T20:14:24+00:00",
-     "visto_em": "2026-12-10T17:30:06-03:00",
-     "evidencia": "Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra tiveram a situação de emergência reconhecida por estiagem."
-    },
-    {
-     "titulo": "Oeiras do Pará e Salvaterra, no Marajó, têm situação de emergência reconhecida pelo Governo Federal",
-     "veiculo": "notícia marajó",
-     "url": "https://noticiamarajo.com.br/home/oeiras-do-para-e-salvaterra-no-marajo-tem-situacao-de-emergencia-reconhecida-pelo-governo-federal/",
-     "publicado_rss": "2026-12-10T14:32:04+00:00",
-     "visto_em": "2026-12-10T12:00:05-03:00",
-     "evidencia": "Oeiras do Pará e Salvaterra, no Arquipélago do Marajó, tiveram a situação de emergência reconhecida pelo Governo Federal nesta quarta-feira (9), em razão da estiagem."
-    },
-    {
-     "titulo": "Mais oito cidades do Pará entram em situação de emergência por seca, fogo e infestações",
-     "veiculo": "Pará Terra Boa",
-     "url": "https://www.paraterraboa.com/meio-ambiente/mais-oito-cidades-do-para-entram-em-situacao-de-emergencia-por-seca-fogo-e-infestacoes/",
-     "publicado_rss": "2026-12-10T13:55:20+00:00",
-     "visto_em": "2026-12-10T11:00:05-03:00",
-     "evidencia": "Baião e Itaituba obtiveram o reconhecimento federal de situação de emergência por causa de incêndio florestal."
-    },
-    {
-     "titulo": "Governo federal reconhece mais oito cidades do Pará afetadas por desastres",
-     "veiculo": "Portal do Marcos Santos",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVXBtYUh6Wl9SUHJFRzV1SndhQ0tTZGEzWnMzbjA2VFR6THVhdEx1eXJ1R0FuTjFhQmN5UTZOTEJTcWZzZjlMSlQtRU15Zk03U1NFVWphdkhkQk9YNUEzT2VuX2tJLVdRNS1zQjZjOGxvdzlrTmlWZlBUbkdzYlJOdndsbXozaDhWOVdWYTFGVHZLY29Sem9Ld040cWZIWEhkM0t5RUtZdzAyR05SaXdZYU5HSGdESDM5b2RBRXNTZkQ4dw?oc=5",
-     "publicado_rss": "2026-12-10T13:14:32+00:00",
-     "visto_em": "2026-12-10T10:30:04-03:00",
-     "evidencia": "Governo federal reconhece mais oito cidades do Pará afetadas por desastres"
-    },
-    {
-     "titulo": "Governo Federal Reconhece Emergência Em Mais Oito Municípios Do Pará",
-     "veiculo": "Portal & TV Gurupi",
-     "url": "https://portalgurupi.com.br/governo-federal-reconhece-emergencia-em-mais-oito-municipios-do-para/",
-     "publicado_rss": "2026-12-10T12:10:52+00:00",
-     "visto_em": "2026-12-10T09:30:05-03:00",
-     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu, nesta quarta-feira (9), a situação de emergência em mais oito municípios do Pará afetados por diferentes desastres."
-    },
-    {
-     "titulo": "Governo reconhece emergência em 8 cidades do Pará por desastres naturais e atinge marca de 109 municípios afetados",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/norte/pa/governo-reconhece-emergencia-em-8-cidades-do-para-por-desastres-naturais-e-atinge-marca-de-109-municipios-afetados/",
-     "publicado_rss": "2026-12-10T10:01:15+00:00",
-     "visto_em": "2026-12-10T07:30:05-03:00",
-     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu, nesta quarta-feira (9), a situação de emergência em mais oito municípios do Pará atingidos por desastres."
-    },
-    {
-     "titulo": "Governo reconhece situação de emergência em oito cidades do Pará |…",
-     "veiculo": "Gazeta News Guarulhos",
-     "url": "https://gazetanewsguarulhos.com.br/governo-reconhece-situacao-de-emergencia-em-oito-cidades-do-para/",
-     "publicado_rss": "2026-12-10T03:04:31+00:00",
-     "visto_em": "2026-12-10T07:00:04-03:00",
-     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional reconheceu a situação de emergência em oito cidades paraenses atingidas por desastres naturais."
-    },
-    {
-     "titulo": "Governo reconhece emergência em mais oito cidades do Pará afetadas por desastres",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/governo-reconhece-emergencia-em-mais-oito-cidades-do-para-afetadas-por-desastres-1.1771837",
-     "publicado_rss": "2026-12-09T23:48:45+00:00",
-     "visto_em": "2026-12-09T22:30:06-03:00",
-     "evidencia": "Os municípios com reconhecimento por estiagem são: Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra."
-    },
-    {
-     "titulo": "Ministério da Integração reconhece situação de emergência em mais oito municípios do Pará",
-     "veiculo": "Fato Paulista",
-     "url": "https://fatopaulista.com.br/emergencia-governo-reconhece-mais-oito-cidades-do-para-afetadas-por/",
-     "publicado_rss": "2026-12-10T00:03:38+00:00",
-     "visto_em": "2026-12-09T21:30:06-03:00",
-     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu nesta quarta-feira (9) a situação de emergência em mais oito cidades paraenses afetadas por desastres."
-    },
-    {
-     "titulo": "Governo reconhece emergência em oito municípios do Pará afetados por desastres",
-     "veiculo": "YacoNews",
-     "url": "https://yaconews.com/geral/emergencia-em-oito-cidades-do-para-por-desastres/",
-     "publicado_rss": "2026-12-09T23:55:45+00:00",
-     "visto_em": "2026-12-09T21:00:05-03:00",
-     "evidencia": "Já as cidades de Baião e Itaituba tiveram a situação de emergência reconhecida devido a ocorrências de incêndios florestais."
-    },
-    {
-     "titulo": "Governo reconhece mais oito cidades do Pará afetadas por desastres",
-     "veiculo": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres",
-     "publicado_rss": "2026-12-09T23:16:00+00:00",
-     "visto_em": "2026-12-09T20:30:06-03:00",
-     "evidencia": "Os municípios com reconhecimento por estiagem são: Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra."
-    }
-   ]
-  },
-  {
-   "id": "bdaf32fdece3",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Rios da Amazônia seguem até 3 metros abaixo do normal; 50 municípios do AM em emergência",
-   "resumo": "Seis pontos de hidrovias amazônicas ficaram abaixo da mediana histórica em novembro, três deles em situação de seca. O rio Madeira em Porto Velho (RO) fechou o mês com 3,60 m, ante 6,96 m normais, e 50 dos 62 municípios do Amazonas estavam em emergência por estiagem.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Porto Velho",
-   "uf": "RO",
-   "cod_ibge": "1100205",
-   "lat": -9.1536,
-   "lon": -64.3068,
-   "localizacao": "município",
-   "corpo_hidrico": "rios da Amazônia",
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "atencao",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-11T08:00:05-03:00",
-   "atualizado_em": "2026-12-11T11:35:19-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Rios da Amazônia começam temporada de chuvas com nível até 3 metros abaixo do normal",
-     "veiculo": "bra1.com.br",
-     "url": "https://www.bra1.com.br/geral/id-743326/rios_da_amazonia_comecam_temporada_de_chuvas_com_nivel_ate_3_metros_abaixo_do_normal",
-     "publicado_rss": "2026-12-11T14:21:51+00:00",
-     "visto_em": "2026-12-11T11:30:07-03:00",
-     "evidencia": "Segundo dados da Defesa Civil de novembro, 50 dos 62 municípios do Amazonas estavam em situação de emergência por causa da estiagem."
-    },
-    {
-     "titulo": "Mesmo com chegada das chuvas, rios da Amazônia estão mais de 3 metros abaixo do normal; Porto Velho preocupa",
-     "veiculo": "NCNews",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS2g4ekNmamFJMWdLRXFuanZHbXFlWVRKbTJrbzRkNEtHYWdpZ3JnQVAxQm0xeDdsQkVKM1RsN09RblpNNUxwek1wWXRxSEoyalRSSDd0OFowOGgyQ09oOXBSa1V2Z05NVENFVWYzeGF2ZC0zV3ZvWkl5R0NVNWIzTWdrTjJaZW1BNHVGbkYyQUFWc0FWV0t0TnNNd3M3YmRNYzVGdWg0QlVILUJLeF9IQlJCODFxV3FKNEpTT0lJNEttWTJGR3p4ODhjaXg5WnJWR3FDVzNIbw?oc=5",
-     "publicado_rss": "2026-12-11T10:24:03+00:00",
-     "visto_em": "2026-12-11T08:00:05-03:00",
-     "evidencia": "Mesmo com chegada das chuvas, rios da Amazônia estão mais de 3 metros abaixo do normal; Porto Velho preocupa"
-    }
-   ]
-  },
-  {
    "id": "0fa56c7cb3f1",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -9674,16 +9099,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:56:49-03:00",
-   "atualizado_em": "2026-12-11T11:35:01-03:00",
+   "atualizado_em": "2026-12-12T12:34:29-03:00",
    "outros_locais": [
     "Manaus"
    ],
-   "n_fontes": 65,
+   "n_fontes": 66,
    "n_veiculos": 47,
    "fonte_unica": false,
-   "com_evidencia": 65,
-   "com_texto": 65,
+   "com_evidencia": 66,
+   "com_texto": 66,
    "fontes": [
+    {
+     "titulo": "Rio Negro chega a 16,10 metros em Manaus, mas praia da Ponta Negra continua interditada",
+     "veiculo": "O Chefão da Notícia",
+     "url": "https://ochefaodanoticia.com.br/manaus/rio-negro-chega-a-1610-metros-em-manaus-mas-praia-da-ponta-negra-continua-interditada/",
+     "publicado_rss": "2026-12-12T15:11:22+00:00",
+     "visto_em": "2026-12-12T12:30:05-03:00",
+     "evidencia": "O rio Negro chegou à marca de 16,10 metros neste sábado (12/12), em Manaus, e apresenta sinais de recuperação após o período de vazante."
+    },
     {
      "titulo": "Após meses de seca, nível do rio começa a subir em Manaus e traz alívio para ribeirinhos",
      "veiculo": "AM POST",
@@ -10203,6 +9636,503 @@
      "publicado_rss": "2026-12-02T18:21:46+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "O nível do rio Negro atingiu 15,82 metros nesta quarta-feira (2/12)"
+    }
+   ]
+  },
+  {
+   "id": "c4301e7cf7fc",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Bahia homologa emergência por estiagem na zona rural de Muquém do São Francisco",
+   "resumo": "O governo da Bahia homologou, em decreto publicado em 12 de dezembro, a situação de emergência por estiagem na zona rural de Muquém do São Francisco, declarada pelo município em 19 de novembro. O decreto vale por 180 dias, com efeitos retroativos a 23 de novembro.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Muquém do São Francisco",
+   "uf": "BA",
+   "cod_ibge": "2922250",
+   "lat": -12.2118,
+   "lon": -43.4987,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-12",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-12T08:30:06-03:00",
+   "atualizado_em": "2026-12-12T08:34:25-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Governo da Bahia homologa emergência por estiagem na zona rural de Muquém do São Francisco",
+     "veiculo": "atlaspublico.com.br",
+     "url": "https://atlaspublico.com.br/estados/ba/noticias/governo-da-bahia-homologa-emergencia-por-estiagem-na-zona-110192",
+     "publicado_rss": "2026-12-12T10:30:35+00:00",
+     "visto_em": "2026-12-12T08:30:06-03:00",
+     "evidencia": "O governador Jerônimo Rodrigues homologou a situação de emergência na zona rural de Muquém do São Francisco, em razão dos danos causados pela estiagem."
+    }
+   ]
+  },
+  {
+   "id": "77a6cce9e74e",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Roraima tem nove municípios com emergência por estiagem reconhecida pelo Governo Federal",
+   "resumo": "Portarias publicadas no DOU entre 10 e 11 de dezembro incluíram Caroebe, Mucajaí e Rorainópolis entre os nove municípios de Roraima com emergência por estiagem reconhecida pela União. Os decretos citam queda dos rios e igarapés, dificuldades no abastecimento de água e perdas agropecuárias; 14 das 15 cidades do estado decretaram emergência.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": null,
+   "uf": "RR",
+   "cod_ibge": null,
+   "lat": 2.3915,
+   "lon": -60.9294,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "rios Jauaperi, Xeruini, Anauá e Branco; igarapé Sargento Ávila",
+   "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-12T07:30:07-03:00",
+   "atualizado_em": "2026-12-12T07:33:11-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Roraima tem nove municípios com emergência por estiagem reconhecida pelo Governo Federal",
+     "veiculo": "Folha BV",
+     "url": "https://www.folhabv.com.br/cotidiano/roraima-tem-nove-municipios-com-emergencia-por-estiagem-reconhecida-pelo-governo-federal/",
+     "publicado_rss": "2026-12-12T10:00:00+00:00",
+     "visto_em": "2026-12-12T07:30:07-03:00",
+     "evidencia": "Roraima tem nove municípios com situação de emergência por estiagem reconhecida pelo Governo Federal."
+    }
+   ]
+  },
+  {
+   "id": "03bbc1ac9d13",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Estiagem inviabiliza captação e Caern suspende cobrança em Equador, Ipueira e Ouro Branco (RN)",
+   "resumo": "A Caern suspendeu o faturamento de água e esgoto em Equador, Ipueira e Ouro Branco, no Seridó potiguar, porque a queda de nível dos açudes Mamão e Martelo e a baixa vazão dos poços inviabilizaram a captação. O governo estadual prepara perfuração de poços e abastecimento por carros-pipa.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Equador",
+   "uf": "RN",
+   "cod_ibge": "2403400",
+   "lat": -6.882,
+   "lon": -36.6661,
+   "localizacao": "município",
+   "corpo_hidrico": "Açude Mamão",
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
+   "atualizado_em": "2026-12-11T19:33:16-03:00",
+   "outros_locais": [
+    "Equador, Ipueira e Ouro Branco"
+   ],
+   "n_fontes": 10,
+   "n_veiculos": 9,
+   "fonte_unica": false,
+   "com_evidencia": 10,
+   "com_texto": 10,
+   "fontes": [
+    {
+     "titulo": "Pedro Neto reúne equipe, enfrenta crise hídrica e se fortalece no cenário político de Equador-RN",
+     "veiculo": "Blog Jair Sampaio",
+     "url": "https://www.jairsampaio.com/pedro-neto-reune-equipe-enfrenta-crise-hidrica-e-se-fortalece-no-cenario-politico-de-equador/",
+     "publicado_rss": "2026-12-11T22:02:07+00:00",
+     "visto_em": "2026-12-11T19:30:03-03:00",
+     "evidencia": "O prefeito interino de Equador, Pedro Neto, realizou uma reunião de alinhamento com sua equipe de gestão para definir estratégias e ações de enfrentamento à crise hídrica que atinge o município."
+    },
+    {
+     "titulo": "Alerta: Caern suspende faturamento em três municípios do Seridó devido à escassez de água",
+     "veiculo": "Blog do Ismael Medeiros",
+     "url": "https://ismaelmedeiros.com.br/alerta-caern-suspende-faturamento-em-tres-municipios-do-serido-devido-a-escassez-de-agua/",
+     "publicado_rss": "2026-12-11T08:58:59+00:00",
+     "visto_em": "2026-12-11T07:00:07-03:00",
+     "evidencia": "Em Ouro Branco, a baixa vazão dos poços responsáveis pelo abastecimento inviabilizou a continuidade da operação do sistema da Caern."
+    },
+    {
+     "titulo": "Caern suspende cobrança de água e esgoto em três cidades do Seridó após agravamento da seca",
+     "veiculo": "Portal N10",
+     "url": "https://portaln10.com.br/meio-ambiente-clima/caern-suspende-cobranca-agua-esgoto-equador-ipueira-ouro-branco-359518/",
+     "publicado_rss": "2026-12-10T04:05:27+00:00",
+     "visto_em": "2026-12-10T07:00:04-03:00",
+     "evidencia": "Em Equador, a redução do volume do Açude Mamão inviabilizou a captação, levando à busca por poços e abastecimento rural por carros-pipa."
+    },
+    {
+     "titulo": "Caern suspende faturamento em três municípios do Seridó devido à escassez de água",
+     "veiculo": "DeFato.com",
+     "url": "https://defato.com/estado/130188/caern-suspende-faturamento-em-trs-municpios-do-serid-devido-escassez-de-gua",
+     "publicado_rss": "2026-12-09T16:11:03+00:00",
+     "visto_em": "2026-12-09T13:30:07-03:00",
+     "evidencia": "Em Equador, a redução do volume de água do Açude Mamão, manancial responsável pelo abastecimento do município, comprometeu o fornecimento à população."
+    },
+    {
+     "titulo": "Caern suspende cobrança de água em três municípios do Seridó devido à crise hídrica",
+     "veiculo": "Tribuna do Norte",
+     "url": "https://tribunadonorte.com.br/rio-grande-do-norte/caern-suspende-cobranca-de-agua-em-tres-municipios-do-serido-devido-a-crise-hidrica/",
+     "publicado_rss": "2026-12-09T13:29:47+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "Em Ouro Branco, a baixa vazão dos poços utilizados no abastecimento tornou inviável a continuidade da operação do sistema da Caern."
+    },
+    {
+     "titulo": "Caern suspende cobrança de contas de água em Equador, Ipueira e Ouro Branco devido à estiagem",
+     "veiculo": "Blog do Ismael Medeiros",
+     "url": "https://ismaelmedeiros.com.br/caern-suspende-cobranca-de-contas-de-agua-em-equador-ipueira-e-ouro-branco-devido-a-estiagem/",
+     "publicado_rss": "2026-12-09T13:18:39+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "A medida foi adotada após avaliações técnicas apontarem a inviabilidade de captação de água nos mananciais responsáveis pelo abastecimento dessas cidades."
+    },
+    {
+     "titulo": "Caern suspende cobrança de água em três cidades do Seridó atingidas pela seca",
+     "veiculo": "Agora RN",
+     "url": "https://agorarn.com.br/rn/caern-suspende-cobranca-agua-tres-cidades-serido-seca/",
+     "publicado_rss": "2026-12-09T13:23:29+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "A medida foi anunciada após a redução do volume dos reservatórios e da vazão de poços inviabilizar o fornecimento pela companhia nos três municípios."
+    },
+    {
+     "titulo": "Caern suspende cobrança de água em três municípios do Seridó potiguar",
+     "veiculo": "RN News",
+     "url": "https://rnnews.com.br/caern-suspende-cobranca-de-agua-em-tres-municipios-do-serido-potiguar/",
+     "publicado_rss": "2026-12-09T12:40:22+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "A Companhia de Águas e Esgotos do Rio Grande do Norte (Caern) suspendeu, a partir de dezembro, o faturamento das contas de água e esgoto nos municípios de Equador, Ipueira e Ouro Branco"
+    },
+    {
+     "titulo": "Caern suspende cobrança de água em três municípios do Seridó por causa da estiagem",
+     "veiculo": "Portal Diário do RN",
+     "url": "https://diariodorn.com.br/caern-suspende-cobranca-de-agua-em-tres-municipios-do-serido-por-causa-da-estiagem/",
+     "publicado_rss": "2026-12-09T11:35:53+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "A medida foi adotada diante da escassez de água nos mananciais e da impossibilidade de manter a captação para abastecer os municípios."
+    },
+    {
+     "titulo": "Cobrança de conta de água é suspensa em três municípios do Seridó potiguar",
+     "veiculo": "BNews RN",
+     "url": "https://www.bnewsrn.com.br/noticias/cidades/cobranca-de-conta-de-agua-e-suspensa-em-tres-municipios-do-serido-potiguar.html",
+     "publicado_rss": "2026-12-09T12:01:43+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "Equador, a redução do volume de água do Açude Mamão, manancial responsável pelo abastecimento do município, comprometeu o fornecimento à população."
+    }
+   ]
+  },
+  {
+   "id": "4d173802bb10",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Estiagem mantém 55 dos 62 municípios do Amazonas em emergência e queimadas crescem 166%",
+   "resumo": "A estiagem mantém 55 dos 62 municípios do Amazonas em situação de emergência, e o governo estadual aponta 170.233 famílias afetadas. Os focos de queimadas somaram 722 em novembro, contra 271 no mesmo mês de 2025, com Parintins na liderança (90 focos), segundo o Inpe.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Parintins",
+   "uf": "AM",
+   "cod_ibge": "1303403",
+   "lat": -2.6881,
+   "lon": -56.8546,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T15:30:07-03:00",
+   "atualizado_em": "2026-12-11T17:04:56-03:00",
+   "outros_locais": [],
+   "n_fontes": 4,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Rios da Amazônia entram na temporada de chuvas com níveis até 3 m abaixo do normal",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/brasil/2026/12/11/rios-da-amazonia-entram-na-temporada-de-chuvas-com-niveis-ate-3-m-abaixo-do-normal",
+     "publicado_rss": "2026-12-11T18:00:07+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "Segundo dados da Defesa Civil de novembro, 50 dos 62 municípios do Amazonas estavam em situação de emergência por causa da estiagem."
+    },
+    {
+     "titulo": "Rios da Amazônia ficam até 3 metros abaixo do nível normal e ameaçam transporte na região",
+     "veiculo": "MT HOJE",
+     "url": "https://www.mthoje.com.br/geral/id-743325/rios_da_amazonia_ficam_ate_3_metros_abaixo_do_nivel_normal_e_ameacam_transporte_na_regiao",
+     "publicado_rss": "2026-12-11T14:21:49+00:00",
+     "visto_em": "2026-12-11T11:30:07-03:00",
+     "evidencia": "Segundo dados da Defesa Civil de novembro, 50 dos 62 municípios do Amazonas estavam em situação de emergência por causa da estiagem."
+    },
+    {
+     "titulo": "Rios da amazônia entram na temporada de chuvas com níveis até 3 metros abaixo do normal",
+     "veiculo": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/ambiente/2026/12/rios-da-amazonia-entram-na-temporada-de-chuvas-com-niveis-ate-3-metros-abaixo-do-normal.shtml",
+     "publicado_rss": "2026-12-11T07:00:00+00:00",
+     "visto_em": "2026-12-11T07:00:07-03:00",
+     "evidencia": "Segundo dados da Defesa Civil de novembro, 50 dos 62 municípios do Amazonas estavam em situação de emergência por causa da estiagem."
+    },
+    {
+     "titulo": "Queimadas no Amazonas crescem 166% em novembro de 2026 segundo dados do Inpe",
+     "veiculo": "Paraná Urgente",
+     "url": "https://www.paranaurgente.com.br/noticia/queimadas-no-amazonas-crescem-166-em-novembro-de-2026-segundo-dados-do-inpe",
+     "publicado_rss": "2026-12-09T17:36:00+00:00",
+     "visto_em": "2026-12-09T15:30:07-03:00",
+     "evidencia": "O cenário é agravado pela estiagem, que mantém 55 dos 62 municípios do estado em situação de emergência."
+    }
+   ]
+  },
+  {
+   "id": "db41eb997584",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Governo federal reconhece emergência por estiagem em Acará e outras quatro cidades do Pará",
+   "resumo": "O Ministério da Integração reconheceu em 9 de dezembro situação de emergência por estiagem em Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra. Baião e Itaituba tiveram reconhecimento por incêndio florestal, e as prefeituras ficam aptas a pedir recursos federais para defesa civil.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Acará",
+   "uf": "PA",
+   "cod_ibge": "1500206",
+   "lat": -2.0354,
+   "lon": -48.4115,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-09T20:30:06-03:00",
+   "atualizado_em": "2026-12-11T13:33:23-03:00",
+   "outros_locais": [
+    "Acará; Medicilândia; Nova Esperança do Piriá; Oeiras do Pará; Salvaterra; Baião; Itaituba; Vitória do Xingu",
+    "múltiplos (8 municípios reconhecidos, incluindo Acará, Medicilândia, Baião e Itaituba)",
+    "Oeiras do Pará",
+    "Acará e outros sete municípios"
+   ],
+   "n_fontes": 14,
+   "n_veiculos": 13,
+   "fonte_unica": false,
+   "com_evidencia": 14,
+   "com_texto": 13,
+   "fontes": [
+    {
+     "titulo": "Emergência no Pará: 109 municípios afetados por estiagem e incêndios florestais",
+     "veiculo": "Metrô News Jornal",
+     "url": "https://metronews.com.br/emergencia-no-para-109-municipios-afetados-por-estiagem-e-incendios-florestais/",
+     "publicado_rss": "2026-12-11T16:05:00+00:00",
+     "visto_em": "2026-12-11T13:30:06-03:00",
+     "evidencia": "Recentemente, 109 municípios do Pará foram declarados em estado de emergência devido à estiagem e aos incêndios florestais."
+    },
+    {
+     "titulo": "Governo federal destina R$ 81 mi para apoio humanitário no Pará",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/11/governo-aporta-r-813-mi-para-agua-higiene-roupas-e-colchoes-para-o-para/",
+     "publicado_rss": "2026-12-11T10:15:07+00:00",
+     "visto_em": "2026-12-11T07:30:05-03:00",
+     "evidencia": "Até esta quinta-feira (10/12), o Pará contabilizava 109 municípios com reconhecimento federal da situação de emergência vigente em razão de desastres relacionados à estiagem e aos incêndios florestais."
+    },
+    {
+     "titulo": "Governo libera R$ 81,3 milhões para municípios do Pará atingidos por incêndios",
+     "veiculo": "Rede Onda Digital",
+     "url": "https://redeondadigital.com.br/brasil/governo-libera-r-813-milhoes-para-municipios-do-para-atingidos-por-incendios",
+     "publicado_rss": "2026-12-11T01:40:00+00:00",
+     "visto_em": "2026-12-11T07:00:07-03:00",
+     "evidencia": "Atualmente, 109 municípios paraenses possuem reconhecimento federal de situação de emergência em razão dos desastres."
+    },
+    {
+     "titulo": "Governo Federal Reconhece Emergência Em Oito Municípios Do Pará",
+     "veiculo": "portalgurupi.com.br",
+     "url": "https://portalgurupi.com.br/governo-federal-reconhece-emergencia-em-oito-municipios-do-para/",
+     "publicado_rss": "2026-12-10T20:14:24+00:00",
+     "visto_em": "2026-12-10T17:30:06-03:00",
+     "evidencia": "Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra tiveram a situação de emergência reconhecida por estiagem."
+    },
+    {
+     "titulo": "Oeiras do Pará e Salvaterra, no Marajó, têm situação de emergência reconhecida pelo Governo Federal",
+     "veiculo": "notícia marajó",
+     "url": "https://noticiamarajo.com.br/home/oeiras-do-para-e-salvaterra-no-marajo-tem-situacao-de-emergencia-reconhecida-pelo-governo-federal/",
+     "publicado_rss": "2026-12-10T14:32:04+00:00",
+     "visto_em": "2026-12-10T12:00:05-03:00",
+     "evidencia": "Oeiras do Pará e Salvaterra, no Arquipélago do Marajó, tiveram a situação de emergência reconhecida pelo Governo Federal nesta quarta-feira (9), em razão da estiagem."
+    },
+    {
+     "titulo": "Mais oito cidades do Pará entram em situação de emergência por seca, fogo e infestações",
+     "veiculo": "Pará Terra Boa",
+     "url": "https://www.paraterraboa.com/meio-ambiente/mais-oito-cidades-do-para-entram-em-situacao-de-emergencia-por-seca-fogo-e-infestacoes/",
+     "publicado_rss": "2026-12-10T13:55:20+00:00",
+     "visto_em": "2026-12-10T11:00:05-03:00",
+     "evidencia": "Baião e Itaituba obtiveram o reconhecimento federal de situação de emergência por causa de incêndio florestal."
+    },
+    {
+     "titulo": "Governo federal reconhece mais oito cidades do Pará afetadas por desastres",
+     "veiculo": "Portal do Marcos Santos",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVXBtYUh6Wl9SUHJFRzV1SndhQ0tTZGEzWnMzbjA2VFR6THVhdEx1eXJ1R0FuTjFhQmN5UTZOTEJTcWZzZjlMSlQtRU15Zk03U1NFVWphdkhkQk9YNUEzT2VuX2tJLVdRNS1zQjZjOGxvdzlrTmlWZlBUbkdzYlJOdndsbXozaDhWOVdWYTFGVHZLY29Sem9Ld040cWZIWEhkM0t5RUtZdzAyR05SaXdZYU5HSGdESDM5b2RBRXNTZkQ4dw?oc=5",
+     "publicado_rss": "2026-12-10T13:14:32+00:00",
+     "visto_em": "2026-12-10T10:30:04-03:00",
+     "evidencia": "Governo federal reconhece mais oito cidades do Pará afetadas por desastres"
+    },
+    {
+     "titulo": "Governo Federal Reconhece Emergência Em Mais Oito Municípios Do Pará",
+     "veiculo": "Portal & TV Gurupi",
+     "url": "https://portalgurupi.com.br/governo-federal-reconhece-emergencia-em-mais-oito-municipios-do-para/",
+     "publicado_rss": "2026-12-10T12:10:52+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu, nesta quarta-feira (9), a situação de emergência em mais oito municípios do Pará afetados por diferentes desastres."
+    },
+    {
+     "titulo": "Governo reconhece emergência em 8 cidades do Pará por desastres naturais e atinge marca de 109 municípios afetados",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/norte/pa/governo-reconhece-emergencia-em-8-cidades-do-para-por-desastres-naturais-e-atinge-marca-de-109-municipios-afetados/",
+     "publicado_rss": "2026-12-10T10:01:15+00:00",
+     "visto_em": "2026-12-10T07:30:05-03:00",
+     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu, nesta quarta-feira (9), a situação de emergência em mais oito municípios do Pará atingidos por desastres."
+    },
+    {
+     "titulo": "Governo reconhece situação de emergência em oito cidades do Pará |…",
+     "veiculo": "Gazeta News Guarulhos",
+     "url": "https://gazetanewsguarulhos.com.br/governo-reconhece-situacao-de-emergencia-em-oito-cidades-do-para/",
+     "publicado_rss": "2026-12-10T03:04:31+00:00",
+     "visto_em": "2026-12-10T07:00:04-03:00",
+     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional reconheceu a situação de emergência em oito cidades paraenses atingidas por desastres naturais."
+    },
+    {
+     "titulo": "Governo reconhece emergência em mais oito cidades do Pará afetadas por desastres",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/governo-reconhece-emergencia-em-mais-oito-cidades-do-para-afetadas-por-desastres-1.1771837",
+     "publicado_rss": "2026-12-09T23:48:45+00:00",
+     "visto_em": "2026-12-09T22:30:06-03:00",
+     "evidencia": "Os municípios com reconhecimento por estiagem são: Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra."
+    },
+    {
+     "titulo": "Ministério da Integração reconhece situação de emergência em mais oito municípios do Pará",
+     "veiculo": "Fato Paulista",
+     "url": "https://fatopaulista.com.br/emergencia-governo-reconhece-mais-oito-cidades-do-para-afetadas-por/",
+     "publicado_rss": "2026-12-10T00:03:38+00:00",
+     "visto_em": "2026-12-09T21:30:06-03:00",
+     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu nesta quarta-feira (9) a situação de emergência em mais oito cidades paraenses afetadas por desastres."
+    },
+    {
+     "titulo": "Governo reconhece emergência em oito municípios do Pará afetados por desastres",
+     "veiculo": "YacoNews",
+     "url": "https://yaconews.com/geral/emergencia-em-oito-cidades-do-para-por-desastres/",
+     "publicado_rss": "2026-12-09T23:55:45+00:00",
+     "visto_em": "2026-12-09T21:00:05-03:00",
+     "evidencia": "Já as cidades de Baião e Itaituba tiveram a situação de emergência reconhecida devido a ocorrências de incêndios florestais."
+    },
+    {
+     "titulo": "Governo reconhece mais oito cidades do Pará afetadas por desastres",
+     "veiculo": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres",
+     "publicado_rss": "2026-12-09T23:16:00+00:00",
+     "visto_em": "2026-12-09T20:30:06-03:00",
+     "evidencia": "Os municípios com reconhecimento por estiagem são: Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra."
+    }
+   ]
+  },
+  {
+   "id": "bdaf32fdece3",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Rios da Amazônia seguem até 3 metros abaixo do normal; 50 municípios do AM em emergência",
+   "resumo": "Seis pontos de hidrovias amazônicas ficaram abaixo da mediana histórica em novembro, três deles em situação de seca. O rio Madeira em Porto Velho (RO) fechou o mês com 3,60 m, ante 6,96 m normais, e 50 dos 62 municípios do Amazonas estavam em emergência por estiagem.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Porto Velho",
+   "uf": "RO",
+   "cod_ibge": "1100205",
+   "lat": -9.1536,
+   "lon": -64.3068,
+   "localizacao": "município",
+   "corpo_hidrico": "rios da Amazônia",
+   "data_evento": null,
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "atencao",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-11T08:00:05-03:00",
+   "atualizado_em": "2026-12-11T11:35:19-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Rios da Amazônia começam temporada de chuvas com nível até 3 metros abaixo do normal",
+     "veiculo": "bra1.com.br",
+     "url": "https://www.bra1.com.br/geral/id-743326/rios_da_amazonia_comecam_temporada_de_chuvas_com_nivel_ate_3_metros_abaixo_do_normal",
+     "publicado_rss": "2026-12-11T14:21:51+00:00",
+     "visto_em": "2026-12-11T11:30:07-03:00",
+     "evidencia": "Segundo dados da Defesa Civil de novembro, 50 dos 62 municípios do Amazonas estavam em situação de emergência por causa da estiagem."
+    },
+    {
+     "titulo": "Mesmo com chegada das chuvas, rios da Amazônia estão mais de 3 metros abaixo do normal; Porto Velho preocupa",
+     "veiculo": "NCNews",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS2g4ekNmamFJMWdLRXFuanZHbXFlWVRKbTJrbzRkNEtHYWdpZ3JnQVAxQm0xeDdsQkVKM1RsN09RblpNNUxwek1wWXRxSEoyalRSSDd0OFowOGgyQ09oOXBSa1V2Z05NVENFVWYzeGF2ZC0zV3ZvWkl5R0NVNWIzTWdrTjJaZW1BNHVGbkYyQUFWc0FWV0t0TnNNd3M3YmRNYzVGdWg0QlVILUJLeF9IQlJCODFxV3FKNEpTT0lJNEttWTJGR3p4ODhjaXg5WnJWR3FDVzNIbw?oc=5",
+     "publicado_rss": "2026-12-11T10:24:03+00:00",
+     "visto_em": "2026-12-11T08:00:05-03:00",
+     "evidencia": "Mesmo com chegada das chuvas, rios da Amazônia estão mais de 3 metros abaixo do normal; Porto Velho preocupa"
     }
    ]
   },
@@ -11100,6 +11030,69 @@
    ]
   },
   {
+   "id": "04d51558f0fb",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga e isola moradores na zona rural de Cunha (SP)",
+   "resumo": "O temporal de sexta-feira (11) em Cunha causou transbordamento de rios, alagamentos, deslizamento e interdição de estradas rurais, com moradores ilhados e uma ambulância impedida de passar. Não há informações oficiais sobre feridos, desabrigados ou desalojados, e a Defesa Civil segue monitorando os pontos críticos.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Cunha",
+   "uf": "SP",
+   "cod_ibge": "3513603",
+   "lat": -23.0529,
+   "lon": -44.9421,
+   "localizacao": "município",
+   "corpo_hidrico": "rio Paraitinga",
+   "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-11T23:30:04-03:00",
+   "atualizado_em": "2026-12-12T12:34:10-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "OVALE: Temporal provoca alagamentos e deixa moradores ilhados no Vale",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/ovale/noticias/3024969/vale-do-paraiba/2026/12/temporal-provoca-alagamentos-e-deixa-moradores-ilhados-no-vale",
+     "publicado_rss": "2026-12-12T14:29:14+00:00",
+     "visto_em": "2026-12-12T12:30:05-03:00",
+     "evidencia": "Em Cunha, pelo menos seis localidades registraram ocorrências nessa sexta-feira (11), com moradores ilhados e dificuldades de circulação."
+    },
+    {
+     "titulo": "OVALE: Temporal bloqueia estradas e deixa moradores ilhados em Cunha",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/ovale/noticias/3024938/vale-do-paraiba/2026/12/temporal-bloqueia-estradas-e-deixa-moradores-ilhados-em-cunha",
+     "publicado_rss": "2026-12-12T11:18:48+00:00",
+     "visto_em": "2026-12-12T08:30:06-03:00",
+     "evidencia": "O temporal que atingiu Cunha, no Vale do Paraíba, provocou alagamentos, transbordamento de rios, deslizamentos de terra e interdições de estradas rurais nesta sexta-feira (11)."
+    },
+    {
+     "titulo": "Temporal provoca enchentes, deslizamentos e deixa moradores ilhados em bairros da zona rural de Cunha",
+     "veiculo": "T7news",
+     "url": "https://t7news.com.br/noticia/temporal-provoca-enchentes-deslizamentos-e-deixa-moradores-ilhados-em-bairros-da-zona-rural-de-cunha",
+     "publicado_rss": "2026-12-12T02:10:00+00:00",
+     "visto_em": "2026-12-11T23:30:04-03:00",
+     "evidencia": "O temporal causou transbordamento de rios, alagamentos, deslizamentos de terra e interdições de estradas, deixando moradores ilhados e dificultando até mesmo o deslocamento de veículos de emergência."
+    }
+   ]
+  },
+  {
    "id": "487a915c0fcf",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -11538,61 +11531,6 @@
      "publicado_rss": "2026-12-12T12:50:00+00:00",
      "visto_em": "2026-12-12T11:00:05-03:00",
      "evidencia": "Chuva intensa já provocou alagamentos na cidade."
-    }
-   ]
-  },
-  {
-   "id": "04d51558f0fb",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga e isola moradores na zona rural de Cunha (SP)",
-   "resumo": "O temporal de sexta-feira (11) em Cunha causou transbordamento de rios, alagamentos, deslizamento e interdição de estradas rurais, com moradores ilhados e uma ambulância impedida de passar. Não há informações oficiais sobre feridos, desabrigados ou desalojados, e a Defesa Civil segue monitorando os pontos críticos.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Cunha",
-   "uf": "SP",
-   "cod_ibge": "3513603",
-   "lat": -23.0529,
-   "lon": -44.9421,
-   "localizacao": "município",
-   "corpo_hidrico": "rio Paraitinga",
-   "data_evento": "2026-12-11",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-11T23:30:04-03:00",
-   "atualizado_em": "2026-12-12T08:34:09-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "OVALE: Temporal bloqueia estradas e deixa moradores ilhados em Cunha",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/ovale/noticias/3024938/vale-do-paraiba/2026/12/temporal-bloqueia-estradas-e-deixa-moradores-ilhados-em-cunha",
-     "publicado_rss": "2026-12-12T11:18:48+00:00",
-     "visto_em": "2026-12-12T08:30:06-03:00",
-     "evidencia": "O temporal que atingiu Cunha, no Vale do Paraíba, provocou alagamentos, transbordamento de rios, deslizamentos de terra e interdições de estradas rurais nesta sexta-feira (11)."
-    },
-    {
-     "titulo": "Temporal provoca enchentes, deslizamentos e deixa moradores ilhados em bairros da zona rural de Cunha",
-     "veiculo": "T7news",
-     "url": "https://t7news.com.br/noticia/temporal-provoca-enchentes-deslizamentos-e-deixa-moradores-ilhados-em-bairros-da-zona-rural-de-cunha",
-     "publicado_rss": "2026-12-12T02:10:00+00:00",
-     "visto_em": "2026-12-11T23:30:04-03:00",
-     "evidencia": "O temporal causou transbordamento de rios, alagamentos, deslizamentos de terra e interdições de estradas, deixando moradores ilhados e dificultando até mesmo o deslocamento de veículos de emergência."
     }
    ]
   },
@@ -16205,187 +16143,6 @@
    ]
   },
   {
-   "id": "7606cdbcc48a",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Capivari sobe e causa alagamentos; aulas suspensas em Capivari",
-   "resumo": "A Prefeitura de Capivari prorrogou até quarta-feira (9) a suspensão das aulas da rede municipal por causa das fortes chuvas, da elevação do nível do Rio Capivari e de pontos de alagamento no município. A medida é preventiva e a situação segue em monitoramento.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Capivari",
-   "uf": null,
-   "cod_ibge": null,
-   "lat": null,
-   "lon": null,
-   "localizacao": "sem localização",
-   "corpo_hidrico": "Rio Capivari",
-   "data_evento": "2026-12-08",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-08T17:00:05-03:00",
-   "atualizado_em": "2026-12-09T12:05:49-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Prefeitura de Capivari estende suspensão de aulas da Rede Municipal até quarta-feira (9)",
-     "veiculo": "Prefeitura de Capivari",
-     "url": "https://capivari.sp.gov.br/portal/prefeitura-de-capivari-estende-suspensao-de-aulas-da-rede-municipal-ate-quarta-feira-9/",
-     "publicado_rss": "2026-12-08T18:15:39+00:00",
-     "visto_em": "2026-12-08T17:00:05-03:00",
-     "evidencia": "A suspensão das aulas da Rede Municipal da Educação foi prorrogada até quarta-feira (9), em razão das fortes chuvas, da elevação do nível do Rio Capivari e dos pontos de alagamento registrados no município."
-    }
-   ]
-  },
-  {
-   "id": "b3c4583ee2d3",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Rompimento de adutora causa baixa pressão de água em Porto Belo (SC)",
-   "resumo": "O Samae informou o rompimento da adutora DN250 no Balneário Perequê, na divisa com Itapema, com baixa pressão prevista em toda a cidade e risco de falta de água em pontos altos e finais de rede. Equipes trabalham no reparo e não há horário de normalização.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Porto Belo",
-   "uf": "SC",
-   "cod_ibge": "4213500",
-   "lat": -27.1749,
-   "lon": -48.6167,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-08",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-08T14:00:06-03:00",
-   "atualizado_em": "2026-12-09T12:05:23-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Rompimento de adutora pode causar falta de água e baixa pressão em Porto Belo",
-     "veiculo": "No Ponto SC",
-     "url": "https://nopontosc.com.br/2026/12/08/rompimento-de-adutora-pode-causar-falta-de-agua-e-baixa-pressao-em-porto-belo/",
-     "publicado_rss": "2026-12-08T19:10:03+00:00",
-     "visto_em": "2026-12-08T16:30:06-03:00",
-     "evidencia": "identificou um rompimento na adutora DN250, localizada na divisa entre Porto Belo e Itapema, na região do Balneário Perequê."
-    },
-    {
-     "titulo": "Rompimento de adutora provoca baixa pressão de água em Porto Belo",
-     "veiculo": "VipSocial",
-     "url": "https://www.vipsocial.com.br/noticia/rompimento-de-adutora-provoca-baixa-pressao-de-agua-em-porto-belo/61152",
-     "publicado_rss": "2026-12-08T19:28:22+00:00",
-     "visto_em": "2026-12-08T16:30:06-03:00",
-     "evidencia": "Rompimento de adutora provoca baixa pressão de água em Porto Belo"
-    },
-    {
-     "titulo": "Adutora se rompe na divisa de Porto Belo com Itapema e afeta o abastecimento de água",
-     "veiculo": "CLICSC",
-     "url": "https://clicsc.com.br/rompimento-adutora-balneario-pereque-porto-belo-itapema-falta-de-agua/",
-     "publicado_rss": "2026-12-08T19:16:17+00:00",
-     "visto_em": "2026-12-08T16:30:06-03:00",
-     "evidencia": "O rompimento de uma adutora no Balneário Perequê, na divisa com Itapema, afeta o abastecimento de água de Porto Belo nesta terça-feira (8)."
-    },
-    {
-     "titulo": "Rompimentos em tubulações durante obra de drenagem provocam falta de água no bairro Perequê, em Porto Belo",
-     "veiculo": "radiocidadesc.com.br",
-     "url": "https://radiocidadesc.com.br/noticia/11083/rompimentos-em-tubulacoes-durante-obra-de-drenagem-provocam-falta-de-agua-no-bairro-pereque-em-porto-belo",
-     "publicado_rss": "2026-12-08T16:46:00+00:00",
-     "visto_em": "2026-12-08T14:00:06-03:00",
-     "evidencia": "têm enfrentado interrupções no abastecimento de água em razão de rompimentos na tubulação durante a execução de obras de drenagem"
-    }
-   ]
-  },
-  {
-   "id": "50cd3efd8569",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Chuva leva DAE a interromper captação e afeta abastecimento em Santa Bárbara d'Oeste (SP)",
-   "resumo": "Após chuva de 124 mm no fim de semana, o DAE desligou preventivamente as bombas da Represinha em 7/12, o que podia afetar o abastecimento no Centro e em bairros do entorno. A captação foi normalizada em 8/12 e a distribuição é gradual, com normalização completa prevista para 9/12.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Santa Bárbara d’Oeste",
-   "uf": "SP",
-   "cod_ibge": null,
-   "lat": -22.1395,
-   "lon": -48.648,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": null,
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T22:00:07-03:00",
-   "atualizado_em": "2026-12-09T12:03:28-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Enchentes: DAE normaliza captação de água na Represinha; abastecimento completo até esta quarta-feira",
-     "veiculo": "Região Hoje",
-     "url": "https://www.regiaohoje.com.br/noticia/42362/santa-barbara/cidades/enchentes-dae-normaliza-captacao-de-agua-na-represinha-abastecimento-completo-ate-esta-quarta-feira.html",
-     "publicado_rss": "2026-12-08T18:39:00+00:00",
-     "visto_em": "2026-12-08T16:00:06-03:00",
-     "evidencia": "A interrupção preventiva da captação havia sido necessária em razão da elevação do nível das águas na região da Represinha, provocada pelas fortes chuvas registradas no Município e em cidades da região."
-    },
-    {
-     "titulo": "DAE desliga bombas após chuvas e abastecimento pode ser afetado em Santa Bárbara d’Oeste",
-     "veiculo": "Jornal Americanense",
-     "url": "https://jornalamericanense.com.br/cidades/dae-desliga-bombas-apos-chuvas-e-abastecimento-pode-ser-afetado-em-santa-barbara-doeste/",
-     "publicado_rss": "2026-12-08T05:15:00+00:00",
-     "visto_em": "2026-12-08T07:00:06-03:00",
-     "evidencia": "O Departamento de Água e Esgoto (DAE) de Santa Bárbara d’Oeste desligou temporariamente as bombas da Represinha do Jardim Santa Alice nesta segunda-feira (7) para proteger os equipamentos após as fortes chuvas."
-    },
-    {
-     "titulo": "Santa Bárbara d’Oeste pode ter falta de água após chuva de 124 mm no fim de semana",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/videos-jornal-da-eptv-2-edicao-campinas-e-piracicaba/video/santa-barbara-doeste-pode-ter-falta-de-agua-apos-chuva-de-124-mm-no-fim-de-semana-15316067.ghtml",
-     "publicado_rss": "2026-12-07T23:42:02+00:00",
-     "visto_em": "2026-12-07T22:00:07-03:00",
-     "evidencia": "Santa Bárbara d’Oeste pode ter falta de água após chuva de 124 mm no fim de semana"
-    }
-   ]
-  },
-  {
    "id": "90c5fa7cbe49",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -19349,69 +19106,6 @@
    ]
   },
   {
-   "id": "3784275c2e17",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva causa alagamentos e deslizamentos em Campos do Jordão (SP)",
-   "resumo": "A chuva de segunda-feira (7) causou alagamentos, deslizamentos de terra e quedas de árvores em Campos do Jordão, com pelo menos dez chamados à Defesa Civil e interrupções de energia. Não há registro de vítimas, e a Defesa Civil mantém o estado de atenção e vistorias em áreas de risco.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Campos do Jordão",
-   "uf": "SP",
-   "cod_ibge": "3509700",
-   "lat": -22.7016,
-   "lon": -45.5331,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T16:30:06-03:00",
-   "atualizado_em": "2026-12-09T12:04:40-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Chuvas causam alagamentos e deslizamentos de terra em Campos do Jordão",
-     "veiculo": "PortalR3",
-     "url": "https://www.portalr3.com.br/2026/12/08/chuvas-causam-alagamentos-e-deslizamentos-de-terra-em-campos-do-jordao",
-     "publicado_rss": "2026-12-08T19:08:01+00:00",
-     "visto_em": "2026-12-08T16:30:06-03:00",
-     "evidencia": "Segundo a Defesa Civil, não houve vítimas nem desabrigados ou desalojados."
-    },
-    {
-     "titulo": "Diário | Chuva intensa provoca alagamentos e deslizamentos em Campos do Jordão",
-     "veiculo": "T7news",
-     "url": "https://t7news.com.br/noticia/chuva-intensa-provoca-alagamentos-e-deslizamentos-em-campos-do-jordao",
-     "publicado_rss": "2026-12-07T20:49:00+00:00",
-     "visto_em": "2026-12-07T18:00:06-03:00",
-     "evidencia": "Defesa Civil recebeu pelo menos dez chamados para quedas de barreiras e árvores."
-    },
-    {
-     "titulo": "Campos do Jordão registra pontos de alagamento nesta segunda-feira (7)",
-     "veiculo": "Portal AquiVale",
-     "url": "https://portalaquivale.com.br/campos-do-jordao-registra-pontos-de-alagamento-nesta-segunda-feira-7",
-     "publicado_rss": "2026-12-07T19:00:00+00:00",
-     "visto_em": "2026-12-07T16:30:06-03:00",
-     "evidencia": "Campos do Jordão registrou pontos de alagamento nesta segunda-feira (7), após as chuvas que atingiram o município."
-    }
-   ]
-  },
-  {
    "id": "da206c5a8f7a",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -20269,41 +19963,43 @@
   }
  ],
  "contagem": {
-  "publicados": 219,
+  "publicados": 213,
   "em_acompanhamento": 28,
-  "aguardando": 68
+  "aguardando": 66
  },
  "rodada": {
-  "ultima_rodada": "2026-12-12T12:00:05-03:00",
+  "ultima_rodada": "2026-12-12T12:30:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
-   "buscas": 35,
-   "itens_brutos": 57,
-   "itens_unicos": 48,
-   "completa": true,
-   "novos": 11,
-   "descartes_filtro": 0
+   "buscas": 34,
+   "itens_brutos": 54,
+   "itens_unicos": 42,
+   "completa": false,
+   "novos": 14,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
-   "na_fila": 11,
-   "passaram_passo1": 7,
-   "lidas_passo2": 7,
-   "eventos_extraidos": 5,
+   "na_fila": 14,
+   "passaram_passo1": 6,
+   "lidas_passo2": 6,
+   "eventos_extraidos": 6,
    "eventos_decididos": 0,
    "pendentes": 0,
-   "custo_rodada_usd": 0.004645,
-   "chamadas": 8,
+   "custo_rodada_usd": 0.004087,
+   "chamadas": 7,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.004645
+    "claude-haiku-5-5": 0.004087
    }
   },
-  "avisos": []
+  "avisos": [
+   "busca '\"cota de inundação\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+  ]
  },
  "custo": {
-  "hoje_usd": 0.258,
-  "mes_usd": 10.3205,
+  "hoje_usd": 0.2621,
+  "mes_usd": 10.3246,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
