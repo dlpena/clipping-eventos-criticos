@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T09:33:38-03:00",
+ "gerado_em": "2026-12-12T10:03:39-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -16142,6 +16142,69 @@
    ]
   },
   {
+   "id": "e4e2b59aca1f",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Baixada Santista (SP) tem interrupções no abastecimento e água amarelada",
+   "resumo": "Moradores da Baixada Santista relatam cortes no abastecimento e água amarelada com resíduos nas torneiras. O governador Tarcísio de Freitas pediu desculpas e admitiu que novas interrupções podem ocorrer durante a troca de tubulações da Sabesp.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Baixada Santista",
+   "uf": "SP",
+   "cod_ibge": null,
+   "lat": -22.1395,
+   "lon": -48.648,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-11T16:30:07-03:00",
+   "atualizado_em": "2026-12-12T10:03:26-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Tarcísio pede desculpas por falta de água na Baixada Santista e admite que problemas podem continuar",
+     "veiculo": "Diário do Litoral",
+     "url": "https://www.diariodolitoral.com.br/brasil/tarcisio-pede-desculpas-por-falta-de-agua-na-baixada-santista-e-admite-que-problemas-podem-continuar/",
+     "publicado_rss": "2026-12-12T12:41:00+00:00",
+     "visto_em": "2026-12-12T10:00:07-03:00",
+     "evidencia": "A região tem registrado reclamações de falta de água e de líquido amarelado, com resíduos, saindo das torneiras."
+    },
+    {
+     "titulo": "Tarcísio pede desculpas por falta de água na Baixada Santista",
+     "veiculo": "O Cafezinho",
+     "url": "https://www.ocafezinho.com/2026-12-12/tarcisio-pede-desculpas-por-falta-de-agua-na-baixada-santista/",
+     "publicado_rss": "2026-12-12T09:15:00+00:00",
+     "visto_em": "2026-12-12T07:00:06-03:00",
+     "evidencia": "As queixas se espalham por diferentes cidades do litoral paulista, com falta de água nas residências e episódios de água amarelada e com resíduos nas torneiras."
+    },
+    {
+     "titulo": "Tarcísio pede desculpas por falta de água na Baixada e promete 29 reservatórios",
+     "veiculo": "BPMoney",
+     "url": "https://bpmoney.com.br/politica/tarcisio-pede-desculpas-falta-agua-baixada-santista/",
+     "publicado_rss": "2026-12-11T19:29:36+00:00",
+     "visto_em": "2026-12-11T16:30:07-03:00",
+     "evidencia": "A região vem acumulando queixas de falta d’água e de líquido amarelado, com resíduos, saindo das torneiras."
+    }
+   ]
+  },
+  {
    "id": "90c5fa7cbe49",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -16170,14 +16233,22 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
-   "atualizado_em": "2026-12-12T07:33:04-03:00",
+   "atualizado_em": "2026-12-12T10:03:05-03:00",
    "outros_locais": null,
-   "n_fontes": 168,
+   "n_fontes": 169,
    "n_veiculos": 42,
    "fonte_unica": false,
-   "com_evidencia": 166,
-   "com_texto": 156,
+   "com_evidencia": 167,
+   "com_texto": 157,
    "fontes": [
+    {
+     "titulo": "Correnteza arranca deck de observação do Rio Piracicaba durante enchente",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/correnteza-arranca-deck-de-observacao-do-rio-piracicaba-durante-enchente.ghtml",
+     "publicado_rss": "2026-12-12T12:49:08+00:00",
+     "visto_em": "2026-12-12T10:00:07-03:00",
+     "evidencia": "O deck de observação do Rio Piracicaba na Rua do Porto, em Piracicaba (SP), foi arrancado pela força da água nesta sexta-feira (11)."
+    },
     {
      "titulo": "Equipes de saúde vão atender moradores afetados pelas enchentes em Piracicaba",
      "veiculo": "TODODIA",
@@ -17521,61 +17592,6 @@
      "publicado_rss": "2026-12-04T15:00:00+00:00",
      "visto_em": "2026-12-04T12:00:06-03:00",
      "evidencia": "Em aproximadamente duas horas, foram registrados 94,83 milímetros de precipitação, volume que causou enxurradas, arrastou veículos e lixeiras, danificou imóveis e arrancou parte do asfalto da Avenida Armando de Sales Oliveira."
-    }
-   ]
-  },
-  {
-   "id": "e4e2b59aca1f",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Baixada Santista (SP) tem interrupções no abastecimento e água amarelada",
-   "resumo": "Moradores da Baixada Santista relatam cortes no abastecimento e água amarelada com resíduos nas torneiras. O governador Tarcísio de Freitas pediu desculpas e admitiu que novas interrupções podem ocorrer durante a troca de tubulações da Sabesp.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Baixada Santista",
-   "uf": "SP",
-   "cod_ibge": null,
-   "lat": -22.1395,
-   "lon": -48.648,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-11",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-11T16:30:07-03:00",
-   "atualizado_em": "2026-12-12T07:04:49-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Tarcísio pede desculpas por falta de água na Baixada Santista",
-     "veiculo": "O Cafezinho",
-     "url": "https://www.ocafezinho.com/2026-12-12/tarcisio-pede-desculpas-por-falta-de-agua-na-baixada-santista/",
-     "publicado_rss": "2026-12-12T09:15:00+00:00",
-     "visto_em": "2026-12-12T07:00:06-03:00",
-     "evidencia": "As queixas se espalham por diferentes cidades do litoral paulista, com falta de água nas residências e episódios de água amarelada e com resíduos nas torneiras."
-    },
-    {
-     "titulo": "Tarcísio pede desculpas por falta de água na Baixada e promete 29 reservatórios",
-     "veiculo": "BPMoney",
-     "url": "https://bpmoney.com.br/politica/tarcisio-pede-desculpas-falta-agua-baixada-santista/",
-     "publicado_rss": "2026-12-11T19:29:36+00:00",
-     "visto_em": "2026-12-11T16:30:07-03:00",
-     "evidencia": "A região vem acumulando queixas de falta d’água e de líquido amarelado, com resíduos, saindo das torneiras."
     }
    ]
   },
@@ -20069,36 +20085,37 @@
   "aguardando": 67
  },
  "rodada": {
-  "ultima_rodada": "2026-12-12T09:30:06-03:00",
+  "ultima_rodada": "2026-12-12T10:00:07-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 40,
-   "itens_unicos": 33,
+   "itens_brutos": 45,
+   "itens_unicos": 35,
    "completa": true,
-   "novos": 9,
-   "descartes_filtro": 1
+   "novos": 8,
+   "descartes_filtro": 0
   },
   "triagem": {
    "executada": true,
-   "na_fila": 9,
+   "na_fila": 8,
    "passaram_passo1": 5,
    "lidas_passo2": 5,
    "eventos_extraidos": 4,
-   "eventos_decididos": 0,
+   "eventos_decididos": 1,
    "pendentes": 0,
-   "custo_rodada_usd": 0.004875,
-   "chamadas": 6,
+   "custo_rodada_usd": 0.025375,
+   "chamadas": 7,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.004875
+    "claude-haiku-5-5": 0.003949,
+    "claude-sonnet-5-5": 0.021426
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.1272,
-  "mes_usd": 10.1897,
+  "hoje_usd": 0.1526,
+  "mes_usd": 10.2151,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
