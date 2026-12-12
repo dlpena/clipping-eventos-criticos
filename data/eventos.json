@@ -35517,5 +35517,109 @@
   ],
   "status": "aguardando segunda fonte",
   "confirmacao": null
+ },
+ {
+  "id": "04d51558f0fb",
+  "chave": "cheia|3513603",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Cunha",
+  "uf": "SP",
+  "cod_ibge": "3513603",
+  "lat": -23.0529,
+  "lon": -44.9421,
+  "localizacao": "município",
+  "corpo_hidrico": "rio Paraitinga",
+  "data_evento": "2026-12-11",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Chuva forte em Cunha na sexta-feira (11) causou transbordamento de rios, alagamentos, deslizamento e interdição de estradas, deixando moradores ilhados em bairros rurais. A Defesa Civil monitora os pontos críticos, e a água segue em direção a São Luiz do Paraitinga.",
+  "titulo": "Temporal causa transbordamento de rios e deixa moradores ilhados na zona rural de Cunha (SP)",
+  "primeiro_visto_em": "2026-12-11T23:30:04-03:00",
+  "atualizado_em": "2026-12-11T23:34:04-03:00",
+  "fontes": [
+   {
+    "id": "52f36b627470",
+    "titulo": "Temporal provoca enchentes, deslizamentos e deixa moradores ilhados em bairros da zona rural de Cunha",
+    "veiculo": "T7news",
+    "site": "https://t7news.com.br",
+    "url": "https://t7news.com.br/noticia/temporal-provoca-enchentes-deslizamentos-e-deixa-moradores-ilhados-em-bairros-da-zona-rural-de-cunha",
+    "publicado_rss": "2026-12-12T02:10:00+00:00",
+    "visto_em": "2026-12-11T23:30:04-03:00",
+    "evidencia": "O temporal causou transbordamento de rios, alagamentos, deslizamentos de terra e interdições de estradas, deixando moradores ilhados e dificultando até mesmo o deslocamento de veículos de emergência.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-11T23:34:16-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato ocorrido em 11/12/2026 em Cunha (SP): transbordamento de rios, alagamentos, deslizamento e moradores ilhados na zona rural. É um evento da rubrica, real, atual e no Brasil. O impacto é local e sem vítimas ou desabrigados informados, o que sustenta gravidade 3. Não coincide com nenhum evento já publicado, todos de outros municípios e datas.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "49d4c4964b2b",
+  "chave": "barragem|sem-local|5703b89183e6",
+  "secao": "agua_barragens",
+  "tipo_evento": "usina_hidreletrica",
+  "municipio": "Icém (divisa com Fronteira)",
+  "uf": null,
+  "cod_ibge": null,
+  "lat": null,
+  "lon": null,
+  "localizacao": "sem localização",
+  "corpo_hidrico": "Rio Grande (reservatório da UHE Marimbondo)",
+  "data_evento": "2026-12-11",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "A usina hidrelétrica de Marimbondo abriu as comportas nesta sexta-feira (11) após a elevação do nível do reservatório por chuvas intensas na região. A operação é descrita como preventiva, de controle de vazão e segurança da barragem.",
+  "titulo": "UHE Marimbondo abre comportas no Rio Grande, entre Icém (SP) e Fronteira (MG)",
+  "primeiro_visto_em": "2026-12-11T23:30:04-03:00",
+  "atualizado_em": "2026-12-11T23:34:13-03:00",
+  "fontes": [
+   {
+    "id": "5703b89183e6",
+    "titulo": "Hidroelétrica de Marimbondo abre comportas devido volume de água",
+    "veiculo": "regiaonews.net.br",
+    "site": "https://regiaonews.net.br",
+    "url": "https://regiaonews.net.br/2022/2026/12/hidroeletrica-de-marimbondo-abre-comportas-devido-volume-de-agua/",
+    "publicado_rss": "2026-12-12T02:07:27+00:00",
+    "visto_em": "2026-12-11T23:30:04-03:00",
+    "evidencia": "a abertura das comportas faz parte de uma operação preventiva de controle da vazão, adotada para garantir a segurança da barragem diante do aumento do volume de água que chega ao reservatório.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-11T23:34:19-03:00",
+   "publicar": true,
+   "motivo": "A notícia relata fato ocorrido em 11/12/2026 (hoje): abertura de comportas da UHE Marimbondo por elevação do reservatório após chuvas intensas, operação preventiva de controle de vazão. Enquadra-se em barragem com abertura de comportas. Não há impacto a jusante, vítimas, decreto ou risco declarado de rompimento no texto, então a gravidade é moderada. Fonte única.",
+   "gravidade_primeiro_leitor": 3
+  }
  }
 ]
