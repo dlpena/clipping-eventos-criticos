@@ -1,32 +1,31 @@
 {
- "ultima_rodada": "2026-12-12T12:30:05-03:00",
- "janela_horas": 2,
- "ultima_coleta_completa": "2026-12-12T12:00:05-03:00",
- "duracao_s": 269,
+ "ultima_rodada": "2026-12-12T13:00:06-03:00",
+ "janela_horas": 3,
+ "ultima_coleta_completa": "2026-12-12T13:00:06-03:00",
+ "duracao_s": 284,
  "coleta": {
-  "janela_horas": 2,
-  "buscas": 34,
-  "itens_brutos": 54,
-  "itens_unicos": 42,
-  "completa": false,
-  "novos": 14,
-  "descartes_filtro": 2
+  "janela_horas": 3,
+  "buscas": 35,
+  "itens_brutos": 95,
+  "itens_unicos": 78,
+  "completa": true,
+  "novos": 19,
+  "descartes_filtro": 3
  },
  "triagem": {
   "executada": true,
-  "na_fila": 14,
-  "passaram_passo1": 6,
-  "lidas_passo2": 6,
-  "eventos_extraidos": 6,
-  "eventos_decididos": 0,
+  "na_fila": 19,
+  "passaram_passo1": 14,
+  "lidas_passo2": 14,
+  "eventos_extraidos": 13,
+  "eventos_decididos": 5,
   "pendentes": 0,
-  "custo_rodada_usd": 0.004087,
-  "chamadas": 7,
+  "custo_rodada_usd": 0.068841,
+  "chamadas": 20,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.004087
+   "claude-haiku-5-5": 0.009231,
+   "claude-sonnet-5-5": 0.05961
   }
  },
- "avisos": [
-  "busca '\"cota de inundação\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
- ]
+ "avisos": []
 }
