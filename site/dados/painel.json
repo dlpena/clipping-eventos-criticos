@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T10:04:29-03:00",
+ "gerado_em": "2026-12-13T10:34:15-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -17458,36 +17458,38 @@
   "aguardando": 51
  },
  "rodada": {
-  "ultima_rodada": "2026-12-13T10:00:05-03:00",
+  "ultima_rodada": "2026-12-13T10:30:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
-   "buscas": 35,
-   "itens_brutos": 27,
-   "itens_unicos": 22,
-   "completa": true,
-   "novos": 9,
-   "descartes_filtro": 1
+   "buscas": 34,
+   "itens_brutos": 33,
+   "itens_unicos": 27,
+   "completa": false,
+   "novos": 7,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
-   "na_fila": 9,
-   "passaram_passo1": 3,
-   "lidas_passo2": 3,
-   "eventos_extraidos": 2,
+   "na_fila": 7,
+   "passaram_passo1": 2,
+   "lidas_passo2": 2,
+   "eventos_extraidos": 0,
    "eventos_decididos": 0,
    "pendentes": 0,
-   "custo_rodada_usd": 0.002275,
-   "chamadas": 4,
+   "custo_rodada_usd": 0.002821,
+   "chamadas": 3,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.002275
+    "claude-haiku-5-5": 0.002821
    }
   },
-  "avisos": []
+  "avisos": [
+   "busca 'deslizamento mortos OR soterrados OR desaparecidos': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+  ]
  },
  "custo": {
-  "hoje_usd": 0.0715,
-  "mes_usd": 10.9192,
+  "hoje_usd": 0.0744,
+  "mes_usd": 10.922,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
