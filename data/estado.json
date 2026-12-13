@@ -1,32 +1,31 @@
 {
- "ultima_rodada": "2026-12-13T10:30:05-03:00",
- "janela_horas": 2,
- "ultima_coleta_completa": "2026-12-13T10:00:05-03:00",
- "duracao_s": 250,
+ "ultima_rodada": "2026-12-13T11:00:06-03:00",
+ "janela_horas": 3,
+ "ultima_coleta_completa": "2026-12-13T11:00:06-03:00",
+ "duracao_s": 277,
  "coleta": {
-  "janela_horas": 2,
-  "buscas": 34,
-  "itens_brutos": 33,
-  "itens_unicos": 27,
-  "completa": false,
-  "novos": 7,
-  "descartes_filtro": 2
+  "janela_horas": 3,
+  "buscas": 35,
+  "itens_brutos": 48,
+  "itens_unicos": 38,
+  "completa": true,
+  "novos": 9,
+  "descartes_filtro": 1
  },
  "triagem": {
   "executada": true,
-  "na_fila": 7,
-  "passaram_passo1": 2,
-  "lidas_passo2": 2,
-  "eventos_extraidos": 0,
-  "eventos_decididos": 0,
+  "na_fila": 9,
+  "passaram_passo1": 5,
+  "lidas_passo2": 5,
+  "eventos_extraidos": 5,
+  "eventos_decididos": 2,
   "pendentes": 0,
-  "custo_rodada_usd": 0.002821,
-  "chamadas": 3,
+  "custo_rodada_usd": 0.03712,
+  "chamadas": 8,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.002821
+   "claude-haiku-5-5": 0.004663,
+   "claude-sonnet-5-5": 0.032457
   }
  },
- "avisos": [
-  "busca 'deslizamento mortos OR soterrados OR desaparecidos': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
- ]
+ "avisos": []
 }
