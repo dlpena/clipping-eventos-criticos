@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T07:04:03-03:00",
+ "gerado_em": "2026-12-13T07:33:21-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -10160,35 +10160,130 @@
    ]
   },
   {
-   "id": "ef66733607ea",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Governo Federal reconhece emergência por estiagem em Bonfim (RR)",
-   "resumo": "O reconhecimento federal da situação de emergência por estiagem em Bonfim (RR) saiu no DOU de 9 de dezembro. A prefeitura decretou a emergência em 25 de novembro e, segundo a Defesa Civil municipal, 8.856 pessoas da zona rural são afetadas pela escassez de água potável.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Bonfim",
-   "uf": "RR",
-   "cod_ibge": "1400159",
-   "lat": 2.7877,
-   "lon": -60.1006,
-   "localizacao": "município",
-   "corpo_hidrico": null,
+   "id": "c0b34b6abaf8",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva interdita e alaga ao menos nove rodovias estaduais no Norte e Noroeste do Paraná",
+   "resumo": "O DER/PR informa interdições totais, alagamentos e erosões em pelo menos nove rodovias do Norte e Noroeste, com bloqueios completos na PR-082, PR-182, PR-477 e PR-650. Equipes foram mobilizadas para sinalização e limpeza, e os motoristas são orientados a evitar trechos alagados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": null,
+   "uf": "PR",
+   "cod_ibge": null,
+   "lat": -24.3857,
+   "lon": -51.8747,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Rio 215",
    "data_evento": "2026-12-09",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
     "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
+    "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
-    "abastecimento_interrompido": true,
+    "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-09T16:30:06-03:00",
-   "atualizado_em": "2026-12-10T07:05:31-03:00",
+   "primeiro_visto_em": "2026-12-09T14:30:05-03:00",
+   "atualizado_em": "2026-12-13T07:33:10-03:00",
+   "outros_locais": [],
+   "n_fontes": 7,
+   "n_veiculos": 7,
+   "fonte_unica": false,
+   "com_evidencia": 7,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Chuvas provocam bloqueios em sete rodovias estaduais do Paraná; DER alerta motoristas",
+     "veiculo": "Litorânea",
+     "url": "https://litoranea.fm/chuvas-provocam-bloqueios-em-sete-rodovias-estaduais-do-parana-der-alerta-motoristas/",
+     "publicado_rss": "2026-12-13T10:14:12+00:00",
+     "visto_em": "2026-12-13T07:30:05-03:00",
+     "evidencia": "Atualmente, sete rodovias apresentam bloqueios totais nas regiões Noroeste e Oeste do Estado."
+    },
+    {
+     "titulo": "Trecho entre PR-323 e PR-554 é interditado na região do Rio Ivaí",
+     "veiculo": "Jornal Ilustrado",
+     "url": "https://ilustrado.com.br/trecho-entre-pr-323-e-pr-554-e-interditado-na-regiao-do-rio-ivai/",
+     "publicado_rss": "2026-12-10T20:42:43+00:00",
+     "visto_em": "2026-12-10T18:00:07-03:00",
+     "evidencia": "A rodovia PR-554 está interditada em razão do transbordamento de um curso d’água, que provocou o alagamento da pista de rolamento."
+    },
+    {
+     "titulo": "Rodovias da região noroeste seguem bloqueadas após estragos causados pelas chuvas",
+     "veiculo": "Band News FM Curitiba",
+     "url": "https://bandnewsfmcuritiba.com/rodovias-da-regiao-noroeste-seguem-bloqueadas-apos-estragos-causados-pelas-chuvas/",
+     "publicado_rss": "2026-12-10T19:43:36+00:00",
+     "visto_em": "2026-12-10T17:00:06-03:00",
+     "evidencia": "Seis rodovias da região noroeste do Paraná permanecem com trechos interditados em decorrência de estragos causados pelas fortes chuvas registradas no estado."
+    },
+    {
+     "titulo": "Chuvas provocam seis bloqueios totais em rodovias na região; veja os pontos afetados",
+     "veiculo": "Maringa.Com",
+     "url": "https://noticias.maringa.com/50380/chuvas-provocam-seis-bloqueios-totais-em-rodovias-na-regiao-veja-os-pontos-afetados",
+     "publicado_rss": "2026-12-10T19:30:00+00:00",
+     "visto_em": "2026-12-10T17:00:06-03:00",
+     "evidencia": "Na Região Noroeste, seis rodovias permanecem com trechos totalmente interditados devido a erosões, alagamentos e danos em bueiros e cabeceiras de pontes."
+    },
+    {
+     "titulo": "Chuvas provocam 6 bloqueios totais em rodovias da região; veja a lista atualizada",
+     "veiculo": "GMC Online",
+     "url": "https://gmconline.com.br/noticias/parana/chuvas-provocam-6-bloqueios-totais-em-rodovias-da-regiao-veja-a-lista-atualizada/",
+     "publicado_rss": "2026-12-10T16:48:00+00:00",
+     "visto_em": "2026-12-10T14:30:05-03:00",
+     "evidencia": "Na Região Noroeste, seis rodovias permanecem com trechos totalmente interditados devido a erosões, alagamentos e danos em bueiros e cabeceiras de pontes."
+    },
+    {
+     "titulo": "Chuvas provocam 6 bloqueios totais em rodovias no Noroeste; trechos no Norte são liberados",
+     "veiculo": "Oeste Expresso",
+     "url": "https://oesteexpresso.com.br/noticia/42904/chuvas-provocam-6-bloqueios-totais-em-rodovias-no-noroeste-trechos-no-norte-sao-liberados",
+     "publicado_rss": "2026-12-10T15:08:00+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "Na Região Noroeste, seis rodovias permanecem com trechos totalmente interditados devido a erosões, alagamentos e danos em bueiros e cabeceiras de pontes."
+    },
+    {
+     "titulo": "CHUVAS PROVOCAM INTERDIÇÕES E ALAGAMENTOS EM RODOVIAS ESTADUAIS DO NORTE E NOROESTE DO PARANÁ",
+     "veiculo": "Canal 38",
+     "url": "https://canal38.com.br/chuvas-provocam-interdicoes-e-alagamentos-em-rodovias-estaduais-do-norte-e-noroeste-do-parana/",
+     "publicado_rss": "2026-12-09T17:06:43+00:00",
+     "visto_em": "2026-12-09T14:30:05-03:00",
+     "evidencia": "O grande volume de chuvas registrado nas últimas horas provocou interdições totais, alagamentos e erosões em pelo menos nove rodovias estaduais das regiões Norte e Noroeste do Paraná."
+    }
+   ]
+  },
+  {
+   "id": "d46c25c0ccc7",
+   "secao": "desastres",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Chuvas em SP: rios transbordam em Monte Mor, Piracicaba e São Luiz do Paraitinga e deslizamento desaloja 4 em Serra Negra",
+   "resumo": "Entre 11 e 12/12, rios e córregos transbordaram em Monte Mor, Piracicaba e São Luiz do Paraitinga, e um deslizamento em Serra Negra deixou quatro pessoas desalojadas. Em Piracicaba e Monte Mor não há registro de vítimas nem de desalojados; a Defesa Civil prevê mais chuva forte até domingo (13).",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": null,
+   "uf": "SP",
+   "cod_ibge": null,
+   "lat": -22.1395,
+   "lon": -48.648,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Rio Capivari; Rio Paraitinga; Rio Piracicaba",
+   "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 4,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-12T13:00:06-03:00",
+   "atualizado_em": "2026-12-13T07:33:04-03:00",
    "outros_locais": null,
    "n_fontes": 2,
    "n_veiculos": 2,
@@ -10197,20 +10292,20 @@
    "com_texto": 2,
    "fontes": [
     {
-     "titulo": "Reconhecida emergência em cidade roraimense afetada por estiagem",
-     "veiculo": "MINUTO MT",
-     "url": "https://minutomt.com.br/geral/reconhecida-emergencia-em-cidade-roraimense-afetada-por-estiagem/",
-     "publicado_rss": "2026-12-09T21:10:09+00:00",
-     "visto_em": "2026-12-09T18:30:06-03:00",
-     "evidencia": "reconheceu a situação de emergência na cidade roraimense de Bonfim, afetada pela estiagem."
+     "titulo": "Defesa Civil emite alerta para temporais, ventos fortes e risco de deslizamentos em SP",
+     "veiculo": "YacoNews",
+     "url": "https://yaconews.com/geral/alerta-da-defesa-civil-para-temporais-em-sp/",
+     "publicado_rss": "2026-12-13T03:55:29+00:00",
+     "visto_em": "2026-12-13T07:30:05-03:00",
+     "evidencia": "Na cidade de Praia Grande, no litoral paulista, um homem morreu após a queda de um raio"
     },
     {
-     "titulo": "Bonfim tem situação de emergência reconhecida pelo Governo Federal devido à estiagem",
-     "veiculo": "Folha BV",
-     "url": "https://www.folhabv.com.br/cotidiano/bonfim-tem-situacao-de-emergencia-reconhecida-pelo-governo-federal-devido-a-estiagem/",
-     "publicado_rss": "2026-12-09T19:06:28+00:00",
-     "visto_em": "2026-12-09T16:30:06-03:00",
-     "evidencia": "Conforme parecer técnico da Defesa Civil municipal, 8.856 pessoas da população rural são diretamente afetadas pela escassez de água potável."
+     "titulo": "Defesa Civil de SP alerta para temporais e chuva intensa até domingo (13)",
+     "veiculo": "Arena de Notícias",
+     "url": "https://arenadenoticias.com.br/noticia/189437/defesa-civil-de-sp-alerta-para-temporais-e-chuva-intensa-ate-domingo-13-",
+     "publicado_rss": "2026-12-12T15:36:18+00:00",
+     "visto_em": "2026-12-12T13:00:06-03:00",
+     "evidencia": "Em Praia Grande, uma pessoa morreu após ser atingida por um raio na faixa de areia do bairro Boqueirão."
     }
    ]
   },
@@ -11458,53 +11553,6 @@
      "publicado_rss": "2026-12-12T13:12:51+00:00",
      "visto_em": "2026-12-12T13:00:06-03:00",
      "evidencia": "A Companhia de Saneamento de Minas Gerais (Copasa) informou que o abastecimento de água poderá apresentar intermitência em mais de 150 bairros e localidades de Varginha neste sábado (12), devido à necessidade de uma manutenção operacional emergencial."
-    }
-   ]
-  },
-  {
-   "id": "d46c25c0ccc7",
-   "secao": "desastres",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Chuvas em SP: rios transbordam em Monte Mor, Piracicaba e São Luiz do Paraitinga e deslizamento desaloja 4 em Serra Negra",
-   "resumo": "Entre 11 e 12/12, rios e córregos transbordaram em Monte Mor, Piracicaba e São Luiz do Paraitinga, e um deslizamento em Serra Negra deixou quatro pessoas desalojadas. Em Piracicaba e Monte Mor não há registro de vítimas nem de desalojados; a Defesa Civil prevê mais chuva forte até domingo (13).",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": null,
-   "uf": "SP",
-   "cod_ibge": null,
-   "lat": -22.1395,
-   "lon": -48.648,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "Rio Capivari; Rio Paraitinga; Rio Piracicaba",
-   "data_evento": "2026-12-11",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 4,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-12T13:00:06-03:00",
-   "atualizado_em": "2026-12-12T13:04:06-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Defesa Civil de SP alerta para temporais e chuva intensa até domingo (13)",
-     "veiculo": "Arena de Notícias",
-     "url": "https://arenadenoticias.com.br/noticia/189437/defesa-civil-de-sp-alerta-para-temporais-e-chuva-intensa-ate-domingo-13-",
-     "publicado_rss": "2026-12-12T15:36:18+00:00",
-     "visto_em": "2026-12-12T13:00:06-03:00",
-     "evidencia": "Em Praia Grande, uma pessoa morreu após ser atingida por um raio na faixa de areia do bairro Boqueirão."
     }
    ]
   },
@@ -13886,93 +13934,6 @@
      "publicado_rss": "2026-12-10T15:15:01+00:00",
      "visto_em": "2026-12-10T14:00:05-03:00",
      "evidencia": "Chuva forte provoca desmoronamento e alagamentos em Itajubá"
-    }
-   ]
-  },
-  {
-   "id": "c0b34b6abaf8",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva interdita e alaga ao menos nove rodovias estaduais no Norte e Noroeste do Paraná",
-   "resumo": "O DER/PR informa interdições totais, alagamentos e erosões em pelo menos nove rodovias do Norte e Noroeste, com bloqueios completos na PR-082, PR-182, PR-477 e PR-650. Equipes foram mobilizadas para sinalização e limpeza, e os motoristas são orientados a evitar trechos alagados.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": null,
-   "uf": "PR",
-   "cod_ibge": null,
-   "lat": -24.3857,
-   "lon": -51.8747,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "Rio 215",
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T14:30:05-03:00",
-   "atualizado_em": "2026-12-11T07:34:43-03:00",
-   "outros_locais": [],
-   "n_fontes": 6,
-   "n_veiculos": 6,
-   "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Trecho entre PR-323 e PR-554 é interditado na região do Rio Ivaí",
-     "veiculo": "Jornal Ilustrado",
-     "url": "https://ilustrado.com.br/trecho-entre-pr-323-e-pr-554-e-interditado-na-regiao-do-rio-ivai/",
-     "publicado_rss": "2026-12-10T20:42:43+00:00",
-     "visto_em": "2026-12-10T18:00:07-03:00",
-     "evidencia": "A rodovia PR-554 está interditada em razão do transbordamento de um curso d’água, que provocou o alagamento da pista de rolamento."
-    },
-    {
-     "titulo": "Rodovias da região noroeste seguem bloqueadas após estragos causados pelas chuvas",
-     "veiculo": "Band News FM Curitiba",
-     "url": "https://bandnewsfmcuritiba.com/rodovias-da-regiao-noroeste-seguem-bloqueadas-apos-estragos-causados-pelas-chuvas/",
-     "publicado_rss": "2026-12-10T19:43:36+00:00",
-     "visto_em": "2026-12-10T17:00:06-03:00",
-     "evidencia": "Seis rodovias da região noroeste do Paraná permanecem com trechos interditados em decorrência de estragos causados pelas fortes chuvas registradas no estado."
-    },
-    {
-     "titulo": "Chuvas provocam seis bloqueios totais em rodovias na região; veja os pontos afetados",
-     "veiculo": "Maringa.Com",
-     "url": "https://noticias.maringa.com/50380/chuvas-provocam-seis-bloqueios-totais-em-rodovias-na-regiao-veja-os-pontos-afetados",
-     "publicado_rss": "2026-12-10T19:30:00+00:00",
-     "visto_em": "2026-12-10T17:00:06-03:00",
-     "evidencia": "Na Região Noroeste, seis rodovias permanecem com trechos totalmente interditados devido a erosões, alagamentos e danos em bueiros e cabeceiras de pontes."
-    },
-    {
-     "titulo": "Chuvas provocam 6 bloqueios totais em rodovias da região; veja a lista atualizada",
-     "veiculo": "GMC Online",
-     "url": "https://gmconline.com.br/noticias/parana/chuvas-provocam-6-bloqueios-totais-em-rodovias-da-regiao-veja-a-lista-atualizada/",
-     "publicado_rss": "2026-12-10T16:48:00+00:00",
-     "visto_em": "2026-12-10T14:30:05-03:00",
-     "evidencia": "Na Região Noroeste, seis rodovias permanecem com trechos totalmente interditados devido a erosões, alagamentos e danos em bueiros e cabeceiras de pontes."
-    },
-    {
-     "titulo": "Chuvas provocam 6 bloqueios totais em rodovias no Noroeste; trechos no Norte são liberados",
-     "veiculo": "Oeste Expresso",
-     "url": "https://oesteexpresso.com.br/noticia/42904/chuvas-provocam-6-bloqueios-totais-em-rodovias-no-noroeste-trechos-no-norte-sao-liberados",
-     "publicado_rss": "2026-12-10T15:08:00+00:00",
-     "visto_em": "2026-12-10T12:30:05-03:00",
-     "evidencia": "Na Região Noroeste, seis rodovias permanecem com trechos totalmente interditados devido a erosões, alagamentos e danos em bueiros e cabeceiras de pontes."
-    },
-    {
-     "titulo": "CHUVAS PROVOCAM INTERDIÇÕES E ALAGAMENTOS EM RODOVIAS ESTADUAIS DO NORTE E NOROESTE DO PARANÁ",
-     "veiculo": "Canal 38",
-     "url": "https://canal38.com.br/chuvas-provocam-interdicoes-e-alagamentos-em-rodovias-estaduais-do-norte-e-noroeste-do-parana/",
-     "publicado_rss": "2026-12-09T17:06:43+00:00",
-     "visto_em": "2026-12-09T14:30:05-03:00",
-     "evidencia": "O grande volume de chuvas registrado nas últimas horas provocou interdições totais, alagamentos e erosões em pelo menos nove rodovias estaduais das regiões Norte e Noroeste do Paraná."
     }
    ]
   },
@@ -17915,53 +17876,6 @@
    ]
   },
   {
-   "id": "0fce3e40fcb8",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada destrói trecho de estrada rural entre Jardim do Ivaí e Ivaté (PR)",
-   "resumo": "A enxurrada levou o aterro e parte da estrada rural Ivatézinho, na região do Rio do Índio, comprometendo a passagem de veículos entre Jardim do Ivaí e Ivaté. A Defesa Civil de Douradina faz levantamento das áreas afetadas pelas chuvas.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Jardim do Ivaí",
-   "uf": "PR",
-   "cod_ibge": null,
-   "lat": -24.3857,
-   "lon": -51.8747,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "Rio do Índio",
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T18:30:06-03:00",
-   "atualizado_em": "2026-12-10T07:04:46-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Enxurrada leva aterro e destrói trecho de estrada rural que liga Jardim do Ivaí a Ivaté",
-     "veiculo": "Portal da Cidade - Douradina / PR",
-     "url": "https://douradina.portaldacidade.com/noticias/regiao/enxurrada-leva-aterro-e-destroi-trecho-de-estrada-rural-que-liga-jardim-do-ivai-a-ivate-4632",
-     "publicado_rss": "2026-12-09T20:42:00+00:00",
-     "visto_em": "2026-12-09T18:30:06-03:00",
-     "evidencia": "A força da água levou o aterro e parte da estrada, comprometendo a passagem de veículos e causando transtornos aos moradores e produtores rurais que utilizam o trecho."
-    }
-   ]
-  },
-  {
    "id": "da206c5a8f7a",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -18431,110 +18345,45 @@
      "evidencia": "Roraima enfrenta neste ano uma seca fora do comum para o período e está em situação de emergência decretada pelo governo."
     }
    ]
-  },
-  {
-   "id": "3d0dcff40433",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Paraíba chega a 111 municípios em situação de emergência; 110 por estiagem",
-   "resumo": "Relatório do SINPDEC atualizado em 8 de dezembro aponta 111 municípios paraibanos com reconhecimento federal de emergência, 110 por seca e estiagem, incluindo Patos. O açude Jatobá, em Patos, está com 20,27% da capacidade, segundo dados da Aesa de novembro.",
-   "gravidade": 3,
-   "urgencia": "acompanhamento",
-   "municipio": "Patos",
-   "uf": "PB",
-   "cod_ibge": "2510808",
-   "lat": -6.9955,
-   "lon": -37.3169,
-   "localizacao": "município",
-   "corpo_hidrico": "açude Jatobá",
-   "data_evento": "2026-12-08",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-10T07:05:36-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Patos e outros 109 municípios da Paraíba estão em situação de emergência devido à estiagem",
-     "veiculo": "Patos Online",
-     "url": "https://patosonline.com/noticia/282867/patos-e-outros-109-municipios-da-paraiba-estao-em-situacao-de-emergencia-devido-a-estiagem",
-     "publicado_rss": "2026-12-09T21:05:36+00:00",
-     "visto_em": "2026-12-09T18:30:06-03:00",
-     "evidencia": "Patos e outros 109 municípios paraibanos possuem reconhecimento federal de situação de emergência em decorrência da estiagem."
-    },
-    {
-     "titulo": "Patos e mais 109 municípios da Paraíba estão em situação de emergência por estiagem; veja quais",
-     "veiculo": "Folha Patoense",
-     "url": "https://folhapatoense.com/2026/12/09/patos-e-mais-109-municipios-da-paraiba-estao-em-situacao-de-emergencia-por-estiagem-veja-quais/",
-     "publicado_rss": "2026-12-09T15:07:14+00:00",
-     "visto_em": "2026-12-09T12:30:06-03:00",
-     "evidencia": "A Paraíba chegou a 111 municípios com reconhecimento federal de situação de emergência, dos quais 110 enfrentam problemas provocados pela seca e pela estiagem."
-    },
-    {
-     "titulo": "Patos está entre 111 municípios da Paraíba em situação de emergência por causa da estiagem",
-     "veiculo": "Polêmica Patos",
-     "url": "https://polemicapatos.com.br/clima/2026/12/09/patos-esta-entre-os-111-da-paraiba-em-situacao-de-emergencia-por-causa-da-estiagem/",
-     "publicado_rss": "2026-12-09T12:26:57+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "Entre as cidades listadas está Patos, além de diversos municípios do Sertão paraibano"
-    }
-   ]
   }
  ],
  "contagem": {
-  "publicados": 191,
+  "publicados": 188,
   "em_acompanhamento": 19,
-  "aguardando": 53
+  "aguardando": 51
  },
  "rodada": {
-  "ultima_rodada": "2026-12-13T07:00:07-03:00",
+  "ultima_rodada": "2026-12-13T07:30:05-03:00",
   "janela_horas": 9,
   "coleta": {
    "janela_horas": 9,
-   "buscas": 34,
-   "itens_brutos": 40,
-   "itens_unicos": 31,
-   "completa": false,
-   "novos": 17,
-   "descartes_filtro": 4
+   "buscas": 35,
+   "itens_brutos": 39,
+   "itens_unicos": 30,
+   "completa": true,
+   "novos": 4,
+   "descartes_filtro": 0
   },
   "triagem": {
    "executada": true,
-   "na_fila": 17,
-   "passaram_passo1": 8,
-   "lidas_passo2": 8,
+   "na_fila": 4,
+   "passaram_passo1": 3,
+   "lidas_passo2": 3,
    "eventos_extraidos": 3,
    "eventos_decididos": 1,
    "pendentes": 0,
-   "custo_rodada_usd": 0.026565,
-   "chamadas": 10,
+   "custo_rodada_usd": 0.019503,
+   "chamadas": 5,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.006023,
-    "claude-sonnet-5-5": 0.020542
+    "claude-haiku-5-5": 0.002993,
+    "claude-sonnet-5-5": 0.01651
    }
   },
-  "avisos": [
-   "busca 'evacuação barragem': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
-  ]
+  "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.0266,
-  "mes_usd": 10.8742,
+  "hoje_usd": 0.0461,
+  "mes_usd": 10.8937,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
