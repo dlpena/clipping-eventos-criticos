@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T14:03:21-03:00",
+ "gerado_em": "2026-12-13T14:33:40-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7874,6 +7874,61 @@
    ]
   },
   {
+   "id": "0313cba302ca",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Governo federal reconhece emergência por estiagem em Minador do Negrão (AL)",
+   "resumo": "Portaria da Secretaria Nacional de Proteção e Defesa Civil, publicada no DOU de 11 de dezembro, reconheceu a situação de emergência por estiagem em Minador do Negrão, no Agreste de Alagoas, confirmando o decreto municipal de 26 de novembro, válido por 180 dias. A prefeitura não informou quantas famílias foram atingidas.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Minador do Negrão",
+   "uf": "AL",
+   "cod_ibge": "2705309",
+   "lat": -9.3369,
+   "lon": -36.8635,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-11T07:30:05-03:00",
+   "atualizado_em": "2026-12-13T14:33:40-03:00",
+   "outros_locais": [],
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Minador do Negrão tem emergência reconhecida por causa da estiagem",
+     "veiculo": "Jornal Extra Alagoas",
+     "url": "https://ojornalextra.com.br/noticias/alagoas/2026/12/134603-minador-do-negrao-tem-emergencia-reconhecida-por-causa-da-estiagem",
+     "publicado_rss": "2026-12-13T17:05:00+00:00",
+     "visto_em": "2026-12-13T14:30:07-03:00",
+     "evidencia": "O Governo Federal reconheceu a situação de emergência em Minador do Negrão, no Agreste de Alagoas, em razão da estiagem."
+    },
+    {
+     "titulo": "Governo federal reconhece emergência por estiagem em Minador do Negrão, no Agreste de Alagoas",
+     "veiculo": "Francês News",
+     "url": "https://francesnews.com.br/post/2026/12/11/49171-governo-federal-reconhece-emergencia-por-estiagem-em-minador-do-negrao-no-agreste-de-alagoas",
+     "publicado_rss": "2026-12-11T10:00:00+00:00",
+     "visto_em": "2026-12-11T07:30:05-03:00",
+     "evidencia": "O governo federal reconheceu a situação de emergência causada pela estiagem em Minador do Negrão, no Agreste de Alagoas."
+    }
+   ]
+  },
+  {
    "id": "0fa56c7cb3f1",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -13198,57 +13253,65 @@
    ]
   },
   {
-   "id": "267346150846",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água atinge bairros de Teresina (PI)",
-   "resumo": "Moradores de bairros de Teresina, principalmente nas regiões mais altas, enfrentam falta de água e aumento de vazamentos na rede. O presidente da Arsete diz que a demanda cresceu 30% e que a prefeitura vai acionar os Ministérios Públicos contra a concessionária.",
+   "id": "2611fe3c709a",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada rompe aterro e interdita estrada rural NV-28 em Naviraí (MS)",
+   "resumo": "A enxurrada de 9 de dezembro rompeu o aterro da estrada NV-28, na zona rural de Naviraí, abriu uma cratera e interrompeu totalmente o tráfego. A prefeitura não tem prazo para liberar a via, e a recuperação só começa quando o tempo melhorar.",
    "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Teresina",
-   "uf": "PI",
-   "cod_ibge": "2211001",
-   "lat": -5.1027,
-   "lon": -42.7406,
+   "urgencia": "dias",
+   "municipio": "Naviraí",
+   "uf": "MS",
+   "cod_ibge": "5005707",
+   "lat": -23.0225,
+   "lon": -54.0257,
    "localizacao": "município",
    "corpo_hidrico": null,
-   "data_evento": "2026-12-10",
+   "data_evento": "2026-12-09",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
     "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
+    "decreto": "situacao_de_emergencia",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
    },
-   "primeiro_visto_em": "2026-12-10T13:00:05-03:00",
-   "atualizado_em": "2026-12-10T14:05:15-03:00",
+   "primeiro_visto_em": "2026-12-10T07:30:05-03:00",
+   "atualizado_em": "2026-12-13T14:33:08-03:00",
    "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
+   "n_fontes": 3,
+   "n_veiculos": 3,
    "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 1,
+   "com_evidencia": 3,
+   "com_texto": 3,
    "fontes": [
     {
-     "titulo": "Edson Melo sobre intervenção na Águas de Teresina: \"Não seria simples\"",
-     "veiculo": "Hora Piaui",
-     "url": "https://horapiaui.com.br/amp/noticias/politica/edson-melo-sobre-intervencao-na-aguas-de-teresina-nao-seria-simples-11157.html",
-     "publicado_rss": "2026-12-10T15:08:39+00:00",
-     "visto_em": "2026-12-10T14:00:05-03:00",
-     "evidencia": "Nós estamos com crises, nós estamos pipocando todo dia de reclamações na sede de falta de água em determinados pontos mais altos da cidade"
+     "titulo": "Pacientes são transferidos de avião após chuva destruir rodovias e isolar cidade de MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/pacientes-sao-transferidos-de-aviao-apos-chuva-destruir-rodovias-e-isolar-cidade-de-ms.ghtml",
+     "publicado_rss": "2026-12-13T17:16:38+00:00",
+     "visto_em": "2026-12-13T14:30:07-03:00",
+     "evidencia": "Dois pacientes que estavam internados no hospital de Naviraí, no sul de Mato Grosso do Sul, foram transferidos de avião para outras unidades de saúde do estado neste domingo (13)."
     },
     {
-     "titulo": "Moradores cobram solução para vazamentos e falta de água nos bairros de Teresina",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/pi/piaui/videos-bom-dia-piaui/video/moradores-cobram-solucao-para-vazamentos-e-falta-de-agua-nos-bairros-de-teresina-15323669.ghtml",
-     "publicado_rss": "2026-12-10T15:36:19+00:00",
-     "visto_em": "2026-12-10T13:00:05-03:00",
-     "evidencia": "Moradores cobram solução para vazamentos e falta de água nos bairros de Teresina"
+     "titulo": "Fortes chuvas causam alagamentos e interditam totalmente quatro trechos da BR-163 em MS",
+     "veiculo": "Hoje Cidades",
+     "url": "https://hojecidades.com.br/fortes-chuvas-causam-alagamentos-e-interditam-totalmente-quatro-trechos-da-br-163-em-ms/",
+     "publicado_rss": "2026-12-12T18:51:13+00:00",
+     "visto_em": "2026-12-12T16:00:06-03:00",
+     "evidencia": "O trânsito na BR-163 está totalmente interditado em quatro pontos da região sul de Mato Grosso do Sul devido a alagamentos provocados pelas fortes chuvas."
+    },
+    {
+     "titulo": "Estrada NV-28 é interditada em Naviraí depois que chuva rompe aterro na zona rural",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/navirai-estrada-nv-28-interditada-chuva-aterro/",
+     "publicado_rss": "2026-12-10T10:09:10+00:00",
+     "visto_em": "2026-12-10T07:30:05-03:00",
+     "evidencia": "A enxurrada rompeu o aterro da pista no trecho entre as fazendas Novo Rumo e Santa Umbelina, abriu uma cratera e danificou as tubulações de drenagem."
     }
    ]
   },
@@ -15112,61 +15175,6 @@
    ]
   },
   {
-   "id": "2611fe3c709a",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada rompe aterro e interdita estrada rural NV-28 em Naviraí (MS)",
-   "resumo": "A enxurrada de 9 de dezembro rompeu o aterro da estrada NV-28, na zona rural de Naviraí, abriu uma cratera e interrompeu totalmente o tráfego. A prefeitura não tem prazo para liberar a via, e a recuperação só começa quando o tempo melhorar.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Naviraí",
-   "uf": "MS",
-   "cod_ibge": "5005707",
-   "lat": -23.0225,
-   "lon": -54.0257,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-10T07:30:05-03:00",
-   "atualizado_em": "2026-12-12T16:02:06-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Fortes chuvas causam alagamentos e interditam totalmente quatro trechos da BR-163 em MS",
-     "veiculo": "Hoje Cidades",
-     "url": "https://hojecidades.com.br/fortes-chuvas-causam-alagamentos-e-interditam-totalmente-quatro-trechos-da-br-163-em-ms/",
-     "publicado_rss": "2026-12-12T18:51:13+00:00",
-     "visto_em": "2026-12-12T16:00:06-03:00",
-     "evidencia": "O trânsito na BR-163 está totalmente interditado em quatro pontos da região sul de Mato Grosso do Sul devido a alagamentos provocados pelas fortes chuvas."
-    },
-    {
-     "titulo": "Estrada NV-28 é interditada em Naviraí depois que chuva rompe aterro na zona rural",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/navirai-estrada-nv-28-interditada-chuva-aterro/",
-     "publicado_rss": "2026-12-10T10:09:10+00:00",
-     "visto_em": "2026-12-10T07:30:05-03:00",
-     "evidencia": "A enxurrada rompeu o aterro da pista no trecho entre as fazendas Novo Rumo e Santa Umbelina, abriu uma cratera e danificou as tubulações de drenagem."
-    }
-   ]
-  },
-  {
    "id": "f6db27144ce3",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -15764,6 +15772,53 @@
    ]
   },
   {
+   "id": "a9c454bdcb5f",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Ceará tem 18 cidades em situação emergencial ou crítica de abastecimento de água",
+   "resumo": "Segundo relatório da SRH, nove cidades cearenses estão em situação emergencial e nove em situação crítica no abastecimento urbano. Crateús também teve situação de emergência por estiagem reconhecida pelo Sinpdec, e a SRH afirma que a reserva estadual basta até o fim de 2027.",
+   "gravidade": 3,
+   "urgencia": "acompanhamento",
+   "municipio": null,
+   "uf": "CE",
+   "cod_ibge": null,
+   "lat": -4.9574,
+   "lon": -39.5047,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-03",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-13T14:30:07-03:00",
+   "atualizado_em": "2026-12-13T14:33:19-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "18 cidades do CE estão em situação emergencial ou crítica de abastecimento de água",
+     "veiculo": "Diário do Nordeste",
+     "url": "https://diariodonordeste.verdesmares.com.br/ceara/18-cidades-do-ce-estao-em-situacao-emergencial-ou-critica-de-abastecimento-de-agua-1.3810929",
+     "publicado_rss": "2026-12-13T17:00:22+00:00",
+     "visto_em": "2026-12-13T14:30:07-03:00",
+     "evidencia": "O Ceará tem nove cidades em situação emergencial e nove em situação crítica em relação ao abastecimento urbano de água das sedes municipais."
+    }
+   ]
+  },
+  {
    "id": "da206c5a8f7a",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -16102,53 +16157,6 @@
    ]
   },
   {
-   "id": "0313cba302ca",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Governo federal reconhece emergência por estiagem em Minador do Negrão (AL)",
-   "resumo": "Portaria da Secretaria Nacional de Proteção e Defesa Civil, publicada no DOU de 11 de dezembro, reconheceu a situação de emergência por estiagem em Minador do Negrão, no Agreste de Alagoas, confirmando o decreto municipal de 26 de novembro, válido por 180 dias. A prefeitura não informou quantas famílias foram atingidas.",
-   "gravidade": 3,
-   "urgencia": "acompanhamento",
-   "municipio": "Minador do Negrão",
-   "uf": "AL",
-   "cod_ibge": "2705309",
-   "lat": -9.3369,
-   "lon": -36.8635,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-11",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-11T07:30:05-03:00",
-   "atualizado_em": "2026-12-11T09:35:56-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Governo federal reconhece emergência por estiagem em Minador do Negrão, no Agreste de Alagoas",
-     "veiculo": "Francês News",
-     "url": "https://francesnews.com.br/post/2026/12/11/49171-governo-federal-reconhece-emergencia-por-estiagem-em-minador-do-negrao-no-agreste-de-alagoas",
-     "publicado_rss": "2026-12-11T10:00:00+00:00",
-     "visto_em": "2026-12-11T07:30:05-03:00",
-     "evidencia": "O governo federal reconheceu a situação de emergência causada pela estiagem em Minador do Negrão, no Agreste de Alagoas."
-    }
-   ]
-  },
-  {
    "id": "ed4068c4af8c",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -16245,40 +16253,41 @@
  ],
  "contagem": {
   "publicados": 148,
-  "em_acompanhamento": 16,
-  "aguardando": 49
+  "em_acompanhamento": 15,
+  "aguardando": 48
  },
  "rodada": {
-  "ultima_rodada": "2026-12-13T14:00:05-03:00",
+  "ultima_rodada": "2026-12-13T14:30:07-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 35,
-   "itens_brutos": 35,
-   "itens_unicos": 32,
+   "itens_brutos": 37,
+   "itens_unicos": 31,
    "completa": true,
-   "novos": 10,
-   "descartes_filtro": 4
+   "novos": 7,
+   "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 10,
+   "na_fila": 7,
    "passaram_passo1": 5,
    "lidas_passo2": 5,
-   "eventos_extraidos": 4,
-   "eventos_decididos": 0,
+   "eventos_extraidos": 3,
+   "eventos_decididos": 2,
    "pendentes": 0,
-   "custo_rodada_usd": 0.003152,
-   "chamadas": 6,
+   "custo_rodada_usd": 0.026058,
+   "chamadas": 8,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.003152
+    "claude-haiku-5-5": 0.003741,
+    "claude-sonnet-5-5": 0.022317
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.2648,
-  "mes_usd": 11.1125,
+  "hoje_usd": 0.2909,
+  "mes_usd": 11.1385,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
