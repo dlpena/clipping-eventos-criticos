@@ -27443,5 +27443,109 @@
    "motivo": "Relato único de blog com queixas de moradores, sem confirmação da Embasa ou do poder público, sem data do evento e sem dimensão clara (bairro ou cidade inteira). A rubrica trata falta de água pontual, em uma vila, como descarte. Na dúvida, não publicar.",
    "gravidade_primeiro_leitor": 4
   }
+ },
+ {
+  "id": "82b49230f2d0",
+  "chave": "outro|PR|rio ivai",
+  "secao": "desastres",
+  "tipo_evento": "outro",
+  "municipio": null,
+  "uf": "PR",
+  "cod_ibge": null,
+  "lat": -24.3857,
+  "lon": -51.8747,
+  "localizacao": "aproximada (UF)",
+  "corpo_hidrico": "Rio Ivaí",
+  "data_evento": null,
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "O DER/PR informa que sete rodovias estaduais seguem com trechos totalmente interditados no Noroeste e Oeste, por erosões, alagamentos e danos em bueiros, galerias e cabeceiras de pontes. Seis das interdições ficam na regional Noroeste e uma na Oeste, na PR-592.",
+  "titulo": "Chuvas mantêm sete rodovias totalmente interditadas no Noroeste e Oeste do Paraná",
+  "primeiro_visto_em": "2026-12-13T19:30:05-03:00",
+  "atualizado_em": "2026-12-13T19:33:01-03:00",
+  "fontes": [
+   {
+    "id": "9be69cfc7142",
+    "titulo": "Chuvas provocam estragos e mantêm sete rodovias totalmente interditadas no Noroeste e Oeste do Paraná",
+    "veiculo": "Umuarama News",
+    "site": "https://portalumuaramanews.com.br",
+    "url": "https://portalumuaramanews.com.br/2026/12/13/chuvas-provocam-estragos-e-mantem-sete-rodovias-totalmente-interditadas-no-noroeste-e-oeste-do-parana/",
+    "publicado_rss": "2026-12-13T22:00:50+00:00",
+    "visto_em": "2026-12-13T19:30:05-03:00",
+    "evidencia": "De acordo com o órgão, sete rodovias permanecem com trechos totalmente interditados nas regiões Noroeste e Oeste do Estado em razão de erosões, alagamentos e danos estruturais em bueiros, galerias e cabeceiras de pontes.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-13T19:33:09-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato concreto e atual (balanço do DER/PR de 13/12): rodovias totalmente interditadas por erosões, alagamentos e danos em bueiros e pontes após chuvas intensas, no Paraná. Há impacto local, sem mortes ou desabrigados citados. É o mesmo quadro do evento 10 (bloqueios de rodovias por chuvas), com balanço atualizado, mas não é identicamente o mesmo acontecimento, então a dúvida leva a 0.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "52e2c23bca8f",
+  "chave": "agua|2211001",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Teresina",
+  "uf": "PI",
+  "cod_ibge": "2211001",
+  "lat": -5.1027,
+  "lon": -42.7406,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-13",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "Moradores do bairro Parque Ideal, em Teresina (PI), relatam interrupções constantes no abastecimento de água há cerca de um mês, obrigando o armazenamento em baldes.",
+  "titulo": "Moradores denunciam falta de água constante no bairro Parque Ideal em Teresina",
+  "primeiro_visto_em": "2026-12-13T19:30:05-03:00",
+  "atualizado_em": "2026-12-13T19:33:06-03:00",
+  "fontes": [
+   {
+    "id": "803c77d9699a",
+    "titulo": "Moradores denunciam falta de água constante no bairro Parque Ideal em Teresina",
+    "veiculo": "GP1",
+    "site": "https://www.gp1.com.br",
+    "url": "https://www.gp1.com.br/pi/piaui/amp/noticia/2026/12/13/moradores-denunciam-falta-de-agua-constante-no-bairro-parque-ideal-em-teresina-638293.html",
+    "publicado_rss": "2026-12-13T21:38:00+00:00",
+    "visto_em": "2026-12-13T19:30:05-03:00",
+    "evidencia": "O problema, que se arrasta há cerca de um mês, tem provocado transtornos à população, que precisa recorrer ao armazenamento de água em baldes para realizar atividades básicas do cotidiano.",
+    "tem_texto": true
+   }
+  ],
+  "status": "barrado na confirmação",
+  "confirmacao": {
+   "em": "2026-12-13T19:33:12-03:00",
+   "publicar": false,
+   "motivo": "Falta de água restrita a um bairro (Parque Ideal), relatada por uma moradora, sem anúncio de racionamento ou rodízio nem colapso da captação. A concessionária não se manifestou. Trata-se de problema local e crônico, que a rubrica descarta como falta de água pontual.",
+   "gravidade_primeiro_leitor": 3
+  }
  }
 ]
