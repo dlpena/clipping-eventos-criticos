@@ -1,31 +1,33 @@
 {
- "ultima_rodada": "2026-12-12T23:30:06-03:00",
- "janela_horas": 2,
+ "ultima_rodada": "2026-12-13T07:00:07-03:00",
+ "janela_horas": 9,
  "ultima_coleta_completa": "2026-12-12T23:30:06-03:00",
- "duracao_s": 188,
+ "duracao_s": 236,
  "coleta": {
-  "janela_horas": 2,
-  "buscas": 35,
-  "itens_brutos": 18,
-  "itens_unicos": 13,
-  "completa": true,
-  "novos": 2,
-  "descartes_filtro": 3
+  "janela_horas": 9,
+  "buscas": 34,
+  "itens_brutos": 40,
+  "itens_unicos": 31,
+  "completa": false,
+  "novos": 17,
+  "descartes_filtro": 4
  },
  "triagem": {
   "executada": true,
-  "na_fila": 2,
-  "passaram_passo1": 2,
-  "lidas_passo2": 2,
-  "eventos_extraidos": 2,
+  "na_fila": 17,
+  "passaram_passo1": 8,
+  "lidas_passo2": 8,
+  "eventos_extraidos": 3,
   "eventos_decididos": 1,
   "pendentes": 0,
-  "custo_rodada_usd": 0.02264,
-  "chamadas": 4,
+  "custo_rodada_usd": 0.026565,
+  "chamadas": 10,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.00222,
-   "claude-sonnet-5-5": 0.02042
+   "claude-haiku-5-5": 0.006023,
+   "claude-sonnet-5-5": 0.020542
   }
  },
- "avisos": []
+ "avisos": [
+  "busca 'evacuação barragem': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+ ]
 }
