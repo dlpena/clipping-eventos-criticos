@@ -14570,7 +14570,7 @@
   "corpo_hidrico": "Rio 215",
   "data_evento": "2026-12-09",
   "indicadores": {
-   "mortes": 0,
+   "mortes": 2,
    "desaparecidos": 0,
    "desabrigados_ou_desalojados": 0,
    "decreto": "nenhum",
@@ -14581,12 +14581,12 @@
    "abastecimento_interrompido": false,
    "alerta": "nenhum"
   },
-  "gravidade": 3,
+  "gravidade": 5,
   "urgencia": "imediata",
-  "resumo": "O DER/PR informa interdições totais, alagamentos e erosões em pelo menos nove rodovias do Norte e Noroeste, com bloqueios completos na PR-082, PR-182, PR-477 e PR-650. Equipes foram mobilizadas para sinalização e limpeza, e os motoristas são orientados a evitar trechos alagados.",
+  "resumo": "Chuvas no Paraná causaram erosões, alagamentos e danos em bueiros e pontes, deixando sete rodovias com interdições totais neste domingo, além de duas mortes, incluindo a de um adolescente levado por enxurrada em Pérola.",
   "titulo": "Chuva interdita e alaga ao menos nove rodovias estaduais no Norte e Noroeste do Paraná",
   "primeiro_visto_em": "2026-12-09T14:30:05-03:00",
-  "atualizado_em": "2026-12-13T11:33:17-03:00",
+  "atualizado_em": "2026-12-13T12:33:27-03:00",
   "fontes": [
    {
     "id": "4e74f3131e7a",
@@ -14686,14 +14686,25 @@
     "visto_em": "2026-12-13T11:30:05-03:00",
     "evidencia": "As fortes chuvas que atingiram o Paraná provocaram a interdição de sete rodovias estaduais neste domingo (13).",
     "tem_texto": true
+   },
+   {
+    "id": "7f9d332ef59a",
+    "titulo": "Após chuvas, sete rodovias do Paraná têm trechos com interdições totais, devido a erosões, alagamentos e danos; veja lista",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/13/interdicoes-rodovias-parana-chuvas-lista-erosao.ghtml",
+    "publicado_rss": "2026-12-13T15:20:55+00:00",
+    "visto_em": "2026-12-13T12:30:05-03:00",
+    "evidencia": "Sete rodovias do Paraná possuem trechos com interdições totais neste domingo (13), conforme balanço divulgado pelo Departamento de Estradas e Rodagem do Paraná (DER).",
+    "tem_texto": true
    }
   ],
-  "status": "publicado",
+  "status": "fundido em d4fe7c9c4738",
   "confirmacao": {
-   "em": "2026-12-09T18:06:25-03:00",
+   "em": "2026-12-13T12:33:51-03:00",
    "publicar": true,
-   "motivo": "O texto relata fato ocorrido hoje (09/12/2026) no Paraná: chuvas causaram bloqueios totais, alagamentos e erosões em pelo menos nove rodovias estaduais, o que sustenta impacto local de gravidade 3. Não há mortes, desabrigados ou decreto nesta notícia. É um panorama rodoviário de um episódio de chuva que já aparece em eventos publicados (ponte da PR-082 em Icaraíma/Ivaté, Arapuã), mas abrange várias rodovias e regiões; por isso não é o mesmo acontecimento de um único item e retorno 0.",
-   "gravidade_primeiro_leitor": 3
+   "motivo": "Os textos sustentam um evento real e recente: chuvas intensas com interdições totais, erosões e alagamentos em rodovias do Norte e Noroeste do PR entre 9 e 10/12. É o mesmo balanço do DER/PR já publicado no evento 15 (sete rodovias interditadas após chuvas). As duas mortes da ficha não constam nos textos recebidos, então a gravidade 5 não se sustenta.",
+   "gravidade_primeiro_leitor": 5
   },
   "chaves_extras": [
    "cheia|PR|rio ivai"
@@ -15413,80 +15424,6 @@
    "Oeiras do Pará",
    "Acará e outros sete municípios"
   ]
- },
- {
-  "id": "8604d8fb2ad7",
-  "chave": "cheia|3530607",
-  "secao": "desastres",
-  "tipo_evento": "enxurrada_alagamento",
-  "municipio": "Mogi das Cruzes",
-  "uf": "SP",
-  "cod_ibge": "3530607",
-  "lat": -23.5696,
-  "lon": -46.1861,
-  "localizacao": "município",
-  "corpo_hidrico": null,
-  "data_evento": "2026-12-09",
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
-   "decreto": "nenhum",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": false,
-   "alerta": "aviso_meteorologico"
-  },
-  "gravidade": 3,
-  "urgencia": "imediata",
-  "resumo": "Chuva de 39,8 mm provocou pontos de alagamento em Mogi das Cruzes, como as ruas Senday e Tailândia, sem registro de desabrigados ou desalojados. A Defesa Civil monitora a Rua Senday, onde a água está ligada ao nível do Rio Tietê, que permanece acima do normal.Chuva de 39,8 mm provocou pontos de alagamento em Mogi das Cruzes, como as ruas Senday e Tailândia, sem registro de desabrigados ou desalojados.",
-  "titulo": "Chuva alaga ruas de Mogi das Cruzes (SP) e Rio Tietê segue acima do normal",
-  "primeiro_visto_em": "2026-12-09T21:00:05-03:00",
-  "atualizado_em": "2026-12-10T12:07:20-03:00",
-  "fontes": [
-   {
-    "id": "a4548334b167",
-    "titulo": "Mogi das Cruzes registra pontos de alagamento após alerta da Defesa Civil",
-    "veiculo": "G1",
-    "site": "https://g1.globo.com",
-    "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/09/mogi-das-cruzes-alagamento-apos-alerta-da-defesa-civil.ghtml",
-    "publicado_rss": "2026-12-09T23:33:18+00:00",
-    "visto_em": "2026-12-09T21:00:05-03:00",
-    "evidencia": "No Jardim Santos Dumont, a água tomou parte da Rua Tailândia e dificultou a passagem de moradores e motoristas.",
-    "tem_texto": true
-   },
-   {
-    "id": "f6a49e4c5f9f",
-    "titulo": "Mogi das Cruzes registra ponto de alagamento após alerta da Defesa Civil",
-    "veiculo": "G1",
-    "site": "https://g1.globo.com",
-    "url": "https://g1.globo.com/google/amp/sp/mogi-das-cruzes-suzano/video/mogi-das-cruzes-registra-ponto-de-alagamento-apos-alerta-da-defesa-civil-15322232.ghtml",
-    "publicado_rss": "2026-12-09T23:30:36+00:00",
-    "visto_em": "2026-12-09T22:30:06-03:00",
-    "evidencia": "Mogi das Cruzes registra ponto de alagamento após alerta da Defesa Civil G1",
-    "tem_texto": false
-   },
-   {
-    "id": "07781eeaa5c1",
-    "titulo": "Mogi das Cruzes registra quase 40 mm de chuva e tem pontos de alagamento nesta quarta-feira",
-    "veiculo": "G1",
-    "site": "https://g1.globo.com",
-    "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/10/mogi-das-cruzes-registra-quase-40-mm-de-chuva-e-tem-pontos-de-alagamento-nesta-quarta-feira.ghtml",
-    "publicado_rss": "2026-12-10T14:14:41+00:00",
-    "visto_em": "2026-12-10T11:30:06-03:00",
-    "evidencia": "a presença de água na via está relacionada ao nível do Rio Tietê, que permanece acima do normal.",
-    "tem_texto": true
-   }
-  ],
-  "status": "publicado",
-  "confirmacao": {
-   "em": "2026-12-10T12:07:53-03:00",
-   "publicar": true,
-   "motivo": "Os textos relatam fato ocorrido: chuva de 39,8 mm com pontos de alagamento em Mogi das Cruzes em 09-10/12, dentro de 72 h. A Rua Senday segue com água ligada ao Rio Tietê acima do normal. Sem desabrigados, decreto ou vítimas, o impacto é local, então gravidade 3 e não 4. A menção a 'situação de emergência' do Tietê vem de dados do Sibh, não de decreto.",
-   "gravidade_primeiro_leitor": 4
-  }
  },
  {
   "id": "13da948daf29",
@@ -17412,162 +17349,6 @@
   }
  },
  {
-  "id": "3375f11bcd00",
-  "chave": "decreto|PA|marajo",
-  "secao": "desastres",
-  "tipo_evento": "decreto_emergencia_calamidade",
-  "municipio": "Marajó",
-  "uf": "PA",
-  "cod_ibge": null,
-  "lat": -3.0556,
-  "lon": -49.9136,
-  "localizacao": "aproximada (UF)",
-  "corpo_hidrico": null,
-  "data_evento": "2026-12-09",
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
-   "decreto": "situacao_de_emergencia",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": false,
-   "alerta": "nenhum"
-  },
-  "gravidade": 4,
-  "urgencia": "imediata",
-  "resumo": "No arquipélago do Marajó (PA), 12 dos 13 municípios estão em situação de emergência por incêndios florestais e estiagem, e comunidades protestaram em 9/12 cobrando ações do poder público.",
-  "titulo": "Comunidades do Marajó cobram ações do poder público para conter avanço das queimadas",
-  "primeiro_visto_em": "2026-12-10T10:30:04-03:00",
-  "atualizado_em": "2026-12-10T12:04:35-03:00",
-  "fontes": [
-   {
-    "id": "12ae61e4d549",
-    "titulo": "Comunidades do Marajó cobram ações do poder público para conter avanço das queimadas",
-    "veiculo": "RomaNews.com.br",
-    "site": "https://www.romanews.com.br",
-    "url": "https://www.romanews.com.br/a-boa-de-hoje/comunidades-do-marajo-cobram-acoes-do-poder-publico-para-conter-avanco-das-queimadas-1226",
-    "publicado_rss": "2026-12-10T13:19:00+00:00",
-    "visto_em": "2026-12-10T10:30:04-03:00",
-    "evidencia": "O cenário é considerado preocupante: 12 dos 13 municípios marajoaras estão em situação de emergência em decorrência dos incêndios florestais e da estiagem.",
-    "tem_texto": true
-   }
-  ],
-  "status": "fundido em b6c6c4b5372d",
-  "confirmacao": {
-   "em": "2026-12-10T12:07:32-03:00",
-   "publicar": true,
-   "motivo": "O texto afirma que 12 dos 13 municípios do Marajó estão em situação de emergência por incêndios e estiagem, com manifestações em 9/12. É fato atual no Brasil, mas é o mesmo quadro de estiagem e queimadas no Marajó do evento 3. O decreto de emergência em si não é novo; a notícia é sobretudo sobre protesto.",
-   "gravidade_primeiro_leitor": 4
-  }
- },
- {
-  "id": "114c048d67c0",
-  "chave": "decreto|3545803",
-  "secao": "desastres",
-  "tipo_evento": "decreto_emergencia_calamidade",
-  "municipio": "Santa Bárbara d'Oeste",
-  "uf": "SP",
-  "cod_ibge": "3545803",
-  "lat": -22.8006,
-  "lon": -47.4281,
-  "localizacao": "município",
-  "corpo_hidrico": "Ribeirão dos Toledos",
-  "data_evento": "2026-12-06",
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 1690,
-   "decreto": "situacao_de_emergencia",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": false,
-   "alerta": "nenhum"
-  },
-  "gravidade": 4,
-  "urgencia": "dias",
-  "resumo": "O governador assinou em 9/12 decreto de situação de emergência, válido por 180 dias, para dez municípios atingidos pelas chuvas de 6 e 7 de dezembro, entre eles Santa Bárbara d'Oeste, Capivari, Monte Mor e Sumaré. A Defesa Civil do Estado contabiliza 402 desabrigados e 1.290 desalojados na região.",
-  "titulo": "Governo de SP decreta situação de emergência em dez municípios da região de Campinas",
-  "primeiro_visto_em": "2026-12-10T10:30:04-03:00",
-  "atualizado_em": "2026-12-10T12:04:45-03:00",
-  "fontes": [
-   {
-    "id": "72b017d02e0b",
-    "titulo": "Governo de São Paulo decreta situação de emergência em Santa Bárbara d' Oeste e mais 9 cidades atingidas pelas chuvas na região de Campinas",
-    "veiculo": "SB Notícias",
-    "site": "https://sbnoticias.com.br",
-    "url": "https://sbnoticias.com.br/noticia/Governo-de-Sao-Paulo-decreta-situacao-de-emergencia-em-Santa-Barbara-d-Oeste-e-mais-9-cidades-atingidas-pelas-chuvas-na-regiao-de-Campinas/233638",
-    "publicado_rss": "2026-12-10T12:55:00+00:00",
-    "visto_em": "2026-12-10T10:30:04-03:00",
-    "evidencia": "O governador Tarcísio de Freitas assinou nesta quarta-feira (9) um decreto que declara situação de emergência em dez municípios do estado de São Paulo afetados por fortes chuvas nos dias 6 e 7 de dezembro.",
-    "tem_texto": true
-   }
-  ],
-  "status": "publicado",
-  "confirmacao": {
-   "em": "2026-12-10T12:07:38-03:00",
-   "publicar": true,
-   "motivo": "O texto sustenta decreto estadual de situação de emergência assinado em 09/12 para dez municípios, após chuvas de 6 e 7/12, com desabrigados e desalojados informados pela Defesa Civil. Fato real, no Brasil e dentro de 72 horas. É um acontecimento distinto dos eventos locais já publicados (o decreto estadual), embora relacionado a eles.",
-   "gravidade_primeiro_leitor": 4
-  }
- },
- {
-  "id": "a931ea855160",
-  "chave": "decreto|3543303",
-  "secao": "desastres",
-  "tipo_evento": "decreto_emergencia_calamidade",
-  "municipio": "Ribeirão Pires",
-  "uf": "SP",
-  "cod_ibge": "3543303",
-  "lat": -23.7011,
-  "lon": -46.4028,
-  "localizacao": "município",
-  "corpo_hidrico": null,
-  "data_evento": "2026-12-09",
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 6,
-   "decreto": "situacao_de_emergencia",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": true,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": false,
-   "alerta": "aviso_meteorologico"
-  },
-  "gravidade": 4,
-  "urgencia": "dias",
-  "resumo": "O governo estadual decretou situação de emergência por 180 dias em dez municípios, entre eles Americana, Capivari, Piracicaba, Monte Mor e Sumaré, atingidos pelas chuvas de 6 e 7/12. Em 9/12 novas chuvas causaram alagamentos, um deslizamento em Ribeirão Pires com duas casas interditadas e famílias desalojadas em Itapetininga e Lorena; nova frente fria é esperada em 10/12.",
-  "titulo": "Governo de SP decreta emergência em dez municípios após chuvas e novos estragos em 9/12",
-  "primeiro_visto_em": "2026-12-10T11:00:05-03:00",
-  "atualizado_em": "2026-12-10T12:05:23-03:00",
-  "fontes": [
-   {
-    "id": "ac7541de53e5",
-    "titulo": "Dez cidades de SP estão em emergência após estragos provocados pela chuva",
-    "veiculo": "Grupo Rio Claro, São Paulo",
-    "site": "https://www.gruporioclarosp.com.br",
-    "url": "https://www.gruporioclarosp.com.br/geral/dez-cidades-de-sp-estao-em-emergencia-apos-estragos-provocados-pela-chuva/",
-    "publicado_rss": "2026-12-10T13:56:26+00:00",
-    "visto_em": "2026-12-10T11:00:05-03:00",
-    "evidencia": "Na quarta-feira (9), o governo estadual decretou situação de emergência por 180 dias em dez municípios atingidos pelas chuvas registradas entre domingo (6) e segunda-feira (7), na região de Campinas e arredores.",
-    "tem_texto": true
-   }
-  ],
-  "status": "publicado",
-  "confirmacao": {
-   "em": "2026-12-10T12:07:42-03:00",
-   "publicar": true,
-   "motivo": "O texto relata fatos ocorridos em 9/12 e decreto estadual de situação de emergência por 180 dias em dez municípios, também de 9/12, dentro das 72 horas, no Brasil. O decreto refere-se às chuvas de 6 e 7/12, já cobertas por vários eventos publicados, mas o decreto estadual em si é um fato novo e distinto. A ficha do leitor erra ao ligar o decreto a Ribeirão Pires, que só teve deslizamento com duas casas interditadas.",
-   "gravidade_primeiro_leitor": 4
-  }
- },
- {
   "id": "717c4f396217",
   "chave": "seca|AC|",
   "secao": "agua_barragens",
@@ -17639,58 +17420,6 @@
    "publicar": true,
    "motivo": "O texto sustenta seca severa em curso no Acre, com decreto estadual de situação de emergência e contratação publicada no Diário Oficial de 10/12/2026 para atender famílias afetadas. É um fato atual e coberto pela rubrica. Não é o mesmo evento do nº 1, que trata da declaração de escassez hídrica da ANA; este trata da resposta estadual à emergência. A gravidade 4 se justifica pela situação de emergência decretada.",
    "gravidade_primeiro_leitor": 4
-  }
- },
- {
-  "id": "84217dd23395",
-  "chave": "barragem|sem-local|dd02706c4bf0",
-  "secao": "desastres",
-  "tipo_evento": "barragem",
-  "municipio": "Cristina",
-  "uf": null,
-  "cod_ibge": null,
-  "lat": null,
-  "lon": null,
-  "localizacao": "sem localização",
-  "corpo_hidrico": null,
-  "data_evento": null,
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 11,
-   "decreto": "situacao_de_emergencia",
-   "rompimento_de_barragem": true,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": false,
-   "alerta": "nenhum"
-  },
-  "gravidade": 5,
-  "urgencia": "dias",
-  "resumo": "Após temporal de cerca de 100 mm e rompimento de uma barragem, a Prefeitura de Cristina decretou situação de emergência; 42 famílias foram afetadas, sendo 5 desabrigadas e 6 desalojadas.",
-  "titulo": "Romeiros de Varginha se mobilizam para ajudar famílias atingidas por rompimento de barragem em Cristina",
-  "primeiro_visto_em": "2026-12-10T11:00:05-03:00",
-  "atualizado_em": "2026-12-10T12:06:33-03:00",
-  "fontes": [
-   {
-    "id": "dd02706c4bf0",
-    "titulo": "Romeiros de Varginha se mobilizam para ajudar famílias atingidas por rompimento de barragem em Cristina",
-    "veiculo": "BLOG DO MADEIRA",
-    "site": "https://blogdomadeira.com.br",
-    "url": "https://blogdomadeira.com.br/romeiros-de-varginha-se-mobilizam-para-ajudar-familias-atingidas-por-rompimento-de-barragem-em-cristina/",
-    "publicado_rss": "2026-12-10T13:51:00+00:00",
-    "visto_em": "2026-12-10T11:00:05-03:00",
-    "evidencia": "A Prefeitura de Cristina decretou situação de emergência após um temporal, com aproximadamente 100 milímetros de chuva, atingir o município entre a noite do último dia 24 e a madrugada do dia 25.",
-    "tem_texto": true
-   }
-  ],
-  "status": "barrado na confirmação",
-  "confirmacao": {
-   "em": "2026-12-10T12:07:45-03:00",
-   "publicar": false,
-   "motivo": "O temporal e o rompimento da barragem ocorreram entre a noite do dia 24 e a madrugada do dia 25 (provavelmente novembro), cerca de 15 dias antes de 10/12/2026, fora da janela de 72 horas. A notícia é de campanha de doações (serviço/solidariedade), sem fato novo em curso. O texto não informa o mês nem o estado.",
-   "gravidade_primeiro_leitor": 5
   }
  },
  {
@@ -17786,110 +17515,6 @@
    "em": "2026-12-10T12:37:42-03:00",
    "publicar": true,
    "motivo": "A Gazeta de São Paulo informa que o governo estadual decretou situação de emergência em dez municípios nesta quinta-feira (10), por causa dos temporais de 6 e 7 de dezembro. O decreto é recente, de causa natural e no Brasil, e o título do UOL o confirma. Os demais trechos sobre previsão e leptospirose são acessórios. Os municípios não são nomeados nos textos disponíveis, e os eventos já publicados são os temporais em si, não o decreto.",
-   "gravidade_primeiro_leitor": 4
-  }
- },
- {
-  "id": "d74713207e68",
-  "chave": "agua|2804508",
-  "secao": "abastecimento_energia",
-  "tipo_evento": "falta_de_agua",
-  "municipio": "Nossa Senhora da Glória",
-  "uf": "SE",
-  "cod_ibge": "2804508",
-  "lat": -10.1776,
-  "lon": -37.5284,
-  "localizacao": "município",
-  "corpo_hidrico": null,
-  "data_evento": "2026-12-07",
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
-   "decreto": "nenhum",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": true,
-   "alerta": "nenhum"
-  },
-  "gravidade": 3,
-  "urgencia": "dias",
-  "resumo": "O MPSE realizou audiência em 7 de dezembro sobre falhas recorrentes no abastecimento em Nossa Senhora da Glória e Feira Nova, ligadas a rompimentos na Adutora do Semiárido. A Iguá deve normalizar o fornecimento em até 24 horas nas sedes e 48 horas nas comunidades rurais, e a Agrese editou portaria de descontos aos consumidores afetados.",
-  "titulo": "MPSE discute crise de abastecimento de água em Nossa Senhora da Glória e Feira Nova (SE)",
-  "primeiro_visto_em": "2026-12-10T11:00:05-03:00",
-  "atualizado_em": "2026-12-10T12:07:05-03:00",
-  "fontes": [
-   {
-    "id": "dc7611685ed6",
-    "titulo": "MP realiza audiência para discutir crise no abastecimento de água em Nossa Senhora da Glória e Feira Nova",
-    "veiculo": "Portal Sou de Sergipe",
-    "site": "https://www.soudesergipe.com.br",
-    "url": "https://www.soudesergipe.com.br/mp-audiencia-abastecimento-agua-gloria-feira-nova/",
-    "publicado_rss": "2026-12-10T13:51:00+00:00",
-    "visto_em": "2026-12-10T11:00:05-03:00",
-    "evidencia": "problemas recorrentes no abastecimento de água em Nossa Senhora da Glória e Feira Nova",
-    "tem_texto": true
-   }
-  ],
-  "status": "publicado",
-  "confirmacao": {
-   "em": "2026-12-10T12:07:49-03:00",
-   "publicar": true,
-   "motivo": "O texto relata problemas recorrentes de abastecimento em Nossa Senhora da Glória e Feira Nova, com audiência do MPSE em 7/12 (dentro de 72h) que determinou normalização do fornecimento em 24h/48h e descontos a consumidores afetados. A interrupção é real e atual, mas o texto não quantifica a extensão nem informa colapso total, então a gravidade é moderada.",
-   "gravidade_primeiro_leitor": 4
-  }
- },
- {
-  "id": "ae435996eb5c",
-  "chave": "decreto|3550308",
-  "secao": "desastres",
-  "tipo_evento": "decreto_emergencia_calamidade",
-  "municipio": "São Paulo",
-  "uf": "SP",
-  "cod_ibge": "3550308",
-  "lat": -23.6501,
-  "lon": -46.6481,
-  "localizacao": "município",
-  "corpo_hidrico": null,
-  "data_evento": "2026-12-09",
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 1692,
-   "decreto": "situacao_de_emergencia",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": false,
-   "alerta": "aviso_meteorologico"
-  },
-  "gravidade": 4,
-  "urgencia": "imediata",
-  "resumo": "O governador assinou em 9/12 decreto de situação de emergência, válido por 180 dias, em Americana, Capivari, Corumbataí, Mombuca, Monte Mor, Nova Odessa, Piracicaba, Rafard, Santa Bárbara d'Oeste e Sumaré, após as chuvas de 6 e 7/12. A Defesa Civil estadual contabiliza 402 desabrigados e 1.290 desalojados, e uma nova frente fria mantém o gabinete de crise ativo.",
-  "titulo": "Governo de SP decreta situação de emergência em dez municípios após chuvas",
-  "primeiro_visto_em": "2026-12-10T11:30:06-03:00",
-  "atualizado_em": "2026-12-10T12:07:26-03:00",
-  "fontes": [
-   {
-    "id": "1cc5435580df",
-    "titulo": "Governo de SP mantém gabinete de crise nesta quinta-feira (10) diante da previsão de novas chuvas",
-    "veiculo": "BOM DIA GUARULHOS",
-    "site": "https://bomdiaguarulhos.com.br",
-    "url": "https://bomdiaguarulhos.com.br/noticia/86509/governo-de-sp-mantem-gabinete-de-crise-nesta-quinta-feira-10-diante-da-previsao-de-novas-chuvas",
-    "publicado_rss": "2026-12-10T14:13:00+00:00",
-    "visto_em": "2026-12-10T11:30:06-03:00",
-    "evidencia": "O governador Tarcísio de Freitas assinou, na quarta-feira (9), decreto que declara situação de emergência em dez municípios paulistas atingidos pelas fortes chuvas dos dias 6 e 7 de dezembro.",
-    "tem_texto": true
-   }
-  ],
-  "status": "publicado",
-  "confirmacao": {
-   "em": "2026-12-10T12:07:56-03:00",
-   "publicar": true,
-   "motivo": "O texto sustenta fato real e recente: decreto de situação de emergência assinado em 9/12 para dez municípios paulistas após chuvas de 6 e 7/12, com 402 desabrigados e 1.290 desalojados segundo a Defesa Civil estadual. Não é só previsão. O decreto é um acontecimento novo, distinto dos eventos municipais já publicados, embora o de Lençóis Paulista (13) trate de emergência local por outra causa específica; por haver dúvida, mesmo_evento_que fica 0.",
    "gravidade_primeiro_leitor": 4
   }
  },
@@ -28811,7 +28436,7 @@
   "resumo": "Balanço do DER/PR aponta sete rodovias com trechos totalmente interditados, seis delas no Noroeste e uma no Oeste, por erosões, alagamentos e colapso de bueiros e pontes. A região Norte está normalizada e não há rodovias interditadas na regional.",
   "titulo": "Sete rodovias estaduais seguem interditadas no Paraná após chuvas",
   "primeiro_visto_em": "2026-12-13T11:00:06-03:00",
-  "atualizado_em": "2026-12-13T11:04:03-03:00",
+  "atualizado_em": "2026-12-13T12:33:51-03:00",
   "fontes": [
    {
     "id": "7286fdc496c7",
@@ -28823,6 +28448,116 @@
     "visto_em": "2026-12-13T11:00:06-03:00",
     "evidencia": "As fortes chuvas que atingiram o Paraná provocaram estragos em rodovias estaduais e deixaram sete estradas com trechos totalmente interditados.",
     "tem_texto": true
+   },
+   {
+    "id": "4e74f3131e7a",
+    "titulo": "CHUVAS PROVOCAM INTERDIÇÕES E ALAGAMENTOS EM RODOVIAS ESTADUAIS DO NORTE E NOROESTE DO PARANÁ",
+    "veiculo": "Canal 38",
+    "site": "https://canal38.com.br",
+    "url": "https://canal38.com.br/chuvas-provocam-interdicoes-e-alagamentos-em-rodovias-estaduais-do-norte-e-noroeste-do-parana/",
+    "publicado_rss": "2026-12-09T17:06:43+00:00",
+    "visto_em": "2026-12-09T14:30:05-03:00",
+    "evidencia": "O grande volume de chuvas registrado nas últimas horas provocou interdições totais, alagamentos e erosões em pelo menos nove rodovias estaduais das regiões Norte e Noroeste do Paraná.",
+    "tem_texto": true
+   },
+   {
+    "id": "5753241cfb2d",
+    "titulo": "Chuvas provocam 6 bloqueios totais em rodovias no Noroeste; trechos no Norte são liberados",
+    "veiculo": "Oeste Expresso",
+    "site": "https://oesteexpresso.com.br",
+    "url": "https://oesteexpresso.com.br/noticia/42904/chuvas-provocam-6-bloqueios-totais-em-rodovias-no-noroeste-trechos-no-norte-sao-liberados",
+    "publicado_rss": "2026-12-10T15:08:00+00:00",
+    "visto_em": "2026-12-10T12:30:05-03:00",
+    "evidencia": "Na Região Noroeste, seis rodovias permanecem com trechos totalmente interditados devido a erosões, alagamentos e danos em bueiros e cabeceiras de pontes.",
+    "tem_texto": true
+   },
+   {
+    "id": "cbbac12a8dce",
+    "titulo": "Chuvas provocam 6 bloqueios totais em rodovias da região; veja a lista atualizada",
+    "veiculo": "GMC Online",
+    "site": "https://gmconline.com.br",
+    "url": "https://gmconline.com.br/noticias/parana/chuvas-provocam-6-bloqueios-totais-em-rodovias-da-regiao-veja-a-lista-atualizada/",
+    "publicado_rss": "2026-12-10T16:48:00+00:00",
+    "visto_em": "2026-12-10T14:30:05-03:00",
+    "evidencia": "Na Região Noroeste, seis rodovias permanecem com trechos totalmente interditados devido a erosões, alagamentos e danos em bueiros e cabeceiras de pontes.",
+    "tem_texto": true
+   },
+   {
+    "id": "50f1f4d02bc0",
+    "titulo": "Rodovias da região noroeste seguem bloqueadas após estragos causados pelas chuvas",
+    "veiculo": "Band News FM Curitiba",
+    "site": "https://bandnewsfmcuritiba.com",
+    "url": "https://bandnewsfmcuritiba.com/rodovias-da-regiao-noroeste-seguem-bloqueadas-apos-estragos-causados-pelas-chuvas/",
+    "publicado_rss": "2026-12-10T19:43:36+00:00",
+    "visto_em": "2026-12-10T17:00:06-03:00",
+    "evidencia": "Seis rodovias da região noroeste do Paraná permanecem com trechos interditados em decorrência de estragos causados pelas fortes chuvas registradas no estado.",
+    "tem_texto": true
+   },
+   {
+    "id": "b06287053f26",
+    "titulo": "Chuvas provocam seis bloqueios totais em rodovias na região; veja os pontos afetados",
+    "veiculo": "Maringa.Com",
+    "site": "https://noticias.maringa.com",
+    "url": "https://noticias.maringa.com/50380/chuvas-provocam-seis-bloqueios-totais-em-rodovias-na-regiao-veja-os-pontos-afetados",
+    "publicado_rss": "2026-12-10T19:30:00+00:00",
+    "visto_em": "2026-12-10T17:00:06-03:00",
+    "evidencia": "Na Região Noroeste, seis rodovias permanecem com trechos totalmente interditados devido a erosões, alagamentos e danos em bueiros e cabeceiras de pontes.",
+    "tem_texto": true
+   },
+   {
+    "id": "d7ff902fec49",
+    "titulo": "Trecho entre PR-323 e PR-554 é interditado na região do Rio Ivaí",
+    "veiculo": "Jornal Ilustrado",
+    "site": "https://ilustrado.com.br",
+    "url": "https://ilustrado.com.br/trecho-entre-pr-323-e-pr-554-e-interditado-na-regiao-do-rio-ivai/",
+    "publicado_rss": "2026-12-10T20:42:43+00:00",
+    "visto_em": "2026-12-10T18:00:07-03:00",
+    "evidencia": "A rodovia PR-554 está interditada em razão do transbordamento de um curso d’água, que provocou o alagamento da pista de rolamento.",
+    "tem_texto": true
+   },
+   {
+    "id": "71f6ea348109",
+    "titulo": "Chuvas provocam bloqueios em sete rodovias estaduais do Paraná; DER alerta motoristas",
+    "veiculo": "Litorânea",
+    "site": "https://litoranea.fm",
+    "url": "https://litoranea.fm/chuvas-provocam-bloqueios-em-sete-rodovias-estaduais-do-parana-der-alerta-motoristas/",
+    "publicado_rss": "2026-12-13T10:14:12+00:00",
+    "visto_em": "2026-12-13T07:30:05-03:00",
+    "evidencia": "Atualmente, sete rodovias apresentam bloqueios totais nas regiões Noroeste e Oeste do Estado.",
+    "tem_texto": true
+   },
+   {
+    "id": "197990f910ae",
+    "titulo": "Confira as interdições em rodovias da região por causa da chuva neste domingo",
+    "veiculo": "GMC Online",
+    "site": "https://gmconline.com.br",
+    "url": "https://gmconline.com.br/noticias/parana/confira-as-interdicoes-em-rodovias-da-regiao-por-causa-da-chuva-neste-domingo/",
+    "publicado_rss": "2026-12-13T12:47:00+00:00",
+    "visto_em": "2026-12-13T11:30:05-03:00",
+    "evidencia": "Atualmente, sete rodovias permanecem com trechos totalmente interditados nas regiões Noroeste e Oeste devido a erosões, alagamentos e danos em bueiros, galerias e cabeceiras de pontes.",
+    "tem_texto": true
+   },
+   {
+    "id": "bcf9f71d3911",
+    "titulo": "Chuvas interditam sete rodovias no Paraná; veja onde estão os bloqueios - aRede",
+    "veiculo": "aRede",
+    "site": "https://arede.info",
+    "url": "https://arede.info/cotidiano/699244/chuvas-interditam-sete-rodovias-no-parana-veja-onde-estao-os-bloqueios",
+    "publicado_rss": "2026-12-13T13:02:06+00:00",
+    "visto_em": "2026-12-13T11:30:05-03:00",
+    "evidencia": "As fortes chuvas que atingiram o Paraná provocaram a interdição de sete rodovias estaduais neste domingo (13).",
+    "tem_texto": true
+   },
+   {
+    "id": "7f9d332ef59a",
+    "titulo": "Após chuvas, sete rodovias do Paraná têm trechos com interdições totais, devido a erosões, alagamentos e danos; veja lista",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/13/interdicoes-rodovias-parana-chuvas-lista-erosao.ghtml",
+    "publicado_rss": "2026-12-13T15:20:55+00:00",
+    "visto_em": "2026-12-13T12:30:05-03:00",
+    "evidencia": "Sete rodovias do Paraná possuem trechos com interdições totais neste domingo (13), conforme balanço divulgado pelo Departamento de Estradas e Rodagem do Paraná (DER).",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -28831,7 +28566,12 @@
    "publicar": true,
    "motivo": "O texto relata fato concreto e atual: balanço do DER/PR de 13/12 com sete rodovias totalmente interditadas por erosões, alagamentos e colapso de bueiros e pontes após fortes chuvas no Paraná. É dano local de infraestrutura, sem vítimas ou decreto nesta notícia, portanto gravidade 3. Não é o mesmo acontecimento do item 14 (seis trechos em 11/12) nem do item 5 (nove rodovias em 09/12), pois é um balanço novo, com outro número de rodovias e datado de hoje. Há dúvida quanto a ser o mesmo evento, então 0.",
    "gravidade_primeiro_leitor": 3
-  }
+  },
+  "chaves_extras": [
+   "cheia|PR|rio 215",
+   "cheia|PR|rio ivai"
+  ],
+  "outros_locais": []
  },
  {
   "id": "019a49668797",
@@ -29086,6 +28826,121 @@
    "publicar": true,
    "motivo": "A notícia, de 13/12/2026, relata fato concreto e em curso no Brasil: igarapé secou em Mucajaí (RR), com pelo menos 80 arraias mortas e cerca de 700 famílias com dificuldade de abastecimento de água. Mucajaí está entre os municípios em condição crítica segundo a Defesa Civil. É um acontecimento local distinto dos publicados, embora o município conste no reconhecimento federal de emergência do evento 2. Os textos não informam a data exata da morte das arraias, mas a notícia a trata como atual. Não há interrupção total do abastecimento, então a gravidade fica em 3.",
    "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "18be32c2bd2c",
+  "chave": "cheia|5004304",
+  "secao": "desastres",
+  "tipo_evento": "cheia_inundacao",
+  "municipio": "Iguatemi",
+  "uf": "MS",
+  "cod_ibge": "5004304",
+  "lat": -23.4342,
+  "lon": -54.5383,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Iguatemi",
+  "data_evento": "2026-12-13",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "A cheia do Rio Iguatemi fez a cabeceira de uma ponte começar a ceder, e a Defesa Civil municipal e a Agesul interditaram totalmente a MS-180 entre Iguatemi e Japorã neste domingo (13). Não há previsão de liberação do tráfego.",
+  "titulo": "Cheia do Rio Iguatemi faz ponte ceder e interdita MS-180 em Iguatemi (MS)",
+  "primeiro_visto_em": "2026-12-13T12:30:05-03:00",
+  "atualizado_em": "2026-12-13T12:33:02-03:00",
+  "fontes": [
+   {
+    "id": "4bc822e7e2fc",
+    "titulo": "Cheia do Rio Iguatemi faz cabeceira de ponte ceder e interdita MS-180",
+    "veiculo": "Campo Grande News",
+    "site": "https://www.campograndenews.com.br",
+    "url": "https://www.campograndenews.com.br/brasil/cidades/cheia-do-rio-iguatemi-faz-cabeceira-de-ponte-ceder-e-interdita-ms-180",
+    "publicado_rss": "2026-12-13T15:11:00+00:00",
+    "visto_em": "2026-12-13T12:30:05-03:00",
+    "evidencia": "A cheia do Rio Iguatemi fez a cabeceira de uma ponte começar a ceder e levou à interdição total da MS-180, entre Iguatemi e Japorã, no extremo sul de Mato Grosso do Sul, neste domingo (13).",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-13T12:33:35-03:00",
+   "publicar": true,
+   "motivo": "Fato real e atual (13/12/2026) no Brasil: cheia do Rio Iguatemi fez a cabeceira de uma ponte ceder e levou à interdição total da MS-180. Enquadra-se em cheia com impacto local, sem vítimas, desabrigados ou decreto. Gravidade 3, abaixo dos 4 do primeiro leitor. Não é o mesmo acontecimento de nenhum evento já publicado.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "b821930b565d",
+  "chave": "cheia|5001243",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Aral Moreira",
+  "uf": "MS",
+  "cod_ibge": "5001243",
+  "lat": -22.9077,
+  "lon": -55.4502,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-13",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Chuva de 180 mm em 12 horas, entre 11 e 12 de dezembro, destruiu sete pontes e deixou estradas vicinais intransitáveis em Aral Moreira. A comunidade indígena Guassuty, com cerca de 1,1 mil pessoas, está isolada, e uma família precisou deixar a casa.",
+  "titulo": "Temporal destrói 7 pontes e isola aldeia indígena em Aral Moreira (MS)",
+  "primeiro_visto_em": "2026-12-13T12:30:05-03:00",
+  "atualizado_em": "2026-12-13T12:33:19-03:00",
+  "fontes": [
+   {
+    "id": "09fca78dfb79",
+    "titulo": "Temporal destrói 7 pontes e isola mais mil moradores de aldeia indígena em Aral Moreira",
+    "veiculo": "Midiamax",
+    "site": "https://midiamax.com.br",
+    "url": "https://midiamax.com.br/cotidiano/2026/temporal-destroi-7-pontes-isola-mais-mil-moradores-aldeia-indigena-aral-moreira/",
+    "publicado_rss": "2026-12-13T13:49:00+00:00",
+    "visto_em": "2026-12-13T12:30:05-03:00",
+    "evidencia": "Temporal destrói 7 pontes e isola mais mil moradores de aldeia indígena em Aral Moreira",
+    "tem_texto": false
+   },
+   {
+    "id": "e4ba1a9a6b2c",
+    "titulo": "Chuva de 180 mm destrói 7 pontes e isola aldeia em Aral Moreira",
+    "veiculo": "Caarapó News",
+    "site": "https://www.caaraponews.com.br",
+    "url": "https://www.caaraponews.com.br/noticia/175554/chuva-de-180-mm-destr-oacute-i-7-pontes-e-isola-aldeia-em-aral-moreira",
+    "publicado_rss": "2026-12-13T13:06:00+00:00",
+    "visto_em": "2026-12-13T12:30:05-03:00",
+    "evidencia": "Uma chuva de 180 milímetros em apenas 12 horas destruiu sete pontes, deixou estradas vicinais intransitáveis e isolou uma comunidade indígena onde vivem cerca de 1,1 mil pessoas em Aral Moreira, município da região de fronteira de Mato Grosso do Sul com o Paraguai.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-13T12:33:38-03:00",
+   "publicar": true,
+   "motivo": "Fato real e recente (temporal de 11 a 12/12, entrevista da prefeita em 13/12) no Brasil, sustentado por texto detalhado: 180 mm em 12 horas, sete pontes destruídas e aldeia com cerca de 1,1 mil pessoas isolada. É um evento distinto dos já publicados, pois nenhum trata de Aral Moreira. Não há mortes, decreto novo nem evacuação em massa; uma família deixou a casa e foi acolhida por parentes. Gravidade 3, pois o impacto é local, com isolamento de comunidade e danos em infraestrutura.",
+   "gravidade_primeiro_leitor": 4
   }
  }
 ]
