@@ -1,14 +1,14 @@
 {
- "ultima_rodada": "2026-12-14T13:30:06-03:00",
+ "ultima_rodada": "2026-12-14T14:00:05-03:00",
  "janela_horas": 3,
- "ultima_coleta_completa": "2026-12-14T12:30:06-03:00",
- "duracao_s": 327,
+ "ultima_coleta_completa": "2026-12-14T14:00:05-03:00",
+ "duracao_s": 292,
  "coleta": {
   "janela_horas": 3,
-  "buscas": 35,
-  "itens_brutos": 125,
-  "itens_unicos": 100,
-  "completa": false,
+  "buscas": 36,
+  "itens_brutos": 134,
+  "itens_unicos": 109,
+  "completa": true,
   "novos": 21,
   "descartes_filtro": 2
  },
@@ -17,18 +17,16 @@
   "na_fila": 21,
   "passaram_passo1": 11,
   "lidas_passo2": 11,
-  "eventos_extraidos": 11,
-  "eventos_decididos": 4,
+  "eventos_extraidos": 10,
+  "eventos_decididos": 6,
   "pendentes": 0,
-  "ana_na_midia": 0,
-  "custo_rodada_usd": 0.038092,
-  "chamadas": 16,
+  "ana_na_midia": 2,
+  "custo_rodada_usd": 0.059695,
+  "chamadas": 19,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.007065,
-   "claude-sonnet-5-5": 0.031027
+   "claude-haiku-5-5": 0.006845,
+   "claude-sonnet-5-5": 0.05285
   }
  },
- "avisos": [
-  "busca 'estiagem \"situação de emergência\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
- ]
+ "avisos": []
 }
