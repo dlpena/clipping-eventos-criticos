@@ -35,7 +35,9 @@ Agência. Para cada uma:
 - entra: verdadeiro se a ANA é assunto da notícia ou fonte importante dela: decisão, norma, outorga, \
 fiscalização ou alerta da ANA; fala de dirigente ou técnico; dado ou estudo da ANA que sustenta a notícia; \
 cobrança, crítica, ação judicial, demanda ou visita de autoridade dirigida à ANA, mesmo sem resposta dela.
-- entra: falso se a ANA aparece só de passagem; se é boletim rotineiro com o nível de um açude ou \
+- entra: falso se a ANA aparece só de passagem, mesmo que seja possível resumir o que ela fez: a notícia é \
+sobre outro órgão ou assunto e a tiraria sem perder nada, ou a ANA é só mais um nome numa lista de órgãos, \
+apoiadores ou fontes de dados; se é boletim rotineiro com o nível de um açude ou \
 reservatório que apenas credita o dado à ANA; se trata de outro órgão (ANEEL, agência estadual); se é \
 concurso ou conteúdo publicitário; se é dica doméstica (economia de água em casa), mesmo com dado da ANA.
 - quando o texto está indisponível, decida pelo título: se ele traz a ANA como autora de ato, dado ou alerta, \
@@ -180,7 +182,8 @@ def processar(coletados: list[dict], tri) -> tuple[list[dict], int]:
                 avaliar(it, False, x["motivo"] or "a ANA não é assunto nem fonte da notícia")
             elif not somada(it):
                 d["itens"].append({"data": it.get("publicado_rss") or it["visto_em"], "titulo": it["titulo"],
-                                   "resumo": x["resumo"].strip(), "fontes": [_fonte(it)]})
+                                   # só com o título, o resumo não teria o que acrescentar
+                                   "resumo": x["resumo"].strip() if it["texto"] else "", "fontes": [_fonte(it)]})
                 avaliar(it, True)
                 entraram += 1
 
