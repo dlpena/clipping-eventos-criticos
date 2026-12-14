@@ -92,7 +92,7 @@
   "resumo": "Temporal entre a noite de domingo (13) e a madrugada de segunda (14) atingiu o Noroeste e as Missões gaúchas. Em São Luiz Gonzaga, dezenas de residências tiveram telhados danificados, a cobertura de um posto de combustíveis foi comprometida e houve queda de árvores e falta de energia.",
   "titulo": "Temporal danifica casas e derruba árvores em São Luiz Gonzaga e região das Missões (RS)",
   "primeiro_visto_em": "2026-12-14T07:00:06-03:00",
-  "atualizado_em": "2026-12-14T07:04:51-03:00",
+  "atualizado_em": "2026-12-14T08:05:05-03:00",
   "fontes": [
    {
     "id": "cd5a84271046",
@@ -104,6 +104,17 @@
     "visto_em": "2026-12-14T07:00:06-03:00",
     "evidencia": "Dezenas de residências tiveram os telhados danificados e a cobertura de um posto de combustíveis, localizado na Avenida Senador Pinheiro Machado, foi totalmente comprometida pela força do vento.",
     "tem_texto": true
+   },
+   {
+    "id": "fd5af3fb83db",
+    "titulo": "Estragos são registrados após temporal na região Noroeste do RS",
+    "veiculo": "GZH",
+    "site": "https://gauchazh.clicrbs.com.br",
+    "url": "https://gauchazh.clicrbs.com.br/passo-fundo/geral/noticia/2026/12/estragos-sao-registrados-apos-temporal-na-regiao-noroeste-do-rs-cmxn52zxo000l017fszzcxjy2.html",
+    "publicado_rss": "2026-12-14T10:52:32+00:00",
+    "visto_em": "2026-12-14T08:00:05-03:00",
+    "evidencia": "Segundo a Defesa Civil, 12 casas foram destelhadas em Ibirubá.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -112,7 +123,13 @@
    "publicar": true,
    "motivo": "O texto descreve temporal ocorrido entre a noite de 13 e a madrugada de 14/12, com danos concretos: dezenas de residências com telhados danificados em São Luiz Gonzaga, queda de árvores, falta de energia e entrada de água em casas em Santo Antônio das Missões. Cabe em desastres com impacto local, sem mortes, desabrigados ou decreto, portanto gravidade 3. O evento é distinto dos publicados: Uruguaiana foi chuva de 12-13/12, Santo Ângelo foi falta de energia na ETA e Porto Alegre foi outro temporal. Não há dúvida suficiente para tratá-lo como o mesmo evento.",
    "gravidade_primeiro_leitor": 3
-  }
+  },
+  "chaves_extras": [
+   "outro|4310009"
+  ],
+  "outros_locais": [
+   "Ibirubá"
+  ]
  },
  {
   "id": "82f5aba472c9",
@@ -164,6 +181,110 @@
    "publicar": true,
    "motivo": "O texto sustenta falta de água crônica e rodízio de até 27 dias sem água em Exu (PE), com inquérito do MPPE publicado em 14/12. O rodízio é situação em vigor, mas a notícia é sobre o inquérito, e o desabastecimento é lento e estrutural, sem fato novo agudo nas últimas 72 horas. Cabe racionamento/rodízio em vigor (gravidade 3 pela rubrica de rodízio anunciado), não colapso de cidade. A gravidade 4 do primeiro leitor é exagerada.",
    "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "4a9bf6663c46",
+  "chave": "agua|1502152",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Canaã dos Carajás",
+  "uf": "PA",
+  "cod_ibge": "1502152",
+  "lat": -6.4242,
+  "lon": -50.0857,
+  "localizacao": "município",
+  "corpo_hidrico": "Barragem do Veredas",
+  "data_evento": "2026-12-09",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "acompanhamento",
+  "resumo": "Canaã dos Carajás convive com rodízio de abastecimento ampliado em dezembro, e a Barragem do Veredas está com menos de 10% do volume. Em 9/12, 27 bairros ficaram sem água por manutenção na ETA; a concessionária projeta normalização só em 19 de fevereiro de 2027.",
+  "titulo": "Canaã dos Carajás (PA) mantém rodízio de água com barragem do Veredas abaixo de 10%",
+  "primeiro_visto_em": "2026-12-14T08:00:05-03:00",
+  "atualizado_em": "2026-12-14T08:04:32-03:00",
+  "fontes": [
+   {
+    "id": "e9cdc70a2892",
+    "titulo": "Rodízio até fevereiro: crise da água em Canaã vira caso de Ministério Público e reajuste de 5,91% é barrado",
+    "veiculo": "Portal Canaã",
+    "site": "https://portalcanaa.com.br",
+    "url": "https://portalcanaa.com.br/canaa-dos-carajas/rodizio-ate-fevereiro-crise-da-agua-em-canaa-vira-caso-de-ministerio-publico-e-reajuste-de-591-e-barrado/",
+    "publicado_rss": "2026-12-14T10:44:00+00:00",
+    "visto_em": "2026-12-14T08:00:05-03:00",
+    "evidencia": "Parte da cidade está em rodízio em dias alternados, organizado nos ciclos DA, DB e DC, e o rodízio foi ampliado em dezembro.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-14T08:05:02-03:00",
+   "publicar": true,
+   "motivo": "O texto descreve crise de abastecimento em curso em Canaã dos Carajás (PA): rodízio em vigor e ampliado em dezembro, barragem do Veredas abaixo de 10% e 27 bairros sem água em 9/12 (5 dias antes, mas o rodízio segue em curso). Enquadra-se em falta de água e racionamento/rodízio em cidade. Não há decreto nem colapso total, então a gravidade é 4 e não 5. Nenhum dos eventos já publicados é o mesmo acontecimento.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "2d4b5de71ee3",
+  "chave": "cheia|3202454",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Ibatiba",
+  "uf": "ES",
+  "cod_ibge": "3202454",
+  "lat": -20.2507,
+  "lon": -41.5502,
+  "localizacao": "município",
+  "corpo_hidrico": "Córrego dos Rodrigues",
+  "data_evento": "2026-12-13",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "Chuva de 68 mm em 40 minutos alagou quatro ruas e seis residências em Ibatiba, segundo a Defesa Civil, sem desalojados. Em São José do Calçado, cerca de 110 mm causaram quedas de barreiras e interdição de 11 estradas, já liberadas.",
+  "titulo": "Chuva causa alagamentos em Ibatiba e interdita estradas no Sul do ES",
+  "primeiro_visto_em": "2026-12-14T08:00:05-03:00",
+  "atualizado_em": "2026-12-14T08:04:48-03:00",
+  "fontes": [
+   {
+    "id": "e0e1e095de73",
+    "titulo": "Chuva intensa provoca alagamentos, interdições e destelhamentos no Sul do ES",
+    "veiculo": "Noroeste News",
+    "site": "https://www.noroestenews.com",
+    "url": "https://www.noroestenews.com/2026/12/chuva-intensa-provoca-alagamentos.html",
+    "publicado_rss": "2026-12-14T10:41:00+00:00",
+    "visto_em": "2026-12-14T08:00:05-03:00",
+    "evidencia": "deixando seis residências alagadas",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-14T08:05:08-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fatos ocorridos em 13/12, dentro das últimas 72 horas, no Brasil: alagamentos em Ibatiba com seis imóveis atingidos e ruas inundadas, quedas de barreiras e interdições de estradas em São José do Calçado. Há impacto local sem vítimas nem desabrigados, o que dá gravidade 3. Não é o mesmo evento do item 1, que ocorreu em Guaçuí em 09/12.",
+   "gravidade_primeiro_leitor": 3
   }
  }
 ]
