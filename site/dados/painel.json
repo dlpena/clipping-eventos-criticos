@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T13:05:21-03:00",
+ "gerado_em": "2026-12-14T13:35:32-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -8047,26 +8047,73 @@
    ]
   },
   {
-   "id": "db41eb997584",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Governo federal reconhece emergência por estiagem em Acará e outras quatro cidades do Pará",
-   "resumo": "O Ministério da Integração reconheceu em 9 de dezembro situação de emergência por estiagem em Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra. Baião e Itaituba tiveram reconhecimento por incêndio florestal, e as prefeituras ficam aptas a pedir recursos federais para defesa civil.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Acará",
-   "uf": "PA",
-   "cod_ibge": "1500206",
-   "lat": -2.0354,
-   "lon": -48.4115,
+   "id": "47edc744d17f",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporais afetam mais de 58 mil pessoas em 16 municípios do RS",
+   "resumo": "A Defesa Civil contabilizou 58.308 pessoas afetadas e 90 casas destelhadas por vendavais, chuva intensa e alagamentos desde 11/12, com Santo Ângelo concentrando 50 mil afetados. Não há registro de desaparecidos ou desabrigados; em Putinga houve quatro desalojados e em Erechim uma pessoa ferida.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Santo Ângelo",
+   "uf": "RS",
+   "cod_ibge": "4317509",
+   "lat": -28.2505,
+   "lon": -54.2977,
    "localizacao": "município",
    "corpo_hidrico": null,
-   "data_evento": "2026-12-09",
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 4,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-14T13:30:06-03:00",
+   "atualizado_em": "2026-12-14T13:35:25-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Temporais afetam mais de 58 mil pessoas em 16 municípios",
+     "veiculo": "NP Expresso",
+     "url": "https://npexpresso.com.br/estado/temporais-afetam-mais-de-58-mil-pessoas-em-16-municipios",
+     "publicado_rss": "2026-12-14T16:03:50+00:00",
+     "visto_em": "2026-12-14T13:30:06-03:00",
+     "evidencia": "Até o horário do balanço, não havia registros de desaparecidos ou desabrigados."
+    }
+   ]
+  },
+  {
+   "id": "55fdfbe02ef7",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Cheia do Rio Piquiri atinge ponte da PR-486 e seis trechos de rodovias seguem bloqueados no Paraná",
+   "resumo": "A Polícia Rodoviária informa seis trechos de rodovias estaduais com interdição total ou parcial por causa das chuvas, entre eles PR-554, PR-477, PR-492, PR-182 e PR-082. Imagens de sexta-feira (11) mostram a cheia do Rio Piquiri na ponte da PR-486, com água na copa de árvores.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": null,
+   "uf": "PR",
+   "cod_ibge": null,
+   "lat": -24.3857,
+   "lon": -51.8747,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Rio Piquiri",
+   "data_evento": "2026-12-11",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
     "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
+    "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
     "evacuacao": false,
@@ -8074,131 +8121,380 @@
     "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-09T20:30:06-03:00",
-   "atualizado_em": "2026-12-11T13:33:23-03:00",
+   "primeiro_visto_em": "2026-12-11T19:00:03-03:00",
+   "atualizado_em": "2026-12-14T13:35:13-03:00",
    "outros_locais": [
-    "Acará; Medicilândia; Nova Esperança do Piriá; Oeiras do Pará; Salvaterra; Baião; Itaituba; Vitória do Xingu",
-    "múltiplos (8 municípios reconhecidos, incluindo Acará, Medicilândia, Baião e Itaituba)",
-    "Oeiras do Pará",
-    "Acará e outros sete municípios"
+    "Cruzeiro do Oeste"
    ],
-   "n_fontes": 14,
-   "n_veiculos": 13,
+   "n_fontes": 16,
+   "n_veiculos": 14,
    "fonte_unica": false,
-   "com_evidencia": 14,
-   "com_texto": 13,
+   "com_evidencia": 16,
+   "com_texto": 16,
    "fontes": [
     {
-     "titulo": "Emergência no Pará: 109 municípios afetados por estiagem e incêndios florestais",
-     "veiculo": "Metrô News Jornal",
-     "url": "https://metronews.com.br/emergencia-no-para-109-municipios-afetados-por-estiagem-e-incendios-florestais/",
-     "publicado_rss": "2026-12-11T16:05:00+00:00",
-     "visto_em": "2026-12-11T13:30:06-03:00",
-     "evidencia": "Recentemente, 109 municípios do Pará foram declarados em estado de emergência devido à estiagem e aos incêndios florestais."
+     "titulo": "Chuvas deixam sete rodovias interditadas no Noroeste do Paraná",
+     "veiculo": "Portal da Cidade - Cruzeiro do Oeste / PR",
+     "url": "https://cruzeirodooeste.portaldacidade.com/noticias/cidade/chuvas-deixam-sete-rodovias-interditadas-no-noroeste-do-parana-0604",
+     "publicado_rss": "2026-12-14T15:50:00+00:00",
+     "visto_em": "2026-12-14T13:30:06-03:00",
+     "evidencia": "Os bloqueios foram provocados por erosões, alagamentos e danos estruturais em bueiros, galerias, aterros e cabeceiras de pontes."
     },
     {
-     "titulo": "Governo federal destina R$ 81 mi para apoio humanitário no Pará",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/11/governo-aporta-r-813-mi-para-agua-higiene-roupas-e-colchoes-para-o-para/",
-     "publicado_rss": "2026-12-11T10:15:07+00:00",
-     "visto_em": "2026-12-11T07:30:05-03:00",
-     "evidencia": "Até esta quinta-feira (10/12), o Pará contabilizava 109 municípios com reconhecimento federal da situação de emergência vigente em razão de desastres relacionados à estiagem e aos incêndios florestais."
+     "titulo": "DER alerta motoristas sobre bloqueios nas rodovias estaduais",
+     "veiculo": "Jornale",
+     "url": "https://www.jornale.com.br/post/der-alerta-motoristas-sobre-bloqueios-nas-rodovias-estaduais",
+     "publicado_rss": "2026-12-14T00:17:37+00:00",
+     "visto_em": "2026-12-13T21:30:06-03:00",
+     "evidencia": "Atualmente, sete rodovias permanecem com trechos totalmente interditados nas regiões Noroeste e Oeste devido a erosões, alagamentos e danos em bueiros, galerias e cabeceiras de pontes."
     },
     {
-     "titulo": "Governo libera R$ 81,3 milhões para municípios do Pará atingidos por incêndios",
-     "veiculo": "Rede Onda Digital",
-     "url": "https://redeondadigital.com.br/brasil/governo-libera-r-813-milhoes-para-municipios-do-para-atingidos-por-incendios",
-     "publicado_rss": "2026-12-11T01:40:00+00:00",
-     "visto_em": "2026-12-11T07:00:07-03:00",
-     "evidencia": "Atualmente, 109 municípios paraenses possuem reconhecimento federal de situação de emergência em razão dos desastres."
+     "titulo": "Chuvas deixam sete rodovias do Paraná com trechos totalmente bloqueados",
+     "veiculo": "PIRANOT",
+     "url": "https://www.piranot.com.br/2026/12/13/noticias/brasil/rodovias-interditadas-parana-chuvas-der/",
+     "publicado_rss": "2026-12-13T18:35:17+00:00",
+     "visto_em": "2026-12-13T16:00:07-03:00",
+     "evidencia": "Sete rodovias estaduais do Noroeste e do Oeste do Paraná têm trechos totalmente interditados por erosões, alagamentos e danos em bueiros, galerias e cabeceiras de pontes após as chuvas da semana."
     },
     {
-     "titulo": "Governo Federal Reconhece Emergência Em Oito Municípios Do Pará",
-     "veiculo": "portalgurupi.com.br",
-     "url": "https://portalgurupi.com.br/governo-federal-reconhece-emergencia-em-oito-municipios-do-para/",
-     "publicado_rss": "2026-12-10T20:14:24+00:00",
-     "visto_em": "2026-12-10T17:30:06-03:00",
-     "evidencia": "Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra tiveram a situação de emergência reconhecida por estiagem."
+     "titulo": "Chuvas provocam interdições em rodovias estaduais do Paraná",
+     "veiculo": "Rádio Paiquerê FM 98.9",
+     "url": "https://paiquerefm.com.br/chuvas-provocam-interdicoes-em-rodovias-estaduais-do-parana-2/",
+     "publicado_rss": "2026-12-13T15:53:00+00:00",
+     "visto_em": "2026-12-13T13:00:06-03:00",
+     "evidencia": "As fortes chuvas que atingiram o Paraná provocaram bloqueios em rodovias estaduais e deixaram motoristas em alerta neste domingo (13)."
     },
     {
-     "titulo": "Oeiras do Pará e Salvaterra, no Marajó, têm situação de emergência reconhecida pelo Governo Federal",
-     "veiculo": "notícia marajó",
-     "url": "https://noticiamarajo.com.br/home/oeiras-do-para-e-salvaterra-no-marajo-tem-situacao-de-emergencia-reconhecida-pelo-governo-federal/",
-     "publicado_rss": "2026-12-10T14:32:04+00:00",
-     "visto_em": "2026-12-10T12:00:05-03:00",
-     "evidencia": "Oeiras do Pará e Salvaterra, no Arquipélago do Marajó, tiveram a situação de emergência reconhecida pelo Governo Federal nesta quarta-feira (9), em razão da estiagem."
+     "titulo": "Após chuvas, sete rodovias do Paraná têm trechos com interdições totais, devido a erosões, alagamentos e danos; veja lista",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/13/interdicoes-rodovias-parana-chuvas-lista-erosao.ghtml",
+     "publicado_rss": "2026-12-13T15:20:55+00:00",
+     "visto_em": "2026-12-13T12:30:05-03:00",
+     "evidencia": "Sete rodovias do Paraná possuem trechos com interdições totais neste domingo (13), conforme balanço divulgado pelo Departamento de Estradas e Rodagem do Paraná (DER)."
     },
     {
-     "titulo": "Mais oito cidades do Pará entram em situação de emergência por seca, fogo e infestações",
-     "veiculo": "Pará Terra Boa",
-     "url": "https://www.paraterraboa.com/meio-ambiente/mais-oito-cidades-do-para-entram-em-situacao-de-emergencia-por-seca-fogo-e-infestacoes/",
-     "publicado_rss": "2026-12-10T13:55:20+00:00",
-     "visto_em": "2026-12-10T11:00:05-03:00",
-     "evidencia": "Baião e Itaituba obtiveram o reconhecimento federal de situação de emergência por causa de incêndio florestal."
+     "titulo": "Confira as interdições em rodovias da região por causa da chuva neste domingo",
+     "veiculo": "GMC Online",
+     "url": "https://gmconline.com.br/noticias/parana/confira-as-interdicoes-em-rodovias-da-regiao-por-causa-da-chuva-neste-domingo/",
+     "publicado_rss": "2026-12-13T12:47:00+00:00",
+     "visto_em": "2026-12-13T11:30:05-03:00",
+     "evidencia": "Atualmente, sete rodovias permanecem com trechos totalmente interditados nas regiões Noroeste e Oeste devido a erosões, alagamentos e danos em bueiros, galerias e cabeceiras de pontes."
     },
     {
-     "titulo": "Governo federal reconhece mais oito cidades do Pará afetadas por desastres",
-     "veiculo": "Portal do Marcos Santos",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVXBtYUh6Wl9SUHJFRzV1SndhQ0tTZGEzWnMzbjA2VFR6THVhdEx1eXJ1R0FuTjFhQmN5UTZOTEJTcWZzZjlMSlQtRU15Zk03U1NFVWphdkhkQk9YNUEzT2VuX2tJLVdRNS1zQjZjOGxvdzlrTmlWZlBUbkdzYlJOdndsbXozaDhWOVdWYTFGVHZLY29Sem9Ld040cWZIWEhkM0t5RUtZdzAyR05SaXdZYU5HSGdESDM5b2RBRXNTZkQ4dw?oc=5",
-     "publicado_rss": "2026-12-10T13:14:32+00:00",
-     "visto_em": "2026-12-10T10:30:04-03:00",
-     "evidencia": "Governo federal reconhece mais oito cidades do Pará afetadas por desastres"
+     "titulo": "Chuvas interditam sete rodovias no Paraná; veja onde estão os bloqueios - aRede",
+     "veiculo": "aRede",
+     "url": "https://arede.info/cotidiano/699244/chuvas-interditam-sete-rodovias-no-parana-veja-onde-estao-os-bloqueios",
+     "publicado_rss": "2026-12-13T13:02:06+00:00",
+     "visto_em": "2026-12-13T11:30:05-03:00",
+     "evidencia": "As fortes chuvas que atingiram o Paraná provocaram a interdição de sete rodovias estaduais neste domingo (13)."
     },
     {
-     "titulo": "Governo Federal Reconhece Emergência Em Mais Oito Municípios Do Pará",
-     "veiculo": "Portal & TV Gurupi",
-     "url": "https://portalgurupi.com.br/governo-federal-reconhece-emergencia-em-mais-oito-municipios-do-para/",
-     "publicado_rss": "2026-12-10T12:10:52+00:00",
-     "visto_em": "2026-12-10T09:30:05-03:00",
-     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu, nesta quarta-feira (9), a situação de emergência em mais oito municípios do Pará afetados por diferentes desastres."
+     "titulo": "Chuvas abrem crateras e destroem pistas: sete rodovias do Paraná seguem interditadas",
+     "veiculo": "Banda B",
+     "url": "https://www.bandab.com.br/transito/chuvas-abrem-crateras-e-destroem-pistas-sete-rodovias-do-parana-seguem-interditadas/",
+     "publicado_rss": "2026-12-13T13:07:00+00:00",
+     "visto_em": "2026-12-13T11:00:06-03:00",
+     "evidencia": "As fortes chuvas que atingiram o Paraná provocaram estragos em rodovias estaduais e deixaram sete estradas com trechos totalmente interditados."
     },
     {
-     "titulo": "Governo reconhece emergência em 8 cidades do Pará por desastres naturais e atinge marca de 109 municípios afetados",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/norte/pa/governo-reconhece-emergencia-em-8-cidades-do-para-por-desastres-naturais-e-atinge-marca-de-109-municipios-afetados/",
-     "publicado_rss": "2026-12-10T10:01:15+00:00",
-     "visto_em": "2026-12-10T07:30:05-03:00",
-     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu, nesta quarta-feira (9), a situação de emergência em mais oito municípios do Pará atingidos por desastres."
+     "titulo": "Chuvas provocam bloqueios em sete rodovias estaduais do Paraná; DER alerta motoristas",
+     "veiculo": "Litorânea",
+     "url": "https://litoranea.fm/chuvas-provocam-bloqueios-em-sete-rodovias-estaduais-do-parana-der-alerta-motoristas/",
+     "publicado_rss": "2026-12-13T10:14:12+00:00",
+     "visto_em": "2026-12-13T07:30:05-03:00",
+     "evidencia": "Atualmente, sete rodovias apresentam bloqueios totais nas regiões Noroeste e Oeste do Estado."
     },
     {
-     "titulo": "Governo reconhece situação de emergência em oito cidades do Pará |…",
-     "veiculo": "Gazeta News Guarulhos",
-     "url": "https://gazetanewsguarulhos.com.br/governo-reconhece-situacao-de-emergencia-em-oito-cidades-do-para/",
-     "publicado_rss": "2026-12-10T03:04:31+00:00",
-     "visto_em": "2026-12-10T07:00:04-03:00",
-     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional reconheceu a situação de emergência em oito cidades paraenses atingidas por desastres naturais."
+     "titulo": "Seis trechos de rodovias estaduais continuam com bloqueios; confira",
+     "veiculo": "Jornal Ilustrado",
+     "url": "https://ilustrado.com.br/seis-trechos-de-rodovias-estaduais-continuam-com-bloqueios-confira/",
+     "publicado_rss": "2026-12-11T21:23:03+00:00",
+     "visto_em": "2026-12-11T19:00:03-03:00",
+     "evidencia": "Seis trechos apresentam interdições ou restrições devido às condições provocadas pelas chuvas, conforme alerta divulgado pela Polícia Militar do Paraná"
     },
     {
-     "titulo": "Governo reconhece emergência em mais oito cidades do Pará afetadas por desastres",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/governo-reconhece-emergencia-em-mais-oito-cidades-do-para-afetadas-por-desastres-1.1771837",
-     "publicado_rss": "2026-12-09T23:48:45+00:00",
-     "visto_em": "2026-12-09T22:30:06-03:00",
-     "evidencia": "Os municípios com reconhecimento por estiagem são: Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra."
+     "titulo": "Trecho entre PR-323 e PR-554 é interditado na região do Rio Ivaí",
+     "veiculo": "Jornal Ilustrado",
+     "url": "https://ilustrado.com.br/trecho-entre-pr-323-e-pr-554-e-interditado-na-regiao-do-rio-ivai/",
+     "publicado_rss": "2026-12-10T20:42:43+00:00",
+     "visto_em": "2026-12-10T18:00:07-03:00",
+     "evidencia": "A rodovia PR-554 está interditada em razão do transbordamento de um curso d’água, que provocou o alagamento da pista de rolamento."
     },
     {
-     "titulo": "Ministério da Integração reconhece situação de emergência em mais oito municípios do Pará",
-     "veiculo": "Fato Paulista",
-     "url": "https://fatopaulista.com.br/emergencia-governo-reconhece-mais-oito-cidades-do-para-afetadas-por/",
-     "publicado_rss": "2026-12-10T00:03:38+00:00",
-     "visto_em": "2026-12-09T21:30:06-03:00",
-     "evidencia": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu nesta quarta-feira (9) a situação de emergência em mais oito cidades paraenses afetadas por desastres."
+     "titulo": "Rodovias da região noroeste seguem bloqueadas após estragos causados pelas chuvas",
+     "veiculo": "Band News FM Curitiba",
+     "url": "https://bandnewsfmcuritiba.com/rodovias-da-regiao-noroeste-seguem-bloqueadas-apos-estragos-causados-pelas-chuvas/",
+     "publicado_rss": "2026-12-10T19:43:36+00:00",
+     "visto_em": "2026-12-10T17:00:06-03:00",
+     "evidencia": "Seis rodovias da região noroeste do Paraná permanecem com trechos interditados em decorrência de estragos causados pelas fortes chuvas registradas no estado."
     },
     {
-     "titulo": "Governo reconhece emergência em oito municípios do Pará afetados por desastres",
-     "veiculo": "YacoNews",
-     "url": "https://yaconews.com/geral/emergencia-em-oito-cidades-do-para-por-desastres/",
-     "publicado_rss": "2026-12-09T23:55:45+00:00",
-     "visto_em": "2026-12-09T21:00:05-03:00",
-     "evidencia": "Já as cidades de Baião e Itaituba tiveram a situação de emergência reconhecida devido a ocorrências de incêndios florestais."
+     "titulo": "Chuvas provocam seis bloqueios totais em rodovias na região; veja os pontos afetados",
+     "veiculo": "Maringa.Com",
+     "url": "https://noticias.maringa.com/50380/chuvas-provocam-seis-bloqueios-totais-em-rodovias-na-regiao-veja-os-pontos-afetados",
+     "publicado_rss": "2026-12-10T19:30:00+00:00",
+     "visto_em": "2026-12-10T17:00:06-03:00",
+     "evidencia": "Na Região Noroeste, seis rodovias permanecem com trechos totalmente interditados devido a erosões, alagamentos e danos em bueiros e cabeceiras de pontes."
     },
     {
-     "titulo": "Governo reconhece mais oito cidades do Pará afetadas por desastres",
-     "veiculo": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres",
-     "publicado_rss": "2026-12-09T23:16:00+00:00",
-     "visto_em": "2026-12-09T20:30:06-03:00",
-     "evidencia": "Os municípios com reconhecimento por estiagem são: Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra."
+     "titulo": "Chuvas provocam 6 bloqueios totais em rodovias da região; veja a lista atualizada",
+     "veiculo": "GMC Online",
+     "url": "https://gmconline.com.br/noticias/parana/chuvas-provocam-6-bloqueios-totais-em-rodovias-da-regiao-veja-a-lista-atualizada/",
+     "publicado_rss": "2026-12-10T16:48:00+00:00",
+     "visto_em": "2026-12-10T14:30:05-03:00",
+     "evidencia": "Na Região Noroeste, seis rodovias permanecem com trechos totalmente interditados devido a erosões, alagamentos e danos em bueiros e cabeceiras de pontes."
+    },
+    {
+     "titulo": "Chuvas provocam 6 bloqueios totais em rodovias no Noroeste; trechos no Norte são liberados",
+     "veiculo": "Oeste Expresso",
+     "url": "https://oesteexpresso.com.br/noticia/42904/chuvas-provocam-6-bloqueios-totais-em-rodovias-no-noroeste-trechos-no-norte-sao-liberados",
+     "publicado_rss": "2026-12-10T15:08:00+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "Na Região Noroeste, seis rodovias permanecem com trechos totalmente interditados devido a erosões, alagamentos e danos em bueiros e cabeceiras de pontes."
+    },
+    {
+     "titulo": "CHUVAS PROVOCAM INTERDIÇÕES E ALAGAMENTOS EM RODOVIAS ESTADUAIS DO NORTE E NOROESTE DO PARANÁ",
+     "veiculo": "Canal 38",
+     "url": "https://canal38.com.br/chuvas-provocam-interdicoes-e-alagamentos-em-rodovias-estaduais-do-norte-e-noroeste-do-parana/",
+     "publicado_rss": "2026-12-09T17:06:43+00:00",
+     "visto_em": "2026-12-09T14:30:05-03:00",
+     "evidencia": "O grande volume de chuvas registrado nas últimas horas provocou interdições totais, alagamentos e erosões em pelo menos nove rodovias estaduais das regiões Norte e Noroeste do Paraná."
+    }
+   ]
+  },
+  {
+   "id": "18be32c2bd2c",
+   "secao": "desastres",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Rio Iguatemi faz ponte ceder e interdita MS-180 em Iguatemi (MS)",
+   "resumo": "A cheia do Rio Iguatemi fez a cabeceira de uma ponte começar a ceder, e a Defesa Civil municipal e a Agesul interditaram totalmente a MS-180 entre Iguatemi e Japorã neste domingo (13). Não há previsão de liberação do tráfego.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Iguatemi",
+   "uf": "MS",
+   "cod_ibge": "5004304",
+   "lat": -23.4342,
+   "lon": -54.5383,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Iguatemi",
+   "data_evento": "2026-12-13",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-13T12:30:05-03:00",
+   "atualizado_em": "2026-12-14T13:34:52-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Fortes chuvas atingiram severamente Iguatemi e região, causando destruição, alagamentos e prejuízos",
+     "veiculo": "A Gazeta News",
+     "url": "https://www.agazetanews.com.br/2026/12/14/fortes-chuvas-atingiram-severamente-iguatemi-e-regiao-causando-destruicao-alagamentos-e-prejuizos/",
+     "publicado_rss": "2026-12-14T16:01:55+00:00",
+     "visto_em": "2026-12-14T13:30:06-03:00",
+     "evidencia": "As estradas vicinais e várias pontes foram danificadas, inclusive com vários pontos interditados."
+    },
+    {
+     "titulo": "Rio avança 2 km e Defesa Civil leva botijão de gás a indígenas isolados",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/rio-avanca-2-km-e-defesa-civil-leva-botijao-de-gas-a-indigenas-isolados",
+     "publicado_rss": "2026-12-14T14:44:00+00:00",
+     "visto_em": "2026-12-14T12:00:05-03:00",
+     "evidencia": "A cheia do Rio Iguatemi destruiu a cabeceira da ponte na MS-180, na margem de Japorã, e fez a água avançar aproximadamente 2 quilômetros sobre a área próxima à rodovia."
+    },
+    {
+     "titulo": "Cheia do Rio Iguatemi faz cabeceira de ponte ceder e interdita MS-180",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/cheia-do-rio-iguatemi-faz-cabeceira-de-ponte-ceder-e-interdita-ms-180",
+     "publicado_rss": "2026-12-13T15:11:00+00:00",
+     "visto_em": "2026-12-13T12:30:05-03:00",
+     "evidencia": "A cheia do Rio Iguatemi fez a cabeceira de uma ponte começar a ceder e levou à interdição total da MS-180, entre Iguatemi e Japorã, no extremo sul de Mato Grosso do Sul, neste domingo (13)."
+    }
+   ]
+  },
+  {
+   "id": "dbc06442bcfd",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga casas e comércios em Erval Seco, Palmitinho e outros municípios do norte gaúcho (RS)",
+   "resumo": "Chuva de 14/12 atingiu mais de 50 residências e estabelecimentos em Erval Seco, Palmitinho, Seberi, Caiçara e Vicente Dutra, segundo a Defesa Civil. Prefeitos de Caiçara e Vicente Dutra pediram embarcações para retirar famílias, e a chuva deve persistir até terça (15).",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Erval Seco",
+   "uf": "RS",
+   "cod_ibge": "4307302",
+   "lat": -27.5141,
+   "lon": -53.5187,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Fortaleza",
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-14T12:30:06-03:00",
+   "atualizado_em": "2026-12-14T13:34:46-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Chuvas atingem 20 residências e deixam 11 pessoas fora de casa em Erval Seco",
+     "veiculo": "O Alto Uruguai",
+     "url": "https://www.oaltouruguai.com.br/noticia/chuvas-atingem-20-residencias-e-deixam-11-pessoas-fora-de-casa-em-erval-seco/",
+     "publicado_rss": "2026-12-14T16:07:00+00:00",
+     "visto_em": "2026-12-14T13:30:06-03:00",
+     "evidencia": "Quatro pessoas estão desabrigadas e sete desalojadas."
+    },
+    {
+     "titulo": "Chuvas provocam alagamentos em municípios da região e mobilizam equipes de emergência",
+     "veiculo": "Grupo Chiru",
+     "url": "https://www.grupochiru.com/noticias/chuvas-provocam-alagamentos-em-municipios-da-regiao-e-mobilizam-equipes-de-emergencia/",
+     "publicado_rss": "2026-12-14T15:00:31+00:00",
+     "visto_em": "2026-12-14T12:30:06-03:00",
+     "evidencia": "Mais de 50 residências e estabelecimentos já foram atingidos em Erval Seco, Palmitinho, Seberi, Caiçara e Vicente Dutra, de acordo cpm dados já reportados para a Defesa Civil"
+    }
+   ]
+  },
+  {
+   "id": "dd4ae3ec5171",
+   "secao": "desastres",
+   "tipo_evento": "alerta_oficial",
+   "titulo": "Defesa Civil emite alerta vermelho de inundação do Rio Pardo em Candelária (RS)",
+   "resumo": "A Defesa Civil estadual emitiu nesta segunda-feira (14) alerta vermelho de risco muito alto de inundação do Rio Pardo no município de Candelária. O comunicado é válido até as 14h20 do mesmo dia.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Candelária",
+   "uf": "RS",
+   "cod_ibge": "4304200",
+   "lat": -29.7004,
+   "lon": -52.8132,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Pardo",
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-14T11:30:06-03:00",
+   "atualizado_em": "2026-12-14T13:34:40-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Governo do RS emite alerta vermelho para inundação de rios",
+     "veiculo": "Notícias Agrícolas",
+     "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/432994-governo-do-rs-emite-alerta-vermelho-para-inundacao-de-rios.html",
+     "publicado_rss": "2026-12-14T15:52:53+00:00",
+     "visto_em": "2026-12-14T13:30:06-03:00",
+     "evidencia": "emitiu nesta segunda-feira (14) alertas vermelhos para risco muito alto de inundação em dois municípios da Região Central do estado."
+    },
+    {
+     "titulo": "Defesa Civil estadual alerta para risco muito alto de inundação do Rio Pardo no município de Candelária",
+     "veiculo": "Portal do Estado do Rio Grande do Sul",
+     "url": "https://estado.rs.gov.br/defesa-civil-estadual-alerta-para-risco-muito-alto-de-inundacao-do-rio-pardo-no-municipio-de-candelaria",
+     "publicado_rss": "2026-12-14T14:11:00+00:00",
+     "visto_em": "2026-12-14T11:30:06-03:00",
+     "evidencia": "A Defesa Civil estadual emitiu, nesta segunda-feira (14/12), um alerta vermelho, que aponta risco muito alto de inundação do Rio Pardo no município de Candelária."
+    },
+    {
+     "titulo": "Defesa Civil estadual alerta para risco muito alto de inundação em Candelária",
+     "veiculo": "Portal Arauto",
+     "url": "https://portalarauto.com.br/14-12-2026/defesa-civil-estadual-alerta-para-risco-muito-alto-de-inundacao-em-candelaria/",
+     "publicado_rss": "2026-12-14T14:22:00+00:00",
+     "visto_em": "2026-12-14T11:30:06-03:00",
+     "evidencia": "A Defesa Civil estadual emitiu, nesta segunda-feira (14), um alerta vermelho, que aponta risco muito alto de inundação do Rio Pardo no município de Candelária."
+    }
+   ]
+  },
+  {
+   "id": "73de11cf9a85",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada e enchente isolam trechos em Crissiumal (RS) após mais de 250 mm de chuva",
+   "resumo": "Crissiumal acumulou mais de 250 mm em menos de 24 horas, com enxurradas e enchentes em riachos e rios. A ponte da Cascata, sobre o Rio Buricá, foi interditada, há pontes submersas ou levadas pela água, deslizamentos e queda de árvores, e os rios Buricá e Lajeado Grande seguem subindo.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Crissiumal",
+   "uf": "RS",
+   "cod_ibge": "4306007",
+   "lat": -27.4875,
+   "lon": -54.1366,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Buricá",
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-14T10:30:06-03:00",
+   "atualizado_em": "2026-12-14T13:34:32-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Not��cias - Cheia do Rio Buricá é histórica. Ponte da Cascata está submersa",
+     "veiculo": "Guia Crissiumal",
+     "url": "https://guiacrissiumal.com.br/noticias/14-12-2026-Cheia_do_Rio_Burica_e_historica._Ponte_da_Cascata_esta_submersa",
+     "publicado_rss": "2026-12-14T16:27:29+00:00",
+     "visto_em": "2026-12-14T13:30:06-03:00",
+     "evidencia": "O Rio Buricá, no final da manhã, deixou submersa a ponte da Cascata, na ERS 305, divisa com Crissiumal e Horizontina."
+    },
+    {
+     "titulo": "Not��cias - Chuva excessiva provoca enxurrada, enchente e muitos transtornos em Crissiumal e região",
+     "veiculo": "Guia Crissiumal",
+     "url": "https://guiacrissiumal.com.br/noticias/14-12-2026-Chuva_excessiva_provoca_enxurrada,_enchente_e_muitos_transtornos_em_Crissiumal_e_regiao",
+     "publicado_rss": "2026-12-14T13:17:25+00:00",
+     "visto_em": "2026-12-14T10:30:06-03:00",
+     "evidencia": "Esse volume todo de chuva provoca muitos transtornos, enxurrada e enchentes, em riachos e também nos principais rios que cortam a região."
     }
    ]
   },
@@ -8447,53 +8743,6 @@
    ]
   },
   {
-   "id": "dbc06442bcfd",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga casas e comércios em Erval Seco, Palmitinho e outros municípios do norte gaúcho (RS)",
-   "resumo": "Chuva de 14/12 atingiu mais de 50 residências e estabelecimentos em Erval Seco, Palmitinho, Seberi, Caiçara e Vicente Dutra, segundo a Defesa Civil. Prefeitos de Caiçara e Vicente Dutra pediram embarcações para retirar famílias, e a chuva deve persistir até terça (15).",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Erval Seco",
-   "uf": "RS",
-   "cod_ibge": "4307302",
-   "lat": -27.5141,
-   "lon": -53.5187,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Fortaleza",
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-14T12:30:06-03:00",
-   "atualizado_em": "2026-12-14T12:33:33-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Chuvas provocam alagamentos em municípios da região e mobilizam equipes de emergência",
-     "veiculo": "Grupo Chiru",
-     "url": "https://www.grupochiru.com/noticias/chuvas-provocam-alagamentos-em-municipios-da-regiao-e-mobilizam-equipes-de-emergencia/",
-     "publicado_rss": "2026-12-14T15:00:31+00:00",
-     "visto_em": "2026-12-14T12:30:06-03:00",
-     "evidencia": "Mais de 50 residências e estabelecimentos já foram atingidos em Erval Seco, Palmitinho, Seberi, Caiçara e Vicente Dutra, de acordo cpm dados já reportados para a Defesa Civil"
-    }
-   ]
-  },
-  {
    "id": "0fbea1e2343e",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -8656,61 +8905,6 @@
      "publicado_rss": "2026-12-14T14:56:44+00:00",
      "visto_em": "2026-12-14T12:00:05-03:00",
      "evidencia": "O rio transbordou na manhã desta segunda, cobrindo a estrutura que fica na divisa entre Horizontina e Crissiumal."
-    }
-   ]
-  },
-  {
-   "id": "18be32c2bd2c",
-   "secao": "desastres",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do Rio Iguatemi faz ponte ceder e interdita MS-180 em Iguatemi (MS)",
-   "resumo": "A cheia do Rio Iguatemi fez a cabeceira de uma ponte começar a ceder, e a Defesa Civil municipal e a Agesul interditaram totalmente a MS-180 entre Iguatemi e Japorã neste domingo (13). Não há previsão de liberação do tráfego.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Iguatemi",
-   "uf": "MS",
-   "cod_ibge": "5004304",
-   "lat": -23.4342,
-   "lon": -54.5383,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Iguatemi",
-   "data_evento": "2026-12-13",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-13T12:30:05-03:00",
-   "atualizado_em": "2026-12-14T12:03:56-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Rio avança 2 km e Defesa Civil leva botijão de gás a indígenas isolados",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/rio-avanca-2-km-e-defesa-civil-leva-botijao-de-gas-a-indigenas-isolados",
-     "publicado_rss": "2026-12-14T14:44:00+00:00",
-     "visto_em": "2026-12-14T12:00:05-03:00",
-     "evidencia": "A cheia do Rio Iguatemi destruiu a cabeceira da ponte na MS-180, na margem de Japorã, e fez a água avançar aproximadamente 2 quilômetros sobre a área próxima à rodovia."
-    },
-    {
-     "titulo": "Cheia do Rio Iguatemi faz cabeceira de ponte ceder e interdita MS-180",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/cheia-do-rio-iguatemi-faz-cabeceira-de-ponte-ceder-e-interdita-ms-180",
-     "publicado_rss": "2026-12-13T15:11:00+00:00",
-     "visto_em": "2026-12-13T12:30:05-03:00",
-     "evidencia": "A cheia do Rio Iguatemi fez a cabeceira de uma ponte começar a ceder e levou à interdição total da MS-180, entre Iguatemi e Japorã, no extremo sul de Mato Grosso do Sul, neste domingo (13)."
     }
    ]
   },
@@ -8892,61 +9086,6 @@
      "publicado_rss": "2026-12-13T19:54:39+00:00",
      "visto_em": "2026-12-13T17:00:07-03:00",
      "evidencia": null
-    }
-   ]
-  },
-  {
-   "id": "dd4ae3ec5171",
-   "secao": "desastres",
-   "tipo_evento": "alerta_oficial",
-   "titulo": "Defesa Civil emite alerta vermelho de inundação do Rio Pardo em Candelária (RS)",
-   "resumo": "A Defesa Civil estadual emitiu nesta segunda-feira (14) alerta vermelho de risco muito alto de inundação do Rio Pardo no município de Candelária. O comunicado é válido até as 14h20 do mesmo dia.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Candelária",
-   "uf": "RS",
-   "cod_ibge": "4304200",
-   "lat": -29.7004,
-   "lon": -52.8132,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Pardo",
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-14T11:30:06-03:00",
-   "atualizado_em": "2026-12-14T11:33:32-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Defesa Civil estadual alerta para risco muito alto de inundação do Rio Pardo no município de Candelária",
-     "veiculo": "Portal do Estado do Rio Grande do Sul",
-     "url": "https://estado.rs.gov.br/defesa-civil-estadual-alerta-para-risco-muito-alto-de-inundacao-do-rio-pardo-no-municipio-de-candelaria",
-     "publicado_rss": "2026-12-14T14:11:00+00:00",
-     "visto_em": "2026-12-14T11:30:06-03:00",
-     "evidencia": "A Defesa Civil estadual emitiu, nesta segunda-feira (14/12), um alerta vermelho, que aponta risco muito alto de inundação do Rio Pardo no município de Candelária."
-    },
-    {
-     "titulo": "Defesa Civil estadual alerta para risco muito alto de inundação em Candelária",
-     "veiculo": "Portal Arauto",
-     "url": "https://portalarauto.com.br/14-12-2026/defesa-civil-estadual-alerta-para-risco-muito-alto-de-inundacao-em-candelaria/",
-     "publicado_rss": "2026-12-14T14:22:00+00:00",
-     "visto_em": "2026-12-14T11:30:06-03:00",
-     "evidencia": "A Defesa Civil estadual emitiu, nesta segunda-feira (14), um alerta vermelho, que aponta risco muito alto de inundação do Rio Pardo no município de Candelária."
     }
    ]
   },
@@ -9403,53 +9542,6 @@
      "publicado_rss": "2026-12-14T13:18:00+00:00",
      "visto_em": "2026-12-14T10:30:06-03:00",
      "evidencia": "Com o elevado volume de chuva, também foram registrados danos causados por alagamentos em diversas residências."
-    }
-   ]
-  },
-  {
-   "id": "73de11cf9a85",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada e enchente isolam trechos em Crissiumal (RS) após mais de 250 mm de chuva",
-   "resumo": "Crissiumal acumulou mais de 250 mm em menos de 24 horas, com enxurradas e enchentes em riachos e rios. A ponte da Cascata, sobre o Rio Buricá, foi interditada, há pontes submersas ou levadas pela água, deslizamentos e queda de árvores, e os rios Buricá e Lajeado Grande seguem subindo.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Crissiumal",
-   "uf": "RS",
-   "cod_ibge": "4306007",
-   "lat": -27.4875,
-   "lon": -54.1366,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Buricá",
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-14T10:30:06-03:00",
-   "atualizado_em": "2026-12-14T10:34:24-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Not��cias - Chuva excessiva provoca enxurrada, enchente e muitos transtornos em Crissiumal e região",
-     "veiculo": "Guia Crissiumal",
-     "url": "https://guiacrissiumal.com.br/noticias/14-12-2026-Chuva_excessiva_provoca_enxurrada,_enchente_e_muitos_transtornos_em_Crissiumal_e_regiao",
-     "publicado_rss": "2026-12-14T13:17:25+00:00",
-     "visto_em": "2026-12-14T10:30:06-03:00",
-     "evidencia": "Esse volume todo de chuva provoca muitos transtornos, enxurrada e enchentes, em riachos e também nos principais rios que cortam a região."
     }
    ]
   },
@@ -9989,167 +10081,6 @@
      "publicado_rss": "2026-12-11T20:37:00+00:00",
      "visto_em": "2026-12-11T19:00:03-03:00",
      "evidencia": "Fortes chuvas interditam ponte e deixam família desabrigada em Amambai"
-    }
-   ]
-  },
-  {
-   "id": "55fdfbe02ef7",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Cheia do Rio Piquiri atinge ponte da PR-486 e seis trechos de rodovias seguem bloqueados no Paraná",
-   "resumo": "A Polícia Rodoviária informa seis trechos de rodovias estaduais com interdição total ou parcial por causa das chuvas, entre eles PR-554, PR-477, PR-492, PR-182 e PR-082. Imagens de sexta-feira (11) mostram a cheia do Rio Piquiri na ponte da PR-486, com água na copa de árvores.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": null,
-   "uf": "PR",
-   "cod_ibge": null,
-   "lat": -24.3857,
-   "lon": -51.8747,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "Rio Piquiri",
-   "data_evento": "2026-12-11",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-11T19:00:03-03:00",
-   "atualizado_em": "2026-12-13T21:34:08-03:00",
-   "outros_locais": [
-    "Cruzeiro do Oeste"
-   ],
-   "n_fontes": 15,
-   "n_veiculos": 13,
-   "fonte_unica": false,
-   "com_evidencia": 15,
-   "com_texto": 15,
-   "fontes": [
-    {
-     "titulo": "DER alerta motoristas sobre bloqueios nas rodovias estaduais",
-     "veiculo": "Jornale",
-     "url": "https://www.jornale.com.br/post/der-alerta-motoristas-sobre-bloqueios-nas-rodovias-estaduais",
-     "publicado_rss": "2026-12-14T00:17:37+00:00",
-     "visto_em": "2026-12-13T21:30:06-03:00",
-     "evidencia": "Atualmente, sete rodovias permanecem com trechos totalmente interditados nas regiões Noroeste e Oeste devido a erosões, alagamentos e danos em bueiros, galerias e cabeceiras de pontes."
-    },
-    {
-     "titulo": "Chuvas deixam sete rodovias do Paraná com trechos totalmente bloqueados",
-     "veiculo": "PIRANOT",
-     "url": "https://www.piranot.com.br/2026/12/13/noticias/brasil/rodovias-interditadas-parana-chuvas-der/",
-     "publicado_rss": "2026-12-13T18:35:17+00:00",
-     "visto_em": "2026-12-13T16:00:07-03:00",
-     "evidencia": "Sete rodovias estaduais do Noroeste e do Oeste do Paraná têm trechos totalmente interditados por erosões, alagamentos e danos em bueiros, galerias e cabeceiras de pontes após as chuvas da semana."
-    },
-    {
-     "titulo": "Chuvas provocam interdições em rodovias estaduais do Paraná",
-     "veiculo": "Rádio Paiquerê FM 98.9",
-     "url": "https://paiquerefm.com.br/chuvas-provocam-interdicoes-em-rodovias-estaduais-do-parana-2/",
-     "publicado_rss": "2026-12-13T15:53:00+00:00",
-     "visto_em": "2026-12-13T13:00:06-03:00",
-     "evidencia": "As fortes chuvas que atingiram o Paraná provocaram bloqueios em rodovias estaduais e deixaram motoristas em alerta neste domingo (13)."
-    },
-    {
-     "titulo": "Após chuvas, sete rodovias do Paraná têm trechos com interdições totais, devido a erosões, alagamentos e danos; veja lista",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/13/interdicoes-rodovias-parana-chuvas-lista-erosao.ghtml",
-     "publicado_rss": "2026-12-13T15:20:55+00:00",
-     "visto_em": "2026-12-13T12:30:05-03:00",
-     "evidencia": "Sete rodovias do Paraná possuem trechos com interdições totais neste domingo (13), conforme balanço divulgado pelo Departamento de Estradas e Rodagem do Paraná (DER)."
-    },
-    {
-     "titulo": "Confira as interdições em rodovias da região por causa da chuva neste domingo",
-     "veiculo": "GMC Online",
-     "url": "https://gmconline.com.br/noticias/parana/confira-as-interdicoes-em-rodovias-da-regiao-por-causa-da-chuva-neste-domingo/",
-     "publicado_rss": "2026-12-13T12:47:00+00:00",
-     "visto_em": "2026-12-13T11:30:05-03:00",
-     "evidencia": "Atualmente, sete rodovias permanecem com trechos totalmente interditados nas regiões Noroeste e Oeste devido a erosões, alagamentos e danos em bueiros, galerias e cabeceiras de pontes."
-    },
-    {
-     "titulo": "Chuvas interditam sete rodovias no Paraná; veja onde estão os bloqueios - aRede",
-     "veiculo": "aRede",
-     "url": "https://arede.info/cotidiano/699244/chuvas-interditam-sete-rodovias-no-parana-veja-onde-estao-os-bloqueios",
-     "publicado_rss": "2026-12-13T13:02:06+00:00",
-     "visto_em": "2026-12-13T11:30:05-03:00",
-     "evidencia": "As fortes chuvas que atingiram o Paraná provocaram a interdição de sete rodovias estaduais neste domingo (13)."
-    },
-    {
-     "titulo": "Chuvas abrem crateras e destroem pistas: sete rodovias do Paraná seguem interditadas",
-     "veiculo": "Banda B",
-     "url": "https://www.bandab.com.br/transito/chuvas-abrem-crateras-e-destroem-pistas-sete-rodovias-do-parana-seguem-interditadas/",
-     "publicado_rss": "2026-12-13T13:07:00+00:00",
-     "visto_em": "2026-12-13T11:00:06-03:00",
-     "evidencia": "As fortes chuvas que atingiram o Paraná provocaram estragos em rodovias estaduais e deixaram sete estradas com trechos totalmente interditados."
-    },
-    {
-     "titulo": "Chuvas provocam bloqueios em sete rodovias estaduais do Paraná; DER alerta motoristas",
-     "veiculo": "Litorânea",
-     "url": "https://litoranea.fm/chuvas-provocam-bloqueios-em-sete-rodovias-estaduais-do-parana-der-alerta-motoristas/",
-     "publicado_rss": "2026-12-13T10:14:12+00:00",
-     "visto_em": "2026-12-13T07:30:05-03:00",
-     "evidencia": "Atualmente, sete rodovias apresentam bloqueios totais nas regiões Noroeste e Oeste do Estado."
-    },
-    {
-     "titulo": "Seis trechos de rodovias estaduais continuam com bloqueios; confira",
-     "veiculo": "Jornal Ilustrado",
-     "url": "https://ilustrado.com.br/seis-trechos-de-rodovias-estaduais-continuam-com-bloqueios-confira/",
-     "publicado_rss": "2026-12-11T21:23:03+00:00",
-     "visto_em": "2026-12-11T19:00:03-03:00",
-     "evidencia": "Seis trechos apresentam interdições ou restrições devido às condições provocadas pelas chuvas, conforme alerta divulgado pela Polícia Militar do Paraná"
-    },
-    {
-     "titulo": "Trecho entre PR-323 e PR-554 é interditado na região do Rio Ivaí",
-     "veiculo": "Jornal Ilustrado",
-     "url": "https://ilustrado.com.br/trecho-entre-pr-323-e-pr-554-e-interditado-na-regiao-do-rio-ivai/",
-     "publicado_rss": "2026-12-10T20:42:43+00:00",
-     "visto_em": "2026-12-10T18:00:07-03:00",
-     "evidencia": "A rodovia PR-554 está interditada em razão do transbordamento de um curso d’água, que provocou o alagamento da pista de rolamento."
-    },
-    {
-     "titulo": "Rodovias da região noroeste seguem bloqueadas após estragos causados pelas chuvas",
-     "veiculo": "Band News FM Curitiba",
-     "url": "https://bandnewsfmcuritiba.com/rodovias-da-regiao-noroeste-seguem-bloqueadas-apos-estragos-causados-pelas-chuvas/",
-     "publicado_rss": "2026-12-10T19:43:36+00:00",
-     "visto_em": "2026-12-10T17:00:06-03:00",
-     "evidencia": "Seis rodovias da região noroeste do Paraná permanecem com trechos interditados em decorrência de estragos causados pelas fortes chuvas registradas no estado."
-    },
-    {
-     "titulo": "Chuvas provocam seis bloqueios totais em rodovias na região; veja os pontos afetados",
-     "veiculo": "Maringa.Com",
-     "url": "https://noticias.maringa.com/50380/chuvas-provocam-seis-bloqueios-totais-em-rodovias-na-regiao-veja-os-pontos-afetados",
-     "publicado_rss": "2026-12-10T19:30:00+00:00",
-     "visto_em": "2026-12-10T17:00:06-03:00",
-     "evidencia": "Na Região Noroeste, seis rodovias permanecem com trechos totalmente interditados devido a erosões, alagamentos e danos em bueiros e cabeceiras de pontes."
-    },
-    {
-     "titulo": "Chuvas provocam 6 bloqueios totais em rodovias da região; veja a lista atualizada",
-     "veiculo": "GMC Online",
-     "url": "https://gmconline.com.br/noticias/parana/chuvas-provocam-6-bloqueios-totais-em-rodovias-da-regiao-veja-a-lista-atualizada/",
-     "publicado_rss": "2026-12-10T16:48:00+00:00",
-     "visto_em": "2026-12-10T14:30:05-03:00",
-     "evidencia": "Na Região Noroeste, seis rodovias permanecem com trechos totalmente interditados devido a erosões, alagamentos e danos em bueiros e cabeceiras de pontes."
-    },
-    {
-     "titulo": "Chuvas provocam 6 bloqueios totais em rodovias no Noroeste; trechos no Norte são liberados",
-     "veiculo": "Oeste Expresso",
-     "url": "https://oesteexpresso.com.br/noticia/42904/chuvas-provocam-6-bloqueios-totais-em-rodovias-no-noroeste-trechos-no-norte-sao-liberados",
-     "publicado_rss": "2026-12-10T15:08:00+00:00",
-     "visto_em": "2026-12-10T12:30:05-03:00",
-     "evidencia": "Na Região Noroeste, seis rodovias permanecem com trechos totalmente interditados devido a erosões, alagamentos e danos em bueiros e cabeceiras de pontes."
-    },
-    {
-     "titulo": "CHUVAS PROVOCAM INTERDIÇÕES E ALAGAMENTOS EM RODOVIAS ESTADUAIS DO NORTE E NOROESTE DO PARANÁ",
-     "veiculo": "Canal 38",
-     "url": "https://canal38.com.br/chuvas-provocam-interdicoes-e-alagamentos-em-rodovias-estaduais-do-norte-e-noroeste-do-parana/",
-     "publicado_rss": "2026-12-09T17:06:43+00:00",
-     "visto_em": "2026-12-09T14:30:05-03:00",
-     "evidencia": "O grande volume de chuvas registrado nas últimas horas provocou interdições totais, alagamentos e erosões em pelo menos nove rodovias estaduais das regiões Norte e Noroeste do Paraná."
     }
    ]
   },
@@ -12606,266 +12537,6 @@
    ]
   },
   {
-   "id": "c3fddbbf94f2",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga bairros e casas em Nova Odessa (SP)",
-   "resumo": "Chuva de 87 mm em 24 h alagou seis bairros de Nova Odessa e o transbordamento do Ribeirão Quilombo inundou ao menos 12 casas na Vila Azenha. Não há registro oficial de desabrigados ou desalojados, e uma pessoa acamada foi levada ao Hospital Municipal.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Nova Odessa",
-   "uf": "SP",
-   "cod_ibge": "3533403",
-   "lat": -22.7841,
-   "lon": -47.2852,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Capivari",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-07T10:00:05-03:00",
-   "atualizado_em": "2026-12-11T13:33:32-03:00",
-   "outros_locais": null,
-   "n_fontes": 5,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "Famílias afetadas pela cheia recebem donativos em Nova Odessa neste sábado",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/policia/familias-afetadas-pela-cheia-recebem-donativos-em-nova-odessa-neste-sabado/",
-     "publicado_rss": "2026-12-11T16:26:23+00:00",
-     "visto_em": "2026-12-11T13:30:06-03:00",
-     "evidencia": "A água invadiu ruas e residências, causando prejuízos aos moradores."
-    },
-    {
-     "titulo": "Voluntários do Legendários Squad reforçam equipes de resgate durante alagamentos em Nova Odessa",
-     "veiculo": "Jornal Americanense",
-     "url": "https://jornalamericanense.com.br/cidades/voluntarios-do-legendarios-squad-reforcam-equipes-de-resgate-durante-alagamentos-em-nova-odessa/",
-     "publicado_rss": "2026-12-08T20:58:05+00:00",
-     "visto_em": "2026-12-08T18:30:06-03:00",
-     "evidencia": "Entre as ações realizadas, os voluntários ajudaram a retirar idosos de residências atingidas com o auxílio de barcos, além de resgatar um cavalo, cães e pessoas com comorbidades."
-    },
-    {
-     "titulo": "Idoso enfrenta enxurrada com prótese na perna e desabafa após casa ser destruída em Nova Odessa: 'Não tem onde segurar'",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/google/amp/sp/piracicaba-regiao/noticia/2026/12/07/idoso-enfrenta-enxurrada-protese-perna-desabafa-casa-destruida-nova-odessa.ghtml",
-     "publicado_rss": "2026-12-07T18:18:03+00:00",
-     "visto_em": "2026-12-07T17:00:06-03:00",
-     "evidencia": "Nova Odessa tem casas inundadas por conta do transbordamento do Ribeirão Quilombo"
-    },
-    {
-     "titulo": "Chuvas também provocam alagamentos em Nova Odessa e Sumaré",
-     "veiculo": "liberal.com.br",
-     "url": "https://liberal.com.br/cidades/regiao/chuvas-tambem-provocam-alagamentos-em-nova-odessa-e-sumare",
-     "publicado_rss": "2026-12-07T15:06:00+00:00",
-     "visto_em": "2026-12-07T13:00:08-03:00",
-     "evidencia": "Em Nova Odessa, foram registrados 87,1 milímetros de chuva nas últimas 24 horas."
-    },
-    {
-     "titulo": "Chuva alaga vias em Nova Odessa e Defesa Civil lista seis bairros atingidos",
-     "veiculo": "Jornal Americanense",
-     "url": "https://jornalamericanense.com.br/cidades/chuva-alaga-vias-em-nova-odessa-e-defesa-civil-lista-seis-bairros-atingidos/",
-     "publicado_rss": "2026-12-07T13:02:25+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "Segundo balanço da Defesa Civil de São Paulo, houve alagamentos no Jardim Grand Village, Jardim Conceição, Jardim São Jorge, Jardim Flórida, Vila Azenha e Jardim Fadel."
-    }
-   ]
-  },
-  {
-   "id": "5aa7d7bf2eaf",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Espuma no Rio Jaguari leva Jaguariúna (SP) a suspender captação de água",
-   "resumo": "Jaguariúna suspendeu a captação e o tratamento de água na manhã de 11/12 após a espuma chegar ao Rio Jaguari, e a população sem reservatório já é afetada. A prefeitura diz que a normalização pode levar ao menos 24 horas após a reabertura, e a causa não foi confirmada, com análise laboratorial prevista para hoje.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Jaguariúna",
-   "uf": "SP",
-   "cod_ibge": "3524709",
-   "lat": -22.692,
-   "lon": -47.0128,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Jaguari",
-   "data_evento": "2026-12-11",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-11T13:00:07-03:00",
-   "atualizado_em": "2026-12-11T13:04:13-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Jaguariúna (SP): espuma no Rio Jaguari afeta abastecimento; entenda a situação",
-     "veiculo": "Diário do Estado",
-     "url": "https://diariodoestadogo.com.br/jaguariuna-sp-espuma-no-rio-jaguari-afeta-abastecimento-entenda-a-situacao/",
-     "publicado_rss": "2026-12-11T16:00:27+00:00",
-     "visto_em": "2026-12-11T13:00:07-03:00",
-     "evidencia": "A prefeitura de Jaguariúna informou que a normalização do abastecimento pode levar pelo menos 24 horas após a reabertura do sistema."
-    }
-   ]
-  },
-  {
-   "id": "ba1670517c75",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "contaminacao_de_agua",
-   "titulo": "Espuma no Rio Jaguari suspende captação e abastecimento em Pedreira (SP)",
-   "resumo": "O Saae de Pedreira mantém suspensas a captação e o tratamento de água após espuma no Rio Jaguari, e casas sem reservatório já estão sem abastecimento. A retomada depende de análise laboratorial, e a normalização pode levar ao menos 24 horas após o retorno do sistema.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Pedreira",
-   "uf": "SP",
-   "cod_ibge": "3537107",
-   "lat": -22.7547,
-   "lon": -46.8886,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Jaguari",
-   "data_evento": "2026-12-11",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-11T13:00:07-03:00",
-   "atualizado_em": "2026-12-11T13:04:08-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Espuma no Rio Jaguari provoca suspensão do abastecimento em Pedreira",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/90834/espuma-no-rio-jaguari-provoca-suspensao-do-abastecimento-em-pedreira",
-     "publicado_rss": "2026-12-11T15:56:05+00:00",
-     "visto_em": "2026-12-11T13:00:07-03:00",
-     "evidencia": "Em Pedreira, a captação e o tratamento de água permanecem suspensos."
-    }
-   ]
-  },
-  {
-   "id": "2611fe3c709a",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada rompe aterro e interdita estrada rural NV-28 em Naviraí (MS)",
-   "resumo": "A enxurrada de 9 de dezembro rompeu o aterro da estrada NV-28, na zona rural de Naviraí, abriu uma cratera e interrompeu totalmente o tráfego. A prefeitura não tem prazo para liberar a via, e a recuperação só começa quando o tempo melhorar.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Naviraí",
-   "uf": "MS",
-   "cod_ibge": "5005707",
-   "lat": -23.0225,
-   "lon": -54.0257,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-10T07:30:05-03:00",
-   "atualizado_em": "2026-12-14T13:05:03-03:00",
-   "outros_locais": null,
-   "n_fontes": 6,
-   "n_veiculos": 6,
-   "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Com previsão de chuva recorde, MS tem 12 interdições totais e cinco pontos de atenção",
-     "veiculo": "O Jacaré",
-     "url": "https://www.ojacare.com.br/2026/12/14/com-previsao-de-chuva-recorde-ms-tem-12-interdicoes-totais-e-cinco-pontos-de-atencao/",
-     "publicado_rss": "2026-12-14T14:24:15+00:00",
-     "visto_em": "2026-12-14T13:00:05-03:00",
-     "evidencia": "Ao todo, 22 cidades do Estado possuem decretos de situação de emergência por conta de estragos provocados pelas chuvas das últimas semanas."
-    },
-    {
-     "titulo": "Temporais isolam cidades, destroem estradas e colocam Mato Grosso do Sul em alerta",
-     "veiculo": "Portal Água Clara MS",
-     "url": "https://www.aguaclarams.com.br/artigo/temporais-isolam-cidades-destroem-estradas-e-colocam-mato-grosso-do-sul-em-alerta",
-     "publicado_rss": "2026-12-14T12:44:42+00:00",
-     "visto_em": "2026-12-14T10:00:05-03:00",
-     "evidencia": "Neste domingo (13), Naviraí chegou a ficar completamente isolada por via terrestre."
-    },
-    {
-     "titulo": "Motorista se arrisca na travessia em trecho alagado da BR-163 entre Naviraí e Itaquiraí (Vídeo)",
-     "veiculo": "TáNaMídia Naviraí",
-     "url": "https://www.tanamidianavirai.com.br/noticia/66470/motorista-se-arrisca-na-travessia-em-trecho-alagado-da-br-163-entre-navirai-e-itaquirai-video",
-     "publicado_rss": "2026-12-13T20:30:00+00:00",
-     "visto_em": "2026-12-13T18:00:06-03:00",
-     "evidencia": "a cheia do Rio Amambai fez com que as águas avançassem sobre a pista, formando uma lâmina d'água barrenta e com forte correnteza."
-    },
-    {
-     "titulo": "Pacientes são transferidos de avião após chuva destruir rodovias e isolar cidade de MS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/pacientes-sao-transferidos-de-aviao-apos-chuva-destruir-rodovias-e-isolar-cidade-de-ms.ghtml",
-     "publicado_rss": "2026-12-13T17:16:38+00:00",
-     "visto_em": "2026-12-13T14:30:07-03:00",
-     "evidencia": "Dois pacientes que estavam internados no hospital de Naviraí, no sul de Mato Grosso do Sul, foram transferidos de avião para outras unidades de saúde do estado neste domingo (13)."
-    },
-    {
-     "titulo": "Fortes chuvas causam alagamentos e interditam totalmente quatro trechos da BR-163 em MS",
-     "veiculo": "Hoje Cidades",
-     "url": "https://hojecidades.com.br/fortes-chuvas-causam-alagamentos-e-interditam-totalmente-quatro-trechos-da-br-163-em-ms/",
-     "publicado_rss": "2026-12-12T18:51:13+00:00",
-     "visto_em": "2026-12-12T16:00:06-03:00",
-     "evidencia": "O trânsito na BR-163 está totalmente interditado em quatro pontos da região sul de Mato Grosso do Sul devido a alagamentos provocados pelas fortes chuvas."
-    },
-    {
-     "titulo": "Estrada NV-28 é interditada em Naviraí depois que chuva rompe aterro na zona rural",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/navirai-estrada-nv-28-interditada-chuva-aterro/",
-     "publicado_rss": "2026-12-10T10:09:10+00:00",
-     "visto_em": "2026-12-10T07:30:05-03:00",
-     "evidencia": "A enxurrada rompeu o aterro da pista no trecho entre as fazendas Novo Rumo e Santa Umbelina, abriu uma cratera e danificou as tubulações de drenagem."
-    }
-   ]
-  },
-  {
    "id": "90c5fa7cbe49",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -12894,14 +12565,22 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
-   "atualizado_em": "2026-12-14T13:04:41-03:00",
+   "atualizado_em": "2026-12-14T13:34:21-03:00",
    "outros_locais": null,
-   "n_fontes": 180,
+   "n_fontes": 181,
    "n_veiculos": 43,
    "fonte_unica": false,
-   "com_evidencia": 178,
-   "com_texto": 166,
+   "com_evidencia": 179,
+   "com_texto": 167,
    "fontes": [
+    {
+     "titulo": "Atingidos pela cheia do Rio Piracicaba podem ter isenção na conta de água, mas ficam de fora do auxílio de R$ 3 mil",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/atingidos-pela-cheia-do-rio-piracicaba-podem-ter-isencao-na-conta-de-agua-mas-ficam-de-fora-do-auxilio-de-r-3-mil.ghtml",
+     "publicado_rss": "2026-12-14T16:15:45+00:00",
+     "visto_em": "2026-12-14T13:30:06-03:00",
+     "evidencia": "Por lá, o Rio Piracicaba registrou a maior alta, atingindo 6,45 metros no distrito de Ártemis nesta segunda-feira (7)."
+    },
     {
      "titulo": "Rio Piracicaba recua a 4,17 m e passa à faixa de alerta na Rua do Porto",
      "veiculo": "PIRANOT",
@@ -14345,6 +14024,93 @@
    ]
   },
   {
+   "id": "2611fe3c709a",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada rompe aterro e interdita estrada rural NV-28 em Naviraí (MS)",
+   "resumo": "A enxurrada de 9 de dezembro rompeu o aterro da estrada NV-28, na zona rural de Naviraí, abriu uma cratera e interrompeu totalmente o tráfego. A prefeitura não tem prazo para liberar a via, e a recuperação só começa quando o tempo melhorar.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Naviraí",
+   "uf": "MS",
+   "cod_ibge": "5005707",
+   "lat": -23.0225,
+   "lon": -54.0257,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-10T07:30:05-03:00",
+   "atualizado_em": "2026-12-14T13:05:03-03:00",
+   "outros_locais": null,
+   "n_fontes": 6,
+   "n_veiculos": 6,
+   "fonte_unica": false,
+   "com_evidencia": 6,
+   "com_texto": 6,
+   "fontes": [
+    {
+     "titulo": "Com previsão de chuva recorde, MS tem 12 interdições totais e cinco pontos de atenção",
+     "veiculo": "O Jacaré",
+     "url": "https://www.ojacare.com.br/2026/12/14/com-previsao-de-chuva-recorde-ms-tem-12-interdicoes-totais-e-cinco-pontos-de-atencao/",
+     "publicado_rss": "2026-12-14T14:24:15+00:00",
+     "visto_em": "2026-12-14T13:00:05-03:00",
+     "evidencia": "Ao todo, 22 cidades do Estado possuem decretos de situação de emergência por conta de estragos provocados pelas chuvas das últimas semanas."
+    },
+    {
+     "titulo": "Temporais isolam cidades, destroem estradas e colocam Mato Grosso do Sul em alerta",
+     "veiculo": "Portal Água Clara MS",
+     "url": "https://www.aguaclarams.com.br/artigo/temporais-isolam-cidades-destroem-estradas-e-colocam-mato-grosso-do-sul-em-alerta",
+     "publicado_rss": "2026-12-14T12:44:42+00:00",
+     "visto_em": "2026-12-14T10:00:05-03:00",
+     "evidencia": "Neste domingo (13), Naviraí chegou a ficar completamente isolada por via terrestre."
+    },
+    {
+     "titulo": "Motorista se arrisca na travessia em trecho alagado da BR-163 entre Naviraí e Itaquiraí (Vídeo)",
+     "veiculo": "TáNaMídia Naviraí",
+     "url": "https://www.tanamidianavirai.com.br/noticia/66470/motorista-se-arrisca-na-travessia-em-trecho-alagado-da-br-163-entre-navirai-e-itaquirai-video",
+     "publicado_rss": "2026-12-13T20:30:00+00:00",
+     "visto_em": "2026-12-13T18:00:06-03:00",
+     "evidencia": "a cheia do Rio Amambai fez com que as águas avançassem sobre a pista, formando uma lâmina d'água barrenta e com forte correnteza."
+    },
+    {
+     "titulo": "Pacientes são transferidos de avião após chuva destruir rodovias e isolar cidade de MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/pacientes-sao-transferidos-de-aviao-apos-chuva-destruir-rodovias-e-isolar-cidade-de-ms.ghtml",
+     "publicado_rss": "2026-12-13T17:16:38+00:00",
+     "visto_em": "2026-12-13T14:30:07-03:00",
+     "evidencia": "Dois pacientes que estavam internados no hospital de Naviraí, no sul de Mato Grosso do Sul, foram transferidos de avião para outras unidades de saúde do estado neste domingo (13)."
+    },
+    {
+     "titulo": "Fortes chuvas causam alagamentos e interditam totalmente quatro trechos da BR-163 em MS",
+     "veiculo": "Hoje Cidades",
+     "url": "https://hojecidades.com.br/fortes-chuvas-causam-alagamentos-e-interditam-totalmente-quatro-trechos-da-br-163-em-ms/",
+     "publicado_rss": "2026-12-12T18:51:13+00:00",
+     "visto_em": "2026-12-12T16:00:06-03:00",
+     "evidencia": "O trânsito na BR-163 está totalmente interditado em quatro pontos da região sul de Mato Grosso do Sul devido a alagamentos provocados pelas fortes chuvas."
+    },
+    {
+     "titulo": "Estrada NV-28 é interditada em Naviraí depois que chuva rompe aterro na zona rural",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/navirai-estrada-nv-28-interditada-chuva-aterro/",
+     "publicado_rss": "2026-12-10T10:09:10+00:00",
+     "visto_em": "2026-12-10T07:30:05-03:00",
+     "evidencia": "A enxurrada rompeu o aterro da pista no trecho entre as fazendas Novo Rumo e Santa Umbelina, abriu uma cratera e danificou as tubulações de drenagem."
+    }
+   ]
+  },
+  {
    "id": "96533f1d4188",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -15597,6 +15363,53 @@
    ]
   },
   {
+   "id": "5b6e2b1e9a62",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal causa transbordamento de arroio e alagamentos em Sapucaia do Sul e região metropolitana (RS)",
+   "resumo": "Temporal na madrugada de segunda (14) fez o Arroio José Joaquim transbordar em Sapucaia do Sul, com entrada de água em uma residência e destelhamentos. Alvorada teve alagamentos pontuais em residências, e Nova Santa Rita e Canoas registraram destelhamento e queda de árvores, sem vítimas.",
+   "gravidade": 3,
+   "urgencia": "acompanhamento",
+   "municipio": "Sapucaia do Sul",
+   "uf": "RS",
+   "cod_ibge": "4320008",
+   "lat": -29.8234,
+   "lon": -51.1337,
+   "localizacao": "município",
+   "corpo_hidrico": "Arroio José Joaquim",
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-14T13:30:06-03:00",
+   "atualizado_em": "2026-12-14T13:34:58-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Cidades da Região Metropolitana registram destelhamentos, transbordamentos de arroios e pontos de alagamentos",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/cidades-da-regiao-metropolitana-registram-destelhamentos-transbordamentos-de-arroios-e-pontos-de-alagamentos-1.1772875",
+     "publicado_rss": "2026-12-14T16:28:55+00:00",
+     "visto_em": "2026-12-14T13:30:06-03:00",
+     "evidencia": "Houve transbordamento do Arroio José Joaquim, nas proximidades do viaduto da Vila Vargas, sem registro de danos."
+    }
+   ]
+  },
+  {
    "id": "ef4a18139891",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -16305,45 +16118,45 @@
   ]
  },
  "contagem": {
-  "publicados": 151,
-  "em_acompanhamento": 11,
+  "publicados": 149,
+  "em_acompanhamento": 12,
   "aguardando": 28
  },
  "rodada": {
-  "ultima_rodada": "2026-12-14T13:00:05-03:00",
-  "janela_horas": 2,
+  "ultima_rodada": "2026-12-14T13:30:06-03:00",
+  "janela_horas": 3,
   "coleta": {
-   "janela_horas": 2,
+   "janela_horas": 3,
    "buscas": 35,
-   "itens_brutos": 79,
-   "itens_unicos": 66,
+   "itens_brutos": 125,
+   "itens_unicos": 100,
    "completa": false,
-   "novos": 13,
-   "descartes_filtro": 3
+   "novos": 21,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
-   "na_fila": 13,
-   "passaram_passo1": 9,
-   "lidas_passo2": 9,
-   "eventos_extraidos": 6,
-   "eventos_decididos": 1,
+   "na_fila": 21,
+   "passaram_passo1": 11,
+   "lidas_passo2": 11,
+   "eventos_extraidos": 11,
+   "eventos_decididos": 4,
    "pendentes": 0,
-   "ana_na_midia": 1,
-   "custo_rodada_usd": 0.025243,
-   "chamadas": 12,
+   "ana_na_midia": 0,
+   "custo_rodada_usd": 0.038092,
+   "chamadas": 16,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.005537,
-    "claude-sonnet-5-5": 0.019706
+    "claude-haiku-5-5": 0.007065,
+    "claude-sonnet-5-5": 0.031027
    }
   },
   "avisos": [
-   "busca '\"crise hídrica\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "busca 'estiagem \"situação de emergência\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ]
  },
  "custo": {
-  "hoje_usd": 0.7206,
-  "mes_usd": 12.1601,
+  "hoje_usd": 0.7587,
+  "mes_usd": 12.1982,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
