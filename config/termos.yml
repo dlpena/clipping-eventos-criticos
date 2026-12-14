@@ -58,6 +58,17 @@ termos:
   - {termo: 'apagão "sem energia" OR "sem luz" milhares', secao: abastecimento_energia}
   - {termo: '"escassez hídrica" energia OR reservatórios', secao: abastecimento_energia}
 
+# Seção "ANA na mídia": notícias em que a Agência é assunto ou fonte, fora da escala de gravidade e do mapa.
+# A mesma notícia também passa pela triagem de eventos críticos, como as demais.
+ana_na_midia:
+  nome: ANA na mídia
+  termos:
+    - '"Agência Nacional de Águas"'
+  dias_na_pagina: 7
+  # Domínios que não entram na seção (valem também para os subdomínios). gov.br cobre o governo federal, os
+  # estados e os municípios.
+  sites_fora: [gov.br]
+
 # Termos do momento: acompanhe um evento ou um lugar por um tempo. Exemplo (tire o # para ativar):
 personalizados:
   # - {termo: '"rio Madeira" seca', secao: agua_barragens, expira_em: 2026-12-31}

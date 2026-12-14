@@ -62,6 +62,8 @@ def termos_ativos() -> list[dict]:
                 continue
             saida.append({"termo": str(t["termo"]), "secao": t.get("secao", "agua_barragens"),
                           "personalizado": origem == "personalizados"})
+    for termo in (cfg.get("ana_na_midia") or {}).get("termos") or []:  # por último: os eventos vêm primeiro
+        saida.append({"termo": str(termo), "secao": "ana_na_midia", "personalizado": False})
     return saida
 
 

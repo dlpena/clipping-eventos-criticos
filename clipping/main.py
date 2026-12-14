@@ -16,7 +16,7 @@ import sys
 
 from dotenv import load_dotenv
 
-from . import agrupa, coleta, filtro, geo, publica, texto, triagem
+from . import agrupa, ana, coleta, filtro, geo, publica, texto, triagem
 from .config import RAIZ, agora, gravar_json, ler_json, ler_yaml
 
 GRAVIDADE_MINIMA_PAGINA = publica.GRAVIDADE_MINIMA_PAGINA
@@ -125,6 +125,10 @@ def rodar(args) -> int:
         a_confirmar: dict[str, dict] = {e["id"]: e for e in eventos
                                         if e["status"].startswith("aguardando conf") or e.get("a_confirmar")}
 
+        desc_ana, n_ana = ana.processar(itens, tri)  # grava o próprio estado; não muda a fila dos eventos
+        descartes += desc_ana
+        tri.custo.gravar()
+
         seguem, desc1, pend1 = tri.passo1(agora_fila)
         descartes += desc1
         pendentes = pend1 + pendentes
@@ -168,7 +172,7 @@ def rodar(args) -> int:
         avisos += tri.falhas
         res_tri = {"executada": True, "na_fila": len(agora_fila), "passaram_passo1": len(seguem),
                    "lidas_passo2": n_extraidas, "eventos_extraidos": n_evento,
-                   "eventos_decididos": len(a_confirmar), "pendentes": len(pendentes),
+                   "eventos_decididos": len(a_confirmar), "pendentes": len(pendentes), "ana_na_midia": n_ana,
                    "custo_rodada_usd": tri.custo.rodada["usd"], "chamadas": tri.custo.rodada["chamadas"],
                    "custo_por_modelo_usd": tri.custo.rodada["por_modelo"]}
 

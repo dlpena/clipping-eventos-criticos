@@ -2,7 +2,7 @@
 
 import datetime as dt
 
-from . import agrupa
+from . import agrupa, ana
 from .config import DADOS, SITE, agora, gravar_json, ler_json, secoes
 
 ARQ_EVENTOS = DADOS / "eventos.json"
@@ -56,6 +56,7 @@ def gravar_tudo(eventos: list[dict], estado: dict, custo) -> dict:
         "fuso": "America/Sao_Paulo",
         "secoes": secoes(),
         "eventos": [_para_pagina(e) for e in publicados],
+        "ana": ana.para_pagina(),
         "contagem": {
             "publicados": len(publicados),
             "em_acompanhamento": sum(1 for e in eventos if e["status"] == "monitorar"),

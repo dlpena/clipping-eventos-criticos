@@ -20,6 +20,9 @@ passo3_confirmacao:  # Sonnet, uma vez por evento (não por notícia): decide o 
   # 3 = tudo o que a página mostra é confirmado. 4 = só os graves; os de gravidade 3 seriam publicados
   # pelo Haiku sozinho (mais barato, mais risco de falso positivo).
   gravidade_minima: 3
+ana_na_midia:        # Haiku, lote de notícias que citam a ANA: diz se a Agência é assunto ou fonte (clipping/ana.py)
+  modelo: claude-haiku-5-5
+  esforco: low
 
 # Tetos em dólares. Passou de um deles, a triagem para até o dia (ou o mês) seguinte e a página avisa.
 orcamento_diario_usd: 1.50

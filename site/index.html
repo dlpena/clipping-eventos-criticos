@@ -170,12 +170,35 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
 .cartao .previa { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 .r5 .cartao .previa { -webkit-line-clamp: 6; }
 .vazio { padding: 40px 0; font-size: 16px; }
+
+/* ANA na mídia: lista por dia, sem gravidade e sem mapa */
+#vista-ana { display: none; flex: 1; padding: 0 0 64px; }
+body.vista-ana #vista-ana { display: block; } body.vista-ana #vista-mapa, body.vista-ana .filtros { display: none; }
+#vista-ana h1 { margin: 0; padding-top: 34px; font-family: var(--titulo); font-size: clamp(28px, 4vw, 48px); line-height: 1.04; font-weight: 700; letter-spacing: -0.03em; text-wrap: balance; }
+.jornada { display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: 0 32px; margin-top: 34px; }
+.jornada > header { position: sticky; top: calc(var(--cab-h, 64px) + 20px); align-self: start; }
+.jornada > header b { display: block; font-family: var(--titulo); font-size: 46px; font-weight: 700; line-height: .9; letter-spacing: -0.04em; }
+.jornada > header span { display: block; margin-top: 10px; font-size: 13.5px; line-height: 1.4; color: var(--mudo); }
+.noticias { list-style: none; margin: 0; padding: 0; border-radius: 20px; overflow: hidden; background: var(--vidro); -webkit-backdrop-filter: var(--desfoque); backdrop-filter: var(--desfoque); border: 1px solid var(--borda); box-shadow: 0 8px 26px rgba(4,10,30,.22); }
+.noticias li { display: grid; grid-template-columns: minmax(0, 1fr) 190px; gap: 0 32px; padding: 20px 24px 21px; transition: background .15s; }
+.noticias h2, .noticias p { grid-column: 1; }
+.noticias li + li { border-top: 1px solid rgba(255,255,255,.12); }
+.noticias li:hover { background: rgba(255,255,255,.05); }
+.noticias h2 { margin: 0; font-family: var(--titulo); font-size: 20px; line-height: 1.24; font-weight: 600; letter-spacing: -0.008em; max-width: 62ch; text-wrap: pretty; }
+.noticias h2 a { text-decoration: none; }
+.noticias h2 a:hover { text-decoration: underline; text-decoration-color: var(--ceu); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.noticias p { margin: 8px 0 0; font-size: 15px; line-height: 1.52; color: #D5E0EE; max-width: 78ch; text-wrap: pretty; }
+.noticias .veic { grid-column: 2; grid-row: 1 / span 2; padding-top: 4px; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; text-align: right; font-size: 13px; font-weight: 600; color: var(--ceu); }
+.noticias .veic a { text-decoration: underline; text-decoration-color: rgba(128,180,224,.5); text-underline-offset: 3px; }
+.noticias .veic a:hover { color: #fff; }
 .alca, .trilho, .saltos, .veu, .seta { display: none; }
 .cartao { cursor: pointer; transition: background .15s, border-color .15s; }
 .cartao:hover { border-color: rgba(255,255,255,.34); }
 .cartao h3 button { all: unset; display: block; width: 100%; cursor: pointer; }
 .cartao h3 button:focus-visible { outline: 2px solid #5CC0F5; outline-offset: 4px; border-radius: 6px; }
 .raia { scroll-margin-top: calc(var(--cab-h, 60px) + 70px); }
+
+@media (max-width: 1500px) { .marca span { display: none; } }  /* com três abas, o cabeçalho volta a caber numa linha */
 
 /* ---------------------------------------------------------------- celular
    Desenhado como aplicativo de mapa: navegação embaixo, filtros numa linha que desliza, cartões dos eventos
@@ -186,10 +209,10 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
 
   .topo { padding: 8px 14px; gap: 10px; flex-wrap: nowrap; -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(10,21,53,.94); }
   .marca { min-width: 0; gap: 10px; }
-  .marca img { height: 30px; margin-right: 2px; padding-right: 12px; }
-  .marca b { font-size: 17px; white-space: nowrap; }
+  .marca img { height: 28px; margin-right: 0; padding-right: 10px; }
+  .marca b { font-size: 15.5px; white-space: nowrap; }
   .marca span { display: none; }
-  .estado { margin-left: auto; flex-wrap: nowrap; font-size: 12px; white-space: nowrap; }
+  .estado { margin-left: auto; flex-wrap: nowrap; gap: 8px; font-size: 11.5px; white-space: nowrap; }
   .estado span:nth-child(n+2) { display: none; }
   .estado .info span { display: none; }
   .estado .info { padding: 4px; margin: -4px -4px -4px 0; }
@@ -250,6 +273,15 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
   body.vista-regua.ficha-aberta .veu { display: block; position: fixed; inset: 0; z-index: 1250; background: rgba(4,10,30,.55); }
 
   .miolo { padding: 0 14px; }
+  #vista-ana h1 { font-size: 24px; padding-top: 20px; }
+  .jornada { display: block; margin-top: 24px; }
+  .jornada > header { position: static; display: flex; align-items: baseline; gap: 10px; margin: 0 2px 10px; }
+  .jornada > header b { font-size: 26px; line-height: 1; } .jornada > header span { margin: 0; font-size: 13px; }
+  .noticias { border-radius: 18px; }
+  .noticias li { display: block; padding: 16px 16px 17px; }
+  .noticias .veic { flex-flow: row wrap; align-items: baseline; gap: 4px 14px; margin-top: 8px; padding: 0; text-align: left; }
+  .noticias h2 { font-size: 17.5px; } .noticias p { font-size: 14.5px; }
+  .noticias .veic a { padding: 4px 0; }
   .saltos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; position: sticky; top: var(--cab-h, 56px); z-index: 800; margin: 0 -14px; padding: 8px 14px;
     background: rgba(10,21,53,.72); -webkit-backdrop-filter: var(--desfoque); backdrop-filter: var(--desfoque); border-bottom: 1px solid var(--borda); }
   .saltos button { height: 44px; border-radius: 14px; border: 1px solid var(--borda); background: var(--vidro); color: var(--texto); font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 7px; }
@@ -274,6 +306,7 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
   <div class="abas" role="tablist" aria-label="Visualização">
     <button type="button" role="tab" id="aba-mapa" aria-selected="true" aria-controls="vista-mapa"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-10.4A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.6C18.500 15.400 12 21 12 21z"></path><circle cx="12" cy="10.500" r="2.300"></circle></svg><span>Mapa</span></button>
     <button type="button" role="tab" id="aba-regua" aria-selected="false" aria-controls="vista-regua"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="4.500" height="16" rx="1.500"></rect><rect x="9.750" y="8" width="4.500" height="12" rx="1.500"></rect><rect x="15.500" y="12" width="4.500" height="8" rx="1.500"></rect></svg><span>Régua</span></button>
+    <button type="button" role="tab" id="aba-ana" aria-selected="false" aria-controls="vista-ana" hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.500h13v13a1.500 1.500 0 0 0 3 0V9h-3"></path><path d="M4 5.500v13A1.500 1.500 0 0 0 5.500 20h13"></path><path d="M7.500 9.500h6"></path><path d="M7.500 13h6"></path><path d="M7.500 16.500h3.500"></path></svg><span>ANA na mídia</span></button>
   </div>
   <div class="estado" id="estado" aria-live="polite">carregando…</div>
 </header>
@@ -301,6 +334,14 @@ body.vista-regua #vista-regua { display: block; } body.vista-regua #vista-mapa {
     <p class="dia-titulo">Quando os eventos entraram hoje, por hora</p>
     <div class="dia" id="dia" role="img"></div>
     <div class="raias" id="raias"></div>
+  </div>
+</main>
+
+<main id="vista-ana" role="tabpanel" aria-labelledby="aba-ana">
+  <div class="miolo">
+    <h1 id="ana-titulo"></h1>
+    <p class="criterio" id="ana-criterio"></p>
+    <div id="ana-dias"></div>
   </div>
 </main>
 
@@ -522,7 +563,8 @@ function abrirCriterios() {
       item("De onde vêm as notícias.", "Buscas no Google Notícias com uma lista de termos para as três seções, a cada 30 minutos, das 7h à meia-noite (horário de Brasília). A primeira rodada do dia cobre a madrugada."),
       item("O que fica de fora.", "Retrospectiva ou aniversário de evento antigo, simulado, previsão do tempo, aviso de chuva sem fato ocorrido, opinião e evento fora do Brasil."),
       item("Como se classifica.", "Cada notícia é lida e classificada pelo Claude, modelo de inteligência artificial da Anthropic. Quando o texto da notícia está acessível, o trecho que sustenta a classificação é conferido nele. Notícias do mesmo evento formam um só evento, com todos os veículos que o noticiaram."),
-      item("Limites.", "A classificação é automática e pode errar: o link de cada notícia leva à fonte. “Fonte única” indica evento noticiado por um só veículo. Quando a notícia não diz o município, o ponto fica no centro do estado.")),
+      item("Limites.", "A classificação é automática e pode errar: o link de cada notícia leva à fonte. “Fonte única” indica evento noticiado por um só veículo. Quando a notícia não diz o município, o ponto fica no centro do estado."),
+      S.dados && S.dados.ana ? item("ANA na mídia.", "Lista à parte, sem gravidade e sem mapa, com as notícias da imprensa em que a Agência é assunto ou fonte. Se a notícia também relatar um evento crítico, ele aparece no mapa e na régua pelos critérios acima.") : null),
     el("h3", { text: "Gravidade" }), niveis,
     el("h3", { text: "Momento do evento" }), momento);
   ficha.classList.add("aberta"); document.body.classList.add("ficha-aberta"); ficha.scrollTop = 0; fechar.focus({ preventScroll: true });
@@ -592,8 +634,30 @@ function cartao(e, hoje, ultima) {
   return art;
 }
 
+// ---------------------------------------------------------------- ANA na mídia
+function desenharAna() {
+  const a = S.dados.ana;
+  $("aba-ana").hidden = !a;
+  if (!a) { if (document.body.classList.contains("vista-ana")) trocar("mapa"); return; }
+  const n = a.itens.length;
+  $("ana-titulo").textContent = n ? `${n} ${n === 1 ? "notícia" : "notícias"} sobre a ANA nos últimos ${a.dias} dias` : `Nenhuma notícia sobre a ANA nos últimos ${a.dias} dias`;
+  $("ana-criterio").textContent = "Notícias da imprensa em que a Agência é assunto ou fonte. Ficam de fora as dos sites do governo, os boletins de nível de reservatório e as que só citam a ANA de passagem. Seleção e resumos feitos por inteligência artificial. A lista não indica gravidade.";
+  const hoje = diaChave(S.dados.gerado_em), ontem = diaChave(ms(S.dados.gerado_em) - 864e5), dias = new Map();
+  for (const i of a.itens) { const c = diaChave(i.data); dias.set(c, [...(dias.get(c) || []), i]); }
+  $("ana-dias").replaceChildren(...[...dias].sort((x, y) => x[0] < y[0] ? 1 : -1).map(([chave, itens]) => {
+    const semana = new Date(itens[0].data).toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo", weekday: "long" });
+    const ul = el("ul", { class: "noticias" });
+    for (const i of itens) {
+      const veic = el("div", { class: "veic" }, ...i.fontes.map(f => link(f, f.veiculo)));
+      ul.append(el("li", {}, el("h2", {}, link(i.fontes[0], i.titulo)), i.resumo ? el("p", { text: i.resumo }) : null, veic));
+    }
+    return el("section", { class: "jornada" },
+      el("header", {}, el("b", { text: dia(itens[0].data) }), el("span", { text: chave === hoje ? "hoje, " + semana : chave === ontem ? "ontem, " + semana : semana })), ul);
+  }));
+}
+
 // ---------------------------------------------------------------- geral
-function desenhar() { cabecalho(); desenharMapa(); desenharRegua(); medir(); requestAnimationFrame(posicionarSetas); }
+function desenhar() { cabecalho(); desenharMapa(); desenharRegua(); desenharAna(); medir(); requestAnimationFrame(posicionarSetas); }
 function medir() {
   const cab = document.querySelector(".topo").getBoundingClientRect(), fil = $("filtros").getBoundingClientRect(), st = document.documentElement.style;
   st.setProperty("--cab-h", Math.round(cab.height) + "px");
@@ -601,10 +665,11 @@ function medir() {
 }
 function trocar(vista) {
   fecharFicha();
-  document.body.classList.remove("vista-mapa", "vista-regua"); document.body.classList.add("vista-" + vista);
+  document.body.classList.remove("vista-mapa", "vista-regua", "vista-ana"); document.body.classList.add("vista-" + vista);
   scrollTo(0, 0); medir();
   $("aba-mapa").setAttribute("aria-selected", String(vista === "mapa"));
   $("aba-regua").setAttribute("aria-selected", String(vista === "regua"));
+  $("aba-ana").setAttribute("aria-selected", String(vista === "ana"));
   if (location.hash !== "#" + vista) history.replaceState(null, "", "#" + vista);
   if (vista === "mapa") setTimeout(() => { enquadrar(); posicionarSetas(); }, 0);
 }
@@ -620,6 +685,7 @@ async function carregar() {
 }
 $("aba-mapa").addEventListener("click", () => trocar("mapa"));
 $("aba-regua").addEventListener("click", () => trocar("regua"));
+$("aba-ana").addEventListener("click", () => trocar("ana"));
 document.addEventListener("keydown", e => { if (e.key === "Escape") fecharFicha(); });
 $("veu").addEventListener("click", fecharFicha);
 $("seta-ant").addEventListener("click", () => moverTrilho(-1));
@@ -634,7 +700,7 @@ addEventListener("resize", () => { medir(); S.mapa.invalidateSize(); posicionarS
   f.addEventListener("touchend", e => { if (y0 == null) return; const dy = e.changedTouches[0].clientY - y0; f.style.transition = ""; f.style.transform = ""; y0 = null; if (dy > 110) fecharFicha(); });
 })();
 iniciarMapa();
-trocar(location.hash === "#regua" ? "regua" : "mapa");
+trocar({ "#regua": "regua", "#ana": "ana" }[location.hash] || "mapa");
 carregar();
 setInterval(carregar, 5 * 60 * 1000);
 </script>

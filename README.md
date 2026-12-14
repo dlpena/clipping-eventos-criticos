@@ -47,6 +47,7 @@ Todos se fazem pelo site do GitHub: abra o arquivo, clique no lápis, altere e s
 | Quero | Arquivo |
 |---|---|
 | Acrescentar um termo, fixo ou do momento (com data de validade) | `config/termos.yml` |
+| Mudar a busca, o período ou os sites barrados da seção "ANA na mídia" | `config/termos.yml`, bloco `ana_na_midia` |
 | Barrar um tipo de título que nunca é evento | `config/exclusoes.yml` |
 | Mudar o que conta como grave, ou acrescentar exemplos | `config/rubrica.md` |
 | Trocar modelo, teto de gasto diário e mensal, horário das rodadas | `config/modelos.yml` |
@@ -84,6 +85,7 @@ O resultado de cada rodada fica em `site/dados/painel.json`.
 |---|---|
 | `site/dados/painel.json` | tudo o que a página vai mostrar: eventos publicados, avisos da rodada, gasto |
 | `data/eventos.json` | eventos com notícia nas últimas 72 horas, com o status de cada um (publicado, monitorar, barrado, aguardando) |
+| `data/ana.json` | seção "ANA na mídia": notícias dos últimos 7 dias em que a Agência é assunto ou fonte, fora da escala de gravidade (`clipping/ana.py`) |
 | `data/descartes.json` | o que foi barrado, em que etapa e por quê |
 | `data/custo.json` | gasto por dia e por modelo, calculado pelo uso que a API devolve |
 | `data/vistos.json`, `data/pendentes.json`, `data/estado.json` | controle do incremental |

@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from clipping import coleta, filtro, main, publica, texto, triagem
+from clipping import ana, coleta, filtro, main, publica, texto, triagem
 from clipping.config import agora
 
 TEXTO_CHEIA = ("A prefeitura de Além Paraíba decretou situação de emergência nesta quinta-feira depois que o rio "
@@ -46,6 +46,11 @@ class ClienteFalso:
             passo, n = "passo1", usuario.count("\n") - 2
             corpo = {"itens": [{"n": i, "segue": "futebol" not in linha.lower(), "motivo": "outro assunto"}
                                for i, linha in enumerate(usuario.split("\n")[2:-1], 1)]}
+        elif "ANA na mídia" in sistema:
+            passo = "ana"
+            titulos = [x.split("\n")[0] for x in usuario.split("Título: ")[1:]]
+            corpo = {"itens": [{"n": i, "entra": "ANA" in x, "resumo": "A ANA decidiu.", "motivo": "de passagem"}
+                               for i, x in enumerate(titulos, 1)]}
         elif "extrair os fatos" in sistema:
             passo = "passo2"
             chave = next(k for k in self.passo2 if k in usuario)
@@ -85,6 +90,7 @@ class Fluxo(unittest.TestCase):
             mock.patch.object(publica, "DADOS", d),
             mock.patch.object(filtro, "ARQ_VISTOS", d / "vistos.json"),
             mock.patch.object(triagem, "ARQ_CUSTO", d / "custo.json"),
+            mock.patch.object(ana, "ARQ_ANA", d / "ana.json"),
             mock.patch.object(texto, "completar", self._completar),
             mock.patch.object(texto, "baixar_texto", lambda url: TEXTO_CHEIA),
         ]
@@ -285,6 +291,47 @@ class Fluxo(unittest.TestCase):
         dia = json.loads((self.d / "custo.json").read_text(encoding="utf-8"))["dias"][hoje]
         self.assertEqual(dia["usd"], 99.0, "o gasto do produto não muda numa rodada de teste")
         self.assertGreater(dia["teste"]["usd"], 0)
+
+    def _ana(self, titulo, veiculo, n, **k):
+        return {**_item(titulo, veiculo, n), "termos": ['"Agência Nacional de Águas"'], **k}
+
+    def test_ana_na_midia_fica_fora_dos_eventos_e_sem_site_do_governo(self):
+        itens = [self._ana("ANA altera vazão do futebol", "Jornal A", 1),
+                 self._ana("ANA altera vazão do futebol", "Jornal B", 2),
+                 self._ana("Açude Tal, futebol e nível", "Jornal C", 3),
+                 self._ana("ANA participa de congresso de futebol", "Governo Federal", 4, site="https://www.gov.br"),
+                 self._ana("Concessionária de futebol é multada", "Jornal D", 5)]
+        cliente = ClienteFalso({}, SIM)
+        painel = self._rodar(itens, cliente)
+        self.assertEqual(painel["eventos"], [], "notícia da ANA sem evento crítico não vira evento")
+        self.assertEqual([i["titulo"] for i in painel["ana"]["itens"]], ["ANA altera vazão do futebol"])
+        self.assertEqual([f["veiculo"] for f in painel["ana"]["itens"][0]["fontes"]], ["Jornal A", "Jornal B"])
+        motivos = {d["titulo"]: d["motivo"] for d in json.loads((self.d / "descartes.json").read_text(encoding="utf-8"))
+                   if d["etapa"] == ana.ETAPA}
+        self.assertEqual(motivos["ANA participa de congresso de futebol"], "site do governo")
+        self.assertIn("não citam a ANA", motivos["Concessionária de futebol é multada"])
+
+        cliente2 = ClienteFalso({}, SIM)  # a rodada seguinte não paga de novo pela mesma notícia
+        painel = self._rodar(itens, cliente2)
+        self.assertEqual(cliente2.chamadas, [])
+        self.assertEqual(len(painel["ana"]["itens"]), 1)
+
+    def test_ana_na_midia_espera_o_teto_sem_perder_noticia(self):
+        hoje = agora().date().isoformat()
+        (self.d / "custo.json").write_text(json.dumps(
+            {"dias": {hoje: {"usd": 99.0, "chamadas": 1, "por_modelo": {}}}}), encoding="utf-8")
+        itens = [self._ana("ANA altera vazão do futebol", "Jornal A", 1)]
+        painel = self._rodar(itens, ClienteFalso({}, SIM))
+        self.assertEqual(painel["ana"]["itens"], [])
+        (self.d / "custo.json").unlink()
+        painel = self._rodar([], ClienteFalso({}, SIM))
+        self.assertEqual(len(painel["ana"]["itens"]), 1)
+
+    def test_noticia_da_ana_que_relata_evento_tambem_vai_para_os_eventos(self):
+        itens = [self._ana("ANA alerta: rio sobe e desaloja 300 em Além Paraíba", "Jornal A", 1)]
+        cliente = ClienteFalso({"rio sobe": _extr(indicadores={**IND0, "desabrigados_ou_desalojados": 300})}, dict(SIM))
+        painel = self._rodar(itens, cliente)
+        self.assertEqual((len(painel["eventos"]), len(painel["ana"]["itens"])), (1, 1))
 
 
 if __name__ == "__main__":

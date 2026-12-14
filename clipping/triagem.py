@@ -210,14 +210,16 @@ class Triagem:
         self.orcamento_esgotado: str | None = None
         self._fallback_servidor = True
 
-    def _chamar(self, passo: str, papel: str, usuario: str, esquema: dict, max_tokens: int) -> dict | None:
-        """Uma chamada com saída estruturada. Devolve o dict, ou None em recusa, corte ou erro da API."""
+    def _chamar(self, passo: str, papel: str, usuario: str, esquema: dict, max_tokens: int,
+                sistema: str | None = None) -> dict | None:
+        """Uma chamada com saída estruturada. Devolve o dict, ou None em recusa, corte ou erro da API.
+        'sistema' troca a instrução inteira (papel e rubrica de eventos) por outra."""
         self.custo.conferir()
         cfg = self.cfg[passo]
         modelo = cfg["modelo"]
         comum = dict(
             model=modelo, max_tokens=max_tokens,
-            system=[{"type": "text", "text": PAPEL + self.rubrica + "\n\n" + papel,
+            system=[{"type": "text", "text": sistema or PAPEL + self.rubrica + "\n\n" + papel,
                      "cache_control": {"type": "ephemeral"}}],
             messages=[{"role": "user", "content": usuario}],
             output_config={"effort": cfg.get("esforco", "low"),
