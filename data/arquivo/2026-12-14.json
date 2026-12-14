@@ -20,16 +20,16 @@
    "rompimento_de_barragem": false,
    "risco_de_rompimento": false,
    "evacuacao": false,
-   "cota": "nao_informada",
+   "cota": "atencao",
    "abastecimento_interrompido": false,
    "alerta": "aviso_meteorologico"
   },
   "gravidade": 3,
   "urgencia": "imediata",
-  "resumo": "Temporal na madrugada de segunda (14) alagou avenida onde um carro tombou, fechou a Estação Rodoviária da Trensurb por alagamento e deixou cerca de 7 mil clientes sem luz em Porto Alegre. Em Santiago, ao menos oito casas ficaram alagadas, sem necessidade de deixar as residências.",
-  "titulo": "Temporal alaga ruas e estação de trem em Porto Alegre (RS)",
+  "resumo": "Temporal na madrugada de segunda (14) trouxe chuva torrencial e rajadas de até 91 km/h a Porto Alegre, com alagamentos, queda de árvores e cerca de 7 mil clientes sem luz. A Estação Rodoviária da Trensurb ficou fechada por alagamento e um carro tombou em avenida alagada, sem feridos.",
+  "titulo": "Temporal alaga vias e derruba árvores em Porto Alegre (RS)",
   "primeiro_visto_em": "2026-12-14T07:00:06-03:00",
-  "atualizado_em": "2026-12-14T07:04:38-03:00",
+  "atualizado_em": "2026-12-14T08:34:29-03:00",
   "fontes": [
    {
     "id": "ee020698675d",
@@ -52,14 +52,47 @@
     "visto_em": "2026-12-14T07:00:06-03:00",
     "evidencia": "A chuva acompanhada de raios foi torrencial e causou alagamentos.",
     "tem_texto": true
+   },
+   {
+    "id": "a3e56bfc7e72",
+    "titulo": "Temporais provocam alagamentos, queda de árvores e mais de 600 raios no RS",
+    "veiculo": "Eco Regional",
+    "site": "https://ecoregional.com.br",
+    "url": "https://ecoregional.com.br/geral/temporais-provocam-alagamentos-queda-de-arvores-e-mais-de-600-raios-no-rs",
+    "publicado_rss": "2026-12-14T11:05:20+00:00",
+    "visto_em": "2026-12-14T08:30:06-03:00",
+    "evidencia": "Em Porto Alegre, um carro tombou após o motorista perder o controle do veículo em uma avenida alagada.",
+    "tem_texto": true
+   },
+   {
+    "id": "60c5fa59bf95",
+    "titulo": "Estação Rodoviária permanece fechada por conta de alagamento; veja como está a circulação de trens",
+    "veiculo": "abc+",
+    "site": "https://www.abcmais.com",
+    "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/estacao-rodoviaria-permanece-fechada-por-conta-de-alagamento-veja-como-esta-a-circulacao-de-trens/",
+    "publicado_rss": "2026-12-14T11:10:48+00:00",
+    "visto_em": "2026-12-14T08:30:06-03:00",
+    "evidencia": "O motivo é um alagamento.",
+    "tem_texto": true
+   },
+   {
+    "id": "d657565018f0",
+    "titulo": "Temporal no RS causa estragos e dispara alerta vermelho nos celulares",
+    "veiculo": "Agência GBC",
+    "site": "https://agenciagbc.com",
+    "url": "https://agenciagbc.com/2026/12/14/temporal-no-rs-dispara-alerta-vermelho-nos-celulares-derruba-arvores-e-deixa-cidades-no-escuro-na-madrugada-veja-os-locais-mais-atingidos/",
+    "publicado_rss": "2026-12-14T10:59:30+00:00",
+    "visto_em": "2026-12-14T08:30:06-03:00",
+    "evidencia": "A Capital enfrentou chuva torrencial acompanhada de muitos raios e rajadas de vento que chegaram a 91 km/h na Zona Sul e 80 km/h na Zona Norte.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-14T07:05:51-03:00",
+   "em": "2026-12-14T08:35:36-03:00",
    "publicar": true,
-   "motivo": "Os textos relatam fatos ocorridos na madrugada de 14/12/2026: alagamento de avenida e carro tombado em Porto Alegre, Estação Rodoviária da Trensurb fechada por alagamento, 7 mil clientes sem luz, casas alagadas em Santiago. É impacto local, sem vítimas, desabrigados ou decreto. Evento distinto de Uruguaiana (dia 12-13) e de Santo Ângelo.",
-   "gravidade_primeiro_leitor": 3
+   "motivo": "Os textos relatam fatos ocorridos na madrugada de 14/12/2026: alagamentos em Porto Alegre (carro tombou em avenida alagada, Estação Rodoviária da Trensurb fechada por alagamento), queda de árvores e cerca de 7 mil clientes sem luz. Há impacto local, sem mortes, desabrigados ou decreto. O Rio Taquari segue abaixo da cota de inundação e os avisos do Inmet e da Defesa Civil são só previsão, por isso a gravidade é 3 e não 4. Trata-se de um temporal diferente dos eventos 1, 2 e 3 (outras cidades).",
+   "gravidade_primeiro_leitor": 4
   }
  },
  {
@@ -285,6 +318,58 @@
    "publicar": true,
    "motivo": "O texto relata fatos ocorridos em 13/12, dentro das últimas 72 horas, no Brasil: alagamentos em Ibatiba com seis imóveis atingidos e ruas inundadas, quedas de barreiras e interdições de estradas em São José do Calçado. Há impacto local sem vítimas nem desabrigados, o que dá gravidade 3. Não é o mesmo evento do item 1, que ocorreu em Guaçuí em 09/12.",
    "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "97e7b52ab9bc",
+  "chave": "decreto|sem-local|d9e3de803d5a",
+  "secao": "desastres",
+  "tipo_evento": "decreto_emergencia_calamidade",
+  "municipio": "Inocência",
+  "uf": null,
+  "cod_ibge": null,
+  "lat": null,
+  "lon": null,
+  "localizacao": "sem localização",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-11",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "situacao_de_emergencia",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "risco_localizado"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "A Prefeitura de Inocência decretou situação de emergência (Decreto 171/2026, de 11/12) para contratar sem licitação a conclusão do muro de arrimo da Rua Albertina Garcia Dias, no Jardim Bom Jesus. O decreto aponta risco de deslizamento e de desabamento de casas, com chuvas fortes e solo instável.",
+  "titulo": "Inocência (MS) decreta emergência por risco de deslizamento na Rua Albertina Garcia Dias",
+  "primeiro_visto_em": "2026-12-14T08:30:06-03:00",
+  "atualizado_em": "2026-12-14T08:35:14-03:00",
+  "fontes": [
+   {
+    "id": "d9e3de803d5a",
+    "titulo": "Inocência decreta emergência para terminar muro de arrimo e prevê R$ 1,2 milhão",
+    "veiculo": "A Crítica de Campo Grande",
+    "site": "https://acritica.net",
+    "url": "https://acritica.net/cidades/inocencia-emergencia-muro-arrimo-jardim-bom-jesus-1-2-milhao-decreto-171/",
+    "publicado_rss": "2026-12-14T11:26:00+00:00",
+    "visto_em": "2026-12-14T08:30:06-03:00",
+    "evidencia": "O texto diz que a situação compromete a estabilidade das casas construídas no local, que correm risco de desabamento, e põe em perigo a vida dos moradores.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-14T08:35:45-03:00",
+   "publicar": true,
+   "motivo": "O decreto de situação de emergência foi publicado em 11/12/2026, dentro das últimas 72 horas, no Brasil. O texto o atribui a risco concreto de deslizamento e de desabamento de casas, com chuvas fortes e solo instável. Não há vítimas, desabrigados ou evacuação, e a emergência serve sobretudo para contratar obra sem licitação. Por isso a gravidade fica em 3, abaixo dos 4 da primeira leitura.",
+   "gravidade_primeiro_leitor": 4
   }
  }
 ]
