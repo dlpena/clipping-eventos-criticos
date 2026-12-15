@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T07:06:48-03:00",
+ "gerado_em": "2026-12-15T07:35:41-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,38 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
-   "atualizado_em": "2026-12-15T07:05:30-03:00",
+   "atualizado_em": "2026-12-15T07:35:06-03:00",
    "outros_locais": null,
-   "n_fontes": 6,
-   "n_veiculos": 6,
+   "n_fontes": 9,
+   "n_veiculos": 8,
    "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 5,
+   "com_evidencia": 9,
+   "com_texto": 8,
    "fontes": [
+    {
+     "titulo": "Duas mulheres morrem durante temporal em São Paulo",
+     "veiculo": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/duas-mulheres-morrem-durante-temporal-em-sao-paulo",
+     "publicado_rss": "2026-12-15T09:58:26+00:00",
+     "visto_em": "2026-12-15T07:30:06-03:00",
+     "evidencia": "Duas mulheres morreram arrastadas pela correnteza durante o temporal que atingiu a cidade de São Paulo na noite desta segunda-feira (14)."
+    },
+    {
+     "titulo": "Temporal em SP deixa 2 mortas durante enxurradas e 18 pessoas desalojadas",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/temporal-em-sp-deixa-2-mortas-durante-enxurradas-e-18-pessoas-desalojadas",
+     "publicado_rss": "2026-12-15T10:09:00+00:00",
+     "visto_em": "2026-12-15T07:30:06-03:00",
+     "evidencia": "Duas pessoas morreram durante enxurradas em São Paulo na noite dessa segunda-feira (14/12)."
+    },
+    {
+     "titulo": "Chuva arrasta e mata duas mulheres em São Paulo; temporal causa estragos no estado",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/sp/chuva-arrasta-e-mata-duas-mulheres-em-sao-paulo-temporal-causa-estragos-no-estado/",
+     "publicado_rss": "2026-12-15T10:21:53+00:00",
+     "visto_em": "2026-12-15T07:30:06-03:00",
+     "evidencia": "Duas mulheres morreram após serem arrastadas pela força da água durante as fortes chuvas que atingiram a cidade de São Paulo na noite desta segunda-feira (14)."
+    },
     {
      "titulo": "Duas pessoas morrem durante fortes chuvas que atingem São Paulo; mulher foi arrastada por enxurrada, casas ficaram alagadas e desabaram",
      "veiculo": "G1",
@@ -1675,14 +1699,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-15T07:04:33-03:00",
+   "atualizado_em": "2026-12-15T07:35:10-03:00",
    "outros_locais": [],
-   "n_fontes": 28,
+   "n_fontes": 29,
    "n_veiculos": 19,
    "fonte_unica": false,
-   "com_evidencia": 27,
+   "com_evidencia": 28,
    "com_texto": 13,
    "fontes": [
+    {
+     "titulo": "Duas mulheres morrem arrastadas por enxurradas após chuvas em SP",
+     "veiculo": "UOL Notícias",
+     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/15/morte-mulher-chuvas-sao-paulo.ghtm",
+     "publicado_rss": "2026-12-15T09:43:03+00:00",
+     "visto_em": "2026-12-15T07:30:06-03:00",
+     "evidencia": "Duas mulheres morrem arrastadas por enxurradas após chuvas em SP"
+    },
     {
      "titulo": "Chuva forte em SP deixa passageiros ilhados em ônibus e derruba muro",
      "veiculo": "UOL Notícias",
@@ -6135,18 +6167,18 @@
    ]
   },
   {
-   "id": "de8581a32788",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Governo Federal reconhece emergência por estiagem em quatro cidades da Paraíba",
-   "resumo": "O Ministério da Integração e do Desenvolvimento Regional reconheceu, no Diário Oficial da União desta segunda-feira (14), situação de emergência por estiagem em Arara, Gurjão, Joca Claudino e Taperoá. As prefeituras ficam aptas a solicitar recursos federais para ações de defesa civil, sujeitos à aprovação dos planos de trabalho.",
+   "id": "cd2e72dd68e6",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Governo federal reconhece emergência por estiagem em São João da Baliza (RR)",
+   "resumo": "A Portaria nº 4.450, de 11 de dezembro, publicada no DOU de 14/12, reconhece a situação de emergência por estiagem em São João da Baliza. O município já havia decretado emergência em 3 de novembro, e a falta de chuvas comprometeu o abastecimento de água para consumo humano e animal.",
    "gravidade": 4,
    "urgencia": "acompanhamento",
-   "municipio": "Arara",
-   "uf": "PB",
-   "cod_ibge": "2500908",
-   "lat": -6.8581,
-   "lon": -35.7313,
+   "municipio": "São João da Baliza",
+   "uf": "RR",
+   "cod_ibge": "1400506",
+   "lat": 0.6358,
+   "lon": -59.845,
    "localizacao": "município",
    "corpo_hidrico": null,
    "data_evento": "2026-12-14",
@@ -6162,38 +6194,30 @@
     "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-14T17:00:06-03:00",
-   "atualizado_em": "2026-12-15T07:06:24-03:00",
-   "outros_locais": [],
-   "n_fontes": 3,
-   "n_veiculos": 3,
+   "primeiro_visto_em": "2026-12-14T16:00:06-03:00",
+   "atualizado_em": "2026-12-15T07:35:20-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
    "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
+   "com_evidencia": 2,
+   "com_texto": 2,
    "fontes": [
     {
-     "titulo": "Governo Federal reconhece situação de emergência por estiagem em mais quatro cidades da Paraíba",
-     "veiculo": "Repórter PB",
-     "url": "https://www.reporterpb.com.br/noticia/paraiba/2026/12/15/governo-federal-reconhece-situacao-de-emergencia-por-estiagem-em-mais-quatro-cidades-da-paraiba/195803.html",
-     "publicado_rss": "2026-12-15T09:30:00+00:00",
-     "visto_em": "2026-12-15T07:00:07-03:00",
-     "evidencia": "Com a inclusão desses quatro municípios, a Paraíba passa a contabilizar 118 cidades em situação de emergência reconhecida em decorrência de desastres naturais."
+     "titulo": "São João da Baliza tem emergência reconhecida pelo Governo Federal",
+     "veiculo": "Folha BV",
+     "url": "https://www.folhabv.com.br/cotidiano/sao-joao-da-baliza-tem-emergencia-reconhecida-pelo-governo-federal/",
+     "publicado_rss": "2026-12-15T10:00:00+00:00",
+     "visto_em": "2026-12-15T07:30:06-03:00",
+     "evidencia": "São João da Baliza teve situação de emergência por estiagem reconhecida pelo Governo Federal nessa segunda-feira (14)."
     },
     {
-     "titulo": "Paraíba se aproxima de 120 cidades em situação de emergência por desastres naturais",
-     "veiculo": "R7",
-     "url": "https://noticias.r7.com/paraiba/portal-correio/paraiba-se-aproxima-de-120-cidades-em-situacao-de-emergencia-por-desastres-naturais-14122026/",
-     "publicado_rss": "2026-12-14T21:11:22+00:00",
-     "visto_em": "2026-12-14T18:30:07-03:00",
-     "evidencia": "Nesta segunda-feira (14), mais quatro cidades paraibans entraram em situação de emergência por causa de desastres naturais."
-    },
-    {
-     "titulo": "Governo Federal reconhece emergência por estiagem em quatro cidades da Paraíba",
-     "veiculo": "www.politicaetc.com.br",
-     "url": "https://www.politicaetc.com.br/2026/12/governo-federal-reconhece-emergencia-por-estiagem-em-quatro-cidades-da-paraiba/",
-     "publicado_rss": "2026-12-14T19:52:18+00:00",
-     "visto_em": "2026-12-14T17:00:06-03:00",
-     "evidencia": "O Governo Federal reconheceu a situação de emergência em quatro municípios da Paraíba afetados pela estiagem."
+     "titulo": "Governo federal reconhece situação de emergência em São João da Baliza por causa da estiagem",
+     "veiculo": "Roraima 1",
+     "url": "https://roraima1.com.br/governo-federal-reconhece-situacao-de-emergencia-em-sao-joao-da-baliza-por-causa-da-estiagem/",
+     "publicado_rss": "2026-12-14T18:51:12+00:00",
+     "visto_em": "2026-12-14T16:00:06-03:00",
+     "evidencia": "O governo federal reconheceu a situação de emergência em São João da Baliza, no Sul de Roraima, devido à estiagem."
     }
    ]
   },
@@ -6226,18 +6250,26 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-14T09:30:06-03:00",
-   "atualizado_em": "2026-12-14T21:33:31-03:00",
+   "atualizado_em": "2026-12-15T07:33:30-03:00",
    "outros_locais": [
     "Sobral",
     "Hidrolândia",
     "Fortaleza"
    ],
-   "n_fontes": 12,
+   "n_fontes": 13,
    "n_veiculos": 11,
    "fonte_unica": false,
-   "com_evidencia": 12,
-   "com_texto": 12,
+   "com_evidencia": 13,
+   "com_texto": 13,
    "fontes": [
+    {
+     "titulo": "Ceará eleva para 78 o número de cidades em emergência devido ao El Niño",
+     "veiculo": "Sobral Online",
+     "url": "https://sobralonline.com.br/ceara-amplia-municipios-emergencia-el-nino-sobral/",
+     "publicado_rss": "2026-12-15T02:47:15+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "O Governo do Ceará ampliou de 65 para 78 a quantidade de municípios com reconhecimento oficial de situação de emergência, em decorrência dos impactos do El Niño e da intensificação da estiagem e da seca no estado."
+    },
     {
      "titulo": "Ceará: 78 cidades em emergência por El Niño; saiba mais",
      "veiculo": "Diário do Estado",
@@ -6333,6 +6365,116 @@
      "publicado_rss": "2026-12-14T12:10:58+00:00",
      "visto_em": "2026-12-14T09:30:06-03:00",
      "evidencia": "O Governo do Ceará ampliou para 78 o número de municípios em situação de emergência devido aos efeitos do fenômeno El Niño e às condições de estiagem e seca no Estado."
+    }
+   ]
+  },
+  {
+   "id": "6e60c7f18f75",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Bahia reconhece emergência em Chorrochó, Juazeiro e Camacan",
+   "resumo": "O governo da Bahia homologou, em decretos publicados no DOE de 15 de dezembro, situação de emergência por estiagem em Chorrochó e Juazeiro (zona rural) e por chuvas intensas em Camacan. Os decretos têm validade de 180 dias, contados a partir dos atos municipais de novembro.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Chorrochó, Juazeiro e Camacan",
+   "uf": "BA",
+   "cod_ibge": null,
+   "lat": -12.9147,
+   "lon": -40.4334,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
+   "atualizado_em": "2026-12-15T07:33:24-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Governo reconhece situação de emergência em três municípios",
+     "veiculo": "bahia.ba",
+     "url": "https://bahia.ba/bahia/governo-reconhece-situacao-de-emergencia-em-tres-municipios/",
+     "publicado_rss": "2026-12-15T09:00:36+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "O governo da Bahia reconheceu situação de emergência em três municípios do estado por causa de problemas provocados pela estiagem e pelas chuvas intensas."
+    }
+   ]
+  },
+  {
+   "id": "de8581a32788",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Governo Federal reconhece emergência por estiagem em quatro cidades da Paraíba",
+   "resumo": "O Ministério da Integração e do Desenvolvimento Regional reconheceu, no Diário Oficial da União desta segunda-feira (14), situação de emergência por estiagem em Arara, Gurjão, Joca Claudino e Taperoá. As prefeituras ficam aptas a solicitar recursos federais para ações de defesa civil, sujeitos à aprovação dos planos de trabalho.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Arara",
+   "uf": "PB",
+   "cod_ibge": "2500908",
+   "lat": -6.8581,
+   "lon": -35.7313,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-14T17:00:06-03:00",
+   "atualizado_em": "2026-12-15T07:06:24-03:00",
+   "outros_locais": [],
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Governo Federal reconhece situação de emergência por estiagem em mais quatro cidades da Paraíba",
+     "veiculo": "Repórter PB",
+     "url": "https://www.reporterpb.com.br/noticia/paraiba/2026/12/15/governo-federal-reconhece-situacao-de-emergencia-por-estiagem-em-mais-quatro-cidades-da-paraiba/195803.html",
+     "publicado_rss": "2026-12-15T09:30:00+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Com a inclusão desses quatro municípios, a Paraíba passa a contabilizar 118 cidades em situação de emergência reconhecida em decorrência de desastres naturais."
+    },
+    {
+     "titulo": "Paraíba se aproxima de 120 cidades em situação de emergência por desastres naturais",
+     "veiculo": "R7",
+     "url": "https://noticias.r7.com/paraiba/portal-correio/paraiba-se-aproxima-de-120-cidades-em-situacao-de-emergencia-por-desastres-naturais-14122026/",
+     "publicado_rss": "2026-12-14T21:11:22+00:00",
+     "visto_em": "2026-12-14T18:30:07-03:00",
+     "evidencia": "Nesta segunda-feira (14), mais quatro cidades paraibans entraram em situação de emergência por causa de desastres naturais."
+    },
+    {
+     "titulo": "Governo Federal reconhece emergência por estiagem em quatro cidades da Paraíba",
+     "veiculo": "www.politicaetc.com.br",
+     "url": "https://www.politicaetc.com.br/2026/12/governo-federal-reconhece-emergencia-por-estiagem-em-quatro-cidades-da-paraiba/",
+     "publicado_rss": "2026-12-14T19:52:18+00:00",
+     "visto_em": "2026-12-14T17:00:06-03:00",
+     "evidencia": "O Governo Federal reconheceu a situação de emergência em quatro municípios da Paraíba afetados pela estiagem."
     }
    ]
   },
@@ -6451,53 +6593,6 @@
      "publicado_rss": "2026-12-14T19:39:52+00:00",
      "visto_em": "2026-12-14T17:00:06-03:00",
      "evidencia": "Prefeitura de Caruaru editou o Decreto Municipal nº 096, em 18 de novembro de 2026, declarando situação de emergência por estiagem na zona urbana pelo prazo de 180 dias."
-    }
-   ]
-  },
-  {
-   "id": "cd2e72dd68e6",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Governo federal reconhece emergência por estiagem em São João da Baliza (RR)",
-   "resumo": "A Portaria nº 4.450, de 11 de dezembro, publicada no DOU de 14/12, reconhece a situação de emergência por estiagem em São João da Baliza. O município já havia decretado emergência em 3 de novembro, e a falta de chuvas comprometeu o abastecimento de água para consumo humano e animal.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "São João da Baliza",
-   "uf": "RR",
-   "cod_ibge": "1400506",
-   "lat": 0.6358,
-   "lon": -59.845,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-14T16:00:06-03:00",
-   "atualizado_em": "2026-12-14T16:04:35-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Governo federal reconhece situação de emergência em São João da Baliza por causa da estiagem",
-     "veiculo": "Roraima 1",
-     "url": "https://roraima1.com.br/governo-federal-reconhece-situacao-de-emergencia-em-sao-joao-da-baliza-por-causa-da-estiagem/",
-     "publicado_rss": "2026-12-14T18:51:12+00:00",
-     "visto_em": "2026-12-14T16:00:06-03:00",
-     "evidencia": "O governo federal reconheceu a situação de emergência em São João da Baliza, no Sul de Roraima, devido à estiagem."
     }
    ]
   },
@@ -7440,21 +7535,21 @@
    ]
   },
   {
-   "id": "8d1857db6413",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga ruas e residência em Maravilha",
-   "resumo": "Fortes chuvas na segunda-feira (14) alagaram vias em Maravilha, e os Bombeiros interditaram trechos e orientaram moradores. Houve entrada de água em uma residência no bairro Bela Vista, com danos a móveis, sem vítimas.",
+   "id": "b686ca7952d8",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Guaimbê transborda e inunda a PR-466 em Lidianópolis (PR)",
+   "resumo": "O Rio Guaimbê transbordou na manhã de terça-feira (15) após fortes chuvas e cobriu a PR-466, perto do posto da PRE no distrito de Porto Ubá. Motoristas não conseguiram passar, e equipes da PRE e do DER avaliavam o local.",
    "gravidade": 3,
    "urgencia": "imediata",
-   "municipio": "Maravilha",
-   "uf": null,
-   "cod_ibge": null,
-   "lat": null,
-   "lon": null,
-   "localizacao": "sem localização",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-14",
+   "municipio": "Lidianópolis",
+   "uf": "PR",
+   "cod_ibge": "4113429",
+   "lat": -24.0862,
+   "lon": -51.639,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Guaimbê",
+   "data_evento": "2026-12-15",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
@@ -7467,8 +7562,8 @@
     "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
-   "atualizado_em": "2026-12-15T07:05:41-03:00",
+   "primeiro_visto_em": "2026-12-15T07:30:06-03:00",
+   "atualizado_em": "2026-12-15T07:34:58-03:00",
    "outros_locais": null,
    "n_fontes": 1,
    "n_veiculos": 1,
@@ -7477,30 +7572,30 @@
    "com_texto": 1,
    "fontes": [
     {
-     "titulo": "Bombeiros atuam no atendimento de ocorrências de alagamentos em ruas e residência em Maravilha",
-     "veiculo": "WH3",
-     "url": "https://wh3.com.br/noticia/280980/bombeiros-atuam-no-atendimento-de-ocorrencias-de-alagamentos-em-ruas-e-residencia-em-maravilha.html",
-     "publicado_rss": "2026-12-15T01:49:00+00:00",
-     "visto_em": "2026-12-15T07:00:07-03:00",
-     "evidencia": "Durante esta segunda-feira (14), o Corpo de Bombeiros Militar em Maravilha, atendeu diversas ocorrências em decorrência das fortes chuvas que atingiram o município."
+     "titulo": "LIDIANÓPOLIS – Rio Guaimbê transborda e água toma conta da PR-466",
+     "veiculo": "blog do berimbau",
+     "url": "https://blogdoberimbau.com/lidianopolis-rio-guaimbe-transborda-e-agua-toma-conta-da-pr-466/",
+     "publicado_rss": "2026-12-15T10:10:09+00:00",
+     "visto_em": "2026-12-15T07:30:06-03:00",
+     "evidencia": "Por conta das fortes chuvas, o Rio Guaimbê voltou a transbordar, fazendo com que um grande volume de água tomasse conta da rodovia."
     }
    ]
   },
   {
-   "id": "4186c56419c9",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga e interdita Rotatória do Tigrinho em Limeira (SP)",
-   "resumo": "A Rotatória do Tigrinho, no Anel Viário de Limeira, ficou alagada e interditada na noite de 14/12, com falta de energia em vários bairros. A estrada para Artur Nogueira foi interditada após a queda de duas árvores, e a Defesa Civil Estadual registrou 73 mm de chuva na cidade até as 21h.",
+   "id": "1c068b42b268",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Guarita cobre pista perto da ponte entre Tenente Portela e Palmitinho (RS)",
+   "resumo": "A água do Rio Guarita cobriu o asfalto na tarde de segunda (14) perto da ponte entre Tenente Portela e Palmitinho, e carros e motos não conseguem passar. DAER e Brigada Militar são aguardados para avaliar a rodovia, e a situação pode piorar se o rio continuar subindo.",
    "gravidade": 3,
    "urgencia": "imediata",
-   "municipio": "Limeira",
-   "uf": "SP",
-   "cod_ibge": "3526902",
-   "lat": -22.5985,
-   "lon": -47.3637,
+   "municipio": "Tenente Portela",
+   "uf": "RS",
+   "cod_ibge": "4321402",
+   "lat": -27.3726,
+   "lon": -53.7641,
    "localizacao": "município",
-   "corpo_hidrico": null,
+   "corpo_hidrico": "Rio Guarita",
    "data_evento": "2026-12-14",
    "indicadores": {
     "mortes": 0,
@@ -7514,46 +7609,46 @@
     "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-14T23:30:06-03:00",
-   "atualizado_em": "2026-12-15T07:05:23-03:00",
+   "primeiro_visto_em": "2026-12-14T15:00:06-03:00",
+   "atualizado_em": "2026-12-15T07:34:53-03:00",
    "outros_locais": null,
    "n_fontes": 2,
    "n_veiculos": 2,
    "fonte_unica": false,
    "com_evidencia": 2,
-   "com_texto": 1,
+   "com_texto": 2,
    "fontes": [
     {
-     "titulo": "Limeira registra 110 mm de chuva em menos de seis horas e tem alagamentos",
-     "veiculo": "eLimeira",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV3F3UVlNalpBRVU5WloyaU0zTmQtYk1BbXdQelV1amhFM0tQNktsdlJtaElUeGstaVZmVlV1NVNTSWlCZDY3TEZGRnBSTDZfRy11VGtMcnlIS2F0VmFQNnlXMmNiR3g2cm9CSkpsZG05LXlnNk92QnlXamR2bVp0SzNzODNBWXY0bUNHNDlmZGFfS2tSM2s0aktXeXJSQk1DakMydXhhbTA5VTVhX29DYzRCNldEQQ?oc=5",
-     "publicado_rss": "2026-12-15T08:00:19+00:00",
-     "visto_em": "2026-12-15T07:00:07-03:00",
-     "evidencia": "Limeira registra 110 mm de chuva em menos de seis horas e tem alagamentos"
+     "titulo": "Com dois dias seguidos de chuva intensa, Estado tem risco de novas enchentes",
+     "veiculo": "Três Passos News",
+     "url": "https://trespassosnews.com.br/estado/com-dois-dias-seguidos-de-chuva-intensa-estado-tem-risco-de-novas-enchentes/",
+     "publicado_rss": "2026-12-15T09:01:00+00:00",
+     "visto_em": "2026-12-15T07:30:06-03:00",
+     "evidencia": "São alagamentos, enxurradas, e transbordamento de arroios, córregos e rios, além de vendavais e queda de granizo."
     },
     {
-     "titulo": "Rotatória do Tigrinho fica alagada e é interditada no Anel Viário de Limeira",
-     "veiculo": "Rápido no Ar",
-     "url": "https://rapidonoar.com.br/rotatoria-do-tigrinho-fica-alagada-e-e-interditada-no-anel-viario-de-limeira/",
-     "publicado_rss": "2026-12-15T02:00:36+00:00",
-     "visto_em": "2026-12-14T23:30:06-03:00",
-     "evidencia": "A Rotatória do Tigrinho, no Anel Viário de Limeira (SP), está alagada e interditada na noite desta segunda-feira (14), em decorrência das chuvas que atingem o município."
+     "titulo": "Rio Guarita cobre a pista perto da ponte e carros já não passam na região",
+     "veiculo": "Portela Online",
+     "url": "https://portelaonline.com.br/noticia/1606/rio-guarita-cobre-a-pista-perto-da-ponte-e-carros-ja-nao-passam-na-regiao",
+     "publicado_rss": "2026-12-14T17:50:17+00:00",
+     "visto_em": "2026-12-14T15:00:06-03:00",
+     "evidencia": "A água do Rio Guarita cobriu o asfalto na tarde desta segunda-feira (14) nas proximidades da ponte que liga Tenente Portela a Palmitinho, no lado de Tenente Portela."
     }
    ]
   },
   {
-   "id": "f49da0371213",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva de 52 mm alaga vias em Matão (SP)",
-   "resumo": "Chuva de 52 mm em cerca de 1h20 na noite de segunda (14) causou alagamentos na Avenida Padre Nelson e na Rua São Lourenço, em Matão. Houve quedas de árvores de pequeno porte, segundo balanço da Defesa Civil.",
+   "id": "eb75b2d87482",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Santa Bárbara (MG) tem bairros sem água por cerca de cinco dias após novo rompimento de adutora",
+   "resumo": "Diversos bairros de Santa Bárbara ficaram cerca de cinco dias sem água, em meio a novo colapso no abastecimento causado pelo segundo rompimento de uma adutora da Copasa. A Justiça determinou, em 14/12, que a Copasa disponibilize ao menos 20 caminhões-pipa em 48 horas e regularize o fornecimento.",
    "gravidade": 3,
    "urgencia": "imediata",
-   "municipio": "Matão",
-   "uf": "SP",
-   "cod_ibge": "3529302",
-   "lat": -21.6101,
-   "lon": -48.4301,
+   "municipio": "Santa Bárbara",
+   "uf": "MG",
+   "cod_ibge": "3157203",
+   "lat": -20.0289,
+   "lon": -43.4751,
    "localizacao": "município",
    "corpo_hidrico": null,
    "data_evento": "2026-12-14",
@@ -7566,11 +7661,11 @@
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
-    "abastecimento_interrompido": false,
+    "abastecimento_interrompido": true,
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
-   "atualizado_em": "2026-12-15T07:04:39-03:00",
+   "atualizado_em": "2026-12-15T07:34:38-03:00",
    "outros_locais": null,
    "n_fontes": 1,
    "n_veiculos": 1,
@@ -7579,12 +7674,12 @@
    "com_texto": 1,
    "fontes": [
     {
-     "titulo": "Chuva forte acumula 52 milímetros em pouco mais de uma hora e provoca pontos de alagamento em Matão",
-     "veiculo": "Fala Matão",
-     "url": "https://falamatao.com.br/chuva-forte-acumula-52-milimetros-em-pouco-mais-de-uma-hora-e-provoca-pontos-de-alagamento-em-matao/",
-     "publicado_rss": "2026-12-15T01:11:41+00:00",
+     "titulo": "Santa Bárbara- Justiça determina que Copasa disponibilize 20 caminhões-pipa após crise no abastecimento",
+     "veiculo": "Babados e Badalos",
+     "url": "https://portal.babadosebadalos.com.br/2026/12/15/santa-barbara-justica-determina-que-copasa-disponibilize-20-caminhoes-pipa-apos-crise-no-abastecimento/",
+     "publicado_rss": "2026-12-15T09:48:44+00:00",
      "visto_em": "2026-12-15T07:00:07-03:00",
-     "evidencia": "foram registrados pontos de alagamento na Avenida Padre Nelson e na Rua São Lourenço."
+     "evidencia": "diversos bairros permaneceram aproximadamente cinco dias sem água, comprometendo necessidades básicas de higiene e os cuidados com crianças com necessidades especiais."
     }
    ]
   },
@@ -7617,14 +7712,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-10T19:00:06-03:00",
-   "atualizado_em": "2026-12-14T23:33:19-03:00",
+   "atualizado_em": "2026-12-15T07:34:18-03:00",
    "outros_locais": null,
-   "n_fontes": 7,
+   "n_fontes": 8,
    "n_veiculos": 5,
    "fonte_unica": false,
-   "com_evidencia": 7,
-   "com_texto": 4,
+   "com_evidencia": 8,
+   "com_texto": 5,
    "fontes": [
+    {
+     "titulo": "Moradores Do Costa E Silva Denunciam Falta De água Diária Em Belém",
+     "veiculo": "Portal & TV Gurupi",
+     "url": "https://portalgurupi.com.br/moradores-do-costa-e-silva-denunciam-falta-de-agua-diaria-em-belem/",
+     "publicado_rss": "2026-12-15T02:42:10+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Segundo relatos, as torneiras secam por volta das 13h e só voltam a ter água por volta das 17h."
+    },
     {
      "titulo": "Água falta todos os dias no Costa e Silva e moradores questionam manutenção permanente da Águas do Pará",
      "veiculo": "Estado do Pará Online",
@@ -7680,6 +7783,210 @@
      "publicado_rss": "2026-12-10T21:51:40+00:00",
      "visto_em": "2026-12-10T19:00:06-03:00",
      "evidencia": "Falta de água em Belém e Ananindeua: vazamento em adutora afeta dezenas de bairros; veja lista"
+    }
+   ]
+  },
+  {
+   "id": "4186c56419c9",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga e interdita Rotatória do Tigrinho em Limeira (SP)",
+   "resumo": "A Rotatória do Tigrinho, no Anel Viário de Limeira, ficou alagada e interditada na noite de 14/12, com falta de energia em vários bairros. A estrada para Artur Nogueira foi interditada após a queda de duas árvores, e a Defesa Civil Estadual registrou 73 mm de chuva na cidade até as 21h.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Limeira",
+   "uf": "SP",
+   "cod_ibge": "3526902",
+   "lat": -22.5985,
+   "lon": -47.3637,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-14T23:30:06-03:00",
+   "atualizado_em": "2026-12-15T07:33:47-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Limeira registra 110 mm de chuva em menos de seis horas e tem alagamentos",
+     "veiculo": "eLimeira",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV3F3UVlNalpBRVU5WloyaU0zTmQtYk1BbXdQelV1amhFM0tQNktsdlJtaElUeGstaVZmVlV1NVNTSWlCZDY3TEZGRnBSTDZfRy11VGtMcnlIS2F0VmFQNnlXMmNiR3g2cm9CSkpsZG05LXlnNk92QnlXamR2bVp0SzNzODNBWXY0bUNHNDlmZGFfS2tSM2s0aktXeXJSQk1DakMydXhhbTA5VTVhX29DYzRCNldEQQ?oc=5",
+     "publicado_rss": "2026-12-15T08:00:19+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Limeira registra 110 mm de chuva em menos de seis horas e tem alagamentos"
+    },
+    {
+     "titulo": "Limeira registra 110 mm de chuva em menos de seis horas, e gabinete de crise municipal segue mobilizado",
+     "veiculo": "Notícia de Limeira",
+     "url": "https://noticiadelimeira.com.br/2026/12/15/limeira-registra-110-mm-de-chuva-em-menos-de-seis-horas-e-gabinete-de-crise-municipal-segue-mobilizado/",
+     "publicado_rss": "2026-12-15T04:06:09+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Limeira registrou 110 milímetros de chuva em menos de seis horas, segundo dados do Cemaden (Centro Nacional de Monitoramento e Alertas de Desastres Naturais)."
+    },
+    {
+     "titulo": "Rotatória do Tigrinho fica alagada e é interditada no Anel Viário de Limeira",
+     "veiculo": "Rápido no Ar",
+     "url": "https://rapidonoar.com.br/rotatoria-do-tigrinho-fica-alagada-e-e-interditada-no-anel-viario-de-limeira/",
+     "publicado_rss": "2026-12-15T02:00:36+00:00",
+     "visto_em": "2026-12-14T23:30:06-03:00",
+     "evidencia": "A Rotatória do Tigrinho, no Anel Viário de Limeira (SP), está alagada e interditada na noite desta segunda-feira (14), em decorrência das chuvas que atingem o município."
+    }
+   ]
+  },
+  {
+   "id": "c599c5be28a1",
+   "secao": "desastres",
+   "tipo_evento": "outro",
+   "titulo": "Chuva forte derruba árvores e postes em Vinhedo (SP)",
+   "resumo": "A Defesa Civil informa que as chuvas e rajadas de vento entre segunda (14) e terça (15) derrubaram árvores em vários bairros de Vinhedo, algumas atingindo veículos, e dois postes de energia com cabos sobre a via. Não houve relato de vítimas, desabrigados ou desalojados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Vinhedo",
+   "uf": "SP",
+   "cod_ibge": "3556701",
+   "lat": -23.0465,
+   "lon": -46.9792,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
+   "atualizado_em": "2026-12-15T07:33:40-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Vinhedo tem quedas de árvores e postes devido chuvas fortes",
+     "veiculo": "JORNAL DA REGIÃO",
+     "url": "https://jr.jor.br/2026/12/15/vinhedo-tem-quedas-de-arvores-e-postes-devido-chuvas-fortes/",
+     "publicado_rss": "2026-12-15T09:37:17+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Houve ainda a queda de dois postes de energia elétrica e de cabos da rede de distribuição sobre a via pública."
+    }
+   ]
+  },
+  {
+   "id": "8d1857db6413",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga ruas e residência em Maravilha",
+   "resumo": "Fortes chuvas na segunda-feira (14) alagaram vias em Maravilha, e os Bombeiros interditaram trechos e orientaram moradores. Houve entrada de água em uma residência no bairro Bela Vista, com danos a móveis, sem vítimas.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Maravilha",
+   "uf": null,
+   "cod_ibge": null,
+   "lat": null,
+   "lon": null,
+   "localizacao": "sem localização",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
+   "atualizado_em": "2026-12-15T07:05:41-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Bombeiros atuam no atendimento de ocorrências de alagamentos em ruas e residência em Maravilha",
+     "veiculo": "WH3",
+     "url": "https://wh3.com.br/noticia/280980/bombeiros-atuam-no-atendimento-de-ocorrencias-de-alagamentos-em-ruas-e-residencia-em-maravilha.html",
+     "publicado_rss": "2026-12-15T01:49:00+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Durante esta segunda-feira (14), o Corpo de Bombeiros Militar em Maravilha, atendeu diversas ocorrências em decorrência das fortes chuvas que atingiram o município."
+    }
+   ]
+  },
+  {
+   "id": "f49da0371213",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva de 52 mm alaga vias em Matão (SP)",
+   "resumo": "Chuva de 52 mm em cerca de 1h20 na noite de segunda (14) causou alagamentos na Avenida Padre Nelson e na Rua São Lourenço, em Matão. Houve quedas de árvores de pequeno porte, segundo balanço da Defesa Civil.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Matão",
+   "uf": "SP",
+   "cod_ibge": "3529302",
+   "lat": -21.6101,
+   "lon": -48.4301,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
+   "atualizado_em": "2026-12-15T07:04:39-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Chuva forte acumula 52 milímetros em pouco mais de uma hora e provoca pontos de alagamento em Matão",
+     "veiculo": "Fala Matão",
+     "url": "https://falamatao.com.br/chuva-forte-acumula-52-milimetros-em-pouco-mais-de-uma-hora-e-provoca-pontos-de-alagamento-em-matao/",
+     "publicado_rss": "2026-12-15T01:11:41+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "foram registrados pontos de alagamento na Avenida Padre Nelson e na Rua São Lourenço."
     }
    ]
   },
@@ -9842,53 +10149,6 @@
      "publicado_rss": "2026-12-14T18:25:48+00:00",
      "visto_em": "2026-12-14T15:30:06-03:00",
      "evidencia": "O volume de água tomou ruas e invadiu casas e estabelecimentos comerciais."
-    }
-   ]
-  },
-  {
-   "id": "1c068b42b268",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Guarita cobre pista perto da ponte entre Tenente Portela e Palmitinho (RS)",
-   "resumo": "A água do Rio Guarita cobriu o asfalto na tarde de segunda (14) perto da ponte entre Tenente Portela e Palmitinho, e carros e motos não conseguem passar. DAER e Brigada Militar são aguardados para avaliar a rodovia, e a situação pode piorar se o rio continuar subindo.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Tenente Portela",
-   "uf": "RS",
-   "cod_ibge": "4321402",
-   "lat": -27.3726,
-   "lon": -53.7641,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Guarita",
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-14T15:00:06-03:00",
-   "atualizado_em": "2026-12-14T15:04:45-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Rio Guarita cobre a pista perto da ponte e carros já não passam na região",
-     "veiculo": "Portela Online",
-     "url": "https://portelaonline.com.br/noticia/1606/rio-guarita-cobre-a-pista-perto-da-ponte-e-carros-ja-nao-passam-na-regiao",
-     "publicado_rss": "2026-12-14T17:50:17+00:00",
-     "visto_em": "2026-12-14T15:00:06-03:00",
-     "evidencia": "A água do Rio Guarita cobriu o asfalto na tarde desta segunda-feira (14) nas proximidades da ponte que liga Tenente Portela a Palmitinho, no lado de Tenente Portela."
     }
    ]
   },
@@ -12902,6 +13162,108 @@
    ]
   },
   {
+   "id": "585a394bd347",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal causa alagamentos em bairros de São Miguel do Iguaçu (PR)",
+   "resumo": "Chuva de cerca de 70 mm em três horas na segunda-feira (14) alagou vários pontos de São Miguel do Iguaçu, com água sobre pontes de acesso a bairros. Moradores ficaram sem energia, restabelecida por volta das 16h, e o Simepar prevê mais chuva para terça (15).",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "São Miguel do Iguaçu",
+   "uf": "PR",
+   "cod_ibge": "4125704",
+   "lat": -25.3875,
+   "lon": -54.262,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-15T07:30:06-03:00",
+   "atualizado_em": "2026-12-15T07:35:15-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Vídeo: Após temporal com alagamentos, previsão indica mais chuva em São Miguel do Iguaçu",
+     "veiculo": "Guia SMI",
+     "url": "https://www.guiasmi.com.br/noticia/90016",
+     "publicado_rss": "2026-12-15T10:12:37+00:00",
+     "visto_em": "2026-12-15T07:30:06-03:00",
+     "evidencia": "As fortes chuvas que atingiram São Miguel do Iguaçu na segunda-feira (14) provocaram alagamentos em diversos pontos da cidade e deixaram moradores de vários bairros sem energia elétrica."
+    }
+   ]
+  },
+  {
+   "id": "a25171a62bd9",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água por dois dias em Pantano Grande (RS) leva prefeito a cobrar a Corsan",
+   "resumo": "Moradores de Pantano Grande enfrentaram dois dias sem abastecimento de água durante o fim de semana, segundo o prefeito Mano Paganotto. Ele cobra providências da Corsan e avalia medidas contratuais e jurídicas contra a concessionária.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Pantano Grande",
+   "uf": "RS",
+   "cod_ibge": "4313953",
+   "lat": -30.2578,
+   "lon": -52.371,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": null,
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-14T16:00:06-03:00",
+   "atualizado_em": "2026-12-15T07:34:01-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Prefeito cobra providências da Corsan após falta de água em Pantano Grande",
+     "veiculo": "GAZ",
+     "url": "https://www.gaz.com.br/prefeito-cobra-providencias-da-corsan-apos-falta-de-agua-em-pantano-grande/",
+     "publicado_rss": "2026-12-15T02:57:00+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "moradores enfrentaram dois dias sem abastecimento"
+    },
+    {
+     "titulo": "Prefeito de Pantano Grande cobra providências da Corsan após falta de água",
+     "veiculo": "Portal Arauto",
+     "url": "https://portalarauto.com.br/14-12-2026/prefeito-de-pantano-grande-cobra-providencias-da-corsan-apos-falta-de-agua/",
+     "publicado_rss": "2026-12-14T18:34:00+00:00",
+     "visto_em": "2026-12-14T16:00:06-03:00",
+     "evidencia": "moradores enfrentaram dois dias sem abastecimento"
+    }
+   ]
+  },
+  {
    "id": "90c5fa7cbe49",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -14778,53 +15140,6 @@
    ]
   },
   {
-   "id": "a25171a62bd9",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água por dois dias em Pantano Grande (RS) leva prefeito a cobrar a Corsan",
-   "resumo": "Moradores de Pantano Grande enfrentaram dois dias sem abastecimento de água durante o fim de semana, segundo o prefeito Mano Paganotto. Ele cobra providências da Corsan e avalia medidas contratuais e jurídicas contra a concessionária.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Pantano Grande",
-   "uf": "RS",
-   "cod_ibge": "4313953",
-   "lat": -30.2578,
-   "lon": -52.371,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-14T16:00:06-03:00",
-   "atualizado_em": "2026-12-14T16:04:43-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Prefeito de Pantano Grande cobra providências da Corsan após falta de água",
-     "veiculo": "Portal Arauto",
-     "url": "https://portalarauto.com.br/14-12-2026/prefeito-de-pantano-grande-cobra-providencias-da-corsan-apos-falta-de-agua/",
-     "publicado_rss": "2026-12-14T18:34:00+00:00",
-     "visto_em": "2026-12-14T16:00:06-03:00",
-     "evidencia": "moradores enfrentaram dois dias sem abastecimento"
-    }
-   ]
-  },
-  {
    "id": "05a1e7f31b46",
    "secao": "agua_barragens",
    "tipo_evento": "enxurrada_alagamento",
@@ -15642,21 +15957,21 @@
    ]
   },
   {
-   "id": "f3f87ac48123",
-   "secao": "agua_barragens",
-   "tipo_evento": "outro",
-   "titulo": "Erosão atinge ponte da BR-060 sobre o Córrego Machorra, em Bela Vista (MS)",
-   "resumo": "Erosão compromete parte da ponte sobre o Córrego Machorra, na BR-060, e já atinge parte do asfalto, com rachaduras. Um lado da ponte está interditado, o tráfego segue em meia pista com acompanhamento da PRF e equipes do DNIT trabalham no local.",
+   "id": "db4edd87c6a7",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Cerca de 250 famílias sem água potável na Resex Jauaperi, em Rorainópolis (RR)",
+   "resumo": "Moradores de Samaúma, na Reserva Extrativista do Baixo Rio Branco-Jauaperi, usam água de poço sem tratamento, e a seca secou trechos fluviais de acesso. A reserva abriga pouco mais de 250 famílias, e os moradores dizem não ter recebido resposta das prefeituras.",
    "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Bela Vista",
-   "uf": "MS",
-   "cod_ibge": "5002100",
-   "lat": -21.9346,
-   "lon": -56.5384,
+   "urgencia": "acompanhamento",
+   "municipio": "Rorainópolis",
+   "uf": "RR",
+   "cod_ibge": "1400472",
+   "lat": 0.038,
+   "lon": -61.0112,
    "localizacao": "município",
-   "corpo_hidrico": "Córrego Machorra",
-   "data_evento": null,
+   "corpo_hidrico": "Rio Jauaperi",
+   "data_evento": "2026-12-09",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
@@ -15666,11 +15981,11 @@
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
-    "abastecimento_interrompido": false,
+    "abastecimento_interrompido": true,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-12T07:00:06-03:00",
-   "atualizado_em": "2026-12-12T07:04:20-03:00",
+   "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
+   "atualizado_em": "2026-12-15T07:34:08-03:00",
    "outros_locais": null,
    "n_fontes": 1,
    "n_veiculos": 1,
@@ -15679,12 +15994,12 @@
    "com_texto": 1,
    "fontes": [
     {
-     "titulo": "Erosão atinge ponte na BR-060 e trânsito funciona em meia pista em Bela Vista",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/erosao-atinge-ponte-na-br-060-e-transito-funciona-em-meia-pista-em-bela-vista",
-     "publicado_rss": "2026-12-12T02:58:00+00:00",
-     "visto_em": "2026-12-12T07:00:06-03:00",
-     "evidencia": "Uma erosão compromete parte da ponte sobre o Córrego Machorra, na BR-060, próximo a Bela Vista, e exige atenção dos motoristas."
+     "titulo": "Água potável já para as 250 famílias abandonadas na reserva do Jauaperi",
+     "veiculo": "Diário Causa Operária",
+     "url": "https://causaoperaria.org.br/2026/agua-potavel-ja-para-as-250-familias-abandonadas-na-reserva-do-jauaperi/",
+     "publicado_rss": "2026-12-15T03:00:31+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "A água do poço usado por moradores de Samaúma é suja e não recebe tratamento."
     }
    ]
   },
@@ -16541,43 +16856,43 @@
   ]
  },
  "contagem": {
-  "publicados": 162,
-  "em_acompanhamento": 21,
-  "aguardando": 27
+  "publicados": 167,
+  "em_acompanhamento": 20,
+  "aguardando": 28
  },
  "rodada": {
-  "ultima_rodada": "2026-12-15T07:00:07-03:00",
-  "janela_horas": 9,
+  "ultima_rodada": "2026-12-15T07:30:06-03:00",
+  "janela_horas": 2,
   "coleta": {
-   "janela_horas": 9,
+   "janela_horas": 2,
    "buscas": 36,
-   "itens_brutos": 116,
-   "itens_unicos": 98,
+   "itens_brutos": 49,
+   "itens_unicos": 40,
    "completa": true,
-   "novos": 67,
-   "descartes_filtro": 9
+   "novos": 20,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
    "na_fila": 40,
-   "passaram_passo1": 28,
-   "lidas_passo2": 28,
-   "eventos_extraidos": 26,
-   "eventos_decididos": 9,
-   "pendentes": 27,
-   "ana_na_midia": 1,
-   "custo_rodada_usd": 0.095623,
-   "chamadas": 38,
+   "passaram_passo1": 22,
+   "lidas_passo2": 22,
+   "eventos_extraidos": 17,
+   "eventos_decididos": 7,
+   "pendentes": 7,
+   "ana_na_midia": 0,
+   "custo_rodada_usd": 0.074972,
+   "chamadas": 30,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.015945,
-    "claude-sonnet-5-5": 0.079678
+    "claude-haiku-5-5": 0.012249,
+    "claude-sonnet-5-5": 0.062723
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.0956,
-  "mes_usd": 13.0487,
+  "hoje_usd": 0.1706,
+  "mes_usd": 13.1236,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
