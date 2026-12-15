@@ -1,34 +1,34 @@
 {
- "ultima_rodada": "2026-12-15T11:00:06-03:00",
- "janela_horas": 2,
+ "ultima_rodada": "2026-12-15T11:30:06-03:00",
+ "janela_horas": 3,
  "ultima_coleta_completa": "2026-12-15T10:30:06-03:00",
- "duracao_s": 484,
+ "duracao_s": 396,
  "coleta": {
-  "janela_horas": 2,
+  "janela_horas": 3,
   "buscas": 35,
-  "itens_brutos": 138,
-  "itens_unicos": 107,
+  "itens_brutos": 172,
+  "itens_unicos": 133,
   "completa": false,
-  "novos": 44,
-  "descartes_filtro": 4
+  "novos": 27,
+  "descartes_filtro": 5
  },
  "triagem": {
   "executada": true,
-  "na_fila": 40,
-  "passaram_passo1": 23,
-  "lidas_passo2": 23,
-  "eventos_extraidos": 20,
-  "eventos_decididos": 8,
-  "pendentes": 4,
+  "na_fila": 31,
+  "passaram_passo1": 25,
+  "lidas_passo2": 25,
+  "eventos_extraidos": 25,
+  "eventos_decididos": 5,
+  "pendentes": 0,
   "ana_na_midia": 0,
-  "custo_rodada_usd": 0.101753,
-  "chamadas": 33,
+  "custo_rodada_usd": 0.044968,
+  "chamadas": 30,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.012595,
-   "claude-sonnet-5-5": 0.089158
+   "claude-haiku-5-5": 0.012524,
+   "claude-sonnet-5-5": 0.032444
   }
  },
  "avisos": [
-  "busca '\"plano de ação de emergência\" barragem': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+  "busca 'inundação cidade': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
  ]
 }
