@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T23:33:22-03:00",
+ "gerado_em": "2026-12-15T07:06:48-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,93 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "ffe2d7bc5e69",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva em São Paulo deixa duas mortes, alagamentos e casas desabadas na Brasilândia",
+   "resumo": "Chuva forte que começou por volta das 23h de segunda (14) causou duas mortes na capital paulista, entre elas uma mulher arrastada pela água perto de um córrego na Zona Oeste e outra vítima em Pirituba. Duas casas desabaram na Brasilândia e houve alagamentos, inclusive na Rodovia Raposo Tavares.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "São Paulo",
+   "uf": "SP",
+   "cod_ibge": "3550308",
+   "lat": -23.6501,
+   "lon": -46.6481,
+   "localizacao": "município",
+   "corpo_hidrico": "córrego",
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 2,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
+   "atualizado_em": "2026-12-15T07:05:30-03:00",
+   "outros_locais": null,
+   "n_fontes": 6,
+   "n_veiculos": 6,
+   "fonte_unica": false,
+   "com_evidencia": 6,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Duas pessoas morrem durante fortes chuvas que atingem São Paulo; mulher foi arrastada por enxurrada, casas ficaram alagadas e desabaram",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/duas-pessoas-morrem-durante-fortes-chuvas-que-atingem-sao-paulo-mulher-foi-arrastada-por-enxurrada-casas-ficaram-alagadas-e-desabaram.ghtml",
+     "publicado_rss": "2026-12-15T09:46:15+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Uma das vítimas da chuva foi uma mulher ainda não identificada, que pode ser uma moradora em situação de rua."
+    },
+    {
+     "titulo": "Cidade de São Paulo sai do estado de atenção para alagamentos",
+     "veiculo": "Portal Revista Kdea 360",
+     "url": "https://revistakdea360.com.br/noticia/110068/cidade-de-sao-paulo-sai-do-estado-de-atencao-para-alagamentos",
+     "publicado_rss": "2026-12-15T02:07:00+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Todas as regiões da cidade de São Paulo entraram em estado de atenção para alagamentos na noite desta segunda-feira (14), conforme o CGE (Centro de Gerenciamento de Emergências), da prefeitura."
+    },
+    {
+     "titulo": "Rodovia Raposo Tavares alaga durante chuva desta segunda (14) em São Paulo.",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/rodovia-raposo-tavares-alaga-durante-chuva-desta-segunda-14-em-sao-paulo",
+     "publicado_rss": "2026-12-15T02:26:00+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "A chuva desta segunda-feira (14/12) alagou parcialmente a Rodovia Raposo Tavares na altura do 18 km, na região do Butantã, na zona oeste de São Paulo."
+    },
+    {
+     "titulo": "Estação SESC Pompéia fica ilhada em meio alagamento externo",
+     "veiculo": "Metrô CPTM",
+     "url": "https://www.metrocptm.com.br/estacao-sesc-pompeia-fica-ilhada-em-meio-alagamento-externo/",
+     "publicado_rss": "2026-12-15T09:45:51+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Imagens compartilhadas nas redes sociais mostram que as águas tomaram a Rua Venâncio Aires, cobrindo parcialmente carros e bloqueando o acesso à rua das escadarias da estação."
+    },
+    {
+     "titulo": "Duas mulheres morrem na capital paulista após fortes chuvas",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/duas-mulheres-morrem-na-capital-paulista-apos-fortes-chuvas/",
+     "publicado_rss": "2026-12-15T09:45:05+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Duas mulheres morrem na capital paulista após fortes chuvas"
+    },
+    {
+     "titulo": "Chuva forte coloca SP em estado de atenção e provoca alagamentos em várias regiões",
+     "veiculo": "Mobilidade Sampa",
+     "url": "https://mobilidadesampa.com.br/2026/12/alagamentos-estado-atencao-cge-sao-paulo/",
+     "publicado_rss": "2026-12-15T03:14:15+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Equipes do Corpo de Bombeiros usaram um bote para resgatar passageiros ilhados em pelo menos dois ônibus"
+    }
+   ]
+  },
   {
    "id": "b8fad4b9da14",
    "secao": "desastres",
@@ -1588,14 +1675,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-14T12:03:43-03:00",
+   "atualizado_em": "2026-12-15T07:04:33-03:00",
    "outros_locais": [],
-   "n_fontes": 27,
+   "n_fontes": 28,
    "n_veiculos": 19,
    "fonte_unica": false,
-   "com_evidencia": 26,
+   "com_evidencia": 27,
    "com_texto": 13,
    "fontes": [
+    {
+     "titulo": "Chuva forte em SP deixa passageiros ilhados em ônibus e derruba muro",
+     "veiculo": "UOL Notícias",
+     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/15/chuva-forte-em-sp-deixa-passageiros-ilhados-em-onibus-e-derruba-muro.ghtm",
+     "publicado_rss": "2026-12-15T06:20:37+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Chuva forte em SP deixa passageiros ilhados em ônibus e derruba muro"
+    },
     {
      "titulo": "Carro de motorista resgatado de enchente é retirado de mata em rodovia de SP",
      "veiculo": "G1",
@@ -1811,6 +1906,69 @@
      "publicado_rss": "2026-12-02T17:23:06+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "O corpo da criança de cinco anos que estava desaparecida desde o último sábado (28), após ser arrastada por uma enxurrada para dentro de uma galeria de águas pluviais em Guararapes, no interior de São Paulo, foi encontrado pelo Corpo de Bombeiros nesta quarta-feira (2)."
+    }
+   ]
+  },
+  {
+   "id": "c2aaaf162ab0",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada em Curitibanos (SC) deixa 16 desalojados e interdita a BR-470",
+   "resumo": "Chuva forte na segunda-feira (14) fez transbordar um córrego em Curitibanos, com água invadindo quatro habitações, 16 desalojados e interdição da BR-470. Bombeiros retiraram uma van com cinco ocupantes e uma SUV presas na água no trevo com a SC-120, sem feridos no boletim.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Curitibanos",
+   "uf": "SC",
+   "cod_ibge": "4204806",
+   "lat": -27.2929,
+   "lon": -50.6175,
+   "localizacao": "município",
+   "corpo_hidrico": "córrego ao lado da BR-470",
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 16,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-14T14:00:05-03:00",
+   "atualizado_em": "2026-12-15T07:03:52-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Temporais atingem SC nesta segunda-feira e aumentam risco de alagamentos e enxurradas",
+     "veiculo": "Testo Notícias",
+     "url": "https://testonoticias.com.br/geral/estado/temporais-santa-catarina-estragos-12-cidades/",
+     "publicado_rss": "2026-12-15T01:03:17+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Em Curitibanos, no Meio-Oeste catarinense, os alagamentos e uma enxurrada provocaram transtornos nesta segunda-feira (14)."
+    },
+    {
+     "titulo": "Alagamento na BR-470, em Curitibanos, deixa trânsito no sistema pare e siga",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sc/santa-catarina/videos-jornal-do-almoco/video/alagamento-na-br-470-em-curitibanos-deixa-transito-no-sistema-pare-e-siga-15332909.ghtml",
+     "publicado_rss": "2026-12-14T15:40:29+00:00",
+     "visto_em": "2026-12-14T14:30:06-03:00",
+     "evidencia": "Alagamento na BR-470, em Curitibanos, deixa trânsito no sistema pare e siga"
+    },
+    {
+     "titulo": "Alagamento interrompe trevo da BR-470 com a SC-120 em Curitibanos",
+     "veiculo": "Éder Luiz Notícias",
+     "url": "https://ederluiz.com.vc/noticia/alagamento-trevo-br-470-sc-120-curitibanos/",
+     "publicado_rss": "2026-12-14T15:05:00+00:00",
+     "visto_em": "2026-12-14T14:00:05-03:00",
+     "evidencia": "Uma van da Saúde de Monte Carlo com cinco pessoas e uma SUV ficaram presas na água no trevo da BR-470 com a SC-120, em Curitibanos, na manhã desta segunda-feira (14)."
     }
    ]
   },
@@ -5977,6 +6135,69 @@
    ]
   },
   {
+   "id": "de8581a32788",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Governo Federal reconhece emergência por estiagem em quatro cidades da Paraíba",
+   "resumo": "O Ministério da Integração e do Desenvolvimento Regional reconheceu, no Diário Oficial da União desta segunda-feira (14), situação de emergência por estiagem em Arara, Gurjão, Joca Claudino e Taperoá. As prefeituras ficam aptas a solicitar recursos federais para ações de defesa civil, sujeitos à aprovação dos planos de trabalho.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Arara",
+   "uf": "PB",
+   "cod_ibge": "2500908",
+   "lat": -6.8581,
+   "lon": -35.7313,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-14T17:00:06-03:00",
+   "atualizado_em": "2026-12-15T07:06:24-03:00",
+   "outros_locais": [],
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Governo Federal reconhece situação de emergência por estiagem em mais quatro cidades da Paraíba",
+     "veiculo": "Repórter PB",
+     "url": "https://www.reporterpb.com.br/noticia/paraiba/2026/12/15/governo-federal-reconhece-situacao-de-emergencia-por-estiagem-em-mais-quatro-cidades-da-paraiba/195803.html",
+     "publicado_rss": "2026-12-15T09:30:00+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Com a inclusão desses quatro municípios, a Paraíba passa a contabilizar 118 cidades em situação de emergência reconhecida em decorrência de desastres naturais."
+    },
+    {
+     "titulo": "Paraíba se aproxima de 120 cidades em situação de emergência por desastres naturais",
+     "veiculo": "R7",
+     "url": "https://noticias.r7.com/paraiba/portal-correio/paraiba-se-aproxima-de-120-cidades-em-situacao-de-emergencia-por-desastres-naturais-14122026/",
+     "publicado_rss": "2026-12-14T21:11:22+00:00",
+     "visto_em": "2026-12-14T18:30:07-03:00",
+     "evidencia": "Nesta segunda-feira (14), mais quatro cidades paraibans entraram em situação de emergência por causa de desastres naturais."
+    },
+    {
+     "titulo": "Governo Federal reconhece emergência por estiagem em quatro cidades da Paraíba",
+     "veiculo": "www.politicaetc.com.br",
+     "url": "https://www.politicaetc.com.br/2026/12/governo-federal-reconhece-emergencia-por-estiagem-em-quatro-cidades-da-paraiba/",
+     "publicado_rss": "2026-12-14T19:52:18+00:00",
+     "visto_em": "2026-12-14T17:00:06-03:00",
+     "evidencia": "O Governo Federal reconheceu a situação de emergência em quatro municípios da Paraíba afetados pela estiagem."
+    }
+   ]
+  },
+  {
    "id": "cf5c6c84c2b3",
    "secao": "agua_barragens",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -6112,61 +6333,6 @@
      "publicado_rss": "2026-12-14T12:10:58+00:00",
      "visto_em": "2026-12-14T09:30:06-03:00",
      "evidencia": "O Governo do Ceará ampliou para 78 o número de municípios em situação de emergência devido aos efeitos do fenômeno El Niño e às condições de estiagem e seca no Estado."
-    }
-   ]
-  },
-  {
-   "id": "de8581a32788",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Governo Federal reconhece emergência por estiagem em quatro cidades da Paraíba",
-   "resumo": "O Ministério da Integração e do Desenvolvimento Regional reconheceu, no Diário Oficial da União desta segunda-feira (14), situação de emergência por estiagem em Arara, Gurjão, Joca Claudino e Taperoá. As prefeituras ficam aptas a solicitar recursos federais para ações de defesa civil, sujeitos à aprovação dos planos de trabalho.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Arara",
-   "uf": "PB",
-   "cod_ibge": "2500908",
-   "lat": -6.8581,
-   "lon": -35.7313,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-14T17:00:06-03:00",
-   "atualizado_em": "2026-12-14T18:34:55-03:00",
-   "outros_locais": [],
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Paraíba se aproxima de 120 cidades em situação de emergência por desastres naturais",
-     "veiculo": "R7",
-     "url": "https://noticias.r7.com/paraiba/portal-correio/paraiba-se-aproxima-de-120-cidades-em-situacao-de-emergencia-por-desastres-naturais-14122026/",
-     "publicado_rss": "2026-12-14T21:11:22+00:00",
-     "visto_em": "2026-12-14T18:30:07-03:00",
-     "evidencia": "Nesta segunda-feira (14), mais quatro cidades paraibans entraram em situação de emergência por causa de desastres naturais."
-    },
-    {
-     "titulo": "Governo Federal reconhece emergência por estiagem em quatro cidades da Paraíba",
-     "veiculo": "www.politicaetc.com.br",
-     "url": "https://www.politicaetc.com.br/2026/12/governo-federal-reconhece-emergencia-por-estiagem-em-quatro-cidades-da-paraiba/",
-     "publicado_rss": "2026-12-14T19:52:18+00:00",
-     "visto_em": "2026-12-14T17:00:06-03:00",
-     "evidencia": "O Governo Federal reconheceu a situação de emergência em quatro municípios da Paraíba afetados pela estiagem."
     }
    ]
   },
@@ -7274,6 +7440,155 @@
    ]
   },
   {
+   "id": "8d1857db6413",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga ruas e residência em Maravilha",
+   "resumo": "Fortes chuvas na segunda-feira (14) alagaram vias em Maravilha, e os Bombeiros interditaram trechos e orientaram moradores. Houve entrada de água em uma residência no bairro Bela Vista, com danos a móveis, sem vítimas.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Maravilha",
+   "uf": null,
+   "cod_ibge": null,
+   "lat": null,
+   "lon": null,
+   "localizacao": "sem localização",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
+   "atualizado_em": "2026-12-15T07:05:41-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Bombeiros atuam no atendimento de ocorrências de alagamentos em ruas e residência em Maravilha",
+     "veiculo": "WH3",
+     "url": "https://wh3.com.br/noticia/280980/bombeiros-atuam-no-atendimento-de-ocorrencias-de-alagamentos-em-ruas-e-residencia-em-maravilha.html",
+     "publicado_rss": "2026-12-15T01:49:00+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Durante esta segunda-feira (14), o Corpo de Bombeiros Militar em Maravilha, atendeu diversas ocorrências em decorrência das fortes chuvas que atingiram o município."
+    }
+   ]
+  },
+  {
+   "id": "4186c56419c9",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga e interdita Rotatória do Tigrinho em Limeira (SP)",
+   "resumo": "A Rotatória do Tigrinho, no Anel Viário de Limeira, ficou alagada e interditada na noite de 14/12, com falta de energia em vários bairros. A estrada para Artur Nogueira foi interditada após a queda de duas árvores, e a Defesa Civil Estadual registrou 73 mm de chuva na cidade até as 21h.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Limeira",
+   "uf": "SP",
+   "cod_ibge": "3526902",
+   "lat": -22.5985,
+   "lon": -47.3637,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-14T23:30:06-03:00",
+   "atualizado_em": "2026-12-15T07:05:23-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Limeira registra 110 mm de chuva em menos de seis horas e tem alagamentos",
+     "veiculo": "eLimeira",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV3F3UVlNalpBRVU5WloyaU0zTmQtYk1BbXdQelV1amhFM0tQNktsdlJtaElUeGstaVZmVlV1NVNTSWlCZDY3TEZGRnBSTDZfRy11VGtMcnlIS2F0VmFQNnlXMmNiR3g2cm9CSkpsZG05LXlnNk92QnlXamR2bVp0SzNzODNBWXY0bUNHNDlmZGFfS2tSM2s0aktXeXJSQk1DakMydXhhbTA5VTVhX29DYzRCNldEQQ?oc=5",
+     "publicado_rss": "2026-12-15T08:00:19+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Limeira registra 110 mm de chuva em menos de seis horas e tem alagamentos"
+    },
+    {
+     "titulo": "Rotatória do Tigrinho fica alagada e é interditada no Anel Viário de Limeira",
+     "veiculo": "Rápido no Ar",
+     "url": "https://rapidonoar.com.br/rotatoria-do-tigrinho-fica-alagada-e-e-interditada-no-anel-viario-de-limeira/",
+     "publicado_rss": "2026-12-15T02:00:36+00:00",
+     "visto_em": "2026-12-14T23:30:06-03:00",
+     "evidencia": "A Rotatória do Tigrinho, no Anel Viário de Limeira (SP), está alagada e interditada na noite desta segunda-feira (14), em decorrência das chuvas que atingem o município."
+    }
+   ]
+  },
+  {
+   "id": "f49da0371213",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva de 52 mm alaga vias em Matão (SP)",
+   "resumo": "Chuva de 52 mm em cerca de 1h20 na noite de segunda (14) causou alagamentos na Avenida Padre Nelson e na Rua São Lourenço, em Matão. Houve quedas de árvores de pequeno porte, segundo balanço da Defesa Civil.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Matão",
+   "uf": "SP",
+   "cod_ibge": "3529302",
+   "lat": -21.6101,
+   "lon": -48.4301,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
+   "atualizado_em": "2026-12-15T07:04:39-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Chuva forte acumula 52 milímetros em pouco mais de uma hora e provoca pontos de alagamento em Matão",
+     "veiculo": "Fala Matão",
+     "url": "https://falamatao.com.br/chuva-forte-acumula-52-milimetros-em-pouco-mais-de-uma-hora-e-provoca-pontos-de-alagamento-em-matao/",
+     "publicado_rss": "2026-12-15T01:11:41+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "foram registrados pontos de alagamento na Avenida Padre Nelson e na Rua São Lourenço."
+    }
+   ]
+  },
+  {
    "id": "ea49e457a353",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -7365,53 +7680,6 @@
      "publicado_rss": "2026-12-10T21:51:40+00:00",
      "visto_em": "2026-12-10T19:00:06-03:00",
      "evidencia": "Falta de água em Belém e Ananindeua: vazamento em adutora afeta dezenas de bairros; veja lista"
-    }
-   ]
-  },
-  {
-   "id": "4186c56419c9",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga e interdita Rotatória do Tigrinho em Limeira (SP)",
-   "resumo": "A Rotatória do Tigrinho, no Anel Viário de Limeira, ficou alagada e interditada na noite de 14/12, com falta de energia em vários bairros. A estrada para Artur Nogueira foi interditada após a queda de duas árvores, e a Defesa Civil Estadual registrou 73 mm de chuva na cidade até as 21h.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Limeira",
-   "uf": "SP",
-   "cod_ibge": "3526902",
-   "lat": -22.5985,
-   "lon": -47.3637,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-14T23:30:06-03:00",
-   "atualizado_em": "2026-12-14T23:33:13-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Rotatória do Tigrinho fica alagada e é interditada no Anel Viário de Limeira",
-     "veiculo": "Rápido no Ar",
-     "url": "https://rapidonoar.com.br/rotatoria-do-tigrinho-fica-alagada-e-e-interditada-no-anel-viario-de-limeira/",
-     "publicado_rss": "2026-12-15T02:00:36+00:00",
-     "visto_em": "2026-12-14T23:30:06-03:00",
-     "evidencia": "A Rotatória do Tigrinho, no Anel Viário de Limeira (SP), está alagada e interditada na noite desta segunda-feira (14), em decorrência das chuvas que atingem o município."
     }
    ]
   },
@@ -9715,61 +9983,6 @@
      "publicado_rss": "2026-12-14T17:12:16+00:00",
      "visto_em": "2026-12-14T14:30:06-03:00",
      "evidencia": "A Defesa Civil estadual emitiu, nesta segunda-feira (14/12), um alerta vermelho, que aponta risco muito alto de inundação do Rio Passo Fundo no município de Passo Fundo."
-    }
-   ]
-  },
-  {
-   "id": "c2aaaf162ab0",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Alagamento interrompe trevo da BR-470 com a SC-120 em Curitibanos (SC)",
-   "resumo": "Um córrego ao lado da rodovia transbordou após chuva forte e alagou o trevo da BR-470 com a SC-120, em Curitibanos, na manhã de segunda-feira (14). Os bombeiros retiraram uma van da Saúde com cinco ocupantes e uma SUV da água, que chegou a cerca de 80 cm; o boletim não cita feridos.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Curitibanos",
-   "uf": "SC",
-   "cod_ibge": "4204806",
-   "lat": -27.2929,
-   "lon": -50.6175,
-   "localizacao": "município",
-   "corpo_hidrico": "córrego ao lado da BR-470",
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-14T14:00:05-03:00",
-   "atualizado_em": "2026-12-14T14:33:22-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Alagamento na BR-470, em Curitibanos, deixa trânsito no sistema pare e siga",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sc/santa-catarina/videos-jornal-do-almoco/video/alagamento-na-br-470-em-curitibanos-deixa-transito-no-sistema-pare-e-siga-15332909.ghtml",
-     "publicado_rss": "2026-12-14T15:40:29+00:00",
-     "visto_em": "2026-12-14T14:30:06-03:00",
-     "evidencia": "Alagamento na BR-470, em Curitibanos, deixa trânsito no sistema pare e siga"
-    },
-    {
-     "titulo": "Alagamento interrompe trevo da BR-470 com a SC-120 em Curitibanos",
-     "veiculo": "Éder Luiz Notícias",
-     "url": "https://ederluiz.com.vc/noticia/alagamento-trevo-br-470-sc-120-curitibanos/",
-     "publicado_rss": "2026-12-14T15:05:00+00:00",
-     "visto_em": "2026-12-14T14:00:05-03:00",
-     "evidencia": "Uma van da Saúde de Monte Carlo com cinco pessoas e uma SUV ficaram presas na água no trevo da BR-470 com a SC-120, em Curitibanos, na manhã desta segunda-feira (14)."
     }
    ]
   },
@@ -12689,171 +12902,6 @@
    ]
   },
   {
-   "id": "49d4c4964b2b",
-   "secao": "agua_barragens",
-   "tipo_evento": "usina_hidreletrica",
-   "titulo": "UHE Marimbondo abre comportas no Rio Grande, entre Icém (SP) e Fronteira (MG)",
-   "resumo": "A usina hidrelétrica de Marimbondo abriu as comportas nesta sexta-feira (11) após a elevação do nível do reservatório por chuvas intensas na região. A operação é descrita como preventiva, de controle de vazão e segurança da barragem.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Icém (divisa com Fronteira)",
-   "uf": null,
-   "cod_ibge": null,
-   "lat": null,
-   "lon": null,
-   "localizacao": "sem localização",
-   "corpo_hidrico": "Rio Grande (reservatório da UHE Marimbondo)",
-   "data_evento": "2026-12-11",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-11T23:30:04-03:00",
-   "atualizado_em": "2026-12-11T23:34:13-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Hidroelétrica de Marimbondo abre comportas devido volume de água",
-     "veiculo": "regiaonews.net.br",
-     "url": "https://regiaonews.net.br/2022/2026/12/hidroeletrica-de-marimbondo-abre-comportas-devido-volume-de-agua/",
-     "publicado_rss": "2026-12-12T02:07:27+00:00",
-     "visto_em": "2026-12-11T23:30:04-03:00",
-     "evidencia": "a abertura das comportas faz parte de uma operação preventiva de controle da vazão, adotada para garantir a segurança da barragem diante do aumento do volume de água que chega ao reservatório."
-    }
-   ]
-  },
-  {
-   "id": "6bc0aae823b0",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do Rio Pardo isola ranchos em Ribeirão Preto e alaga imóveis em Serra Azul (SP)",
-   "resumo": "A vazão do Rio Pardo chegou a 721,2 m³/s em Ribeirão Preto em 4/12, isolou ranchos na cidade e em Jardinópolis e atingiu cerca de 30 imóveis em Serra Azul, com 15 a 20 desalojados. A Auren abre gradualmente as comportas das usinas desde 1º/12, e a prefeitura de Serra Azul diz que isso agravou os alagamentos.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Ribeirão Preto",
-   "uf": "SP",
-   "cod_ibge": "3543402",
-   "lat": -21.2108,
-   "lon": -47.8213,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Pardo",
-   "data_evento": "2026-12-04",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 15,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-12T19:30:05-03:00",
-   "atualizado_em": "2026-12-14T20:04:31-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Motoristas usam contramão para escapar de alagamento em avenida",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/ribeiraopreto/cotidiano/motoristas-usam-contramao-para-escapar-de-alagamento-em-avenida/",
-     "publicado_rss": "2026-12-14T22:50:11+00:00",
-     "visto_em": "2026-12-14T20:00:06-03:00",
-     "evidencia": "Alagamento na avenida Marechal Costa e Silva dificultou a circulação de veículos e fez motoristas recorrerem à contramão em Ribeirão Preto"
-    },
-    {
-     "titulo": "Rio Pardo tem vazão mais de 9 vezes maior que em 2025 em Ribeirão Preto, SP; entenda o que provocou a cheia",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/rio-pardo-tem-vazao-mais-de-9-vezes-maior-que-em-2025-em-ribeirao-preto-sp-entenda-o-que-provocou-a-cheia.ghtml",
-     "publicado_rss": "2026-12-12T22:12:50+00:00",
-     "visto_em": "2026-12-12T19:30:05-03:00",
-     "evidencia": "entre 15 e 20 pessoas ficaram desalojadas."
-    }
-   ]
-  },
-  {
-   "id": "8c0520d5a0be",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Moradores do Salvador Lyra, em Maceió, protestam contra falta de água e bloqueiam avenida",
-   "resumo": "Moradores de bairros e condomínios da região do Salvador Lyra, em Maceió, bloquearam parcialmente a Avenida Carlos Gomes de Barros na segunda-feira (14) em protesto contra interrupções no abastecimento, que segundo eles se agravaram nas últimas semanas. Os moradores dizem que pediram carros-pipa sem resposta satisfatória, e não havia prazo para solução definitiva.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Maceió",
-   "uf": "AL",
-   "cod_ibge": "2704302",
-   "lat": -9.5224,
-   "lon": -35.7114,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-14T18:30:07-03:00",
-   "atualizado_em": "2026-12-14T19:36:01-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Moradores do Salvador Lyra protestam contra falta de água",
-     "veiculo": "Jornal Extra Alagoas",
-     "url": "https://ojornalextra.com.br/noticias/maceio/2026/12/134638-moradores-do-salvador-lyra-protestam-contra-falta-de-agua",
-     "publicado_rss": "2026-12-14T21:41:00+00:00",
-     "visto_em": "2026-12-14T19:30:06-03:00",
-     "evidencia": "O condomínio Baía Dourada afirma estarem sem água desde a última quinta-feira, 10."
-    },
-    {
-     "titulo": "Moradores protestam no Salvador Lyra contra falta de água e interditam avenida em Maceió",
-     "veiculo": "GazetaWeb",
-     "url": "https://www.gazetaweb.com/alagoas/moradores-protestam-no-salvador-lyra-contra-falta-de-agua-e-interditam-avenida-em-maceio-965282",
-     "publicado_rss": "2026-12-14T21:06:25+00:00",
-     "visto_em": "2026-12-14T19:00:07-03:00",
-     "evidencia": "A BRK informa que o poço Nice 01, que integra o sistema de abastecimento da região, estava paralisado desde a noite de ontem (13)."
-    },
-    {
-     "titulo": "Protesto contra falta de água bloqueia avenida no conjunto Salvador Lyra",
-     "veiculo": "Francês News",
-     "url": "https://francesnews.com.br/post/2026/12/14/49517-protesto-contra-falta-de-agua-bloqueia-avenida-no-conjunto-salvador-lyra",
-     "publicado_rss": "2026-12-14T21:15:00+00:00",
-     "visto_em": "2026-12-14T18:30:07-03:00",
-     "evidencia": "A dificuldade para manter o abastecimento de água nas residências levou moradores de diferentes bairros e condomínios da região do Salvador Lyra a realizar um protesto em Maceió, nesta segunda-feira (14)."
-    }
-   ]
-  },
-  {
    "id": "90c5fa7cbe49",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -12882,14 +12930,30 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
-   "atualizado_em": "2026-12-14T19:34:47-03:00",
+   "atualizado_em": "2026-12-15T07:06:16-03:00",
    "outros_locais": null,
-   "n_fontes": 184,
+   "n_fontes": 186,
    "n_veiculos": 43,
    "fonte_unica": false,
-   "com_evidencia": 182,
-   "com_texto": 170,
+   "com_evidencia": 184,
+   "com_texto": 172,
    "fontes": [
+    {
+     "titulo": "Rio Piracicaba transborda e Defesa Civil orienta moradores a deixarem áreas de risco",
+     "veiculo": "PIRANOT",
+     "url": "https://www.piranot.com.br/2026/12/14/noticias/brasil/estado-sao-paulo/interior/rmp/piracicaba-noticias/rio-piracicaba-transborda-e-defesa-civil-orienta-moradores-a-deixarem/",
+     "publicado_rss": "2026-12-15T02:59:49+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "O Rio Piracicaba ultrapassar a marca de 4,7 metros e extravasar, avançando sobre áreas do entorno."
+    },
+    {
+     "titulo": "JP1: VÍDEO: água volta a invadir ruas do Morumbi, em Piracicaba",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/piracicaba/noticias/3025392/cidade/2026/12/video-agua-volta-a-invadir-ruas-do-morumbi-em-piracicaba",
+     "publicado_rss": "2026-12-15T04:10:06+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Rio Piracicaba passou dos 4,90 metros na madrugada desta terça-feira (15); Defesa Civil orienta saída imediata de áreas próximas ao rio."
+    },
     {
      "titulo": "Piracicaba recebe doações do Fundo Social de São Paulo para atender famílias atingidas pelas cheias",
      "veiculo": "Portal do Município de Piracicaba",
@@ -14365,6 +14429,189 @@
    ]
   },
   {
+   "id": "2d4b5de71ee3",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva causa alagamentos em Ibatiba e interdita estradas no Sul do ES",
+   "resumo": "Chuva de 68 mm em 40 minutos alagou quatro ruas e seis residências em Ibatiba, segundo a Defesa Civil, sem desalojados. Em São José do Calçado, cerca de 110 mm causaram quedas de barreiras e interdição de 11 estradas, já liberadas.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Ibatiba",
+   "uf": "ES",
+   "cod_ibge": "3202454",
+   "lat": -20.2507,
+   "lon": -41.5502,
+   "localizacao": "município",
+   "corpo_hidrico": "Córrego dos Rodrigues",
+   "data_evento": "2026-12-13",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-14T08:00:05-03:00",
+   "atualizado_em": "2026-12-15T07:05:56-03:00",
+   "outros_locais": [
+    "São José do Calçado"
+   ],
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Temporal derruba parte do forro de igreja matriz em Ibatiba; veja vídeo",
+     "veiculo": "alfinetei.com.br",
+     "url": "https://alfinetei.com.br/noticias-gerais/temporal-derruba-parte-do-forro-de-igreja-matriz-em-ibatiba-veja-video/",
+     "publicado_rss": "2026-12-15T03:01:06+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "O temporal também provocou alagamentos em pelo menos quatro ruas, deixou seis casas invadidas pela água e, em alguns pontos, o nível chegou a um metro de altura."
+    },
+    {
+     "titulo": "Temporal de 110 mm provoca estragos e bloqueia estradas no ES",
+     "veiculo": "Folha Vitória",
+     "url": "https://www.folhavitoria.com.br/tempo/temporal-de-110-mm-provoca-estragos-e-bloqueia-estradas-no-es/",
+     "publicado_rss": "2026-12-14T13:46:03+00:00",
+     "visto_em": "2026-12-14T11:00:05-03:00",
+     "evidencia": "Um temporal com aproximadamente 110 milímetros de chuva provocou estragos em São José do Calçado, no Sul do Espírito Santo, durante o fim de semana."
+    },
+    {
+     "titulo": "Chuva intensa provoca alagamentos, interdições e destelhamentos no Sul do ES",
+     "veiculo": "Noroeste News",
+     "url": "https://www.noroestenews.com/2026/12/chuva-intensa-provoca-alagamentos.html",
+     "publicado_rss": "2026-12-14T10:41:00+00:00",
+     "visto_em": "2026-12-14T08:00:05-03:00",
+     "evidencia": "deixando seis residências alagadas"
+    }
+   ]
+  },
+  {
+   "id": "6bc0aae823b0",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Rio Pardo isola ranchos em Ribeirão Preto e alaga imóveis em Serra Azul (SP)",
+   "resumo": "A vazão do Rio Pardo chegou a 721,2 m³/s em Ribeirão Preto em 4/12, isolou ranchos na cidade e em Jardinópolis e atingiu cerca de 30 imóveis em Serra Azul, com 15 a 20 desalojados. A Auren abre gradualmente as comportas das usinas desde 1º/12, e a prefeitura de Serra Azul diz que isso agravou os alagamentos.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Ribeirão Preto",
+   "uf": "SP",
+   "cod_ibge": "3543402",
+   "lat": -21.2108,
+   "lon": -47.8213,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Pardo",
+   "data_evento": "2026-12-04",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 15,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-12T19:30:05-03:00",
+   "atualizado_em": "2026-12-14T20:04:31-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Motoristas usam contramão para escapar de alagamento em avenida",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/ribeiraopreto/cotidiano/motoristas-usam-contramao-para-escapar-de-alagamento-em-avenida/",
+     "publicado_rss": "2026-12-14T22:50:11+00:00",
+     "visto_em": "2026-12-14T20:00:06-03:00",
+     "evidencia": "Alagamento na avenida Marechal Costa e Silva dificultou a circulação de veículos e fez motoristas recorrerem à contramão em Ribeirão Preto"
+    },
+    {
+     "titulo": "Rio Pardo tem vazão mais de 9 vezes maior que em 2025 em Ribeirão Preto, SP; entenda o que provocou a cheia",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/rio-pardo-tem-vazao-mais-de-9-vezes-maior-que-em-2025-em-ribeirao-preto-sp-entenda-o-que-provocou-a-cheia.ghtml",
+     "publicado_rss": "2026-12-12T22:12:50+00:00",
+     "visto_em": "2026-12-12T19:30:05-03:00",
+     "evidencia": "entre 15 e 20 pessoas ficaram desalojadas."
+    }
+   ]
+  },
+  {
+   "id": "8c0520d5a0be",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Moradores do Salvador Lyra, em Maceió, protestam contra falta de água e bloqueiam avenida",
+   "resumo": "Moradores de bairros e condomínios da região do Salvador Lyra, em Maceió, bloquearam parcialmente a Avenida Carlos Gomes de Barros na segunda-feira (14) em protesto contra interrupções no abastecimento, que segundo eles se agravaram nas últimas semanas. Os moradores dizem que pediram carros-pipa sem resposta satisfatória, e não havia prazo para solução definitiva.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Maceió",
+   "uf": "AL",
+   "cod_ibge": "2704302",
+   "lat": -9.5224,
+   "lon": -35.7114,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-14T18:30:07-03:00",
+   "atualizado_em": "2026-12-14T19:36:01-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Moradores do Salvador Lyra protestam contra falta de água",
+     "veiculo": "Jornal Extra Alagoas",
+     "url": "https://ojornalextra.com.br/noticias/maceio/2026/12/134638-moradores-do-salvador-lyra-protestam-contra-falta-de-agua",
+     "publicado_rss": "2026-12-14T21:41:00+00:00",
+     "visto_em": "2026-12-14T19:30:06-03:00",
+     "evidencia": "O condomínio Baía Dourada afirma estarem sem água desde a última quinta-feira, 10."
+    },
+    {
+     "titulo": "Moradores protestam no Salvador Lyra contra falta de água e interditam avenida em Maceió",
+     "veiculo": "GazetaWeb",
+     "url": "https://www.gazetaweb.com/alagoas/moradores-protestam-no-salvador-lyra-contra-falta-de-agua-e-interditam-avenida-em-maceio-965282",
+     "publicado_rss": "2026-12-14T21:06:25+00:00",
+     "visto_em": "2026-12-14T19:00:07-03:00",
+     "evidencia": "A BRK informa que o poço Nice 01, que integra o sistema de abastecimento da região, estava paralisado desde a noite de ontem (13)."
+    },
+    {
+     "titulo": "Protesto contra falta de água bloqueia avenida no conjunto Salvador Lyra",
+     "veiculo": "Francês News",
+     "url": "https://francesnews.com.br/post/2026/12/14/49517-protesto-contra-falta-de-agua-bloqueia-avenida-no-conjunto-salvador-lyra",
+     "publicado_rss": "2026-12-14T21:15:00+00:00",
+     "visto_em": "2026-12-14T18:30:07-03:00",
+     "evidencia": "A dificuldade para manter o abastecimento de água nas residências levou moradores de diferentes bairros e condomínios da região do Salvador Lyra a realizar um protesto em Maceió, nesta segunda-feira (14)."
+    }
+   ]
+  },
+  {
    "id": "96533f1d4188",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -14778,63 +15025,6 @@
      "publicado_rss": "2026-12-14T13:48:00+00:00",
      "visto_em": "2026-12-14T12:00:05-03:00",
      "evidencia": "As fortes chuvas que atingiram o sul de Mato Grosso do Sul provocaram erosões, danos no pavimento e comprometimento de estruturas às margens da BR-163/MS."
-    }
-   ]
-  },
-  {
-   "id": "2d4b5de71ee3",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva causa alagamentos em Ibatiba e interdita estradas no Sul do ES",
-   "resumo": "Chuva de 68 mm em 40 minutos alagou quatro ruas e seis residências em Ibatiba, segundo a Defesa Civil, sem desalojados. Em São José do Calçado, cerca de 110 mm causaram quedas de barreiras e interdição de 11 estradas, já liberadas.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Ibatiba",
-   "uf": "ES",
-   "cod_ibge": "3202454",
-   "lat": -20.2507,
-   "lon": -41.5502,
-   "localizacao": "município",
-   "corpo_hidrico": "Córrego dos Rodrigues",
-   "data_evento": "2026-12-13",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-14T08:00:05-03:00",
-   "atualizado_em": "2026-12-14T11:06:05-03:00",
-   "outros_locais": [
-    "São José do Calçado"
-   ],
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Temporal de 110 mm provoca estragos e bloqueia estradas no ES",
-     "veiculo": "Folha Vitória",
-     "url": "https://www.folhavitoria.com.br/tempo/temporal-de-110-mm-provoca-estragos-e-bloqueia-estradas-no-es/",
-     "publicado_rss": "2026-12-14T13:46:03+00:00",
-     "visto_em": "2026-12-14T11:00:05-03:00",
-     "evidencia": "Um temporal com aproximadamente 110 milímetros de chuva provocou estragos em São José do Calçado, no Sul do Espírito Santo, durante o fim de semana."
-    },
-    {
-     "titulo": "Chuva intensa provoca alagamentos, interdições e destelhamentos no Sul do ES",
-     "veiculo": "Noroeste News",
-     "url": "https://www.noroestenews.com/2026/12/chuva-intensa-provoca-alagamentos.html",
-     "publicado_rss": "2026-12-14T10:41:00+00:00",
-     "visto_em": "2026-12-14T08:00:05-03:00",
-     "evidencia": "deixando seis residências alagadas"
     }
    ]
   },
@@ -15999,6 +16189,19 @@
   "dias": 7,
   "itens": [
    {
+    "data": "2026-12-15T07:25:00+00:00",
+    "titulo": "Ibama reúne especialistas para aprimorar o monitoramento do Rio Doce",
+    "resumo": "A ANA participou de encontro técnico do Ibama que subsidiou a revisão do programa de monitoramento do Rio Doce.",
+    "fontes": [
+     {
+      "titulo": "Ibama reúne especialistas para aprimorar o monitoramento do Rio Doce",
+      "veiculo": "Conexão Safra",
+      "url": "https://conexaosafra.com/meio-ambiente/ibama-reune-especialistas-para-aprimorar-o-monitoramento-do-rio-doce/",
+      "visto_em": "2026-12-15T07:00:07-03:00"
+     }
+    ]
+   },
+   {
     "data": "2026-12-14T21:58:15+00:00",
     "titulo": "Prefeitura de Rio Branco publica Plano de Contingência para enfrentar a seca e a estiagem",
     "resumo": "A ANA declarou situação de escassez hídrica crítica nos rios Acre, Iaco, Purus e Juruá até 28 de fevereiro de 2027, com dado do nível do Rio Acre em Rio Branco.",
@@ -16334,60 +16537,47 @@
       "visto_em": "2026-12-14T09:48:22-03:00"
      }
     ]
-   },
-   {
-    "data": "2026-12-08T10:06:00+00:00",
-    "titulo": "Cheia do Miranda avança e Aquidauana beira os 6 metros",
-    "resumo": "A ANA, pela telemetria, registrou o Rio Miranda acima da cota de emergência na cidade de Miranda desde 1º de dezembro.",
-    "fontes": [
-     {
-      "titulo": "Cheia do Miranda avança e Aquidauana beira os 6 metros",
-      "veiculo": "O Pantaneiro",
-      "url": "https://www.opantaneiro.com.br/aquidauana/2026/12/08/cheia-do-miranda-avanca-e-aquidauana-beira-os-6-metros.html",
-      "visto_em": "2026-12-14T09:48:22-03:00"
-     }
-    ]
    }
   ]
  },
  "contagem": {
-  "publicados": 160,
-  "em_acompanhamento": 19,
-  "aguardando": 26
+  "publicados": 162,
+  "em_acompanhamento": 21,
+  "aguardando": 27
  },
  "rodada": {
-  "ultima_rodada": "2026-12-14T23:30:06-03:00",
-  "janela_horas": 2,
+  "ultima_rodada": "2026-12-15T07:00:07-03:00",
+  "janela_horas": 9,
   "coleta": {
-   "janela_horas": 2,
+   "janela_horas": 9,
    "buscas": 36,
-   "itens_brutos": 31,
-   "itens_unicos": 26,
+   "itens_brutos": 116,
+   "itens_unicos": 98,
    "completa": true,
-   "novos": 4,
-   "descartes_filtro": 1
+   "novos": 67,
+   "descartes_filtro": 9
   },
   "triagem": {
    "executada": true,
-   "na_fila": 4,
-   "passaram_passo1": 3,
-   "lidas_passo2": 3,
-   "eventos_extraidos": 2,
-   "eventos_decididos": 1,
-   "pendentes": 0,
-   "ana_na_midia": 0,
-   "custo_rodada_usd": 0.019499,
-   "chamadas": 5,
+   "na_fila": 40,
+   "passaram_passo1": 28,
+   "lidas_passo2": 28,
+   "eventos_extraidos": 26,
+   "eventos_decididos": 9,
+   "pendentes": 27,
+   "ana_na_midia": 1,
+   "custo_rodada_usd": 0.095623,
+   "chamadas": 38,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.002163,
-    "claude-sonnet-5-5": 0.017336
+    "claude-haiku-5-5": 0.015945,
+    "claude-sonnet-5-5": 0.079678
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 1.5135,
-  "mes_usd": 12.9531,
+  "hoje_usd": 0.0956,
+  "mes_usd": 13.0487,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
