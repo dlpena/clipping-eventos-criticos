@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T15:34:34-03:00",
+ "gerado_em": "2026-12-15T16:04:53-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,22 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
-   "atualizado_em": "2026-12-15T15:34:27-03:00",
+   "atualizado_em": "2026-12-15T16:04:22-03:00",
    "outros_locais": null,
-   "n_fontes": 60,
-   "n_veiculos": 45,
+   "n_fontes": 61,
+   "n_veiculos": 46,
    "fonte_unica": false,
-   "com_evidencia": 60,
-   "com_texto": 56,
+   "com_evidencia": 61,
+   "com_texto": 57,
    "fontes": [
+    {
+     "titulo": "Mulher morta em enxurrada na zona norte de São Paulo foi arrastada por cerca de 10 metros",
+     "veiculo": "Meio News",
+     "url": "https://www.meionews.com/policia/mulher-morta-em-enxurrada-na-zona-norte-de-sao-paulo-foi-arrastada-por-cerca-de-10-metros-583992",
+     "publicado_rss": "2026-12-15T18:40:13+00:00",
+     "visto_em": "2026-12-15T16:00:06-03:00",
+     "evidencia": "Michele Patrícia Cesar Tosta, de 43 anos, morreu arrastada por enxurrada na Vila Guilherme, zona norte de SP, na noite de segunda-feira (14), durante fortes chuvas."
+    },
     {
      "titulo": "Mulher que morreu em enxurrada na zona norte foi arrastada por 10 metros",
      "veiculo": "Metrópoles",
@@ -2449,6 +2457,61 @@
    ]
   },
   {
+   "id": "e0efbc901483",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva de cerca de 300 mm alaga casas e danifica estradas em Antônio João (MS)",
+   "resumo": "Antônio João registrou cerca de 300 mm de chuva em menos de 24 horas, com danos na zona rural e na aldeia, estradas e pontes danificadas e residências urbanas invadidas pela água. O município está entre os 22 de MS com decreto de emergência ou calamidade em vigor por causa das chuvas.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Antônio João",
+   "uf": "MS",
+   "cod_ibge": "5000906",
+   "lat": -22.2057,
+   "lon": -55.9696,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": null,
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T14:30:07-03:00",
+   "atualizado_em": "2026-12-15T16:04:26-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Chuva volta a bloquear MS-384 entre Ponta Porã e Antônio João após breve liberação",
+     "veiculo": "Bonito Informa",
+     "url": "https://www.bonitoinforma.com.br/cidades/chuva-volta-a-bloquear-ms-384-entre-ponta-pora-e-antonio-joao-apos-breve-liberacao/1008849/",
+     "publicado_rss": "2026-12-15T18:41:11+00:00",
+     "visto_em": "2026-12-15T16:00:06-03:00",
+     "evidencia": "Antônio João decretou situação de emergência após os temporais."
+    },
+    {
+     "titulo": "Antônio João: Aproximadamente 300 mm de Chuva em Menos de 24 Horas Atingem Zona Rural, Aldeia e Residências na Área Urbana",
+     "veiculo": "Fronteira News",
+     "url": "http://fronteiranews.com/antonio-joao-aproximadamente-300-mm-de-chuva-em-menos-de-24-horas-atingem-zona-rural-aldeia-e-residencias-na-area-urbana/",
+     "publicado_rss": "2026-12-15T17:16:17+00:00",
+     "visto_em": "2026-12-15T14:30:07-03:00",
+     "evidencia": "diversas residências na cidade acabaram invadidas pela água, gerando perdas materiais e mobilizando atendimentos emergenciais de porta em porta."
+    }
+   ]
+  },
+  {
    "id": "ae8f0875e5be",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -3196,53 +3259,6 @@
      "publicado_rss": "2026-12-09T11:25:00+00:00",
      "visto_em": "2026-12-09T11:00:07-03:00",
      "evidencia": "Mato Grosso do Sul chega a 19 municípios em emergência ou calamidade após temporais"
-    }
-   ]
-  },
-  {
-   "id": "e0efbc901483",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva de cerca de 300 mm alaga casas e danifica estradas em Antônio João (MS)",
-   "resumo": "Antônio João registrou cerca de 300 mm de chuva em menos de 24 horas, com danos na zona rural e na aldeia, estradas e pontes danificadas e residências urbanas invadidas pela água. O município está entre os 22 de MS com decreto de emergência ou calamidade em vigor por causa das chuvas.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Antônio João",
-   "uf": "MS",
-   "cod_ibge": "5000906",
-   "lat": -22.2057,
-   "lon": -55.9696,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-15T14:30:07-03:00",
-   "atualizado_em": "2026-12-15T14:34:55-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Antônio João: Aproximadamente 300 mm de Chuva em Menos de 24 Horas Atingem Zona Rural, Aldeia e Residências na Área Urbana",
-     "veiculo": "Fronteira News",
-     "url": "http://fronteiranews.com/antonio-joao-aproximadamente-300-mm-de-chuva-em-menos-de-24-horas-atingem-zona-rural-aldeia-e-residencias-na-area-urbana/",
-     "publicado_rss": "2026-12-15T17:16:17+00:00",
-     "visto_em": "2026-12-15T14:30:07-03:00",
-     "evidencia": "diversas residências na cidade acabaram invadidas pela água, gerando perdas materiais e mobilizando atendimentos emergenciais de porta em porta."
     }
    ]
   },
@@ -6247,189 +6263,6 @@
    ]
   },
   {
-   "id": "64ab8db39cee",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Rio Capivari transborda e inunda bairros de Monte Mor (SP)",
-   "resumo": "Chuva de 191 mm em 24 h (Cemaden) elevou o Rio Capivari acima da cota de extravasamento em Monte Mor, com inundação de vários bairros e duas pontes interditadas. A Band relata mais de mil casas atingidas e resgates com barcos e drones; a prefeitura diz não haver desabrigados registrados até a manhã de segunda (7).",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Monte Mor",
-   "uf": "SP",
-   "cod_ibge": "3531803",
-   "lat": -22.9532,
-   "lon": -47.3073,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Capivari",
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-07T10:00:05-03:00",
-   "atualizado_em": "2026-12-12T15:33:15-03:00",
-   "outros_locais": [],
-   "n_fontes": 18,
-   "n_veiculos": 8,
-   "fonte_unica": false,
-   "com_evidencia": 18,
-   "com_texto": 16,
-   "fontes": [
-    {
-     "titulo": "Chuvas intensas mantêm São Paulo sob alerta até domingo",
-     "veiculo": "SpaceMoney",
-     "url": "https://www.spacemoney.com.br/noticias/temporais-sao-paulo-alerta/",
-     "publicado_rss": "2026-12-12T18:27:34+00:00",
-     "visto_em": "2026-12-12T15:30:05-03:00",
-     "evidencia": "Na Praia Grande, um raio matou um homem, e duas pessoas se feriram durante vendaval no bairro Guilhermina."
-    },
-    {
-     "titulo": "EPTV faz campanha para arrecadar doações a famílias atingidas pelas chuvas; veja como ajudar",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/eptv-campinas-faz-campanha-para-arrecadar-doacoes-a-familias-atingidas-pelas-chuvas-veja-como-ajudar.ghtml",
-     "publicado_rss": "2026-12-11T14:16:59+00:00",
-     "visto_em": "2026-12-11T11:30:07-03:00",
-     "evidencia": "Transbordamento do Rio Piracicaba deixou ruas e avenidas da cidade alagadas"
-    },
-    {
-     "titulo": "Temporais em 9 cidades elevam rio em SP e empilham 4 carros na capital",
-     "veiculo": "www.meteored.com.br",
-     "url": "https://www.meteored.com.br/noticias/actualidade/temporais-em-9-cidades-elevam-rio-em-sp-e-empilham-4-carros-na-capital.html",
-     "publicado_rss": "2026-12-10T16:03:00+00:00",
-     "visto_em": "2026-12-10T13:30:05-03:00",
-     "evidencia": "Em Monte Mor, o nível do Rio Capivari avançou durante a madrugada e permaneceu acima da cota de extravasamento."
-    },
-    {
-     "titulo": "Chuva forte causa danos em Serra Negra e eleva nível do Rio Capivari em Monte Mor",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/90429/chuva-forte-causa-danos-em-serra-negra-e-eleva-nivel-do-rio-capivari-em-monte-mor",
-     "publicado_rss": "2026-12-10T11:22:45+00:00",
-     "visto_em": "2026-12-10T08:30:05-03:00",
-     "evidencia": "No ponto de monitoramento da Rua Siqueira Campos, o rio estava 63 centímetros acima do limite às 5h50 desta quinta-feira"
-    },
-    {
-     "titulo": "Chuva forte provoca estragos em Serra Negra e eleva nível do Rio Capivari em Monte Mor",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/chuva-forte-provoca-estragos-em-serra-negra-e-eleva-nivel-do-rio-capivari-em-monte-mor.ghtml",
-     "publicado_rss": "2026-12-10T10:59:09+00:00",
-     "visto_em": "2026-12-10T08:30:05-03:00",
-     "evidencia": "Em Monte Mor, o Rio Capivari subiu 47 centímetros durante a madrugada e permanecia acima da cota de extravasamento na manhã desta quinta-feira (10)."
-    },
-    {
-     "titulo": "Fenômenos meteorológicos causaram alagamentos na região de Campinas",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/90134/fenomenos-meteorologicos-causaram-alagamentos-na-regiao-de-campinas",
-     "publicado_rss": "2026-12-09T16:32:16+00:00",
-     "visto_em": "2026-12-09T14:00:05-03:00",
-     "evidencia": "Em Monte Mor, o transbordamento do Rio Capivari atingiu bairros e imóveis, resultando no desalojamento de cerca de 750 pessoas e danos em 250 propriedades."
-    },
-    {
-     "titulo": "Frente fria e ciclone extratropical: entenda o que provocou chuva que alagou cidades da região de Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/frente-fria-e-ciclone-extratropical-entenda-o-que-provocou-chuva-que-alagou-cidades-da-regiao-de-campinas.ghtml",
-     "publicado_rss": "2026-12-09T16:11:46+00:00",
-     "visto_em": "2026-12-09T13:30:07-03:00",
-     "evidencia": "Monte Mor concentrou os maiores impactos, com cerca de 750 moradores desalojados e 250 imóveis atingidos pelas inundações."
-    },
-    {
-     "titulo": "Bom Prato envia 1,2 mil refeições a cidades afetadas por chuvas",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/bom-prato-envia-12-mil-refeicoes-a-cidades-afetadas-por-chuvas/",
-     "publicado_rss": "2026-12-08T20:45:53+00:00",
-     "visto_em": "2026-12-08T19:30:05-03:00",
-     "evidencia": "Monte Mor tem 750 pessoas desalojadas"
-    },
-    {
-     "titulo": "Região de Campinas segue com alagamentos após temporais",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/regiao-de-campinas-segue-com-alagamentos-apos-temporais/",
-     "publicado_rss": "2026-12-08T18:04:32+00:00",
-     "visto_em": "2026-12-08T15:30:06-03:00",
-     "evidencia": "Monte Mor tem 750 pessoas desalojadas"
-    },
-    {
-     "titulo": "Monte Mor tem 750 desalojados após chuva e transbordamento do Rio Capivari",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/videos-jornal-da-eptv-1-edicao-campinas-e-piracicaba/video/monte-mor-tem-750-desalojados-apos-chuva-e-transbordamento-do-rio-capivari-15317852.ghtml",
-     "publicado_rss": "2026-12-08T17:11:51+00:00",
-     "visto_em": "2026-12-08T15:00:07-03:00",
-     "evidencia": "Monte Mor tem 750 desalojados após chuva e transbordamento do Rio Capivari G1"
-    },
-    {
-     "titulo": "Temporais em São Paulo deixam centenas fora de casa",
-     "veiculo": "40graus.com.br",
-     "url": "https://40graus.com.br/temporais-sao-paulo-inundacoes-desalojados/",
-     "publicado_rss": "2026-12-08T14:51:26+00:00",
-     "visto_em": "2026-12-08T12:00:07-03:00",
-     "evidencia": "Uma família de cinco pessoas, incluindo um recém-nascido, precisou de acolhimento emergencial."
-    },
-    {
-     "titulo": "Monte Mor registra 750 pessoas desalojadas após enchentes",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/monte-mor-registra-750-pessoas-desalojadas-apos-enchentes",
-     "publicado_rss": "2026-12-08T13:08:40+00:00",
-     "visto_em": "2026-12-08T10:30:05-03:00",
-     "evidencia": "A cidade conta com 750 pessoas desalojadas."
-    },
-    {
-     "titulo": "Região de Campinas soma desalojados, casas alagadas e pontes danificadas após temporais",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/08/regiao-de-campinas-soma-desalojados-casas-alagadas-e-pontes-danificadas-apos-temporais.ghtml",
-     "publicado_rss": "2026-12-08T10:58:38+00:00",
-     "visto_em": "2026-12-08T08:30:05-03:00",
-     "evidencia": "Aproximadamente 750 pessoas precisaram deixar temporariamente suas casas, segundo a prefeitura."
-    },
-    {
-     "titulo": "Após chuvas, Monte Mor registra pontos de alagamento e alerta população",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/apos-chuvas-monte-mor-registra-pontos-de-alagamento-e-alerta-populacao",
-     "publicado_rss": "2026-12-07T15:17:42+00:00",
-     "visto_em": "2026-12-07T13:00:08-03:00",
-     "evidencia": "gerando inundações em diferentes regiões do município e levando à interdição de duas pontes."
-    },
-    {
-     "titulo": "VÍDEO: Chuvas abrem cratera e poste é \"engolido\" em Monte Mor",
-     "veiculo": "THMais",
-     "url": "https://thmais.com.br/cidades/campinas/cotidiano-campinas/video-chuvas-abrem-cratera-e-poste-e-engolido-em-monte-mor/",
-     "publicado_rss": "2026-12-07T15:32:39+00:00",
-     "visto_em": "2026-12-07T13:00:08-03:00",
-     "evidencia": "Uma cratera de grandes proporções foi aberta após temporais atingirem a região de Monte Mor na manhã desta segunda-feira (07), no bairro de Jardim São Domingos."
-    },
-    {
-     "titulo": "Monte Mor registra 191 mm de chuva; temporal causa alagamentos e bloqueios em Americana e Sumaré",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/07/monte-mor-registra-191-mm-de-chuva-temporal-causa-alagamentos-e-bloqueios-em-americana-e-sumare.ghtml",
-     "publicado_rss": "2026-12-07T12:29:13+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "O volume elevou o nível do Rio Capivari, que ficou acima da cota de extravasamento."
-    },
-    {
-     "titulo": "Chuvas provocam alagamentos e bloqueios de vias em Americana, Monte Mor e Sumaré",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/89518/chuvas-provocam-alagamentos-e-bloqueios-de-vias-em-americana-monte-mor-e-sumare",
-     "publicado_rss": "2026-12-07T12:43:21+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "O volume elevou o nível do Rio Capivari, que ficou 88 centímetros acima da cota de extravasamento na medição realizada às 5h09 desta segunda-feira, na Rua Siqueira Campos."
-    },
-    {
-     "titulo": "Defesa Civil alerta moradores após rio subir e ameaçar áreas de Monte Mor",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/videos-bom-dia-cidade-campinas-e-piracicaba/video/defesa-civil-alerta-moradores-apos-rio-subir-e-ameacar-areas-de-monte-mor-15313546.ghtml",
-     "publicado_rss": "2026-12-07T12:50:04+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "Defesa Civil alerta moradores após rio subir e ameaçar áreas de Monte Mor"
-    }
-   ]
-  },
-  {
    "id": "e7cc6d1fddfb",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -8339,20 +8172,472 @@
    ]
   },
   {
-   "id": "b686ca7952d8",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Guaimbê transborda e inunda a PR-466 em Lidianópolis (PR)",
-   "resumo": "O Rio Guaimbê transbordou na manhã de terça-feira (15) após fortes chuvas e cobriu a PR-466, perto do posto da PRE no distrito de Porto Ubá. Motoristas não conseguiram passar, e equipes da PRE e do DER avaliavam o local.",
+   "id": "46dce71faac3",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Temporal derruba energia e interrompe captação de água em Limeira (SP)",
+   "resumo": "Após chuva de 110 mm em menos de seis horas em 14/12, a falta de energia interrompeu por cerca de dez horas a captação e a produção da ETA Parque Hipólito, segundo a BRK. A captação foi retomada às 8h50 de 15/12, com abastecimento voltando gradualmente e quatro unidades de saúde sem água.",
    "gravidade": 3,
    "urgencia": "imediata",
-   "municipio": "Lidianópolis",
-   "uf": "PR",
-   "cod_ibge": "4113429",
-   "lat": -24.0862,
-   "lon": -51.639,
+   "municipio": "Limeira",
+   "uf": "SP",
+   "cod_ibge": "3526902",
+   "lat": -22.5985,
+   "lon": -47.3637,
    "localizacao": "município",
-   "corpo_hidrico": "Rio Guaimbê",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T12:00:05-03:00",
+   "atualizado_em": "2026-12-15T16:04:39-03:00",
+   "outros_locais": null,
+   "n_fontes": 4,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Abastecimento de água em Limeira está em retomada gradativa após interrupção no fornecimento de energia durante as chuvas",
+     "veiculo": "Notícia de Limeira",
+     "url": "https://noticiadelimeira.com.br/2026/12/15/abastecimento-de-agua-em-limeira-esta-em-retomada-gradativa-apos-interrupcao-no-fornecimento-de-energia-durante-as-chuvas/",
+     "publicado_rss": "2026-12-15T18:57:49+00:00",
+     "visto_em": "2026-12-15T16:00:06-03:00",
+     "evidencia": "O serviço de energia foi restabelecido pela Elektro na manhã desta terça-feira (15), permitindo a retomada da captação de água às 8h50."
+    },
+    {
+     "titulo": "Atendimentos em unidades de saúde de Limeira são afetados por conta do temporal",
+     "veiculo": "Rápido no Ar",
+     "url": "https://rapidonoar.com.br/atendimentos-em-unidades-de-saude-de-limeira-sao-afetados-por-conta-do-temporal/",
+     "publicado_rss": "2026-12-15T15:37:42+00:00",
+     "visto_em": "2026-12-15T13:30:06-03:00",
+     "evidencia": "a captação de água ficou comprometida por aproximadamente dez horas, o que levou à interrupção da produção na Estação de Tratamento de Água (ETA), no Parque Hipólito"
+    },
+    {
+     "titulo": "Chuvas em Limeira afetam equipamentos e abastecimento de água em unidades de saúde",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/91564/chuvas-em-limeira-afetam-equipamentos-e-abastecimento-de-agua-em-unidades-de-saude",
+     "publicado_rss": "2026-12-15T15:46:54+00:00",
+     "visto_em": "2026-12-15T13:00:07-03:00",
+     "evidencia": "Quatro unidades da rede municipal de saúde estão sem abastecimento de água e com reservatórios esgotados"
+    },
+    {
+     "titulo": "Centro de Saúde Bucal de Limeira suspende consultas por falta de água",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/91543/centro-de-saude-bucal-de-limeira-suspende-consultas-por-falta-de-agua",
+     "publicado_rss": "2026-12-15T14:37:54+00:00",
+     "visto_em": "2026-12-15T12:00:05-03:00",
+     "evidencia": "O problema é decorrente da falta de energia elétrica na Estação Elevatória de Água Mercedes, ocorrida desde as 22h30 de segunda-feira (14)."
+    }
+   ]
+  },
+  {
+   "id": "2ac3b0f0644b",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada destrói MS-475 e isola Novo Horizonte do Sul (MS) sem energia",
+   "resumo": "Temporal com quase 300 mm destruiu a MS-475, único acesso pavimentado a Novo Horizonte do Sul, que está isolada e sem energia há 24h, e a prefeitura iniciou racionamento de água. Trecho da MS-141 também foi arrastado após rompimento de represa; não há decreto de emergência até o momento.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Novo Horizonte do Sul",
+   "uf": "MS",
+   "cod_ibge": "5006259",
+   "lat": -22.603,
+   "lon": -53.7819,
+   "localizacao": "município",
+   "corpo_hidrico": "rio próximo a Ivinhema; represa citada na MS-141",
+   "data_evento": "2026-12-12",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-12T14:30:06-03:00",
+   "atualizado_em": "2026-12-15T16:04:08-03:00",
+   "outros_locais": null,
+   "n_fontes": 7,
+   "n_veiculos": 7,
+   "fonte_unica": false,
+   "com_evidencia": 7,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Chuva deixa 18 pontos de rodovias interditados em MS e acesso a Novo Horizonte do Sul fica restrito",
+     "veiculo": "Dourados Informa",
+     "url": "https://douradosinforma.com.br/noticias/regiao/chuva-deixa-18-pontos-de-rodovias-interditados-em-ms-e-acesso-a-novo-horizonte-do-sul-fica-restrito",
+     "publicado_rss": "2026-12-15T17:16:00+00:00",
+     "visto_em": "2026-12-15T16:00:06-03:00",
+     "evidencia": "Na MS-475, um desabamento no trecho do km 55 provocou a interdição total da rodovia."
+    },
+    {
+     "titulo": "Chuvas deixam Novo Horizonte do Sul praticamente isolada e provocam prejuízos",
+     "veiculo": "Hojemais.com.br",
+     "url": "https://www.hojemais.com.br/tres-lagoas/noticia/cotidiano/chuvas-deixam-novo-horizonte-do-sul-praticamente-isolada-e-provocam-prejuizos",
+     "publicado_rss": "2026-12-14T10:13:00+00:00",
+     "visto_em": "2026-12-14T08:30:06-03:00",
+     "evidencia": "Os danos provocados pelas chuvas continuam exigindo intervenções para recuperar os acessos e a infraestrutura local ."
+    },
+    {
+     "titulo": "Rodovias do MS ainda tem sete interdições e cinco pontos de alerta",
+     "veiculo": "MS em Foco",
+     "url": "https://msemfoco.com.br/noticia/7116/rodovias-do-ms-ainda-tem-sete-interdicoes-e-cinco-pontos-de-alerta",
+     "publicado_rss": "2026-12-14T01:59:00+00:00",
+     "visto_em": "2026-12-14T07:30:07-03:00",
+     "evidencia": "Na MS-475, o tráfego está totalmente interrompido nas proximidades do km 55, em Novo Horizonte do Sul, após o desabamento da pista."
+    },
+    {
+     "titulo": "Chuvas mantêm seis pontos de interdição e outros cinco trechos de risco nas rodovias de MS",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/13/rodovias-interditadas-ms-chuvas-domingo-13-dezembro-2/",
+     "publicado_rss": "2026-12-13T16:30:00+00:00",
+     "visto_em": "2026-12-13T14:00:05-03:00",
+     "evidencia": "onde o desabamento de parte da rodovia comprometeu a ligação com o município."
+    },
+    {
+     "titulo": "Energia é restabelecida e desvio tira Novo Horizonte do Sul do isolamento",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/energia-e-restabelecida-e-desvio-tira-novo-horizonte-do-sul-do-isolamento",
+     "publicado_rss": "2026-12-13T13:43:00+00:00",
+     "visto_em": "2026-12-13T11:00:06-03:00",
+     "evidencia": "a interrupção do fornecimento de energia comprometeu o abastecimento de água, obrigando a administração municipal a adotar o racionamento."
+    },
+    {
+     "titulo": "NOVO HORIZONTE DO SUL: Rompimento de estradas impede até chegada de gerador a hospital",
+     "veiculo": "Bonito Informa",
+     "url": "https://www.bonitoinforma.com.br/politica/novo-horizonte-do-sul-rompimento-de-estradas-impede-ate-chegada-de-gerador-a-hospital/1008359/",
+     "publicado_rss": "2026-12-13T01:00:00+00:00",
+     "visto_em": "2026-12-12T23:00:06-03:00",
+     "evidencia": "A cidade, segue isolada, sem energia e com racionamento de água."
+    },
+    {
+     "titulo": "Enxurrada destrói mais 3 rodovias em MS e isola Novo Horizonte do Sul",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/12/enxurrada-destroi-mais-3-rodovias-em-ms-e-isola-novo-horizonte-do-sul.html",
+     "publicado_rss": "2026-12-12T17:19:00+00:00",
+     "visto_em": "2026-12-12T14:30:06-03:00",
+     "evidencia": "O município está totalmente sem energia, e apenas na manhã deste sábado conseguiu acessar uma rede de internet via Starlink para acionar auxílio e ao Governo."
+    }
+   ]
+  },
+  {
+   "id": "2611fe3c709a",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada interdita BR-163 e MS-141 e isola Naviraí (MS)",
+   "resumo": "A enxurrada deixou Naviraí isolada, com a BR-163 (km 117) e a MS-141 interditadas, e dois pacientes foram transferidos de avião em 13/12. A cidade tem ruas com buracos e erosão, mas sem registro de alagamento em residências.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Naviraí",
+   "uf": "MS",
+   "cod_ibge": "5005707",
+   "lat": -23.0225,
+   "lon": -54.0257,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-09",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 5,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T07:30:05-03:00",
+   "atualizado_em": "2026-12-15T16:04:02-03:00",
+   "outros_locais": null,
+   "n_fontes": 22,
+   "n_veiculos": 15,
+   "fonte_unica": false,
+   "com_evidencia": 22,
+   "com_texto": 21,
+   "fontes": [
+    {
+     "titulo": "Após liberação de trechos, BR-163 volta a ter novos bloqueios",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/apos-liberacao-de-trechos-br-163-volta-a-ter-novos-bloqueios",
+     "publicado_rss": "2026-12-15T17:39:00+00:00",
+     "visto_em": "2026-12-15T16:00:06-03:00",
+     "evidencia": "As fortes chuvas que atingiram o sul de Mato Grosso do Sul na madrugada desta terça-feira (15) fizeram dobrar o número de pontos de bloqueio na BR-163."
+    },
+    {
+     "titulo": "Jornal Midiamax. . Ainda isolada, Naviraí, a 359 quilômetros de Campo Grande, enfrenta os impactos da cheia do Rio Amambai. Com a BR-163 encoberta pelas águas, moradores passaram a utilizar barcos como alternativa para atravessar a região alagada e manter a comunicação com municípios vizinhos.\n\nImagens registradas pelo professor de artes Juliano Ferreira mostram a dimensão da inundação, que transformou pastagens em extensas áreas alagadas e encobriu parte da rodovia. Na manhã desta terça-feira (15), ele percorreu a região entre Naviraí e Itaquiraí para registrar a situação.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/ainda-isolada-navira%C3%AD-a-359-quil%C3%B4metros-de-campo-grande-enfrenta-os-impactos-da/1727863042463759/",
+     "publicado_rss": "2026-12-15T17:09:03+00:00",
+     "visto_em": "2026-12-15T15:00:07-03:00",
+     "evidencia": "Com a BR-163 encoberta pelas águas, moradores passaram a utilizar barcos como alternativa para atravessar a região alagada e manter a comunicação com municípios vizinhos."
+    },
+    {
+     "titulo": "Naviraí deixa o isolamento após liberação da Motiva Pantanal de trechos da BR-163",
+     "veiculo": "Região News",
+     "url": "https://www.regiaonews.com.br/transito/navirai-deixa-o-isolamento-apos-liberacao-da-motiva-pantanal-de-trechos-da-br-163",
+     "publicado_rss": "2026-12-15T11:39:00+00:00",
+     "visto_em": "2026-12-15T10:30:06-03:00",
+     "evidencia": "A situação continua crítica na saída sul de Naviraí, em direção a Itaquiraí, onde o transbordamento do Rio Amambai mantém trechos da BR-163 submersos."
+    },
+    {
+     "titulo": "Dilúvio: Chuva causa novo bloqueio na BR-163 e volta a isolar Naviraí",
+     "veiculo": "Ponta Porã Informa",
+     "url": "https://www.pontaporainforma.com.br/chuva-causa-novo-bloqueio-na-br-163-e-volta-a-isolar-navirai/",
+     "publicado_rss": "2026-12-15T13:23:39+00:00",
+     "visto_em": "2026-12-15T10:30:06-03:00",
+     "evidencia": "Com a BR-163 novamente bloqueada e a MS-489 fechada para caminhões, Naviraí volta a enfrentar o risco de desabastecimento, já que a MS-141 e a chamada Estrada da Balsinha, outras vias de acesso, também estão interditadas para por conta das chuvas sem precedentes que atingiram a região desde sexta-feira (11)"
+    },
+    {
+     "titulo": "Chuvas travam rodovias no sul e deixam desabrigados no oeste",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/15/chuvas-travam-rodovias-no-sul-e-deixam-desabrigados-no-oeste.html",
+     "publicado_rss": "2026-12-15T11:51:00+00:00",
+     "visto_em": "2026-12-15T09:00:07-03:00",
+     "evidencia": "Além de Naviraí, Miranda é outra cidade que sofre com o alto volume de chuva."
+    },
+    {
+     "titulo": "Naviraí sai do isolamento, mas BR-163 segue debaixo d’água ao sul",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/14/navirai-sai-do-isolamento-mas-br-163-segue-debaixo-dagua-ao-sul.html",
+     "publicado_rss": "2026-12-14T23:28:00+00:00",
+     "visto_em": "2026-12-14T21:00:06-03:00",
+     "evidencia": "Trecho da BR-163 permanece submerso pelas águas do Rio Amambai, em Naviraí, e segue sem previsão de reabertura."
+    },
+    {
+     "titulo": "BR-163 é liberada em Juti e Caarapó, e Naviraí sai do isolamento",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/14/br-163-e-liberada-em-juti-e-caarapo-e-navirai-sai-do-isolamento.html",
+     "publicado_rss": "2026-12-14T23:09:00+00:00",
+     "visto_em": "2026-12-14T20:30:06-03:00",
+     "evidencia": "As pontes sobre o Rio Amambai e suas várzeas continuam embaixo d'água, e não há previsão de liberação desse trecho."
+    },
+    {
+     "titulo": "Com acessos parcialmente comprometidos, Naviraí enfrenta risco de desabastecimento",
+     "veiculo": "Região News",
+     "url": "https://www.regiaonews.com.br/geral/com-acessos-parcialmente-comprometidos-navirai-enfrenta-risco-de-desabastecimento",
+     "publicado_rss": "2026-12-14T20:28:00+00:00",
+     "visto_em": "2026-12-14T18:30:07-03:00",
+     "evidencia": "Rio Amambai continuava subindo nesta segunda-feira e unça estrada de acesso, a MS-489, não permitia a passagem de caminhões."
+    },
+    {
+     "titulo": "Com a BR-163 debaixo d'água, Naviraí depende de desvio de 100 km e teme falta de produtos",
+     "veiculo": "Jornal O Sul-Mato-Grossense",
+     "url": "https://osulmatogrossense.com.br/noticia/41403/com-a-br-163-debaixo-d-agua-navirai-depende-de-desvio-de-100-km-e-teme-falta-de-produtos",
+     "publicado_rss": "2026-12-14T20:32:51+00:00",
+     "visto_em": "2026-12-14T18:00:06-03:00",
+     "evidencia": "Desde sábado (12), a cheia do Rio Amambai cobre a BR-163 no km 117."
+    },
+    {
+     "titulo": "Mais um rio pode transbordar na BR-163 em MS; concessionária monitora",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/14/mais-um-rio-pode-transbordar-na-br-163-em-ms-concessionaria-monitora.html",
+     "publicado_rss": "2026-12-14T20:39:00+00:00",
+     "visto_em": "2026-12-14T18:00:06-03:00",
+     "evidencia": "O Rio Amambai e outras duas vazantes transbordaram nas três pontes do complexo e também nos aterros construídos sobre as várzeas do rio."
+    },
+    {
+     "titulo": "Com nível do Rio Amambai em elevação, BR-163 segue bloqueada em Naviraí",
+     "veiculo": "A Gazeta News",
+     "url": "https://www.agazetanews.com.br/2026/12/14/com-nivel-do-rio-amambai-em-elevacao-br-163-segue-bloqueada-em-navirai/",
+     "publicado_rss": "2026-12-14T20:53:15+00:00",
+     "visto_em": "2026-12-14T18:00:06-03:00",
+     "evidencia": "Em alguns trechos, a rodovia está com mais de um metro de água sobre a pista e, por volta das 15 horas desta segunda-feira, o nível já atingia a cabeceira da terceira ponte."
+    },
+    {
+     "titulo": "Governo de MS mobiliza kits de emergência para vítimas das chuvas",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/14/governo-de-ms-mobiliza-kits-de-emergencia-para-vitimas-das-chuvas.html",
+     "publicado_rss": "2026-12-14T20:23:00+00:00",
+     "visto_em": "2026-12-14T17:30:07-03:00",
+     "evidencia": "Em Naviraí, município com aproximadamente 53,3 mil habitantes, o transbordamento do Rio Amambai e os danos na BR-163 e na MS-141 deixaram a cidade praticamente isolada."
+    },
+    {
+     "titulo": "Naviraí enfrenta risco de desabastecimento após cheia do Rio Amambai",
+     "veiculo": "Ponta Porã Informa",
+     "url": "https://www.pontaporainforma.com.br/navirai-enfrenta-risco-de-esgotamento/",
+     "publicado_rss": "2026-12-14T19:30:00+00:00",
+     "visto_em": "2026-12-14T17:00:06-03:00",
+     "evidencia": "Com acesso somente para veículos leves desde o último sábado, os cerca de 53 mil moradores da cidade de Naviraí, no sul de Mato Grosso do Sul, correm sério risco de sofrer desabastecimento ao longo desta semana"
+    },
+    {
+     "titulo": "Rio Amambai continua subindo e agrava situação da BR-163 em Naviraí",
+     "veiculo": "Fátima News",
+     "url": "https://www.fatimanews.com.br/cidades/rio-amambai-continua-subindo-e-agrava-situacao-da-br-163-em-navirai/1008847/",
+     "publicado_rss": "2026-12-14T18:19:29+00:00",
+     "visto_em": "2026-12-14T15:30:06-03:00",
+     "evidencia": "em alguns trechos a rodovia está mais de um metro sob a água e por volta das 10 horas desta segunda-feira o nível já atingia a cabeceira da terceira ponte."
+    },
+    {
+     "titulo": "Parcialmente isolada, Naviraí vive temor do desabastecimento",
+     "veiculo": "Fátima News",
+     "url": "https://www.fatimanews.com.br/cidades/parcialmente-isolada-navirai-vive-temor-do-desabastecimento/1008875/",
+     "publicado_rss": "2026-12-14T17:57:51+00:00",
+     "visto_em": "2026-12-14T15:00:06-03:00",
+     "evidencia": "Com acesso somente para veículos leves desde o último sábado, os cerca de 53 mil moradores da cidade de Naviraí, no sul de Mato Grosso do Sul, correm sério risco de sofrer desabastecimento ao longo desta semana"
+    },
+    {
+     "titulo": "Obras emergenciais na BR-163 avançam para a liberação da pista",
+     "veiculo": "MS em Foco",
+     "url": "https://msemfoco.com.br/noticia/7173/obras-emergenciais-na-br-163-avancam-para-a-liberacao-da-pistan",
+     "publicado_rss": "2026-12-14T16:05:00+00:00",
+     "visto_em": "2026-12-14T14:30:06-03:00",
+     "evidencia": "O volume de chuva causou erosão no pavimento nos dois sentidos e manteve a pista alagada, agravada pela elevação do nível do Rio Amambai, que invadiu a rodovia no km 116."
+    },
+    {
+     "titulo": "Com previsão de chuva recorde, MS tem 12 interdições totais e cinco pontos de atenção",
+     "veiculo": "O Jacaré",
+     "url": "https://www.ojacare.com.br/2026/12/14/com-previsao-de-chuva-recorde-ms-tem-12-interdicoes-totais-e-cinco-pontos-de-atencao/",
+     "publicado_rss": "2026-12-14T14:24:15+00:00",
+     "visto_em": "2026-12-14T13:00:05-03:00",
+     "evidencia": "Ao todo, 22 cidades do Estado possuem decretos de situação de emergência por conta de estragos provocados pelas chuvas das últimas semanas."
+    },
+    {
+     "titulo": "Temporais isolam cidades, destroem estradas e colocam Mato Grosso do Sul em alerta",
+     "veiculo": "Portal Água Clara MS",
+     "url": "https://www.aguaclarams.com.br/artigo/temporais-isolam-cidades-destroem-estradas-e-colocam-mato-grosso-do-sul-em-alerta",
+     "publicado_rss": "2026-12-14T12:44:42+00:00",
+     "visto_em": "2026-12-14T10:00:05-03:00",
+     "evidencia": "Neste domingo (13), Naviraí chegou a ficar completamente isolada por via terrestre."
+    },
+    {
+     "titulo": "Motorista se arrisca na travessia em trecho alagado da BR-163 entre Naviraí e Itaquiraí (Vídeo)",
+     "veiculo": "TáNaMídia Naviraí",
+     "url": "https://www.tanamidianavirai.com.br/noticia/66470/motorista-se-arrisca-na-travessia-em-trecho-alagado-da-br-163-entre-navirai-e-itaquirai-video",
+     "publicado_rss": "2026-12-13T20:30:00+00:00",
+     "visto_em": "2026-12-13T18:00:06-03:00",
+     "evidencia": "a cheia do Rio Amambai fez com que as águas avançassem sobre a pista, formando uma lâmina d'água barrenta e com forte correnteza."
+    },
+    {
+     "titulo": "Pacientes são transferidos de avião após chuva destruir rodovias e isolar cidade de MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/pacientes-sao-transferidos-de-aviao-apos-chuva-destruir-rodovias-e-isolar-cidade-de-ms.ghtml",
+     "publicado_rss": "2026-12-13T17:16:38+00:00",
+     "visto_em": "2026-12-13T14:30:07-03:00",
+     "evidencia": "Dois pacientes que estavam internados no hospital de Naviraí, no sul de Mato Grosso do Sul, foram transferidos de avião para outras unidades de saúde do estado neste domingo (13)."
+    },
+    {
+     "titulo": "Fortes chuvas causam alagamentos e interditam totalmente quatro trechos da BR-163 em MS",
+     "veiculo": "Hoje Cidades",
+     "url": "https://hojecidades.com.br/fortes-chuvas-causam-alagamentos-e-interditam-totalmente-quatro-trechos-da-br-163-em-ms/",
+     "publicado_rss": "2026-12-12T18:51:13+00:00",
+     "visto_em": "2026-12-12T16:00:06-03:00",
+     "evidencia": "O trânsito na BR-163 está totalmente interditado em quatro pontos da região sul de Mato Grosso do Sul devido a alagamentos provocados pelas fortes chuvas."
+    },
+    {
+     "titulo": "Estrada NV-28 é interditada em Naviraí depois que chuva rompe aterro na zona rural",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/navirai-estrada-nv-28-interditada-chuva-aterro/",
+     "publicado_rss": "2026-12-10T10:09:10+00:00",
+     "visto_em": "2026-12-10T07:30:05-03:00",
+     "evidencia": "A enxurrada rompeu o aterro da pista no trecho entre as fazendas Novo Rumo e Santa Umbelina, abriu uma cratera e danificou as tubulações de drenagem."
+    }
+   ]
+  },
+  {
+   "id": "81b95abbf2ce",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva forte provoca alagamentos e enxurradas em Campo Grande (MS)",
+   "resumo": "Chuva forte na manhã de 15/12 causou pontos de alagamento em diferentes bairros de Campo Grande, com enxurrada na Avenida Gunter Hans, onde uma ambulância do SAMU ficou presa na água. A cidade está sob alerta de tempestade do Inmet.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Campo Grande",
+   "uf": "MS",
+   "cod_ibge": "5002704",
+   "lat": -20.9136,
+   "lon": -54.2495,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-15T13:30:06-03:00",
+   "atualizado_em": "2026-12-15T16:03:57-03:00",
+   "outros_locais": null,
+   "n_fontes": 4,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Chuva deixa ambulância ilhada, provoca enxurradas e mobiliza moradores em Campo Grande (vídeos)",
+     "veiculo": "Bonito Informa",
+     "url": "https://www.bonitoinforma.com.br/cidades/chuva-deixa-ambulancia-ilhada-provoca-enxurradas-e-mobiliza-moradores-em-campo-grande-vide/1008866/",
+     "publicado_rss": "2026-12-15T18:39:41+00:00",
+     "visto_em": "2026-12-15T16:00:06-03:00",
+     "evidencia": "Ambulância ilhada, motoristas enfrentando ruas alagadas e moradores tentando impedir que a água invadisse as residências."
+    },
+    {
+     "titulo": "Chuva transforma ruas em rios e deixa ambulância ilhada em Campo Grande",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/15/chuva-transforma-ruas-em-rios-e-deixa-ambulancia-ilhada-em-campo-grande.html",
+     "publicado_rss": "2026-12-15T18:48:00+00:00",
+     "visto_em": "2026-12-15T16:00:06-03:00",
+     "evidencia": "O veículo ficou preso em um alagamento na Avenida Gunter Hans, na região do Aero Rancho."
+    },
+    {
+     "titulo": "Vídeo: Com bairros castigados pelas chuvas, Adriane pede reforço de máquinas a Riedel para recuperar Campo Grande",
+     "veiculo": "A Onça",
+     "url": "https://www.aonca.com.br/video-com-bairros-castigados-pelas-chuvas-adriane-pede-reforco-de-maquinas-a-riedel-para-recuperar-campo-grande/",
+     "publicado_rss": "2026-12-15T17:35:53+00:00",
+     "visto_em": "2026-12-15T15:00:07-03:00",
+     "evidencia": "O volume concentrado de precipitação provocou enxurradas, abertura de crateras e agravamento das condições de trafegabilidade em diferentes regiões da cidade."
+    },
+    {
+     "titulo": "Chuva forte atinge Campo Grande e provoca alagamentos em várias regiões",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/chuva-forte-atinge-campo-grande-e-provoca-alagamentos-em-varias-regioes/",
+     "publicado_rss": "2026-12-15T16:20:35+00:00",
+     "visto_em": "2026-12-15T13:30:06-03:00",
+     "evidencia": "Uma forte chuva atingiu Campo Grande durante a manhã dessa terça-feira (15), provocando pontos de alagamentos em diferentes bairros."
+    }
+   ]
+  },
+  {
+   "id": "f370e7cce37c",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada deixa pedras e barro sobre ponte e Rua Panambi em Campo Mourão (PR)",
+   "resumo": "As chuvas da semana causaram enxurrada que deixou pedras e barro sobre a ponte e a Rua Panambi, em Campo Mourão, e danificou o asfalto da ponte. A via ficou escorregadia, com risco de acidentes, principalmente para motociclistas e ciclistas.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Campo Mourão",
+   "uf": "PR",
+   "cod_ibge": "4104303",
+   "lat": -24.1025,
+   "lon": -52.3807,
+   "localizacao": "município",
+   "corpo_hidrico": null,
    "data_evento": "2026-12-15",
    "indicadores": {
     "mortes": 0,
@@ -8366,38 +8651,124 @@
     "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-15T07:30:06-03:00",
-   "atualizado_em": "2026-12-15T15:33:50-03:00",
+   "primeiro_visto_em": "2026-12-15T16:00:06-03:00",
+   "atualizado_em": "2026-12-15T16:03:47-03:00",
    "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
    "fontes": [
     {
-     "titulo": "Rio Guaimbê transborda e alaga trecho da PR-466 em Lidianópolis",
-     "veiculo": "Jornal Repórter do Vale",
-     "url": "https://jornalreporterdovale.com/rio-guaimbe-transborda-e-alaga-trecho-da-pr-466-em-lidianopolis/",
-     "publicado_rss": "2026-12-15T17:51:37+00:00",
-     "visto_em": "2026-12-15T15:30:06-03:00",
-     "evidencia": "O transbordamento do Rio Guaimbê na manhã desta terça-feira (15), deixando um trecho da Rodovia PR-466 completamente alagado"
+     "titulo": "Perigo: enxurrada deixa pedras e barro sobre ponte e trecho da Rua Panambi",
+     "veiculo": "Tribuna do Interior",
+     "url": "https://www.tribunadointerior.com.br/campo-mourao/perigo-enxurrada-deixa-pedras-e-barro-sobre-ponte-e-trecho-da-rua-panambi/",
+     "publicado_rss": "2026-12-15T18:50:00+00:00",
+     "visto_em": "2026-12-15T16:00:06-03:00",
+     "evidencia": "A enxurrada arrastou os sedimentos para o meio da via, que ficou escorregadia, tornando-se um risco para quem passa pelo local."
+    }
+   ]
+  },
+  {
+   "id": "1b2eb32782ab",
+   "secao": "agua_barragens",
+   "tipo_evento": "alerta_oficial",
+   "titulo": "Alerta vermelho de inundação do Rio Uruguai em Porto Mauá (RS)",
+   "resumo": "A Defesa Civil estadual emitiu alerta vermelho de risco muito alto de inundação do Rio Uruguai em Porto Mauá, válido até as 9h25 de 16/12. A orientação é buscar informações com a Defesa Civil municipal e, em emergência, acionar a Brigada Militar (190) ou os Bombeiros (193).",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Porto Mauá",
+   "uf": "RS",
+   "cod_ibge": "4315057",
+   "lat": -27.5919,
+   "lon": -54.6572,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Uruguai",
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-15T11:00:06-03:00",
+   "atualizado_em": "2026-12-15T16:03:42-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Porto Mauá tem alerta vermelho para inundação",
+     "veiculo": "Real News",
+     "url": "https://realnews.com.br/defesa-civil-estadual-alerta-para-risco-muito-alto-de-inundacao-do-rio-uruguai-em-porto-maua/",
+     "publicado_rss": "2026-12-15T17:46:14+00:00",
+     "visto_em": "2026-12-15T16:00:06-03:00",
+     "evidencia": "Porto Mauá está sob alerta vermelho por risco muito alto de inundação do Rio Uruguai."
     },
     {
-     "titulo": "Alagamento na PR-466 bloqueia motoristas no Distrito de Porto Ubá; veja - TNOnline",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/vale-do-ivai/alagamento-na-pr-466-bloqueia-motoristas-no-distrito-de-porto-uba-veja-1182300",
-     "publicado_rss": "2026-12-15T12:23:55+00:00",
-     "visto_em": "2026-12-15T10:00:07-03:00",
-     "evidencia": "O transbordamento do Rio Guaimbê, provocado pelas fortes chuvas, alagou um trecho da rodovia PR-466 na manhã desta terça-feira (15), no Distrito de Porto Ubá, em Lidianópolis."
-    },
+     "titulo": "Defesa Civil estadual alerta para risco muito alto de inundação do Rio Uruguai em Porto Mauá",
+     "veiculo": "Portal do Estado do Rio Grande do Sul",
+     "url": "https://estado.rs.gov.br/defesa-civil-estadual-alerta-para-risco-muito-alto-de-inundacao-do-rio-uruguai-em-porto-maua",
+     "publicado_rss": "2026-12-15T12:36:10+00:00",
+     "visto_em": "2026-12-15T11:00:06-03:00",
+     "evidencia": "A Defesa Civil estadual emitiu, nesta terça-feira (15/12), um alerta vermelho que aponta risco muito alto de inundação do Rio Uruguai em Porto Mauá."
+    }
+   ]
+  },
+  {
+   "id": "ffec139527ed",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada arrasta veículos e atinge casas em Descanso (SC)",
+   "resumo": "Forte enxurrada na manhã de segunda-feira (14) em Descanso causou alagamentos, deslizamento de terra e arrastou veículos após a elevação do rio Macaco Branco. Uma oficina e ao menos duas residências foram atingidas, e uma delas apresenta risco estrutural.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Descanso",
+   "uf": "SC",
+   "cod_ibge": "4204905",
+   "lat": -26.8584,
+   "lon": -53.4793,
+   "localizacao": "município",
+   "corpo_hidrico": "rio Macaco Branco",
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T16:00:06-03:00",
+   "atualizado_em": "2026-12-15T16:03:36-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
     {
-     "titulo": "LIDIANÓPOLIS – Rio Guaimbê transborda e água toma conta da PR-466",
-     "veiculo": "blog do berimbau",
-     "url": "https://blogdoberimbau.com/lidianopolis-rio-guaimbe-transborda-e-agua-toma-conta-da-pr-466/",
-     "publicado_rss": "2026-12-15T10:10:09+00:00",
-     "visto_em": "2026-12-15T07:30:06-03:00",
-     "evidencia": "Por conta das fortes chuvas, o Rio Guaimbê voltou a transbordar, fazendo com que um grande volume de água tomasse conta da rodovia."
+     "titulo": "Enxurrada arrasta veículos e deixa casas em risco em Descanso, no Oeste de Santa Catarina",
+     "veiculo": "www.ojanelao.com.br",
+     "url": "https://www.ojanelao.com.br/enxurrada-arrasta-veiculos-e-deixa-casas-em-risco-em-descanso-no-oeste-de-santa-catarina/",
+     "publicado_rss": "2026-12-15T18:39:06+00:00",
+     "visto_em": "2026-12-15T16:00:06-03:00",
+     "evidencia": "Uma forte enxurrada atingiu o município de Descanso, no Extremo-Oeste de Santa Catarina, na manhã desta segunda-feira (14/12), deixando um rastro de destruction e prejuízos em diferentes pontos da cidade."
     }
    ]
   },
@@ -8430,14 +8801,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-15T09:00:07-03:00",
-   "atualizado_em": "2026-12-15T15:33:45-03:00",
+   "atualizado_em": "2026-12-15T16:03:22-03:00",
    "outros_locais": null,
-   "n_fontes": 9,
-   "n_veiculos": 9,
+   "n_fontes": 10,
+   "n_veiculos": 10,
    "fonte_unica": false,
-   "com_evidencia": 9,
-   "com_texto": 9,
+   "com_evidencia": 10,
+   "com_texto": 10,
    "fontes": [
+    {
+     "titulo": "Imagens do carro arrastado pela força da água e casal pedindo socorro em Arapuã",
+     "veiculo": "blog do berimbau",
+     "url": "https://blogdoberimbau.com/urgente-imagens-do-carro-arrastado-pela-forca-da-agua-e-casal-pedindo-socorro-em-arapua/",
+     "publicado_rss": "2026-12-15T17:17:14+00:00",
+     "visto_em": "2026-12-15T16:00:06-03:00",
+     "evidencia": "O grande volume de água tomou conta da pista, impedindo completamente a passagem de veículos e causando preocupação entre moradores e motoristas que utilizam a rodovia."
+    },
     {
      "titulo": "Casal de Paranavaí é arrastado por correnteza durante enchente e resgatado em Arapuã",
      "veiculo": "Portal da Cidade - Paranavaí / PR",
@@ -8509,6 +8888,69 @@
      "publicado_rss": "2026-12-15T11:37:00+00:00",
      "visto_em": "2026-12-15T09:00:07-03:00",
      "evidencia": "A cheia do Rio Bulha mobilizou moradores e equipes de socorro na Rodovia Antônio Kurten, que interliga Arapuã e Ivaiporã, nesta terça-feira (15 de dezembro de 2026)."
+    }
+   ]
+  },
+  {
+   "id": "b686ca7952d8",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Guaimbê transborda e inunda a PR-466 em Lidianópolis (PR)",
+   "resumo": "O Rio Guaimbê transbordou na manhã de terça-feira (15) após fortes chuvas e cobriu a PR-466, perto do posto da PRE no distrito de Porto Ubá. Motoristas não conseguiram passar, e equipes da PRE e do DER avaliavam o local.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Lidianópolis",
+   "uf": "PR",
+   "cod_ibge": "4113429",
+   "lat": -24.0862,
+   "lon": -51.639,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Guaimbê",
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T07:30:06-03:00",
+   "atualizado_em": "2026-12-15T15:33:50-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Rio Guaimbê transborda e alaga trecho da PR-466 em Lidianópolis",
+     "veiculo": "Jornal Repórter do Vale",
+     "url": "https://jornalreporterdovale.com/rio-guaimbe-transborda-e-alaga-trecho-da-pr-466-em-lidianopolis/",
+     "publicado_rss": "2026-12-15T17:51:37+00:00",
+     "visto_em": "2026-12-15T15:30:06-03:00",
+     "evidencia": "O transbordamento do Rio Guaimbê na manhã desta terça-feira (15), deixando um trecho da Rodovia PR-466 completamente alagado"
+    },
+    {
+     "titulo": "Alagamento na PR-466 bloqueia motoristas no Distrito de Porto Ubá; veja - TNOnline",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/vale-do-ivai/alagamento-na-pr-466-bloqueia-motoristas-no-distrito-de-porto-uba-veja-1182300",
+     "publicado_rss": "2026-12-15T12:23:55+00:00",
+     "visto_em": "2026-12-15T10:00:07-03:00",
+     "evidencia": "O transbordamento do Rio Guaimbê, provocado pelas fortes chuvas, alagou um trecho da rodovia PR-466 na manhã desta terça-feira (15), no Distrito de Porto Ubá, em Lidianópolis."
+    },
+    {
+     "titulo": "LIDIANÓPOLIS – Rio Guaimbê transborda e água toma conta da PR-466",
+     "veiculo": "blog do berimbau",
+     "url": "https://blogdoberimbau.com/lidianopolis-rio-guaimbe-transborda-e-agua-toma-conta-da-pr-466/",
+     "publicado_rss": "2026-12-15T10:10:09+00:00",
+     "visto_em": "2026-12-15T07:30:06-03:00",
+     "evidencia": "Por conta das fortes chuvas, o Rio Guaimbê voltou a transbordar, fazendo com que um grande volume de água tomasse conta da rodovia."
     }
    ]
   },
@@ -8683,268 +9125,6 @@
      "publicado_rss": "2026-12-15T17:32:32+00:00",
      "visto_em": "2026-12-15T15:00:07-03:00",
      "evidencia": "O Sanep detectou um aumento na quantidade de algas na área de captação de água bruta da Estação de Tratamento de Água (ETA) Santa Bárbara, na manhã desta terça-feira (15), quando a unidade teve seu funcionamento interrompido."
-    }
-   ]
-  },
-  {
-   "id": "81b95abbf2ce",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva forte provoca alagamentos e enxurradas em Campo Grande (MS)",
-   "resumo": "Chuva forte na manhã de 15/12 causou pontos de alagamento em diferentes bairros de Campo Grande, com enxurrada na Avenida Gunter Hans, onde uma ambulância do SAMU ficou presa na água. A cidade está sob alerta de tempestade do Inmet.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Campo Grande",
-   "uf": "MS",
-   "cod_ibge": "5002704",
-   "lat": -20.9136,
-   "lon": -54.2495,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-15T13:30:06-03:00",
-   "atualizado_em": "2026-12-15T15:04:42-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Vídeo: Com bairros castigados pelas chuvas, Adriane pede reforço de máquinas a Riedel para recuperar Campo Grande",
-     "veiculo": "A Onça",
-     "url": "https://www.aonca.com.br/video-com-bairros-castigados-pelas-chuvas-adriane-pede-reforco-de-maquinas-a-riedel-para-recuperar-campo-grande/",
-     "publicado_rss": "2026-12-15T17:35:53+00:00",
-     "visto_em": "2026-12-15T15:00:07-03:00",
-     "evidencia": "O volume concentrado de precipitação provocou enxurradas, abertura de crateras e agravamento das condições de trafegabilidade em diferentes regiões da cidade."
-    },
-    {
-     "titulo": "Chuva forte atinge Campo Grande e provoca alagamentos em várias regiões",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/chuva-forte-atinge-campo-grande-e-provoca-alagamentos-em-varias-regioes/",
-     "publicado_rss": "2026-12-15T16:20:35+00:00",
-     "visto_em": "2026-12-15T13:30:06-03:00",
-     "evidencia": "Uma forte chuva atingiu Campo Grande durante a manhã dessa terça-feira (15), provocando pontos de alagamentos em diferentes bairros."
-    }
-   ]
-  },
-  {
-   "id": "2611fe3c709a",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada interdita BR-163 e MS-141 e isola Naviraí (MS)",
-   "resumo": "A enxurrada deixou Naviraí isolada, com a BR-163 (km 117) e a MS-141 interditadas, e dois pacientes foram transferidos de avião em 13/12. A cidade tem ruas com buracos e erosão, mas sem registro de alagamento em residências.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Naviraí",
-   "uf": "MS",
-   "cod_ibge": "5005707",
-   "lat": -23.0225,
-   "lon": -54.0257,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 5,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-10T07:30:05-03:00",
-   "atualizado_em": "2026-12-15T15:04:07-03:00",
-   "outros_locais": null,
-   "n_fontes": 21,
-   "n_veiculos": 14,
-   "fonte_unica": false,
-   "com_evidencia": 21,
-   "com_texto": 20,
-   "fontes": [
-    {
-     "titulo": "Jornal Midiamax. . Ainda isolada, Naviraí, a 359 quilômetros de Campo Grande, enfrenta os impactos da cheia do Rio Amambai. Com a BR-163 encoberta pelas águas, moradores passaram a utilizar barcos como alternativa para atravessar a região alagada e manter a comunicação com municípios vizinhos.\n\nImagens registradas pelo professor de artes Juliano Ferreira mostram a dimensão da inundação, que transformou pastagens em extensas áreas alagadas e encobriu parte da rodovia. Na manhã desta terça-feira (15), ele percorreu a região entre Naviraí e Itaquiraí para registrar a situação.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/ainda-isolada-navira%C3%AD-a-359-quil%C3%B4metros-de-campo-grande-enfrenta-os-impactos-da/1727863042463759/",
-     "publicado_rss": "2026-12-15T17:09:03+00:00",
-     "visto_em": "2026-12-15T15:00:07-03:00",
-     "evidencia": "Com a BR-163 encoberta pelas águas, moradores passaram a utilizar barcos como alternativa para atravessar a região alagada e manter a comunicação com municípios vizinhos."
-    },
-    {
-     "titulo": "Naviraí deixa o isolamento após liberação da Motiva Pantanal de trechos da BR-163",
-     "veiculo": "Região News",
-     "url": "https://www.regiaonews.com.br/transito/navirai-deixa-o-isolamento-apos-liberacao-da-motiva-pantanal-de-trechos-da-br-163",
-     "publicado_rss": "2026-12-15T11:39:00+00:00",
-     "visto_em": "2026-12-15T10:30:06-03:00",
-     "evidencia": "A situação continua crítica na saída sul de Naviraí, em direção a Itaquiraí, onde o transbordamento do Rio Amambai mantém trechos da BR-163 submersos."
-    },
-    {
-     "titulo": "Dilúvio: Chuva causa novo bloqueio na BR-163 e volta a isolar Naviraí",
-     "veiculo": "Ponta Porã Informa",
-     "url": "https://www.pontaporainforma.com.br/chuva-causa-novo-bloqueio-na-br-163-e-volta-a-isolar-navirai/",
-     "publicado_rss": "2026-12-15T13:23:39+00:00",
-     "visto_em": "2026-12-15T10:30:06-03:00",
-     "evidencia": "Com a BR-163 novamente bloqueada e a MS-489 fechada para caminhões, Naviraí volta a enfrentar o risco de desabastecimento, já que a MS-141 e a chamada Estrada da Balsinha, outras vias de acesso, também estão interditadas para por conta das chuvas sem precedentes que atingiram a região desde sexta-feira (11)"
-    },
-    {
-     "titulo": "Chuvas travam rodovias no sul e deixam desabrigados no oeste",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/15/chuvas-travam-rodovias-no-sul-e-deixam-desabrigados-no-oeste.html",
-     "publicado_rss": "2026-12-15T11:51:00+00:00",
-     "visto_em": "2026-12-15T09:00:07-03:00",
-     "evidencia": "Além de Naviraí, Miranda é outra cidade que sofre com o alto volume de chuva."
-    },
-    {
-     "titulo": "Naviraí sai do isolamento, mas BR-163 segue debaixo d’água ao sul",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/14/navirai-sai-do-isolamento-mas-br-163-segue-debaixo-dagua-ao-sul.html",
-     "publicado_rss": "2026-12-14T23:28:00+00:00",
-     "visto_em": "2026-12-14T21:00:06-03:00",
-     "evidencia": "Trecho da BR-163 permanece submerso pelas águas do Rio Amambai, em Naviraí, e segue sem previsão de reabertura."
-    },
-    {
-     "titulo": "BR-163 é liberada em Juti e Caarapó, e Naviraí sai do isolamento",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/14/br-163-e-liberada-em-juti-e-caarapo-e-navirai-sai-do-isolamento.html",
-     "publicado_rss": "2026-12-14T23:09:00+00:00",
-     "visto_em": "2026-12-14T20:30:06-03:00",
-     "evidencia": "As pontes sobre o Rio Amambai e suas várzeas continuam embaixo d'água, e não há previsão de liberação desse trecho."
-    },
-    {
-     "titulo": "Com acessos parcialmente comprometidos, Naviraí enfrenta risco de desabastecimento",
-     "veiculo": "Região News",
-     "url": "https://www.regiaonews.com.br/geral/com-acessos-parcialmente-comprometidos-navirai-enfrenta-risco-de-desabastecimento",
-     "publicado_rss": "2026-12-14T20:28:00+00:00",
-     "visto_em": "2026-12-14T18:30:07-03:00",
-     "evidencia": "Rio Amambai continuava subindo nesta segunda-feira e unça estrada de acesso, a MS-489, não permitia a passagem de caminhões."
-    },
-    {
-     "titulo": "Com a BR-163 debaixo d'água, Naviraí depende de desvio de 100 km e teme falta de produtos",
-     "veiculo": "Jornal O Sul-Mato-Grossense",
-     "url": "https://osulmatogrossense.com.br/noticia/41403/com-a-br-163-debaixo-d-agua-navirai-depende-de-desvio-de-100-km-e-teme-falta-de-produtos",
-     "publicado_rss": "2026-12-14T20:32:51+00:00",
-     "visto_em": "2026-12-14T18:00:06-03:00",
-     "evidencia": "Desde sábado (12), a cheia do Rio Amambai cobre a BR-163 no km 117."
-    },
-    {
-     "titulo": "Mais um rio pode transbordar na BR-163 em MS; concessionária monitora",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/14/mais-um-rio-pode-transbordar-na-br-163-em-ms-concessionaria-monitora.html",
-     "publicado_rss": "2026-12-14T20:39:00+00:00",
-     "visto_em": "2026-12-14T18:00:06-03:00",
-     "evidencia": "O Rio Amambai e outras duas vazantes transbordaram nas três pontes do complexo e também nos aterros construídos sobre as várzeas do rio."
-    },
-    {
-     "titulo": "Com nível do Rio Amambai em elevação, BR-163 segue bloqueada em Naviraí",
-     "veiculo": "A Gazeta News",
-     "url": "https://www.agazetanews.com.br/2026/12/14/com-nivel-do-rio-amambai-em-elevacao-br-163-segue-bloqueada-em-navirai/",
-     "publicado_rss": "2026-12-14T20:53:15+00:00",
-     "visto_em": "2026-12-14T18:00:06-03:00",
-     "evidencia": "Em alguns trechos, a rodovia está com mais de um metro de água sobre a pista e, por volta das 15 horas desta segunda-feira, o nível já atingia a cabeceira da terceira ponte."
-    },
-    {
-     "titulo": "Governo de MS mobiliza kits de emergência para vítimas das chuvas",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/14/governo-de-ms-mobiliza-kits-de-emergencia-para-vitimas-das-chuvas.html",
-     "publicado_rss": "2026-12-14T20:23:00+00:00",
-     "visto_em": "2026-12-14T17:30:07-03:00",
-     "evidencia": "Em Naviraí, município com aproximadamente 53,3 mil habitantes, o transbordamento do Rio Amambai e os danos na BR-163 e na MS-141 deixaram a cidade praticamente isolada."
-    },
-    {
-     "titulo": "Naviraí enfrenta risco de desabastecimento após cheia do Rio Amambai",
-     "veiculo": "Ponta Porã Informa",
-     "url": "https://www.pontaporainforma.com.br/navirai-enfrenta-risco-de-esgotamento/",
-     "publicado_rss": "2026-12-14T19:30:00+00:00",
-     "visto_em": "2026-12-14T17:00:06-03:00",
-     "evidencia": "Com acesso somente para veículos leves desde o último sábado, os cerca de 53 mil moradores da cidade de Naviraí, no sul de Mato Grosso do Sul, correm sério risco de sofrer desabastecimento ao longo desta semana"
-    },
-    {
-     "titulo": "Rio Amambai continua subindo e agrava situação da BR-163 em Naviraí",
-     "veiculo": "Fátima News",
-     "url": "https://www.fatimanews.com.br/cidades/rio-amambai-continua-subindo-e-agrava-situacao-da-br-163-em-navirai/1008847/",
-     "publicado_rss": "2026-12-14T18:19:29+00:00",
-     "visto_em": "2026-12-14T15:30:06-03:00",
-     "evidencia": "em alguns trechos a rodovia está mais de um metro sob a água e por volta das 10 horas desta segunda-feira o nível já atingia a cabeceira da terceira ponte."
-    },
-    {
-     "titulo": "Parcialmente isolada, Naviraí vive temor do desabastecimento",
-     "veiculo": "Fátima News",
-     "url": "https://www.fatimanews.com.br/cidades/parcialmente-isolada-navirai-vive-temor-do-desabastecimento/1008875/",
-     "publicado_rss": "2026-12-14T17:57:51+00:00",
-     "visto_em": "2026-12-14T15:00:06-03:00",
-     "evidencia": "Com acesso somente para veículos leves desde o último sábado, os cerca de 53 mil moradores da cidade de Naviraí, no sul de Mato Grosso do Sul, correm sério risco de sofrer desabastecimento ao longo desta semana"
-    },
-    {
-     "titulo": "Obras emergenciais na BR-163 avançam para a liberação da pista",
-     "veiculo": "MS em Foco",
-     "url": "https://msemfoco.com.br/noticia/7173/obras-emergenciais-na-br-163-avancam-para-a-liberacao-da-pistan",
-     "publicado_rss": "2026-12-14T16:05:00+00:00",
-     "visto_em": "2026-12-14T14:30:06-03:00",
-     "evidencia": "O volume de chuva causou erosão no pavimento nos dois sentidos e manteve a pista alagada, agravada pela elevação do nível do Rio Amambai, que invadiu a rodovia no km 116."
-    },
-    {
-     "titulo": "Com previsão de chuva recorde, MS tem 12 interdições totais e cinco pontos de atenção",
-     "veiculo": "O Jacaré",
-     "url": "https://www.ojacare.com.br/2026/12/14/com-previsao-de-chuva-recorde-ms-tem-12-interdicoes-totais-e-cinco-pontos-de-atencao/",
-     "publicado_rss": "2026-12-14T14:24:15+00:00",
-     "visto_em": "2026-12-14T13:00:05-03:00",
-     "evidencia": "Ao todo, 22 cidades do Estado possuem decretos de situação de emergência por conta de estragos provocados pelas chuvas das últimas semanas."
-    },
-    {
-     "titulo": "Temporais isolam cidades, destroem estradas e colocam Mato Grosso do Sul em alerta",
-     "veiculo": "Portal Água Clara MS",
-     "url": "https://www.aguaclarams.com.br/artigo/temporais-isolam-cidades-destroem-estradas-e-colocam-mato-grosso-do-sul-em-alerta",
-     "publicado_rss": "2026-12-14T12:44:42+00:00",
-     "visto_em": "2026-12-14T10:00:05-03:00",
-     "evidencia": "Neste domingo (13), Naviraí chegou a ficar completamente isolada por via terrestre."
-    },
-    {
-     "titulo": "Motorista se arrisca na travessia em trecho alagado da BR-163 entre Naviraí e Itaquiraí (Vídeo)",
-     "veiculo": "TáNaMídia Naviraí",
-     "url": "https://www.tanamidianavirai.com.br/noticia/66470/motorista-se-arrisca-na-travessia-em-trecho-alagado-da-br-163-entre-navirai-e-itaquirai-video",
-     "publicado_rss": "2026-12-13T20:30:00+00:00",
-     "visto_em": "2026-12-13T18:00:06-03:00",
-     "evidencia": "a cheia do Rio Amambai fez com que as águas avançassem sobre a pista, formando uma lâmina d'água barrenta e com forte correnteza."
-    },
-    {
-     "titulo": "Pacientes são transferidos de avião após chuva destruir rodovias e isolar cidade de MS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/pacientes-sao-transferidos-de-aviao-apos-chuva-destruir-rodovias-e-isolar-cidade-de-ms.ghtml",
-     "publicado_rss": "2026-12-13T17:16:38+00:00",
-     "visto_em": "2026-12-13T14:30:07-03:00",
-     "evidencia": "Dois pacientes que estavam internados no hospital de Naviraí, no sul de Mato Grosso do Sul, foram transferidos de avião para outras unidades de saúde do estado neste domingo (13)."
-    },
-    {
-     "titulo": "Fortes chuvas causam alagamentos e interditam totalmente quatro trechos da BR-163 em MS",
-     "veiculo": "Hoje Cidades",
-     "url": "https://hojecidades.com.br/fortes-chuvas-causam-alagamentos-e-interditam-totalmente-quatro-trechos-da-br-163-em-ms/",
-     "publicado_rss": "2026-12-12T18:51:13+00:00",
-     "visto_em": "2026-12-12T16:00:06-03:00",
-     "evidencia": "O trânsito na BR-163 está totalmente interditado em quatro pontos da região sul de Mato Grosso do Sul devido a alagamentos provocados pelas fortes chuvas."
-    },
-    {
-     "titulo": "Estrada NV-28 é interditada em Naviraí depois que chuva rompe aterro na zona rural",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/navirai-estrada-nv-28-interditada-chuva-aterro/",
-     "publicado_rss": "2026-12-10T10:09:10+00:00",
-     "visto_em": "2026-12-10T07:30:05-03:00",
-     "evidencia": "A enxurrada rompeu o aterro da pista no trecho entre as fazendas Novo Rumo e Santa Umbelina, abriu uma cratera e danificou as tubulações de drenagem."
     }
    ]
   },
@@ -9881,69 +10061,6 @@
      "publicado_rss": "2026-12-06T20:36:00+00:00",
      "visto_em": "2026-12-06T18:30:03-03:00",
      "evidencia": null
-    }
-   ]
-  },
-  {
-   "id": "46dce71faac3",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Temporal derruba energia e interrompe captação de água em Limeira (SP)",
-   "resumo": "Após chuva de 110 mm em menos de seis horas em 14/12, a falta de energia interrompeu por cerca de dez horas a captação e a produção da ETA Parque Hipólito, segundo a BRK. A captação foi retomada às 8h50 de 15/12, com abastecimento voltando gradualmente e quatro unidades de saúde sem água.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Limeira",
-   "uf": "SP",
-   "cod_ibge": "3526902",
-   "lat": -22.5985,
-   "lon": -47.3637,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-15T12:00:05-03:00",
-   "atualizado_em": "2026-12-15T13:36:39-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Atendimentos em unidades de saúde de Limeira são afetados por conta do temporal",
-     "veiculo": "Rápido no Ar",
-     "url": "https://rapidonoar.com.br/atendimentos-em-unidades-de-saude-de-limeira-sao-afetados-por-conta-do-temporal/",
-     "publicado_rss": "2026-12-15T15:37:42+00:00",
-     "visto_em": "2026-12-15T13:30:06-03:00",
-     "evidencia": "a captação de água ficou comprometida por aproximadamente dez horas, o que levou à interrupção da produção na Estação de Tratamento de Água (ETA), no Parque Hipólito"
-    },
-    {
-     "titulo": "Chuvas em Limeira afetam equipamentos e abastecimento de água em unidades de saúde",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/91564/chuvas-em-limeira-afetam-equipamentos-e-abastecimento-de-agua-em-unidades-de-saude",
-     "publicado_rss": "2026-12-15T15:46:54+00:00",
-     "visto_em": "2026-12-15T13:00:07-03:00",
-     "evidencia": "Quatro unidades da rede municipal de saúde estão sem abastecimento de água e com reservatórios esgotados"
-    },
-    {
-     "titulo": "Centro de Saúde Bucal de Limeira suspende consultas por falta de água",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/91543/centro-de-saude-bucal-de-limeira-suspende-consultas-por-falta-de-agua",
-     "publicado_rss": "2026-12-15T14:37:54+00:00",
-     "visto_em": "2026-12-15T12:00:05-03:00",
-     "evidencia": "O problema é decorrente da falta de energia elétrica na Estação Elevatória de Água Mercedes, ocorrida desde as 22h30 de segunda-feira (14)."
     }
    ]
   },
@@ -11095,53 +11212,6 @@
      "publicado_rss": "2026-12-15T01:11:41+00:00",
      "visto_em": "2026-12-15T07:00:07-03:00",
      "evidencia": "foram registrados pontos de alagamento na Avenida Padre Nelson e na Rua São Lourenço."
-    }
-   ]
-  },
-  {
-   "id": "1b2eb32782ab",
-   "secao": "agua_barragens",
-   "tipo_evento": "alerta_oficial",
-   "titulo": "Alerta vermelho de inundação do Rio Uruguai em Porto Mauá (RS)",
-   "resumo": "A Defesa Civil estadual emitiu alerta vermelho de risco muito alto de inundação do Rio Uruguai em Porto Mauá, válido até as 9h25 de 16/12. A orientação é buscar informações com a Defesa Civil municipal e, em emergência, acionar a Brigada Militar (190) ou os Bombeiros (193).",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Porto Mauá",
-   "uf": "RS",
-   "cod_ibge": "4315057",
-   "lat": -27.5919,
-   "lon": -54.6572,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Uruguai",
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-15T11:00:06-03:00",
-   "atualizado_em": "2026-12-15T11:06:07-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Defesa Civil estadual alerta para risco muito alto de inundação do Rio Uruguai em Porto Mauá",
-     "veiculo": "Portal do Estado do Rio Grande do Sul",
-     "url": "https://estado.rs.gov.br/defesa-civil-estadual-alerta-para-risco-muito-alto-de-inundacao-do-rio-uruguai-em-porto-maua",
-     "publicado_rss": "2026-12-15T12:36:10+00:00",
-     "visto_em": "2026-12-15T11:00:06-03:00",
-     "evidencia": "A Defesa Civil estadual emitiu, nesta terça-feira (15/12), um alerta vermelho que aponta risco muito alto de inundação do Rio Uruguai em Porto Mauá."
     }
    ]
   },
@@ -14314,93 +14384,6 @@
    ]
   },
   {
-   "id": "2ac3b0f0644b",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada destrói MS-475 e isola Novo Horizonte do Sul (MS) sem energia",
-   "resumo": "Temporal com quase 300 mm destruiu a MS-475, único acesso pavimentado a Novo Horizonte do Sul, que está isolada e sem energia há 24h, e a prefeitura iniciou racionamento de água. Trecho da MS-141 também foi arrastado após rompimento de represa; não há decreto de emergência até o momento.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Novo Horizonte do Sul",
-   "uf": "MS",
-   "cod_ibge": "5006259",
-   "lat": -22.603,
-   "lon": -53.7819,
-   "localizacao": "município",
-   "corpo_hidrico": "rio próximo a Ivinhema; represa citada na MS-141",
-   "data_evento": "2026-12-12",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-12T14:30:06-03:00",
-   "atualizado_em": "2026-12-14T08:35:29-03:00",
-   "outros_locais": null,
-   "n_fontes": 6,
-   "n_veiculos": 6,
-   "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Chuvas deixam Novo Horizonte do Sul praticamente isolada e provocam prejuízos",
-     "veiculo": "Hojemais.com.br",
-     "url": "https://www.hojemais.com.br/tres-lagoas/noticia/cotidiano/chuvas-deixam-novo-horizonte-do-sul-praticamente-isolada-e-provocam-prejuizos",
-     "publicado_rss": "2026-12-14T10:13:00+00:00",
-     "visto_em": "2026-12-14T08:30:06-03:00",
-     "evidencia": "Os danos provocados pelas chuvas continuam exigindo intervenções para recuperar os acessos e a infraestrutura local ."
-    },
-    {
-     "titulo": "Rodovias do MS ainda tem sete interdições e cinco pontos de alerta",
-     "veiculo": "MS em Foco",
-     "url": "https://msemfoco.com.br/noticia/7116/rodovias-do-ms-ainda-tem-sete-interdicoes-e-cinco-pontos-de-alerta",
-     "publicado_rss": "2026-12-14T01:59:00+00:00",
-     "visto_em": "2026-12-14T07:30:07-03:00",
-     "evidencia": "Na MS-475, o tráfego está totalmente interrompido nas proximidades do km 55, em Novo Horizonte do Sul, após o desabamento da pista."
-    },
-    {
-     "titulo": "Chuvas mantêm seis pontos de interdição e outros cinco trechos de risco nas rodovias de MS",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/13/rodovias-interditadas-ms-chuvas-domingo-13-dezembro-2/",
-     "publicado_rss": "2026-12-13T16:30:00+00:00",
-     "visto_em": "2026-12-13T14:00:05-03:00",
-     "evidencia": "onde o desabamento de parte da rodovia comprometeu a ligação com o município."
-    },
-    {
-     "titulo": "Energia é restabelecida e desvio tira Novo Horizonte do Sul do isolamento",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/energia-e-restabelecida-e-desvio-tira-novo-horizonte-do-sul-do-isolamento",
-     "publicado_rss": "2026-12-13T13:43:00+00:00",
-     "visto_em": "2026-12-13T11:00:06-03:00",
-     "evidencia": "a interrupção do fornecimento de energia comprometeu o abastecimento de água, obrigando a administração municipal a adotar o racionamento."
-    },
-    {
-     "titulo": "NOVO HORIZONTE DO SUL: Rompimento de estradas impede até chegada de gerador a hospital",
-     "veiculo": "Bonito Informa",
-     "url": "https://www.bonitoinforma.com.br/politica/novo-horizonte-do-sul-rompimento-de-estradas-impede-ate-chegada-de-gerador-a-hospital/1008359/",
-     "publicado_rss": "2026-12-13T01:00:00+00:00",
-     "visto_em": "2026-12-12T23:00:06-03:00",
-     "evidencia": "A cidade, segue isolada, sem energia e com racionamento de água."
-    },
-    {
-     "titulo": "Enxurrada destrói mais 3 rodovias em MS e isola Novo Horizonte do Sul",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/12/enxurrada-destroi-mais-3-rodovias-em-ms-e-isola-novo-horizonte-do-sul.html",
-     "publicado_rss": "2026-12-12T17:19:00+00:00",
-     "visto_em": "2026-12-12T14:30:06-03:00",
-     "evidencia": "O município está totalmente sem energia, e apenas na manhã deste sábado conseguiu acessar uma rede de internet via Starlink para acionar auxílio e ao Governo."
-    }
-   ]
-  },
-  {
    "id": "718cbead99f0",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -15031,226 +15014,6 @@
    ]
   },
   {
-   "id": "f370f71e00aa",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rios de MS passam das cotas de alerta e emergência, com Miranda a 729 cm",
-   "resumo": "Boletim do Imasul de 9 de dezembro aponta o Rio Miranda a 729 cm, acima da cota de emergência de 700 cm, e os rios Aquidauana, Pardo e Taquari acima da cota de alerta ou perto dela. O Rio Dourados está a 390 cm, perto da cota de emergência de 400 cm, e o Cemtec prevê continuidade de temporais.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": null,
-   "uf": "MS",
-   "cod_ibge": null,
-   "lat": -21.1878,
-   "lon": -54.4729,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "Rio Miranda",
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-10T07:00:04-03:00",
-   "atualizado_em": "2026-12-12T16:02:12-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Rio Miranda ultrapassa cota de emergência e volta a subir em MS",
-     "veiculo": "Campo Grande News",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdVQ4SkN1TVhHMjcwVy1jblo0VTAzTl9aYjRqNjRHSnNNTHdXZ1hiWUREU3hwbG5HLW02T094ek9VRGdrODhQNnlDbmxtcmd0eDVPNGhfekUzRGR2b0ZnVU1MLWhMSWduMWNCWjRlSmd4aVFNT3Zjc2dFSndBcFRVNmxQRHZoMjRUbWNvYkNkTE5ZckUtTktuMk54dWxuc19Dak9VWmc2RUY4a3NwU2RlUVJB?oc=5",
-     "publicado_rss": "2026-12-12T18:36:00+00:00",
-     "visto_em": "2026-12-12T16:00:06-03:00",
-     "evidencia": "Rio Miranda ultrapassa cota de emergência e volta a subir em MS"
-    },
-    {
-     "titulo": "Rio Miranda permanece acima da cota de emergência e outros três rios preocupam em MS",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/11/rio-miranda-cota-emergencia-nivel-rios-ms/",
-     "publicado_rss": "2026-12-11T21:35:40+00:00",
-     "visto_em": "2026-12-11T19:00:03-03:00",
-     "evidencia": "O Rio Miranda permanece 20 centímetros acima da cota de emergência, apesar da redução registrada nos últimos dias."
-    },
-    {
-     "titulo": "Rios de MS seguem em alerta e rio Miranda permanece acima da cota de emergência",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/rios-ms-seguem-alerta-rio-miranda-permanece-acima-cota-emergencia/",
-     "publicado_rss": "2026-12-11T17:10:00+00:00",
-     "visto_em": "2026-12-11T16:30:07-03:00",
-     "evidencia": "Rios de MS seguem em alerta e rio Miranda permanece acima da cota de emergência"
-    },
-    {
-     "titulo": "Níveis dos rios em MS sobem e geram alerta para inundações e alagamentos",
-     "veiculo": "Mauá Agora",
-     "url": "https://mauaagora.com.br/2026/12/09/niveis-dos-rios-em-ms-sobem-e-geram-alerta-para-inundacoes-e-alagamentos/",
-     "publicado_rss": "2026-12-10T01:06:40+00:00",
-     "visto_em": "2026-12-10T07:00:04-03:00",
-     "evidencia": "Rio Miranda: Registrou 729 centímetros, superando a cota de emergência, que é de 700 centímetros."
-    }
-   ]
-  },
-  {
-   "id": "d6c548b06ca2",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água em bairros e povoados de Girau do Ponciano (AL) leva prefeitura a cobrar a Casal",
-   "resumo": "Moradores de bairros urbanos e povoados de Girau do Ponciano relatam falta frequente de água desde agosto, com casos de até sete dias sem abastecimento. A prefeitura vai convocar audiência pública contra a Casal e envia caminhões-pipa diariamente à zona rural, que tem emergência decretada desde setembro.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Girau do Ponciano",
-   "uf": "AL",
-   "cod_ibge": "2702900",
-   "lat": -9.7933,
-   "lon": -36.8501,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-10",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-12T15:30:05-03:00",
-   "atualizado_em": "2026-12-12T15:33:21-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Prefeitura exige responsabilidade da Casal por falta de água em Girau",
-     "veiculo": "Jornal Extra Alagoas",
-     "url": "https://ojornalextra.com.br/noticias/alagoas/2026/12/134594-prefeitura-exige-responsabilidade-da-casal-por-falta-de-agua-em-girau",
-     "publicado_rss": "2026-12-12T18:01:00+00:00",
-     "visto_em": "2026-12-12T15:30:05-03:00",
-     "evidencia": "Bairros da zona urbana e povoados que já recebem água encanada estão há meses sem acesso ao líquido e pedem uma solução para o caso."
-    }
-   ]
-  },
-  {
-   "id": "c2f03284bb1b",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Paraguai atinge 6,17 m em Porto Murtinho e alaga obras da rota bioceânica",
-   "resumo": "O Rio Paraguai amanheceu com 6,17 metros em Porto Murtinho (MS), maior nível em sete anos, e invade a área das obras de acesso à ponte da rota bioceânica, com máquinas e caminhões ilhados. O Dnit interrompeu a terraplanagem, com retomada prevista só para março.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Porto Murtinho",
-   "uf": null,
-   "cod_ibge": null,
-   "lat": null,
-   "lon": null,
-   "localizacao": "sem localização",
-   "corpo_hidrico": "Rio Paraguai",
-   "data_evento": "2026-12-12",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-12T15:30:05-03:00",
-   "atualizado_em": "2026-12-12T15:33:07-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Cheia do Rio Paraguai deve atrasar ainda mais obra da rota bioceânica",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/12/cheia-do-rio-paraguai-deve-atrasar-novamente-obra-da-rota-bioceanica.html",
-     "publicado_rss": "2026-12-12T18:00:00+00:00",
-     "visto_em": "2026-12-12T15:30:05-03:00",
-     "evidencia": "O nível do Rio Paraguai em Porto Murtinho subiu mais 16 centímetros nas últimas 24 horas e neste sábado amanheceu com 6,17 metros, o maior nível nos últimos sete anos."
-    }
-   ]
-  },
-  {
-   "id": "ab51399c4177",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva de mais de 200 mm causa transbordamentos e isolamento rural em Três Passos (RS)",
-   "resumo": "Chuvas acima de 200 mm causaram transbordamento de rios, problemas de drenagem e obstrução de vias rurais em Três Passos, e parte da cidade ficou sem energia. O município decidiu encaminhar decreto de situação de emergência Nível II, ainda dependente de laudos técnicos.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Três Passos",
-   "uf": "RS",
-   "cod_ibge": "4321907",
-   "lat": -27.441,
-   "lon": -53.9293,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-15T08:00:06-03:00",
-   "atualizado_em": "2026-12-15T15:34:13-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Três Passos encaminhará decreto de Situação de Emergência após chuvas superiores a 200 milímetros",
-     "veiculo": "Sistema Província de Comunicação",
-     "url": "https://www.clicportela.com.br/noticia/185350/tres-passos-encaminhara-decreto-de-situacao-de-emergencia-apos-chuvas-superiores-a-200-milimetros",
-     "publicado_rss": "2026-12-15T17:50:31+00:00",
-     "visto_em": "2026-12-15T15:30:06-03:00",
-     "evidencia": "Em Três Passos, os acumulados de chuva ultrapassaram os 200 milímetros, provocando transbordamentos de rios e cursos d'água, problemas nos sistemas de drenagem, entupimento de bueiros e obstruções em estradas e vias rurais."
-    },
-    {
-     "titulo": "Três Passos encaminhará situação de emergência após chuvas superiores a 200 mm",
-     "veiculo": "Três Passos News",
-     "url": "https://trespassosnews.com.br/cidade/tres-passos-encaminhara-situacao-de-emergencia-apos-chuvas-superiores-a-200-mm/",
-     "publicado_rss": "2026-12-15T10:35:00+00:00",
-     "visto_em": "2026-12-15T08:00:06-03:00",
-     "evidencia": "Com acumulados superiores a 200 milímetros de chuva, foram registrados transbordamentos de rios e cursos d’água, problemas nos sistemas de drenagem, entupimento de bueiros e obstrução de vias públicas rurais, causando dificuldades de acesso a propriedades e comunidades do interior."
-    }
-   ]
-  },
-  {
    "id": "90c5fa7cbe49",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -15279,14 +15042,22 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
-   "atualizado_em": "2026-12-15T15:33:25-03:00",
+   "atualizado_em": "2026-12-15T16:03:17-03:00",
    "outros_locais": null,
-   "n_fontes": 196,
+   "n_fontes": 197,
    "n_veiculos": 43,
    "fonte_unica": false,
-   "com_evidencia": 193,
-   "com_texto": 182,
+   "com_evidencia": 194,
+   "com_texto": 183,
    "fontes": [
+    {
+     "titulo": "Chuvas: Prefeitura mantém equipes de limpeza nos bairros e interdita pontos de alagamento",
+     "veiculo": "Portal do Município de Piracicaba",
+     "url": "https://piracicaba.sp.gov.br/noticias/chuvas-prefeitura-mantem-equipes-de-limpeza-nos-bairros-e-interdita-pontos-de-alagamento/",
+     "publicado_rss": "2026-12-15T18:24:44+00:00",
+     "visto_em": "2026-12-15T16:00:06-03:00",
+     "evidencia": "O rio Piracicaba entrou em estado de extravasamento às 23h10 de ontem, 14/12, ao alcançar 4,73 metros."
+    },
     {
      "titulo": "Com 5,54 metros, Rio Piracicaba volta a alagar vias na região da Rua do Porto",
      "veiculo": "vtvnews.com.br",
@@ -16854,6 +16625,61 @@
      "publicado_rss": "2026-12-04T15:00:00+00:00",
      "visto_em": "2026-12-04T12:00:06-03:00",
      "evidencia": "Em aproximadamente duas horas, foram registrados 94,83 milímetros de precipitação, volume que causou enxurradas, arrastou veículos e lixeiras, danificou imóveis e arrancou parte do asfalto da Avenida Armando de Sales Oliveira."
+    }
+   ]
+  },
+  {
+   "id": "ab51399c4177",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva de mais de 200 mm causa transbordamentos e isolamento rural em Três Passos (RS)",
+   "resumo": "Chuvas acima de 200 mm causaram transbordamento de rios, problemas de drenagem e obstrução de vias rurais em Três Passos, e parte da cidade ficou sem energia. O município decidiu encaminhar decreto de situação de emergência Nível II, ainda dependente de laudos técnicos.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Três Passos",
+   "uf": "RS",
+   "cod_ibge": "4321907",
+   "lat": -27.441,
+   "lon": -53.9293,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T08:00:06-03:00",
+   "atualizado_em": "2026-12-15T15:34:13-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Três Passos encaminhará decreto de Situação de Emergência após chuvas superiores a 200 milímetros",
+     "veiculo": "Sistema Província de Comunicação",
+     "url": "https://www.clicportela.com.br/noticia/185350/tres-passos-encaminhara-decreto-de-situacao-de-emergencia-apos-chuvas-superiores-a-200-milimetros",
+     "publicado_rss": "2026-12-15T17:50:31+00:00",
+     "visto_em": "2026-12-15T15:30:06-03:00",
+     "evidencia": "Em Três Passos, os acumulados de chuva ultrapassaram os 200 milímetros, provocando transbordamentos de rios e cursos d'água, problemas nos sistemas de drenagem, entupimento de bueiros e obstruções em estradas e vias rurais."
+    },
+    {
+     "titulo": "Três Passos encaminhará situação de emergência após chuvas superiores a 200 mm",
+     "veiculo": "Três Passos News",
+     "url": "https://trespassosnews.com.br/cidade/tres-passos-encaminhara-situacao-de-emergencia-apos-chuvas-superiores-a-200-mm/",
+     "publicado_rss": "2026-12-15T10:35:00+00:00",
+     "visto_em": "2026-12-15T08:00:06-03:00",
+     "evidencia": "Com acumulados superiores a 200 milímetros de chuva, foram registrados transbordamentos de rios e cursos d’água, problemas nos sistemas de drenagem, entupimento de bueiros e obstrução de vias públicas rurais, causando dificuldades de acesso a propriedades e comunidades do interior."
     }
    ]
   },
@@ -18647,6 +18473,12 @@
       "veiculo": "AconteceuMS",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWE13Uk5RUmFYM0d6Qk1HRlVwZ21EbnNUd0hWQVUtSmhOM0FZUlluYUNVR2lXdU1qUl96enJjOXFkeFg5OVBLWFEwZHh3TDhLMkE4aWxiVHh1WC1OVVFPdjNkUTBJcHZqaElDRXZpSkU1cnJfSTQzLTNBVTZrLWFpWkNLNU5SS1dNR2U2bmQwTWM0eWtaOGZUTmJGY281QklacnFhcmpEVVdpV0pMOXJNRVVWMVMyQQ?oc=5",
       "visto_em": "2026-12-15T15:30:06-03:00"
+     },
+     {
+      "titulo": "Temporal com rajadas de 80 km/h derruba árvores em Porto Murtinho",
+      "veiculo": "Maracaju Speed",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaE9fVDZhMnpzeUZjbkNpRzZoWnVEYXdBaUlyVld4TUk5N3c4NGszOEpwWTFncTB1NjVKY0FPSVNBZEk5R0lPZ1V6eDZOYVhXSFpISlB3XzJaMHNFa1AxSDhVY3NWMjlkS3U5QUd0bHBLWFJNNDBIZFJOTzR2Q1RfY2wtSFM3N0lyVE5HOUQ1VUpoUnB6b2JscWNJVks4YmJsYkVIX0FFR2p6QQ?oc=5",
+      "visto_em": "2026-12-15T16:00:06-03:00"
      }
     ]
    },
@@ -19087,42 +18919,43 @@
   ]
  },
  "contagem": {
-  "publicados": 190,
+  "publicados": 188,
   "em_acompanhamento": 25,
   "aguardando": 38
  },
  "rodada": {
-  "ultima_rodada": "2026-12-15T15:30:06-03:00",
+  "ultima_rodada": "2026-12-15T16:00:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 36,
    "itens_brutos": 125,
-   "itens_unicos": 105,
+   "itens_unicos": 98,
    "completa": true,
-   "novos": 23,
-   "descartes_filtro": 7
+   "novos": 22,
+   "descartes_filtro": 4
   },
   "triagem": {
    "executada": true,
-   "na_fila": 23,
-   "passaram_passo1": 14,
-   "lidas_passo2": 14,
-   "eventos_extraidos": 12,
-   "eventos_decididos": 0,
+   "na_fila": 22,
+   "passaram_passo1": 15,
+   "lidas_passo2": 15,
+   "eventos_extraidos": 14,
+   "eventos_decididos": 4,
    "pendentes": 0,
-   "ana_na_midia": 1,
-   "custo_rodada_usd": 0.008365,
-   "chamadas": 17,
+   "ana_na_midia": 0,
+   "custo_rodada_usd": 0.053533,
+   "chamadas": 21,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.008365
+    "claude-haiku-5-5": 0.008694,
+    "claude-sonnet-5-5": 0.044839
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 1.1538,
-  "mes_usd": 14.1069,
+  "hoje_usd": 1.2074,
+  "mes_usd": 14.1604,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
