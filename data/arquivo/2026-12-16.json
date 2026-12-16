@@ -456,7 +456,7 @@
   "resumo": "Chuva de cerca de 52,6 mm em pouco mais de 40 minutos na terça (15) causou enxurradas, alagamentos e deslizamento em Andradas, com quatro imóveis atingidos na área urbana e o Rio Jaguari comprometendo uma estrada rural. Não houve mortes, feridos nem desalojados, e o município segue em situação de emergência.",
   "titulo": "Chuva de 40 minutos causa enxurradas e alagamentos em Andradas (MG)",
   "primeiro_visto_em": "2026-12-16T09:30:07-03:00",
-  "atualizado_em": "2026-12-16T11:04:34-03:00",
+  "atualizado_em": "2026-12-16T12:04:44-03:00",
   "fontes": [
    {
     "id": "6ba513538516",
@@ -467,6 +467,17 @@
     "publicado_rss": "2026-12-16T12:00:00+00:00",
     "visto_em": "2026-12-16T09:30:07-03:00",
     "evidencia": "O município está em situação de emergência, conforme o Decreto Municipal nº 3.725, reconhecido pelo Governo Estadual por meio do Decreto NE nº 1.183, de 11 de dezembro de 2026.",
+    "tem_texto": true
+   },
+   {
+    "id": "397380936a88",
+    "titulo": "Chuva de 52,6 mm causa alagamentos de imóveis, escola e estradas em Andradas",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/16/chuvas-sul-de-mg.ghtml",
+    "publicado_rss": "2026-12-16T13:55:43+00:00",
+    "visto_em": "2026-12-16T11:30:06-03:00",
+    "evidencia": "De acordo com a Defesa Civil, choveu 52,6 mm em cerca de 40 minutos.",
     "tem_texto": true
    }
   ],
@@ -727,6 +738,110 @@
    "em": "2026-12-16T11:37:41-03:00",
    "publicar": true,
    "motivo": "O texto relata o reconhecimento federal de situação de emergência por estiagem em Dirceu Arcoverde (PI), por portaria publicada no DOU de 15/12/2026, dentro das últimas 72 horas. Enquadra-se em seca ou estiagem com situação de emergência (gravidade 4). A notícia não traz detalhes de impacto, mas o decreto sustenta o evento.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "e94481c76d9b",
+  "chave": "cheia|sem-local|a11dc1a62243",
+  "secao": "desastres",
+  "tipo_evento": "cheia_inundacao",
+  "municipio": "Capivari",
+  "uf": null,
+  "cod_ibge": null,
+  "lat": null,
+  "lon": null,
+  "localizacao": "sem localização",
+  "corpo_hidrico": "Rio Capivari",
+  "data_evento": null,
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 55,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "A cheia do Rio Capivari causou alagamentos em diferentes pontos do município ao longo da semana, e as vias interditadas já foram liberadas. Segundo a prefeitura, 55 pessoas de 21 famílias seguem acolhidas em abrigo municipal, enquanto a limpeza dos bairros atingidos continua.",
+  "titulo": "Cheia do Rio Capivari deixa 55 pessoas em abrigo em Capivari",
+  "primeiro_visto_em": "2026-12-16T11:00:06-03:00",
+  "atualizado_em": "2026-12-16T12:03:45-03:00",
+  "fontes": [
+   {
+    "id": "a11dc1a62243",
+    "titulo": "Capivari não tem mais vias interditadas; 51 pessoas seguem em abrigo municipal",
+    "veiculo": "Prefeitura de Capivari",
+    "site": "https://capivari.sp.gov.br",
+    "url": "https://capivari.sp.gov.br/portal/capivari-nao-tem-mais-vias-interditadas-51-pessoas-seguem-em-abrigo-municipal/",
+    "publicado_rss": "2026-12-16T13:42:08+00:00",
+    "visto_em": "2026-12-16T11:00:06-03:00",
+    "evidencia": "Atualmente, 55 pessoas, distribuídas em 21 famílias, permanecem acolhidas no abrigo municipal que funciona na EICAP Aldo Silveira, no bairro Moreto.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-16T12:05:15-03:00",
+   "publicar": true,
+   "motivo": "A prefeitura relata cheia do Rio Capivari ao longo desta semana, com alagamentos e famílias ainda acolhidas em abrigo municipal. O fato é real, recente e no Brasil, com desabrigados em curso. O rio já voltou ao leito e as vias foram liberadas, o que reduz a gravidade. O texto traz 55 pessoas no corpo e 51 no título, e o resumo usa o número do corpo. A UF não consta no texto.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "12217c89bb83",
+  "chave": "decreto|MS|rio iguatemi; rio amambai; rio dourados; rio paraguai",
+  "secao": "desastres",
+  "tipo_evento": "decreto_emergencia_calamidade",
+  "municipio": null,
+  "uf": "MS",
+  "cod_ibge": null,
+  "lat": -21.1878,
+  "lon": -54.4729,
+  "localizacao": "aproximada (UF)",
+  "corpo_hidrico": "Rio Iguatemi; Rio Amambai; Rio Dourados; Rio Paraguai",
+  "data_evento": "2026-12-16",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "situacao_de_emergencia",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "imediata",
+  "resumo": "Segundo o Jornal Midiamax, Mato Grosso do Sul soma 28 municípios em situação de emergência ou calamidade em 16/12. Relatório do BPMRv e da Agesul aponta 15 interdições estaduais, nove federais e dez pontos de atenção nas rodovias, devido aos temporais que atingem principalmente o sul do estado.",
+  "titulo": "Temporais deixam 28 municípios de MS em emergência ou calamidade e 34 pontos de interdição em rodovias",
+  "primeiro_visto_em": "2026-12-16T11:00:06-03:00",
+  "atualizado_em": "2026-12-16T12:03:56-03:00",
+  "fontes": [
+   {
+    "id": "4b3bceda8b8a",
+    "titulo": "Com 28 municípios em emergência ou calamidade, interdições chegam a 34 em rodovias de MS",
+    "veiculo": "AconteceuMS",
+    "site": "https://www.aconteceums.com.br",
+    "url": "https://www.aconteceums.com.br/noticia/78676/com-28-municipios-em-emergencia-ou-calamidade-interdicoes-chegam-a-34-em-rodovias-de-ms",
+    "publicado_rss": "2026-12-16T13:53:26+00:00",
+    "visto_em": "2026-12-16T11:00:06-03:00",
+    "evidencia": "Conforme apurado pelo Jornal Midiamax, Mato Grosso do Sul soma 28 municípios em situação de emergência ou calamidade pública nesta quarta-feira (16).",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-16T12:05:19-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta um evento real e atual em MS (16/12): 28 municípios em emergência ou calamidade por temporais e 34 pontos de interdição ou atenção em rodovias, com pontes interditadas. É um desdobramento do mesmo quadro estadual de chuvas, mas o evento 15 trata do decreto estadual com 13 interdições em 13/12 e o evento 3 do balanço de 19 a 20 municípios em 09/12. O balanço atualizado de 28 municípios e 34 pontos é um novo retrato, por isso não é duplicata clara.",
    "gravidade_primeiro_leitor": 4
   }
  }
