@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T10:05:50-03:00",
+ "gerado_em": "2026-12-16T10:37:15-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,85 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "bf4537ed1931",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Mulher morre após carro cair em buraco aberto por enxurrada na PR-468, em Mariluz (PR)",
+   "resumo": "Uma mulher de 43 anos morreu na manhã de terça-feira (15) depois que o carro caiu em um buraco aberto na PR-468 após enxurrada, em Mariluz. Outras duas pessoas que estavam no veículo sobreviveram, segundo o Corpo de Bombeiros.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Mariluz",
+   "uf": "PR",
+   "cod_ibge": "4115101",
+   "lat": -24.0537,
+   "lon": -53.2107,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T14:00:06-03:00",
+   "atualizado_em": "2026-12-16T10:35:38-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Chuvas deixam 11 pontos de rodovias interditados no Paraná",
+     "veiculo": "Ponto da Notícia",
+     "url": "https://www.pontodanoticia.com/noticia/chuvas-deixam-11-pontos-de-rodovias-interditados-no-parana",
+     "publicado_rss": "2026-12-16T11:38:02+00:00",
+     "visto_em": "2026-12-16T09:00:07-03:00",
+     "evidencia": "Na manhã de terça-feira (15), uma mulher de 43 anos morreu após o carro em que estava cair em uma cratera aberta pela enxurrada na PR-468, nas proximidades de Mariluz."
+    },
+    {
+     "titulo": "Rio Goioerê sobe em Mariluz e deixa casa quase submersa",
+     "veiculo": "Goionews",
+     "url": "https://goio.news/noticias/2443/56433/rio-goioere-sobe-em-mariluz-e-deixa-casa-quase-submersa",
+     "publicado_rss": "2026-12-16T02:02:15+00:00",
+     "visto_em": "2026-12-15T23:30:05-03:00",
+     "evidencia": "Em um dos pontos, a água tomou completamente uma residência, deixando parte da estrutura encoberta."
+    },
+    {
+     "titulo": "Pista 'abre' e carro é engolido por enxurrada em cidade do Paraná e duas pessoas morrem",
+     "veiculo": "www.bra1.com.br",
+     "url": "https://www.bra1.com.br/geral/id-748376/pista_e_39abree_39_e_carro_e_engolido_por_enxurrada_em_cidade_do_parana_e_duas_pessoas_morrem",
+     "publicado_rss": "2026-12-15T18:20:34+00:00",
+     "visto_em": "2026-12-15T15:30:06-03:00",
+     "evidencia": "Uma mulher de 43 anos morreu após o carro em que estava cair em um trecho da rodovia PR-468 que cedeu durante uma enxurrada próximo ao município de Mariluz, no Paraná."
+    },
+    {
+     "titulo": "Pista \"abre\" e carro é engolido após enxurrada em cidade do Paraná",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sul/pr/pista-abre-e-carro-e-engolido-apos-enxurrada-em-cidade-do-parana/",
+     "publicado_rss": "2026-12-15T17:23:18+00:00",
+     "visto_em": "2026-12-15T14:30:07-03:00",
+     "evidencia": "Duas pessoas morreram no Paraná após as fortes chuvas que chegaram ao estado na madrugada desta terça-feira (15)."
+    },
+    {
+     "titulo": "Mulher morre no Paraná após carro cair em trecho de rodovia que cedeu com enxurrada",
+     "veiculo": "Jornal de Brasília",
+     "url": "https://jornaldebrasilia.com.br/noticias/brasil/mulher-morre-no-parana-apos-carro-cair-em-trecho-de-rodovia-que-cedeu-com-enxurrada/",
+     "publicado_rss": "2026-12-15T16:30:59+00:00",
+     "visto_em": "2026-12-15T14:00:06-03:00",
+     "evidencia": "Uma mulher de 43 anos morreu na manhã desta terça-feira (15) depois que o carro onde ela estava caiu em um buraco aberto na PR-468 após uma enxurrada, no noroeste do Paraná, no município de Mariluz."
+    }
+   ]
+  },
   {
    "id": "b5a4a835ec44",
    "secao": "desastres",
@@ -306,77 +385,6 @@
      "publicado_rss": "2026-12-15T13:26:00+00:00",
      "visto_em": "2026-12-15T11:00:06-03:00",
      "evidencia": "A cheia do rio Goioerê deixou uma casa praticamente submersa na divisa entre Umuarama e Mariluz, nas proximidades da ponte da PR-468."
-    }
-   ]
-  },
-  {
-   "id": "bf4537ed1931",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Mulher morre após carro cair em buraco aberto por enxurrada na PR-468, em Mariluz (PR)",
-   "resumo": "Uma mulher de 43 anos morreu na manhã de terça-feira (15) depois que o carro caiu em um buraco aberto na PR-468 após enxurrada, em Mariluz. Outras duas pessoas que estavam no veículo sobreviveram, segundo o Corpo de Bombeiros.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Mariluz",
-   "uf": "PR",
-   "cod_ibge": "4115101",
-   "lat": -24.0537,
-   "lon": -53.2107,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-15T14:00:06-03:00",
-   "atualizado_em": "2026-12-16T09:05:42-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Rio Goioerê sobe em Mariluz e deixa casa quase submersa",
-     "veiculo": "Goionews",
-     "url": "https://goio.news/noticias/2443/56433/rio-goioere-sobe-em-mariluz-e-deixa-casa-quase-submersa",
-     "publicado_rss": "2026-12-16T02:02:15+00:00",
-     "visto_em": "2026-12-15T23:30:05-03:00",
-     "evidencia": "Em um dos pontos, a água tomou completamente uma residência, deixando parte da estrutura encoberta."
-    },
-    {
-     "titulo": "Pista 'abre' e carro é engolido por enxurrada em cidade do Paraná e duas pessoas morrem",
-     "veiculo": "www.bra1.com.br",
-     "url": "https://www.bra1.com.br/geral/id-748376/pista_e_39abree_39_e_carro_e_engolido_por_enxurrada_em_cidade_do_parana_e_duas_pessoas_morrem",
-     "publicado_rss": "2026-12-15T18:20:34+00:00",
-     "visto_em": "2026-12-15T15:30:06-03:00",
-     "evidencia": "Uma mulher de 43 anos morreu após o carro em que estava cair em um trecho da rodovia PR-468 que cedeu durante uma enxurrada próximo ao município de Mariluz, no Paraná."
-    },
-    {
-     "titulo": "Pista \"abre\" e carro é engolido após enxurrada em cidade do Paraná",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sul/pr/pista-abre-e-carro-e-engolido-apos-enxurrada-em-cidade-do-parana/",
-     "publicado_rss": "2026-12-15T17:23:18+00:00",
-     "visto_em": "2026-12-15T14:30:07-03:00",
-     "evidencia": "Duas pessoas morreram no Paraná após as fortes chuvas que chegaram ao estado na madrugada desta terça-feira (15)."
-    },
-    {
-     "titulo": "Mulher morre no Paraná após carro cair em trecho de rodovia que cedeu com enxurrada",
-     "veiculo": "Jornal de Brasília",
-     "url": "https://jornaldebrasilia.com.br/noticias/brasil/mulher-morre-no-parana-apos-carro-cair-em-trecho-de-rodovia-que-cedeu-com-enxurrada/",
-     "publicado_rss": "2026-12-15T16:30:59+00:00",
-     "visto_em": "2026-12-15T14:00:06-03:00",
-     "evidencia": "Uma mulher de 43 anos morreu na manhã desta terça-feira (15) depois que o carro onde ela estava caiu em um buraco aberto na PR-468 após uma enxurrada, no noroeste do Paraná, no município de Mariluz."
     }
    ]
   },
@@ -2704,600 +2712,6 @@
    ]
   },
   {
-   "id": "3e0e173348a3",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Grande Aracaju entra na segunda fase do racionamento de água com Poxim a 17%",
-   "resumo": "A segunda fase do racionamento começou em 3 de dezembro na Grande Aracaju, com redução do abastecimento das 22h às 7h e inclusão de Barra dos Coqueiros. A medida decorre do nível da Barragem Jaime Umbelino de Souza (Poxim), em cerca de 17% do volume útil, e afeta cerca de 346 mil pessoas.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Aracaju",
-   "uf": "SE",
-   "cod_ibge": "2800308",
-   "lat": -10.9942,
-   "lon": -37.0949,
-   "localizacao": "município",
-   "corpo_hidrico": "Barragem do Poxim",
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-16T10:05:38-03:00",
-   "outros_locais": [
-    "São Cristóvão",
-    "Região Metropolitana de Aracaju"
-   ],
-   "n_fontes": 69,
-   "n_veiculos": 24,
-   "fonte_unica": false,
-   "com_evidencia": 69,
-   "com_texto": 62,
-   "fontes": [
-    {
-     "titulo": "PREFEITA EMÍLIA ASSINA DECRETO QUE SUSPENDE FESTIVIDADES E APOIO A EVENTOS DURANTE EMERGÊNCIA HÍDRICA",
-     "veiculo": "FaxAju",
-     "url": "https://www.faxaju.com.br/prefeita-emilia-correa-assina-decreto-que-suspende-festividades-e-apoio-a-eventos-durante-emergencia-hidrica/",
-     "publicado_rss": "2026-12-16T11:03:00+00:00",
-     "visto_em": "2026-12-16T08:30:06-03:00",
-     "evidencia": "Na Grande Aracaju, a população já sente os impactos, com medidas de racionamento no abastecimento."
-    },
-    {
-     "titulo": "Emília Corrêa assina decreto que suspende festividades e apoio a eventos durante crise hídrica",
-     "veiculo": "Fan F1",
-     "url": "https://fanf1.com.br/2026/12/16/emilia-correa-assina-decreto-que-suspende-festividades-e-apoio-a-eventos-durante-crise-hidrica/",
-     "publicado_rss": "2026-12-16T11:25:00+00:00",
-     "visto_em": "2026-12-16T08:30:06-03:00",
-     "evidencia": "O decreto ocorre após solicitação do Comitê Operacional de Aracaju (COA) diante do cenário de emergência hídrica em Sergipe."
-    },
-    {
-     "titulo": "Governo de Sergipe ampliou acesso à água para empresa do dono da Maratá e mineradora ligada aos irmãos Batista antes de impor racionamento aos mais pobres",
-     "veiculo": "Mangue Jornalismo",
-     "url": "https://manguejornalismo.org/governo-de-sergipe-ampliou-acesso-a-agua-para-empresa-do-dono-da-marata-e-mineradora-ligada-aos-irmaos-batista-antes-de-impor-racionamento-aos-mais-pobres/",
-     "publicado_rss": "2026-12-16T10:57:10+00:00",
-     "visto_em": "2026-12-16T08:00:09-03:00",
-     "evidencia": "Nesta segunda-feira (14), o reservatório estava com apenas 14,8% da capacidade útil."
-    },
-    {
-     "titulo": "Prefeita Emília assina decreto que suspende festividades e apoio a eventos durante emergência hídrica por efeitos do El Niño",
-     "veiculo": "Prefeitura de Aracaju",
-     "url": "https://www.aracaju.se.gov.br/noticias/121031/prefeita-emilia-assina-decreto-que-suspende-festividades-e-apoio-a-eventos-durante-emergencia-hidrica-por-efeitos-do-el-nino",
-     "publicado_rss": "2026-12-16T10:10:45+00:00",
-     "visto_em": "2026-12-16T07:30:05-03:00",
-     "evidencia": "Prefeita Emília assina decreto que suspende festividades e apoio a eventos durante emergência hídrica por efeitos do El Niño"
-    },
-    {
-     "titulo": "Sergipe chega a 25 municípios em situação de emergência por seca; Barragem do Poxim está com 14,6%",
-     "veiculo": "Fan F1",
-     "url": "https://fanf1.com.br/2026/12/15/sergipe-chega-a-25-municipios-em-situacao-de-emergencia-por-seca-barragem-do-poxim-esta-com-146/",
-     "publicado_rss": "2026-12-15T20:11:00+00:00",
-     "visto_em": "2026-12-15T17:30:05-03:00",
-     "evidencia": "25 municípios decretaram situação de emergência por seca ou estiagem, elevando para 25 o número de cidades nessa condição."
-    },
-    {
-     "titulo": "Prefeitura de Aracaju suspende apoio logístico a eventos e festividades durante o período de crise hídrica",
-     "veiculo": "AJN1",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUC1BeEVkb0pySVNZNGhmV2hhLU1IbDhCVE9oRWxpTzJmdVM2UzhPcVFBelZOZzhqSGd6cEIxT09yS1JTaEcxLTcwN0RPaEhzRGZfaEREdEpoeU9qVExNX1JKemxXX0syNVB4alRwN1JiZnZTbGduSTZNSWM5Mk1OQ1JOcHQ2WGFpdVF0YjB0YUQyZ25DQ3FYTGEyckg1UFMxYVprODhnNmJTMXZpd1B3VjJaaDFlS1NuY3NFZ3ZJMmhHWml1TWc?oc=5",
-     "publicado_rss": "2026-12-15T10:10:34+00:00",
-     "visto_em": "2026-12-15T07:30:06-03:00",
-     "evidencia": "Prefeitura de Aracaju suspende apoio logístico a eventos e festividades durante o período de crise hídrica"
-    },
-    {
-     "titulo": "Crise hídrica: Aracaju suspenderá apoio logístico a eventos e festividades",
-     "veiculo": "www.sergipenoticias.com",
-     "url": "https://www.sergipenoticias.com/cotidiano/2026/12/45528/crise-hidrica-aracaju-suspendera-apoio-logistico-a-eventos.html",
-     "publicado_rss": "2026-12-14T11:36:34+00:00",
-     "visto_em": "2026-12-14T09:00:06-03:00",
-     "evidencia": "Segundo a administração municipal, a Barragem do Poxim, responsável por cerca de 30% do abastecimento de Aracaju, vem sendo monitorada pela Defesa Civil."
-    },
-    {
-     "titulo": "Crise hídrica leva Prefeitura de Aracaju a suspender apoio a eventos e priorizar abastecimento",
-     "veiculo": "Hora News",
-     "url": "https://horanews.net/crise-hidrica-leva-prefeitura-de-aracaju-a-suspender-apoio-a-eventos-e-priorizar-abastecimento/",
-     "publicado_rss": "2026-12-13T23:27:17+00:00",
-     "visto_em": "2026-12-13T20:30:06-03:00",
-     "evidencia": "enquanto a capital enfrenta a crise no abastecimento de água"
-    },
-    {
-     "titulo": "Crise hídrica: Aracaju suspenderá apoio logístico a eventos e festividades – O que é notícia em Sergipe",
-     "veiculo": "O que é notícia em Sergipe",
-     "url": "https://infonet.com.br/noticias/cidade/crise-hidrica-aracaju-suspendera-apoio-logistico-a-eventos-e-festividades/",
-     "publicado_rss": "2026-12-13T11:20:34+00:00",
-     "visto_em": "2026-12-13T11:00:06-03:00",
-     "evidencia": "Segundo a administração municipal, a Barragem do Poxim, responsável por cerca de 30% do abastecimento de Aracaju, vem sendo monitorada pela Defesa Civil."
-    },
-    {
-     "titulo": "Prefeita Emília reúne comitês para definir novas medidas de enfrentamento à crise hídrica em Aracaju",
-     "veiculo": "Prefeitura de Aracaju",
-     "url": "https://www.aracaju.se.gov.br/noticias/120961/prefeita-emilia-reune-comites-para-definir-novas-medidas-de-enfrentamento-a-crise-hidrica-em-aracaju",
-     "publicado_rss": "2026-12-12T17:46:38+00:00",
-     "visto_em": "2026-12-12T15:00:05-03:00",
-     "evidencia": "Prefeita Emília reúne comitês para definir novas medidas de enfrentamento à crise hídrica em Aracaju"
-    },
-    {
-     "titulo": "Governo conduz reunião da Câmara Técnica para discutir a crise hídrica na Região Metropolitana",
-     "veiculo": "FaxAju",
-     "url": "https://www.faxaju.com.br/governo-conduz-reuniao-da-camara-tecnica-para-discutir-crise-hidrica-na-regiao-metropolitana-de-aracaju/",
-     "publicado_rss": "2026-12-12T09:57:00+00:00",
-     "visto_em": "2026-12-12T07:00:06-03:00",
-     "evidencia": "Para ampliar a oferta de água, o Estado reativa a captação do Poxim II, perfura sete poços, instala flutuantes na Barragem do Poxim para usar o volume morto e implanta uma nova adutora em Socorro."
-    },
-    {
-     "titulo": "Grande Aracaju pode enfrentar rodízio de água ainda este mês",
-     "veiculo": "AJN1",
-     "url": "https://ajn1.com.br/grande-aracaju-pode-enfrentar-rodizio-de-agua-ainda-este-mes/",
-     "publicado_rss": "2026-12-12T09:46:58+00:00",
-     "visto_em": "2026-12-12T07:00:06-03:00",
-     "evidencia": "Atualmente, moradores de Aracaju, São Cristóvão, Nossa Senhora do Socorro e Barra dos Coqueiros já enfrentam a segunda fase de um racionamento noturno programado."
-    },
-    {
-     "titulo": "Governo de Sergipe conduz reunião ordinária da Câmara Técnica para discutir crise hídrica na Região Metropolitana de Aracaju",
-     "veiculo": "vamos adiante",
-     "url": "https://vamosadiante.com.br/noticia/169704/governo-de-sergipe-conduz-reuniao-ordinaria-da-camara-tecnica-para-discutir-crise-hidrica-na-regiao-metropolitana-de-aracaju",
-     "publicado_rss": "2026-12-11T20:41:12+00:00",
-     "visto_em": "2026-12-11T18:00:03-03:00",
-     "evidencia": "Para ampliar a oferta de água, o Estado reativa a captação do Poxim II, perfura sete poços, instala flutuantes na Barragem do Poxim para usar o volume morto e implanta uma nova adutora em Socorro."
-    },
-    {
-     "titulo": "Perfuração de poços e bombas flutuantes estão entre as medidas para evitar rodízio de água na Grande Aracaju",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/el-nino-sergipe.ghtml",
-     "publicado_rss": "2026-12-11T15:35:22+00:00",
-     "visto_em": "2026-12-11T13:00:07-03:00",
-     "evidencia": "A Grande Aracaju está na segunda fase do racionamento de água, iniciada em 3 de dezembro."
-    },
-    {
-     "titulo": "Confira o boletim informativo do Governo de Sergipe com indicadores de monitoramento e enfrentamento aos efeitos do El Niño desta quinta-feira, 10",
-     "veiculo": "RO Acontece",
-     "url": "https://roacontece.com.br/2026/12/10/confira-o-boletim-informativo-do-governo-de-sergipe-com-indicadores-de-monitoramento-e-enfrentamento-aos-efeitos-do-el-nino-desta-quinta-feira-10/",
-     "publicado_rss": "2026-12-10T21:20:30+00:00",
-     "visto_em": "2026-12-10T20:00:05-03:00",
-     "evidencia": "a Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, em São Cristóvão, está com 15,7% do seu volume útil, permanecendo em situação de alerta."
-    },
-    {
-     "titulo": "Estiagem derruba Barragem do Poxim para 17,5% e Sergipe garante descontos na conta de água",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/estiagem-barragem-do-poxim-descontos-conta-de-agua-sergipe-dezembro-2026/",
-     "publicado_rss": "2026-12-10T17:04:12+00:00",
-     "visto_em": "2026-12-10T16:00:05-03:00",
-     "evidencia": "Quais cidades estão no racionamento de água na Grande Aracaju?"
-    },
-    {
-     "titulo": "Barragem do Poxim chega a nível crítico e opera com apenas 15,9% da capacidade útil",
-     "veiculo": "Hora News",
-     "url": "https://horanews.net/barragem-do-poxim-chega-a-nivel-critico-e-opera-com-apenas-159-da-capacidade-util/",
-     "publicado_rss": "2026-12-10T14:26:38+00:00",
-     "visto_em": "2026-12-10T11:30:06-03:00",
-     "evidencia": "A situação mais preocupante é registrada na Barragem do Poxim, que atingiu apenas 15,9% de sua capacidade útil, segundo boletim de monitoramento dos impactos do El Niño divulgado pelo Governo do Estado nesta quarta-feira (9)."
-    },
-    {
-     "titulo": "Barragem do Poxim cai a 15,9% e aproxima rodízio de água em Sergipe",
-     "veiculo": "O Cafezinho",
-     "url": "https://www.ocafezinho.com/2026-12-10/barragem-do-poxim-cai-a-159-e-aproxima-rodizio-de-agua-em-sergipe/",
-     "publicado_rss": "2026-12-10T11:20:00+00:00",
-     "visto_em": "2026-12-10T09:00:05-03:00",
-     "evidencia": "A Grande Aracaju já está na segunda fase do racionamento de água, iniciada em 3 de dezembro, depois de uma primeira etapa com interrupções programadas à noite desde 16 de novembro."
-    },
-    {
-     "titulo": "Volume da Barragem do Poxim continua caindo e chega a 15,9% da capacidade em Sergipe",
-     "veiculo": "Isto é Aracaju",
-     "url": "https://istoearacaju.com.br/volume-da-barragem-do-poxim-continua-caindo-e-chega-a-15-9-da-capacidade-em-sergipe/",
-     "publicado_rss": "2026-12-10T02:53:38+00:00",
-     "visto_em": "2026-12-10T07:00:04-03:00",
-     "evidencia": "O volume de água da Barragem do Poxim seguiu em queda e atingiu 15,9% da sua capacidade útil"
-    },
-    {
-     "titulo": "Estiagem faz Barragem do Poxim perder 5,5% do volume de água em um mês na Grande Aracaju; veja gráfico",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/09/barragem-poxim-volume-de-agua-grande-aracaju-grafico.ghtml",
-     "publicado_rss": "2026-12-09T21:42:32+00:00",
-     "visto_em": "2026-12-09T19:00:06-03:00",
-     "evidencia": "A Grande Aracaju está na segunda fase do racionamento de água, iniciada em 3 de dezembro."
-    },
-    {
-     "titulo": "Barragem do Poxim perde volume com estiagem e se aproxima de nível de rodízio",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/barragem-do-poxim-perde-volume-estiagem-aracaju/",
-     "publicado_rss": "2026-12-09T21:55:16+00:00",
-     "visto_em": "2026-12-09T19:00:06-03:00",
-     "evidencia": "O planejamento técnico estabelece que o rodízio de abastecimento na Grande Aracaju será acionado caso o volume útil da barragem atinja 13%."
-    },
-    {
-     "titulo": "Barragem do Poxim cai para 16,3% e boletim do El Niño coloca 23 municípios de Sergipe em emergência por seca",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/barragem-poxim-cai-16-3-boletim-el-nino-23-municipios-emergencia-sergipe/",
-     "publicado_rss": "2026-12-09T08:31:34+00:00",
-     "visto_em": "2026-12-09T11:00:07-03:00",
-     "evidencia": "O dado consta no boletim de monitoramento do El Niño do Governo de Sergipe divulgado nesta segunda-feira (07/12/2026), que também contabiliza 23 municípios sergipanos com decreto de situação de emergência por seca ou estiagem."
-    },
-    {
-     "titulo": "Crise hídrica em Sergipe: Poxim chega a 16,3%; veja horários do racionamento",
-     "veiculo": "RS Notícia",
-     "url": "https://rsnoticia.com.br/crise-hidrica-em-sergipe-poxim-chega-a-163-veja-horarios-do-racionamento/",
-     "publicado_rss": "2026-12-08T21:24:02+00:00",
-     "visto_em": "2026-12-08T18:30:06-03:00",
-     "evidencia": "Estado tem 23 municípios em emergência por seca ou estiagem; redução noturna do abastecimento atinge cerca de 346 mil pessoas na Grande Aracaju."
-    },
-    {
-     "titulo": "Barragem do Poxim registra queda para 16,3% do volume útil e permanece em situação de alerta",
-     "veiculo": "AJN1",
-     "url": "https://ajn1.com.br/barragem-do-poxim-registra-queda-para-163-do-volume-util-e-permanece-em-situacao-de-alerta/",
-     "publicado_rss": "2026-12-08T14:35:34+00:00",
-     "visto_em": "2026-12-08T12:00:07-03:00",
-     "evidencia": "Na edição dessa segunda-feira, 7, o boletim de monitoramento e enfrentamento aos efeitos do El Niño do Governo de Sergipe informa que 23 municípios sergipanos estão com decreto de situação de emergência por seca ou estiagem."
-    },
-    {
-     "titulo": "Boletim aponta 23 municípios de Sergipe em situação de emergência por seca ou estiagem",
-     "veiculo": "Portal Imprensa 1",
-     "url": "https://imprensa1.com.br/boletim-aponta-23-municipios-de-sergipe-em-situacao-de-emergencia-por-seca-ou-estiagem/",
-     "publicado_rss": "2026-12-08T13:00:07+00:00",
-     "visto_em": "2026-12-08T10:30:05-03:00",
-     "evidencia": "O boletim de monitoramento do Governo de Sergipe, divulgado nesta segunda-feira, 7, aponta que 23 municípios estão em situação de emergência devido à seca ou estiagem."
-    },
-    {
-     "titulo": "Efeitos do El Niño: 23 municípios sergipanos estão em situação de emergência por seca; Barragem do Poxim opera com 16,3%",
-     "veiculo": "93 Notícias",
-     "url": "https://93noticias.com.br/efeitos-do-el-nino-23-municipios-sergipanos-estao-em/",
-     "publicado_rss": "2026-12-08T12:34:38+00:00",
-     "visto_em": "2026-12-08T10:00:09-03:00",
-     "evidencia": "Vinte e três municípios sergipanos estão com decreto de situação de emergência por seca ou estiagem."
-    },
-    {
-     "titulo": "Nível da Barragem do Poxim continua caindo e pode provocar ampliação do racionamento",
-     "veiculo": "Política de Fato",
-     "url": "https://politicadefato.com.br/noticia/5720/nivel-da-barragem-do-poxim-continua-caindo-e-pode-provocar-ampliacao-do-racionamento",
-     "publicado_rss": "2026-12-08T00:02:24+00:00",
-     "visto_em": "2026-12-07T21:30:06-03:00",
-     "evidencia": "A gente verifica que já são 23 municípios em situação de emergência, há anos que a gente não consegue isso."
-    },
-    {
-     "titulo": "El Niño: 23 municípios estão em situação de emergência por seca; Barragem do Poxim tem 16,3% do volume útil",
-     "veiculo": "Fan F1",
-     "url": "https://fanf1.com.br/2026/12/07/el-nino-23-municipios-estao-em-situacao-de-emergencia-por-seca-barragem-do-poxim-tem-163-do-volume-util/",
-     "publicado_rss": "2026-12-07T23:42:00+00:00",
-     "visto_em": "2026-12-07T21:00:06-03:00",
-     "evidencia": "Vinte e três municípios sergipanos estão com decreto de situação de emergência por seca ou estiagem"
-    },
-    {
-     "titulo": "Sergipe enfrenta avanço da seca e 23 municípios já estão em situação de emergência",
-     "veiculo": "Hora News",
-     "url": "https://horanews.net/sergipe-enfrenta-avanco-da-seca-e-23-municipios-ja-estao-em-situacao-de-emergencia/",
-     "publicado_rss": "2026-12-07T23:31:28+00:00",
-     "visto_em": "2026-12-07T20:30:06-03:00",
-     "evidencia": "23 municípios sergipanos estão sob decreto de situação de emergência em decorrência da seca ou da estiagem."
-    },
-    {
-     "titulo": "Nível da Barragem do Poxim cai para 16,4% e alerta autoridades em Sergipe",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/barragem-do-poxim-16-porcento-nivel-critico/",
-     "publicado_rss": "2026-12-07T15:20:36+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "A situação foi confirmada oficialmente pelo Governo de Sergipe nesta segunda-feira, 7."
-    },
-    {
-     "titulo": "Barragem do Poxim entra em alerta e Grande Aracaju pode enfrentar rodízio mais rigoroso de água",
-     "veiculo": "Hora News",
-     "url": "https://horanews.net/barragem-do-poxim-entra-em-alerta-e-aracaju-pode-enfrentar-rodizio-mais-rigoroso-de-agua/",
-     "publicado_rss": "2026-12-07T12:50:18+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "Atualmente, 23 cidades estão em situação de emergência por causa da falta de chuvas."
-    },
-    {
-     "titulo": "Barragem do Poxim chega a 16,4% e se aproxima de nível que pode ampliar racionamento",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/07/barragem-do-poxim-chega-a-164percent-e-se-aproxima-de-nivel-que-pode-ampliar-racionamento.ghtml",
-     "publicado_rss": "2026-12-07T12:27:54+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "A gente verifica que já são 23 municípios em situação de emergência, há anos que a gente não consegue isso."
-    },
-    {
-     "titulo": "São Cristóvão envia carros-pipa para comunidades rurais após dias sem água",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/sao-cristovao-envia-carros-pipa/",
-     "publicado_rss": "2026-12-05T19:42:31+00:00",
-     "visto_em": "2026-12-05T17:00:05-03:00",
-     "evidencia": "que registravam mais de 20 dias sem fornecimento regular de água"
-    },
-    {
-     "titulo": "Barragem do Poxim cai abaixo dos 17% pela primeira vez",
-     "veiculo": "www.sergipenoticias.com",
-     "url": "https://www.sergipenoticias.com/cotidiano/2026/12/45492/barragem-do-poxim-cai-abaixo-dos-17-pela-primeira-vez.html",
-     "publicado_rss": "2026-12-05T13:47:59+00:00",
-     "visto_em": "2026-12-05T11:00:05-03:00",
-     "evidencia": "A Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, atingiu 16,9% do seu volume útil, ficando, pela primeira vez, abaixo da marca de 17%."
-    },
-    {
-     "titulo": "Crise hídrica em Sergipe acende alerta para produção da indústria têxtil",
-     "veiculo": "Fan F1",
-     "url": "https://fanf1.com.br/2026/12/05/crise-hidrica-em-sergipe-acende-alerta-para-producao-da-industria-textil/",
-     "publicado_rss": "2026-12-05T12:34:00+00:00",
-     "visto_em": "2026-12-05T10:00:07-03:00",
-     "evidencia": "a Barragem do Poxim, que responde por cerca de 30% da água consumida em Aracaju, chegou a 16,9% do volume útil e ficou, pela primeira vez, abaixo de 17%."
-    },
-    {
-     "titulo": "Crise hídrica em Sergipe acende alerta para o setor têxtil e ameaça empregos",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/crise-hidrica-sergipe-industria-textil/",
-     "publicado_rss": "2026-12-05T12:42:14+00:00",
-     "visto_em": "2026-12-05T10:00:07-03:00",
-     "evidencia": "De acordo com o boletim divulgado na sexta-feira, 4, a Barragem do Poxim, responsável por cerca de 30% da água consumida em Aracaju, atingiu 16,9% do volume útil, ficando abaixo de 17% pela primeira vez."
-    },
-    {
-     "titulo": "Governo acompanha situação da Barragem do Poxim e reforça ações para garantir abastecimento de água",
-     "veiculo": "Jornal do Dia",
-     "url": "https://jornaldodiase.com.br/governo-acompanha-situacao-da-barragem-do-poxim-e-reforca-acoes-para-garantir-abastecimento-de-agua/",
-     "publicado_rss": "2026-12-05T12:15:06+00:00",
-     "visto_em": "2026-12-05T09:30:07-03:00",
-     "evidencia": "A ampliação do racionamento integra o planejamento do Comitê Estadual de Gestão de Eventos Climáticos Extremos (Cegec) e mantém as interrupções noturnas, das 22h às 7h, em calendários diferenciados entre os municípios."
-    },
-    {
-     "titulo": "Barragem do Poxim cai abaixo dos 17% pela primeira vez e atinge 16,9% do volume útil",
-     "veiculo": "Isto é Aracaju",
-     "url": "https://istoearacaju.com.br/barragem-do-poxim-cai-abaixo-dos-17-pela-primeira-vez-e-atinge-16-9-do-volume-util/",
-     "publicado_rss": "2026-12-05T04:15:07+00:00",
-     "visto_em": "2026-12-05T07:00:04-03:00",
-     "evidencia": "Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, atingiu 16,9% de seu volume útil, rompendo pela primeira vez a marca crítica de 17%."
-    },
-    {
-     "titulo": "Entrevista especial: Racionamento transforma reserva de água em questão de continuidade",
-     "veiculo": "AJN1",
-     "url": "https://ajn1.com.br/entrevista-especial-racionamento-transforma-reserva-de-agua-em-questao-de-continuidade/",
-     "publicado_rss": "2026-12-05T08:32:41+00:00",
-     "visto_em": "2026-12-05T07:00:04-03:00",
-     "evidencia": "No dia 18, o governo decretou situação de emergência em quatro municípios da Grande Aracaju por 180 dias."
-    },
-    {
-     "titulo": "Barragem do Poxim registra 17,1% do volume útil e preocupa autoridades em Sergipe",
-     "veiculo": "Portal Imprensa 1",
-     "url": "https://imprensa1.com.br/barragem-do-poxim-registra-171-do-volume-util-e-preocupa-autoridades-em-sergipe/",
-     "publicado_rss": "2026-12-05T09:10:04+00:00",
-     "visto_em": "2026-12-05T07:00:04-03:00",
-     "evidencia": "De acordo com o boletim divulgado na quinta-feira (3), a barragem registra 17,1% do volume útil e permanece em situação de alerta."
-    },
-    {
-     "titulo": "Barragem do Poxim cai abaixo dos 17% pela primeira vez – O que é notícia em Sergipe",
-     "veiculo": "O que é notícia em Sergipe",
-     "url": "https://infonet.com.br/noticias/cidade/barragem-do-poxim-cai-abaixo-dos-17-pela-primeira-vez/",
-     "publicado_rss": "2026-12-04T23:18:55+00:00",
-     "visto_em": "2026-12-04T21:30:05-03:00",
-     "evidencia": "A Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, atingiu 16,9% do seu volume útil, ficando, pela primeira vez, abaixo da marca de 17%."
-    },
-    {
-     "titulo": "Prefeitura reforça assistência hídrica a comunidades da zona rural",
-     "veiculo": "Prefeitura Municipal de São Cristóvão - SE",
-     "url": "https://www.saocristovao.se.gov.br/noticia/prefeitura-reforca-assistencia-hidrica-a-comunidades-da-zona-rural",
-     "publicado_rss": "2026-12-04T23:33:06+00:00",
-     "visto_em": "2026-12-04T21:00:05-03:00",
-     "evidencia": "que estavam há mais de 20 dias sem abastecimento de água"
-    },
-    {
-     "titulo": "Barragem do Poxim atinge menor nível histórico e fica abaixo dos 17%",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/barragem-do-poxim-abaixo-dos-17-por-cento/",
-     "publicado_rss": "2026-12-04T23:30:25+00:00",
-     "visto_em": "2026-12-04T21:00:05-03:00",
-     "evidencia": "A informação foi divulgada pelo Governo de Sergipe nesta sexta-feira, 4, por meio do boletim de monitoramento e enfrentamento aos efeitos do El Niño."
-    },
-    {
-     "titulo": "Nível da Barragem do Poxim continua caindo; veja situação de todos os reservatórios de Sergipe",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/04/nivel-da-barragem-do-poxim-continua-caindo-veja-situacao-de-todos-os-reservatorios-de-sergipe.ghtml",
-     "publicado_rss": "2026-12-04T23:06:01+00:00",
-     "visto_em": "2026-12-04T20:30:05-03:00",
-     "evidencia": "Dos 75 municípios sergipanos, 23 estão em situação de emergência em razão dos efeitos do El Niño."
-    },
-    {
-     "titulo": "Nível da Barragem do Poxim cai para 16,9% e governo de Sergipe pede economia",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/nivel-da-barragem-do-poxim-cai-e-governo-pede-economia/",
-     "publicado_rss": "2026-12-04T23:16:34+00:00",
-     "visto_em": "2026-12-04T20:30:05-03:00",
-     "evidencia": "23 dos 75 municípios do estado encontram-se em situação de emergência decretada devido aos efeitos climáticos."
-    },
-    {
-     "titulo": "Barragem do Poxim cai para 16,9% do volume útil e atinge menor nível histórico",
-     "veiculo": "RO Acontece",
-     "url": "https://roacontece.com.br/2026/12/04/barragem-do-poxim-cai-para-169-do-volume-util-e-atinge-menor-nivel-historico/",
-     "publicado_rss": "2026-12-04T19:34:53+00:00",
-     "visto_em": "2026-12-04T17:00:05-03:00",
-     "evidencia": "O índice é o menor já registrado desde o início do monitoramento e coloca o reservatório abaixo dos 17% pela primeira vez."
-    },
-    {
-     "titulo": "Governo de Sergipe acompanha situação da Barragem do Poxim e reforça ações para garantir abastecimento de água",
-     "veiculo": "REDE BRASIL DE TELEVISÃO",
-     "url": "https://rbtv.com.br/noticia/39234/governo-de-sergipe-acompanha-situacao-da-barragem-do-poxim-e-reforca-acoes-para-garantir-abastecimento-de-agua",
-     "publicado_rss": "2026-12-04T17:59:10+00:00",
-     "visto_em": "2026-12-04T15:30:06-03:00",
-     "evidencia": "A visita ocorre durante a segunda fase do racionamento, que ampliou as medidas de redução programada do fornecimento de água e incluiu a Barra dos Coqueiros."
-    },
-    {
-     "titulo": "Transparência ambiental ganha urgência em Sergipe diante da escassez de água",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/transparencia-ambiental-sergipe-crise-agua/",
-     "publicado_rss": "2026-12-04T15:49:13+00:00",
-     "visto_em": "2026-12-04T13:00:05-03:00",
-     "evidencia": "A situação de emergência na Região Metropolitana foi formalizada pelo Decreto Estadual 1.599, instaurando um sistema de rodízio no abastecimento."
-    },
-    {
-     "titulo": "Racionamento de Água na região do Grande Rosa Elze entra na fase 2",
-     "veiculo": "Prefeitura Municipal de São Cristóvão - SE",
-     "url": "https://www.saocristovao.se.gov.br/noticia/racionamento-de-agua-na-regiao-do-grande-rosa-elze-entra-na-fase-2",
-     "publicado_rss": "2026-12-04T15:11:17+00:00",
-     "visto_em": "2026-12-04T12:30:05-03:00",
-     "evidencia": "Em São Cristóvão, especificamente na região do Grande Rosa Elze, o fornecimento de água será interrompido em três dias por semana: às terças, quintas-feiras e aos sábados, das 22h às 07h."
-    },
-    {
-     "titulo": "Abastecimento de água em Aracaju tem racionamento diário para 346 mil moradores",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/racionamento-de-agua-em-aracaju-diario/",
-     "publicado_rss": "2026-12-04T09:51:17+00:00",
-     "visto_em": "2026-12-04T07:00:05-03:00",
-     "evidencia": "Aracaju e Nossa Senhora do Socorro entram no esquema de paralisação diariamente, com o fluxo suspenso das 22h às 7h."
-    },
-    {
-     "titulo": "Racionamento de água na Grande Aracaju entra na fase 2",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/videos-setv-2-edicao/video/racionamento-de-agua-na-grande-aracaju-entra-na-fase-2-15306587.ghtml",
-     "publicado_rss": "2026-12-04T00:20:00+00:00",
-     "visto_em": "2026-12-03T22:00:05-03:00",
-     "evidencia": "Racionamento de água na Grande Aracaju entra na fase 2"
-    },
-    {
-     "titulo": "Moradores de Aracaju enfrentam racionamento diário de água a partir desta quinta",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/racionamento-de-agua-em-aracaju-passa-a-ser-diario/",
-     "publicado_rss": "2026-12-03T23:58:23+00:00",
-     "visto_em": "2026-12-03T21:30:04-03:00",
-     "evidencia": "A partir desta quinta-feira, a região metropolitana de Aracaju entra na segunda fase do racionamento de água, tornando a medida diária para os moradores."
-    },
-    {
-     "titulo": "Racionamento de água em Aracaju será diário a partir desta quinta",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/03/racionamento-de-agua-em-aracaju.ghtml",
-     "publicado_rss": "2026-12-03T23:44:57+00:00",
-     "visto_em": "2026-12-03T21:00:04-03:00",
-     "evidencia": "O racionamento de água em Aracaju será diário a partir desta quinta-feira (3), quando começa a segunda fase do racionamento de água na região metropolitana, que deve impactar cerca de 346 mil pessoas."
-    },
-    {
-     "titulo": "Crise hídrica: confira o novo cronograma de racionamento de água que inicia nesta quinta-feira, 3, na Grande Aracaju",
-     "veiculo": "Fan F1",
-     "url": "https://fanf1.com.br/2026/12/03/crise-hidrica-confira-o-novo-cronograma-de-racionamento-de-agua-que-inicia-nesta-quinta-feira-3-na-grande-aracaju/",
-     "publicado_rss": "2026-12-03T10:36:00+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Inicia na noite desta quinta-feira, 3, a nova fase de racionamento de água na Grande Aracaju."
-    },
-    {
-     "titulo": "Crise hídrica se intensifica em Sergipe, e Iguá anuncia segunda fase do racionamento de água",
-     "veiculo": "Hora News",
-     "url": "https://horanews.net/crise-hidrica-se-intensifica-em-sergipe-e-igua-anuncia-segunda-fase-do-racionamento-de-agua/",
-     "publicado_rss": "2026-12-02T22:57:37+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A nova fase será iniciada a partir desta quinta-feira, 3, afetando cerca de 346 mil pessoas."
-    },
-    {
-     "titulo": "Segunda fase do racionamento de água começa nesta quinta e inclui Barra dos Coqueiros",
-     "veiculo": "AJN1",
-     "url": "https://ajn1.com.br/segunda-fase-do-racionamento-de-agua-comeca-nesta-quinta-e-inclui-barra-dos-coqueiros/",
-     "publicado_rss": "2026-12-03T11:11:41+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A segunda fase do racionamento de água na Grande Aracaju começa nesta quinta-feira (3), e passa a incluir Barra dos Coqueiros."
-    },
-    {
-     "titulo": "Racionamento de água será ampliado nesta quinta-feira, 3; veja os horários",
-     "veiculo": "Infonet",
-     "url": "https://infonet.com.br/noticias/cidade/racionamento-de-agua-sera-ampliado-nesta-quinta-feira-3-veja-os-horarios/",
-     "publicado_rss": "2026-12-03T10:11:24+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A segunda fase do racionamento de água na Grande Aracaju terá início nesta quinta-feira, 3, e afetará cerca de 346 mil pessoas."
-    },
-    {
-     "titulo": "2ª fase do racionamento de água na Grande Aracaju começa nesta quinta-feira",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/02/racionamento-de-agua-na-barra-dos-coqueiros-comeca-nesta-quinta-feira.ghtml",
-     "publicado_rss": "2026-12-02T21:50:15+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A partir da noite desta quinta-feira (3), começa a segunda fase do racionamento de água na Grande Aracaju, que deve impactar cerca de 346 mil pessoas."
-    },
-    {
-     "titulo": "Iguá amplia racionamento de água",
-     "veiculo": "Destaque Noticias",
-     "url": "https://www.destaquenoticias.com.br/igua-amplia-racionamento-de-agua/",
-     "publicado_rss": "2026-12-03T07:24:29+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Teve início nesta quinta-feirea (3) a segunda fase do racionamento de água na Grande Aracaju"
-    },
-    {
-     "titulo": "Racionamento de água entra em nova etapa na Grande Aracaju",
-     "veiculo": "A8SE",
-     "url": "https://a8se.com/tv-atalaia/jornal-do-estado/2026/12/02/247372-racionamento-de-agua-entra-em-nova-etapa-na-grande-aracaju",
-     "publicado_rss": "2026-12-03T00:12:00+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Racionamento de água entra em nova etapa na Grande Aracaju"
-    },
-    {
-     "titulo": "Racionamento de água será ampliado na Grande Aracaju a partir desta quinta-feira",
-     "veiculo": "RO Acontece",
-     "url": "https://roacontece.com.br/2026/12/02/racionamento-de-agua-sera-ampliado-na-grande-aracaju-a-partir-desta-quinta-feira/",
-     "publicado_rss": "2026-12-02T18:26:38+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A primeira fase do racionamento começou em 16 de novembro, atingindo localidades de Aracaju, Nossa Senhora do Socorro e São Cristóvão."
-    },
-    {
-     "titulo": "Fique informado sobre o racionamento de água na Grande Aracaju",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/videos-setv-1-edicao/video/fique-informado-sobre-o-racionamento-de-agua-na-grande-aracaju-15301271.ghtml",
-     "publicado_rss": "2026-12-02T18:09:10+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Fique informado sobre o racionamento de água na Grande Aracaju"
-    },
-    {
-     "titulo": "Racionamento de água é ampliado na Grande Aracaju",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/se/sergipe/videos-setv-1-edicao/video/racionamento-de-agua-e-ampliado-na-grande-aracaju-15301275.ghtml",
-     "publicado_rss": "2026-12-02T18:12:30+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Racionamento de água é ampliado na Grande Aracaju"
-    },
-    {
-     "titulo": "Grande Aracaju inclui Barra dos Coqueiros no racionamento de água",
-     "veiculo": "O Cafezinho",
-     "url": "https://www.ocafezinho.com/2026-12-02/grande-aracaju-inclui-barra-dos-coqueiros-no-racionamento-de-agua/",
-     "publicado_rss": "2026-12-03T01:45:00+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A Grande Aracaju entra em uma etapa mais dura do racionamento de água já na noite desta quinta-feira (3), com quatro cidades sob rodízio."
-    },
-    {
-     "titulo": "Nova fase de racionamento de água altera abastecimento na Grande Aracaju",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/nova-fase-racionamento-agua-grande-aracaju/",
-     "publicado_rss": "2026-12-03T10:39:18+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Com a mudança, localidades que registravam interrupção no fornecimento em dois dias da semana passam a conviver com a suspensão por três dias."
-    },
-    {
-     "titulo": "Protesto contra falta de agua fecha rodovia federal em Sergipe",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/protesto-falta-agua-br-101-sergipe/",
-     "publicado_rss": "2026-12-03T11:56:34+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "O corte programado no fornecimento, que ocorre no período das 22h às 7h, já vinha afetando moradores de Aracaju, Nossa Senhora do Socorro e São Cristóvão."
-    },
-    {
-     "titulo": "Nova fase do racionamento de água afeta moradores da Grande Aracaju",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/racionamento-de-agua-grande-aracaju-nova-etapa/",
-     "publicado_rss": "2026-12-03T00:19:22+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A população da Grande Aracaju enfrenta uma nova fase nas medidas de restrição e distribuição de água."
-    },
-    {
-     "titulo": "Racionamento de água na Grande Aracaju é ampliado para incluir Barra dos Coqueiros",
-     "veiculo": "Imprensa 24h",
-     "url": "https://imprensa24h.com.br/racionamento-de-agua-na-grande-aracaju-inclui-barra-dos-coqueiros/",
-     "publicado_rss": "2026-12-02T22:05:23+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A segunda fase do racionamento de água na Grande Aracaju tem início nesta quinta-feira, 3, atingindo diretamente cerca de 346 mil pessoas na região metropolitana."
-    },
-    {
-     "titulo": "Barragem do Poxim segue em alerta com 17,2% e Sergipe tem previsão de chuva até domingo",
-     "veiculo": "Lagarto Como eu Vejo",
-     "url": "https://lagartocomoeuvejo.com.br/2026/12/02/barragem-do-poxim-segue-em-alerta-com-172-e-sergipe-tem-previsao-de-chuva-ate-domingo/",
-     "publicado_rss": "2026-12-02T21:33:51+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "O levantamento aponta ainda que 23 municípios sergipanos têm decreto de situação de emergência por seca ou estiagem."
-    }
-   ]
-  },
-  {
    "id": "65c83ddb2784",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -3326,16 +2740,40 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-16T10:04:23-03:00",
+   "atualizado_em": "2026-12-16T10:35:55-03:00",
    "outros_locais": [
     "Caarapó"
    ],
-   "n_fontes": 86,
+   "n_fontes": 89,
    "n_veiculos": 46,
    "fonte_unica": false,
-   "com_evidencia": 86,
-   "com_texto": 63,
+   "com_evidencia": 89,
+   "com_texto": 64,
    "fontes": [
+    {
+     "titulo": "Chuvas afetam 37 municípios de MS e Governo intensifica ações de socorro e recuperação de rodovias",
+     "veiculo": "Diário Chapadense",
+     "url": "https://www.diariochapadense.com.br/chuvas-afetam-37-municipios-de-ms-e-governo-intensifica-acoes-de-socorro-e-recuperacao-de-rodovias/",
+     "publicado_rss": "2026-12-16T11:47:18+00:00",
+     "visto_em": "2026-12-16T09:00:07-03:00",
+     "evidencia": "Governo do Estado publicou, nesta terça-feira (15), decreto de situação de emergência pelo período de 180 dias nas áreas atingidas pelas chuvas."
+    },
+    {
+     "titulo": "Mato Grosso do Sul decreta emergência após chuvas atingirem 37 cidades",
+     "veiculo": "Capital News",
+     "url": "https://www.capitalnews.com.br/cotidiano/meio-ambiente/mato-grosso-do-sul-decreta-emergencia-apos-chuvas-atingirem-37-cidades/451700",
+     "publicado_rss": "2026-12-16T11:06:00+00:00",
+     "visto_em": "2026-12-16T08:30:06-03:00",
+     "evidencia": "Mato Grosso do Sul decreta emergência após chuvas atingirem 37 cidades"
+    },
+    {
+     "titulo": "Com 27 municípios em emergência ou calamidade, interdições chegam a 34 em rodovias de MS",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/27-municipios-emergencia-calamidade-publica-interdicoes-chegam-34-rodovias-ms/",
+     "publicado_rss": "2026-12-16T10:04:00+00:00",
+     "visto_em": "2026-12-16T08:30:06-03:00",
+     "evidencia": "Com 27 municípios em emergência ou calamidade, interdições chegam a 34 em rodovias de MS"
+    },
     {
      "titulo": "Chuvas afetam 37 municípios e provocam interdições em rodovias de MS",
      "veiculo": "Jornal da Nova",
@@ -4023,6 +3461,616 @@
      "publicado_rss": "2026-12-09T11:25:00+00:00",
      "visto_em": "2026-12-09T11:00:07-03:00",
      "evidencia": "Mato Grosso do Sul chega a 19 municípios em emergência ou calamidade após temporais"
+    }
+   ]
+  },
+  {
+   "id": "3e0e173348a3",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Grande Aracaju entra na segunda fase do racionamento de água com Poxim a 17%",
+   "resumo": "A segunda fase do racionamento começou em 3 de dezembro na Grande Aracaju, com redução do abastecimento das 22h às 7h e inclusão de Barra dos Coqueiros. A medida decorre do nível da Barragem Jaime Umbelino de Souza (Poxim), em cerca de 17% do volume útil, e afeta cerca de 346 mil pessoas.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Aracaju",
+   "uf": "SE",
+   "cod_ibge": "2800308",
+   "lat": -10.9942,
+   "lon": -37.0949,
+   "localizacao": "município",
+   "corpo_hidrico": "Barragem do Poxim",
+   "data_evento": "2026-12-03",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
+   "atualizado_em": "2026-12-16T10:35:46-03:00",
+   "outros_locais": [
+    "São Cristóvão",
+    "Região Metropolitana de Aracaju"
+   ],
+   "n_fontes": 71,
+   "n_veiculos": 24,
+   "fonte_unica": false,
+   "com_evidencia": 71,
+   "com_texto": 64,
+   "fontes": [
+    {
+     "titulo": "Aracaju suspende realização de festividades e apoio a eventos durante crise hídrica",
+     "veiculo": "Fan F1",
+     "url": "https://fanf1.com.br/2026/12/16/aracaju-suspende-realizacao-de-festividades-e-apoio-a-eventos-durante-crise-hidrica/",
+     "publicado_rss": "2026-12-16T11:25:00+00:00",
+     "visto_em": "2026-12-16T09:00:07-03:00",
+     "evidencia": "O decreto ocorre após solicitação do Comitê Operacional de Aracaju (COA) diante do cenário de emergência hídrica em Sergipe."
+    },
+    {
+     "titulo": "PREFEITA EMÍLIA ASSINA DECRETO QUE SUSPENDE FESTIVIDADES E APOIO A EVENTOS DURANTE EMERGÊNCIA HÍDRICA",
+     "veiculo": "FaxAju",
+     "url": "https://www.faxaju.com.br/prefeita-emilia-correa-assina-decreto-que-suspende-festividades-e-apoio-a-eventos-durante-emergencia-hidrica/",
+     "publicado_rss": "2026-12-16T11:03:00+00:00",
+     "visto_em": "2026-12-16T08:30:06-03:00",
+     "evidencia": "Na Grande Aracaju, a população já sente os impactos, com medidas de racionamento no abastecimento."
+    },
+    {
+     "titulo": "Emília Corrêa assina decreto que suspende festividades e apoio a eventos durante crise hídrica",
+     "veiculo": "Fan F1",
+     "url": "https://fanf1.com.br/2026/12/16/emilia-correa-assina-decreto-que-suspende-festividades-e-apoio-a-eventos-durante-crise-hidrica/",
+     "publicado_rss": "2026-12-16T11:25:00+00:00",
+     "visto_em": "2026-12-16T08:30:06-03:00",
+     "evidencia": "O decreto ocorre após solicitação do Comitê Operacional de Aracaju (COA) diante do cenário de emergência hídrica em Sergipe."
+    },
+    {
+     "titulo": "De torneiras secas, o povo da Grande Aracaju não vai à diplomação",
+     "veiculo": "Infonet",
+     "url": "https://infonet.com.br/blogs/adiberto/de-torneiras-secas-o-povo-da-grande-aracaju-nao-vai-a-diplomacao/",
+     "publicado_rss": "2026-12-16T10:56:50+00:00",
+     "visto_em": "2026-12-16T08:30:06-03:00",
+     "evidencia": "Sem água em casa até para se banhar, o povo da Grande Artacaju não irá à festa de seus ditos representantes políticos."
+    },
+    {
+     "titulo": "Governo de Sergipe ampliou acesso à água para empresa do dono da Maratá e mineradora ligada aos irmãos Batista antes de impor racionamento aos mais pobres",
+     "veiculo": "Mangue Jornalismo",
+     "url": "https://manguejornalismo.org/governo-de-sergipe-ampliou-acesso-a-agua-para-empresa-do-dono-da-marata-e-mineradora-ligada-aos-irmaos-batista-antes-de-impor-racionamento-aos-mais-pobres/",
+     "publicado_rss": "2026-12-16T10:57:10+00:00",
+     "visto_em": "2026-12-16T08:00:09-03:00",
+     "evidencia": "Nesta segunda-feira (14), o reservatório estava com apenas 14,8% da capacidade útil."
+    },
+    {
+     "titulo": "Prefeita Emília assina decreto que suspende festividades e apoio a eventos durante emergência hídrica por efeitos do El Niño",
+     "veiculo": "Prefeitura de Aracaju",
+     "url": "https://www.aracaju.se.gov.br/noticias/121031/prefeita-emilia-assina-decreto-que-suspende-festividades-e-apoio-a-eventos-durante-emergencia-hidrica-por-efeitos-do-el-nino",
+     "publicado_rss": "2026-12-16T10:10:45+00:00",
+     "visto_em": "2026-12-16T07:30:05-03:00",
+     "evidencia": "Prefeita Emília assina decreto que suspende festividades e apoio a eventos durante emergência hídrica por efeitos do El Niño"
+    },
+    {
+     "titulo": "Sergipe chega a 25 municípios em situação de emergência por seca; Barragem do Poxim está com 14,6%",
+     "veiculo": "Fan F1",
+     "url": "https://fanf1.com.br/2026/12/15/sergipe-chega-a-25-municipios-em-situacao-de-emergencia-por-seca-barragem-do-poxim-esta-com-146/",
+     "publicado_rss": "2026-12-15T20:11:00+00:00",
+     "visto_em": "2026-12-15T17:30:05-03:00",
+     "evidencia": "25 municípios decretaram situação de emergência por seca ou estiagem, elevando para 25 o número de cidades nessa condição."
+    },
+    {
+     "titulo": "Prefeitura de Aracaju suspende apoio logístico a eventos e festividades durante o período de crise hídrica",
+     "veiculo": "AJN1",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUC1BeEVkb0pySVNZNGhmV2hhLU1IbDhCVE9oRWxpTzJmdVM2UzhPcVFBelZOZzhqSGd6cEIxT09yS1JTaEcxLTcwN0RPaEhzRGZfaEREdEpoeU9qVExNX1JKemxXX0syNVB4alRwN1JiZnZTbGduSTZNSWM5Mk1OQ1JOcHQ2WGFpdVF0YjB0YUQyZ25DQ3FYTGEyckg1UFMxYVprODhnNmJTMXZpd1B3VjJaaDFlS1NuY3NFZ3ZJMmhHWml1TWc?oc=5",
+     "publicado_rss": "2026-12-15T10:10:34+00:00",
+     "visto_em": "2026-12-15T07:30:06-03:00",
+     "evidencia": "Prefeitura de Aracaju suspende apoio logístico a eventos e festividades durante o período de crise hídrica"
+    },
+    {
+     "titulo": "Crise hídrica: Aracaju suspenderá apoio logístico a eventos e festividades",
+     "veiculo": "www.sergipenoticias.com",
+     "url": "https://www.sergipenoticias.com/cotidiano/2026/12/45528/crise-hidrica-aracaju-suspendera-apoio-logistico-a-eventos.html",
+     "publicado_rss": "2026-12-14T11:36:34+00:00",
+     "visto_em": "2026-12-14T09:00:06-03:00",
+     "evidencia": "Segundo a administração municipal, a Barragem do Poxim, responsável por cerca de 30% do abastecimento de Aracaju, vem sendo monitorada pela Defesa Civil."
+    },
+    {
+     "titulo": "Crise hídrica leva Prefeitura de Aracaju a suspender apoio a eventos e priorizar abastecimento",
+     "veiculo": "Hora News",
+     "url": "https://horanews.net/crise-hidrica-leva-prefeitura-de-aracaju-a-suspender-apoio-a-eventos-e-priorizar-abastecimento/",
+     "publicado_rss": "2026-12-13T23:27:17+00:00",
+     "visto_em": "2026-12-13T20:30:06-03:00",
+     "evidencia": "enquanto a capital enfrenta a crise no abastecimento de água"
+    },
+    {
+     "titulo": "Crise hídrica: Aracaju suspenderá apoio logístico a eventos e festividades – O que é notícia em Sergipe",
+     "veiculo": "O que é notícia em Sergipe",
+     "url": "https://infonet.com.br/noticias/cidade/crise-hidrica-aracaju-suspendera-apoio-logistico-a-eventos-e-festividades/",
+     "publicado_rss": "2026-12-13T11:20:34+00:00",
+     "visto_em": "2026-12-13T11:00:06-03:00",
+     "evidencia": "Segundo a administração municipal, a Barragem do Poxim, responsável por cerca de 30% do abastecimento de Aracaju, vem sendo monitorada pela Defesa Civil."
+    },
+    {
+     "titulo": "Prefeita Emília reúne comitês para definir novas medidas de enfrentamento à crise hídrica em Aracaju",
+     "veiculo": "Prefeitura de Aracaju",
+     "url": "https://www.aracaju.se.gov.br/noticias/120961/prefeita-emilia-reune-comites-para-definir-novas-medidas-de-enfrentamento-a-crise-hidrica-em-aracaju",
+     "publicado_rss": "2026-12-12T17:46:38+00:00",
+     "visto_em": "2026-12-12T15:00:05-03:00",
+     "evidencia": "Prefeita Emília reúne comitês para definir novas medidas de enfrentamento à crise hídrica em Aracaju"
+    },
+    {
+     "titulo": "Governo conduz reunião da Câmara Técnica para discutir a crise hídrica na Região Metropolitana",
+     "veiculo": "FaxAju",
+     "url": "https://www.faxaju.com.br/governo-conduz-reuniao-da-camara-tecnica-para-discutir-crise-hidrica-na-regiao-metropolitana-de-aracaju/",
+     "publicado_rss": "2026-12-12T09:57:00+00:00",
+     "visto_em": "2026-12-12T07:00:06-03:00",
+     "evidencia": "Para ampliar a oferta de água, o Estado reativa a captação do Poxim II, perfura sete poços, instala flutuantes na Barragem do Poxim para usar o volume morto e implanta uma nova adutora em Socorro."
+    },
+    {
+     "titulo": "Grande Aracaju pode enfrentar rodízio de água ainda este mês",
+     "veiculo": "AJN1",
+     "url": "https://ajn1.com.br/grande-aracaju-pode-enfrentar-rodizio-de-agua-ainda-este-mes/",
+     "publicado_rss": "2026-12-12T09:46:58+00:00",
+     "visto_em": "2026-12-12T07:00:06-03:00",
+     "evidencia": "Atualmente, moradores de Aracaju, São Cristóvão, Nossa Senhora do Socorro e Barra dos Coqueiros já enfrentam a segunda fase de um racionamento noturno programado."
+    },
+    {
+     "titulo": "Governo de Sergipe conduz reunião ordinária da Câmara Técnica para discutir crise hídrica na Região Metropolitana de Aracaju",
+     "veiculo": "vamos adiante",
+     "url": "https://vamosadiante.com.br/noticia/169704/governo-de-sergipe-conduz-reuniao-ordinaria-da-camara-tecnica-para-discutir-crise-hidrica-na-regiao-metropolitana-de-aracaju",
+     "publicado_rss": "2026-12-11T20:41:12+00:00",
+     "visto_em": "2026-12-11T18:00:03-03:00",
+     "evidencia": "Para ampliar a oferta de água, o Estado reativa a captação do Poxim II, perfura sete poços, instala flutuantes na Barragem do Poxim para usar o volume morto e implanta uma nova adutora em Socorro."
+    },
+    {
+     "titulo": "Perfuração de poços e bombas flutuantes estão entre as medidas para evitar rodízio de água na Grande Aracaju",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/el-nino-sergipe.ghtml",
+     "publicado_rss": "2026-12-11T15:35:22+00:00",
+     "visto_em": "2026-12-11T13:00:07-03:00",
+     "evidencia": "A Grande Aracaju está na segunda fase do racionamento de água, iniciada em 3 de dezembro."
+    },
+    {
+     "titulo": "Confira o boletim informativo do Governo de Sergipe com indicadores de monitoramento e enfrentamento aos efeitos do El Niño desta quinta-feira, 10",
+     "veiculo": "RO Acontece",
+     "url": "https://roacontece.com.br/2026/12/10/confira-o-boletim-informativo-do-governo-de-sergipe-com-indicadores-de-monitoramento-e-enfrentamento-aos-efeitos-do-el-nino-desta-quinta-feira-10/",
+     "publicado_rss": "2026-12-10T21:20:30+00:00",
+     "visto_em": "2026-12-10T20:00:05-03:00",
+     "evidencia": "a Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, em São Cristóvão, está com 15,7% do seu volume útil, permanecendo em situação de alerta."
+    },
+    {
+     "titulo": "Estiagem derruba Barragem do Poxim para 17,5% e Sergipe garante descontos na conta de água",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/estiagem-barragem-do-poxim-descontos-conta-de-agua-sergipe-dezembro-2026/",
+     "publicado_rss": "2026-12-10T17:04:12+00:00",
+     "visto_em": "2026-12-10T16:00:05-03:00",
+     "evidencia": "Quais cidades estão no racionamento de água na Grande Aracaju?"
+    },
+    {
+     "titulo": "Barragem do Poxim chega a nível crítico e opera com apenas 15,9% da capacidade útil",
+     "veiculo": "Hora News",
+     "url": "https://horanews.net/barragem-do-poxim-chega-a-nivel-critico-e-opera-com-apenas-159-da-capacidade-util/",
+     "publicado_rss": "2026-12-10T14:26:38+00:00",
+     "visto_em": "2026-12-10T11:30:06-03:00",
+     "evidencia": "A situação mais preocupante é registrada na Barragem do Poxim, que atingiu apenas 15,9% de sua capacidade útil, segundo boletim de monitoramento dos impactos do El Niño divulgado pelo Governo do Estado nesta quarta-feira (9)."
+    },
+    {
+     "titulo": "Barragem do Poxim cai a 15,9% e aproxima rodízio de água em Sergipe",
+     "veiculo": "O Cafezinho",
+     "url": "https://www.ocafezinho.com/2026-12-10/barragem-do-poxim-cai-a-159-e-aproxima-rodizio-de-agua-em-sergipe/",
+     "publicado_rss": "2026-12-10T11:20:00+00:00",
+     "visto_em": "2026-12-10T09:00:05-03:00",
+     "evidencia": "A Grande Aracaju já está na segunda fase do racionamento de água, iniciada em 3 de dezembro, depois de uma primeira etapa com interrupções programadas à noite desde 16 de novembro."
+    },
+    {
+     "titulo": "Volume da Barragem do Poxim continua caindo e chega a 15,9% da capacidade em Sergipe",
+     "veiculo": "Isto é Aracaju",
+     "url": "https://istoearacaju.com.br/volume-da-barragem-do-poxim-continua-caindo-e-chega-a-15-9-da-capacidade-em-sergipe/",
+     "publicado_rss": "2026-12-10T02:53:38+00:00",
+     "visto_em": "2026-12-10T07:00:04-03:00",
+     "evidencia": "O volume de água da Barragem do Poxim seguiu em queda e atingiu 15,9% da sua capacidade útil"
+    },
+    {
+     "titulo": "Estiagem faz Barragem do Poxim perder 5,5% do volume de água em um mês na Grande Aracaju; veja gráfico",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/09/barragem-poxim-volume-de-agua-grande-aracaju-grafico.ghtml",
+     "publicado_rss": "2026-12-09T21:42:32+00:00",
+     "visto_em": "2026-12-09T19:00:06-03:00",
+     "evidencia": "A Grande Aracaju está na segunda fase do racionamento de água, iniciada em 3 de dezembro."
+    },
+    {
+     "titulo": "Barragem do Poxim perde volume com estiagem e se aproxima de nível de rodízio",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/barragem-do-poxim-perde-volume-estiagem-aracaju/",
+     "publicado_rss": "2026-12-09T21:55:16+00:00",
+     "visto_em": "2026-12-09T19:00:06-03:00",
+     "evidencia": "O planejamento técnico estabelece que o rodízio de abastecimento na Grande Aracaju será acionado caso o volume útil da barragem atinja 13%."
+    },
+    {
+     "titulo": "Barragem do Poxim cai para 16,3% e boletim do El Niño coloca 23 municípios de Sergipe em emergência por seca",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/barragem-poxim-cai-16-3-boletim-el-nino-23-municipios-emergencia-sergipe/",
+     "publicado_rss": "2026-12-09T08:31:34+00:00",
+     "visto_em": "2026-12-09T11:00:07-03:00",
+     "evidencia": "O dado consta no boletim de monitoramento do El Niño do Governo de Sergipe divulgado nesta segunda-feira (07/12/2026), que também contabiliza 23 municípios sergipanos com decreto de situação de emergência por seca ou estiagem."
+    },
+    {
+     "titulo": "Crise hídrica em Sergipe: Poxim chega a 16,3%; veja horários do racionamento",
+     "veiculo": "RS Notícia",
+     "url": "https://rsnoticia.com.br/crise-hidrica-em-sergipe-poxim-chega-a-163-veja-horarios-do-racionamento/",
+     "publicado_rss": "2026-12-08T21:24:02+00:00",
+     "visto_em": "2026-12-08T18:30:06-03:00",
+     "evidencia": "Estado tem 23 municípios em emergência por seca ou estiagem; redução noturna do abastecimento atinge cerca de 346 mil pessoas na Grande Aracaju."
+    },
+    {
+     "titulo": "Barragem do Poxim registra queda para 16,3% do volume útil e permanece em situação de alerta",
+     "veiculo": "AJN1",
+     "url": "https://ajn1.com.br/barragem-do-poxim-registra-queda-para-163-do-volume-util-e-permanece-em-situacao-de-alerta/",
+     "publicado_rss": "2026-12-08T14:35:34+00:00",
+     "visto_em": "2026-12-08T12:00:07-03:00",
+     "evidencia": "Na edição dessa segunda-feira, 7, o boletim de monitoramento e enfrentamento aos efeitos do El Niño do Governo de Sergipe informa que 23 municípios sergipanos estão com decreto de situação de emergência por seca ou estiagem."
+    },
+    {
+     "titulo": "Boletim aponta 23 municípios de Sergipe em situação de emergência por seca ou estiagem",
+     "veiculo": "Portal Imprensa 1",
+     "url": "https://imprensa1.com.br/boletim-aponta-23-municipios-de-sergipe-em-situacao-de-emergencia-por-seca-ou-estiagem/",
+     "publicado_rss": "2026-12-08T13:00:07+00:00",
+     "visto_em": "2026-12-08T10:30:05-03:00",
+     "evidencia": "O boletim de monitoramento do Governo de Sergipe, divulgado nesta segunda-feira, 7, aponta que 23 municípios estão em situação de emergência devido à seca ou estiagem."
+    },
+    {
+     "titulo": "Efeitos do El Niño: 23 municípios sergipanos estão em situação de emergência por seca; Barragem do Poxim opera com 16,3%",
+     "veiculo": "93 Notícias",
+     "url": "https://93noticias.com.br/efeitos-do-el-nino-23-municipios-sergipanos-estao-em/",
+     "publicado_rss": "2026-12-08T12:34:38+00:00",
+     "visto_em": "2026-12-08T10:00:09-03:00",
+     "evidencia": "Vinte e três municípios sergipanos estão com decreto de situação de emergência por seca ou estiagem."
+    },
+    {
+     "titulo": "Nível da Barragem do Poxim continua caindo e pode provocar ampliação do racionamento",
+     "veiculo": "Política de Fato",
+     "url": "https://politicadefato.com.br/noticia/5720/nivel-da-barragem-do-poxim-continua-caindo-e-pode-provocar-ampliacao-do-racionamento",
+     "publicado_rss": "2026-12-08T00:02:24+00:00",
+     "visto_em": "2026-12-07T21:30:06-03:00",
+     "evidencia": "A gente verifica que já são 23 municípios em situação de emergência, há anos que a gente não consegue isso."
+    },
+    {
+     "titulo": "El Niño: 23 municípios estão em situação de emergência por seca; Barragem do Poxim tem 16,3% do volume útil",
+     "veiculo": "Fan F1",
+     "url": "https://fanf1.com.br/2026/12/07/el-nino-23-municipios-estao-em-situacao-de-emergencia-por-seca-barragem-do-poxim-tem-163-do-volume-util/",
+     "publicado_rss": "2026-12-07T23:42:00+00:00",
+     "visto_em": "2026-12-07T21:00:06-03:00",
+     "evidencia": "Vinte e três municípios sergipanos estão com decreto de situação de emergência por seca ou estiagem"
+    },
+    {
+     "titulo": "Sergipe enfrenta avanço da seca e 23 municípios já estão em situação de emergência",
+     "veiculo": "Hora News",
+     "url": "https://horanews.net/sergipe-enfrenta-avanco-da-seca-e-23-municipios-ja-estao-em-situacao-de-emergencia/",
+     "publicado_rss": "2026-12-07T23:31:28+00:00",
+     "visto_em": "2026-12-07T20:30:06-03:00",
+     "evidencia": "23 municípios sergipanos estão sob decreto de situação de emergência em decorrência da seca ou da estiagem."
+    },
+    {
+     "titulo": "Nível da Barragem do Poxim cai para 16,4% e alerta autoridades em Sergipe",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/barragem-do-poxim-16-porcento-nivel-critico/",
+     "publicado_rss": "2026-12-07T15:20:36+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "A situação foi confirmada oficialmente pelo Governo de Sergipe nesta segunda-feira, 7."
+    },
+    {
+     "titulo": "Barragem do Poxim entra em alerta e Grande Aracaju pode enfrentar rodízio mais rigoroso de água",
+     "veiculo": "Hora News",
+     "url": "https://horanews.net/barragem-do-poxim-entra-em-alerta-e-aracaju-pode-enfrentar-rodizio-mais-rigoroso-de-agua/",
+     "publicado_rss": "2026-12-07T12:50:18+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "Atualmente, 23 cidades estão em situação de emergência por causa da falta de chuvas."
+    },
+    {
+     "titulo": "Barragem do Poxim chega a 16,4% e se aproxima de nível que pode ampliar racionamento",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/07/barragem-do-poxim-chega-a-164percent-e-se-aproxima-de-nivel-que-pode-ampliar-racionamento.ghtml",
+     "publicado_rss": "2026-12-07T12:27:54+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "A gente verifica que já são 23 municípios em situação de emergência, há anos que a gente não consegue isso."
+    },
+    {
+     "titulo": "São Cristóvão envia carros-pipa para comunidades rurais após dias sem água",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/sao-cristovao-envia-carros-pipa/",
+     "publicado_rss": "2026-12-05T19:42:31+00:00",
+     "visto_em": "2026-12-05T17:00:05-03:00",
+     "evidencia": "que registravam mais de 20 dias sem fornecimento regular de água"
+    },
+    {
+     "titulo": "Barragem do Poxim cai abaixo dos 17% pela primeira vez",
+     "veiculo": "www.sergipenoticias.com",
+     "url": "https://www.sergipenoticias.com/cotidiano/2026/12/45492/barragem-do-poxim-cai-abaixo-dos-17-pela-primeira-vez.html",
+     "publicado_rss": "2026-12-05T13:47:59+00:00",
+     "visto_em": "2026-12-05T11:00:05-03:00",
+     "evidencia": "A Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, atingiu 16,9% do seu volume útil, ficando, pela primeira vez, abaixo da marca de 17%."
+    },
+    {
+     "titulo": "Crise hídrica em Sergipe acende alerta para produção da indústria têxtil",
+     "veiculo": "Fan F1",
+     "url": "https://fanf1.com.br/2026/12/05/crise-hidrica-em-sergipe-acende-alerta-para-producao-da-industria-textil/",
+     "publicado_rss": "2026-12-05T12:34:00+00:00",
+     "visto_em": "2026-12-05T10:00:07-03:00",
+     "evidencia": "a Barragem do Poxim, que responde por cerca de 30% da água consumida em Aracaju, chegou a 16,9% do volume útil e ficou, pela primeira vez, abaixo de 17%."
+    },
+    {
+     "titulo": "Crise hídrica em Sergipe acende alerta para o setor têxtil e ameaça empregos",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/crise-hidrica-sergipe-industria-textil/",
+     "publicado_rss": "2026-12-05T12:42:14+00:00",
+     "visto_em": "2026-12-05T10:00:07-03:00",
+     "evidencia": "De acordo com o boletim divulgado na sexta-feira, 4, a Barragem do Poxim, responsável por cerca de 30% da água consumida em Aracaju, atingiu 16,9% do volume útil, ficando abaixo de 17% pela primeira vez."
+    },
+    {
+     "titulo": "Governo acompanha situação da Barragem do Poxim e reforça ações para garantir abastecimento de água",
+     "veiculo": "Jornal do Dia",
+     "url": "https://jornaldodiase.com.br/governo-acompanha-situacao-da-barragem-do-poxim-e-reforca-acoes-para-garantir-abastecimento-de-agua/",
+     "publicado_rss": "2026-12-05T12:15:06+00:00",
+     "visto_em": "2026-12-05T09:30:07-03:00",
+     "evidencia": "A ampliação do racionamento integra o planejamento do Comitê Estadual de Gestão de Eventos Climáticos Extremos (Cegec) e mantém as interrupções noturnas, das 22h às 7h, em calendários diferenciados entre os municípios."
+    },
+    {
+     "titulo": "Barragem do Poxim cai abaixo dos 17% pela primeira vez e atinge 16,9% do volume útil",
+     "veiculo": "Isto é Aracaju",
+     "url": "https://istoearacaju.com.br/barragem-do-poxim-cai-abaixo-dos-17-pela-primeira-vez-e-atinge-16-9-do-volume-util/",
+     "publicado_rss": "2026-12-05T04:15:07+00:00",
+     "visto_em": "2026-12-05T07:00:04-03:00",
+     "evidencia": "Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, atingiu 16,9% de seu volume útil, rompendo pela primeira vez a marca crítica de 17%."
+    },
+    {
+     "titulo": "Entrevista especial: Racionamento transforma reserva de água em questão de continuidade",
+     "veiculo": "AJN1",
+     "url": "https://ajn1.com.br/entrevista-especial-racionamento-transforma-reserva-de-agua-em-questao-de-continuidade/",
+     "publicado_rss": "2026-12-05T08:32:41+00:00",
+     "visto_em": "2026-12-05T07:00:04-03:00",
+     "evidencia": "No dia 18, o governo decretou situação de emergência em quatro municípios da Grande Aracaju por 180 dias."
+    },
+    {
+     "titulo": "Barragem do Poxim registra 17,1% do volume útil e preocupa autoridades em Sergipe",
+     "veiculo": "Portal Imprensa 1",
+     "url": "https://imprensa1.com.br/barragem-do-poxim-registra-171-do-volume-util-e-preocupa-autoridades-em-sergipe/",
+     "publicado_rss": "2026-12-05T09:10:04+00:00",
+     "visto_em": "2026-12-05T07:00:04-03:00",
+     "evidencia": "De acordo com o boletim divulgado na quinta-feira (3), a barragem registra 17,1% do volume útil e permanece em situação de alerta."
+    },
+    {
+     "titulo": "Barragem do Poxim cai abaixo dos 17% pela primeira vez – O que é notícia em Sergipe",
+     "veiculo": "O que é notícia em Sergipe",
+     "url": "https://infonet.com.br/noticias/cidade/barragem-do-poxim-cai-abaixo-dos-17-pela-primeira-vez/",
+     "publicado_rss": "2026-12-04T23:18:55+00:00",
+     "visto_em": "2026-12-04T21:30:05-03:00",
+     "evidencia": "A Barragem Sindicalista Jaime Umbelino de Souza, conhecida como Barragem do Poxim, atingiu 16,9% do seu volume útil, ficando, pela primeira vez, abaixo da marca de 17%."
+    },
+    {
+     "titulo": "Prefeitura reforça assistência hídrica a comunidades da zona rural",
+     "veiculo": "Prefeitura Municipal de São Cristóvão - SE",
+     "url": "https://www.saocristovao.se.gov.br/noticia/prefeitura-reforca-assistencia-hidrica-a-comunidades-da-zona-rural",
+     "publicado_rss": "2026-12-04T23:33:06+00:00",
+     "visto_em": "2026-12-04T21:00:05-03:00",
+     "evidencia": "que estavam há mais de 20 dias sem abastecimento de água"
+    },
+    {
+     "titulo": "Barragem do Poxim atinge menor nível histórico e fica abaixo dos 17%",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/barragem-do-poxim-abaixo-dos-17-por-cento/",
+     "publicado_rss": "2026-12-04T23:30:25+00:00",
+     "visto_em": "2026-12-04T21:00:05-03:00",
+     "evidencia": "A informação foi divulgada pelo Governo de Sergipe nesta sexta-feira, 4, por meio do boletim de monitoramento e enfrentamento aos efeitos do El Niño."
+    },
+    {
+     "titulo": "Nível da Barragem do Poxim continua caindo; veja situação de todos os reservatórios de Sergipe",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/04/nivel-da-barragem-do-poxim-continua-caindo-veja-situacao-de-todos-os-reservatorios-de-sergipe.ghtml",
+     "publicado_rss": "2026-12-04T23:06:01+00:00",
+     "visto_em": "2026-12-04T20:30:05-03:00",
+     "evidencia": "Dos 75 municípios sergipanos, 23 estão em situação de emergência em razão dos efeitos do El Niño."
+    },
+    {
+     "titulo": "Nível da Barragem do Poxim cai para 16,9% e governo de Sergipe pede economia",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/nivel-da-barragem-do-poxim-cai-e-governo-pede-economia/",
+     "publicado_rss": "2026-12-04T23:16:34+00:00",
+     "visto_em": "2026-12-04T20:30:05-03:00",
+     "evidencia": "23 dos 75 municípios do estado encontram-se em situação de emergência decretada devido aos efeitos climáticos."
+    },
+    {
+     "titulo": "Barragem do Poxim cai para 16,9% do volume útil e atinge menor nível histórico",
+     "veiculo": "RO Acontece",
+     "url": "https://roacontece.com.br/2026/12/04/barragem-do-poxim-cai-para-169-do-volume-util-e-atinge-menor-nivel-historico/",
+     "publicado_rss": "2026-12-04T19:34:53+00:00",
+     "visto_em": "2026-12-04T17:00:05-03:00",
+     "evidencia": "O índice é o menor já registrado desde o início do monitoramento e coloca o reservatório abaixo dos 17% pela primeira vez."
+    },
+    {
+     "titulo": "Governo de Sergipe acompanha situação da Barragem do Poxim e reforça ações para garantir abastecimento de água",
+     "veiculo": "REDE BRASIL DE TELEVISÃO",
+     "url": "https://rbtv.com.br/noticia/39234/governo-de-sergipe-acompanha-situacao-da-barragem-do-poxim-e-reforca-acoes-para-garantir-abastecimento-de-agua",
+     "publicado_rss": "2026-12-04T17:59:10+00:00",
+     "visto_em": "2026-12-04T15:30:06-03:00",
+     "evidencia": "A visita ocorre durante a segunda fase do racionamento, que ampliou as medidas de redução programada do fornecimento de água e incluiu a Barra dos Coqueiros."
+    },
+    {
+     "titulo": "Transparência ambiental ganha urgência em Sergipe diante da escassez de água",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/transparencia-ambiental-sergipe-crise-agua/",
+     "publicado_rss": "2026-12-04T15:49:13+00:00",
+     "visto_em": "2026-12-04T13:00:05-03:00",
+     "evidencia": "A situação de emergência na Região Metropolitana foi formalizada pelo Decreto Estadual 1.599, instaurando um sistema de rodízio no abastecimento."
+    },
+    {
+     "titulo": "Racionamento de Água na região do Grande Rosa Elze entra na fase 2",
+     "veiculo": "Prefeitura Municipal de São Cristóvão - SE",
+     "url": "https://www.saocristovao.se.gov.br/noticia/racionamento-de-agua-na-regiao-do-grande-rosa-elze-entra-na-fase-2",
+     "publicado_rss": "2026-12-04T15:11:17+00:00",
+     "visto_em": "2026-12-04T12:30:05-03:00",
+     "evidencia": "Em São Cristóvão, especificamente na região do Grande Rosa Elze, o fornecimento de água será interrompido em três dias por semana: às terças, quintas-feiras e aos sábados, das 22h às 07h."
+    },
+    {
+     "titulo": "Abastecimento de água em Aracaju tem racionamento diário para 346 mil moradores",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/racionamento-de-agua-em-aracaju-diario/",
+     "publicado_rss": "2026-12-04T09:51:17+00:00",
+     "visto_em": "2026-12-04T07:00:05-03:00",
+     "evidencia": "Aracaju e Nossa Senhora do Socorro entram no esquema de paralisação diariamente, com o fluxo suspenso das 22h às 7h."
+    },
+    {
+     "titulo": "Racionamento de água na Grande Aracaju entra na fase 2",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/videos-setv-2-edicao/video/racionamento-de-agua-na-grande-aracaju-entra-na-fase-2-15306587.ghtml",
+     "publicado_rss": "2026-12-04T00:20:00+00:00",
+     "visto_em": "2026-12-03T22:00:05-03:00",
+     "evidencia": "Racionamento de água na Grande Aracaju entra na fase 2"
+    },
+    {
+     "titulo": "Moradores de Aracaju enfrentam racionamento diário de água a partir desta quinta",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/racionamento-de-agua-em-aracaju-passa-a-ser-diario/",
+     "publicado_rss": "2026-12-03T23:58:23+00:00",
+     "visto_em": "2026-12-03T21:30:04-03:00",
+     "evidencia": "A partir desta quinta-feira, a região metropolitana de Aracaju entra na segunda fase do racionamento de água, tornando a medida diária para os moradores."
+    },
+    {
+     "titulo": "Racionamento de água em Aracaju será diário a partir desta quinta",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/03/racionamento-de-agua-em-aracaju.ghtml",
+     "publicado_rss": "2026-12-03T23:44:57+00:00",
+     "visto_em": "2026-12-03T21:00:04-03:00",
+     "evidencia": "O racionamento de água em Aracaju será diário a partir desta quinta-feira (3), quando começa a segunda fase do racionamento de água na região metropolitana, que deve impactar cerca de 346 mil pessoas."
+    },
+    {
+     "titulo": "Crise hídrica: confira o novo cronograma de racionamento de água que inicia nesta quinta-feira, 3, na Grande Aracaju",
+     "veiculo": "Fan F1",
+     "url": "https://fanf1.com.br/2026/12/03/crise-hidrica-confira-o-novo-cronograma-de-racionamento-de-agua-que-inicia-nesta-quinta-feira-3-na-grande-aracaju/",
+     "publicado_rss": "2026-12-03T10:36:00+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Inicia na noite desta quinta-feira, 3, a nova fase de racionamento de água na Grande Aracaju."
+    },
+    {
+     "titulo": "Crise hídrica se intensifica em Sergipe, e Iguá anuncia segunda fase do racionamento de água",
+     "veiculo": "Hora News",
+     "url": "https://horanews.net/crise-hidrica-se-intensifica-em-sergipe-e-igua-anuncia-segunda-fase-do-racionamento-de-agua/",
+     "publicado_rss": "2026-12-02T22:57:37+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A nova fase será iniciada a partir desta quinta-feira, 3, afetando cerca de 346 mil pessoas."
+    },
+    {
+     "titulo": "Segunda fase do racionamento de água começa nesta quinta e inclui Barra dos Coqueiros",
+     "veiculo": "AJN1",
+     "url": "https://ajn1.com.br/segunda-fase-do-racionamento-de-agua-comeca-nesta-quinta-e-inclui-barra-dos-coqueiros/",
+     "publicado_rss": "2026-12-03T11:11:41+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A segunda fase do racionamento de água na Grande Aracaju começa nesta quinta-feira (3), e passa a incluir Barra dos Coqueiros."
+    },
+    {
+     "titulo": "Racionamento de água será ampliado nesta quinta-feira, 3; veja os horários",
+     "veiculo": "Infonet",
+     "url": "https://infonet.com.br/noticias/cidade/racionamento-de-agua-sera-ampliado-nesta-quinta-feira-3-veja-os-horarios/",
+     "publicado_rss": "2026-12-03T10:11:24+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A segunda fase do racionamento de água na Grande Aracaju terá início nesta quinta-feira, 3, e afetará cerca de 346 mil pessoas."
+    },
+    {
+     "titulo": "2ª fase do racionamento de água na Grande Aracaju começa nesta quinta-feira",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/02/racionamento-de-agua-na-barra-dos-coqueiros-comeca-nesta-quinta-feira.ghtml",
+     "publicado_rss": "2026-12-02T21:50:15+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A partir da noite desta quinta-feira (3), começa a segunda fase do racionamento de água na Grande Aracaju, que deve impactar cerca de 346 mil pessoas."
+    },
+    {
+     "titulo": "Iguá amplia racionamento de água",
+     "veiculo": "Destaque Noticias",
+     "url": "https://www.destaquenoticias.com.br/igua-amplia-racionamento-de-agua/",
+     "publicado_rss": "2026-12-03T07:24:29+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Teve início nesta quinta-feirea (3) a segunda fase do racionamento de água na Grande Aracaju"
+    },
+    {
+     "titulo": "Racionamento de água entra em nova etapa na Grande Aracaju",
+     "veiculo": "A8SE",
+     "url": "https://a8se.com/tv-atalaia/jornal-do-estado/2026/12/02/247372-racionamento-de-agua-entra-em-nova-etapa-na-grande-aracaju",
+     "publicado_rss": "2026-12-03T00:12:00+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Racionamento de água entra em nova etapa na Grande Aracaju"
+    },
+    {
+     "titulo": "Racionamento de água será ampliado na Grande Aracaju a partir desta quinta-feira",
+     "veiculo": "RO Acontece",
+     "url": "https://roacontece.com.br/2026/12/02/racionamento-de-agua-sera-ampliado-na-grande-aracaju-a-partir-desta-quinta-feira/",
+     "publicado_rss": "2026-12-02T18:26:38+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A primeira fase do racionamento começou em 16 de novembro, atingindo localidades de Aracaju, Nossa Senhora do Socorro e São Cristóvão."
+    },
+    {
+     "titulo": "Fique informado sobre o racionamento de água na Grande Aracaju",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/videos-setv-1-edicao/video/fique-informado-sobre-o-racionamento-de-agua-na-grande-aracaju-15301271.ghtml",
+     "publicado_rss": "2026-12-02T18:09:10+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Fique informado sobre o racionamento de água na Grande Aracaju"
+    },
+    {
+     "titulo": "Racionamento de água é ampliado na Grande Aracaju",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/se/sergipe/videos-setv-1-edicao/video/racionamento-de-agua-e-ampliado-na-grande-aracaju-15301275.ghtml",
+     "publicado_rss": "2026-12-02T18:12:30+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Racionamento de água é ampliado na Grande Aracaju"
+    },
+    {
+     "titulo": "Grande Aracaju inclui Barra dos Coqueiros no racionamento de água",
+     "veiculo": "O Cafezinho",
+     "url": "https://www.ocafezinho.com/2026-12-02/grande-aracaju-inclui-barra-dos-coqueiros-no-racionamento-de-agua/",
+     "publicado_rss": "2026-12-03T01:45:00+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A Grande Aracaju entra em uma etapa mais dura do racionamento de água já na noite desta quinta-feira (3), com quatro cidades sob rodízio."
+    },
+    {
+     "titulo": "Nova fase de racionamento de água altera abastecimento na Grande Aracaju",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/nova-fase-racionamento-agua-grande-aracaju/",
+     "publicado_rss": "2026-12-03T10:39:18+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Com a mudança, localidades que registravam interrupção no fornecimento em dois dias da semana passam a conviver com a suspensão por três dias."
+    },
+    {
+     "titulo": "Protesto contra falta de agua fecha rodovia federal em Sergipe",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/protesto-falta-agua-br-101-sergipe/",
+     "publicado_rss": "2026-12-03T11:56:34+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "O corte programado no fornecimento, que ocorre no período das 22h às 7h, já vinha afetando moradores de Aracaju, Nossa Senhora do Socorro e São Cristóvão."
+    },
+    {
+     "titulo": "Nova fase do racionamento de água afeta moradores da Grande Aracaju",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/racionamento-de-agua-grande-aracaju-nova-etapa/",
+     "publicado_rss": "2026-12-03T00:19:22+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A população da Grande Aracaju enfrenta uma nova fase nas medidas de restrição e distribuição de água."
+    },
+    {
+     "titulo": "Racionamento de água na Grande Aracaju é ampliado para incluir Barra dos Coqueiros",
+     "veiculo": "Imprensa 24h",
+     "url": "https://imprensa24h.com.br/racionamento-de-agua-na-grande-aracaju-inclui-barra-dos-coqueiros/",
+     "publicado_rss": "2026-12-02T22:05:23+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A segunda fase do racionamento de água na Grande Aracaju tem início nesta quinta-feira, 3, atingindo diretamente cerca de 346 mil pessoas na região metropolitana."
+    },
+    {
+     "titulo": "Barragem do Poxim segue em alerta com 17,2% e Sergipe tem previsão de chuva até domingo",
+     "veiculo": "Lagarto Como eu Vejo",
+     "url": "https://lagartocomoeuvejo.com.br/2026/12/02/barragem-do-poxim-segue-em-alerta-com-172-e-sergipe-tem-previsao-de-chuva-ate-domingo/",
+     "publicado_rss": "2026-12-02T21:33:51+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "O levantamento aponta ainda que 23 municípios sergipanos têm decreto de situação de emergência por seca ou estiagem."
     }
    ]
   },
@@ -8693,14 +8741,22 @@
     "alerta": "risco_localizado"
    },
    "primeiro_visto_em": "2026-12-15T16:30:07-03:00",
-   "atualizado_em": "2026-12-16T10:05:06-03:00",
+   "atualizado_em": "2026-12-16T10:36:46-03:00",
    "outros_locais": null,
-   "n_fontes": 8,
-   "n_veiculos": 7,
+   "n_fontes": 9,
+   "n_veiculos": 8,
    "fonte_unica": false,
-   "com_evidencia": 8,
-   "com_texto": 8,
+   "com_evidencia": 9,
+   "com_texto": 9,
    "fontes": [
+    {
+     "titulo": "Chuva em Anápolis provoca alagamentos, transbordamento do Córrego das Antas e deixa moradores ilhados",
+     "veiculo": "Jornal Opção",
+     "url": "https://www.jornalopcao.com.br/ultimas-noticias/chuva-em-anapolis-provoca-alagamentos-transbordamento-do-corrego-das-antas-e-deixa-moradores-ilhados-905543/",
+     "publicado_rss": "2026-12-16T12:14:00+00:00",
+     "visto_em": "2026-12-16T09:30:07-03:00",
+     "evidencia": "Durante o temporal, a Defesa Civil emitiu alerta severo de risco muito alto de enxurradas."
+    },
     {
      "titulo": "Temporal volta a atingir Anápolis, alaga ruas do Centro e derruba árvores",
      "veiculo": "JORNAL DO VALE",
@@ -8764,6 +8820,172 @@
      "publicado_rss": "2026-12-15T19:02:47+00:00",
      "visto_em": "2026-12-15T16:30:07-03:00",
      "evidencia": "A Companhia Municipal de Trânsito e Transporte (CMTT) interditou temporariamente as ruas Miguel João e Amazilio Lino, no Centro de Anápolis, após as fortes chuvas registradas na tarde desta terça-feira (15)."
+    }
+   ]
+  },
+  {
+   "id": "7e896d184c90",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada interdita rodovias e ponte em Amambai (MS)",
+   "resumo": "Chuva de 98,2 mm em 12/12, após 61,8 mm no dia 11, abriu crateras e interditou trechos das rodovias MS-386, MS-289 e MS-160 na região de Amambai. Segundo o título do Midiamax, uma ponte foi interditada e uma família ficou desabrigada.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Amambai",
+   "uf": "MS",
+   "cod_ibge": "5000609",
+   "lat": -23.1578,
+   "lon": -54.9682,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-11",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 1,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-11T19:00:03-03:00",
+   "atualizado_em": "2026-12-16T10:36:01-03:00",
+   "outros_locais": null,
+   "n_fontes": 9,
+   "n_veiculos": 8,
+   "fonte_unica": false,
+   "com_evidencia": 9,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Chuvas bloqueiam 23 trechos de rodovias e provocam racionamento de alimentos e combustíveis no sul de MS",
+     "veiculo": "Blog do Nélio",
+     "url": "https://blogdonelio.com.br/chuvas-bloqueiam-23-trechos-de-rodovias-e-provocam-racionamento-de-alimentos-e-combustiveis-no-sul-de-ms/",
+     "publicado_rss": "2026-12-16T11:56:11+00:00",
+     "visto_em": "2026-12-16T09:00:07-03:00",
+     "evidencia": "Com pelo menos 22 municípios em situação de emergência decretada pelo Governo do Estado, a meteorologia indica que o cenário deve persistir"
+    },
+    {
+     "titulo": "Interdições em 23 pontos: mercados e postos racionam no sul de MS a uma semana do Natal",
+     "veiculo": "O Jacaré",
+     "url": "https://www.ojacare.com.br/2026/12/16/interdicoes-em-19-pontos-mercados-e-postos-racionam-no-sul-de-ms-a-uma-semana-do-natal/",
+     "publicado_rss": "2026-12-16T07:00:00+00:00",
+     "visto_em": "2026-12-16T07:00:05-03:00",
+     "evidencia": "O Governo do Estado declarou situação de emergência, pois pelo menos 22 cidades já estão nessa situação, enfrentando alagamentos, interdições de rodovias e quedas de pontes."
+    },
+    {
+     "titulo": "Com risco de ponte desmoronar, prefeito alerta: \"vamos ficar sem alternativa para sair de Amambai!\"",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/com-risco-de-ponte-desmoronar-prefeito-alerta-vamos-ficar-sem-alternativa-para-sair-de-amambai/",
+     "publicado_rss": "2026-12-15T14:53:08+00:00",
+     "visto_em": "2026-12-15T12:00:05-03:00",
+     "evidencia": "Nessa terça-feira (15), a ponte sobre o Rio Panduí, na rodovia estadual MS‑156, que liga Amambai a Caarapó, foi totalmente interditada."
+    },
+    {
+     "titulo": "Amambai cria Comitê de Crise e mobiliza forças para recuperação do município após fortes chuvas",
+     "veiculo": "A Gazeta News",
+     "url": "https://www.agazetanews.com.br/2026/12/14/amambai-cria-comite-de-crise-e-mobiliza-forcas-para-recuperacao-do-municipio-apos-fortes-chuvas/",
+     "publicado_rss": "2026-12-15T00:29:07+00:00",
+     "visto_em": "2026-12-14T22:00:06-03:00",
+     "evidencia": "Na Vila Cristina, quatro famílias que ficaram impossibilitadas de permanecer em suas casas foram acolhidas, no sábado (12), na sede do Grupo Escoteiro."
+    },
+    {
+     "titulo": "Amambai registra 270 milímetros de chuva e tem alagamentos, erosões e cratera na MS-386",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/noticias/amambai-registra-270-mm-de-chuva-alagamentos-e-danos-em-acessos-a-aldeias-indigenas/",
+     "publicado_rss": "2026-12-14T00:30:00+00:00",
+     "visto_em": "2026-12-13T21:30:06-03:00",
+     "evidencia": "Amambai registrou aproximadamente 270 milímetros de chuva entre sexta-feira (11) e a manhã de sábado (12), segundo levantamento preliminar da Prefeitura."
+    },
+    {
+     "titulo": "Alagamentos e rompimentos provocam 9 bloqueios em 7 rodovias de MS",
+     "veiculo": "Bonito Informa",
+     "url": "https://www.bonitoinforma.com.br/cidades/alagamentos-e-rompimentos-provocam-9-bloqueios-em-7-rodovias-de-ms/1008291/",
+     "publicado_rss": "2026-12-12T16:47:14+00:00",
+     "visto_em": "2026-12-12T14:00:06-03:00",
+     "evidencia": "Pelo menos cinco famílias ficaram desabrigadas, conforme relato do prefeito Sérgio Barbosa (MDB)."
+    },
+    {
+     "titulo": "Enxurrada destrói rodovia entre Amambaí e Ponta Porã",
+     "veiculo": "Fátima News",
+     "url": "https://www.fatimanews.com.br/mato-grosso-do-sul/enxurrada-destroi-rodovia-entre-amambai-e-ponta-pora/1008537/",
+     "publicado_rss": "2026-12-12T15:39:25+00:00",
+     "visto_em": "2026-12-12T13:00:06-03:00",
+     "evidencia": "As fortes chuvas registradas na manhã deste sábado (12) no sul de Mato Grosso do Sul, abriram crateras e interditaram trechos das rodovias MS-386 e MS-289 na região de Amambai."
+    },
+    {
+     "titulo": "Sob emergência, Amambai enfrenta novos estragos após 130 mm de chuva em 9 horas",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/sob-emergencia-amambai-enfrenta-novos-estragos-apos-130-mm-chuva-9-horas/",
+     "publicado_rss": "2026-12-12T13:06:00+00:00",
+     "visto_em": "2026-12-12T11:30:05-03:00",
+     "evidencia": "Sob emergência, Amambai enfrenta novos estragos após 130 mm de chuva em 9 horas"
+    },
+    {
+     "titulo": "Fortes chuvas interditam ponte e deixam família desabrigada em Amambai",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/fortes-chuvas-interditam-ponte-deixam-familia-desabrigada-amambai/",
+     "publicado_rss": "2026-12-11T20:37:00+00:00",
+     "visto_em": "2026-12-11T19:00:03-03:00",
+     "evidencia": "Fortes chuvas interditam ponte e deixam família desabrigada em Amambai"
+    }
+   ]
+  },
+  {
+   "id": "5c1734816a96",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "ETA Santa Bárbara é paralisada por algas em Pelotas (RS)",
+   "resumo": "O Sanep paralisou a ETA Santa Bárbara, em Pelotas, na manhã de terça (15), após aumento de cianobactérias na captação de água bruta. O tempo de interrupção é indeterminado e, se a parada se prolongar, hospitais serão atendidos por caminhões-pipa abastecidos pela ETA Sinnott.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Pelotas",
+   "uf": "RS",
+   "cod_ibge": "4314407",
+   "lat": -31.571,
+   "lon": -52.3452,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T15:00:07-03:00",
+   "atualizado_em": "2026-12-16T10:34:39-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Abastecimento de água deve ser normalizado nesta quarta-feira em Pelotas; veja bairros ainda afetados",
+     "veiculo": "GZH",
+     "url": "https://gauchazh.clicrbs.com.br/zona-sul/geral/noticia/2026/12/abastecimento-de-agua-deve-ser-normalizado-nesta-quarta-feira-em-pelotas-veja-bairros-ainda-afetados-cmxq1dcht00jq01heqw0oaf9q.html",
+     "publicado_rss": "2026-12-16T11:19:19+00:00",
+     "visto_em": "2026-12-16T08:30:06-03:00",
+     "evidencia": "A ETA Santa Bárbara precisou suspender as atividades na manhã de terça-feira após uma mudança na direção do vento concentrar uma grande quantidade de cianobactérias junto ao ponto de captação."
+    },
+    {
+     "titulo": "Presença de algas causa parada na ETA Santa Bárbara nesta terça",
+     "veiculo": "Diário da Manhã Pelotas",
+     "url": "https://diariodamanhapelotas.com.br/presenca-de-algas-causa-parada-na-eta-santa-barbara-nesta-terca",
+     "publicado_rss": "2026-12-15T17:32:32+00:00",
+     "visto_em": "2026-12-15T15:00:07-03:00",
+     "evidencia": "O Sanep detectou um aumento na quantidade de algas na área de captação de água bruta da Estação de Tratamento de Água (ETA) Santa Bárbara, na manhã desta terça-feira (15), quando a unidade teve seu funcionamento interrompido."
     }
    ]
   },
@@ -9358,109 +9580,6 @@
      "publicado_rss": "2026-12-16T09:02:11+00:00",
      "visto_em": "2026-12-16T07:00:05-03:00",
      "evidencia": "Moradores das comunidades de Tatauí 2, 3, 4 e 5, Canaã, Santa Tereza e Santa Maria, na zona rural de Sobradinho, no norte da Bahia, denunciam que estão há 11 dias sem abastecimento de água."
-    }
-   ]
-  },
-  {
-   "id": "7e896d184c90",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada interdita rodovias e ponte em Amambai (MS)",
-   "resumo": "Chuva de 98,2 mm em 12/12, após 61,8 mm no dia 11, abriu crateras e interditou trechos das rodovias MS-386, MS-289 e MS-160 na região de Amambai. Segundo o título do Midiamax, uma ponte foi interditada e uma família ficou desabrigada.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Amambai",
-   "uf": "MS",
-   "cod_ibge": "5000609",
-   "lat": -23.1578,
-   "lon": -54.9682,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-11",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-11T19:00:03-03:00",
-   "atualizado_em": "2026-12-16T09:34:40-03:00",
-   "outros_locais": null,
-   "n_fontes": 8,
-   "n_veiculos": 7,
-   "fonte_unica": false,
-   "com_evidencia": 8,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Interdições em 23 pontos: mercados e postos racionam no sul de MS a uma semana do Natal",
-     "veiculo": "O Jacaré",
-     "url": "https://www.ojacare.com.br/2026/12/16/interdicoes-em-19-pontos-mercados-e-postos-racionam-no-sul-de-ms-a-uma-semana-do-natal/",
-     "publicado_rss": "2026-12-16T07:00:00+00:00",
-     "visto_em": "2026-12-16T07:00:05-03:00",
-     "evidencia": "O Governo do Estado declarou situação de emergência, pois pelo menos 22 cidades já estão nessa situação, enfrentando alagamentos, interdições de rodovias e quedas de pontes."
-    },
-    {
-     "titulo": "Com risco de ponte desmoronar, prefeito alerta: \"vamos ficar sem alternativa para sair de Amambai!\"",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/com-risco-de-ponte-desmoronar-prefeito-alerta-vamos-ficar-sem-alternativa-para-sair-de-amambai/",
-     "publicado_rss": "2026-12-15T14:53:08+00:00",
-     "visto_em": "2026-12-15T12:00:05-03:00",
-     "evidencia": "Nessa terça-feira (15), a ponte sobre o Rio Panduí, na rodovia estadual MS‑156, que liga Amambai a Caarapó, foi totalmente interditada."
-    },
-    {
-     "titulo": "Amambai cria Comitê de Crise e mobiliza forças para recuperação do município após fortes chuvas",
-     "veiculo": "A Gazeta News",
-     "url": "https://www.agazetanews.com.br/2026/12/14/amambai-cria-comite-de-crise-e-mobiliza-forcas-para-recuperacao-do-municipio-apos-fortes-chuvas/",
-     "publicado_rss": "2026-12-15T00:29:07+00:00",
-     "visto_em": "2026-12-14T22:00:06-03:00",
-     "evidencia": "Na Vila Cristina, quatro famílias que ficaram impossibilitadas de permanecer em suas casas foram acolhidas, no sábado (12), na sede do Grupo Escoteiro."
-    },
-    {
-     "titulo": "Amambai registra 270 milímetros de chuva e tem alagamentos, erosões e cratera na MS-386",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/noticias/amambai-registra-270-mm-de-chuva-alagamentos-e-danos-em-acessos-a-aldeias-indigenas/",
-     "publicado_rss": "2026-12-14T00:30:00+00:00",
-     "visto_em": "2026-12-13T21:30:06-03:00",
-     "evidencia": "Amambai registrou aproximadamente 270 milímetros de chuva entre sexta-feira (11) e a manhã de sábado (12), segundo levantamento preliminar da Prefeitura."
-    },
-    {
-     "titulo": "Alagamentos e rompimentos provocam 9 bloqueios em 7 rodovias de MS",
-     "veiculo": "Bonito Informa",
-     "url": "https://www.bonitoinforma.com.br/cidades/alagamentos-e-rompimentos-provocam-9-bloqueios-em-7-rodovias-de-ms/1008291/",
-     "publicado_rss": "2026-12-12T16:47:14+00:00",
-     "visto_em": "2026-12-12T14:00:06-03:00",
-     "evidencia": "Pelo menos cinco famílias ficaram desabrigadas, conforme relato do prefeito Sérgio Barbosa (MDB)."
-    },
-    {
-     "titulo": "Enxurrada destrói rodovia entre Amambaí e Ponta Porã",
-     "veiculo": "Fátima News",
-     "url": "https://www.fatimanews.com.br/mato-grosso-do-sul/enxurrada-destroi-rodovia-entre-amambai-e-ponta-pora/1008537/",
-     "publicado_rss": "2026-12-12T15:39:25+00:00",
-     "visto_em": "2026-12-12T13:00:06-03:00",
-     "evidencia": "As fortes chuvas registradas na manhã deste sábado (12) no sul de Mato Grosso do Sul, abriram crateras e interditaram trechos das rodovias MS-386 e MS-289 na região de Amambai."
-    },
-    {
-     "titulo": "Sob emergência, Amambai enfrenta novos estragos após 130 mm de chuva em 9 horas",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/sob-emergencia-amambai-enfrenta-novos-estragos-apos-130-mm-chuva-9-horas/",
-     "publicado_rss": "2026-12-12T13:06:00+00:00",
-     "visto_em": "2026-12-12T11:30:05-03:00",
-     "evidencia": "Sob emergência, Amambai enfrenta novos estragos após 130 mm de chuva em 9 horas"
-    },
-    {
-     "titulo": "Fortes chuvas interditam ponte e deixam família desabrigada em Amambai",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/fortes-chuvas-interditam-ponte-deixam-familia-desabrigada-amambai/",
-     "publicado_rss": "2026-12-11T20:37:00+00:00",
-     "visto_em": "2026-12-11T19:00:03-03:00",
-     "evidencia": "Fortes chuvas interditam ponte e deixam família desabrigada em Amambai"
     }
    ]
   },
@@ -10497,109 +10616,6 @@
      "publicado_rss": "2026-12-15T22:52:42+00:00",
      "visto_em": "2026-12-15T20:00:03-03:00",
      "evidencia": "o trecho sofreu erosão na pista e no acostamento devido ao forte fluxo de água lateral"
-    }
-   ]
-  },
-  {
-   "id": "2ac3b0f0644b",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada destrói MS-475 e isola Novo Horizonte do Sul (MS) sem energia",
-   "resumo": "Temporal com quase 300 mm destruiu a MS-475, único acesso pavimentado a Novo Horizonte do Sul, que está isolada e sem energia há 24h, e a prefeitura iniciou racionamento de água. Trecho da MS-141 também foi arrastado após rompimento de represa; não há decreto de emergência até o momento.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Novo Horizonte do Sul",
-   "uf": "MS",
-   "cod_ibge": "5006259",
-   "lat": -22.603,
-   "lon": -53.7819,
-   "localizacao": "município",
-   "corpo_hidrico": "rio próximo a Ivinhema; represa citada na MS-141",
-   "data_evento": "2026-12-12",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-12T14:30:06-03:00",
-   "atualizado_em": "2026-12-16T07:08:40-03:00",
-   "outros_locais": null,
-   "n_fontes": 8,
-   "n_veiculos": 7,
-   "fonte_unica": false,
-   "com_evidencia": 8,
-   "com_texto": 8,
-   "fontes": [
-    {
-     "titulo": "Chuva castiga 37 municípios em MS; Novo Horizonte é o mais afetado",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/15/chuva-castiga-37-municipios-em-ms-novo-horizonte-e-o-mais-afetado.html",
-     "publicado_rss": "2026-12-15T22:03:00+00:00",
-     "visto_em": "2026-12-15T19:30:04-03:00",
-     "evidencia": "A Prefeitura do município decretou Situação de Emergência Nível II por 180 dias."
-    },
-    {
-     "titulo": "Chuva deixa 18 pontos de rodovias interditados em MS e acesso a Novo Horizonte do Sul fica restrito",
-     "veiculo": "Dourados Informa",
-     "url": "https://douradosinforma.com.br/noticias/regiao/chuva-deixa-18-pontos-de-rodovias-interditados-em-ms-e-acesso-a-novo-horizonte-do-sul-fica-restrito",
-     "publicado_rss": "2026-12-15T17:16:00+00:00",
-     "visto_em": "2026-12-15T16:00:06-03:00",
-     "evidencia": "Na MS-475, um desabamento no trecho do km 55 provocou a interdição total da rodovia."
-    },
-    {
-     "titulo": "Chuvas deixam Novo Horizonte do Sul praticamente isolada e provocam prejuízos",
-     "veiculo": "Hojemais.com.br",
-     "url": "https://www.hojemais.com.br/tres-lagoas/noticia/cotidiano/chuvas-deixam-novo-horizonte-do-sul-praticamente-isolada-e-provocam-prejuizos",
-     "publicado_rss": "2026-12-14T10:13:00+00:00",
-     "visto_em": "2026-12-14T08:30:06-03:00",
-     "evidencia": "Os danos provocados pelas chuvas continuam exigindo intervenções para recuperar os acessos e a infraestrutura local ."
-    },
-    {
-     "titulo": "Rodovias do MS ainda tem sete interdições e cinco pontos de alerta",
-     "veiculo": "MS em Foco",
-     "url": "https://msemfoco.com.br/noticia/7116/rodovias-do-ms-ainda-tem-sete-interdicoes-e-cinco-pontos-de-alerta",
-     "publicado_rss": "2026-12-14T01:59:00+00:00",
-     "visto_em": "2026-12-14T07:30:07-03:00",
-     "evidencia": "Na MS-475, o tráfego está totalmente interrompido nas proximidades do km 55, em Novo Horizonte do Sul, após o desabamento da pista."
-    },
-    {
-     "titulo": "Chuvas mantêm seis pontos de interdição e outros cinco trechos de risco nas rodovias de MS",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/13/rodovias-interditadas-ms-chuvas-domingo-13-dezembro-2/",
-     "publicado_rss": "2026-12-13T16:30:00+00:00",
-     "visto_em": "2026-12-13T14:00:05-03:00",
-     "evidencia": "onde o desabamento de parte da rodovia comprometeu a ligação com o município."
-    },
-    {
-     "titulo": "Energia é restabelecida e desvio tira Novo Horizonte do Sul do isolamento",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/energia-e-restabelecida-e-desvio-tira-novo-horizonte-do-sul-do-isolamento",
-     "publicado_rss": "2026-12-13T13:43:00+00:00",
-     "visto_em": "2026-12-13T11:00:06-03:00",
-     "evidencia": "a interrupção do fornecimento de energia comprometeu o abastecimento de água, obrigando a administração municipal a adotar o racionamento."
-    },
-    {
-     "titulo": "NOVO HORIZONTE DO SUL: Rompimento de estradas impede até chegada de gerador a hospital",
-     "veiculo": "Bonito Informa",
-     "url": "https://www.bonitoinforma.com.br/politica/novo-horizonte-do-sul-rompimento-de-estradas-impede-ate-chegada-de-gerador-a-hospital/1008359/",
-     "publicado_rss": "2026-12-13T01:00:00+00:00",
-     "visto_em": "2026-12-12T23:00:06-03:00",
-     "evidencia": "A cidade, segue isolada, sem energia e com racionamento de água."
-    },
-    {
-     "titulo": "Enxurrada destrói mais 3 rodovias em MS e isola Novo Horizonte do Sul",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/12/enxurrada-destroi-mais-3-rodovias-em-ms-e-isola-novo-horizonte-do-sul.html",
-     "publicado_rss": "2026-12-12T17:19:00+00:00",
-     "visto_em": "2026-12-12T14:30:06-03:00",
-     "evidencia": "O município está totalmente sem energia, e apenas na manhã deste sábado conseguiu acessar uma rede de internet via Starlink para acionar auxílio e ao Governo."
     }
    ]
   },
@@ -11667,53 +11683,6 @@
      "publicado_rss": "2026-12-15T10:10:09+00:00",
      "visto_em": "2026-12-15T07:30:06-03:00",
      "evidencia": "Por conta das fortes chuvas, o Rio Guaimbê voltou a transbordar, fazendo com que um grande volume de água tomasse conta da rodovia."
-    }
-   ]
-  },
-  {
-   "id": "5c1734816a96",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "ETA Santa Bárbara é paralisada por algas em Pelotas (RS)",
-   "resumo": "O Sanep paralisou a ETA Santa Bárbara, em Pelotas, na manhã de terça (15), após aumento de cianobactérias na captação de água bruta. O tempo de interrupção é indeterminado e, se a parada se prolongar, hospitais serão atendidos por caminhões-pipa abastecidos pela ETA Sinnott.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Pelotas",
-   "uf": "RS",
-   "cod_ibge": "4314407",
-   "lat": -31.571,
-   "lon": -52.3452,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-15T15:00:07-03:00",
-   "atualizado_em": "2026-12-15T15:05:29-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Presença de algas causa parada na ETA Santa Bárbara nesta terça",
-     "veiculo": "Diário da Manhã Pelotas",
-     "url": "https://diariodamanhapelotas.com.br/presenca-de-algas-causa-parada-na-eta-santa-barbara-nesta-terca",
-     "publicado_rss": "2026-12-15T17:32:32+00:00",
-     "visto_em": "2026-12-15T15:00:07-03:00",
-     "evidencia": "O Sanep detectou um aumento na quantidade de algas na área de captação de água bruta da Estação de Tratamento de Água (ETA) Santa Bárbara, na manhã desta terça-feira (15), quando a unidade teve seu funcionamento interrompido."
     }
    ]
   },
@@ -16455,187 +16424,21 @@
    ]
   },
   {
-   "id": "cff254441e37",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do Rio Uruguai suspende travessia de balsa em Porto Soberbo, em Tiradentes do Sul",
-   "resumo": "A cheia do Rio Uruguai, que chegou a 9,55 m na terça (15), suspendeu a travessia de balsa entre Porto Soberbo e El Soberbio. O serviço foi retomado com o rio em 7,95 m e em queda, mas novas elevações podem voltar a interromper a travessia.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Tiradentes do Sul",
-   "uf": null,
-   "cod_ibge": null,
-   "lat": null,
-   "lon": null,
-   "localizacao": "sem localização",
-   "corpo_hidrico": "Rio Uruguai",
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-16T08:30:06-03:00",
-   "atualizado_em": "2026-12-16T10:05:17-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "RIO URUGUAI BAIXA E TRAVESSIA DE BALSA É RETOMADA EM PORTO SOBERBO",
-     "veiculo": "Portela Online",
-     "url": "https://portelaonline.com.br/noticia/1621/rio-uruguai-baixa-e-travessia-de-balsa-e-retomada-em-porto-soberbo",
-     "publicado_rss": "2026-12-16T11:25:17+00:00",
-     "visto_em": "2026-12-16T08:30:06-03:00",
-     "evidencia": "por causa da cheia que atinge a fronteira após os dias de chuva forte na região"
-    }
-   ]
-  },
-  {
-   "id": "2b21bf3da082",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga ruas do bairro Tirol, no Barreiro, em Belo Horizonte",
-   "resumo": "A forte chuva da tarde de 7/12 provocou alagamentos em ruas do bairro Tirol, na região do Barreiro, em Belo Horizonte, segundo vídeos de moradores. Mais cedo, a Defesa Civil havia emitido alerta de chuvas intensas com risco de enxurradas e alagamentos para o Barreiro.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Belo Horizonte",
-   "uf": "MG",
-   "cod_ibge": "3106200",
-   "lat": -19.9027,
-   "lon": -43.96,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 5,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 3063,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-07T18:00:06-03:00",
-   "atualizado_em": "2026-12-16T08:34:34-03:00",
-   "outros_locais": null,
-   "n_fontes": 10,
-   "n_veiculos": 7,
-   "fonte_unica": false,
-   "com_evidencia": 10,
-   "com_texto": 8,
-   "fontes": [
-    {
-     "titulo": "Chuva forte causa inundação na Praça da Febem, no Barreiro, em Belo Horizonte",
-     "veiculo": "BH 24 Horas",
-     "url": "https://bh24horas.com.br/minas-gerais/chuva-forte-causa-inundacao-na-praca-da-febem-no-barreiro-em-belo-horizonte/",
-     "publicado_rss": "2026-12-16T01:13:14+00:00",
-     "visto_em": "2026-12-15T22:30:03-03:00",
-     "evidencia": "Chuva forte causa inundação na Praça da Febem, no Barreiro, em Belo Horizonte"
-    },
-    {
-     "titulo": "Chuva forte causa alagamento e transtornos na Avenida Cristiano Machado",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/video-impressionante-forte-chuva-provoca-alagamento-e-cascata-na-avenida-cristiano-machado-em-bh/",
-     "publicado_rss": "2026-12-13T23:53:16+00:00",
-     "visto_em": "2026-12-13T22:30:06-03:00",
-     "evidencia": "Vídeos mostram a pista completamente submersa por uma enxurrada de água barrenta, com uma correnteza intensa."
-    },
-    {
-     "titulo": "Chuva provoca transtornos na Grande BH",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/mg2/video/chuva-provoca-transtornos-na-grande-bh-15330634.ghtml",
-     "publicado_rss": "2026-12-12T22:44:19+00:00",
-     "visto_em": "2026-12-12T21:00:05-03:00",
-     "evidencia": "Chuva provoca transtornos na Grande BH"
-    },
-    {
-     "titulo": "Por que parte de Minas enfrenta onda de calor e outra sofre com chuvas",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/minas-gerais/por-que-parte-de-minas-enfrenta-onda-de-calor-e-outra-sofre-com-chuvas",
-     "publicado_rss": "2026-12-11T05:45:00+00:00",
-     "visto_em": "2026-12-11T07:00:07-03:00",
-     "evidencia": "Em Minas Gerais, cinco pessoas morreram em decorrência das chuvas."
-    },
-    {
-     "titulo": "Chuva forte provoca alagamentos em Belo Horizonte",
-     "veiculo": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/meio-ambiente/audio/2026-12/chuva-forte-provoca-alagamentos-em-belo-horizonte",
-     "publicado_rss": "2026-12-10T14:32:00+00:00",
-     "visto_em": "2026-12-10T14:00:05-03:00",
-     "evidencia": "A forte chuva que atingiu Belo Horizonte durante a madrugada desta quinta-feira (10) provocou alagamentos em pontos da capital e elevou os acumulados de dezembro."
-    },
-    {
-     "titulo": "Alagamentos em Belo Horizonte devido à forte chuva na madrugada de quinta-feira",
-     "veiculo": "Metrô News Jornal",
-     "url": "https://metronews.com.br/alagamentos-em-belo-horizonte-devido-a-forte-chuva-na-madrugada-de-quinta-feira/",
-     "publicado_rss": "2026-12-10T15:02:00+00:00",
-     "visto_em": "2026-12-10T12:30:05-03:00",
-     "evidencia": "A madrugada de quinta-feira (10) trouxe chuvas intensas para Belo Horizonte, resultando em alagamentos em várias áreas da cidade e aumentando os totais de precipitação do mês de dezembro."
-    },
-    {
-     "titulo": "Chuva forte atinge BH durante a madrugada e previsão é de temporais em Minas Gerais; VÍDEO",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/google/amp/mg/minas-gerais/bom-dia-minas/noticia/2026/12/10/chuva-forte-atinge-bh-durante-a-madrugada-e-previsao-e-de-temporais-em-minas-gerais-video.ghtml",
-     "publicado_rss": "2026-12-10T10:14:05+00:00",
-     "visto_em": "2026-12-10T09:00:05-03:00",
-     "evidencia": "A via ficou completamente alagada, com a água correndo como se fosse um rio"
-    },
-    {
-     "titulo": "Alagamentos no Tirol, em BH, após forte chuva; veja vídeos",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios-veja-video/",
-     "publicado_rss": "2026-12-08T08:38:07+00:00",
-     "visto_em": "2026-12-08T07:00:06-03:00",
-     "evidencia": "Uma forte chuva atingiu Belo Horizonte na tarde desta segunda-feira (7/12), resultando em alagamentos nas ruas do bairro Tirol, localizado na região do Barreiro."
-    },
-    {
-     "titulo": "Temporal em BH causa alagamentos no Tirol, no Barreiro; assista!",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/7/temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios-veja-video",
-     "publicado_rss": "2026-12-07T20:39:08+00:00",
-     "visto_em": "2026-12-07T18:00:06-03:00",
-     "evidencia": "A forte chuva que atinge Belo Horizonte na tarde desta segunda-feira (7/12) provocou alagamentos em ruas do bairro Tirol, na região do Barreiro."
-    },
-    {
-     "titulo": "VÍDEO: temporal no Barreiro, em BH, provoca alagamentos e transforma ruas do Tirol em rios",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/7/video-temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios",
-     "publicado_rss": "2026-12-07T20:39:08+00:00",
-     "visto_em": "2026-12-07T18:00:06-03:00",
-     "evidencia": "provocou alagamentos em ruas do bairro Tirol, na região do Barreiro"
-    }
-   ]
-  },
-  {
-   "id": "991a1cdb5801",
+   "id": "4a761a8d6352",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água prolongada em bairros de Campina Grande (PB) leva MPPB a dar prazo à Cagepa",
-   "resumo": "Moradores de bairros como José Pinheiro, Nova Brasília, Catolé e Glória relatam períodos prolongados sem água e oscilações no fornecimento. Em audiência em 15/12, o MPPB deu 10 dias à Cagepa para apresentar cronograma de obras e plano de contingência, incluindo caminhões-pipa para locais sensíveis.",
+   "titulo": "Chuva isola Novo Horizonte do Sul (MS) e deixa cidade sem energia e sem água",
+   "resumo": "Chuva e ventos derrubaram a rede elétrica de Novo Horizonte do Sul (MS) e a energia ficou cortada de sexta (11) até a manhã de domingo (13), deixando moradores sem água, pois o abastecimento depende de eletricidade. A MS-475, único acesso praticamente disponível, teve dois pontos de rompimento e pontes danificadas, e produtores descartaram leite.Peça: o município segue com acesso precário por desvios.",
    "gravidade": 3,
    "urgencia": "dias",
-   "municipio": "Campina Grande",
-   "uf": "PB",
-   "cod_ibge": "2504009",
-   "lat": -7.2636,
-   "lon": -35.9657,
+   "municipio": "Novo Horizonte do Sul",
+   "uf": "MS",
+   "cod_ibge": "5006259",
+   "lat": -22.603,
+   "lon": -53.7819,
    "localizacao": "município",
    "corpo_hidrico": null,
-   "data_evento": "2026-12-15",
+   "data_evento": "2026-12-11",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
@@ -16648,179 +16451,110 @@
     "abastecimento_interrompido": true,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-15T19:00:04-03:00",
-   "atualizado_em": "2026-12-16T08:33:38-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
+   "primeiro_visto_em": "2026-12-13T17:00:07-03:00",
+   "atualizado_em": "2026-12-16T10:37:14-03:00",
+   "outros_locais": [],
+   "n_fontes": 12,
+   "n_veiculos": 10,
    "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
+   "com_evidencia": 12,
+   "com_texto": 12,
    "fontes": [
     {
-     "titulo": "Ministério Público cobra providências da Cagepa após reclamações sobre falta de água em Campina Grande",
-     "veiculo": "Repórter PB",
-     "url": "https://www.reporterpb.com.br/noticia/paraiba/2026/12/15/ministerio-publico-cobra-providencias-da-cagepa-apos-reclamacoes-sobre-falta-de-agua-em-campina-grande/195847.html",
-     "publicado_rss": "2026-12-15T22:00:00+00:00",
-     "visto_em": "2026-12-15T21:30:04-03:00",
-     "evidencia": "Moradores relataram períodos prolongados sem água e irregularidades no fornecimento, mesmo após os prazos de normalização anunciados pela companhia."
+     "titulo": "Chuva cobra pedágio e trava rodovias de MS",
+     "veiculo": "Boca do Povo News",
+     "url": "https://bocadopovonews.com.br/chuva-cobra-pedagio-e-trava-rodovias-de-ms/",
+     "publicado_rss": "2026-12-16T11:50:49+00:00",
+     "visto_em": "2026-12-16T09:00:07-03:00",
+     "evidencia": "Com 27 municípios em emergência ou calamidade, pontes e pistas sofrem com a força da água"
     },
     {
-     "titulo": "MP dá prazo para plano da Cagepa contra falta d’água",
-     "veiculo": "WSCOM",
-     "url": "https://wscom.com.br/noticias/2026/12/15/mppb-da-10-dias-para-cagepa-apresentar-plano-de-obras-e-contingencia-apos-falta-de-agua-em-campina-grande/",
-     "publicado_rss": "2026-12-15T21:45:15+00:00",
-     "visto_em": "2026-12-15T19:00:04-03:00",
-     "evidencia": "A apuração foi aberta após reiteradas queixas de desabastecimento prolongado e oscilações no fornecimento, inclusive após datas previstas para normalização."
-    }
-   ]
-  },
-  {
-   "id": "41fd7ccad180",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuvas fortes causam prejuízos em Caarapó (MS) e comitê avalia calamidade pública",
-   "resumo": "Chuvas fortes atingiram Caarapó no sábado (12) e causaram prejuízos nas áreas urbana e rural. O Comitê de Crise se reuniu em 14/12 para avaliar os danos, discutir assistência às famílias e a possível declaração de calamidade pública, com base no parecer da Defesa Civil.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Caarapó",
-   "uf": null,
-   "cod_ibge": null,
-   "lat": null,
-   "lon": null,
-   "localizacao": "sem localização",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-12",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-15T19:30:04-03:00",
-   "atualizado_em": "2026-12-16T07:34:07-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
+     "titulo": "Chuvas deixam 24 trechos de rodovias interditados em MS",
+     "veiculo": "Hojemais.com.br",
+     "url": "https://www.hojemais.com.br/tres-lagoas/noticia/cotidiano/chuvas-deixam-24-trechos-de-rodovias-interditados-em-ms",
+     "publicado_rss": "2026-12-16T10:31:00+00:00",
+     "visto_em": "2026-12-16T09:00:07-03:00",
+     "evidencia": "As fortes chuvas que atingem Mato Grosso do Sul provocaram interdições em 24 trechos de rodovias estaduais e federais"
+    },
     {
-     "titulo": "Comitê de Crise se reúne para avaliar danos das chuvas e discutir ações emergenciais",
-     "veiculo": "REDE JOTA FM",
-     "url": "https://www.radiojotafm.com.br/caarapo/2026/12/15/comite-de-crise-se-reune-para-avaliar-danos-das-chuvas-e-discutir-acoes-emergenciais.html",
-     "publicado_rss": "2026-12-15T22:31:01+00:00",
+     "titulo": "Chuva castiga 37 municípios em MS; Novo Horizonte é o mais afetado",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/15/chuva-castiga-37-municipios-em-ms-novo-horizonte-e-o-mais-afetado.html",
+     "publicado_rss": "2026-12-15T22:03:00+00:00",
      "visto_em": "2026-12-15T19:30:04-03:00",
-     "evidencia": "os prejuízos provocados pelas fortes chuvas que atingiram o município no último sábado (12)"
-    }
-   ]
-  },
-  {
-   "id": "0b6e216136b6",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do Rio Paraná atinge passarela e casas em Porto Figueira (PR)",
-   "resumo": "Na manhã de terça-feira (15), a cheia do Rio Paraná encobriu o píer, alcançou a passarela e chegou a residências às margens em Porto Figueira, distrito de Alto Paraíso. As chuvas persistentes no Noroeste do Paraná começaram na noite de segunda-feira (14).",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Alto Paraíso",
-   "uf": "PR",
-   "cod_ibge": "4128625",
-   "lat": -23.5388,
-   "lon": -53.8246,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Paraná",
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-15T18:30:04-03:00",
-   "atualizado_em": "2026-12-15T18:34:21-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Cheia do Rio Paraná encobre píer, invade passarela e chega a casas em Porto Figueira",
-     "veiculo": "OBemdito",
-     "url": "https://obemdito.com.br/noticia/481888/cheia-do-rio-parana-encobre-pier-invade-passarela-e-casas-no-porto-figueira",
-     "publicado_rss": "2026-12-15T20:52:00+00:00",
-     "visto_em": "2026-12-15T18:30:04-03:00",
-     "evidencia": "Nas imagens, é possível observar o píer sobre o Rio Paraná praticamente encoberto pelas águas."
-    }
-   ]
-  },
-  {
-   "id": "9a71c947a80a",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Chuva de 230 mm causa enxurradas e isolamento de famílias em Tenente Portela (RS)",
-   "resumo": "Tenente Portela acumulou cerca de 230 mm de chuva, com enxurradas, alagamentos, famílias temporariamente isoladas, quedas de barreiras nas rodovias ERS-330 e RSC-472 e problemas no abastecimento em comunidades atendidas por poços. A prefeitura iniciou o processo de decretação de situação de emergência, e os relatórios técnicos devem ficar prontos em até dois dias.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Tenente Portela",
-   "uf": "RS",
-   "cod_ibge": "4321402",
-   "lat": -27.3726,
-   "lon": -53.7641,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Guarita",
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-15T17:30:05-03:00",
-   "atualizado_em": "2026-12-15T18:33:11-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "TENENTE PORTELA ENCAMINHA DECRETO DE EMERGÊNCIA APÓS CHUVA DE 230 MM",
-     "veiculo": "Portela Online",
-     "url": "https://portelaonline.com.br/noticia/1619/tenente-portela-encaminha-decreto-de-emergencia-apos-chuva-de-230-mm",
-     "publicado_rss": "2026-12-15T19:20:35+00:00",
-     "visto_em": "2026-12-15T18:00:08-03:00",
-     "evidencia": "A chuva provocou enxurradas e alagamentos, com invasão de água em residências e estabelecimentos comerciais na área urbana."
+     "evidencia": "A Prefeitura do município decretou Situação de Emergência Nível II por 180 dias."
     },
     {
-     "titulo": "Tenente Portela encaminha decreto de situação de emergência após prejuízos das chuvas",
-     "veiculo": "Sistema Província de Comunicação",
-     "url": "https://www.clicportela.com.br/noticia/185369/tenente-portela-encaminha-decreto-de-situacao-de-emergencia-apos-prejuizos-das-chuvas",
-     "publicado_rss": "2026-12-15T19:13:43+00:00",
-     "visto_em": "2026-12-15T17:30:05-03:00",
-     "evidencia": "Após registrar um acumulado médio de aproximadamente 230 milímetros de chuva, Tenente Portela iniciou os procedimentos para a decretação de situação de emergência em razão dos prejuízos registrados nas áreas urbana e rural."
+     "titulo": "Chuva deixa 18 pontos de rodovias interditados em MS e acesso a Novo Horizonte do Sul fica restrito",
+     "veiculo": "Dourados Informa",
+     "url": "https://douradosinforma.com.br/noticias/regiao/chuva-deixa-18-pontos-de-rodovias-interditados-em-ms-e-acesso-a-novo-horizonte-do-sul-fica-restrito",
+     "publicado_rss": "2026-12-15T17:16:00+00:00",
+     "visto_em": "2026-12-15T16:00:06-03:00",
+     "evidencia": "Na MS-475, um desabamento no trecho do km 55 provocou a interdição total da rodovia."
+    },
+    {
+     "titulo": "Chuvas deixam Novo Horizonte do Sul praticamente isolada e provocam prejuízos",
+     "veiculo": "Hojemais.com.br",
+     "url": "https://www.hojemais.com.br/tres-lagoas/noticia/cotidiano/chuvas-deixam-novo-horizonte-do-sul-praticamente-isolada-e-provocam-prejuizos",
+     "publicado_rss": "2026-12-14T10:13:00+00:00",
+     "visto_em": "2026-12-14T08:30:06-03:00",
+     "evidencia": "Os danos provocados pelas chuvas continuam exigindo intervenções para recuperar os acessos e a infraestrutura local ."
+    },
+    {
+     "titulo": "Rodovias do MS ainda tem sete interdições e cinco pontos de alerta",
+     "veiculo": "MS em Foco",
+     "url": "https://msemfoco.com.br/noticia/7116/rodovias-do-ms-ainda-tem-sete-interdicoes-e-cinco-pontos-de-alerta",
+     "publicado_rss": "2026-12-14T01:59:00+00:00",
+     "visto_em": "2026-12-14T07:30:07-03:00",
+     "evidencia": "Na MS-475, o tráfego está totalmente interrompido nas proximidades do km 55, em Novo Horizonte do Sul, após o desabamento da pista."
+    },
+    {
+     "titulo": "Novo Horizonte do Sul adota racionamento após chuva de 300 mm que danificou estradas e pontes",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/noticias/chuvas-obrigam-novo-horizonte-do-sul-a-racionar-agua-e-prefeitura-avalia-decretar-emergencia/",
+     "publicado_rss": "2026-12-13T20:30:00+00:00",
+     "visto_em": "2026-12-13T18:00:06-03:00",
+     "evidencia": "Novo Horizonte do Sul adotou racionamento de água após chuvas que superaram 300 milímetros entre sexta e sábado."
+    },
+    {
+     "titulo": "Chuva isola cidade de MS, deixa moradores sem água e no escuro e força produtores a descartar leite",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/chuva-isola-cidade-de-ms-deixa-moradores-sem-agua-e-no-escuro-e-forca-produtores-a-descartar-leite.ghtml",
+     "publicado_rss": "2026-12-13T19:53:59+00:00",
+     "visto_em": "2026-12-13T17:00:07-03:00",
+     "evidencia": "Durante o período sem energia, moradores também ficaram sem água, já que o abastecimento depende de eletricidade."
+    },
+    {
+     "titulo": "Chuvas mantêm seis pontos de interdição e outros cinco trechos de risco nas rodovias de MS",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/13/rodovias-interditadas-ms-chuvas-domingo-13-dezembro-2/",
+     "publicado_rss": "2026-12-13T16:30:00+00:00",
+     "visto_em": "2026-12-13T14:00:05-03:00",
+     "evidencia": "onde o desabamento de parte da rodovia comprometeu a ligação com o município."
+    },
+    {
+     "titulo": "Energia é restabelecida e desvio tira Novo Horizonte do Sul do isolamento",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/energia-e-restabelecida-e-desvio-tira-novo-horizonte-do-sul-do-isolamento",
+     "publicado_rss": "2026-12-13T13:43:00+00:00",
+     "visto_em": "2026-12-13T11:00:06-03:00",
+     "evidencia": "a interrupção do fornecimento de energia comprometeu o abastecimento de água, obrigando a administração municipal a adotar o racionamento."
+    },
+    {
+     "titulo": "NOVO HORIZONTE DO SUL: Rompimento de estradas impede até chegada de gerador a hospital",
+     "veiculo": "Bonito Informa",
+     "url": "https://www.bonitoinforma.com.br/politica/novo-horizonte-do-sul-rompimento-de-estradas-impede-ate-chegada-de-gerador-a-hospital/1008359/",
+     "publicado_rss": "2026-12-13T01:00:00+00:00",
+     "visto_em": "2026-12-12T23:00:06-03:00",
+     "evidencia": "A cidade, segue isolada, sem energia e com racionamento de água."
+    },
+    {
+     "titulo": "Enxurrada destrói mais 3 rodovias em MS e isola Novo Horizonte do Sul",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/12/enxurrada-destroi-mais-3-rodovias-em-ms-e-isola-novo-horizonte-do-sul.html",
+     "publicado_rss": "2026-12-12T17:19:00+00:00",
+     "visto_em": "2026-12-12T14:30:06-03:00",
+     "evidencia": "O município está totalmente sem energia, e apenas na manhã deste sábado conseguiu acessar uma rede de internet via Starlink para acionar auxílio e ao Governo."
     }
    ]
   },
@@ -16853,14 +16587,22 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
-   "atualizado_em": "2026-12-15T18:06:14-03:00",
+   "atualizado_em": "2026-12-16T10:35:27-03:00",
    "outros_locais": null,
-   "n_fontes": 201,
+   "n_fontes": 202,
    "n_veiculos": 43,
    "fonte_unica": false,
-   "com_evidencia": 198,
-   "com_texto": 187,
+   "com_evidencia": 199,
+   "com_texto": 188,
    "fontes": [
+    {
+     "titulo": "Comerciantes contabilizam prejuízo e esperam ajuda",
+     "veiculo": "Gazeta de Piracicaba",
+     "url": "https://gazetadepiracicaba.rac.com.br/piracicabaeregiao/comerciantes-contabilizam-prejuizo-e-esperam-ajuda-1.1890108",
+     "publicado_rss": "2026-12-16T10:15:00+00:00",
+     "visto_em": "2026-12-16T09:00:07-03:00",
+     "evidencia": "Nível do rio voltou a subir, superou mais uma vez a cota de extravasamento e voltou a alagar a região"
+    },
     {
      "titulo": "Piracicaba: Prefeitura mantém equipes de limpeza nos bairros e interdita pontos de alagamento",
      "veiculo": "SB Notícias",
@@ -18472,6 +18214,376 @@
    ]
   },
   {
+   "id": "cff254441e37",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Rio Uruguai suspende travessia de balsa em Porto Soberbo, em Tiradentes do Sul",
+   "resumo": "A cheia do Rio Uruguai, que chegou a 9,55 m na terça (15), suspendeu a travessia de balsa entre Porto Soberbo e El Soberbio. O serviço foi retomado com o rio em 7,95 m e em queda, mas novas elevações podem voltar a interromper a travessia.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Tiradentes do Sul",
+   "uf": null,
+   "cod_ibge": null,
+   "lat": null,
+   "lon": null,
+   "localizacao": "sem localização",
+   "corpo_hidrico": "Rio Uruguai",
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-16T08:30:06-03:00",
+   "atualizado_em": "2026-12-16T10:05:17-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "RIO URUGUAI BAIXA E TRAVESSIA DE BALSA É RETOMADA EM PORTO SOBERBO",
+     "veiculo": "Portela Online",
+     "url": "https://portelaonline.com.br/noticia/1621/rio-uruguai-baixa-e-travessia-de-balsa-e-retomada-em-porto-soberbo",
+     "publicado_rss": "2026-12-16T11:25:17+00:00",
+     "visto_em": "2026-12-16T08:30:06-03:00",
+     "evidencia": "por causa da cheia que atinge a fronteira após os dias de chuva forte na região"
+    }
+   ]
+  },
+  {
+   "id": "2b21bf3da082",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga ruas do bairro Tirol, no Barreiro, em Belo Horizonte",
+   "resumo": "A forte chuva da tarde de 7/12 provocou alagamentos em ruas do bairro Tirol, na região do Barreiro, em Belo Horizonte, segundo vídeos de moradores. Mais cedo, a Defesa Civil havia emitido alerta de chuvas intensas com risco de enxurradas e alagamentos para o Barreiro.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Belo Horizonte",
+   "uf": "MG",
+   "cod_ibge": "3106200",
+   "lat": -19.9027,
+   "lon": -43.96,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-07",
+   "indicadores": {
+    "mortes": 5,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 3063,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-07T18:00:06-03:00",
+   "atualizado_em": "2026-12-16T08:34:34-03:00",
+   "outros_locais": null,
+   "n_fontes": 10,
+   "n_veiculos": 7,
+   "fonte_unica": false,
+   "com_evidencia": 10,
+   "com_texto": 8,
+   "fontes": [
+    {
+     "titulo": "Chuva forte causa inundação na Praça da Febem, no Barreiro, em Belo Horizonte",
+     "veiculo": "BH 24 Horas",
+     "url": "https://bh24horas.com.br/minas-gerais/chuva-forte-causa-inundacao-na-praca-da-febem-no-barreiro-em-belo-horizonte/",
+     "publicado_rss": "2026-12-16T01:13:14+00:00",
+     "visto_em": "2026-12-15T22:30:03-03:00",
+     "evidencia": "Chuva forte causa inundação na Praça da Febem, no Barreiro, em Belo Horizonte"
+    },
+    {
+     "titulo": "Chuva forte causa alagamento e transtornos na Avenida Cristiano Machado",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/video-impressionante-forte-chuva-provoca-alagamento-e-cascata-na-avenida-cristiano-machado-em-bh/",
+     "publicado_rss": "2026-12-13T23:53:16+00:00",
+     "visto_em": "2026-12-13T22:30:06-03:00",
+     "evidencia": "Vídeos mostram a pista completamente submersa por uma enxurrada de água barrenta, com uma correnteza intensa."
+    },
+    {
+     "titulo": "Chuva provoca transtornos na Grande BH",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/mg2/video/chuva-provoca-transtornos-na-grande-bh-15330634.ghtml",
+     "publicado_rss": "2026-12-12T22:44:19+00:00",
+     "visto_em": "2026-12-12T21:00:05-03:00",
+     "evidencia": "Chuva provoca transtornos na Grande BH"
+    },
+    {
+     "titulo": "Por que parte de Minas enfrenta onda de calor e outra sofre com chuvas",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/minas-gerais/por-que-parte-de-minas-enfrenta-onda-de-calor-e-outra-sofre-com-chuvas",
+     "publicado_rss": "2026-12-11T05:45:00+00:00",
+     "visto_em": "2026-12-11T07:00:07-03:00",
+     "evidencia": "Em Minas Gerais, cinco pessoas morreram em decorrência das chuvas."
+    },
+    {
+     "titulo": "Chuva forte provoca alagamentos em Belo Horizonte",
+     "veiculo": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/meio-ambiente/audio/2026-12/chuva-forte-provoca-alagamentos-em-belo-horizonte",
+     "publicado_rss": "2026-12-10T14:32:00+00:00",
+     "visto_em": "2026-12-10T14:00:05-03:00",
+     "evidencia": "A forte chuva que atingiu Belo Horizonte durante a madrugada desta quinta-feira (10) provocou alagamentos em pontos da capital e elevou os acumulados de dezembro."
+    },
+    {
+     "titulo": "Alagamentos em Belo Horizonte devido à forte chuva na madrugada de quinta-feira",
+     "veiculo": "Metrô News Jornal",
+     "url": "https://metronews.com.br/alagamentos-em-belo-horizonte-devido-a-forte-chuva-na-madrugada-de-quinta-feira/",
+     "publicado_rss": "2026-12-10T15:02:00+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "A madrugada de quinta-feira (10) trouxe chuvas intensas para Belo Horizonte, resultando em alagamentos em várias áreas da cidade e aumentando os totais de precipitação do mês de dezembro."
+    },
+    {
+     "titulo": "Chuva forte atinge BH durante a madrugada e previsão é de temporais em Minas Gerais; VÍDEO",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/google/amp/mg/minas-gerais/bom-dia-minas/noticia/2026/12/10/chuva-forte-atinge-bh-durante-a-madrugada-e-previsao-e-de-temporais-em-minas-gerais-video.ghtml",
+     "publicado_rss": "2026-12-10T10:14:05+00:00",
+     "visto_em": "2026-12-10T09:00:05-03:00",
+     "evidencia": "A via ficou completamente alagada, com a água correndo como se fosse um rio"
+    },
+    {
+     "titulo": "Alagamentos no Tirol, em BH, após forte chuva; veja vídeos",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios-veja-video/",
+     "publicado_rss": "2026-12-08T08:38:07+00:00",
+     "visto_em": "2026-12-08T07:00:06-03:00",
+     "evidencia": "Uma forte chuva atingiu Belo Horizonte na tarde desta segunda-feira (7/12), resultando em alagamentos nas ruas do bairro Tirol, localizado na região do Barreiro."
+    },
+    {
+     "titulo": "Temporal em BH causa alagamentos no Tirol, no Barreiro; assista!",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/7/temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios-veja-video",
+     "publicado_rss": "2026-12-07T20:39:08+00:00",
+     "visto_em": "2026-12-07T18:00:06-03:00",
+     "evidencia": "A forte chuva que atinge Belo Horizonte na tarde desta segunda-feira (7/12) provocou alagamentos em ruas do bairro Tirol, na região do Barreiro."
+    },
+    {
+     "titulo": "VÍDEO: temporal no Barreiro, em BH, provoca alagamentos e transforma ruas do Tirol em rios",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/7/video-temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios",
+     "publicado_rss": "2026-12-07T20:39:08+00:00",
+     "visto_em": "2026-12-07T18:00:06-03:00",
+     "evidencia": "provocou alagamentos em ruas do bairro Tirol, na região do Barreiro"
+    }
+   ]
+  },
+  {
+   "id": "991a1cdb5801",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água prolongada em bairros de Campina Grande (PB) leva MPPB a dar prazo à Cagepa",
+   "resumo": "Moradores de bairros como José Pinheiro, Nova Brasília, Catolé e Glória relatam períodos prolongados sem água e oscilações no fornecimento. Em audiência em 15/12, o MPPB deu 10 dias à Cagepa para apresentar cronograma de obras e plano de contingência, incluindo caminhões-pipa para locais sensíveis.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Campina Grande",
+   "uf": "PB",
+   "cod_ibge": "2504009",
+   "lat": -7.2636,
+   "lon": -35.9657,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T19:00:04-03:00",
+   "atualizado_em": "2026-12-16T08:33:38-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Ministério Público cobra providências da Cagepa após reclamações sobre falta de água em Campina Grande",
+     "veiculo": "Repórter PB",
+     "url": "https://www.reporterpb.com.br/noticia/paraiba/2026/12/15/ministerio-publico-cobra-providencias-da-cagepa-apos-reclamacoes-sobre-falta-de-agua-em-campina-grande/195847.html",
+     "publicado_rss": "2026-12-15T22:00:00+00:00",
+     "visto_em": "2026-12-15T21:30:04-03:00",
+     "evidencia": "Moradores relataram períodos prolongados sem água e irregularidades no fornecimento, mesmo após os prazos de normalização anunciados pela companhia."
+    },
+    {
+     "titulo": "MP dá prazo para plano da Cagepa contra falta d’água",
+     "veiculo": "WSCOM",
+     "url": "https://wscom.com.br/noticias/2026/12/15/mppb-da-10-dias-para-cagepa-apresentar-plano-de-obras-e-contingencia-apos-falta-de-agua-em-campina-grande/",
+     "publicado_rss": "2026-12-15T21:45:15+00:00",
+     "visto_em": "2026-12-15T19:00:04-03:00",
+     "evidencia": "A apuração foi aberta após reiteradas queixas de desabastecimento prolongado e oscilações no fornecimento, inclusive após datas previstas para normalização."
+    }
+   ]
+  },
+  {
+   "id": "41fd7ccad180",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuvas fortes causam prejuízos em Caarapó (MS) e comitê avalia calamidade pública",
+   "resumo": "Chuvas fortes atingiram Caarapó no sábado (12) e causaram prejuízos nas áreas urbana e rural. O Comitê de Crise se reuniu em 14/12 para avaliar os danos, discutir assistência às famílias e a possível declaração de calamidade pública, com base no parecer da Defesa Civil.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Caarapó",
+   "uf": null,
+   "cod_ibge": null,
+   "lat": null,
+   "lon": null,
+   "localizacao": "sem localização",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-12",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T19:30:04-03:00",
+   "atualizado_em": "2026-12-16T07:34:07-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Comitê de Crise se reúne para avaliar danos das chuvas e discutir ações emergenciais",
+     "veiculo": "REDE JOTA FM",
+     "url": "https://www.radiojotafm.com.br/caarapo/2026/12/15/comite-de-crise-se-reune-para-avaliar-danos-das-chuvas-e-discutir-acoes-emergenciais.html",
+     "publicado_rss": "2026-12-15T22:31:01+00:00",
+     "visto_em": "2026-12-15T19:30:04-03:00",
+     "evidencia": "os prejuízos provocados pelas fortes chuvas que atingiram o município no último sábado (12)"
+    }
+   ]
+  },
+  {
+   "id": "0b6e216136b6",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Rio Paraná atinge passarela e casas em Porto Figueira (PR)",
+   "resumo": "Na manhã de terça-feira (15), a cheia do Rio Paraná encobriu o píer, alcançou a passarela e chegou a residências às margens em Porto Figueira, distrito de Alto Paraíso. As chuvas persistentes no Noroeste do Paraná começaram na noite de segunda-feira (14).",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Alto Paraíso",
+   "uf": "PR",
+   "cod_ibge": "4128625",
+   "lat": -23.5388,
+   "lon": -53.8246,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Paraná",
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T18:30:04-03:00",
+   "atualizado_em": "2026-12-15T18:34:21-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Cheia do Rio Paraná encobre píer, invade passarela e chega a casas em Porto Figueira",
+     "veiculo": "OBemdito",
+     "url": "https://obemdito.com.br/noticia/481888/cheia-do-rio-parana-encobre-pier-invade-passarela-e-casas-no-porto-figueira",
+     "publicado_rss": "2026-12-15T20:52:00+00:00",
+     "visto_em": "2026-12-15T18:30:04-03:00",
+     "evidencia": "Nas imagens, é possível observar o píer sobre o Rio Paraná praticamente encoberto pelas águas."
+    }
+   ]
+  },
+  {
+   "id": "9a71c947a80a",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Chuva de 230 mm causa enxurradas e isolamento de famílias em Tenente Portela (RS)",
+   "resumo": "Tenente Portela acumulou cerca de 230 mm de chuva, com enxurradas, alagamentos, famílias temporariamente isoladas, quedas de barreiras nas rodovias ERS-330 e RSC-472 e problemas no abastecimento em comunidades atendidas por poços. A prefeitura iniciou o processo de decretação de situação de emergência, e os relatórios técnicos devem ficar prontos em até dois dias.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Tenente Portela",
+   "uf": "RS",
+   "cod_ibge": "4321402",
+   "lat": -27.3726,
+   "lon": -53.7641,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Guarita",
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T17:30:05-03:00",
+   "atualizado_em": "2026-12-15T18:33:11-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "TENENTE PORTELA ENCAMINHA DECRETO DE EMERGÊNCIA APÓS CHUVA DE 230 MM",
+     "veiculo": "Portela Online",
+     "url": "https://portelaonline.com.br/noticia/1619/tenente-portela-encaminha-decreto-de-emergencia-apos-chuva-de-230-mm",
+     "publicado_rss": "2026-12-15T19:20:35+00:00",
+     "visto_em": "2026-12-15T18:00:08-03:00",
+     "evidencia": "A chuva provocou enxurradas e alagamentos, com invasão de água em residências e estabelecimentos comerciais na área urbana."
+    },
+    {
+     "titulo": "Tenente Portela encaminha decreto de situação de emergência após prejuízos das chuvas",
+     "veiculo": "Sistema Província de Comunicação",
+     "url": "https://www.clicportela.com.br/noticia/185369/tenente-portela-encaminha-decreto-de-situacao-de-emergencia-apos-prejuizos-das-chuvas",
+     "publicado_rss": "2026-12-15T19:13:43+00:00",
+     "visto_em": "2026-12-15T17:30:05-03:00",
+     "evidencia": "Após registrar um acumulado médio de aproximadamente 230 milímetros de chuva, Tenente Portela iniciou os procedimentos para a decretação de situação de emergência em razão dos prejuízos registrados nas áreas urbana e rural."
+    }
+   ]
+  },
+  {
    "id": "46f6ee1258fb",
    "secao": "desastres",
    "tipo_evento": "cheia_inundacao",
@@ -19430,61 +19542,6 @@
      "publicado_rss": "2026-12-14T11:26:00+00:00",
      "visto_em": "2026-12-14T08:30:06-03:00",
      "evidencia": "O texto diz que a situação compromete a estabilidade das casas construídas no local, que correm risco de desabamento, e põe em perigo a vida dos moradores."
-    }
-   ]
-  },
-  {
-   "id": "4a761a8d6352",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Chuva isola Novo Horizonte do Sul (MS) e deixa cidade sem energia e sem água",
-   "resumo": "Chuva e ventos derrubaram a rede elétrica de Novo Horizonte do Sul (MS) e a energia ficou cortada de sexta (11) até a manhã de domingo (13), deixando moradores sem água, pois o abastecimento depende de eletricidade. A MS-475, único acesso praticamente disponível, teve dois pontos de rompimento e pontes danificadas, e produtores descartaram leite.Peça: o município segue com acesso precário por desvios.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Novo Horizonte do Sul",
-   "uf": "MS",
-   "cod_ibge": "5006259",
-   "lat": -22.603,
-   "lon": -53.7819,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-11",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-13T17:00:07-03:00",
-   "atualizado_em": "2026-12-13T18:04:45-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Novo Horizonte do Sul adota racionamento após chuva de 300 mm que danificou estradas e pontes",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/noticias/chuvas-obrigam-novo-horizonte-do-sul-a-racionar-agua-e-prefeitura-avalia-decretar-emergencia/",
-     "publicado_rss": "2026-12-13T20:30:00+00:00",
-     "visto_em": "2026-12-13T18:00:06-03:00",
-     "evidencia": "Novo Horizonte do Sul adotou racionamento de água após chuvas que superaram 300 milímetros entre sexta e sábado."
-    },
-    {
-     "titulo": "Chuva isola cidade de MS, deixa moradores sem água e no escuro e força produtores a descartar leite",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/chuva-isola-cidade-de-ms-deixa-moradores-sem-agua-e-no-escuro-e-forca-produtores-a-descartar-leite.ghtml",
-     "publicado_rss": "2026-12-13T19:53:59+00:00",
-     "visto_em": "2026-12-13T17:00:07-03:00",
-     "evidencia": "Durante o período sem energia, moradores também ficaram sem água, já que o abastecimento depende de eletricidade."
     }
    ]
   },
@@ -20887,43 +20944,43 @@
   ]
  },
  "contagem": {
-  "publicados": 213,
-  "em_acompanhamento": 24,
-  "aguardando": 45
+  "publicados": 212,
+  "em_acompanhamento": 25,
+  "aguardando": 49
  },
  "rodada": {
-  "ultima_rodada": "2026-12-16T10:00:07-03:00",
+  "ultima_rodada": "2026-12-16T10:30:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 36,
-   "itens_brutos": 118,
-   "itens_unicos": 92,
+   "itens_brutos": 133,
+   "itens_unicos": 103,
    "completa": true,
-   "novos": 28,
-   "descartes_filtro": 2
+   "novos": 37,
+   "descartes_filtro": 6
   },
   "triagem": {
    "executada": true,
    "na_fila": 40,
-   "passaram_passo1": 20,
-   "lidas_passo2": 20,
-   "eventos_extraidos": 17,
-   "eventos_decididos": 4,
-   "pendentes": 90,
-   "ana_na_midia": 1,
-   "custo_rodada_usd": 0.055025,
-   "chamadas": 27,
+   "passaram_passo1": 28,
+   "lidas_passo2": 28,
+   "eventos_extraidos": 20,
+   "eventos_decididos": 8,
+   "pendentes": 87,
+   "ana_na_midia": 0,
+   "custo_rodada_usd": 0.06685,
+   "chamadas": 34,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.012622,
-    "claude-sonnet-5-5": 0.042403
+    "claude-haiku-5-5": 0.017512,
+    "claude-sonnet-5-5": 0.049338
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.488,
-  "mes_usd": 14.9415,
+  "hoje_usd": 0.5549,
+  "mes_usd": 15.0083,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
