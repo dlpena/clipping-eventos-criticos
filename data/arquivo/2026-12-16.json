@@ -1,5 +1,68 @@
 [
  {
+  "id": "a4b48789eb11",
+  "chave": "cheia|5005400",
+  "secao": "agua_barragens",
+  "tipo_evento": "cheia_inundacao",
+  "municipio": "Maracaju",
+  "uf": "MS",
+  "cod_ibge": "5005400",
+  "lat": -21.5434,
+  "lon": -55.3968,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Dourados",
+  "data_evento": "2026-12-16",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "A ponte sobre o Rio Dourados, na MS-164, foi interditada na noite de terça-feira (15) após o rio transbordar com as fortes chuvas. A ponte liga o Assentamento Itamarati ao distrito de Vista Alegre, em Maracaju.",
+  "titulo": "Rio Dourados transborda e ponte na MS-164 é interditada em Maracaju (MS)",
+  "primeiro_visto_em": "2026-12-16T07:00:05-03:00",
+  "atualizado_em": "2026-12-16T10:03:45-03:00",
+  "fontes": [
+   {
+    "id": "6a1456539e06",
+    "titulo": "VÍDEO: Rio Dourados transborda e ponte é interditada entre Maracaju e Ponta Porã",
+    "veiculo": "Midiamax",
+    "site": "https://midiamax.com.br",
+    "url": "https://midiamax.com.br/cotidiano/2026/video-rio-dourados-transborda-ponte-interditada-maracaju-ponta-pora/",
+    "publicado_rss": "2026-12-16T03:21:00+00:00",
+    "visto_em": "2026-12-16T07:00:05-03:00",
+    "evidencia": "Rio Dourados transborda e ponte é interditada entre Maracaju e Ponta Porã",
+    "tem_texto": false
+   },
+   {
+    "id": "7dfa987478b6",
+    "titulo": "Rio Dourados transborda e ponte na MS-164 é interditada",
+    "veiculo": "Jornal Notícias do Estado",
+    "site": "https://jnediario.com.br",
+    "url": "https://jnediario.com.br/rio-dourados-transborda-e-ponte-na-ms-164-e-interditada/",
+    "publicado_rss": "2026-12-16T10:02:54+00:00",
+    "visto_em": "2026-12-16T07:30:05-03:00",
+    "evidencia": "A ponte sobre o Rio Dourados, na rodovia MS-164, na região do Assentamento Itamarati, foi interditada na noite desta terça-feira (15), após o transbordamento do rio provocado pelas fortes chuvas.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-16T10:05:41-03:00",
+   "publicar": true,
+   "motivo": "Dois veículos relatam como fato ocorrido, na noite de 15/12, o transbordamento do Rio Dourados e a interdição da ponte na MS-164 em Maracaju. É um evento recente no Brasil, com impacto local, e nenhum dos eventos já publicados trata dele.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
   "id": "a837206d18e7",
   "chave": "decreto|5004601",
   "secao": "desastres",
@@ -152,6 +215,162 @@
    "em": "2026-12-16T09:35:49-03:00",
    "publicar": true,
    "motivo": "O texto sustenta fato real e recente: em 15/12/2026 a ANA confirmou oficialmente a situação crítica de escassez hídrica nos rios Acre, Iaco, Purus e Juruá, vigente até 28/02/2027. É um ato oficial sobre estiagem com impacto no Brasil. O texto não traz impactos concretos novos, como cota ou abastecimento interrompido, então a gravidade é moderada. Não é o mesmo acontecimento do evento 2, que trata dos caminhões-pipa em Rio Branco.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "d90dfedd41f8",
+  "chave": "agua|5108402",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Várzea Grande",
+  "uf": "MT",
+  "cod_ibge": "5108402",
+  "lat": -15.5625,
+  "lon": -56.2428,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-15",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "O furto de cerca de 550 metros de cabos elétricos deixou o Sistema 5 de captação fora de operação em Várzea Grande, e 23 bairros podem ter falta de água ou oscilação no fornecimento. O DAE estima retomar a captação na tarde de quarta-feira (16), com normalização gradual da distribuição.",
+  "titulo": "Furto de cabos paralisa captação de água em Várzea Grande (MT)",
+  "primeiro_visto_em": "2026-12-16T07:30:05-03:00",
+  "atualizado_em": "2026-12-16T10:04:12-03:00",
+  "fontes": [
+   {
+    "id": "3efd6f85765c",
+    "titulo": "Furto de 550 metros de cabos paralisa captação de água e ameaça abastecimento de 23 bairros em MT",
+    "veiculo": "Terra MT Digital",
+    "site": "https://terramtdigital.com.br",
+    "url": "https://terramtdigital.com.br/mato-grosso/furto-de-550-metros-de-cabos-paralisa-captacao-de-agua-e-ameaca-abastecimento-de-23-bairros-em-mt/",
+    "publicado_rss": "2026-12-16T08:46:00+00:00",
+    "visto_em": "2026-12-16T07:30:05-03:00",
+    "evidencia": "O furto de aproximadamente 550 metros de cabos elétricos deixou o Sistema 5 de captação de água fora de operação na madrugada desta terça-feira (15), em Várzea Grande.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-16T10:05:44-03:00",
+   "publicar": true,
+   "motivo": "O texto relata um fato real e recente no Brasil: furto de cabos paralisou a captação (Sistema 5) em Várzea Grande, com risco de falta de água ou oscilação em 23 bairros. Isso cabe em abastecimento_energia (interrupção de captação). O impacto é parcial, e o texto diz que o abastecimento 'pode' ser afetado, sem confirmar falta de água. Por isso a gravidade é 3 e não 4. Não é o mesmo evento do item 1, que trata de alagamento em Rondonópolis.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "0242e338e35f",
+  "chave": "cheia|3546009",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Santa Branca",
+  "uf": "SP",
+  "cod_ibge": "3546009",
+  "lat": -23.4264,
+  "lon": -45.8633,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-15",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "A chuva da noite de 15/12 inundou os bairros rurais Jacaré, Santa Tereza e Mombuca, em Santa Branca, levou uma ponte de madeira e deixou moradores ilhados. Duas famílias tiveram as casas invadidas pela água, e uma passagem provisória foi construída.",
+  "titulo": "Chuva alaga bairros rurais e leva ponte em Santa Branca (SP)",
+  "primeiro_visto_em": "2026-12-16T08:30:06-03:00",
+  "atualizado_em": "2026-12-16T10:04:42-03:00",
+  "fontes": [
+   {
+    "id": "db06b0b6ad69",
+    "titulo": "Chuva provoca alagamentos, queda de árvores e danos em casas no Vale do Paraíba",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/16/chuva-provoca-alagamentos-queda-de-arvores-e-danos-em-casas-no-vale-do-paraiba.ghtml",
+    "publicado_rss": "2026-12-16T11:13:30+00:00",
+    "visto_em": "2026-12-16T08:30:06-03:00",
+    "evidencia": "Em Santa Branca, a água inundou bairros da zona rural, derrubou uma ponte de madeira e deixou moradores ilhados.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-16T10:05:47-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato ocorrido na noite de 15/12, dentro das 72 horas, em Santa Branca (SP): inundação de bairros rurais, ponte levada pela chuva, moradores ilhados e duas casas invadidas pela água, segundo a Defesa Civil. O impacto é local, sem mortes nem desalojados, o que sustenta gravidade 3. Não é o mesmo evento de nenhum publicado: o item 12 trata de São Paulo capital e o item 15 da Via Anhanguera entre Jundiaí e Cajamar.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "cff254441e37",
+  "chave": "cheia|sem-local|70423b0329f6",
+  "secao": "agua_barragens",
+  "tipo_evento": "cheia_inundacao",
+  "municipio": "Tiradentes do Sul",
+  "uf": null,
+  "cod_ibge": null,
+  "lat": null,
+  "lon": null,
+  "localizacao": "sem localização",
+  "corpo_hidrico": "Rio Uruguai",
+  "data_evento": "2026-12-15",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "A cheia do Rio Uruguai, que chegou a 9,55 m na terça (15), suspendeu a travessia de balsa entre Porto Soberbo e El Soberbio. O serviço foi retomado com o rio em 7,95 m e em queda, mas novas elevações podem voltar a interromper a travessia.",
+  "titulo": "Cheia do Rio Uruguai suspende travessia de balsa em Porto Soberbo, em Tiradentes do Sul",
+  "primeiro_visto_em": "2026-12-16T08:30:06-03:00",
+  "atualizado_em": "2026-12-16T10:05:17-03:00",
+  "fontes": [
+   {
+    "id": "70423b0329f6",
+    "titulo": "RIO URUGUAI BAIXA E TRAVESSIA DE BALSA É RETOMADA EM PORTO SOBERBO",
+    "veiculo": "Portela Online",
+    "site": "https://portelaonline.com.br",
+    "url": "https://portelaonline.com.br/noticia/1621/rio-uruguai-baixa-e-travessia-de-balsa-e-retomada-em-porto-soberbo",
+    "publicado_rss": "2026-12-16T11:25:17+00:00",
+    "visto_em": "2026-12-16T08:30:06-03:00",
+    "evidencia": "por causa da cheia que atinge a fronteira após os dias de chuva forte na região",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-16T10:05:50-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato real e recente: cheia do Rio Uruguai chegou a 9,55 m na terça (15/12) e suspendeu a travessia de balsa (navegação interrompida), situação enquadrada na rubrica como gravidade 3. Já foi retomada em 16/12 com o rio em queda, então o impacto diminuiu, mas ainda há período de cheia e risco de nova interrupção. Não há alerta oficial, desabrigados nem decreto.",
    "gravidade_primeiro_leitor": 3
   }
  }
