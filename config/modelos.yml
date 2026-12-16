@@ -28,8 +28,9 @@ caso:                # Haiku, lote de notícias do caso em acompanhamento: diz s
   esforco: low
 
 # Tetos em dólares. Passou de um deles, a triagem para até o dia (ou o mês) seguinte e a página avisa.
-orcamento_diario_usd: 1.50
-orcamento_mensal_usd: 40.00
+# 16/12/2026: o Diego subiu o mensal de US$ 40 para 60; o diário acompanha (60 / 31 dias, arredondado).
+orcamento_diario_usd: 2.00
+orcamento_mensal_usd: 60.00
 
 # Preço por milhão de tokens, em US$. Entrada e saída: tabela da skill claude-api (03/11/2026); o Haiku 5.5
 # vale até 100 mil tokens de prompt. Cache de leitura do Sonnet: mesma tabela. Os demais valores de cache
