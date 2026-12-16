@@ -495,7 +495,7 @@
    "mortes": 0,
    "desaparecidos": 0,
    "desabrigados_ou_desalojados": 0,
-   "decreto": "nenhum",
+   "decreto": "situacao_de_emergencia",
    "rompimento_de_barragem": false,
    "risco_de_rompimento": false,
    "evacuacao": false,
@@ -503,12 +503,12 @@
    "abastecimento_interrompido": false,
    "alerta": "nenhum"
   },
-  "gravidade": 3,
+  "gravidade": 4,
   "urgencia": "imediata",
-  "resumo": "O transbordamento do Rio Amambai levou água à pista da BR-163 no km 117 e causou a interdição total entre Itaquiraí e Naviraí. A Polícia Militar Ambiental levou 11 pacientes de hemodiálise e cinco cilindros de oxigênio de lancha pelo rio na terça-feira (15).",
-  "titulo": "Rio Amambai transborda e interdita BR-163 entre Itaquiraí e Naviraí (MS)",
+  "resumo": "O transbordamento do Rio Amambai cobriu a BR-163 no km 117 e interrompeu a ligação entre Itaquiraí e Naviraí, e a Polícia Ambiental levou pacientes de hemodiálise e cilindros de oxigênio de lancha. A prefeitura de Itaquiraí decretou situação de emergência por 180 dias, com chuva acima de 300 mm nos últimos dias.",
+  "titulo": "Cheia do Rio Amambai interdita BR-163 e isola Itaquiraí (MS)",
   "primeiro_visto_em": "2026-12-16T09:30:07-03:00",
-  "atualizado_em": "2026-12-16T11:05:07-03:00",
+  "atualizado_em": "2026-12-16T11:36:42-03:00",
   "fontes": [
    {
     "id": "21d79f5b2b0e",
@@ -531,14 +531,203 @@
     "visto_em": "2026-12-16T09:30:07-03:00",
     "evidencia": "após as fortes chuvas provocarem o transbordamento do rio e interditarem a BR-163, entre Itaquiraí e Naviraí.",
     "tem_texto": true
+   },
+   {
+    "id": "c0f5f01a6bdd",
+    "titulo": "Pacientes de Itaquiraí atravessam rio de barco para fazer hemodiálise em Naviraí",
+    "veiculo": "Portal da Cidade Caarapó / MS",
+    "site": "https://caarapo.portaldacidade.com",
+    "url": "https://caarapo.portaldacidade.com/noticias/regiao/pacientes-de-itaquirai-atravessam-rio-de-barco-para-fazer-hemodialise-em-navirai-0218",
+    "publicado_rss": "2026-12-16T13:02:54+00:00",
+    "visto_em": "2026-12-16T10:30:06-03:00",
+    "evidencia": "A prefeitura decretou situação de emergência nas áreas urbanas e rurais por meio do Decreto nº 6.166/2026, publicado no Diário Oficial de 14 de dezembro.",
+    "tem_texto": true
+   },
+   {
+    "id": "30a1a8d09bef",
+    "titulo": "Com BR-163 bloqueada, 11 pacientes atravessam o Rio Amambai para fazer hemodiálise",
+    "veiculo": "Dourados Informa",
+    "site": "https://douradosinforma.com.br",
+    "url": "https://douradosinforma.com.br/noticias/regiao/com-br-163-bloqueada-11-pacientes-atravessam-o-rio-amambai-para-fazer-hemodialise",
+    "publicado_rss": "2026-12-16T12:00:00+00:00",
+    "visto_em": "2026-12-16T10:30:06-03:00",
+    "evidencia": "A interdição da BR-163, provocada pelo transbordamento do Rio Amambai, obrigou pacientes de Itaquiraí a fazer parte do trajeto até Naviraí pelo rio para não perder as sessões de hemodiálise.",
+    "tem_texto": true
+   },
+   {
+    "id": "63ad1c5af990",
+    "titulo": "Com BR-163 alagada, pacientes atravessam rio de lancha para fazer hemodiálise (vídeo)",
+    "veiculo": "Top Mídia News",
+    "site": "https://www.topmidianews.com.br",
+    "url": "https://www.topmidianews.com.br/interior/2026/12/16/com-br-163-alagada-pacientes-atravessam-rio-de-lancha-para-fazer-hemodialise-video.html",
+    "publicado_rss": "2026-12-16T12:11:00+00:00",
+    "visto_em": "2026-12-16T10:30:06-03:00",
+    "evidencia": "Onze pacientes que precisavam realizar sessões de hemodiálise tiveram de atravessar o Rio Amambai de lancha, nesta terça-feira (15), após as fortes chuvas provocarem o transbordamento do rio e a interdição da BR-163, entre Itaquiraí e Naviraí.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-16T11:06:41-03:00",
+   "em": "2026-12-16T11:37:35-03:00",
    "publicar": true,
-   "motivo": "Os dois textos relatam fato ocorrido em 15/12/2026: o Rio Amambai transbordou e a água cobriu a BR-163 no km 117, com interdição total entre Itaquiraí e Naviraí. Isso configura cheia com impacto local e navegação/travessia fluvial emergencial. Não há decreto, desalojados nem cota informada, então a gravidade é 3. Não é o mesmo evento do nº 4 (enxurrada em Naviraí em 09/12) nem do nº 8 e 9 (Caarapó/Juti em 12/12): o local, o rio e a data são outros.",
+   "motivo": "Os textos sustentam fato real, atual e no Brasil: transbordamento do Rio Amambai em 15/12 interditou a BR-163 em Itaquiraí, e a prefeitura decretou situação de emergência (Decreto 6.166/2026, de 14/12). O evento é distinto dos já publicados: o nº 4 trata de Naviraí em 09/12 e os nº 8 e 9 tratam de Caarapó e Juti.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "6dc71f8a2b81",
+  "chave": "agua|4300505",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Alpestre",
+  "uf": "RS",
+  "cod_ibge": "4300505",
+  "lat": -27.2173,
+  "lon": -53.0635,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio do Mel",
+  "data_evento": "2026-12-16",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "A Corsan procura desde a madrugada de quarta (16) um possível rompimento na adutora entre Planalto e Alpestre, e um caminhão-pipa abastece os reservatórios. Na terça (15), a captação no Rio do Mel, em Planalto, foi interrompida por turbidez causada pelas chuvas, o que também afetou o abastecimento em Alpestre.",
+  "titulo": "Corsan busca possível rompimento de adutora e abastecimento oscila em Alpestre (RS)",
+  "primeiro_visto_em": "2026-12-16T10:00:07-03:00",
+  "atualizado_em": "2026-12-16T11:35:08-03:00",
+  "fontes": [
+   {
+    "id": "ebdd015972e2",
+    "titulo": "Corsan realiza buscas por possível rompimento em tubulação no município de Alpestre",
+    "veiculo": "O Alto Uruguai",
+    "site": "https://www.oaltouruguai.com.br",
+    "url": "https://www.oaltouruguai.com.br/noticia/corsan-realiza-buscas-por-possivel-rompimento-em-tubulacao-no-municipio-de-alpestre/",
+    "publicado_rss": "2026-12-16T12:24:00+00:00",
+    "visto_em": "2026-12-16T10:00:07-03:00",
+    "evidencia": "a captação de água no Rio do Mel, em Planalto, foi temporariamente interrompida",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-16T11:37:30-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato real e atual (16/12/2026) no RS: captação no Rio do Mel interrompida em 15/12 por turbidez após chuvas, busca por possível rompimento de adutora e caminhão-pipa abastecendo reservatórios, com abastecimento de Alpestre afetado. O impacto é local e o rompimento ainda é apenas possível, então a gravidade é moderada. Não é o mesmo evento de nenhum dos publicados.",
    "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "a697e693a020",
+  "chave": "cheia|5108402",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Várzea Grande",
+  "uf": "MT",
+  "cod_ibge": "5108402",
+  "lat": -15.5625,
+  "lon": -56.2428,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-15",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "aviso_meteorologico"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Cerca de 100 mm de chuva em 12 horas provocaram alagamentos em Várzea Grande, com água invadindo casas em bairros como Mapim, Costa Verde, Jardim Ikaray e Jardim Paula. Famílias atingidas recebem acompanhamento da Assistência Social e a Defesa Civil monitora a situação.",
+  "titulo": "Chuva de 100 mm causa alagamentos em bairros de Várzea Grande (MT)",
+  "primeiro_visto_em": "2026-12-16T10:30:06-03:00",
+  "atualizado_em": "2026-12-16T11:36:29-03:00",
+  "fontes": [
+   {
+    "id": "69c09a8c09ab",
+    "titulo": "Defesa Civil monitora áreas alagadas por chuva intensa em Várzea Grande",
+    "veiculo": "O Mato Grosso",
+    "site": "https://omatogrosso.com",
+    "url": "https://omatogrosso.com/defesa-civil-monitora-areas-alagadas-por-chuva-intensa-em-varzea-grande/",
+    "publicado_rss": "2026-12-16T12:37:00+00:00",
+    "visto_em": "2026-12-16T10:30:06-03:00",
+    "evidencia": "Conforme levantamento preliminar, o volume de precipitação chegou a aproximadamente 100 milímetros nas últimas 12 horas, provocando alagamentos em diferentes regiões do município.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-16T11:37:38-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato ocorrido na noite de 15/12/2026: cerca de 100 mm em 12 horas causaram alagamentos em vários bairros de Várzea Grande, com água invadindo residências e famílias atingidas. Evento no Brasil, dentro de 72 horas, com impacto local sem vítimas nem decreto, o que corresponde à gravidade 3. É um acontecimento distinto do furto de cabos que afetou a captação.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "e9c17240b9de",
+  "chave": "seca|2203354",
+  "secao": "agua_barragens",
+  "tipo_evento": "seca_estiagem",
+  "municipio": "Dirceu Arcoverde",
+  "uf": "PI",
+  "cod_ibge": "2203354",
+  "lat": -9.3298,
+  "lon": -42.4601,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-15",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "situacao_de_emergencia",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "acompanhamento",
+  "resumo": "O Governo Federal reconheceu a situação de emergência por estiagem em Dirceu Arcoverde, no Sul do Piauí, por portaria publicada no Diário Oficial da União em 15/12. O reconhecimento permite ao município solicitar recursos para ações de defesa civil ao MIDR.",
+  "titulo": "Governo federal reconhece emergência por estiagem em Dirceu Arcoverde (PI)",
+  "primeiro_visto_em": "2026-12-16T10:30:06-03:00",
+  "atualizado_em": "2026-12-16T11:36:51-03:00",
+  "fontes": [
+   {
+    "id": "fdea20d250dc",
+    "titulo": "Governo federal reconhece emergência por estiagem em município do Piauí",
+    "veiculo": "CidadeVerde.com",
+    "site": "https://cidadeverde.com",
+    "url": "https://cidadeverde.com/ultimas/468115/governo-federal-reconhece-emergencia-por-estiagem-em-municipio-do-piaui",
+    "publicado_rss": "2026-12-16T13:12:00+00:00",
+    "visto_em": "2026-12-16T10:30:06-03:00",
+    "evidencia": "O município de Dirceu Arcoverde, no Sul do Piauí, teve situação de emergência por estiagem reconhecida pelo Governo Federal.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-16T11:37:41-03:00",
+   "publicar": true,
+   "motivo": "O texto relata o reconhecimento federal de situação de emergência por estiagem em Dirceu Arcoverde (PI), por portaria publicada no DOU de 15/12/2026, dentro das últimas 72 horas. Enquadra-se em seca ou estiagem com situação de emergência (gravidade 4). A notícia não traz detalhes de impacto, mas o decreto sustenta o evento.",
+   "gravidade_primeiro_leitor": 4
   }
  }
 ]
