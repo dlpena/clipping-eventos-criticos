@@ -73,8 +73,8 @@ O resultado de cada rodada fica em `site/dados/painel.json`.
 - **Repositório:** `dlpena/clipping-eventos-criticos`, público. O GitHub Pages publica a pasta `site/` a cada
   rodada do workflow `.github/workflows/clipping.yml`.
 - **Chave da API:** segredo `ANTHROPIC_API_KEY` do repositório. No Console da Anthropic, a chave fica no espaço
-  de trabalho `clipping-eventos-criticos`, com limite de US$ 40 por mês (o teto do código passou a US$ 60 em
-  16/12/2026; o limite do Console tem de acompanhar).
+  de trabalho `clipping-eventos-criticos`, com limite de US$ 60 por mês desde 16/12/2026 (antes, US$ 40), igual
+  ao teto mensal do código.
 - **Relógio:** job "Clipping eventos críticos" no cron-job.org, a cada 30 minutos, que dispara o workflow pela
   API do GitHub com um token restrito a este repositório (permissão Actions). O token vence em 03/03/2027.
   O `schedule` do workflow fica de reserva, de hora em hora.
