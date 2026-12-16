@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T14:35:05-03:00",
+ "gerado_em": "2026-12-16T15:05:10-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,30 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
-   "atualizado_em": "2026-12-16T14:34:16-03:00",
+   "atualizado_em": "2026-12-16T15:04:07-03:00",
    "outros_locais": [],
-   "n_fontes": 111,
+   "n_fontes": 113,
    "n_veiculos": 63,
    "fonte_unica": false,
-   "com_evidencia": 111,
-   "com_texto": 101,
+   "com_evidencia": 113,
+   "com_texto": 103,
    "fontes": [
+    {
+     "titulo": "'Alerta Extremo': Defesa Civil envia toque após SP registrar em 72h chuva equivalente a 20 dias",
+     "veiculo": "Terra",
+     "url": "https://www.terra.com.br/noticias/brasil/cidades/alerta-extremo-defesa-civil-envia-toque-apos-sp-registrar-em-72h-chuva-equivalente-a-20-dias,f326be05f16b7fe869905f9eb754c44a0o1wmrcw.html",
+     "publicado_rss": "2026-12-16T16:02:00+00:00",
+     "visto_em": "2026-12-16T15:00:06-03:00",
+     "evidencia": "São Paulo acumulou 123 milímetros de chuva nas 72 horas anteriores ao envio do aviso, volume equivalente a cerca de 20 dias de precipitação para o mês de dezembro."
+    },
+    {
+     "titulo": "Chuva provoca 30 pontos de alagamento em São Paulo; veja quais vias continuam bloqueadas",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/16/chuva-sp-30-pontos-alagamento-vias/",
+     "publicado_rss": "2026-12-16T17:33:03+00:00",
+     "visto_em": "2026-12-16T15:00:06-03:00",
+     "evidencia": "A forte chuva que atingiu São Paulo nesta quarta-feira (16) provocou 30 registros de alagamentos em diferentes regiões da capital."
+    },
     {
      "titulo": "Defesa Civil envia alerta extremo para chuva; cidade de SP registrou em 72h o equivalente ao acumulado de 20 dias do mês de dezembro",
      "veiculo": "www.agenciasp.sp.gov.br",
@@ -7289,6 +7305,138 @@
    ]
   },
   {
+   "id": "e3dc6e6f59a7",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Governo de SP decreta situação de emergência em dez cidades da região de Campinas após chuvas",
+   "resumo": "O governador Tarcísio de Freitas assinou em 9/12 decreto de situação de emergência, válido por 180 dias, em dez municípios atingidos pelas chuvas de 6 e 7 de dezembro. A Defesa Civil do Estado contabiliza 402 desabrigados e 1.290 desalojados na região.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Campinas",
+   "uf": "SP",
+   "cod_ibge": "3509502",
+   "lat": -22.8838,
+   "lon": -47.0438,
+   "localizacao": "município",
+   "corpo_hidrico": "Ribeirão dos Toledos",
+   "data_evento": "2026-12-06",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 1692,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-10T09:30:05-03:00",
+   "atualizado_em": "2026-12-16T15:05:02-03:00",
+   "outros_locais": [
+    "Americana",
+    "Santa Bárbara d’Oeste",
+    "Iperó",
+    "Piracicaba"
+   ],
+   "n_fontes": 11,
+   "n_veiculos": 10,
+   "fonte_unica": false,
+   "com_evidencia": 11,
+   "com_texto": 11,
+   "fontes": [
+    {
+     "titulo": "Decreto estadual põe Piracicaba e região em emergência por 180 dias",
+     "veiculo": "PIRANOT",
+     "url": "https://www.piranot.com.br/2026/12/16/noticias/brasil/estado-sao-paulo/interior/rmp/piracicaba-noticias/emergencia-dez-cidades-piracicaba-decreto/",
+     "publicado_rss": "2026-12-16T17:39:46+00:00",
+     "visto_em": "2026-12-16T15:00:06-03:00",
+     "evidencia": "O Governo de São Paulo declarou situação de emergência por 180 dias nas áreas afetadas de dez municípios, entre eles Piracicaba, por decreto assinado em 9 de dezembro, após as chuvas intensas de 6 e 7 de dezembro."
+    },
+    {
+     "titulo": "Governo de SP envia ajuda humanitária para Iperó e Ribeirão Preto após estragos das chuvas",
+     "veiculo": "Jornal Digital da Região Oeste",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/governo-de-sp-envia-ajuda-humanitaria-para-ipero-e-ribeirao-preto-apos-estragos-das-chuvas/",
+     "publicado_rss": "2026-12-15T23:16:51+00:00",
+     "visto_em": "2026-12-15T21:00:04-03:00",
+     "evidencia": "deixando seis famílias — somando 28 pessoas — desalojadas e abrigadas por parentes"
+    },
+    {
+     "titulo": "Governo de SP anuncia envio de geladeiras e fogões para famílias afetadas pelas enchentes na região de Campinas; cidades também recebem R$ 7,7 milhões para auxílio de R$ 1 mil",
+     "veiculo": "www.agenciasp.sp.gov.br",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sp-anuncia-envio-de-geladeiras-e-fogoes-para-familias-afetadas-pelas-enchentes-na-regiao-de-campinas-cidades-tambem-recebem-r-77-milhoes-para-auxilio-de-r-1-mil/",
+     "publicado_rss": "2026-12-15T22:33:30+00:00",
+     "visto_em": "2026-12-15T20:00:03-03:00",
+     "evidencia": "De acordo com a Defesa Civil, mais de 400 pessoas ficaram desabrigadas e 1.290 desalojadas em toda a região durante o temporal que caiu em toda a região de Campinas e Piracicaba."
+    },
+    {
+     "titulo": "Santa Bárbara d’Oeste começa a distribuir roupas para famílias atingidas pelas chuvas",
+     "veiculo": "vtvnews.com.br",
+     "url": "https://vtvnews.com.br/campinas-e-regiao/onde-retirar-roupas-santa-barbara-enchentes-rs/",
+     "publicado_rss": "2026-12-15T22:00:00+00:00",
+     "visto_em": "2026-12-15T20:00:03-03:00",
+     "evidencia": "Famílias atingidas pelos alagamentos em Santa Bárbara d’Oeste já podem retirar roupas e calçados gratuitamente em três pontos da cidade."
+    },
+    {
+     "titulo": "Americana recebe ajuda humanitária do Governo do Estado",
+     "veiculo": "Keller Stocco",
+     "url": "https://kellerstocco.com.br/americana-recebe-ajuda-humanitaria-do-governo-do-estado/",
+     "publicado_rss": "2026-12-14T16:35:30+00:00",
+     "visto_em": "2026-12-14T14:30:06-03:00",
+     "evidencia": "Americana recebeu, na manhã deste sábado (12), ajuda humanitária do Governo do Estado de São Paulo destinada ao atendimento das famílias atingidas pelas enchentes registradas no município nas últimas semanas."
+    },
+    {
+     "titulo": "Chuvas: estado envia 17 mil itens de ajuda humanitária a 16 cidades de SP",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/chuvas-estado-envia-17-mil-itens-de-ajuda-humanitaria-a-16-cidades",
+     "publicado_rss": "2026-12-13T02:09:00+00:00",
+     "visto_em": "2026-12-12T23:30:06-03:00",
+     "evidencia": "O governo paulista decretou situação de emergência em 10 municípios: Americana, Capivari, Corumbataí, Mombuca, Monte Mor, Nova Odessa, Piracicaba, Rafard, Santa Bárbara d’Oeste e Sumaré."
+    },
+    {
+     "titulo": "Governo de SP prevê R$ 1 mil por família atingida pelas chuvas na região de Campinas",
+     "veiculo": "Jovem Pan News Campinas 100.3",
+     "url": "https://jovempannewscampinas.com.br/noticias/destaques/governo-de-sp-preve-r-1-mil-por-familia-atingida-pelas-chuvas-na-regiao-de-campinas.html",
+     "publicado_rss": "2026-12-11T13:28:52+00:00",
+     "visto_em": "2026-12-11T10:30:07-03:00",
+     "evidencia": "As fortes chuvas registradas nos dias 6 e 7 de dezembro deixaram mais de 1.690 pessoas fora de casa nas regiões de Campinas e Piracicaba, entre desabrigados e desalojados, segundo balanço da Defesa Civil estadual."
+    },
+    {
+     "titulo": "Situação de emergência em cidades de São Paulo devido a fortes chuvas",
+     "veiculo": "Metrô News Jornal",
+     "url": "https://metronews.com.br/situacao-de-emergencia-em-cidades-de-sao-paulo-devido-a-fortes-chuvas/",
+     "publicado_rss": "2026-12-11T00:02:00+00:00",
+     "visto_em": "2026-12-10T21:30:06-03:00",
+     "evidencia": "O governo de São Paulo declarou estado de emergência em dez municípios da região de Campinas, mantendo ativo o gabinete de crise em resposta à previsão de novas chuvas com a chegada de uma frente fria."
+    },
+    {
+     "titulo": "Governo de SP decreta emergência em 10 cidades atingidas por chuvas na região de Campinas",
+     "veiculo": "MT HOJE",
+     "url": "https://www.mthoje.com.br/cidades/id-742268/governo_de_sp_decreta_emergencia_em_10_cidades_atingidas_por_chuvas_na_regiao_de_campinas",
+     "publicado_rss": "2026-12-10T15:10:27+00:00",
+     "visto_em": "2026-12-10T13:30:05-03:00",
+     "evidencia": "Fortes chuvas nos dias 6 e 7 de dezembro deixaram centenas de famílias desabrigadas na região de Campinas e Piracicaba."
+    },
+    {
+     "titulo": "10 cidades em SP têm situação de emergência decretada após fortes chuvas",
+     "veiculo": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/10-cidades-em-sp-tem-situacao-de-emergencia-decretada-apos-fortes-chuvas",
+     "publicado_rss": "2026-12-10T14:12:44+00:00",
+     "visto_em": "2026-12-10T11:30:06-03:00",
+     "evidencia": "Segundo balanço da Defesa Civil estadual, os temporais deixaram 402 pessoas desabrigadas e 1.290 desalojadas na região de Campinas."
+    },
+    {
+     "titulo": "Governo de São Paulo decreta situação de emergência em dez cidades atingidas pelas chuvas na região de Campinas",
+     "veiculo": "agenciasp.sp.gov.br",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sao-paulo-decreta-situacao-de-emergencia-em-dez-cidades-atingidas-pelas-chuvas-nas-regioes-de-campinas-e-piracicaba/",
+     "publicado_rss": "2026-12-10T10:13:31+00:00",
+     "visto_em": "2026-12-10T09:30:05-03:00",
+     "evidencia": "O governador Tarcísio de Freitas assinou nesta quarta-feira (9) um decreto que declara situação de emergência em dez municípios do estado de São Paulo afetados por fortes chuvas nos dias 6 e 7 de dezembro."
+    }
+   ]
+  },
+  {
    "id": "c6e8313a2bb9",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -7600,129 +7748,6 @@
      "publicado_rss": "2026-12-16T09:17:53+00:00",
      "visto_em": "2026-12-16T07:00:05-03:00",
      "evidencia": "Enxurradas e alagamentos abriram erosões e danificaram aterros, pontes, rodovias e ruas."
-    }
-   ]
-  },
-  {
-   "id": "e3dc6e6f59a7",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Governo de SP decreta situação de emergência em dez cidades da região de Campinas após chuvas",
-   "resumo": "O governador Tarcísio de Freitas assinou em 9/12 decreto de situação de emergência, válido por 180 dias, em dez municípios atingidos pelas chuvas de 6 e 7 de dezembro. A Defesa Civil do Estado contabiliza 402 desabrigados e 1.290 desalojados na região.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Campinas",
-   "uf": "SP",
-   "cod_ibge": "3509502",
-   "lat": -22.8838,
-   "lon": -47.0438,
-   "localizacao": "município",
-   "corpo_hidrico": "Ribeirão dos Toledos",
-   "data_evento": "2026-12-06",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1692,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-10T09:30:05-03:00",
-   "atualizado_em": "2026-12-16T08:05:38-03:00",
-   "outros_locais": [
-    "Americana",
-    "Santa Bárbara d’Oeste",
-    "Iperó"
-   ],
-   "n_fontes": 10,
-   "n_veiculos": 9,
-   "fonte_unica": false,
-   "com_evidencia": 10,
-   "com_texto": 10,
-   "fontes": [
-    {
-     "titulo": "Governo de SP envia ajuda humanitária para Iperó e Ribeirão Preto após estragos das chuvas",
-     "veiculo": "Jornal Digital da Região Oeste",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/governo-de-sp-envia-ajuda-humanitaria-para-ipero-e-ribeirao-preto-apos-estragos-das-chuvas/",
-     "publicado_rss": "2026-12-15T23:16:51+00:00",
-     "visto_em": "2026-12-15T21:00:04-03:00",
-     "evidencia": "deixando seis famílias — somando 28 pessoas — desalojadas e abrigadas por parentes"
-    },
-    {
-     "titulo": "Governo de SP anuncia envio de geladeiras e fogões para famílias afetadas pelas enchentes na região de Campinas; cidades também recebem R$ 7,7 milhões para auxílio de R$ 1 mil",
-     "veiculo": "www.agenciasp.sp.gov.br",
-     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sp-anuncia-envio-de-geladeiras-e-fogoes-para-familias-afetadas-pelas-enchentes-na-regiao-de-campinas-cidades-tambem-recebem-r-77-milhoes-para-auxilio-de-r-1-mil/",
-     "publicado_rss": "2026-12-15T22:33:30+00:00",
-     "visto_em": "2026-12-15T20:00:03-03:00",
-     "evidencia": "De acordo com a Defesa Civil, mais de 400 pessoas ficaram desabrigadas e 1.290 desalojadas em toda a região durante o temporal que caiu em toda a região de Campinas e Piracicaba."
-    },
-    {
-     "titulo": "Santa Bárbara d’Oeste começa a distribuir roupas para famílias atingidas pelas chuvas",
-     "veiculo": "vtvnews.com.br",
-     "url": "https://vtvnews.com.br/campinas-e-regiao/onde-retirar-roupas-santa-barbara-enchentes-rs/",
-     "publicado_rss": "2026-12-15T22:00:00+00:00",
-     "visto_em": "2026-12-15T20:00:03-03:00",
-     "evidencia": "Famílias atingidas pelos alagamentos em Santa Bárbara d’Oeste já podem retirar roupas e calçados gratuitamente em três pontos da cidade."
-    },
-    {
-     "titulo": "Americana recebe ajuda humanitária do Governo do Estado",
-     "veiculo": "Keller Stocco",
-     "url": "https://kellerstocco.com.br/americana-recebe-ajuda-humanitaria-do-governo-do-estado/",
-     "publicado_rss": "2026-12-14T16:35:30+00:00",
-     "visto_em": "2026-12-14T14:30:06-03:00",
-     "evidencia": "Americana recebeu, na manhã deste sábado (12), ajuda humanitária do Governo do Estado de São Paulo destinada ao atendimento das famílias atingidas pelas enchentes registradas no município nas últimas semanas."
-    },
-    {
-     "titulo": "Chuvas: estado envia 17 mil itens de ajuda humanitária a 16 cidades de SP",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/sao-paulo/chuvas-estado-envia-17-mil-itens-de-ajuda-humanitaria-a-16-cidades",
-     "publicado_rss": "2026-12-13T02:09:00+00:00",
-     "visto_em": "2026-12-12T23:30:06-03:00",
-     "evidencia": "O governo paulista decretou situação de emergência em 10 municípios: Americana, Capivari, Corumbataí, Mombuca, Monte Mor, Nova Odessa, Piracicaba, Rafard, Santa Bárbara d’Oeste e Sumaré."
-    },
-    {
-     "titulo": "Governo de SP prevê R$ 1 mil por família atingida pelas chuvas na região de Campinas",
-     "veiculo": "Jovem Pan News Campinas 100.3",
-     "url": "https://jovempannewscampinas.com.br/noticias/destaques/governo-de-sp-preve-r-1-mil-por-familia-atingida-pelas-chuvas-na-regiao-de-campinas.html",
-     "publicado_rss": "2026-12-11T13:28:52+00:00",
-     "visto_em": "2026-12-11T10:30:07-03:00",
-     "evidencia": "As fortes chuvas registradas nos dias 6 e 7 de dezembro deixaram mais de 1.690 pessoas fora de casa nas regiões de Campinas e Piracicaba, entre desabrigados e desalojados, segundo balanço da Defesa Civil estadual."
-    },
-    {
-     "titulo": "Situação de emergência em cidades de São Paulo devido a fortes chuvas",
-     "veiculo": "Metrô News Jornal",
-     "url": "https://metronews.com.br/situacao-de-emergencia-em-cidades-de-sao-paulo-devido-a-fortes-chuvas/",
-     "publicado_rss": "2026-12-11T00:02:00+00:00",
-     "visto_em": "2026-12-10T21:30:06-03:00",
-     "evidencia": "O governo de São Paulo declarou estado de emergência em dez municípios da região de Campinas, mantendo ativo o gabinete de crise em resposta à previsão de novas chuvas com a chegada de uma frente fria."
-    },
-    {
-     "titulo": "Governo de SP decreta emergência em 10 cidades atingidas por chuvas na região de Campinas",
-     "veiculo": "MT HOJE",
-     "url": "https://www.mthoje.com.br/cidades/id-742268/governo_de_sp_decreta_emergencia_em_10_cidades_atingidas_por_chuvas_na_regiao_de_campinas",
-     "publicado_rss": "2026-12-10T15:10:27+00:00",
-     "visto_em": "2026-12-10T13:30:05-03:00",
-     "evidencia": "Fortes chuvas nos dias 6 e 7 de dezembro deixaram centenas de famílias desabrigadas na região de Campinas e Piracicaba."
-    },
-    {
-     "titulo": "10 cidades em SP têm situação de emergência decretada após fortes chuvas",
-     "veiculo": "SBT News",
-     "url": "https://sbtnews.sbt.com.br/noticia/brasil/10-cidades-em-sp-tem-situacao-de-emergencia-decretada-apos-fortes-chuvas",
-     "publicado_rss": "2026-12-10T14:12:44+00:00",
-     "visto_em": "2026-12-10T11:30:06-03:00",
-     "evidencia": "Segundo balanço da Defesa Civil estadual, os temporais deixaram 402 pessoas desabrigadas e 1.290 desalojadas na região de Campinas."
-    },
-    {
-     "titulo": "Governo de São Paulo decreta situação de emergência em dez cidades atingidas pelas chuvas na região de Campinas",
-     "veiculo": "agenciasp.sp.gov.br",
-     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sao-paulo-decreta-situacao-de-emergencia-em-dez-cidades-atingidas-pelas-chuvas-nas-regioes-de-campinas-e-piracicaba/",
-     "publicado_rss": "2026-12-10T10:13:31+00:00",
-     "visto_em": "2026-12-10T09:30:05-03:00",
-     "evidencia": "O governador Tarcísio de Freitas assinou nesta quarta-feira (9) um decreto que declara situação de emergência em dez municípios do estado de São Paulo afetados por fortes chuvas nos dias 6 e 7 de dezembro."
     }
    ]
   },
@@ -9587,75 +9612,20 @@
    ]
   },
   {
-   "id": "0313cba302ca",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Governo federal reconhece emergência por estiagem em Minador do Negrão (AL)",
-   "resumo": "Portaria da Secretaria Nacional de Proteção e Defesa Civil, publicada no DOU de 11 de dezembro, reconheceu a situação de emergência por estiagem em Minador do Negrão, no Agreste de Alagoas, confirmando o decreto municipal de 26 de novembro, válido por 180 dias. A prefeitura não informou quantas famílias foram atingidas.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Minador do Negrão",
-   "uf": "AL",
-   "cod_ibge": "2705309",
-   "lat": -9.3369,
-   "lon": -36.8635,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-11",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-11T07:30:05-03:00",
-   "atualizado_em": "2026-12-13T14:33:40-03:00",
-   "outros_locais": [],
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Minador do Negrão tem emergência reconhecida por causa da estiagem",
-     "veiculo": "Jornal Extra Alagoas",
-     "url": "https://ojornalextra.com.br/noticias/alagoas/2026/12/134603-minador-do-negrao-tem-emergencia-reconhecida-por-causa-da-estiagem",
-     "publicado_rss": "2026-12-13T17:05:00+00:00",
-     "visto_em": "2026-12-13T14:30:07-03:00",
-     "evidencia": "O Governo Federal reconheceu a situação de emergência em Minador do Negrão, no Agreste de Alagoas, em razão da estiagem."
-    },
-    {
-     "titulo": "Governo federal reconhece emergência por estiagem em Minador do Negrão, no Agreste de Alagoas",
-     "veiculo": "Francês News",
-     "url": "https://francesnews.com.br/post/2026/12/11/49171-governo-federal-reconhece-emergencia-por-estiagem-em-minador-do-negrao-no-agreste-de-alagoas",
-     "publicado_rss": "2026-12-11T10:00:00+00:00",
-     "visto_em": "2026-12-11T07:30:05-03:00",
-     "evidencia": "O governo federal reconheceu a situação de emergência causada pela estiagem em Minador do Negrão, no Agreste de Alagoas."
-    }
-   ]
-  },
-  {
-   "id": "106304c89f59",
+   "id": "6dc71f8a2b81",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água afeta bairros e fecha comércio no Centro de Arapiraca (AL)",
-   "resumo": "Moradores e comerciantes do Centro de Arapiraca relatam cerca de uma semana sem água, e estabelecimentos suspenderam atividades. A Casal repara uma tubulação de 250 mm que pode afetar 20 bairros e prevê concluir o serviço até o fim da tarde de quarta (16), com retomada gradual.",
+   "titulo": "Corsan busca rompimento em adutora e abastecimento oscila em Alpestre (RS)",
+   "resumo": "A Corsan procura desde a madrugada de quarta (16) um possível rompimento na adutora de cerca de 12 km entre Planalto e Alpestre, ainda não localizado, e usa caminhão-pipa para abastecer os reservatórios. Na terça (15), a captação no Rio do Mel foi interrompida por turbidez causada pelas chuvas, o que também afetou o abastecimento em Alpestre.",
    "gravidade": 3,
    "urgencia": "imediata",
-   "municipio": "Arapiraca",
-   "uf": "AL",
-   "cod_ibge": "2700300",
-   "lat": -9.7493,
-   "lon": -36.641,
+   "municipio": "Alpestre",
+   "uf": "RS",
+   "cod_ibge": "4300505",
+   "lat": -27.2173,
+   "lon": -53.0635,
    "localizacao": "município",
-   "corpo_hidrico": null,
+   "corpo_hidrico": "Rio do Mel",
    "data_evento": "2026-12-16",
    "indicadores": {
     "mortes": 0,
@@ -9669,8 +9639,8 @@
     "abastecimento_interrompido": true,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-16T12:00:07-03:00",
-   "atualizado_em": "2026-12-16T14:34:48-03:00",
+   "primeiro_visto_em": "2026-12-16T10:00:07-03:00",
+   "atualizado_em": "2026-12-16T15:04:50-03:00",
    "outros_locais": null,
    "n_fontes": 2,
    "n_veiculos": 2,
@@ -9679,20 +9649,391 @@
    "com_texto": 2,
    "fontes": [
     {
-     "titulo": "Falta de água fecha estabelecimentos no Centro de Arapiraca após uma semana sem fornecimento",
-     "veiculo": "Francês News",
-     "url": "https://francesnews.com.br/post/2026/12/16/49796-falta-de-agua-fecha-estabelecimentos-no-centro-de-arapiraca-apos-uma-semana-sem-fornecimento",
-     "publicado_rss": "2026-12-16T17:20:00+00:00",
-     "visto_em": "2026-12-16T14:30:06-03:00",
-     "evidencia": "A ocorrência pode comprometer o abastecimento em 20 bairros de Arapiraca, incluindo Alto do Cruzeiro, Baixa Grande, Capiatã, Cavaco, Cohab Nova, Cohab Velha, Eldorado, Novo Horizonte e Planalto."
+     "titulo": "Corsan busca possível rompimento em tubulação para normalizar abastecimento de água em Alpestre",
+     "veiculo": "www.grupochiru.com",
+     "url": "https://www.grupochiru.com/noticias/corsan-busca-possivel-rompimento-em-tubulacao-para-normalizar-abastecimento-de-agua-em-alpestre/",
+     "publicado_rss": "2026-12-16T17:49:09+00:00",
+     "visto_em": "2026-12-16T15:00:06-03:00",
+     "evidencia": "Como medida alternativa, um caminhão-pipa está sendo utilizado para abastecer os reservatórios da Companhia, de onde a água é distribuída aos moradores."
     },
     {
-     "titulo": "Estabelecimentos de Arapiraca interrompem atividades por falta de água no Centro da cidade",
-     "veiculo": "7Segundos",
-     "url": "https://www.7segundos.com.br/arapiraca/noticias/2026/12/16/312880-estabelecimentos-de-arapiraca-interrompem-atividades-por-falta-de-agua-no-centro-da-cidade",
-     "publicado_rss": "2026-12-16T14:11:00+00:00",
+     "titulo": "Corsan realiza buscas por possível rompimento em tubulação no município de Alpestre",
+     "veiculo": "O Alto Uruguai",
+     "url": "https://www.oaltouruguai.com.br/noticia/corsan-realiza-buscas-por-possivel-rompimento-em-tubulacao-no-municipio-de-alpestre/",
+     "publicado_rss": "2026-12-16T12:24:00+00:00",
+     "visto_em": "2026-12-16T10:00:07-03:00",
+     "evidencia": "a captação de água no Rio do Mel, em Planalto, foi temporariamente interrompida"
+    }
+   ]
+  },
+  {
+   "id": "4df20d948d56",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Ji-Paraná (RO) tem bairros sem água após paralisação da CAERD e MPRO aciona Justiça",
+   "resumo": "Famílias de vários bairros de Ji-Paraná seguem sem água após paralisação da CAERD iniciada em 12 de dezembro, com relatos de interrupções de vários dias. O MPRO pediu à Justiça caminhões-pipa gratuitos, plano de contingência e atendimento 24 horas.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Ji-Paraná",
+   "uf": "RO",
+   "cod_ibge": "1100122",
+   "lat": -10.4622,
+   "lon": -61.7573,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T18:00:08-03:00",
+   "atualizado_em": "2026-12-16T15:04:35-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Sem água por até seis dias: MP leva CAERD à Justiça e cobra solução em Ji-Paraná",
+     "veiculo": "Imediato Online",
+     "url": "https://imediato.ncnews.com.br/2026/12/16/sem-agua-por-seis-caerd-rondonia/",
+     "publicado_rss": "2026-12-16T17:34:23+00:00",
+     "visto_em": "2026-12-16T15:00:06-03:00",
+     "evidencia": "Em algumas situações, a interrupção do fornecimento chegou a seis dias."
+    },
+    {
+     "titulo": "MPRO aciona Justiça para cobrar fornecimento de água em Ji-Paraná",
+     "veiculo": "Rondônia Dinâmica",
+     "url": "https://www.rondoniadinamica.com/noticias/2026/12/mpro-aciona-justica-para-cobrar-fornecimento-de-agua-em-ji-parana,261163.shtml",
+     "publicado_rss": "2026-12-15T20:53:43+00:00",
+     "visto_em": "2026-12-15T18:00:08-03:00",
+     "evidencia": "Em 14 de dezembro, a Promotoria recebeu novas reclamações de famílias que continuavam sem água."
+    }
+   ]
+  },
+  {
+   "id": "0242e338e35f",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva alaga bairros rurais e leva ponte em Santa Branca (SP)",
+   "resumo": "A chuva da noite de 15/12 inundou os bairros rurais Jacaré, Santa Tereza e Mombuca, em Santa Branca, levou uma ponte de madeira e deixou moradores ilhados. Duas famílias tiveram as casas invadidas pela água, e uma passagem provisória foi construída.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Santa Branca",
+   "uf": "SP",
+   "cod_ibge": "3546009",
+   "lat": -23.4264,
+   "lon": -45.8633,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-16T08:30:06-03:00",
+   "atualizado_em": "2026-12-16T15:04:01-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Chuva alaga casas e derruba árvores em cidades do Vale do Paraíba",
+     "veiculo": "Mix Vale",
+     "url": "https://www.mixvale.com.br/2026/12/16/chuva-alaga-casas-e-derruba-arvores-em-cidades-do-vale-do-paraiba/",
+     "publicado_rss": "2026-12-16T17:43:30+00:00",
+     "visto_em": "2026-12-16T15:00:06-03:00",
+     "evidencia": "A enxurrada também destruiu uma ponte de madeira e deixou moradores de bairros rurais ilhados."
+    },
+    {
+     "titulo": "Chuvas alagam cidades do Vale do Paraíba e derrubam ponte rural em Santa Branca",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/16/chuvas-alagam-cidades-vale-paraiba-derrubam-ponte-rural/",
+     "publicado_rss": "2026-12-16T16:07:13+00:00",
+     "visto_em": "2026-12-16T13:30:06-03:00",
+     "evidencia": "Em Santa Branca, uma ponte de madeira localizada na zona rural foi levada pela força da água, deixando moradores isolados e dificultando o acesso a comunidades."
+    },
+    {
+     "titulo": "Chuva provoca alagamentos, queda de árvores e danos em casas no Vale do Paraíba",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/16/chuva-provoca-alagamentos-queda-de-arvores-e-danos-em-casas-no-vale-do-paraiba.ghtml",
+     "publicado_rss": "2026-12-16T11:13:30+00:00",
+     "visto_em": "2026-12-16T08:30:06-03:00",
+     "evidencia": "Em Santa Branca, a água inundou bairros da zona rural, derrubou uma ponte de madeira e deixou moradores ilhados."
+    }
+   ]
+  },
+  {
+   "id": "925502d1f1b8",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Alagamento interdita marginal e acostamento da Anhanguera em Cajamar (SP)",
+   "resumo": "A Motiva Autoban registrou alagamento na Rodovia Anhanguera, km 36, sentido interior, em Cajamar, devido às fortes chuvas. A marginal e o acostamento foram interditados, com 1 km de congestionamento.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Cajamar",
+   "uf": "SP",
+   "cod_ibge": "3509205",
+   "lat": -23.3514,
+   "lon": -46.872,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-16T15:00:06-03:00",
+   "atualizado_em": "2026-12-16T15:03:56-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Motorista deve evitar região de alagamento da Anhanguera",
+     "veiculo": "JORNAL DA REGIÃO",
+     "url": "https://jr.jor.br/2026/12/16/motorista-deve-evitar-regiao-de-alagamento-da-anhanguera/",
+     "publicado_rss": "2026-12-16T17:54:58+00:00",
+     "visto_em": "2026-12-16T15:00:06-03:00",
+     "evidencia": "Motiva Autoban registrou um ponto de alagamento na Rodovia Anhanguera, km 36, norte (interior) em Cajamar."
+    }
+   ]
+  },
+  {
+   "id": "52d63d92b3b1",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga o Centro de Anápolis (GO) e córrego transborda sobre ponte",
+   "resumo": "Chuva forte na tarde de terça (15) provocou alagamentos em bairros de Anápolis, transbordamento do Córrego das Antas sobre a ponte da Avenida Brasil e veículos submersos ou ilhados. A prefeitura interditou ruas do Centro, e não havia confirmação de vítimas nem balanço oficial dos danos.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Anápolis",
+   "uf": "GO",
+   "cod_ibge": "5201108",
+   "lat": -16.2906,
+   "lon": -48.9729,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-15T16:30:07-03:00",
+   "atualizado_em": "2026-12-16T15:03:51-03:00",
+   "outros_locais": null,
+   "n_fontes": 14,
+   "n_veiculos": 10,
+   "fonte_unica": false,
+   "com_evidencia": 14,
+   "com_texto": 13,
+   "fontes": [
+    {
+     "titulo": "A chuva deve voltar a Anápolis nesta quarta-feira (16) e ficar mais forte entre 15h e 17h, na mesma faixa de horário do temporal que alagou ruas da cidade na terça. 🌧️ A previsão hora a hora é do Climatempo. O Inmet mantém a cidade em alerta amarelo de",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/p/DhAaTjvxjE6/",
+     "publicado_rss": "2026-12-16T16:47:46+00:00",
+     "visto_em": "2026-12-16T15:00:06-03:00",
+     "evidencia": "o temporal que alagou ruas da cidade na terça"
+    },
+    {
+     "titulo": "Temporal desta terça-feira (15) voltou alagar região central de Anápolis. Veja vídeo",
+     "veiculo": "Diário da Manhã",
+     "url": "https://www.dm.com.br/cotidiano/temporal-desta-terca-feira-15-voltou-alagar-regiao-central-de-anapolis-veja-video/",
+     "publicado_rss": "2026-12-16T14:05:00+00:00",
      "visto_em": "2026-12-16T12:00:07-03:00",
-     "evidencia": "Atenção, alunos e alunas. Infelizmente, devido à falta de água, que já dura uma semana, hoje pela manhã não teremos atividades aqui no CT."
+     "evidencia": "Ruas ficaram tomadas pela água, veículos foram parcialmente submersos e estabelecimentos comerciais tiveram suas dependências invadidas pela enxurrada."
+    },
+    {
+     "titulo": "Temporal faz Córrego das Antas transbordar e volta alagar região central de Anápolis. Veja vídeo",
+     "veiculo": "Diário da Manhã",
+     "url": "https://www.dm.com.br/cotidiano/temporal-faz-corrego-das-antas-transbordar-e-volta-alagar-regiao-central-de-anapolis-veja-video/",
+     "publicado_rss": "2026-12-16T14:05:00+00:00",
+     "visto_em": "2026-12-16T11:30:06-03:00",
+     "evidencia": "Um dos pontos mais atingidos foi o cruzamento da Avenida Brasil com a Rua Barão do Rio Branco, onde o Córrego das Antas transbordou e a água avançou sobre a pista e imóveis próximos."
+    },
+    {
+     "titulo": "Temporal provoca alagamentos, carros submersos e deixa moradores ilhados em Anápolis",
+     "veiculo": "Diário do Município Anápolis",
+     "url": "https://www.dmanapolis.com.br/noticia/70500/temporal-provoca-alagamentos-carros-submersos-e-deixa-moradores-ilhados-em-anapolis",
+     "publicado_rss": "2026-12-16T13:35:05+00:00",
+     "visto_em": "2026-12-16T11:00:06-03:00",
+     "evidencia": "Um automóvel ficou praticamente submerso, com a água chegando à altura do teto."
+    },
+    {
+     "titulo": "Após alagamentos, Anápolis tem novo alerta para tempestades e ventos fortes nesta quarta-feira (16)",
+     "veiculo": "Portal Contexto",
+     "url": "https://portalcontexto.com/apos-alagamentos-anapolis-tem-novo-alerta-para-tempestades-e-ventos-fortes-nesta-quarta-feira-16/",
+     "publicado_rss": "2026-12-16T13:03:43+00:00",
+     "visto_em": "2026-12-16T10:30:06-03:00",
+     "evidencia": "Na terça-feira (15), Anápolis registrou fortes chuvas que provocaram alagamentos, deixaram veículos ilhados e levaram à interdição temporária de vias."
+    },
+    {
+     "titulo": "Chuva em Anápolis provoca alagamentos, transbordamento do Córrego das Antas e deixa moradores ilhados",
+     "veiculo": "Jornal Opção",
+     "url": "https://www.jornalopcao.com.br/ultimas-noticias/chuva-em-anapolis-provoca-alagamentos-transbordamento-do-corrego-das-antas-e-deixa-moradores-ilhados-905543/",
+     "publicado_rss": "2026-12-16T12:14:00+00:00",
+     "visto_em": "2026-12-16T09:30:07-03:00",
+     "evidencia": "Durante o temporal, a Defesa Civil emitiu alerta severo de risco muito alto de enxurradas."
+    },
+    {
+     "titulo": "Temporal volta a atingir Anápolis, alaga ruas do Centro e derruba árvores",
+     "veiculo": "JORNAL DO VALE",
+     "url": "https://jornaldovale.com/temporal-volta-a-atingir-anapolis-alaga-ruas-do-centro-e-derruba-arvores/",
+     "publicado_rss": "2026-12-16T11:22:41+00:00",
+     "visto_em": "2026-12-16T08:30:06-03:00",
+     "evidencia": "A forte chuva que atingiu Anápolis na tarde desta terça-feira (15) provocou alagamentos e quedas de árvores em diversos pontos da cidade."
+    },
+    {
+     "titulo": "Temporal de apenas 30 minutos alaga Anápolis, deixa carros submersos e moradora ilhada",
+     "veiculo": "Folha Jaraguá",
+     "url": "https://www.folhadejaragua.com.br/post/temporal-de-apenas-30-minutos-alaga-an%C3%A1polis-deixa-carros-submersos-e-moradora-ilhada",
+     "publicado_rss": "2026-12-16T01:43:35+00:00",
+     "visto_em": "2026-12-16T07:00:05-03:00",
+     "evidencia": "Um dos pontos mais críticos foi o cruzamento da Avenida Brasil com a Rua Barão do Rio Branco, onde o Córrego das Antas transbordou e a água invadiu a pista."
+    },
+    {
+     "titulo": "Big Lar precisa fechar as portas e perde mercadorias após enxurrada invadir loja em Anápolis",
+     "veiculo": "Portal 6",
+     "url": "https://portal6.com.br/2026/12/15/big-lar-precisa-fechar-as-portas-e-perde-mercadorias-apos-enxurrada-invadir-loja-em-anapolis/",
+     "publicado_rss": "2026-12-15T22:02:17+00:00",
+     "visto_em": "2026-12-15T21:30:04-03:00",
+     "evidencia": "Perdemos 30% da mercadoria que estava no solo, no interior da loja."
+    },
+    {
+     "titulo": "Córrego das Antas transborda e transforma centro de Anápolis em rio durante temporal",
+     "veiculo": "Diário da Manhã",
+     "url": "https://www.dm.com.br/cotidiano/corrego-das-antas-transborda-e-transforma-centro-de-anapolis-em-rio-durante-temporal/",
+     "publicado_rss": "2026-12-15T23:01:00+00:00",
+     "visto_em": "2026-12-15T20:30:04-03:00",
+     "evidencia": "O Córrego das Antas transbordou na tarde desta terça-feira (15/12), em Anápolis, e provocou alagamentos em diferentes regiões da cidade."
+    },
+    {
+     "titulo": "Temporal em Anápolis deixa carro submerso e provoca alagamentos nesta terça (15)",
+     "veiculo": "Mais Goiás",
+     "url": "https://www.maisgoias.com.br/cidades/anapolis/temporal-deixa-carro-submerso-ate-o-teto-e-faz-corrego-transbordar-em-anapolis/",
+     "publicado_rss": "2026-12-15T19:37:58+00:00",
+     "visto_em": "2026-12-15T17:30:05-03:00",
+     "evidencia": "O Córrego das Antas transbordar sobre a ponte da Avenida Brasil."
+    },
+    {
+     "titulo": "Nível do Ribeirão das Antas sobe, água cobre carros e provoca retirada de veículos na área central de Anápolis",
+     "veiculo": "Portal Contexto",
+     "url": "https://portalcontexto.com/nivel-do-ribeirao-das-antas-sobe-agua-cobre-carros-e-provoca-retirada-de-veiculos-na-area-central-de-anapolis/",
+     "publicado_rss": "2026-12-15T19:36:34+00:00",
+     "visto_em": "2026-12-15T17:30:05-03:00",
+     "evidencia": "As fortes chuvas registradas na tarde desta terça-feira (15) elevaram o nível do Ribeirão das Antas e provocaram alagamentos na região central de Anápolis."
+    },
+    {
+     "titulo": "Chuva forte deixa carros ilhados, alaga comércios e causa estragos em Anápolis nesta terça-feira (15)",
+     "veiculo": "Rádio São Francisco 97.7 FM - Anápolis",
+     "url": "https://radiosaochico.com.br/chuva-forte-deixa-carros-ilhados-alaga-comercios-e-causa-estragos-em-anapolis-nesta-terca-feira-15/",
+     "publicado_rss": "2026-12-15T19:51:12+00:00",
+     "visto_em": "2026-12-15T17:30:05-03:00",
+     "evidencia": "pelo menos oito veículos ficaram ilhados após o grande volume de água tomar conta da via"
+    },
+    {
+     "titulo": "Atenção, motoristas! Alagamentos provocam interdições no Centro de Anápolis; veja vídeo",
+     "veiculo": "Portal Contexto",
+     "url": "https://portalcontexto.com/atencao-motoristas-alagamentos-provocam-interdicoes-no-centro-de-anapolis-veja-video/",
+     "publicado_rss": "2026-12-15T19:02:47+00:00",
+     "visto_em": "2026-12-15T16:30:07-03:00",
+     "evidencia": "A Companhia Municipal de Trânsito e Transporte (CMTT) interditou temporariamente as ruas Miguel João e Amazilio Lino, no Centro de Anápolis, após as fortes chuvas registradas na tarde desta terça-feira (15)."
+    }
+   ]
+  },
+  {
+   "id": "0d4002c3876b",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Uruguai passa da cota de inundação em São Borja (RS)",
+   "resumo": "A régua de Passo São Borja marcava 10,44 m, acima da cota de inundação de 9 m, com o rio subindo cerca de 4,3 cm por hora. A Defesa Civil Municipal informa 15 famílias atingidas, e a Defesa Civil estadual emitiu alerta vermelho de inundação válido até a manhã de quinta-feira.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "São Borja",
+   "uf": "RS",
+   "cod_ibge": "4318002",
+   "lat": -28.7467,
+   "lon": -55.7966,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Uruguai",
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 15,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "inundacao",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-15T22:00:03-03:00",
+   "atualizado_em": "2026-12-16T15:03:45-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Rio Uruguai atinge cota de inundação pela 16ª vez no ano em São Borja",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/rio-uruguai-atinge-cota-de-inundacao-pela-16-vez-no-ano-em-sao-borja-1.1773464",
+     "publicado_rss": "2026-12-16T17:48:45+00:00",
+     "visto_em": "2026-12-16T15:00:06-03:00",
+     "evidencia": "Esta é a 16ª vez que a água do rio invade as localidades próximas em 2026."
+    },
+    {
+     "titulo": "Fronteira Hoje | Nivel do Rio Uruguai assusta Itaqui e São Borja; rachadinha em São Gabriel e Massambará se destaca nos Jergs",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/fronteira-hoje-nivel-do-rio-uruguai-assusta-itaqui-e-sao-borja-rachadinha-em-sao-gabriel-e-massambara-se-destaca-nos-jergs/",
+     "publicado_rss": "2026-12-16T00:49:19+00:00",
+     "visto_em": "2026-12-15T22:00:03-03:00",
+     "evidencia": "Já na quinta-feira (17), a previsão indica que a cheia poderá atingir também o trecho até Uruguaiana."
     }
    ]
   },
@@ -9725,14 +10066,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-15T09:00:07-03:00",
-   "atualizado_em": "2026-12-16T14:33:29-03:00",
+   "atualizado_em": "2026-12-16T15:03:40-03:00",
    "outros_locais": null,
-   "n_fontes": 8,
+   "n_fontes": 9,
    "n_veiculos": 5,
    "fonte_unica": false,
-   "com_evidencia": 8,
+   "com_evidencia": 9,
    "com_texto": 5,
    "fontes": [
+    {
+     "titulo": "Além do Mogilar e Ponte Grande, principais focos de alagamentos em Mogi das Cruzes nesta quarta-feira (16), a região do Jardim Rodeio também vem registrando transtornos por conta das chuvas, que persistem desde a noite de segunda (14) #mogidascru",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/reel/DhBKP_lRqTZ/",
+     "publicado_rss": "2026-12-16T17:41:25+00:00",
+     "visto_em": "2026-12-16T15:00:06-03:00",
+     "evidencia": "Além do Mogilar e Ponte Grande, principais focos de alagamentos em Mogi das Cruzes nesta quarta-feira (16), a região do Jardim Rodeio também vem registrando transtornos por conta das chuvas, que persistem desde a noite de segunda (14)"
+    },
     {
      "titulo": "🌧️ ALAGAMENTO NO MOGILAR Vídeo gravado pela leitora Fernanda mostra a situação na Avenida Teophilo Salustiano, no bairro Mogilar, em Mogi das Cruzes. As chuvas persistem desde a noite de segunda-feira. No vídeo, Fernanda cobra melhorias da",
      "veiculo": "Instagram",
@@ -9796,6 +10145,196 @@
      "publicado_rss": "2026-12-15T11:49:57+00:00",
      "visto_em": "2026-12-15T09:00:07-03:00",
      "evidencia": "Um temporal provocou o transbordamento do Rio Tietê e de córregos, derrubou muros de duas unidades de ensino e alagou ruas em Mogi das Cruzes entre a noite desta segunda-feira (14) e a madrugada desta terça-feira (15)."
+    }
+   ]
+  },
+  {
+   "id": "6d28ac3fc29f",
+   "secao": "desastres",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio transborda e alaga mercado no distrito de Ipuaçu, em Caiçara (RS)",
+   "resumo": "Após chuva acumulada superior a 95 mm, um rio transbordou no distrito de Ipuaçu, em Caiçara, e a água invadiu o Mercado Apollo nesta segunda-feira (14). Segundo as notícias, outras cidades do Norte e Noroeste gaúcho também registram alagamentos.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Caiçara",
+   "uf": "RS",
+   "cod_ibge": "4303400",
+   "lat": -27.2466,
+   "lon": -53.4666,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 60,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-14T14:30:06-03:00",
+   "atualizado_em": "2026-12-16T15:03:29-03:00",
+   "outros_locais": null,
+   "n_fontes": 12,
+   "n_veiculos": 11,
+   "fonte_unica": false,
+   "com_evidencia": 12,
+   "com_texto": 12,
+   "fontes": [
+    {
+     "titulo": "Empresário chora ao ver mercado tomado pela água após rio transbordar no RS",
+     "veiculo": "MEON",
+     "url": "https://www.meon.com.br/noticias/empresario-chora-ao-ver-mercado-tomado-pela-agua-apos-rio-transbordar-no-rs",
+     "publicado_rss": "2026-12-16T17:28:56+00:00",
+     "visto_em": "2026-12-16T15:00:06-03:00",
+     "evidencia": "Comerciante de Caiçara (RS) perdeu boa parte das mercadorias depois que um rio transbordou com mais de 95 mm de chuva."
+    },
+    {
+     "titulo": "Enchentes no Rio Grande do Sul se agravam após chuva de 300 mm",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/15/rios-sobem-apos-chuva-extrema-de-300-mm-e-enchentes-vao-se-agravar/",
+     "publicado_rss": "2026-12-15T23:34:01+00:00",
+     "visto_em": "2026-12-15T21:00:04-03:00",
+     "evidencia": "A inundação atingiu residências e estabelecimentos comerciais, gerando prejuízos materiais e afetando moradores, com forte impacto no distrito de Ipuaçu."
+    },
+    {
+     "titulo": "Cheia do Rio Uruguai avança para cota de inundação e suspende balsas entre RS e Argentina; Rio Taquari segue em atenção",
+     "veiculo": "www.abcmais.com",
+     "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/cheia-do-rio-uruguai-avanca-para-cota-de-inundacao-e-suspende-balsas-entre-rs-e-argentina-rio-taquari-segue-em-atencao/",
+     "publicado_rss": "2026-12-15T17:17:29+00:00",
+     "visto_em": "2026-12-15T14:30:07-03:00",
+     "evidencia": "Um dos municípios mais atingidos pelas chuvas na madrugada de segunda-feira (14) foi Caiçara, no Médio Uruguai, onde o Rio Pardo transbordou e alcançou um nível histórico, considerado o maior já observado na localidade."
+    },
+    {
+     "titulo": "A dor de quem vê anos de trabalho debaixo d’água; veja o vídeo!",
+     "veiculo": "NP Expresso",
+     "url": "https://npexpresso.com.br/geral/a-dor-de-quem-ve-anos-de-trabalho-debaixo-dagua-veja-o-video",
+     "publicado_rss": "2026-12-15T15:31:32+00:00",
+     "visto_em": "2026-12-15T13:00:07-03:00",
+     "evidencia": "As fortes chuvas que provocaram o transbordamento de um rio."
+    },
+    {
+     "titulo": "Rios sobem após chuva extrema de 300 mm e enchentes vão se agravar",
+     "veiculo": "MetSul Meteorologia",
+     "url": "https://metsul.com/2026-12-15-enchente-chuva-rios/",
+     "publicado_rss": "2026-12-15T14:30:20+00:00",
+     "visto_em": "2026-12-15T11:30:06-03:00",
+     "evidencia": "A água invadiu residências e estabelecimentos comerciais, causando danos materiais e afetando moradores, especialmente no distrito de Ipuaçu."
+    },
+    {
+     "titulo": "Enxurrada destrói mercado e deixa 30 famílias desalojadas em Caiçara",
+     "veiculo": "Rádio Minuano 104.9",
+     "url": "https://www.radiominuano.com.br/noticia/11043/sarandi/tempo/enxurrada-destroi-mercado-e-deixa-30-familias-desalojadas-em-caicara.html",
+     "publicado_rss": "2026-12-15T11:47:00+00:00",
+     "visto_em": "2026-12-15T09:00:07-03:00",
+     "evidencia": "Uma forte enxurrada provocou destruição e deixou 30 famílias desalojadas no distrito de Ipuaçu, interior de Caiçara, no Norte do Rio Grande do Sul, nesta segunda-feira (14)."
+    },
+    {
+     "titulo": "\"Perdemos anos de trabalho\": água invade mercado e destrói alimentos em Caiçara",
+     "veiculo": "Paulo Marques Notícias",
+     "url": "https://www.paulomarquesnoticias.com.br/noticia,68232,Perdemosanosdetrabalho-aguainvademercadoedestr-AialimentosemCai-Uara",
+     "publicado_rss": "2026-12-14T21:37:00+00:00",
+     "visto_em": "2026-12-14T19:30:06-03:00",
+     "evidencia": "Uma enxurrada provocada por cerca de 180 milímetros de chuva em 12 horas deixou 30 famílias desalojadas no distrito de Ipuaçu, no interior de Caiçara, no norte do Estado, nesta segunda-feira (14)."
+    },
+    {
+     "titulo": "Chuva causa alagamento no distrito de Ipuaçu, em Caiçara",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/chuva-causa-alagamento-no-distrito-de-ipuacu-em-caicara-1.1772929",
+     "publicado_rss": "2026-12-14T19:06:35+00:00",
+     "visto_em": "2026-12-14T17:30:07-03:00",
+     "evidencia": "Foram cerca de 200 mm em 12 horas, o que causou alagamentos em 30 casas, uma igreja e um supermercado, onde a água subiu cerca de 1,5 m de altura"
+    },
+    {
+     "titulo": "Empresário chora ao ver mercado tomado pela água no RS; vídeo",
+     "veiculo": "Portal TN Sul",
+     "url": "https://tnsul.com/2026/12/14/empresario-mercado-inundado-rs/",
+     "publicado_rss": "2026-12-14T18:30:00+00:00",
+     "visto_em": "2026-12-14T16:00:06-03:00",
+     "evidencia": "Com isso, um rio transbordou e a água invadiu o comércio."
+    },
+    {
+     "titulo": "VÍDEO: Empresário se emociona ao mostrar estragos de enchente em mercado no noroeste do RS",
+     "veiculo": "www.abcmais.com",
+     "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/video-empresario-se-emociona-ao-mostrar-estragos-de-enchente-em-mercado-no-noroeste-do-rs/",
+     "publicado_rss": "2026-12-14T18:15:09+00:00",
+     "visto_em": "2026-12-14T15:30:06-03:00",
+     "evidencia": "Após o acumulado de chuva ultrapassar os 95 milímetros, a água tomou os corredores, atingindo prateleiras, expositores e diversas mercadorias."
+    },
+    {
+     "titulo": "Enchente em Caiçara: vídeo mostra supermercado alagado após rio transbordar no distrito de Ipuaçu",
+     "veiculo": "Rádio Uirapuru",
+     "url": "https://rduirapuru.com.br/enchente-em-caicara-video-mostra-supermercado-alagado-apos-rio-transbordar-no-distrito-de-ipuacu/",
+     "publicado_rss": "2026-12-14T17:50:03+00:00",
+     "visto_em": "2026-12-14T15:00:06-03:00",
+     "evidencia": "O transbordamento do rio ocorreu em consequência do grande volume de precipitação registrado na região."
+    },
+    {
+     "titulo": "Empresário se emociona ao ver mercado inundado em Caiçara, no norte do RS",
+     "veiculo": "Studio Notícias",
+     "url": "https://www.studio.tv.br/2026/12/empresario-se-emociona-ao-ver-mercado-inundado-em-caicara-no-norte-do-rs/",
+     "publicado_rss": "2026-12-14T17:06:28+00:00",
+     "visto_em": "2026-12-14T14:30:06-03:00",
+     "evidencia": "A água invadiu o estabelecimento depois que um rio transbordou."
+    }
+   ]
+  },
+  {
+   "id": "106304c89f59",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água afeta bairros e fecha comércio no Centro de Arapiraca (AL)",
+   "resumo": "Moradores e comerciantes do Centro de Arapiraca relatam cerca de uma semana sem água, e estabelecimentos suspenderam atividades. A Casal repara uma tubulação de 250 mm que pode afetar 20 bairros e prevê concluir o serviço até o fim da tarde de quarta (16), com retomada gradual.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Arapiraca",
+   "uf": "AL",
+   "cod_ibge": "2700300",
+   "lat": -9.7493,
+   "lon": -36.641,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-16",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-16T12:00:07-03:00",
+   "atualizado_em": "2026-12-16T14:34:48-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Falta de água fecha estabelecimentos no Centro de Arapiraca após uma semana sem fornecimento",
+     "veiculo": "Francês News",
+     "url": "https://francesnews.com.br/post/2026/12/16/49796-falta-de-agua-fecha-estabelecimentos-no-centro-de-arapiraca-apos-uma-semana-sem-fornecimento",
+     "publicado_rss": "2026-12-16T17:20:00+00:00",
+     "visto_em": "2026-12-16T14:30:06-03:00",
+     "evidencia": "A ocorrência pode comprometer o abastecimento em 20 bairros de Arapiraca, incluindo Alto do Cruzeiro, Baixa Grande, Capiatã, Cavaco, Cohab Nova, Cohab Velha, Eldorado, Novo Horizonte e Planalto."
+    },
+    {
+     "titulo": "Estabelecimentos de Arapiraca interrompem atividades por falta de água no Centro da cidade",
+     "veiculo": "7Segundos",
+     "url": "https://www.7segundos.com.br/arapiraca/noticias/2026/12/16/312880-estabelecimentos-de-arapiraca-interrompem-atividades-por-falta-de-agua-no-centro-da-cidade",
+     "publicado_rss": "2026-12-16T14:11:00+00:00",
+     "visto_em": "2026-12-16T12:00:07-03:00",
+     "evidencia": "Atenção, alunos e alunas. Infelizmente, devido à falta de água, que já dura uma semana, hoje pela manhã não teremos atividades aqui no CT."
     }
    ]
   },
@@ -9961,61 +10500,6 @@
      "publicado_rss": "2026-12-16T12:37:00+00:00",
      "visto_em": "2026-12-16T10:30:06-03:00",
      "evidencia": "Conforme levantamento preliminar, o volume de precipitação chegou a aproximadamente 100 milímetros nas últimas 12 horas, provocando alagamentos em diferentes regiões do município."
-    }
-   ]
-  },
-  {
-   "id": "0242e338e35f",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga bairros rurais e leva ponte em Santa Branca (SP)",
-   "resumo": "A chuva da noite de 15/12 inundou os bairros rurais Jacaré, Santa Tereza e Mombuca, em Santa Branca, levou uma ponte de madeira e deixou moradores ilhados. Duas famílias tiveram as casas invadidas pela água, e uma passagem provisória foi construída.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Santa Branca",
-   "uf": "SP",
-   "cod_ibge": "3546009",
-   "lat": -23.4264,
-   "lon": -45.8633,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-16T08:30:06-03:00",
-   "atualizado_em": "2026-12-16T13:35:40-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Chuvas alagam cidades do Vale do Paraíba e derrubam ponte rural em Santa Branca",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/16/chuvas-alagam-cidades-vale-paraiba-derrubam-ponte-rural/",
-     "publicado_rss": "2026-12-16T16:07:13+00:00",
-     "visto_em": "2026-12-16T13:30:06-03:00",
-     "evidencia": "Em Santa Branca, uma ponte de madeira localizada na zona rural foi levada pela força da água, deixando moradores isolados e dificultando o acesso a comunidades."
-    },
-    {
-     "titulo": "Chuva provoca alagamentos, queda de árvores e danos em casas no Vale do Paraíba",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/16/chuva-provoca-alagamentos-queda-de-arvores-e-danos-em-casas-no-vale-do-paraiba.ghtml",
-     "publicado_rss": "2026-12-16T11:13:30+00:00",
-     "visto_em": "2026-12-16T08:30:06-03:00",
-     "evidencia": "Em Santa Branca, a água inundou bairros da zona rural, derrubou uma ponte de madeira e deixou moradores ilhados."
     }
    ]
   },
@@ -10394,149 +10878,6 @@
      "publicado_rss": "2026-12-16T14:48:25+00:00",
      "visto_em": "2026-12-16T12:00:07-03:00",
      "evidencia": "Como medida preventiva, as comportas da antiga usina foram abertas com o objetivo de facilitar o escoamento das águas, reduzir a pressão sobre a estrutura e evitar possíveis danos."
-    }
-   ]
-  },
-  {
-   "id": "52d63d92b3b1",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga o Centro de Anápolis (GO) e córrego transborda sobre ponte",
-   "resumo": "Chuva forte na tarde de terça (15) provocou alagamentos em bairros de Anápolis, transbordamento do Córrego das Antas sobre a ponte da Avenida Brasil e veículos submersos ou ilhados. A prefeitura interditou ruas do Centro, e não havia confirmação de vítimas nem balanço oficial dos danos.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Anápolis",
-   "uf": "GO",
-   "cod_ibge": "5201108",
-   "lat": -16.2906,
-   "lon": -48.9729,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-15T16:30:07-03:00",
-   "atualizado_em": "2026-12-16T12:34:56-03:00",
-   "outros_locais": null,
-   "n_fontes": 13,
-   "n_veiculos": 9,
-   "fonte_unica": false,
-   "com_evidencia": 13,
-   "com_texto": 13,
-   "fontes": [
-    {
-     "titulo": "Temporal desta terça-feira (15) voltou alagar região central de Anápolis. Veja vídeo",
-     "veiculo": "Diário da Manhã",
-     "url": "https://www.dm.com.br/cotidiano/temporal-desta-terca-feira-15-voltou-alagar-regiao-central-de-anapolis-veja-video/",
-     "publicado_rss": "2026-12-16T14:05:00+00:00",
-     "visto_em": "2026-12-16T12:00:07-03:00",
-     "evidencia": "Ruas ficaram tomadas pela água, veículos foram parcialmente submersos e estabelecimentos comerciais tiveram suas dependências invadidas pela enxurrada."
-    },
-    {
-     "titulo": "Temporal faz Córrego das Antas transbordar e volta alagar região central de Anápolis. Veja vídeo",
-     "veiculo": "Diário da Manhã",
-     "url": "https://www.dm.com.br/cotidiano/temporal-faz-corrego-das-antas-transbordar-e-volta-alagar-regiao-central-de-anapolis-veja-video/",
-     "publicado_rss": "2026-12-16T14:05:00+00:00",
-     "visto_em": "2026-12-16T11:30:06-03:00",
-     "evidencia": "Um dos pontos mais atingidos foi o cruzamento da Avenida Brasil com a Rua Barão do Rio Branco, onde o Córrego das Antas transbordou e a água avançou sobre a pista e imóveis próximos."
-    },
-    {
-     "titulo": "Temporal provoca alagamentos, carros submersos e deixa moradores ilhados em Anápolis",
-     "veiculo": "Diário do Município Anápolis",
-     "url": "https://www.dmanapolis.com.br/noticia/70500/temporal-provoca-alagamentos-carros-submersos-e-deixa-moradores-ilhados-em-anapolis",
-     "publicado_rss": "2026-12-16T13:35:05+00:00",
-     "visto_em": "2026-12-16T11:00:06-03:00",
-     "evidencia": "Um automóvel ficou praticamente submerso, com a água chegando à altura do teto."
-    },
-    {
-     "titulo": "Após alagamentos, Anápolis tem novo alerta para tempestades e ventos fortes nesta quarta-feira (16)",
-     "veiculo": "Portal Contexto",
-     "url": "https://portalcontexto.com/apos-alagamentos-anapolis-tem-novo-alerta-para-tempestades-e-ventos-fortes-nesta-quarta-feira-16/",
-     "publicado_rss": "2026-12-16T13:03:43+00:00",
-     "visto_em": "2026-12-16T10:30:06-03:00",
-     "evidencia": "Na terça-feira (15), Anápolis registrou fortes chuvas que provocaram alagamentos, deixaram veículos ilhados e levaram à interdição temporária de vias."
-    },
-    {
-     "titulo": "Chuva em Anápolis provoca alagamentos, transbordamento do Córrego das Antas e deixa moradores ilhados",
-     "veiculo": "Jornal Opção",
-     "url": "https://www.jornalopcao.com.br/ultimas-noticias/chuva-em-anapolis-provoca-alagamentos-transbordamento-do-corrego-das-antas-e-deixa-moradores-ilhados-905543/",
-     "publicado_rss": "2026-12-16T12:14:00+00:00",
-     "visto_em": "2026-12-16T09:30:07-03:00",
-     "evidencia": "Durante o temporal, a Defesa Civil emitiu alerta severo de risco muito alto de enxurradas."
-    },
-    {
-     "titulo": "Temporal volta a atingir Anápolis, alaga ruas do Centro e derruba árvores",
-     "veiculo": "JORNAL DO VALE",
-     "url": "https://jornaldovale.com/temporal-volta-a-atingir-anapolis-alaga-ruas-do-centro-e-derruba-arvores/",
-     "publicado_rss": "2026-12-16T11:22:41+00:00",
-     "visto_em": "2026-12-16T08:30:06-03:00",
-     "evidencia": "A forte chuva que atingiu Anápolis na tarde desta terça-feira (15) provocou alagamentos e quedas de árvores em diversos pontos da cidade."
-    },
-    {
-     "titulo": "Temporal de apenas 30 minutos alaga Anápolis, deixa carros submersos e moradora ilhada",
-     "veiculo": "Folha Jaraguá",
-     "url": "https://www.folhadejaragua.com.br/post/temporal-de-apenas-30-minutos-alaga-an%C3%A1polis-deixa-carros-submersos-e-moradora-ilhada",
-     "publicado_rss": "2026-12-16T01:43:35+00:00",
-     "visto_em": "2026-12-16T07:00:05-03:00",
-     "evidencia": "Um dos pontos mais críticos foi o cruzamento da Avenida Brasil com a Rua Barão do Rio Branco, onde o Córrego das Antas transbordou e a água invadiu a pista."
-    },
-    {
-     "titulo": "Big Lar precisa fechar as portas e perde mercadorias após enxurrada invadir loja em Anápolis",
-     "veiculo": "Portal 6",
-     "url": "https://portal6.com.br/2026/12/15/big-lar-precisa-fechar-as-portas-e-perde-mercadorias-apos-enxurrada-invadir-loja-em-anapolis/",
-     "publicado_rss": "2026-12-15T22:02:17+00:00",
-     "visto_em": "2026-12-15T21:30:04-03:00",
-     "evidencia": "Perdemos 30% da mercadoria que estava no solo, no interior da loja."
-    },
-    {
-     "titulo": "Córrego das Antas transborda e transforma centro de Anápolis em rio durante temporal",
-     "veiculo": "Diário da Manhã",
-     "url": "https://www.dm.com.br/cotidiano/corrego-das-antas-transborda-e-transforma-centro-de-anapolis-em-rio-durante-temporal/",
-     "publicado_rss": "2026-12-15T23:01:00+00:00",
-     "visto_em": "2026-12-15T20:30:04-03:00",
-     "evidencia": "O Córrego das Antas transbordou na tarde desta terça-feira (15/12), em Anápolis, e provocou alagamentos em diferentes regiões da cidade."
-    },
-    {
-     "titulo": "Temporal em Anápolis deixa carro submerso e provoca alagamentos nesta terça (15)",
-     "veiculo": "Mais Goiás",
-     "url": "https://www.maisgoias.com.br/cidades/anapolis/temporal-deixa-carro-submerso-ate-o-teto-e-faz-corrego-transbordar-em-anapolis/",
-     "publicado_rss": "2026-12-15T19:37:58+00:00",
-     "visto_em": "2026-12-15T17:30:05-03:00",
-     "evidencia": "O Córrego das Antas transbordar sobre a ponte da Avenida Brasil."
-    },
-    {
-     "titulo": "Nível do Ribeirão das Antas sobe, água cobre carros e provoca retirada de veículos na área central de Anápolis",
-     "veiculo": "Portal Contexto",
-     "url": "https://portalcontexto.com/nivel-do-ribeirao-das-antas-sobe-agua-cobre-carros-e-provoca-retirada-de-veiculos-na-area-central-de-anapolis/",
-     "publicado_rss": "2026-12-15T19:36:34+00:00",
-     "visto_em": "2026-12-15T17:30:05-03:00",
-     "evidencia": "As fortes chuvas registradas na tarde desta terça-feira (15) elevaram o nível do Ribeirão das Antas e provocaram alagamentos na região central de Anápolis."
-    },
-    {
-     "titulo": "Chuva forte deixa carros ilhados, alaga comércios e causa estragos em Anápolis nesta terça-feira (15)",
-     "veiculo": "Rádio São Francisco 97.7 FM - Anápolis",
-     "url": "https://radiosaochico.com.br/chuva-forte-deixa-carros-ilhados-alaga-comercios-e-causa-estragos-em-anapolis-nesta-terca-feira-15/",
-     "publicado_rss": "2026-12-15T19:51:12+00:00",
-     "visto_em": "2026-12-15T17:30:05-03:00",
-     "evidencia": "pelo menos oito veículos ficaram ilhados após o grande volume de água tomar conta da via"
-    },
-    {
-     "titulo": "Atenção, motoristas! Alagamentos provocam interdições no Centro de Anápolis; veja vídeo",
-     "veiculo": "Portal Contexto",
-     "url": "https://portalcontexto.com/atencao-motoristas-alagamentos-provocam-interdicoes-no-centro-de-anapolis-veja-video/",
-     "publicado_rss": "2026-12-15T19:02:47+00:00",
-     "visto_em": "2026-12-15T16:30:07-03:00",
-     "evidencia": "A Companhia Municipal de Trânsito e Transporte (CMTT) interditou temporariamente as ruas Miguel João e Amazilio Lino, no Centro de Anápolis, após as fortes chuvas registradas na tarde desta terça-feira (15)."
     }
    ]
   },
@@ -11132,53 +11473,6 @@
      "publicado_rss": "2026-12-15T21:46:06+00:00",
      "visto_em": "2026-12-15T19:00:04-03:00",
      "evidencia": "Em Miguel Couto, bairro de Nova Iguaçu, imagens mostram trechos de ruas alagados, com a água chegando à altura das rodas de carros."
-    }
-   ]
-  },
-  {
-   "id": "6dc71f8a2b81",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Corsan busca possível rompimento de adutora e abastecimento oscila em Alpestre (RS)",
-   "resumo": "A Corsan procura desde a madrugada de quarta (16) um possível rompimento na adutora entre Planalto e Alpestre, e um caminhão-pipa abastece os reservatórios. Na terça (15), a captação no Rio do Mel, em Planalto, foi interrompida por turbidez causada pelas chuvas, o que também afetou o abastecimento em Alpestre.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Alpestre",
-   "uf": "RS",
-   "cod_ibge": "4300505",
-   "lat": -27.2173,
-   "lon": -53.0635,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio do Mel",
-   "data_evento": "2026-12-16",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-16T10:00:07-03:00",
-   "atualizado_em": "2026-12-16T11:35:08-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Corsan realiza buscas por possível rompimento em tubulação no município de Alpestre",
-     "veiculo": "O Alto Uruguai",
-     "url": "https://www.oaltouruguai.com.br/noticia/corsan-realiza-buscas-por-possivel-rompimento-em-tubulacao-no-municipio-de-alpestre/",
-     "publicado_rss": "2026-12-16T12:24:00+00:00",
-     "visto_em": "2026-12-16T10:00:07-03:00",
-     "evidencia": "a captação de água no Rio do Mel, em Planalto, foi temporariamente interrompida"
     }
    ]
   },
@@ -12211,53 +12505,6 @@
    ]
   },
   {
-   "id": "0d4002c3876b",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Uruguai deve atingir cota de inundação entre São Borja e Itaqui",
-   "resumo": "A Defesa Civil do RS informou que o Rio Uruguai se aproximava da cota de inundação em São Borja na terça (15) e pode atingi-la entre São Borja e Itaqui na quarta (16). A previsão é que a cheia chegue ao trecho até Uruguaiana na quinta (17).",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "São Borja",
-   "uf": "RS",
-   "cod_ibge": "4318002",
-   "lat": -28.7467,
-   "lon": -55.7966,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Uruguai",
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "atencao",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-15T22:00:03-03:00",
-   "atualizado_em": "2026-12-16T08:34:04-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Fronteira Hoje | Nivel do Rio Uruguai assusta Itaqui e São Borja; rachadinha em São Gabriel e Massambará se destaca nos Jergs",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/fronteira-hoje-nivel-do-rio-uruguai-assusta-itaqui-e-sao-borja-rachadinha-em-sao-gabriel-e-massambara-se-destaca-nos-jergs/",
-     "publicado_rss": "2026-12-16T00:49:19+00:00",
-     "visto_em": "2026-12-15T22:00:03-03:00",
-     "evidencia": "Já na quinta-feira (17), a previsão indica que a cheia poderá atingir também o trecho até Uruguaiana."
-    }
-   ]
-  },
-  {
    "id": "efea24182ae8",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -12317,133 +12564,6 @@
      "publicado_rss": "2026-12-15T21:59:24+00:00",
      "visto_em": "2026-12-15T19:30:04-03:00",
      "evidencia": "Segundo a Prefeitura Municipal, houve alagamentos no bairro Vila Helena e no Vale do Ipiranga, além de transbordamento do Rio Paraíba do Sul no Centro."
-    }
-   ]
-  },
-  {
-   "id": "6d28ac3fc29f",
-   "secao": "desastres",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio transborda e alaga mercado no distrito de Ipuaçu, em Caiçara (RS)",
-   "resumo": "Após chuva acumulada superior a 95 mm, um rio transbordou no distrito de Ipuaçu, em Caiçara, e a água invadiu o Mercado Apollo nesta segunda-feira (14). Segundo as notícias, outras cidades do Norte e Noroeste gaúcho também registram alagamentos.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Caiçara",
-   "uf": "RS",
-   "cod_ibge": "4303400",
-   "lat": -27.2466,
-   "lon": -53.4666,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 60,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-14T14:30:06-03:00",
-   "atualizado_em": "2026-12-16T08:04:32-03:00",
-   "outros_locais": null,
-   "n_fontes": 11,
-   "n_veiculos": 10,
-   "fonte_unica": false,
-   "com_evidencia": 11,
-   "com_texto": 11,
-   "fontes": [
-    {
-     "titulo": "Enchentes no Rio Grande do Sul se agravam após chuva de 300 mm",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/15/rios-sobem-apos-chuva-extrema-de-300-mm-e-enchentes-vao-se-agravar/",
-     "publicado_rss": "2026-12-15T23:34:01+00:00",
-     "visto_em": "2026-12-15T21:00:04-03:00",
-     "evidencia": "A inundação atingiu residências e estabelecimentos comerciais, gerando prejuízos materiais e afetando moradores, com forte impacto no distrito de Ipuaçu."
-    },
-    {
-     "titulo": "Cheia do Rio Uruguai avança para cota de inundação e suspende balsas entre RS e Argentina; Rio Taquari segue em atenção",
-     "veiculo": "www.abcmais.com",
-     "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/cheia-do-rio-uruguai-avanca-para-cota-de-inundacao-e-suspende-balsas-entre-rs-e-argentina-rio-taquari-segue-em-atencao/",
-     "publicado_rss": "2026-12-15T17:17:29+00:00",
-     "visto_em": "2026-12-15T14:30:07-03:00",
-     "evidencia": "Um dos municípios mais atingidos pelas chuvas na madrugada de segunda-feira (14) foi Caiçara, no Médio Uruguai, onde o Rio Pardo transbordou e alcançou um nível histórico, considerado o maior já observado na localidade."
-    },
-    {
-     "titulo": "A dor de quem vê anos de trabalho debaixo d’água; veja o vídeo!",
-     "veiculo": "NP Expresso",
-     "url": "https://npexpresso.com.br/geral/a-dor-de-quem-ve-anos-de-trabalho-debaixo-dagua-veja-o-video",
-     "publicado_rss": "2026-12-15T15:31:32+00:00",
-     "visto_em": "2026-12-15T13:00:07-03:00",
-     "evidencia": "As fortes chuvas que provocaram o transbordamento de um rio."
-    },
-    {
-     "titulo": "Rios sobem após chuva extrema de 300 mm e enchentes vão se agravar",
-     "veiculo": "MetSul Meteorologia",
-     "url": "https://metsul.com/2026-12-15-enchente-chuva-rios/",
-     "publicado_rss": "2026-12-15T14:30:20+00:00",
-     "visto_em": "2026-12-15T11:30:06-03:00",
-     "evidencia": "A água invadiu residências e estabelecimentos comerciais, causando danos materiais e afetando moradores, especialmente no distrito de Ipuaçu."
-    },
-    {
-     "titulo": "Enxurrada destrói mercado e deixa 30 famílias desalojadas em Caiçara",
-     "veiculo": "Rádio Minuano 104.9",
-     "url": "https://www.radiominuano.com.br/noticia/11043/sarandi/tempo/enxurrada-destroi-mercado-e-deixa-30-familias-desalojadas-em-caicara.html",
-     "publicado_rss": "2026-12-15T11:47:00+00:00",
-     "visto_em": "2026-12-15T09:00:07-03:00",
-     "evidencia": "Uma forte enxurrada provocou destruição e deixou 30 famílias desalojadas no distrito de Ipuaçu, interior de Caiçara, no Norte do Rio Grande do Sul, nesta segunda-feira (14)."
-    },
-    {
-     "titulo": "\"Perdemos anos de trabalho\": água invade mercado e destrói alimentos em Caiçara",
-     "veiculo": "Paulo Marques Notícias",
-     "url": "https://www.paulomarquesnoticias.com.br/noticia,68232,Perdemosanosdetrabalho-aguainvademercadoedestr-AialimentosemCai-Uara",
-     "publicado_rss": "2026-12-14T21:37:00+00:00",
-     "visto_em": "2026-12-14T19:30:06-03:00",
-     "evidencia": "Uma enxurrada provocada por cerca de 180 milímetros de chuva em 12 horas deixou 30 famílias desalojadas no distrito de Ipuaçu, no interior de Caiçara, no norte do Estado, nesta segunda-feira (14)."
-    },
-    {
-     "titulo": "Chuva causa alagamento no distrito de Ipuaçu, em Caiçara",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/chuva-causa-alagamento-no-distrito-de-ipuacu-em-caicara-1.1772929",
-     "publicado_rss": "2026-12-14T19:06:35+00:00",
-     "visto_em": "2026-12-14T17:30:07-03:00",
-     "evidencia": "Foram cerca de 200 mm em 12 horas, o que causou alagamentos em 30 casas, uma igreja e um supermercado, onde a água subiu cerca de 1,5 m de altura"
-    },
-    {
-     "titulo": "Empresário chora ao ver mercado tomado pela água no RS; vídeo",
-     "veiculo": "Portal TN Sul",
-     "url": "https://tnsul.com/2026/12/14/empresario-mercado-inundado-rs/",
-     "publicado_rss": "2026-12-14T18:30:00+00:00",
-     "visto_em": "2026-12-14T16:00:06-03:00",
-     "evidencia": "Com isso, um rio transbordou e a água invadiu o comércio."
-    },
-    {
-     "titulo": "VÍDEO: Empresário se emociona ao mostrar estragos de enchente em mercado no noroeste do RS",
-     "veiculo": "www.abcmais.com",
-     "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/video-empresario-se-emociona-ao-mostrar-estragos-de-enchente-em-mercado-no-noroeste-do-rs/",
-     "publicado_rss": "2026-12-14T18:15:09+00:00",
-     "visto_em": "2026-12-14T15:30:06-03:00",
-     "evidencia": "Após o acumulado de chuva ultrapassar os 95 milímetros, a água tomou os corredores, atingindo prateleiras, expositores e diversas mercadorias."
-    },
-    {
-     "titulo": "Enchente em Caiçara: vídeo mostra supermercado alagado após rio transbordar no distrito de Ipuaçu",
-     "veiculo": "Rádio Uirapuru",
-     "url": "https://rduirapuru.com.br/enchente-em-caicara-video-mostra-supermercado-alagado-apos-rio-transbordar-no-distrito-de-ipuacu/",
-     "publicado_rss": "2026-12-14T17:50:03+00:00",
-     "visto_em": "2026-12-14T15:00:06-03:00",
-     "evidencia": "O transbordamento do rio ocorreu em consequência do grande volume de precipitação registrado na região."
-    },
-    {
-     "titulo": "Empresário se emociona ao ver mercado inundado em Caiçara, no norte do RS",
-     "veiculo": "Studio Notícias",
-     "url": "https://www.studio.tv.br/2026/12/empresario-se-emociona-ao-ver-mercado-inundado-em-caicara-no-norte-do-rs/",
-     "publicado_rss": "2026-12-14T17:06:28+00:00",
-     "visto_em": "2026-12-14T14:30:06-03:00",
-     "evidencia": "A água invadiu o estabelecimento depois que um rio transbordou."
     }
    ]
   },
@@ -12665,53 +12785,6 @@
      "publicado_rss": "2026-12-15T16:20:35+00:00",
      "visto_em": "2026-12-15T13:30:06-03:00",
      "evidencia": "Uma forte chuva atingiu Campo Grande durante a manhã dessa terça-feira (15), provocando pontos de alagamentos em diferentes bairros."
-    }
-   ]
-  },
-  {
-   "id": "4df20d948d56",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Ji-Paraná (RO) tem bairros sem água após paralisação da CAERD e MPRO aciona Justiça",
-   "resumo": "Famílias de vários bairros de Ji-Paraná seguem sem água após paralisação da CAERD iniciada em 12 de dezembro, com relatos de interrupções de vários dias. O MPRO pediu à Justiça caminhões-pipa gratuitos, plano de contingência e atendimento 24 horas.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Ji-Paraná",
-   "uf": "RO",
-   "cod_ibge": "1100122",
-   "lat": -10.4622,
-   "lon": -61.7573,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-15T18:00:08-03:00",
-   "atualizado_em": "2026-12-15T18:33:43-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "MPRO aciona Justiça para cobrar fornecimento de água em Ji-Paraná",
-     "veiculo": "Rondônia Dinâmica",
-     "url": "https://www.rondoniadinamica.com/noticias/2026/12/mpro-aciona-justica-para-cobrar-fornecimento-de-agua-em-ji-parana,261163.shtml",
-     "publicado_rss": "2026-12-15T20:53:43+00:00",
-     "visto_em": "2026-12-15T18:00:08-03:00",
-     "evidencia": "Em 14 de dezembro, a Promotoria recebeu novas reclamações de famílias que continuavam sem água."
     }
    ]
   },
@@ -21937,53 +22010,6 @@
      "evidencia": "Além da má qualidade do ar decorrente de incêndios florestais na região, especialmente no vizinho Pará, o município a 270 km de Manaus, com 67 mil habitantes, enfrenta uma estiagem prolongada que afeta uma de suas principais atividades econômicas: o cultivo do guaraná, fonte de renda para cerca de 2,5 mil famílias locais."
     }
    ]
-  },
-  {
-   "id": "a9c454bdcb5f",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Ceará tem 18 cidades em situação emergencial ou crítica de abastecimento de água",
-   "resumo": "Segundo relatório da SRH, nove cidades cearenses estão em situação emergencial e nove em situação crítica no abastecimento urbano. Crateús também teve situação de emergência por estiagem reconhecida pelo Sinpdec, e a SRH afirma que a reserva estadual basta até o fim de 2027.",
-   "gravidade": 3,
-   "urgencia": "acompanhamento",
-   "municipio": null,
-   "uf": "CE",
-   "cod_ibge": null,
-   "lat": -4.9574,
-   "lon": -39.5047,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-03",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-13T14:30:07-03:00",
-   "atualizado_em": "2026-12-13T14:33:19-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "18 cidades do CE estão em situação emergencial ou crítica de abastecimento de água",
-     "veiculo": "Diário do Nordeste",
-     "url": "https://diariodonordeste.verdesmares.com.br/ceara/18-cidades-do-ce-estao-em-situacao-emergencial-ou-critica-de-abastecimento-de-agua-1.3810929",
-     "publicado_rss": "2026-12-13T17:00:22+00:00",
-     "visto_em": "2026-12-13T14:30:07-03:00",
-     "evidencia": "O Ceará tem nove cidades em situação emergencial e nove em situação crítica em relação ao abastecimento urbano de água das sedes municipais."
-    }
-   ]
   }
  ],
  "ana": {
@@ -22618,43 +22644,43 @@
   ]
  },
  "contagem": {
-  "publicados": 229,
+  "publicados": 228,
   "em_acompanhamento": 29,
-  "aguardando": 63
+  "aguardando": 64
  },
  "rodada": {
-  "ultima_rodada": "2026-12-16T14:30:06-03:00",
+  "ultima_rodada": "2026-12-16T15:00:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 36,
-   "itens_brutos": 123,
-   "itens_unicos": 88,
+   "itens_brutos": 128,
+   "itens_unicos": 91,
    "completa": true,
-   "novos": 28,
-   "descartes_filtro": 2
+   "novos": 23,
+   "descartes_filtro": 3
   },
   "triagem": {
    "executada": true,
-   "na_fila": 28,
-   "passaram_passo1": 19,
-   "lidas_passo2": 19,
-   "eventos_extraidos": 15,
+   "na_fila": 23,
+   "passaram_passo1": 14,
+   "lidas_passo2": 14,
+   "eventos_extraidos": 13,
    "eventos_decididos": 6,
    "pendentes": 0,
    "ana_na_midia": 0,
-   "custo_rodada_usd": 0.046925,
-   "chamadas": 24,
+   "custo_rodada_usd": 0.071508,
+   "chamadas": 21,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.010011,
-    "claude-sonnet-5-5": 0.036914
+    "claude-haiku-5-5": 0.00828,
+    "claude-sonnet-5-5": 0.063228
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 1.0748,
-  "mes_usd": 15.5283,
+  "hoje_usd": 1.1464,
+  "mes_usd": 15.5998,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
