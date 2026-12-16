@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T15:05:10-03:00",
+ "gerado_em": "2026-12-16T15:36:19-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,87 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "4c61303fae29",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do rio Goioerê e chuvas deixam quatro mortos na região de Umuarama (PR)",
+   "resumo": "O rio Goioerê transbordou e deixou uma casa quase submersa entre Umuarama e Mariluz, na terça-feira (15). As chuvas no Noroeste do Paraná causaram quatro mortes, e o DER/PR registra nove trechos de rodovias estaduais totalmente interditados.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Umuarama",
+   "uf": "PR",
+   "cod_ibge": "4128104",
+   "lat": -23.6798,
+   "lon": -53.4141,
+   "localizacao": "município",
+   "corpo_hidrico": "rio Goioerê",
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 4,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T11:00:06-03:00",
+   "atualizado_em": "2026-12-16T15:36:16-03:00",
+   "outros_locais": [
+    "Pérola"
+   ],
+   "n_fontes": 5,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Chuvas fortes deixam quatro mortos e causam destruição em rodovias no Noroeste do Paraná",
+     "veiculo": "PPNews",
+     "url": "https://ppnewsfb.com.br/chuvas-fortes-deixam-quatro-mortos-e-causam-destruicao-em-rodovias-no-noroeste-do-parana/",
+     "publicado_rss": "2026-12-16T18:18:34+00:00",
+     "visto_em": "2026-12-16T15:30:07-03:00",
+     "evidencia": "As fortes chuvas que atingem o Noroeste do Paraná desde a semana passada já deixaram quatro mortos."
+    },
+    {
+     "titulo": "Chuvas deixam quatro mortos e espalham destruição pelo Noroeste do Paraná",
+     "veiculo": "Educadora AM 630 - A rádio povo!",
+     "url": "https://www.radioeducadora.com/educadora/noticia/123135/chuvas-deixam-quatro-mortos-e-espalham-destruio-pelo-noroeste-do-paran",
+     "publicado_rss": "2026-12-16T09:21:53+00:00",
+     "visto_em": "2026-12-16T07:00:05-03:00",
+     "evidencia": "As fortes chuvas que atingem o Noroeste do Paraná provocaram quatro mortes em ocorrências relacionadas aos temporais na região de Umuarama."
+    },
+    {
+     "titulo": "Cheia do Rio Goioerê invade casas e deixa família desabrigada entre Umuarama e Mariluz",
+     "veiculo": "Jornal Ilustrado",
+     "url": "https://ilustrado.com.br/cheia-do-rio-goioere-invade-casas-e-deixa-familia-desabrigada-entre-umuarama-e-mariluz/",
+     "publicado_rss": "2026-12-15T14:30:29+00:00",
+     "visto_em": "2026-12-15T12:00:05-03:00",
+     "evidencia": "Cheia do Rio Goioerê invade casas e deixa família desabrigada entre Umuarama e Mariluz"
+    },
+    {
+     "titulo": "Cheia do Rio Goioerê deixa casa quase submersa entre Umuarama e Mariluz",
+     "veiculo": "Jornal Ilustrado",
+     "url": "https://ilustrado.com.br/cheia-do-rio-goioere-deixa-casa-quase-submersa-entre-umuarama-e-mariluz/",
+     "publicado_rss": "2026-12-15T14:17:15+00:00",
+     "visto_em": "2026-12-15T11:30:06-03:00",
+     "evidencia": "A cheia já alagou boa parte da área ribeirinha, atingindo propriedades e pequenas chácaras localizadas às margens do rio."
+    },
+    {
+     "titulo": "VÍDEO: Casa fica quase submersa entre Umuarama e Mariluz após cheia do Rio Goioerê",
+     "veiculo": "OBemdito",
+     "url": "https://obemdito.com.br/noticia/481793/rio-goioere-inunda-casa-umuarama-mariluz",
+     "publicado_rss": "2026-12-15T13:26:00+00:00",
+     "visto_em": "2026-12-15T11:00:06-03:00",
+     "evidencia": "A cheia do rio Goioerê deixou uma casa praticamente submersa na divisa entre Umuarama e Mariluz, nas proximidades da ponte da PR-468."
+    }
+   ]
+  },
   {
    "id": "ffe2d7bc5e69",
    "secao": "desastres",
@@ -36,14 +117,38 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
-   "atualizado_em": "2026-12-16T15:04:07-03:00",
+   "atualizado_em": "2026-12-16T15:35:07-03:00",
    "outros_locais": [],
-   "n_fontes": 113,
+   "n_fontes": 116,
    "n_veiculos": 63,
    "fonte_unica": false,
-   "com_evidencia": 113,
-   "com_texto": 103,
+   "com_evidencia": 116,
+   "com_texto": 106,
    "fontes": [
+    {
+     "titulo": "Chuvas deixam carros submersos e pessoas ilhadas em SP; temperaturas caem",
+     "veiculo": "www.band.com.br",
+     "url": "https://www.band.com.br/nacional/sp/chuvas-deixam-carros-submersos-e-pessoas-ilhadas-em-sp-temperaturas-caem",
+     "publicado_rss": "2026-12-16T18:11:51+00:00",
+     "visto_em": "2026-12-16T15:30:07-03:00",
+     "evidencia": "Na Zona Leste da capital paulista, no bairro Jardim Pantanal, o acúmulo de água chegou a deixar carros submersos em vias públicas."
+    },
+    {
+     "titulo": "Defesa Civil envia alerta extremo após SP registrar em 72h chuva equivalente a 20 dias",
+     "veiculo": "CBN",
+     "url": "https://cbn.globo.com/sao-paulo/noticia/2026/12/16/defesa-civil-emite-alerta-extremo-de-chuvas-em-sp-apos-cidade-registrar-volume-para-20-dias-em-72h.ghtml",
+     "publicado_rss": "2026-12-16T17:08:04+00:00",
+     "visto_em": "2026-12-16T15:30:07-03:00",
+     "evidencia": "Nesta manhã, a chuva que atingiu São Paulo transformou ruas em rios e deixou carros submersos em diferentes regiões da cidade."
+    },
+    {
+     "titulo": "SP registra em 72h a chuva equivalente a 20 dias do mês de dezembro",
+     "veiculo": "www.band.com.br",
+     "url": "https://www.band.com.br/nacional/sp/sp-registra-em-72h-a-chuva-equivalente-a-20-dias-do-mes-de-dezembro",
+     "publicado_rss": "2026-12-16T18:12:42+00:00",
+     "visto_em": "2026-12-16T15:30:07-03:00",
+     "evidencia": "A cidade de São Paulo registrou 123 milímetros (mm) de chuva nas últimas 72 horas, segundo balanço da Defesa Civil."
+    },
     {
      "titulo": "'Alerta Extremo': Defesa Civil envia toque após SP registrar em 72h chuva equivalente a 20 dias",
      "veiculo": "Terra",
@@ -1273,77 +1378,6 @@
      "publicado_rss": "2026-12-08T23:09:05+00:00",
      "visto_em": "2026-12-08T20:30:05-03:00",
      "evidencia": "Segundo balanço do governo, as Forças Armadas já lançaram 996 mil litros de água na região do município de Santarém, mais afetada pelas chamas."
-    }
-   ]
-  },
-  {
-   "id": "4c61303fae29",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do rio Goioerê e chuvas deixam quatro mortos na região de Umuarama (PR)",
-   "resumo": "O rio Goioerê transbordou e deixou uma casa quase submersa entre Umuarama e Mariluz, na terça-feira (15). As chuvas no Noroeste do Paraná causaram quatro mortes, e o DER/PR registra nove trechos de rodovias estaduais totalmente interditados.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Umuarama",
-   "uf": "PR",
-   "cod_ibge": "4128104",
-   "lat": -23.6798,
-   "lon": -53.4141,
-   "localizacao": "município",
-   "corpo_hidrico": "rio Goioerê",
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 4,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-15T11:00:06-03:00",
-   "atualizado_em": "2026-12-16T09:34:44-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Chuvas deixam quatro mortos e espalham destruição pelo Noroeste do Paraná",
-     "veiculo": "Educadora AM 630 - A rádio povo!",
-     "url": "https://www.radioeducadora.com/educadora/noticia/123135/chuvas-deixam-quatro-mortos-e-espalham-destruio-pelo-noroeste-do-paran",
-     "publicado_rss": "2026-12-16T09:21:53+00:00",
-     "visto_em": "2026-12-16T07:00:05-03:00",
-     "evidencia": "As fortes chuvas que atingem o Noroeste do Paraná provocaram quatro mortes em ocorrências relacionadas aos temporais na região de Umuarama."
-    },
-    {
-     "titulo": "Cheia do Rio Goioerê invade casas e deixa família desabrigada entre Umuarama e Mariluz",
-     "veiculo": "Jornal Ilustrado",
-     "url": "https://ilustrado.com.br/cheia-do-rio-goioere-invade-casas-e-deixa-familia-desabrigada-entre-umuarama-e-mariluz/",
-     "publicado_rss": "2026-12-15T14:30:29+00:00",
-     "visto_em": "2026-12-15T12:00:05-03:00",
-     "evidencia": "Cheia do Rio Goioerê invade casas e deixa família desabrigada entre Umuarama e Mariluz"
-    },
-    {
-     "titulo": "Cheia do Rio Goioerê deixa casa quase submersa entre Umuarama e Mariluz",
-     "veiculo": "Jornal Ilustrado",
-     "url": "https://ilustrado.com.br/cheia-do-rio-goioere-deixa-casa-quase-submersa-entre-umuarama-e-mariluz/",
-     "publicado_rss": "2026-12-15T14:17:15+00:00",
-     "visto_em": "2026-12-15T11:30:06-03:00",
-     "evidencia": "A cheia já alagou boa parte da área ribeirinha, atingindo propriedades e pequenas chácaras localizadas às margens do rio."
-    },
-    {
-     "titulo": "VÍDEO: Casa fica quase submersa entre Umuarama e Mariluz após cheia do Rio Goioerê",
-     "veiculo": "OBemdito",
-     "url": "https://obemdito.com.br/noticia/481793/rio-goioere-inunda-casa-umuarama-mariluz",
-     "publicado_rss": "2026-12-15T13:26:00+00:00",
-     "visto_em": "2026-12-15T11:00:06-03:00",
-     "evidencia": "A cheia do rio Goioerê deixou uma casa praticamente submersa na divisa entre Umuarama e Mariluz, nas proximidades da ponte da PR-468."
     }
    ]
   },
@@ -3048,6 +3082,179 @@
    ]
   },
   {
+   "id": "80699803b165",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "contaminacao_de_agua",
+   "titulo": "Derramamento de produto tóxico atinge córrego em Lajinha (MG) e ameaça captação em Aimorés",
+   "resumo": "Colisão de caminhão na MG-441, em Lajinha, derramou arseniato de cobre cromatado no Córrego São Domingos, afluente do rio Manhuaçu, e a Defesa Civil orientou suspender a captação e o uso da água. A mancha deve chegar a Aimorés entre quinta (17) e sábado (19), e o SAAE planeja suspender a captação quando ela atingir a cidade.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Lajinha",
+   "uf": "MG",
+   "cod_ibge": "3137700",
+   "lat": -20.1437,
+   "lon": -41.5879,
+   "localizacao": "município",
+   "corpo_hidrico": "Córrego São Domingos, afluente do rio Manhuaçu, bacia do rio Doce",
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-15T19:00:04-03:00",
+   "atualizado_em": "2026-12-16T15:36:05-03:00",
+   "outros_locais": null,
+   "n_fontes": 4,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Prefeitura de Lajinha (MG) declara emergência após caminhão tombar e derramar produto tóxico em córrego",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/prefeitura-de-lajinha-mg-declara-emergencia-apos-caminhao-tombar-e-derramar-produto-toxico-em-corrego/",
+     "publicado_rss": "2026-12-16T18:14:48+00:00",
+     "visto_em": "2026-12-16T15:30:07-03:00",
+     "evidencia": "De forma preventiva, o uso da água dos cursos d'água atingidos foi suspensa para consumo humano, dessedentação animal, irrigação pesca e outros usos, assim como a captação de poço artesiano nas proximidades."
+    },
+    {
+     "titulo": "Prefeitura de Lajinha decreta situação de emergência após vazamento de produto tóxico atingir córrego",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/16/prefeitura-de-lajinha-decreta-situacao-de-emergencia-apos-vazamento-de-produto-toxico-atingir-corrego.ghtml",
+     "publicado_rss": "2026-12-16T15:47:27+00:00",
+     "visto_em": "2026-12-16T13:30:06-03:00",
+     "evidencia": "Segundo o município, as restrições ao uso da água afetaram cerca de 10% da população."
+    },
+    {
+     "titulo": "Alerta no Rio Doce: produto químico tóxico derramado em MG pode chegar a Baixo Guandu e Colatina",
+     "veiculo": "Colatina em Ação",
+     "url": "https://colatinaemacao.com.br/2026/12/15/acidente-mg-441-lajinha-produto-quimico-rio-doce-baixo-guandu-colatina/",
+     "publicado_rss": "2026-12-15T22:57:54+00:00",
+     "visto_em": "2026-12-15T20:00:03-03:00",
+     "evidencia": "Durante as vistorias, as equipes identificaram alteração na coloração da água, contaminação do solo e mortandade de peixes."
+    },
+    {
+     "titulo": "Acidente ambiental na bacia do rio Doce: mancha chega a Aimorés entre 5a feira e sábado; veja video",
+     "veiculo": "Tribuna Norte Leste",
+     "url": "https://tribunanorteleste.com.br/acidente-ambiental-na-bacia-do-rio-doce-mancha-chega-a-aimores-entre-5a-feira-e-sabado-veja-video/",
+     "publicado_rss": "2026-12-15T21:48:01+00:00",
+     "visto_em": "2026-12-15T19:00:04-03:00",
+     "evidencia": "O produto químico tóxico e corrosivo atingiu o Córrego São Domingos, afluente do rio Manhuaçu, provocando uma emergência ambiental na bacia federal do Rio Doce."
+    }
+   ]
+  },
+  {
+   "id": "3f0245e61174",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Chuvas levam 33 municípios de MS a decretar emergência ou calamidade",
+   "resumo": "Mato Grosso do Sul chegou a 33 municípios com decretos por causa das chuvas, 30 de emergência e 3 de calamidade pública, e o Governo do Estado reconheceu situação de emergência por 180 dias em 15/12. Há 35 pontos de interdição ou atenção em rodovias, além de pontes danificadas, alagamentos e casas atingidas.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Campo Grande",
+   "uf": "MS",
+   "cod_ibge": "5002704",
+   "lat": -20.9136,
+   "lon": -54.2495,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-16",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "calamidade_publica",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-16T15:30:07-03:00",
+   "atualizado_em": "2026-12-16T15:35:41-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Chuvas levam 33 municípios de MS a decretar emergência ou calamidade",
+     "veiculo": "Ponta Porã Informa",
+     "url": "https://www.pontaporainforma.com.br/chuvas-33-municipios-de-ms-alerta/",
+     "publicado_rss": "2026-12-16T18:15:00+00:00",
+     "visto_em": "2026-12-16T15:30:07-03:00",
+     "evidencia": "Mato Grosso do Sul chegou a 33 municípios com decretos de emergência ou calamidade pública em razão dos estragos provocados pelas chuvas."
+    }
+   ]
+  },
+  {
+   "id": "0634f3939249",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Nioaque transborda e deixa famílias desalojadas em Nioaque (MS)",
+   "resumo": "O Rio Nioaque transbordou na madrugada de 16/12 e começou a baixar, mas sete famílias estão desalojadas e uma pessoa está desabrigada. O município está em situação de emergência por 90 dias, decretada em 15/12, e a Defesa Civil segue em alerta por causa do solo saturado.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Nioaque",
+   "uf": "MS",
+   "cod_ibge": "5005806",
+   "lat": -21.1008,
+   "lon": -55.9015,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Nioaque",
+   "data_evento": "2026-12-16",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 8,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-16T14:00:05-03:00",
+   "atualizado_em": "2026-12-16T15:35:17-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Rio Nioaque baixa, mas Defesa Civil mantém alerta para novas chuvas",
+     "veiculo": "O Pantaneiro",
+     "url": "https://www.opantaneiro.com.br/nioaque/2026/12/16/rio-nioaque-baixa-mas-defesa-civil-mantem-alerta-para-novas-chuvas.html",
+     "publicado_rss": "2026-12-16T17:15:00+00:00",
+     "visto_em": "2026-12-16T15:30:07-03:00",
+     "evidencia": "Nível recuou cerca de 25 centímetros após transbordamento; sete famílias estão desalojadas e uma pessoa recebe acolhimento municipal"
+    },
+    {
+     "titulo": "Rio Nioaque começa a baixar após transbordar; sete famílias estão desalojadas",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/rio-nioaque-comeca-a-baixar-familias-desalojadas/",
+     "publicado_rss": "2026-12-16T16:31:29+00:00",
+     "visto_em": "2026-12-16T14:00:05-03:00",
+     "evidencia": "O Rio Nioaque começou a baixar depois de transbordar na madrugada desta quarta-feira (16)."
+    }
+   ]
+  },
+  {
    "id": "762e1d0a1306",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -3202,53 +3409,6 @@
      "publicado_rss": "2026-12-14T13:51:19+00:00",
      "visto_em": "2026-12-14T11:00:05-03:00",
      "evidencia": "Entre sete e dez famílias precisaram deixar suas residências, e a Prefeitura providenciou imóveis para abrigar os moradores."
-    }
-   ]
-  },
-  {
-   "id": "0634f3939249",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Nioaque transborda e deixa famílias desalojadas em Nioaque (MS)",
-   "resumo": "O Rio Nioaque transbordou na madrugada de 16/12 e começou a baixar, mas sete famílias estão desalojadas e uma pessoa está desabrigada. O município está em situação de emergência por 90 dias, decretada em 15/12, e a Defesa Civil segue em alerta por causa do solo saturado.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Nioaque",
-   "uf": "MS",
-   "cod_ibge": "5005806",
-   "lat": -21.1008,
-   "lon": -55.9015,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Nioaque",
-   "data_evento": "2026-12-16",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 8,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-16T14:00:05-03:00",
-   "atualizado_em": "2026-12-16T14:05:04-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Rio Nioaque começa a baixar após transbordar; sete famílias estão desalojadas",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/rio-nioaque-comeca-a-baixar-familias-desalojadas/",
-     "publicado_rss": "2026-12-16T16:31:29+00:00",
-     "visto_em": "2026-12-16T14:00:05-03:00",
-     "evidencia": "O Rio Nioaque começou a baixar depois de transbordar na madrugada desta quarta-feira (16)."
     }
    ]
   },
@@ -4320,69 +4480,6 @@
      "publicado_rss": "2026-12-07T13:28:46+00:00",
      "visto_em": "2026-12-07T10:30:05-03:00",
      "evidencia": "O Rio Capivari atingiu 3,96 metros na medição realizada às 9h47 desta segunda-feira (7), ultrapassando em 1,61 metro a cota de extravasamento, estabelecida em 2,35 metros."
-    }
-   ]
-  },
-  {
-   "id": "80699803b165",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "contaminacao_de_agua",
-   "titulo": "Derramamento de produto tóxico atinge córrego em Lajinha (MG) e ameaça captação em Aimorés",
-   "resumo": "Colisão de caminhão na MG-441, em Lajinha, derramou arseniato de cobre cromatado no Córrego São Domingos, afluente do rio Manhuaçu, e a Defesa Civil orientou suspender a captação e o uso da água. A mancha deve chegar a Aimorés entre quinta (17) e sábado (19), e o SAAE planeja suspender a captação quando ela atingir a cidade.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Lajinha",
-   "uf": "MG",
-   "cod_ibge": "3137700",
-   "lat": -20.1437,
-   "lon": -41.5879,
-   "localizacao": "município",
-   "corpo_hidrico": "Córrego São Domingos, afluente do rio Manhuaçu, bacia do rio Doce",
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-15T19:00:04-03:00",
-   "atualizado_em": "2026-12-16T14:03:42-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Prefeitura de Lajinha decreta situação de emergência após vazamento de produto tóxico atingir córrego",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/16/prefeitura-de-lajinha-decreta-situacao-de-emergencia-apos-vazamento-de-produto-toxico-atingir-corrego.ghtml",
-     "publicado_rss": "2026-12-16T15:47:27+00:00",
-     "visto_em": "2026-12-16T13:30:06-03:00",
-     "evidencia": "Segundo o município, as restrições ao uso da água afetaram cerca de 10% da população."
-    },
-    {
-     "titulo": "Alerta no Rio Doce: produto químico tóxico derramado em MG pode chegar a Baixo Guandu e Colatina",
-     "veiculo": "Colatina em Ação",
-     "url": "https://colatinaemacao.com.br/2026/12/15/acidente-mg-441-lajinha-produto-quimico-rio-doce-baixo-guandu-colatina/",
-     "publicado_rss": "2026-12-15T22:57:54+00:00",
-     "visto_em": "2026-12-15T20:00:03-03:00",
-     "evidencia": "Durante as vistorias, as equipes identificaram alteração na coloração da água, contaminação do solo e mortandade de peixes."
-    },
-    {
-     "titulo": "Acidente ambiental na bacia do rio Doce: mancha chega a Aimorés entre 5a feira e sábado; veja video",
-     "veiculo": "Tribuna Norte Leste",
-     "url": "https://tribunanorteleste.com.br/acidente-ambiental-na-bacia-do-rio-doce-mancha-chega-a-aimores-entre-5a-feira-e-sabado-veja-video/",
-     "publicado_rss": "2026-12-15T21:48:01+00:00",
-     "visto_em": "2026-12-15T19:00:04-03:00",
-     "evidencia": "O produto químico tóxico e corrosivo atingiu o Córrego São Domingos, afluente do rio Manhuaçu, provocando uma emergência ambiental na bacia federal do Rio Doce."
     }
    ]
   },
@@ -8230,6 +8327,124 @@
    ]
   },
   {
+   "id": "7c76c74ca440",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Panelas (PE) decreta situação de emergência por estiagem na zona rural",
+   "resumo": "A Prefeitura de Panelas decretou situação de emergência por 180 dias devido à estiagem, que afeta 8.679 pessoas na zona rural. Os prejuízos privados somam R$ 28,98 milhões, além de R$ 650 mil em danos ao abastecimento público de água.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Panelas",
+   "uf": "PE",
+   "cod_ibge": "2610202",
+   "lat": -8.6651,
+   "lon": -36.0491,
+   "localizacao": "município",
+   "corpo_hidrico": "açudes, barreiros e barragens (sem rio específico)",
+   "data_evento": "2026-12-16",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-16T15:30:07-03:00",
+   "atualizado_em": "2026-12-16T15:35:36-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Como a falta de chuvas impactou mais de 8 mil moradores e provocou prejuízo de R$ 28,9 milhões em Panelas",
+     "veiculo": "BR104",
+     "url": "https://www.br104.com.br/pernambuco/cidades/como-falta-de-chuvas-impactou-moradores-e-provocou-prejuizo-de-289-milhoes-em-panelas/",
+     "publicado_rss": "2026-12-16T18:08:26+00:00",
+     "visto_em": "2026-12-16T15:30:07-03:00",
+     "evidencia": "A Prefeitura de Panelas, no Agreste de Pernambuco, decretou situação de emergência por 180 dias em razão da estiagem que atinge a zona rural do município."
+    }
+   ]
+  },
+  {
+   "id": "de8581a32788",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Governo Federal reconhece emergência por estiagem em quatro cidades da Paraíba",
+   "resumo": "O Ministério da Integração e do Desenvolvimento Regional reconheceu, no Diário Oficial da União desta segunda-feira (14), situação de emergência por estiagem em Arara, Gurjão, Joca Claudino e Taperoá. As prefeituras ficam aptas a solicitar recursos federais para ações de defesa civil, sujeitos à aprovação dos planos de trabalho.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Arara",
+   "uf": "PB",
+   "cod_ibge": "2500908",
+   "lat": -6.8581,
+   "lon": -35.7313,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-14T17:00:06-03:00",
+   "atualizado_em": "2026-12-16T15:35:31-03:00",
+   "outros_locais": [],
+   "n_fontes": 4,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Paraíba tem mais da metade das cidades em situação de emergência por causa da estiagem",
+     "veiculo": "R7",
+     "url": "https://noticias.r7.com/paraiba/portal-correio/paraiba-tem-mais-da-metade-das-cidades-em-situacao-de-emergencia-por-causa-da-estiagem-16122026/",
+     "publicado_rss": "2026-12-16T18:12:31+00:00",
+     "visto_em": "2026-12-16T15:30:07-03:00",
+     "evidencia": "a Paraíba alcançou a marca de 123 cidades em situação de emrgência por causa da estiagem"
+    },
+    {
+     "titulo": "Governo Federal reconhece situação de emergência por estiagem em mais quatro cidades da Paraíba",
+     "veiculo": "Repórter PB",
+     "url": "https://www.reporterpb.com.br/noticia/paraiba/2026/12/15/governo-federal-reconhece-situacao-de-emergencia-por-estiagem-em-mais-quatro-cidades-da-paraiba/195803.html",
+     "publicado_rss": "2026-12-15T09:30:00+00:00",
+     "visto_em": "2026-12-15T07:00:07-03:00",
+     "evidencia": "Com a inclusão desses quatro municípios, a Paraíba passa a contabilizar 118 cidades em situação de emergência reconhecida em decorrência de desastres naturais."
+    },
+    {
+     "titulo": "Paraíba se aproxima de 120 cidades em situação de emergência por desastres naturais",
+     "veiculo": "R7",
+     "url": "https://noticias.r7.com/paraiba/portal-correio/paraiba-se-aproxima-de-120-cidades-em-situacao-de-emergencia-por-desastres-naturais-14122026/",
+     "publicado_rss": "2026-12-14T21:11:22+00:00",
+     "visto_em": "2026-12-14T18:30:07-03:00",
+     "evidencia": "Nesta segunda-feira (14), mais quatro cidades paraibans entraram em situação de emergência por causa de desastres naturais."
+    },
+    {
+     "titulo": "Governo Federal reconhece emergência por estiagem em quatro cidades da Paraíba",
+     "veiculo": "www.politicaetc.com.br",
+     "url": "https://www.politicaetc.com.br/2026/12/governo-federal-reconhece-emergencia-por-estiagem-em-quatro-cidades-da-paraiba/",
+     "publicado_rss": "2026-12-14T19:52:18+00:00",
+     "visto_em": "2026-12-14T17:00:06-03:00",
+     "evidencia": "O Governo Federal reconheceu a situação de emergência em quatro municípios da Paraíba afetados pela estiagem."
+    }
+   ]
+  },
+  {
    "id": "93876ff28da7",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -9400,69 +9615,6 @@
    ]
   },
   {
-   "id": "de8581a32788",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Governo Federal reconhece emergência por estiagem em quatro cidades da Paraíba",
-   "resumo": "O Ministério da Integração e do Desenvolvimento Regional reconheceu, no Diário Oficial da União desta segunda-feira (14), situação de emergência por estiagem em Arara, Gurjão, Joca Claudino e Taperoá. As prefeituras ficam aptas a solicitar recursos federais para ações de defesa civil, sujeitos à aprovação dos planos de trabalho.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Arara",
-   "uf": "PB",
-   "cod_ibge": "2500908",
-   "lat": -6.8581,
-   "lon": -35.7313,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-14T17:00:06-03:00",
-   "atualizado_em": "2026-12-15T07:06:24-03:00",
-   "outros_locais": [],
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Governo Federal reconhece situação de emergência por estiagem em mais quatro cidades da Paraíba",
-     "veiculo": "Repórter PB",
-     "url": "https://www.reporterpb.com.br/noticia/paraiba/2026/12/15/governo-federal-reconhece-situacao-de-emergencia-por-estiagem-em-mais-quatro-cidades-da-paraiba/195803.html",
-     "publicado_rss": "2026-12-15T09:30:00+00:00",
-     "visto_em": "2026-12-15T07:00:07-03:00",
-     "evidencia": "Com a inclusão desses quatro municípios, a Paraíba passa a contabilizar 118 cidades em situação de emergência reconhecida em decorrência de desastres naturais."
-    },
-    {
-     "titulo": "Paraíba se aproxima de 120 cidades em situação de emergência por desastres naturais",
-     "veiculo": "R7",
-     "url": "https://noticias.r7.com/paraiba/portal-correio/paraiba-se-aproxima-de-120-cidades-em-situacao-de-emergencia-por-desastres-naturais-14122026/",
-     "publicado_rss": "2026-12-14T21:11:22+00:00",
-     "visto_em": "2026-12-14T18:30:07-03:00",
-     "evidencia": "Nesta segunda-feira (14), mais quatro cidades paraibans entraram em situação de emergência por causa de desastres naturais."
-    },
-    {
-     "titulo": "Governo Federal reconhece emergência por estiagem em quatro cidades da Paraíba",
-     "veiculo": "www.politicaetc.com.br",
-     "url": "https://www.politicaetc.com.br/2026/12/governo-federal-reconhece-emergencia-por-estiagem-em-quatro-cidades-da-paraiba/",
-     "publicado_rss": "2026-12-14T19:52:18+00:00",
-     "visto_em": "2026-12-14T17:00:06-03:00",
-     "evidencia": "O Governo Federal reconheceu a situação de emergência em quatro municípios da Paraíba afetados pela estiagem."
-    }
-   ]
-  },
-  {
    "id": "d6a7348c4b3f",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -9608,6 +9760,116 @@
      "publicado_rss": "2026-12-14T10:44:00+00:00",
      "visto_em": "2026-12-14T08:00:05-03:00",
      "evidencia": "Parte da cidade está em rodízio em dias alternados, organizado nos ciclos DA, DB e DC, e o rodízio foi ampliado em dezembro."
+    }
+   ]
+  },
+  {
+   "id": "1dfb435d49c5",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Queda de postes paralisa reservatório e afeta abastecimento de água em bairros de Uberlândia",
+   "resumo": "A queda de dois postes no bairro Grand Ville, em 15/12, deixou quatro bairros sem energia e paralisou o Centro de Reservação Custódio Pereira. O Dmae informa risco de baixa pressão ou falta de água em bairros como Brasil, Custódio Pereira, Esperança e Granja Marileusa, e a Cemig trabalhava na substituição dos postes.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Uberlândia",
+   "uf": "MG",
+   "cod_ibge": "3170206",
+   "lat": -19.0278,
+   "lon": -48.3317,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T14:30:07-03:00",
+   "atualizado_em": "2026-12-16T15:36:00-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Queda de dois postes deixa quatro bairros sem energia e afeta abastecimento de água em Uberlândia",
+     "veiculo": "Regionalzão",
+     "url": "https://regionalzao.com.br/cotidiano/queda-de-dois-postes-deixa-quatro-bairros-sem-energia-e-afeta-abastecimento-de-agua-em-uberlandia-724d879c/",
+     "publicado_rss": "2026-12-16T18:17:43+00:00",
+     "visto_em": "2026-12-16T15:30:07-03:00",
+     "evidencia": "Isso aconteceu porque a falta de luz paralisou o Centro de Reservação Custódio Pereira."
+    },
+    {
+     "titulo": "Dmae informa interrupção no sistema de abastecimento no CR Custódio",
+     "veiculo": "Portal da Prefeitura de Uberlândia",
+     "url": "https://www.uberlandia.mg.gov.br/2026/12/15/dmae-informa-interrupcao-no-sistema-de-abastecimento-no-cr-custodio/",
+     "publicado_rss": "2026-12-15T17:20:31+00:00",
+     "visto_em": "2026-12-15T14:30:07-03:00",
+     "evidencia": "Dmae informa interrupção no sistema de abastecimento no CR Custódio"
+    }
+   ]
+  },
+  {
+   "id": "99bedb072a05",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Vazão do Rio Tietê triplica em Salto (SP) e dificulta acesso a loteamento",
+   "resumo": "A vazão do Rio Tietê chegou a 800 m³/s em Salto (SP), ante média de 250 m³/s. Moradores relatam que o acesso ao Loteamento Barnabé fica impedido para motoristas e pedestres, e a prefeitura ainda não respondeu.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Salto",
+   "uf": "SP",
+   "cod_ibge": "3545209",
+   "lat": -23.1805,
+   "lon": -47.3026,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Tietê",
+   "data_evento": "2026-12-16",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-16T14:00:05-03:00",
+   "atualizado_em": "2026-12-16T15:34:32-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Vazão do rio Tietê sobe, alaga entrada de bairro e deixa moradores ilhados após chuva em Salto",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/16/alaga-bairro-em-salto.ghtml",
+     "publicado_rss": "2026-12-16T18:18:25+00:00",
+     "visto_em": "2026-12-16T15:30:07-03:00",
+     "evidencia": "O volume do rio mais que triplicou e atingiu a marca de 800 mil litros de água por segundo, enquanto a vazão considerada normal é de 250 mil litros por segundo, fazendo com que a água invadisse o bairro e bloqueasse a passagem."
+    },
+    {
+     "titulo": "Vazão do Rio Tietê mais que triplica em Salto e dificulta acesso a bairro",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/videos-tem-noticias-1-edicao/video/vazao-do-rio-tiete-mais-que-triplica-em-salto-e-dificulta-acesso-a-bairro-15339702.ghtml",
+     "publicado_rss": "2026-12-16T16:11:23+00:00",
+     "visto_em": "2026-12-16T14:00:05-03:00",
+     "evidencia": "A vazão do Rio Tietê mais que triplicou hoje em Salto (SP), chegando a 800 metros cúbicos por segundo (800 mil litros por segundo), ante a média normal de 250 m³/s."
     }
    ]
   },
@@ -10382,53 +10644,6 @@
      "publicado_rss": "2026-12-16T16:44:04+00:00",
      "visto_em": "2026-12-16T14:00:05-03:00",
      "evidencia": "A cheia do Rio Paraná deixou intransitável um trecho não pavimentado da MS-134 próximo ao Porto São João, em Batayporã (MS), e interrompeu a travessia por balsa para o Paraná."
-    }
-   ]
-  },
-  {
-   "id": "99bedb072a05",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Vazão do Rio Tietê triplica em Salto (SP) e dificulta acesso a loteamento",
-   "resumo": "A vazão do Rio Tietê chegou a 800 m³/s em Salto (SP), ante média de 250 m³/s. Moradores relatam que o acesso ao Loteamento Barnabé fica impedido para motoristas e pedestres, e a prefeitura ainda não respondeu.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Salto",
-   "uf": "SP",
-   "cod_ibge": "3545209",
-   "lat": -23.1805,
-   "lon": -47.3026,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Tietê",
-   "data_evento": "2026-12-16",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-16T14:00:05-03:00",
-   "atualizado_em": "2026-12-16T14:03:57-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Vazão do Rio Tietê mais que triplica em Salto e dificulta acesso a bairro",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/videos-tem-noticias-1-edicao/video/vazao-do-rio-tiete-mais-que-triplica-em-salto-e-dificulta-acesso-a-bairro-15339702.ghtml",
-     "publicado_rss": "2026-12-16T16:11:23+00:00",
-     "visto_em": "2026-12-16T14:00:05-03:00",
-     "evidencia": "A vazão do Rio Tietê mais que triplicou hoje em Salto (SP), chegando a 800 metros cúbicos por segundo (800 mil litros por segundo), ante a média normal de 250 m³/s."
     }
    ]
   },
@@ -17892,203 +18107,6 @@
    ]
   },
   {
-   "id": "6bc0aae823b0",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do Rio Pardo isola ranchos em Ribeirão Preto e alaga imóveis em Serra Azul (SP)",
-   "resumo": "A vazão do Rio Pardo chegou a 721,2 m³/s em Ribeirão Preto em 4/12, isolou ranchos na cidade e em Jardinópolis e atingiu cerca de 30 imóveis em Serra Azul, com 15 a 20 desalojados. A Auren abre gradualmente as comportas das usinas desde 1º/12, e a prefeitura de Serra Azul diz que isso agravou os alagamentos.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Ribeirão Preto",
-   "uf": "SP",
-   "cod_ibge": "3543402",
-   "lat": -21.2108,
-   "lon": -47.8213,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Pardo",
-   "data_evento": "2026-12-04",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 15,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-12T19:30:05-03:00",
-   "atualizado_em": "2026-12-16T13:34:19-03:00",
-   "outros_locais": null,
-   "n_fontes": 8,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 8,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Chuva intensa deixa creche sem aula e mantém alerta no interior de SP",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/chuva-intensa-deixa-creche-sem-aula-e-mantem-alerta-no-interior-de-sp",
-     "publicado_rss": "2026-12-16T14:19:35+00:00",
-     "visto_em": "2026-12-16T13:00:06-03:00",
-     "evidencia": "Na zona norte do município, o transbordo do córrego Tanquinho alagou completamente uma rua."
-    },
-    {
-     "titulo": "Saiba o que causou os alagamentos após a chuva que atingiu Ribeirão Preto, SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/videos-jornal-da-eptv-1-edicao/video/saiba-o-que-causou-os-alagamentos-apos-a-chuva-que-atingiu-ribeirao-preto-sp-15336200.ghtml",
-     "publicado_rss": "2026-12-15T15:43:18+00:00",
-     "visto_em": "2026-12-15T13:30:06-03:00",
-     "evidencia": "Saiba o que causou os alagamentos após a chuva que atingiu Ribeirão Preto, SP"
-    },
-    {
-     "titulo": "Chuva alaga ONG em Ribeirão Preto, SP, e destrói brinquedos que seriam entregues em ação de Natal",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/chuva-alaga-ong-em-ribeirao-preto-sp-e-destroi-brinquedos-que-seriam-entregues-em-acao-de-natal.ghtml",
-     "publicado_rss": "2026-12-15T16:01:34+00:00",
-     "visto_em": "2026-12-15T13:30:06-03:00",
-     "evidencia": "A água invadiu as salas do Núcleo Assistencial Mãos Unidas, no bairro Tanquinho, e chegou a 50 centímetros de altura."
-    },
-    {
-     "titulo": "Temporal causa alagamentos e estragos em Ribeirão Preto, SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/videos-jornal-da-eptv-1-edicao/video/temporal-causa-alagamentos-e-estragos-em-ribeirao-preto-sp-15336193.ghtml",
-     "publicado_rss": "2026-12-15T15:32:26+00:00",
-     "visto_em": "2026-12-15T13:00:07-03:00",
-     "evidencia": "Temporal causa alagamentos e estragos em Ribeirão Preto, SP G1"
-    },
-    {
-     "titulo": "Após chuva de 74 mm, Ribeirão tem creche alagada e UBS sem energia",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/ribeiraopreto/cotidiano/apos-chuva-de-74-mm-ribeirao-tem-creche-alagada-e-ubs-sem-energia/",
-     "publicado_rss": "2026-12-15T15:37:27+00:00",
-     "visto_em": "2026-12-15T13:00:07-03:00",
-     "evidencia": "Nesta terça-feira (15), uma creche permanece com as atividades suspensas após ficar alagada, enquanto uma Unidade Básica de Saúde (UBS) está sem energia elétrica devido à queda de um poste."
-    },
-    {
-     "titulo": "Quedas de árvores, alagamentos e transtornos: veja pontos que seguem interditados após temporal",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/ribeiraopreto/cotidiano/quedas-de-arvores-alagamentos-e-transtornos-veja-pontos-que-seguem-interditados-apos-temporal/",
-     "publicado_rss": "2026-12-15T11:16:17+00:00",
-     "visto_em": "2026-12-15T08:30:07-03:00",
-     "evidencia": "O temporal que atingiu Ribeirão Preto no fim da tarde desta segunda-feira (14) causou queda de árvores, alagamentos e deixou estragos em diferentes regiões da cidade e alguns problemas ainda afetam o trânsito nesta terça-feira (15)."
-    },
-    {
-     "titulo": "Motoristas usam contramão para escapar de alagamento em avenida",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/ribeiraopreto/cotidiano/motoristas-usam-contramao-para-escapar-de-alagamento-em-avenida/",
-     "publicado_rss": "2026-12-14T22:50:11+00:00",
-     "visto_em": "2026-12-14T20:00:06-03:00",
-     "evidencia": "Alagamento na avenida Marechal Costa e Silva dificultou a circulação de veículos e fez motoristas recorrerem à contramão em Ribeirão Preto"
-    },
-    {
-     "titulo": "Rio Pardo tem vazão mais de 9 vezes maior que em 2025 em Ribeirão Preto, SP; entenda o que provocou a cheia",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/rio-pardo-tem-vazao-mais-de-9-vezes-maior-que-em-2025-em-ribeirao-preto-sp-entenda-o-que-provocou-a-cheia.ghtml",
-     "publicado_rss": "2026-12-12T22:12:50+00:00",
-     "visto_em": "2026-12-12T19:30:05-03:00",
-     "evidencia": "entre 15 e 20 pessoas ficaram desalojadas."
-    }
-   ]
-  },
-  {
-   "id": "843993655c00",
-   "secao": "desastres",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do Rio Paraná atinge mirante e calçamento em Guaíra (PR)",
-   "resumo": "A cheia do Rio Paraná avançou nesta quarta-feira (16) sobre o Mirante Seringueira Ana Menel e o calçamento da orla em Guaíra, após 192 mm de chuva em nove dias em dezembro. Itaipu admite que a vazão do reservatório chegue a 30 mil m³/s e a previsão é de chuva quase diária até a véspera do Natal.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Guaíra",
-   "uf": "PR",
-   "cod_ibge": "4108809",
-   "lat": -24.1906,
-   "lon": -54.2312,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Paraná",
-   "data_evento": "2026-12-16",
-   "indicadores": {
-    "mortes": 4,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-16T12:00:07-03:00",
-   "atualizado_em": "2026-12-16T12:35:23-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Guaíra - Cheia do Rio Paraná invade novo Mirante Seringueira Ana Menel",
-     "veiculo": "Portal Guaíra",
-     "url": "https://portalguaira.com/guaira-cheia-do-rio-parana-invade-novo-mirante-seringueira-ana-menel",
-     "publicado_rss": "2026-12-16T14:31:55+00:00",
-     "visto_em": "2026-12-16T12:00:07-03:00",
-     "evidencia": "A cheia do Rio Paraná avançou sobre o Mirante Seringueira Ana Menel, em Guaíra, nesta quarta-feira (16)."
-    }
-   ]
-  },
-  {
-   "id": "0d7735760bf5",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Chuva de até 170 mm alaga balneário e danifica pontes em Jaguari (RS)",
-   "resumo": "Chuva de 160 a 170 mm em 24 horas elevou o Rio Jaguari, que alagou o Balneário Fernando Schilling e danificou pontes e estradas do interior, sem atingir residências. O rio chegou a 7,3 m na terça (15) e baixou para 4,5 m na quarta (16), com nível de alerta em 8,5 m.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Jaguari",
-   "uf": "RS",
-   "cod_ibge": "4311106",
-   "lat": -29.4585,
-   "lon": -54.6478,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Jaguari",
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "atencao",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-16T11:30:06-03:00",
-   "atualizado_em": "2026-12-16T12:33:22-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "“Estamos monitorando”, afirma prefeito de Jaguari após registro de até 170 mm de chuva em 24 horas; balneário está alagado",
-     "veiculo": "Bei Notícias",
-     "url": "https://bei.net.br/plantao/estamos-monitorando-afirma-prefeito-de-jaguari-apos-registro-de-ate-170-mm-de-chuva-em-24-horas-balneario-esta-alagado.30901465",
-     "publicado_rss": "2026-12-16T13:44:00+00:00",
-     "visto_em": "2026-12-16T11:30:06-03:00",
-     "evidencia": "O Balneário Fernando Schilling, em Jaguari, está alagado após o município registrar entre 160 e 170 milímetros (mm) de chuva em um período de 24 horas, entre domingo (13) e segunda-feira (14)."
-    }
-   ]
-  },
-  {
    "id": "90c5fa7cbe49",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -18117,14 +18135,30 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
-   "atualizado_em": "2026-12-16T12:05:03-03:00",
+   "atualizado_em": "2026-12-16T15:34:56-03:00",
    "outros_locais": null,
-   "n_fontes": 206,
+   "n_fontes": 208,
    "n_veiculos": 43,
    "fonte_unica": false,
-   "com_evidencia": 203,
-   "com_texto": 191,
+   "com_evidencia": 205,
+   "com_texto": 193,
    "fontes": [
+    {
+     "titulo": "JP1: Atingidos por cheias em Piracicaba vão receber fogão e geladeira",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/piracicaba/noticias/3025811/cidade/2026/12/atingidos-por-cheias-em-piracicaba-vao-receber-fogao-e-geladeira",
+     "publicado_rss": "2026-12-16T18:15:16+00:00",
+     "visto_em": "2026-12-16T15:30:07-03:00",
+     "evidencia": "As famílias de Piracicaba atingidas pelas cheias das últimas semanas vão receber um fogão e uma geladeira em janeiro de 2027."
+    },
+    {
+     "titulo": "Famílias atingidas pelas cheias em Piracicaba receberão fogões e geladeiras",
+     "veiculo": "Portal do Município de Piracicaba",
+     "url": "https://piracicaba.sp.gov.br/noticias/familias-atingidas-pelas-cheias-em-piracicaba-receberao-fogoes-e-geladeiras/",
+     "publicado_rss": "2026-12-16T18:11:27+00:00",
+     "visto_em": "2026-12-16T15:30:07-03:00",
+     "evidencia": "O Estado também decretou situação de emergência, medida que permitirá o repasse de outros recursos estaduais e federais, além da possibilidade de saque do FGTS."
+    },
     {
      "titulo": "JP1: Poupatempo Móvel atenderá famílias vítimas das enchentes",
      "veiculo": "sampi.net.br",
@@ -19772,6 +19806,203 @@
      "publicado_rss": "2026-12-04T15:00:00+00:00",
      "visto_em": "2026-12-04T12:00:06-03:00",
      "evidencia": "Em aproximadamente duas horas, foram registrados 94,83 milímetros de precipitação, volume que causou enxurradas, arrastou veículos e lixeiras, danificou imóveis e arrancou parte do asfalto da Avenida Armando de Sales Oliveira."
+    }
+   ]
+  },
+  {
+   "id": "6bc0aae823b0",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Rio Pardo isola ranchos em Ribeirão Preto e alaga imóveis em Serra Azul (SP)",
+   "resumo": "A vazão do Rio Pardo chegou a 721,2 m³/s em Ribeirão Preto em 4/12, isolou ranchos na cidade e em Jardinópolis e atingiu cerca de 30 imóveis em Serra Azul, com 15 a 20 desalojados. A Auren abre gradualmente as comportas das usinas desde 1º/12, e a prefeitura de Serra Azul diz que isso agravou os alagamentos.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Ribeirão Preto",
+   "uf": "SP",
+   "cod_ibge": "3543402",
+   "lat": -21.2108,
+   "lon": -47.8213,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Pardo",
+   "data_evento": "2026-12-04",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 15,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-12T19:30:05-03:00",
+   "atualizado_em": "2026-12-16T13:34:19-03:00",
+   "outros_locais": null,
+   "n_fontes": 8,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 8,
+   "com_texto": 6,
+   "fontes": [
+    {
+     "titulo": "Chuva intensa deixa creche sem aula e mantém alerta no interior de SP",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/chuva-intensa-deixa-creche-sem-aula-e-mantem-alerta-no-interior-de-sp",
+     "publicado_rss": "2026-12-16T14:19:35+00:00",
+     "visto_em": "2026-12-16T13:00:06-03:00",
+     "evidencia": "Na zona norte do município, o transbordo do córrego Tanquinho alagou completamente uma rua."
+    },
+    {
+     "titulo": "Saiba o que causou os alagamentos após a chuva que atingiu Ribeirão Preto, SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/videos-jornal-da-eptv-1-edicao/video/saiba-o-que-causou-os-alagamentos-apos-a-chuva-que-atingiu-ribeirao-preto-sp-15336200.ghtml",
+     "publicado_rss": "2026-12-15T15:43:18+00:00",
+     "visto_em": "2026-12-15T13:30:06-03:00",
+     "evidencia": "Saiba o que causou os alagamentos após a chuva que atingiu Ribeirão Preto, SP"
+    },
+    {
+     "titulo": "Chuva alaga ONG em Ribeirão Preto, SP, e destrói brinquedos que seriam entregues em ação de Natal",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/chuva-alaga-ong-em-ribeirao-preto-sp-e-destroi-brinquedos-que-seriam-entregues-em-acao-de-natal.ghtml",
+     "publicado_rss": "2026-12-15T16:01:34+00:00",
+     "visto_em": "2026-12-15T13:30:06-03:00",
+     "evidencia": "A água invadiu as salas do Núcleo Assistencial Mãos Unidas, no bairro Tanquinho, e chegou a 50 centímetros de altura."
+    },
+    {
+     "titulo": "Temporal causa alagamentos e estragos em Ribeirão Preto, SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/videos-jornal-da-eptv-1-edicao/video/temporal-causa-alagamentos-e-estragos-em-ribeirao-preto-sp-15336193.ghtml",
+     "publicado_rss": "2026-12-15T15:32:26+00:00",
+     "visto_em": "2026-12-15T13:00:07-03:00",
+     "evidencia": "Temporal causa alagamentos e estragos em Ribeirão Preto, SP G1"
+    },
+    {
+     "titulo": "Após chuva de 74 mm, Ribeirão tem creche alagada e UBS sem energia",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/ribeiraopreto/cotidiano/apos-chuva-de-74-mm-ribeirao-tem-creche-alagada-e-ubs-sem-energia/",
+     "publicado_rss": "2026-12-15T15:37:27+00:00",
+     "visto_em": "2026-12-15T13:00:07-03:00",
+     "evidencia": "Nesta terça-feira (15), uma creche permanece com as atividades suspensas após ficar alagada, enquanto uma Unidade Básica de Saúde (UBS) está sem energia elétrica devido à queda de um poste."
+    },
+    {
+     "titulo": "Quedas de árvores, alagamentos e transtornos: veja pontos que seguem interditados após temporal",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/ribeiraopreto/cotidiano/quedas-de-arvores-alagamentos-e-transtornos-veja-pontos-que-seguem-interditados-apos-temporal/",
+     "publicado_rss": "2026-12-15T11:16:17+00:00",
+     "visto_em": "2026-12-15T08:30:07-03:00",
+     "evidencia": "O temporal que atingiu Ribeirão Preto no fim da tarde desta segunda-feira (14) causou queda de árvores, alagamentos e deixou estragos em diferentes regiões da cidade e alguns problemas ainda afetam o trânsito nesta terça-feira (15)."
+    },
+    {
+     "titulo": "Motoristas usam contramão para escapar de alagamento em avenida",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/ribeiraopreto/cotidiano/motoristas-usam-contramao-para-escapar-de-alagamento-em-avenida/",
+     "publicado_rss": "2026-12-14T22:50:11+00:00",
+     "visto_em": "2026-12-14T20:00:06-03:00",
+     "evidencia": "Alagamento na avenida Marechal Costa e Silva dificultou a circulação de veículos e fez motoristas recorrerem à contramão em Ribeirão Preto"
+    },
+    {
+     "titulo": "Rio Pardo tem vazão mais de 9 vezes maior que em 2025 em Ribeirão Preto, SP; entenda o que provocou a cheia",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/rio-pardo-tem-vazao-mais-de-9-vezes-maior-que-em-2025-em-ribeirao-preto-sp-entenda-o-que-provocou-a-cheia.ghtml",
+     "publicado_rss": "2026-12-12T22:12:50+00:00",
+     "visto_em": "2026-12-12T19:30:05-03:00",
+     "evidencia": "entre 15 e 20 pessoas ficaram desalojadas."
+    }
+   ]
+  },
+  {
+   "id": "843993655c00",
+   "secao": "desastres",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Rio Paraná atinge mirante e calçamento em Guaíra (PR)",
+   "resumo": "A cheia do Rio Paraná avançou nesta quarta-feira (16) sobre o Mirante Seringueira Ana Menel e o calçamento da orla em Guaíra, após 192 mm de chuva em nove dias em dezembro. Itaipu admite que a vazão do reservatório chegue a 30 mil m³/s e a previsão é de chuva quase diária até a véspera do Natal.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Guaíra",
+   "uf": "PR",
+   "cod_ibge": "4108809",
+   "lat": -24.1906,
+   "lon": -54.2312,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Paraná",
+   "data_evento": "2026-12-16",
+   "indicadores": {
+    "mortes": 4,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-16T12:00:07-03:00",
+   "atualizado_em": "2026-12-16T12:35:23-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Guaíra - Cheia do Rio Paraná invade novo Mirante Seringueira Ana Menel",
+     "veiculo": "Portal Guaíra",
+     "url": "https://portalguaira.com/guaira-cheia-do-rio-parana-invade-novo-mirante-seringueira-ana-menel",
+     "publicado_rss": "2026-12-16T14:31:55+00:00",
+     "visto_em": "2026-12-16T12:00:07-03:00",
+     "evidencia": "A cheia do Rio Paraná avançou sobre o Mirante Seringueira Ana Menel, em Guaíra, nesta quarta-feira (16)."
+    }
+   ]
+  },
+  {
+   "id": "0d7735760bf5",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Chuva de até 170 mm alaga balneário e danifica pontes em Jaguari (RS)",
+   "resumo": "Chuva de 160 a 170 mm em 24 horas elevou o Rio Jaguari, que alagou o Balneário Fernando Schilling e danificou pontes e estradas do interior, sem atingir residências. O rio chegou a 7,3 m na terça (15) e baixou para 4,5 m na quarta (16), com nível de alerta em 8,5 m.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Jaguari",
+   "uf": "RS",
+   "cod_ibge": "4311106",
+   "lat": -29.4585,
+   "lon": -54.6478,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Jaguari",
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "atencao",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-16T11:30:06-03:00",
+   "atualizado_em": "2026-12-16T12:33:22-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "“Estamos monitorando”, afirma prefeito de Jaguari após registro de até 170 mm de chuva em 24 horas; balneário está alagado",
+     "veiculo": "Bei Notícias",
+     "url": "https://bei.net.br/plantao/estamos-monitorando-afirma-prefeito-de-jaguari-apos-registro-de-ate-170-mm-de-chuva-em-24-horas-balneario-esta-alagado.30901465",
+     "publicado_rss": "2026-12-16T13:44:00+00:00",
+     "visto_em": "2026-12-16T11:30:06-03:00",
+     "evidencia": "O Balneário Fernando Schilling, em Jaguari, está alagado após o município registrar entre 160 e 170 milímetros (mm) de chuva em um período de 24 horas, entre domingo (13) e segunda-feira (14)."
     }
    ]
   },
@@ -22017,6 +22248,19 @@
   "dias": 7,
   "itens": [
    {
+    "data": "2026-12-16T18:00:00+00:00",
+    "titulo": "Valor da conta de água em Cuiabá pode mudar a partir de janeiro de 2027 com novos impostos; entenda",
+    "resumo": "A ANA orientou a retirada do PIS/Pasep e da Cofins da tarifa de água e esgoto em Cuiabá a partir de janeiro de 2027.",
+    "fontes": [
+     {
+      "titulo": "Valor da conta de água em Cuiabá pode mudar a partir de janeiro de 2027 com novos impostos; entenda",
+      "veiculo": "Repórter MT",
+      "url": "https://www.reportermt.com.br/noticias/valor-da-conta-de-agua-em-cuiaba-pode-mudar-a-partir-de-janeiro-de-2027-com-novos-impostos-entenda",
+      "visto_em": "2026-12-16T15:30:07-03:00"
+     }
+    ]
+   },
+   {
     "data": "2026-12-16T16:41:15+00:00",
     "titulo": "ANA aprova inclusão de drenagem em contratos de saneamento",
     "resumo": "A ANA aprovou a NR que permite incluir serviços de drenagem e manejo de águas pluviais nos contratos de saneamento.",
@@ -22644,43 +22888,43 @@
   ]
  },
  "contagem": {
-  "publicados": 228,
+  "publicados": 231,
   "em_acompanhamento": 29,
-  "aguardando": 64
+  "aguardando": 63
  },
  "rodada": {
-  "ultima_rodada": "2026-12-16T15:00:06-03:00",
+  "ultima_rodada": "2026-12-16T15:30:07-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 36,
-   "itens_brutos": 128,
-   "itens_unicos": 91,
+   "itens_brutos": 133,
+   "itens_unicos": 102,
    "completa": true,
-   "novos": 23,
+   "novos": 27,
    "descartes_filtro": 3
   },
   "triagem": {
    "executada": true,
-   "na_fila": 23,
-   "passaram_passo1": 14,
-   "lidas_passo2": 14,
-   "eventos_extraidos": 13,
-   "eventos_decididos": 6,
+   "na_fila": 27,
+   "passaram_passo1": 17,
+   "lidas_passo2": 17,
+   "eventos_extraidos": 14,
+   "eventos_decididos": 4,
    "pendentes": 0,
-   "ana_na_midia": 0,
-   "custo_rodada_usd": 0.071508,
-   "chamadas": 21,
+   "ana_na_midia": 1,
+   "custo_rodada_usd": 0.062025,
+   "chamadas": 24,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.00828,
-    "claude-sonnet-5-5": 0.063228
+    "claude-haiku-5-5": 0.010778,
+    "claude-sonnet-5-5": 0.051247
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 1.1464,
-  "mes_usd": 15.5998,
+  "hoje_usd": 1.2084,
+  "mes_usd": 15.6618,
   "teto_diario_usd": 1.5,
   "teto_mensal_usd": 40.0
  }
