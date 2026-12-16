@@ -1,6 +1,7 @@
 """Rodada completa com a API, e a busca simuladas: confere as travas e o incremental."""
 
 import argparse
+import datetime as dt
 import json
 import tempfile
 import types
@@ -8,7 +9,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from clipping import ana, coleta, filtro, main, publica, texto, triagem
+from clipping import ana, caso, coleta, config, filtro, main, publica, texto, triagem
 from clipping.config import agora
 
 TEXTO_CHEIA = ("A prefeitura de Além Paraíba decretou situação de emergência nesta quinta-feira depois que o rio "
@@ -51,6 +52,11 @@ class ClienteFalso:
             titulos = [x.split("\n")[0] for x in usuario.split("Título: ")[1:]]
             corpo = {"itens": [{"n": i, "entra": "ANA" in x, "resumo": "A ANA decidiu.", "motivo": "de passagem"}
                                for i, x in enumerate(titulos, 1)]}
+        elif "acompanha um único desastre" in sistema:
+            passo = "caso"
+            titulos = [x.split("\n")[0] for x in usuario.split("Título: ")[1:]]
+            corpo = {"itens": [{"n": i, "entra": "Lajinha" in x, "resumo": "A prefeitura decretou emergência.",
+                                "motivo": "outro assunto"} for i, x in enumerate(titulos, 1)]}
         elif "extrair os fatos" in sistema:
             passo = "passo2"
             chave = next(k for k in self.passo2 if k in usuario)
@@ -65,6 +71,12 @@ class ClienteFalso:
         return types.SimpleNamespace(model=kw["model"], usage=uso, stop_reason="end_turn",
                                      content=[types.SimpleNamespace(type="text", text=json.dumps(corpo))])
 
+
+CASO = {"nome": "Lajinha (MG)", "descricao": "derramamento em Lajinha.", "desde": agora().date().isoformat(),
+        "termos": ["Lajinha"], "palavras": ["Lajinha", "Manhua[cç]u"], "sites_oficiais": ["gov.br"],
+        "sai_apos_dias_sem_noticia": 7}
+
+NAO_E_EVENTO = {"": _extr(e_evento=False, motivo_descarte="não relata evento")}  # passo 2 para qualquer notícia
 
 SIM = {"publicar": True, "motivo": "", "mesmo_evento_que": 0, "gravidade": 4, "urgencia": "imediata",
        "titulo": "T", "resumo": "R"}
@@ -91,6 +103,8 @@ class Fluxo(unittest.TestCase):
             mock.patch.object(filtro, "ARQ_VISTOS", d / "vistos.json"),
             mock.patch.object(triagem, "ARQ_CUSTO", d / "custo.json"),
             mock.patch.object(ana, "ARQ_ANA", d / "ana.json"),
+            mock.patch.object(caso, "ARQ_CASO", d / "caso.json"),
+            mock.patch.object(caso, "configuracao", lambda: dict(CASO)),
             mock.patch.object(texto, "completar", self._completar),
             mock.patch.object(texto, "baixar_texto", lambda url: TEXTO_CHEIA),
         ]
@@ -332,6 +346,45 @@ class Fluxo(unittest.TestCase):
         cliente = ClienteFalso({"rio sobe": _extr(indicadores={**IND0, "desabrigados_ou_desalojados": 300})}, dict(SIM))
         painel = self._rodar(itens, cliente)
         self.assertEqual((len(painel["eventos"]), len(painel["ana"]["itens"])), (1, 1))
+
+    def _caso(self, titulo, veiculo, n, **k):
+        return {**_item(titulo, veiculo, n), "termos": ["Lajinha"], **k}
+
+    def test_caso_junta_imprensa_e_nota_oficial_e_barra_outro_assunto(self):
+        itens = [self._caso("Prefeitura de Lajinha decreta emergência", "Jornal A", 1),
+                 self._caso("Prefeitura de Lajinha decreta emergência", "Jornal B", 2),
+                 self._caso("Nota da Defesa Civil sobre Lajinha e o futebol", "Defesa Civil MG", 3,
+                            site="https://www.defesacivil.mg.gov.br"),
+                 self._caso("Lajinha tem sol com nuvens", "Jornal C", 4, trecho="previsão"),
+                 self._caso("Show na praça central", "Jornal D", 5, trecho="show")]
+        texto_sem_caso = {"5"}
+        def completar(it):
+            self._completar(it)
+            if it["link_google"][-1] in texto_sem_caso:
+                it["texto"] = "Show de música na praça."
+            return it
+        with mock.patch.object(texto, "completar", completar):
+            painel = self._rodar(itens, ClienteFalso(NAO_E_EVENTO, SIM))
+        self.assertEqual(painel["eventos"], [], "notícia do caso sem evento crítico novo não vira evento")
+        itens_caso = painel["caso"]["itens"]
+        # O tempo de Lajinha entra porque o modelo falso aceita tudo que cita Lajinha; o show não chega ao modelo.
+        self.assertEqual(len(itens_caso), 3, [i["titulo"] for i in itens_caso])
+        decreto = next(i for i in itens_caso if i["titulo"].startswith("Prefeitura"))
+        self.assertEqual([f["veiculo"] for f in decreto["fontes"]], ["Jornal A", "Jornal B"])
+        self.assertFalse(decreto["oficial"])
+        self.assertTrue(next(i for i in itens_caso if i["titulo"].startswith("Nota"))["oficial"],
+                        "nota de site do governo entra, marcada como oficial")
+        motivos = {d["titulo"]: d["motivo"] for d in json.loads((self.d / "descartes.json").read_text(encoding="utf-8"))
+                   if d["etapa"] == caso.ETAPA}
+        self.assertIn("não citam o caso", motivos["Show na praça central"])
+
+    def test_caso_sai_da_pagina_depois_do_prazo_sem_noticia(self):
+        antigo = {**CASO, "desde": (agora() - dt.timedelta(days=10)).date().isoformat()}
+        with mock.patch.object(caso, "configuracao", lambda: antigo):
+            painel = self._rodar([self._caso("Prefeitura de Lajinha decreta emergência", "Jornal A", 1)],
+                                 ClienteFalso(NAO_E_EVENTO, SIM))
+            self.assertIsNone(painel["caso"])
+            self.assertNotIn("Lajinha", [t["termo"] for t in config.termos_ativos()])
 
 
 if __name__ == "__main__":

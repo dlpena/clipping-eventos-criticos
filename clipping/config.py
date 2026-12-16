@@ -64,6 +64,10 @@ def termos_ativos() -> list[dict]:
                           "personalizado": origem == "personalizados"})
     for termo in (cfg.get("ana_na_midia") or {}).get("termos") or []:  # por último: os eventos vêm primeiro
         saida.append({"termo": str(termo), "secao": "ana_na_midia", "personalizado": False})
+    from . import caso  # aqui dentro: caso importa este módulo
+    if caso.ativo():
+        for termo in caso.configuracao()["termos"]:
+            saida.append({"termo": str(termo), "secao": "caso", "personalizado": False})
     return saida
 
 

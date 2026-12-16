@@ -23,6 +23,9 @@ passo3_confirmacao:  # Sonnet, uma vez por evento (não por notícia): decide o 
 ana_na_midia:        # Haiku, lote de notícias que citam a ANA: diz se a Agência é assunto ou fonte (clipping/ana.py)
   modelo: claude-haiku-5-5
   esforco: low
+caso:                # Haiku, lote de notícias do caso em acompanhamento: diz se tratam dele (clipping/caso.py)
+  modelo: claude-haiku-5-5
+  esforco: low
 
 # Tetos em dólares. Passou de um deles, a triagem para até o dia (ou o mês) seguinte e a página avisa.
 orcamento_diario_usd: 1.50

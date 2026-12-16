@@ -69,6 +69,31 @@ ana_na_midia:
   # estados e os municípios.
   sites_fora: [gov.br]
 
+# Caso em acompanhamento: um desastre em andamento ganha aba própria, com todas as notícias e notas oficiais
+# sobre ele (clipping/caso.py). As notícias também passam pela triagem de eventos críticos, como as demais.
+# Para acompanhar outro desastre, troque o bloco inteiro; para encerrar antes do prazo, apague-o.
+caso:
+  nome: Lajinha (MG)
+  titulo: Derramamento de produto tóxico em Lajinha (MG)
+  # Contexto para o Claude decidir se a notícia é sobre o caso. Só fatos confirmados na imprensa.
+  descricao: >
+    em 15/12/2026, um caminhão tombou na rodovia MG-441, em Lajinha (MG), e derramou arseniato de cobre
+    cromatado (CCA), produto com arsênio e cromo, no córrego São Domingos, que segue pelo rio José Pedro e
+    pelo rio Manhuaçu até o rio Doce, em direção a Aimorés (MG) e às cidades do Espírito Santo, como Baixo
+    Guandu e Colatina.
+  desde: 2026-12-15
+  termos:
+    - Lajinha
+    - '"rio Manhuaçu"'
+    - '"rio Doce" (arsênio OR arseniato OR "produto químico" OR CCA)'
+  # A notícia tem de citar uma destas palavras no título, no trecho ou no texto (expressões regulares).
+  palavras: ['Lajinha', 'Manhua[cç]u', 'ars[eê]ni', 'cromatad', '\bCCA\b', 'S[aã]o Domingos', 'Jos[eé] Pedro',
+             'produto (qu[ií]mico|t[oó]xico)', 'rio Doce']
+  # Notas destes domínios (e dos subdomínios) entram marcadas como fonte oficial.
+  sites_oficiais: [gov.br, mp.br, copasa.com.br, cesan.com.br]
+  # A aba e as buscas saem sozinhas depois deste número de dias sem notícia nova sobre o caso.
+  sai_apos_dias_sem_noticia: 7
+
 # Termos do momento: acompanhe um evento ou um lugar por um tempo. Exemplo (tire o # para ativar):
 personalizados:
   # - {termo: '"rio Madeira" seca', secao: agua_barragens, expira_em: 2026-12-31}
