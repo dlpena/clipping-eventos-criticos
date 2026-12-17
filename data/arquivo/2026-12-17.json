@@ -536,23 +536,23 @@
   "corpo_hidrico": "Ribeirão dos Cristais",
   "data_evento": "2026-12-16",
   "indicadores": {
-   "mortes": 0,
+   "mortes": 22,
    "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 2094,
+   "desabrigados_ou_desalojados": 0,
    "decreto": "nenhum",
    "rompimento_de_barragem": false,
    "risco_de_rompimento": false,
    "evacuacao": false,
    "cota": "nao_informada",
    "abastecimento_interrompido": false,
-   "alerta": "aviso_meteorologico"
+   "alerta": "nenhum"
   },
   "gravidade": 4,
   "urgencia": "imediata",
-  "resumo": "A Defesa Civil de SP contabiliza 2.094 desalojados e 49 desabrigados após as chuvas de 16/12, com alagamentos, inundações e deslizamentos em cidades como Cajamar, Monte Mor, Guarulhos, Itaquaquecetuba e Mogi das Cruzes. A Defesa Civil emitiu 61 alertas de tempestade ao longo do dia.",
-  "titulo": "Chuvas de 16/12 deixam mais de 2 mil desalojados em municípios de SP",
+  "resumo": "A Defesa Civil contabiliza 2.094 desalojados e 49 desabrigados no estado de São Paulo após as chuvas de quarta-feira (16/12), com alagamentos, inundações e deslizamentos em Cajamar, Guarulhos, Monte Mor e Mogi das Cruzes, entre outras cidades. O homem arrastado no Ribeirão dos Cristais, em Cajamar, foi encontrado em segurança.",
+  "titulo": "Chuvas de 16/12 deixam mais de 2 mil desalojados no estado de SP",
   "primeiro_visto_em": "2026-12-17T08:00:06-03:00",
-  "atualizado_em": "2026-12-17T09:36:25-03:00",
+  "atualizado_em": "2026-12-17T17:34:26-03:00",
   "fontes": [
    {
     "id": "6bf6d6d7d024",
@@ -575,14 +575,25 @@
     "visto_em": "2026-12-17T09:30:06-03:00",
     "evidencia": "O estado de São Paulo tem 2.094 pessoas desalojadas e 49 desabrigadas em decorrência das chuvas de quarta-feira (16).",
     "tem_texto": true
+   },
+   {
+    "id": "d8cbc88fc7ba",
+    "titulo": "70% das mortes durante chuvas em SP foram de pessoas arrastadas pela enxurrada, diz Defesa Civil",
+    "veiculo": "Terra",
+    "site": "https://www.terra.com.br",
+    "url": "https://www.terra.com.br/noticias/brasil/cidades/70-das-mortes-durante-chuvas-em-sp-foram-de-pessoas-arrastadas-pela-enxurrada-diz-defesa-civil,bee7bc45ba42e4ad8613839bb9b5cedftij2ypt8.html",
+    "publicado_rss": "2026-12-17T20:10:00+00:00",
+    "visto_em": "2026-12-17T17:30:07-03:00",
+    "evidencia": "O Estado de São Paulo já registrou 22 mortes em decorrência das chuvas desde 15 de outubro.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-17T08:37:40-03:00",
+   "em": "2026-12-17T17:35:54-03:00",
    "publicar": true,
-   "motivo": "O texto relata fatos ocorridos em 16/12 (ontem): 2.094 desalojados e 49 desabrigados em vários municípios paulistas, com alagamentos, inundações e deslizamentos. É evento real, recente e no Brasil, e se enquadra em desastres com gravidade 4. Não é o mesmo acontecimento de nenhum publicado, pois os eventos de 14/12 e 15/12 (itens 9 a 15) são de outro temporal, e o balanço estadual de 16/12 é novo.",
-   "gravidade_primeiro_leitor": 4
+   "motivo": "Os textos sustentam um evento real e recente: chuvas de 16/12 em SP com 2.094 desalojados e 49 desabrigados. A ficha do primeiro leitor está distorcida: as 22 mortes são acumuladas desde 15/10 e o homem do Ribeirão dos Cristais foi encontrado em segurança. Corrijo a gravidade para 4 (desalojados e desabrigados, sem morte confirmada no evento do dia). O evento 14 cobre Guarulhos e os mesmos números estaduais, mas este trata do balanço estadual de 16/12, então não o considero o mesmo evento.",
+   "gravidade_primeiro_leitor": 5
   }
  },
  {
@@ -2436,6 +2447,266 @@
    "em": "2026-12-17T16:36:07-03:00",
    "publicar": true,
    "motivo": "O texto sustenta fato real e atual (17/12) em Mogi das Cruzes: a represa de Taiaçupeba está acima da cota máxima de referência e libera água no Rio Tietê, o que pode agravar alagamentos já existentes. A SP Águas descarta risco de rompimento, e a vazão liberada é pequena (cerca de 1 m³/s). O caso se enquadra em vertimento com impacto a jusante, com gravidade 3. É um acontecimento diferente do transbordamento do Tietê de 15/12 (evento 13), embora relacionado, e por isso não foi tratado como o mesmo evento.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "fbeba2f9b270",
+  "chave": "cheia|3300456",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Belford Roxo",
+  "uf": "RJ",
+  "cod_ibge": "3300456",
+  "lat": -22.7287,
+  "lon": -43.3776,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-16",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "risco_localizado"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "O temporal que atinge Belford Roxo desde a tarde de 16/12 gerou 32 ocorrências de queda de árvores, um deslizamento, dois destelhamentos e um dano estrutural, segundo a Defesa Civil. A previsão para 17/12 é de chuva moderada a forte, com risco hidrológico alto.",
+  "titulo": "Chuva causa quedas de árvores e deslizamento em Belford Roxo (RJ)",
+  "primeiro_visto_em": "2026-12-17T17:30:07-03:00",
+  "atualizado_em": "2026-12-17T17:34:09-03:00",
+  "fontes": [
+   {
+    "id": "2787771b418c",
+    "titulo": "Chuva intensa provoca alagamentos e obstrução em ruas de Belford Roxo",
+    "veiculo": "O Dia",
+    "site": "https://odia.ig.com.br",
+    "url": "https://odia.ig.com.br/belford-roxo/2026/12/7332715-chuva-intensa-provoca-alagamentos-e-obstrucao-em-ruas-de-belford-roxo.html",
+    "publicado_rss": "2026-12-17T20:20:33+00:00",
+    "visto_em": "2026-12-17T17:30:07-03:00",
+    "evidencia": "Ao todo, foram registradas 32 ocorrências de quedas de árvores, um deslizamento, dois destelhamentos e um estrutural.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-17T17:35:48-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fatos ocorridos desde a tarde de 16/12 em Belford Roxo (RJ): 32 quedas de árvores, um deslizamento, dois destelhamentos e um dano estrutural, com Defesa Civil mobilizada. Há impacto local sem vítimas ou desabrigados, o que dá gravidade 3. O risco hidrológico alto é só previsão. Não é o mesmo acontecimento de nenhum item da lista, que traz outros municípios; o item 10 é uma nota geral do Rio e da Baixada e não cita Belford Roxo.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "ddeccfcb2ea3",
+  "chave": "cheia|sem-local|2bdfe3de2ebe",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "São Carlos",
+  "uf": null,
+  "cod_ibge": null,
+  "lat": null,
+  "lon": null,
+  "localizacao": "sem localização",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-17",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Chuva intensa e de rápida formação na tarde de 17/12 provocou pequeno extravasamento de rios e alagamento de vias na região central de São Carlos. O escoamento foi rápido e a região voltou gradualmente à normalidade.",
+  "titulo": "Chuva forte alaga região central de São Carlos (SP)",
+  "primeiro_visto_em": "2026-12-17T17:30:07-03:00",
+  "atualizado_em": "2026-12-17T17:34:16-03:00",
+  "fontes": [
+   {
+    "id": "2bdfe3de2ebe",
+    "titulo": "Temporal de rápida formação surpreende São Carlos",
+    "veiculo": "Jornal Primeira Página",
+    "site": "https://jornalpp.com.br",
+    "url": "https://jornalpp.com.br/noticias/cidades/temporal-de-rapida-formacao-surpreende-sao-carlos/",
+    "publicado_rss": "2026-12-17T19:55:13+00:00",
+    "visto_em": "2026-12-17T17:30:07-03:00",
+    "evidencia": "Foi uma chuva muito intensa num período curto",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-17T17:35:50-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato ocorrido na tarde de 17/12/2026: chuva intensa causou alagamento de vias no centro de São Carlos e pequeno extravasamento de rios. Impacto local, sem vítimas, desabrigados ou decreto citados, e com normalização gradual. Enquadra-se em alagamento com impacto local (gravidade 3 pela rubrica). Não há evento igual já publicado.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "464bae33ed1d",
+  "chave": "cheia|MS|rio ivinhema; rio dourados; rio amambai; rio iguatemi; rio verde",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": null,
+  "uf": "MS",
+  "cod_ibge": null,
+  "lat": -21.1878,
+  "lon": -54.4729,
+  "localizacao": "aproximada (UF)",
+  "corpo_hidrico": "Rio Ivinhema; Rio Dourados; Rio Amambai; Rio Iguatemi; Rio Verde",
+  "data_evento": "2026-12-17",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Boletim da BPMRv das 14h de 17/12 aponta 28 pontos de rodovias estaduais e federais total ou parcialmente interditados em Mato Grosso do Sul, sendo 23 estaduais e 5 federais, além de 14 pontos de atenção. O texto cita pontes rompidas ou danificadas, rios transbordados, crateras e cidades isoladas pelo acúmulo de chuva das últimas semanas.",
+  "titulo": "MS tem 28 pontos de interdição em rodovias após chuvas",
+  "primeiro_visto_em": "2026-12-17T17:30:07-03:00",
+  "atualizado_em": "2026-12-17T17:34:43-03:00",
+  "fontes": [
+   {
+    "id": "d352cdac55a3",
+    "titulo": "MS tem 28 pontos de interdição em rodovias nesta quinta; veja quais",
+    "veiculo": "Fátima News",
+    "site": "https://www.fatimanews.com.br",
+    "url": "https://www.fatimanews.com.br/cidades/dourados/ms-tem-28-pontos-de-interdicao-em-rodovias-nesta-quinta-veja-quais/1009659/",
+    "publicado_rss": "2026-12-17T20:01:45+00:00",
+    "visto_em": "2026-12-17T17:30:07-03:00",
+    "evidencia": "O grande volume interdita rodoviais, arrasta estradas, desaba pontes, transborda rios, abre crateras no asfalto, isola cidades, provoca erosões às margens da rodovia e dificulta o deslocamento de moradores.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-17T17:35:58-03:00",
+   "publicar": true,
+   "motivo": "O texto relata, com data de 17/12/2026 e base no boletim da BPMRv das 14h, 28 pontos de interdição em rodovias do MS por chuvas, com pontes rompidas, rios transbordados e cidades isoladas. É um fato real, atual e no Brasil. Não é o mesmo acontecimento de nenhum item da lista, que traz eventos locais de datas anteriores; este é um balanço estadual novo, de 17/12. Não há mortes nem desabrigados no texto, então a gravidade fica em 3.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "ed9669a28a16",
+  "chave": "agua|4302402",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Bom Retiro do Sul",
+  "uf": "RS",
+  "cod_ibge": "4302402",
+  "lat": -29.6377,
+  "lon": -51.9226,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-17",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "A falta de energia elétrica compromete a Estação de Tratamento de Água e causa desabastecimento no Centro e em cinco bairros de Bom Retiro do Sul nesta quinta-feira (17). A concessionária de energia não tem previsão de normalização, e a Corsan informa que o fornecimento será recuperado de forma gradual após o retorno da luz.",
+  "titulo": "Falta de energia interrompe abastecimento de água em seis bairros de Bom Retiro do Sul (RS)",
+  "primeiro_visto_em": "2026-12-17T17:30:07-03:00",
+  "atualizado_em": "2026-12-17T17:35:38-03:00",
+  "fontes": [
+   {
+    "id": "dd15a6c1d42e",
+    "titulo": "Falta de energia provoca desabastecimento de água em Bom Retiro do Sul",
+    "veiculo": "Grupo A Hora",
+    "site": "https://grupoahora.net.br",
+    "url": "https://grupoahora.net.br/conteudos/2026/12/17/falta-de-energia-provoca-desabastecimento-de-agua-em-bom-retiro-do-sul/",
+    "publicado_rss": "2026-12-17T20:24:00+00:00",
+    "visto_em": "2026-12-17T17:30:07-03:00",
+    "evidencia": "A falta de luz compromete o funcionamento das estruturas da Estação de Tratamento de Água (ETA) e provoca desabastecimento aos clientes do Centro e dos bairros Alto da Bronze, Getúlio Vargas, São João, San Diego e São Francisco.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-17T17:36:36-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato em curso hoje (17/12): falta de energia paralisa a ETA e deixa seis bairros de Bom Retiro do Sul, incluindo o Centro, sem água, sem previsão de normalização. Não é pontual nem manutenção programada, e atende ao tema de falta de água para bairros inteiros. Não é o mesmo evento de nenhum dos já publicados (o de São Borja é outra cidade e outra data).",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "b5bcddbf6aef",
+  "chave": "agua|4209300",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Lages",
+  "uf": "SC",
+  "cod_ibge": "4209300",
+  "lat": -28.0205,
+  "lon": -50.3406,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-17",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "Um vazamento na rede de distribuição, às margens da BR-116, deixou oito bairros de Lages com baixa pressão ou falta de água, segundo aviso da Secretaria de Águas e Saneamento. O conserto foi feito e o abastecimento deve voltar ao normal aos poucos ao longo de sexta-feira (18).”",
+  "titulo": "Vazamento deixa oito bairros de Lages (SC) com falta de água ou baixa pressão",
+  "primeiro_visto_em": "2026-12-17T17:30:07-03:00",
+  "atualizado_em": "2026-12-17T17:35:45-03:00",
+  "fontes": [
+   {
+    "id": "f8954054ddba",
+    "titulo": "Vazamento afeta o abastecimento de água em oito bairros de Lages",
+    "veiculo": "CLICSC",
+    "site": "https://clicsc.com.br",
+    "url": "https://clicsc.com.br/lages-vazamento-rede-agua-oito-bairros-baixa-pressao/",
+    "publicado_rss": "2026-12-17T19:30:46+00:00",
+    "visto_em": "2026-12-17T17:30:07-03:00",
+    "evidencia": "Oito bairros de Lages estão com baixa pressão ou falta de água por causa de um vazamento na rede de distribuição, às margens da BR-116, na Área Industrial.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-17T17:36:39-03:00",
+   "publicar": true,
+   "motivo": "Falta de água ou baixa pressão em oito bairros de Lages, por vazamento na rede, relatada como fato ocorrido em 17/12/2026. Atinge vários bairros, não uma rua, e não é manutenção programada. O conserto já foi feito e a normalização está prevista para sexta (18), o que limita a gravidade a 3. Não é o mesmo evento de nenhum dos publicados, que tratam de temporais.",
    "gravidade_primeiro_leitor": 3
   }
  }
