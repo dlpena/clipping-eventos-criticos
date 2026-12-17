@@ -1808,22 +1808,22 @@
   "data_evento": "2026-12-15",
   "indicadores": {
    "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
+   "desaparecidos": 1,
+   "desabrigados_ou_desalojados": 11,
    "decreto": "nenhum",
    "rompimento_de_barragem": false,
    "risco_de_rompimento": false,
    "evacuacao": false,
    "cota": "nao_informada",
    "abastecimento_interrompido": false,
-   "alerta": "nenhum"
+   "alerta": "aviso_meteorologico"
   },
-  "gravidade": 3,
+  "gravidade": 4,
   "urgencia": "imediata",
-  "resumo": "A Motiva Autoban registrou alagamento na Rodovia Anhanguera, km 36, sentido interior, em Cajamar, devido às fortes chuvas. A marginal e o acostamento foram interditados, com 1 km de congestionamento.",
-  "titulo": "Alagamento interdita marginal e acostamento da Anhanguera em Cajamar (SP)",
+  "resumo": "Após chuva forte, um homem caiu no Ribeirão dos Cristais, na Estrada do Limoeiro, em Cajamar, e está desaparecido; Bombeiros e Defesa Civil fazem buscas. Segundo a Defesa Civil do Estado, a cidade tem 11 famílias desalojadas e alagamentos nos bairros Jordanésia e Polvilho.",
+  "titulo": "Homem cai em ribeirão e desaparece em Cajamar (SP); 11 famílias desalojadas",
   "primeiro_visto_em": "2026-12-16T15:00:06-03:00",
-  "atualizado_em": "2026-12-16T15:03:56-03:00",
+  "atualizado_em": "2026-12-16T21:34:11-03:00",
   "fontes": [
    {
     "id": "cca2eee7347b",
@@ -1835,14 +1835,25 @@
     "visto_em": "2026-12-16T15:00:06-03:00",
     "evidencia": "Motiva Autoban registrou um ponto de alagamento na Rodovia Anhanguera, km 36, norte (interior) em Cajamar.",
     "tem_texto": true
+   },
+   {
+    "id": "cd94667bdeaf",
+    "titulo": "Chuva em SP deixa desalojados e homem desaparecido em Cajamar",
+    "veiculo": "Portal Tela",
+    "site": "https://www.portaltela.com",
+    "url": "https://www.portaltela.com/brasil/2026/12/16/chuva-em-sp-deixa-desalojados-e-homem-desaparecido-em-cajamar/",
+    "publicado_rss": "2026-12-17T00:13:25+00:00",
+    "visto_em": "2026-12-16T21:30:06-03:00",
+    "evidencia": "Em Cajamar, na Grande São Paulo, um homem caiu no Ribeirão dos Cristais, na Estrada do Limoeiro, no bairro Gato Preto, e está desaparecido.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-16T15:04:59-03:00",
+   "em": "2026-12-16T21:34:20-03:00",
    "publicar": true,
-   "motivo": "O texto relata alagamento ocorrido na Anhanguera, km 36, em Cajamar, causado por chuva forte, com interdição de marginal e acostamento e 1 km de congestionamento. O fato é real, no Brasil e recente (15/12), mas o impacto é pontual e local, sem vítimas ou desabrigados. O texto diz 'quarta-feira, dia 15', mas 15/12/2026 é terça; a data de 15/12 é coerente com os eventos vizinhos. É um acontecimento próximo do evento 13 (alagamento na Anhanguera no limite Jundiaí-Cajamar), mas em outro ponto (km 36 contra km 42), então trato como evento distinto.",
-   "gravidade_primeiro_leitor": 3
+   "motivo": "Os textos sustentam fato real e recente em Cajamar (SP): homem desaparecido no Ribeirão dos Cristais, 11 famílias desalojadas e alagamentos nos bairros Jordanésia e Polvilho. Há inconsistência de datas (uma notícia fala em quarta-feira dia 15 e a outra em quarta-feira 16), mas ambas estão dentro de 72 horas. A gravidade 5 do primeiro leitor foi reduzida para 4: há desaparecido, mas sem morte confirmada, e há desalojados. O alagamento da Anhanguera em Cajamar é outro evento (item 13 cobre o trecho Jundiaí/Cajamar, mas sem a vítima).",
+   "gravidade_primeiro_leitor": 5
   }
  },
  {
@@ -2817,7 +2828,7 @@
   "resumo": "Chuva forte em 16/12 causou alagamentos em vários bairros de Niterói e alagou o plenário da Câmara, e a cidade entrou em estágio 3 de alerta às 17h05. Mais de mil agentes atuam nas ruas e, segundo as notícias, não houve ocorrência grave registrada até o fechamento.",
   "titulo": "Chuva alaga ruas e plenário da Câmara em Niterói (RJ)",
   "primeiro_visto_em": "2026-12-16T19:30:07-03:00",
-  "atualizado_em": "2026-12-16T20:34:38-03:00",
+  "atualizado_em": "2026-12-16T21:34:00-03:00",
   "fontes": [
    {
     "id": "1ef2b1972490",
@@ -2839,6 +2850,17 @@
     "publicado_rss": "2026-12-16T23:17:46+00:00",
     "visto_em": "2026-12-16T20:30:06-03:00",
     "evidencia": "Em Paty do Alferes, três famílias ficaram desabrigadas, nos bairros Caetés, Grotão e Monte de Alegre, segundo a Defesa Civil municipal.",
+    "tem_texto": true
+   },
+   {
+    "id": "37a5149c2ada",
+    "titulo": "O dia em Niterói não foi fácil...",
+    "veiculo": "Cidade de Niterói",
+    "site": "https://cidadedeniteroi.com",
+    "url": "https://cidadedeniteroi.com/cidades/o-dia-em-niteroi-nao-foi-facil/",
+    "publicado_rss": "2026-12-16T23:59:54+00:00",
+    "visto_em": "2026-12-16T21:30:06-03:00",
+    "evidencia": "A tempestade que atingiu Niterói no final da tarde desta quarta-feira (16) transformou o horário de retorno para casa em um verdadeiro caos para milhares de moradores.",
     "tem_texto": true
    }
   ],
@@ -2900,6 +2922,58 @@
    "publicar": true,
    "motivo": "O texto relata fato real e atual: o Rio Uruguai está acima da cota de atenção em Uruguaiana (7,03 m, medição de 16/12) e em situação de inundação em São Borja (10,58 m, 1,58 m acima da cota de 9 m), ainda em elevação. Há impacto concreto, mas sem desabrigados, mortes ou decreto, o que sustenta gravidade 3 e não 4.",
    "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "d8f1188c4c01",
+  "chave": "cheia|3550001",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "São Luiz do Paraitinga",
+  "uf": "SP",
+  "cod_ibge": "3550001",
+  "lat": -23.2401,
+  "lon": -45.2538,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Paraitinga",
+  "data_evento": "2026-12-16",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Temporal de quarta-feira (16) provocou alagamentos em vias urbanas, quedas de taludes e deslizamentos em estradas rurais e extravasamento do Rio Paraitinga. Não há registro de residências atingidas até o momento.",
+  "titulo": "Chuva causa alagamentos, deslizamentos e extravasamento do Rio Paraitinga em São Luiz do Paraitinga (SP)",
+  "primeiro_visto_em": "2026-12-16T21:30:06-03:00",
+  "atualizado_em": "2026-12-16T21:33:21-03:00",
+  "fontes": [
+   {
+    "id": "7be851b3b723",
+    "titulo": "Chuvas provocam alagamentos, deslizamentos e extravasamento do Rio Paraitinga em São Luiz do Paraitinga",
+    "veiculo": "T7news",
+    "site": "https://t7news.com.br",
+    "url": "https://t7news.com.br/noticia/chuvas-provocam-alagamentos-deslizamentos-e-extravasamento-do-rio-paraitinga-em-sao-luiz-do-paraitinga",
+    "publicado_rss": "2026-12-17T00:14:00+00:00",
+    "visto_em": "2026-12-16T21:30:06-03:00",
+    "evidencia": "Até o momento, não há registro de residências atingidas.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-16T21:34:15-03:00",
+   "publicar": true,
+   "motivo": "O texto descreve fatos ocorridos em 16/12/2026 em São Luiz do Paraitinga (SP): alagamentos, quedas de taludes e deslizamentos em estradas rurais e extravasamento do Rio Paraitinga. Há impacto local sem residências atingidas, o que corresponde à gravidade 3. Não é o mesmo evento de nenhum item da lista, que não traz São Luiz do Paraitinga.",
+   "gravidade_primeiro_leitor": 3
   }
  }
 ]
