@@ -363,7 +363,7 @@
   "resumo": "Chuva na madrugada de 18/12 provocou alagamentos, transbordamento de rios e córregos e danos a casas e vias em Alegre, Cachoeiro de Itapemirim, Guaçuí, Ibitirama e Jerônimo Monteiro. Em Jerônimo Monteiro o rio subiu 4,30 m e atingiu a cota máxima; em Guaçuí foram registrados 83 mm de chuva.",
   "titulo": "Chuva forte causa alagamentos e transbordamento de rios no Sul do ES",
   "primeiro_visto_em": "2026-12-18T09:00:06-03:00",
-  "atualizado_em": "2026-12-18T17:34:49-03:00",
+  "atualizado_em": "2026-12-18T18:03:36-03:00",
   "fontes": [
    {
     "id": "892e29c77d41",
@@ -538,6 +538,17 @@
     "url": "https://aquinoticias.com/2026/12/cachoeiro-tem-158-desalojados-e-desabrigados-apos-fortes-chuvas/",
     "publicado_rss": "2026-12-18T20:27:27+00:00",
     "visto_em": "2026-12-18T17:30:07-03:00",
+    "evidencia": "As fortes chuvas que atingiram Cachoeiro de Itapemirim deixaram 158 pessoas desalojadas ou desabrigadas.",
+    "tem_texto": true
+   },
+   {
+    "id": "12c5a7299b7e",
+    "titulo": "Chuvas deixam 158 pessoas fora de casa em Cachoeiro",
+    "veiculo": "Folha do ES",
+    "site": "https://folhadoes.com",
+    "url": "https://folhadoes.com/chuvas-deixam-158-pessoas-fora-de-casa-em-cachoeiro/",
+    "publicado_rss": "2026-12-18T20:43:24+00:00",
+    "visto_em": "2026-12-18T18:00:08-03:00",
     "evidencia": "As fortes chuvas que atingiram Cachoeiro de Itapemirim deixaram 158 pessoas desalojadas ou desabrigadas.",
     "tem_texto": true
    }
@@ -1724,7 +1735,7 @@
   "resumo": "Chuva forte na tarde de 18/12 causou enxurrada que arrastou um motoboy em Ceilândia e deixou carros ilhados em ruas alagadas em Samambaia e no Recanto das Emas. O motoboy aparenta não ter se ferido e não há informação de feridos.",
   "titulo": "Enxurrada arrasta motoboy e ilha carros durante temporal no DF",
   "primeiro_visto_em": "2026-12-18T17:00:06-03:00",
-  "atualizado_em": "2026-12-18T17:04:18-03:00",
+  "atualizado_em": "2026-12-18T18:04:06-03:00",
   "fontes": [
    {
     "id": "d77a104b1f78",
@@ -1736,6 +1747,17 @@
     "visto_em": "2026-12-18T17:00:06-03:00",
     "evidencia": "Ainda não há informações sobre feridos.",
     "tem_texto": true
+   },
+   {
+    "id": "6b29394499a4",
+    "titulo": "Temporal no Distrito Federal alaga ruas, arrasta motoboy e deixa carros ilhados",
+    "veiculo": "Diário Goianiense",
+    "site": "https://www.diariogoianiense.com.br",
+    "url": "https://www.diariogoianiense.com.br/noticia/temporal-no-distrito-federal-alaga-ruas-arrasta-motoboy-e-deixa-carros-ilhados",
+    "publicado_rss": "2026-12-18T20:01:00+00:00",
+    "visto_em": "2026-12-18T18:00:08-03:00",
+    "evidencia": "Uma enxurrada arrastou um motoboy no P Norte, em Ceilândia (DF), e deixou vários carros ilhados devido ao alto nível de água em ruas alagadas em Samambaia (DF).",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -1744,7 +1766,13 @@
    "publicar": true,
    "motivo": "O texto relata fato ocorrido hoje (18/12) no DF: enxurrada arrastou um motoboy em Ceilândia e carros ficaram ilhados em ruas alagadas em Samambaia e no Recanto das Emas. O impacto é local, sem vítimas confirmadas. Os eventos publicados de 14/12 e 17/12 são outros temporais, em outras datas.",
    "gravidade_primeiro_leitor": 3
-  }
+  },
+  "chaves_extras": [
+   "cheia|DF|samambaia"
+  ],
+  "outros_locais": [
+   "Samambaia"
+  ]
  },
  {
   "id": "00e6e9cc850f",
@@ -1951,6 +1979,58 @@
    "em": "2026-12-18T17:35:46-03:00",
    "publicar": true,
    "motivo": "O texto relata fato ocorrido hoje (18/12/2026) em Marechal Cândido Rondon (PR): vazamento de óleo vegetal atingiu o manancial e a captação foi suspensa. Enquadra-se em contaminação de manancial/colapso de captação. O impacto no abastecimento ainda está em avaliação e o rodízio é apenas possibilidade, então a gravidade fica em 3 e não em 4.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "1938b5cee274",
+  "chave": "decreto|4100509",
+  "secao": "desastres",
+  "tipo_evento": "decreto_emergencia_calamidade",
+  "municipio": "Altônia",
+  "uf": "PR",
+  "cod_ibge": "4100509",
+  "lat": -23.9026,
+  "lon": -53.9488,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Paraná",
+  "data_evento": "2026-12-17",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "situacao_de_emergencia",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "imediata",
+  "resumo": "A cheia do Rio Paraná inundou uma lanchonete no Balneário de Vila Yara, em Altônia. A prefeitura decretou situação de emergência em 17/12, com vigência de 180 dias, por danos a estradas, pontes, vias, residências e prédios públicos.",
+  "titulo": "Altônia (PR) decreta situação de emergência e cheia do Rio Paraná inunda balneário",
+  "primeiro_visto_em": "2026-12-18T18:00:08-03:00",
+  "atualizado_em": "2026-12-18T18:03:23-03:00",
+  "fontes": [
+   {
+    "id": "9c52e3e8abe0",
+    "titulo": "Enchete do Rio Paraná inunda lanchonete no Balneário de Vila Yara, em Altônia",
+    "veiculo": "OBemdito",
+    "site": "https://obemdito.com.br",
+    "url": "https://obemdito.com.br/noticia/482801/enchete-no-rio-parana-inunda-lanchonete-no-balneario-de-vila-yara-em-altonia",
+    "publicado_rss": "2026-12-18T20:29:00+00:00",
+    "visto_em": "2026-12-18T18:00:08-03:00",
+    "evidencia": "Por meio do Decreto nº 221/2026, de 17 de dezembro, a Prefeitura Municipal declarou Situação de Emergência nas áreas afetadas pelos temporais.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-18T18:04:03-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta fato real e atual: cheia do Rio Paraná inundou estabelecimento em Altônia e a prefeitura decretou situação de emergência (Decreto nº 221/2026, de 17/12) por danos a estradas, pontes e residências. É um acontecimento distinto dos eventos listados, que tratam de outros municípios ou de outros fatos.",
    "gravidade_primeiro_leitor": 4
   }
  }
