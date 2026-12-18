@@ -363,7 +363,7 @@
   "resumo": "Chuva na madrugada de 18/12 provocou alagamentos, transbordamento de rios e córregos e danos a casas e vias em Alegre, Cachoeiro de Itapemirim, Guaçuí, Ibitirama e Jerônimo Monteiro. Em Jerônimo Monteiro o rio subiu 4,30 m e atingiu a cota máxima; em Guaçuí foram registrados 83 mm de chuva.",
   "titulo": "Chuva forte causa alagamentos e transbordamento de rios no Sul do ES",
   "primeiro_visto_em": "2026-12-18T09:00:06-03:00",
-  "atualizado_em": "2026-12-18T13:33:44-03:00",
+  "atualizado_em": "2026-12-18T14:04:18-03:00",
   "fontes": [
    {
     "id": "892e29c77d41",
@@ -507,6 +507,17 @@
     "visto_em": "2026-12-18T13:30:05-03:00",
     "evidencia": "As fortes chuvas que atingiram a região do Caparaó Capixaba, na madrugada desta sexta-feira (18), provocaram alagamentos, transbordamento de rios, desabamento de muro e danos a vias públicas nos municípios de Alegre, Guaçuí e Divino de São Lourenço.",
     "tem_texto": true
+   },
+   {
+    "id": "163e958a7d8f",
+    "titulo": "Temporal deixa municípios do Sul do ES em alerta; Alegre tem 114 desalojados",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/es/espirito-santo/videos-es1-regional/video/temporal-deixa-municipios-do-sul-do-es-em-alerta-alegre-tem-114-desalojados-15345939.ghtml",
+    "publicado_rss": "2026-12-18T16:45:21+00:00",
+    "visto_em": "2026-12-18T14:00:06-03:00",
+    "evidencia": "Temporal deixa municípios do Sul do ES em alerta; Alegre tem 114 desalojados",
+    "tem_texto": false
    }
   ],
   "status": "publicado",
@@ -1261,6 +1272,110 @@
    "em": "2026-12-18T13:35:42-03:00",
    "publicar": true,
    "motivo": "O texto relata fato real e atual: captação do Rio Arroio Fundo interrompida por evento ambiental, com medidas emergenciais do SAAE e pedido de uso essencial da água. Município e UF não aparecem, mas a interrupção de captação se enquadra em abastecimento. Não há informação sobre falta de água já instalada nem sobre o alcance (cidade inteira ou parte), então a gravidade fica em 3 e não em 4.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "bbcf8bb9ac36",
+  "chave": "deslizamento|3119906",
+  "secao": "desastres",
+  "tipo_evento": "deslizamento",
+  "municipio": "Córrego do Bom Jesus",
+  "uf": "MG",
+  "cod_ibge": "3119906",
+  "lat": -22.6345,
+  "lon": -45.9932,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-17",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 6,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "imediata",
+  "resumo": "Temporal na tarde de 17/12 causou deslizamentos, alagamentos e queda de 145 árvores em Córrego do Bom Jesus. Seis pessoas ficaram desabrigadas, 55 foram afetadas e quatro bairros rurais seguiam isolados; a prefeitura informou que vai decretar situação de emergência.",
+  "titulo": "Temporal causa deslizamentos e deixa seis desabrigados em Córrego do Bom Jesus (MG)",
+  "primeiro_visto_em": "2026-12-18T14:00:06-03:00",
+  "atualizado_em": "2026-12-18T14:03:33-03:00",
+  "fontes": [
+   {
+    "id": "8c239e9cb78a",
+    "titulo": "Temporal deixa desabrigados, derruba 145 árvores e isola bairros em Córrego do Bom Jesus",
+    "veiculo": "Terra do Mandu",
+    "site": "https://terradomandu.com.br",
+    "url": "https://terradomandu.com.br/index.php/2026/12/18/temporal-deixa-desabrigados-derruba-145-arvores-e-isola-bairros-em-corrego-do-bom-jesus/",
+    "publicado_rss": "2026-12-18T16:52:01+00:00",
+    "visto_em": "2026-12-18T14:00:06-03:00",
+    "evidencia": "Seis pessoas ficaram desabrigadas devido ao risco de desabamento, enquanto mais de 20 famílias e 55 pessoas foram afetadas pelo temporal.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-18T14:04:47-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta um evento real e recente (temporal em 17/12, notícia de 18/12) em Córrego do Bom Jesus (MG): deslizamentos, alagamentos, seis desabrigados, 55 pessoas afetadas e quatro bairros rurais isolados. O decreto de situação de emergência ainda é só anúncio da prefeitura, mas há desabrigados, o que sustenta gravidade 4. Não é o mesmo acontecimento de nenhum evento já publicado, pois o município é outro.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "1740db6326bc",
+  "chave": "agua|4114609",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Marechal Cândido Rondon",
+  "uf": "PR",
+  "cod_ibge": "4114609",
+  "lat": -24.5715,
+  "lon": -54.1369,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Arroio Fundo",
+  "data_evento": "2026-12-18",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "O SAAE de Marechal Cândido Rondon interrompeu temporariamente a captação no Rio Arroio Fundo após um grave evento ambiental e pediu que a população economize água para evitar o desabastecimento. A autarquia adotou ações emergenciais e não informa quando a captação será normalizada.",
+  "titulo": "Captação no Rio Arroio Fundo é interrompida em Marechal Cândido Rondon (PR)",
+  "primeiro_visto_em": "2026-12-18T14:00:06-03:00",
+  "atualizado_em": "2026-12-18T14:04:43-03:00",
+  "fontes": [
+   {
+    "id": "6d184331bed7",
+    "titulo": "Após grave evento ambiental, captação no Rio Arroio Fundo é interrompida e SAAE pede economia de água em Marechal Rondon",
+    "veiculo": "Aqui Agora",
+    "site": "https://www.aquiagora.net",
+    "url": "https://www.aquiagora.net/noticias/ver/171498/Apos_grave_evento_ambiental._captacao_no_Rio_Arroio_Fundo_e_interrompida_e_SAAE_pede_economia_de_agua_em_Marechal_Rondon",
+    "publicado_rss": "2026-12-18T16:55:05+00:00",
+    "visto_em": "2026-12-18T14:00:06-03:00",
+    "evidencia": "A medida foi tomada após a captação de água do Rio Arroio Fundo precisar ser temporariamente interrompida em razão de um grave evento ambiental registrado no local.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-18T14:04:54-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato atual (18/12/2026) no Brasil: captação no Rio Arroio Fundo interrompida por evento ambiental e pedido oficial do SAAE de economia de água para evitar desabastecimento. Porém não há falta de água confirmada nem racionamento em vigor, e a natureza do evento ambiental não é detalhada; por isso gravidade 3, não 4. Evento distinto dos já publicados, que tratam de chuvas e cheias.",
    "gravidade_primeiro_leitor": 4
   }
  }
