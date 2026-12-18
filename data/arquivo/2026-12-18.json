@@ -354,16 +354,16 @@
    "rompimento_de_barragem": false,
    "risco_de_rompimento": false,
    "evacuacao": false,
-   "cota": "nao_informada",
+   "cota": "alerta",
    "abastecimento_interrompido": false,
-   "alerta": "aviso_meteorologico"
+   "alerta": "nenhum"
   },
   "gravidade": 3,
   "urgencia": "imediata",
-  "resumo": "Chuva forte alagou ruas e deixou veículos parcialmente encobertos em Guaçuí e Cachoeiro de Itapemirim na madrugada de 18/12. Bombeiros, Defesa Civil e Prefeitura atuaram em Guaçuí, e os moradores foram orientados a não permanecer em áreas de risco.",
-  "titulo": "Chuva forte causa alagamentos em Guaçuí e Cachoeiro de Itapemirim (ES)",
+  "resumo": "Chuva na madrugada de 18/12 provocou alagamentos, transbordamento de rios e córregos e danos a casas e vias em Alegre, Cachoeiro de Itapemirim, Guaçuí, Ibitirama e Jerônimo Monteiro. Em Jerônimo Monteiro o rio subiu 4,30 m e atingiu a cota máxima; em Guaçuí foram registrados 83 mm de chuva.",
+  "titulo": "Chuva forte causa alagamentos e transbordamento de rios no Sul do ES",
   "primeiro_visto_em": "2026-12-18T09:00:06-03:00",
-  "atualizado_em": "2026-12-18T09:35:14-03:00",
+  "atualizado_em": "2026-12-18T10:05:57-03:00",
   "fontes": [
    {
     "id": "892e29c77d41",
@@ -386,14 +386,25 @@
     "visto_em": "2026-12-18T09:30:04-03:00",
     "evidencia": "As fortes chuvas registradas na madrugada e na manhã desta sexta-feira (18) provocaram alagamentos, transbordamentos de rios e córregos e danos em residências e vias públicas em municípios do Sul do Espírito Santo.",
     "tem_texto": true
+   },
+   {
+    "id": "1252a3f5e991",
+    "titulo": "Chuva forte nesta madrugada provoca alagamentos, transbordamentos e estragos no ES",
+    "veiculo": "www.noroestenews.com",
+    "site": "http://www.noroestenews.com",
+    "url": "http://www.noroestenews.com/2026/12/chuva-forte-nesta-madrugada-provoca.html",
+    "publicado_rss": "2026-12-18T12:44:00+00:00",
+    "visto_em": "2026-12-18T10:00:08-03:00",
+    "evidencia": "Em Jerônimo Monteiro, o rio subiu 4,30 metros e atingiu a cota máxima na manhã desta sexta-feira, conforme informações divulgadas pela Defesa Civil.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-18T09:05:52-03:00",
+   "em": "2026-12-18T10:06:31-03:00",
    "publicar": true,
-   "motivo": "O texto relata alagamentos já ocorridos na madrugada de 18/12/2026 em Guaçuí e Cachoeiro de Itapemirim (ES), com ruas tomadas pela água, veículos encobertos e atuação de Bombeiros e Defesa Civil. É fato real, atual e no Brasil, com impacto local. Os avisos do Inmet são só contexto. Não há vítimas, desabrigados nem decreto, então a gravidade é 3. Não é o mesmo evento da adutora em Vitória.",
-   "gravidade_primeiro_leitor": 3
+   "motivo": "Os textos relatam fato ocorrido em 18/12/2026 no Sul do ES: alagamentos, transbordamento de rios e córregos, casas atingidas, queda de muro, deslizamento e rio na cota máxima em Jerônimo Monteiro. Não há mortes, desabrigados nem decreto, e a Defesa Civil de Ibitirama diz que não há desalojados. O impacto é local, então a gravidade é 3, abaixo dos 4 da ficha. Não é o mesmo evento do item 1, que trata de rompimento de adutora em Vitória.",
+   "gravidade_primeiro_leitor": 4
   },
   "chaves_extras": [
    "cheia|3200201"
@@ -556,6 +567,58 @@
    "publicar": true,
    "motivo": "O texto, de 18/12, relata como em curso alagamentos no sul de MS, pontes destruídas e 32 trechos de rodovias interditados no último boletim, com cidades ainda com grande volume de água acumulada. É evento real no Brasil e atual. Não há decreto, mortes ou desabrigados no texto, e o risco de desabastecimento é só citado, então a gravidade 4 do primeiro leitor é exagerada. É um desdobramento do mesmo quadro de chuvas já publicado nos eventos 3 e 13, mas é um balanço regional sem município específico, então não indico duplicata exata.",
    "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "b962e5c09a35",
+  "chave": "cheia|3170206",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Uberlândia",
+  "uf": "MG",
+  "cod_ibge": "3170206",
+  "lat": -19.0278,
+  "lon": -48.3317,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-17",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Chuva forte na quinta-feira (17) alagou ruas de Uberlândia, principalmente na região sul, e um carro ficou praticamente submerso. A notícia não informa vítimas nem desalojados.",
+  "titulo": "Chuva forte causa alagamentos na região sul de Uberlândia (MG)",
+  "primeiro_visto_em": "2026-12-18T10:00:08-03:00",
+  "atualizado_em": "2026-12-18T10:06:03-03:00",
+  "fontes": [
+   {
+    "id": "d6b3d84c345f",
+    "titulo": "Nuvem em forma de funil é registrada no céu de Uberlândia; chuva forte causa alagamentos",
+    "veiculo": "V9 Vitoriosa",
+    "site": "https://v9vitoriosa.com.br",
+    "url": "https://v9vitoriosa.com.br/nuvem-em-forma-de-funil-e-registrada-no-ceu-de-uberlandia-chuva-forte-causa-alagamentos",
+    "publicado_rss": "2026-12-18T12:46:52+00:00",
+    "visto_em": "2026-12-18T10:00:08-03:00",
+    "evidencia": "A chuva forte deixou ruas alagadas, motoristas surpreendidos e pedestres enfrentando a força da água.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-18T10:06:34-03:00",
+   "publicar": true,
+   "motivo": "A notícia, de 18/12, descreve alagamentos ocorridos em 17/12 em Uberlândia (MG), com carro praticamente submerso. O fato é real, recente e no Brasil, com impacto local sem vítimas, desabrigados ou decreto, o que dá gravidade 3. A nuvem em funil é só curiosidade e não causou danos. É um evento distinto do nº 5 (queda de postes em 15/12).",
+   "gravidade_primeiro_leitor": 3
   }
  }
 ]
