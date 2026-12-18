@@ -300,7 +300,7 @@
   "resumo": "A Prefeitura de Crissiumal publicou o Decreto nº 254/2026, de situação de emergência nível II, após chuva estimada em cerca de 290 mm entre 13 e 14 de dezembro. O texto cita transbordamento de rios e arroios, 3 pontes destruídas, danos em 2.430 km de estradas e cerca de 14 mil pessoas atingidas.",
   "titulo": "Crissiumal (RS) decreta situação de emergência após temporal",
   "primeiro_visto_em": "2026-12-18T08:30:05-03:00",
-  "atualizado_em": "2026-12-18T08:34:47-03:00",
+  "atualizado_em": "2026-12-18T09:34:09-03:00",
   "fontes": [
    {
     "id": "f965430500ee",
@@ -311,6 +311,17 @@
     "publicado_rss": "2026-12-18T11:13:30+00:00",
     "visto_em": "2026-12-18T08:30:05-03:00",
     "evidencia": "A Prefeitura de Crissiumal publicou o Decreto nº 254/2026, declarando Situação de Emergência (intensidade Nível II) em decorrência de uma tempestade local/convectiva com chuvas intensas",
+    "tem_texto": true
+   },
+   {
+    "id": "944bcdab36d4",
+    "titulo": "CRISSIUMAL DECRETA SITUAÇÃO DE EMERGÊNCIA NÍVEL II APÓS TEMPORAL COM CHUVA EXCESSIVA",
+    "veiculo": "Portela Online",
+    "site": "https://portelaonline.com.br",
+    "url": "https://portelaonline.com.br/noticia/1635/crissiumal-decreta-situacao-de-emergencia-nivel-ii-apos-temporal-com-chuva-excessiva",
+    "publicado_rss": "2026-12-18T12:18:31+00:00",
+    "visto_em": "2026-12-18T09:30:04-03:00",
+    "evidencia": "O município de Crissiumal decretou situação de emergência de intensidade nível II por causa do temporal com chuvas intensas que atingiu a cidade entre os dias 11 e 15 de dezembro.",
     "tem_texto": true
    }
   ],
@@ -352,7 +363,7 @@
   "resumo": "Chuva forte alagou ruas e deixou veículos parcialmente encobertos em Guaçuí e Cachoeiro de Itapemirim na madrugada de 18/12. Bombeiros, Defesa Civil e Prefeitura atuaram em Guaçuí, e os moradores foram orientados a não permanecer em áreas de risco.",
   "titulo": "Chuva forte causa alagamentos em Guaçuí e Cachoeiro de Itapemirim (ES)",
   "primeiro_visto_em": "2026-12-18T09:00:06-03:00",
-  "atualizado_em": "2026-12-18T09:04:57-03:00",
+  "atualizado_em": "2026-12-18T09:35:14-03:00",
   "fontes": [
    {
     "id": "892e29c77d41",
@@ -364,6 +375,17 @@
     "visto_em": "2026-12-18T09:00:06-03:00",
     "evidencia": "A chuva forte provocou alagamentos no interior do Espírito Santo, principalmente nos municípios de Guaçuí e Cachoeiro de Itapemirim, no Sul do Estado.",
     "tem_texto": true
+   },
+   {
+    "id": "d3d5465ffea3",
+    "titulo": "Chuva forte provoca alagamentos, transbordamentos e estragos no Sul do ES",
+    "veiculo": "A Gazeta",
+    "site": "https://www.agazeta.com.br",
+    "url": "https://www.agazeta.com.br/es/cotidiano/chuva-forte-provoca-alagamentos-transbordamentos-e-estragos-no-sul-do-es-1226",
+    "publicado_rss": "2026-12-18T12:17:00+00:00",
+    "visto_em": "2026-12-18T09:30:04-03:00",
+    "evidencia": "As fortes chuvas registradas na madrugada e na manhã desta sexta-feira (18) provocaram alagamentos, transbordamentos de rios e córregos e danos em residências e vias públicas em municípios do Sul do Espírito Santo.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -372,7 +394,13 @@
    "publicar": true,
    "motivo": "O texto relata alagamentos já ocorridos na madrugada de 18/12/2026 em Guaçuí e Cachoeiro de Itapemirim (ES), com ruas tomadas pela água, veículos encobertos e atuação de Bombeiros e Defesa Civil. É fato real, atual e no Brasil, com impacto local. Os avisos do Inmet são só contexto. Não há vítimas, desabrigados nem decreto, então a gravidade é 3. Não é o mesmo evento da adutora em Vitória.",
    "gravidade_primeiro_leitor": 3
-  }
+  },
+  "chaves_extras": [
+   "cheia|3200201"
+  ],
+  "outros_locais": [
+   "Alegre"
+  ]
  },
  {
   "id": "ceeac0d78c9a",
@@ -423,6 +451,110 @@
    "em": "2026-12-18T09:05:55-03:00",
    "publicar": true,
    "motivo": "O texto afirma que a prefeitura de Barra do Piraí decretou situação de emergência por causa das fortes chuvas, e as aulas foram suspensas em 18/12. É decreto de emergência por causa natural, dentro da rubrica, e recente. Está ligado ao temporal de 15 a 17/12 já publicado na cidade, mas o decreto é um fato novo e distinto das ocorrências anteriores (alagamento e morte).",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "05a771b48a8a",
+  "chave": "cheia|3172004",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Visconde do Rio Branco",
+  "uf": "MG",
+  "cod_ibge": "3172004",
+  "lat": -21.0116,
+  "lon": -42.84,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-17",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 3,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "risco_localizado"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Enxurrada derrubou um muro sobre uma casa em Visconde do Rio Branco na noite de 17/12 e deixou três pessoas desalojadas, com quedas de árvores e alagamentos na Avenida São João Batista. Em Guiricema, choveu cerca de 50 mm em 15 minutos e ruas ficaram alagadas, sem transbordamento do Rio dos Bagres.",
+  "titulo": "Enxurrada desaloja família e alaga ruas em Visconde do Rio Branco (MG)",
+  "primeiro_visto_em": "2026-12-18T09:30:04-03:00",
+  "atualizado_em": "2026-12-18T09:33:35-03:00",
+  "fontes": [
+   {
+    "id": "c7dadc4c0364",
+    "titulo": "VÍDEO: Temporal deixa família desalojada e provoca alagamentos em cidades da Zona da Mata",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/18/video-temporal-deixa-familia-desalojada-e-provoca-alagamentos-em-cidades-da-zona-da-mata.ghtml",
+    "publicado_rss": "2026-12-18T12:16:11+00:00",
+    "visto_em": "2026-12-18T09:30:04-03:00",
+    "evidencia": "Uma família de três pessoas ficou desalojada em Visconde do Rio Branco após uma enxurrada derrubar um muro e a estrutura atingir a casa onde morava, na noite de quinta-feira (17).",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-18T09:35:17-03:00",
+   "publicar": true,
+   "motivo": "Fato real e recente (noite de 17/12) no Brasil: enxurrada com família desalojada e alagamentos em Visconde do Rio Branco e Guiricema, conforme Defesa Civil e Cemaden. Impacto local, sem mortes, decreto ou transbordamento de rio; gravidade 3, não 4. Não é o mesmo acontecimento de nenhum evento já publicado.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "bb52e92247df",
+  "chave": "cheia|5004502",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Itaporã",
+  "uf": "MS",
+  "cod_ibge": "5004502",
+  "lat": -22.0054,
+  "lon": -54.8735,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-18",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "O último boletim aponta 32 trechos de rodovias interditados no sul de Mato Grosso do Sul (27 estaduais e 5 federais), com pontes destruídas. Itaporã, Dourados, Fátima do Sul e municípios da fronteira ainda têm grande volume de água acumulada.",
+  "titulo": "Alagamentos mantêm 32 trechos de rodovias interditados no sul de MS",
+  "primeiro_visto_em": "2026-12-18T09:30:04-03:00",
+  "atualizado_em": "2026-12-18T09:33:49-03:00",
+  "fontes": [
+   {
+    "id": "d101b8727b14",
+    "titulo": "Imagens mostram dimensão dos alagamentos e MS segue com 32 trechos de rodovias bloqueados",
+    "veiculo": "O Jacaré",
+    "site": "https://www.ojacare.com.br",
+    "url": "https://www.ojacare.com.br/2026/12/18/imagens-mostram-dimensao-dos-alagamentos-e-ms-segue-com-32-trechos-de-rodovias-bloqueados/",
+    "publicado_rss": "2026-12-18T12:26:38+00:00",
+    "visto_em": "2026-12-18T09:30:04-03:00",
+    "evidencia": "Faltando apenas uma semana para o Natal, a situação da região sul de Mato Grosso do Sul ainda é de cidades alagas, pontes destruídas, rodovias interditadas e risco de desabastecimento.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-18T09:35:21-03:00",
+   "publicar": true,
+   "motivo": "O texto, de 18/12, relata como em curso alagamentos no sul de MS, pontes destruídas e 32 trechos de rodovias interditados no último boletim, com cidades ainda com grande volume de água acumulada. É evento real no Brasil e atual. Não há decreto, mortes ou desabrigados no texto, e o risco de desabastecimento é só citado, então a gravidade 4 do primeiro leitor é exagerada. É um desdobramento do mesmo quadro de chuvas já publicado nos eventos 3 e 13, mas é um balanço regional sem município específico, então não indico duplicata exata.",
    "gravidade_primeiro_leitor": 4
   }
  }
