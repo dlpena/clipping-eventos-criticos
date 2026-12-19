@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T19:04:51-03:00",
+ "gerado_em": "2026-12-19T19:34:08-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -13427,53 +13427,6 @@
    ]
   },
   {
-   "id": "e82c27ff492c",
-   "secao": "desastres",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Paraíba chega a 123 municípios em emergência por estiagem",
-   "resumo": "A Paraíba chega a 123 municípios em situação de emergência por estiagem, cerca de 55% dos 223 do estado. Serra Branca, no Cariri, foi a mais recente a integrar a lista.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Serra Branca",
-   "uf": "PB",
-   "cod_ibge": "2515500",
-   "lat": -7.5353,
-   "lon": -36.7079,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-16",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-16T19:00:06-03:00",
-   "atualizado_em": "2026-12-16T19:06:45-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Paraíba chega a 123 municípios em situação de emergência por causa da estiagem - Cotidiano - Notícia",
-     "veiculo": "Portal Ponto PB",
-     "url": "https://www.pontopb.com.br/noticia/cotidiano-1778039863/paraiba-chega-a-123-municipios-em-situacao-de-emergencia-por-causa-da-estiagem.html",
-     "publicado_rss": "2026-12-16T21:39:00+00:00",
-     "visto_em": "2026-12-16T19:00:06-03:00",
-     "evidencia": "O levantamento indica que aproximadamente 55% dos 223 municípios paraibanos estão nessa condição."
-    }
-   ]
-  },
-  {
    "id": "432f341a7f48",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -13502,14 +13455,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-19T08:00:05-03:00",
-   "atualizado_em": "2026-12-19T19:04:47-03:00",
+   "atualizado_em": "2026-12-19T19:33:53-03:00",
    "outros_locais": null,
-   "n_fontes": 9,
+   "n_fontes": 10,
    "n_veiculos": 5,
    "fonte_unica": false,
-   "com_evidencia": 9,
-   "com_texto": 9,
+   "com_evidencia": 10,
+   "com_texto": 10,
    "fontes": [
+    {
+     "titulo": "PRE confirma interdição da ponte entre Borrazópolis e Kaloré",
+     "veiculo": "Nova Era News",
+     "url": "https://novaeranews.com.br/pre-confirma-interdicao-da-ponte-entre-borrazopolis-e-kalore/",
+     "publicado_rss": "2026-12-19T21:59:00+00:00",
+     "visto_em": "2026-12-19T19:30:06-03:00",
+     "evidencia": "em decorrência do transbordamento do Rio Bom, a ponte que interliga os municípios de Borrazópolis e Kaloré foi temporariamente interditada neste sábado (19)."
+    },
     {
      "titulo": "Polícia Rodoviária confirmou interdição da ponte entre Borrazópolis e Rio Bom",
      "veiculo": "blog do berimbau",
@@ -13585,20 +13546,20 @@
    ]
   },
   {
-   "id": "33b4de794992",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rios transbordam e interditam rodovia entre Grandes Rios e Cruzmaltina (PR)",
-   "resumo": "Chuvas no Vale do Ivaí neste sábado (19) provocaram transbordamento de rios e inundaram a rodovia entre Grandes Rios e João Vieira, distrito de Cruzmaltina, impedindo a passagem de veículos. Motoristas ficaram horas parados aguardando a água baixar.",
+   "id": "0787135adf60",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuvas e transbordamento de rios interditam dezenas de trechos de rodovias no Paraná",
+   "resumo": "O DER/PR confirmou seis novas interdições no Norte do estado neste sábado (19), causadas por transbordamento de rios e córregos, como os rios Bom e Guaimbê, e rompimento de bueiros. Trechos nas regiões Noroeste e Sudoeste seguem bloqueados ou em meia pista, e a ponte sobre o Rio do Tigre na PR-535 permanece interditada.",
    "gravidade": 3,
    "urgencia": "imediata",
-   "municipio": "Grandes Rios",
+   "municipio": null,
    "uf": "PR",
-   "cod_ibge": "4108700",
-   "lat": -24.191,
-   "lon": -51.4475,
-   "localizacao": "município",
-   "corpo_hidrico": null,
+   "cod_ibge": null,
+   "lat": -24.3857,
+   "lon": -51.8747,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Rio Bom, Rio Guaimbê, Rio Lajeado, Rio do Tigre",
    "data_evento": "2026-12-19",
    "indicadores": {
     "mortes": 0,
@@ -13612,54 +13573,22 @@
     "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-19T13:30:05-03:00",
-   "atualizado_em": "2026-12-19T19:04:42-03:00",
+   "primeiro_visto_em": "2026-12-19T19:30:06-03:00",
+   "atualizado_em": "2026-12-19T19:33:48-03:00",
    "outros_locais": null,
-   "n_fontes": 5,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
    "fontes": [
     {
-     "titulo": "Chuvas provocam seis interdições em rodovias estaduais no Paraná neste sábado (19)",
-     "veiculo": "Litorânea",
-     "url": "https://litoranea.fm/chuvas-provocam-seis-interdicoes-em-rodovias-estaduais-no-parana-neste-sabado-19/",
-     "publicado_rss": "2026-12-19T21:31:17+00:00",
-     "visto_em": "2026-12-19T19:00:06-03:00",
-     "evidencia": "As fortes chuvas que atingem o Paraná provocaram seis novas interdições em rodovias estaduais neste sábado (19), todas na região Norte."
-    },
-    {
-     "titulo": "Com chuvas que não param, Paraná tem seis novos pontos de interdições em rodovias",
-     "veiculo": "Bem Paraná",
-     "url": "https://www.bemparana.com.br/noticias/parana/com-chuvas-que-nao-param-parana-tem-seis-novos-pontos-de-interdicoes-em-rodovias/",
-     "publicado_rss": "2026-12-19T21:00:00+00:00",
-     "visto_em": "2026-12-19T18:30:07-03:00",
-     "evidencia": "As ocorrências envolvem transbordamentos de rios e córregos, rompimento de bueiros e quedas de árvores."
-    },
-    {
-     "titulo": "DER alerta para seis novas interdições no Vale do Ivaí após fortes chuvas",
-     "veiculo": "Nova Era News",
-     "url": "https://novaeranews.com.br/der-alerta-para-seis-novas-interdicoes-no-vale-do-ivai-apos-fortes-chuvas/",
-     "publicado_rss": "2026-12-19T20:58:00+00:00",
-     "visto_em": "2026-12-19T18:30:07-03:00",
-     "evidencia": "A medida decorre das fortes chuvas registradas, que provocaram transbordamentos de rios e córregos, rompimento de bueiros e quedas de árvores."
-    },
-    {
-     "titulo": "DER/PR alerta para seis novas interdições em rodovias neste sábado após fortes chuvas",
-     "veiculo": "Preto no Branco",
-     "url": "https://pretonobranco.com.br/noticia/15416/der-pr-alerta-para-seis-novas-interdicoes-em-rodovias-neste-sabado-apos-fortes-chuvas",
-     "publicado_rss": "2026-12-19T19:53:04+00:00",
-     "visto_em": "2026-12-19T17:00:05-03:00",
-     "evidencia": "Novas interdições – Região Norte"
-    },
-    {
-     "titulo": "Chuvas transbordam rios e bloqueiam rodovia entre Grandes Rios e Cruzmaltina",
-     "veiculo": "Nova Era News",
-     "url": "https://novaeranews.com.br/chuvas-transbordam-rios-e-bloqueiam-rodovia-entre-grandes-rios-e-cruzmaltina/",
-     "publicado_rss": "2026-12-19T16:00:00+00:00",
-     "visto_em": "2026-12-19T13:30:05-03:00",
-     "evidencia": "O temporal também derrubou árvores e levou barro para a pista."
+     "titulo": "Chuvas mantêm rodovias interditadas no Paraná e DER confirma seis novos bloqueios",
+     "veiculo": "Blog do Raoni",
+     "url": "https://blogdoraoni.com/chuvas-mantem-rodovias-interditadas-no-parana-e-der-confirma-seis-novos-bloqueios/",
+     "publicado_rss": "2026-12-19T20:37:06+00:00",
+     "visto_em": "2026-12-19T19:30:06-03:00",
+     "evidencia": "O transbordamento do Rio Bom provocou a interdição total da rodovia no km 56, entre Kaloré e Borrazópolis."
     }
    ]
   },
@@ -13692,16 +13621,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-19T08:30:05-03:00",
-   "atualizado_em": "2026-12-19T18:34:26-03:00",
+   "atualizado_em": "2026-12-19T19:33:40-03:00",
    "outros_locais": [
     "Porto Ubá"
    ],
-   "n_fontes": 12,
-   "n_veiculos": 11,
+   "n_fontes": 13,
+   "n_veiculos": 12,
    "fonte_unica": false,
-   "com_evidencia": 12,
-   "com_texto": 12,
+   "com_evidencia": 13,
+   "com_texto": 13,
    "fontes": [
+    {
+     "titulo": "DER/PR registra três novas interdições totais em rodovias estaduais após transbordamento de rios",
+     "veiculo": "OBemdito",
+     "url": "https://obemdito.com.br/noticia/482953/der-pr-registra-tres-novas-interdicoes-totais-em-rodovias-estaduais-apos-transbordamento-de-rios",
+     "publicado_rss": "2026-12-19T21:55:00+00:00",
+     "visto_em": "2026-12-19T19:30:06-03:00",
+     "evidencia": "Interdição total nos dois sentidos devido ao transbordamento do Rio Guaimbê."
+    },
     {
      "titulo": "DER/PR registra três novas interdições em rodovias após transbordamento de rios",
      "veiculo": "Portal Cantu",
@@ -13797,6 +13734,132 @@
      "publicado_rss": "2026-12-19T11:18:29+00:00",
      "visto_em": "2026-12-19T08:30:05-03:00",
      "evidencia": "Imagens registradas na manhã deste sábado, dia 19 de dezembro de 2026, revelam que o Rio Guaimbê voltou a transbordar na região do Porto Ubá, em Lidianópolis, provocando a interdição da rodovia PR-466, pouco antes do posto da Polícia Rodoviária Estadual."
+    }
+   ]
+  },
+  {
+   "id": "77c05727d857",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga avenida e deixa carro submerso em Mirandópolis (SP)",
+   "resumo": "Chuva forte na tarde de sábado (19) causou alagamento na Avenida São Paulo, em Mirandópolis, e um Volkswagen Gol ficou completamente submerso. O texto não relata vítimas nem desabrigados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Mirandópolis",
+   "uf": "SP",
+   "cod_ibge": "3530102",
+   "lat": -21.0811,
+   "lon": -51.1305,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-19",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-19T19:30:06-03:00",
+   "atualizado_em": "2026-12-19T19:33:28-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Temporal provoca alagamento e deixa carro debaixo d’água em Mirandópolis",
+     "veiculo": "RP10",
+     "url": "https://www.rp10.com.br/2026/12/temporal-provoca-alagamento-e-deixa-carro-debaixo-dagua-em-mirandopolis/",
+     "publicado_rss": "2026-12-19T21:33:00+00:00",
+     "visto_em": "2026-12-19T19:30:06-03:00",
+     "evidencia": "Um Volkswagen Gol ficou completamente submerso após um forte alagamento provocado pela chuva na tarde deste sábado (19), em Mirandópolis, na região de Araçatuba."
+    }
+   ]
+  },
+  {
+   "id": "33b4de794992",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rios transbordam e interditam rodovia entre Grandes Rios e Cruzmaltina (PR)",
+   "resumo": "Chuvas no Vale do Ivaí neste sábado (19) provocaram transbordamento de rios e inundaram a rodovia entre Grandes Rios e João Vieira, distrito de Cruzmaltina, impedindo a passagem de veículos. Motoristas ficaram horas parados aguardando a água baixar.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Grandes Rios",
+   "uf": "PR",
+   "cod_ibge": "4108700",
+   "lat": -24.191,
+   "lon": -51.4475,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-19",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-19T13:30:05-03:00",
+   "atualizado_em": "2026-12-19T19:04:42-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Chuvas provocam seis interdições em rodovias estaduais no Paraná neste sábado (19)",
+     "veiculo": "Litorânea",
+     "url": "https://litoranea.fm/chuvas-provocam-seis-interdicoes-em-rodovias-estaduais-no-parana-neste-sabado-19/",
+     "publicado_rss": "2026-12-19T21:31:17+00:00",
+     "visto_em": "2026-12-19T19:00:06-03:00",
+     "evidencia": "As fortes chuvas que atingem o Paraná provocaram seis novas interdições em rodovias estaduais neste sábado (19), todas na região Norte."
+    },
+    {
+     "titulo": "Com chuvas que não param, Paraná tem seis novos pontos de interdições em rodovias",
+     "veiculo": "Bem Paraná",
+     "url": "https://www.bemparana.com.br/noticias/parana/com-chuvas-que-nao-param-parana-tem-seis-novos-pontos-de-interdicoes-em-rodovias/",
+     "publicado_rss": "2026-12-19T21:00:00+00:00",
+     "visto_em": "2026-12-19T18:30:07-03:00",
+     "evidencia": "As ocorrências envolvem transbordamentos de rios e córregos, rompimento de bueiros e quedas de árvores."
+    },
+    {
+     "titulo": "DER alerta para seis novas interdições no Vale do Ivaí após fortes chuvas",
+     "veiculo": "Nova Era News",
+     "url": "https://novaeranews.com.br/der-alerta-para-seis-novas-interdicoes-no-vale-do-ivai-apos-fortes-chuvas/",
+     "publicado_rss": "2026-12-19T20:58:00+00:00",
+     "visto_em": "2026-12-19T18:30:07-03:00",
+     "evidencia": "A medida decorre das fortes chuvas registradas, que provocaram transbordamentos de rios e córregos, rompimento de bueiros e quedas de árvores."
+    },
+    {
+     "titulo": "DER/PR alerta para seis novas interdições em rodovias neste sábado após fortes chuvas",
+     "veiculo": "Preto no Branco",
+     "url": "https://pretonobranco.com.br/noticia/15416/der-pr-alerta-para-seis-novas-interdicoes-em-rodovias-neste-sabado-apos-fortes-chuvas",
+     "publicado_rss": "2026-12-19T19:53:04+00:00",
+     "visto_em": "2026-12-19T17:00:05-03:00",
+     "evidencia": "Novas interdições – Região Norte"
+    },
+    {
+     "titulo": "Chuvas transbordam rios e bloqueiam rodovia entre Grandes Rios e Cruzmaltina",
+     "veiculo": "Nova Era News",
+     "url": "https://novaeranews.com.br/chuvas-transbordam-rios-e-bloqueiam-rodovia-entre-grandes-rios-e-cruzmaltina/",
+     "publicado_rss": "2026-12-19T16:00:00+00:00",
+     "visto_em": "2026-12-19T13:30:05-03:00",
+     "evidencia": "O temporal também derrubou árvores e levou barro para a pista."
     }
    ]
   },
@@ -22211,6 +22274,53 @@
    ]
   },
   {
+   "id": "74f6e1a49667",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada interdita MS-384 em Antônio João (MS)",
+   "resumo": "Enxurrada avançou sobre a MS-384, entre Antônio João e Ponta Porã, neste sábado (19), e a pista foi interditada e depois liberada. O estado tinha 32 pontos de interdição em rodovias às 14h, e o prefeito pediu que moradores evitem viagens.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Antônio João",
+   "uf": "MS",
+   "cod_ibge": "5000906",
+   "lat": -22.2057,
+   "lon": -55.9696,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-19",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-19T19:30:06-03:00",
+   "atualizado_em": "2026-12-19T19:33:33-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Enxurrada toma MS-384 e prefeito alerta moradores na fronteira; veja vídeo",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/19/enxurrada-toma-ms-384-e-prefeito-alerta-moradores-na-fronteira-veja-video.html",
+     "publicado_rss": "2026-12-19T21:58:00+00:00",
+     "visto_em": "2026-12-19T19:30:06-03:00",
+     "evidencia": "A MS-384, rodovia que liga Antônio João a Ponta Porã, foi novamente interditada após o avanço das águas sobre a pista."
+    }
+   ]
+  },
+  {
    "id": "90c5fa7cbe49",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -25803,6 +25913,19 @@
   "dias": 7,
   "itens": [
    {
+    "data": "2026-12-19T22:27:32+00:00",
+    "titulo": "Acre registra seca em todo o território pelo quinto mês consecutivo e tem 26% da área em condição extrema",
+    "resumo": "A ANA divulgou a atualização do Monitor de Secas, que registrou seca em 100% do Acre e 26% da área em condição extrema em novembro de 2026.",
+    "fontes": [
+     {
+      "titulo": "Acre registra seca em todo o território pelo quinto mês consecutivo e tem 26% da área em condição extrema",
+      "veiculo": "Juruá Online",
+      "url": "https://juruaonline.com.br/acre-registra-seca-em-todo-o-territorio-pelo-quinto-mes-consecutivo-e-tem-26-da-area-em-condicao-extrema/",
+      "visto_em": "2026-12-19T19:30:06-03:00"
+     }
+    ]
+   },
+   {
     "data": "2026-12-19T20:25:26+00:00",
     "titulo": "Acre registra seca extrema em 26% do território e tem pior cenário do Brasil",
     "resumo": "A ANA divulgou, pelo Monitor de Secas, que 26% do território do Acre está em seca extrema em novembro de 2026.",
@@ -25843,6 +25966,12 @@
       "veiculo": "Tribuna do Sertão",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb296RFk1M2FUaFdwVV8zNVFHdEFIM2J4TVBfMzRqSnZURFFCSnRUUTc0TENlUm5seEdtOWhCaTdvMmZralFpcWt6WWdfaTlqVnFSb1R2TjJGVDZEXzRldWZnT0p1N1ZTTWRFSWRKYXZJeDBwS093THhiS2xwRkZWNXV6aEJ6ZG9pMnZJS0x2bnBvSHcweDhFZGYtams2RTBSeG1GdXM1YkpTNlUyMzNZdjVmQ1FBMXFVdkJTWHdXb00?oc=5",
       "visto_em": "2026-12-19T18:00:06-03:00"
+     },
+     {
+      "titulo": "Cantareira recebe em 7 dias o equivalente a 20 dias de captação",
+      "veiculo": "Jovem Pan",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWXM1aUl5Q2pvanJZdTNpQ3R1anhCR05OdmZNb0ZhVnlTSno1RllmdEc0S2pweDBOdWVxWkM0eEl2S01pNlRmLVB6LTVMLUx2ZTNQWTI1dktFRGpXMmhxdnVtamhLZk9oS1ZsUm1YOUFUTk43MVRPSm5kazVhRmk1ejhWTy1BcVUtbVdYWURCRVpkTTF2RGZySzRUaw?oc=5",
+      "visto_em": "2026-12-19T19:30:06-03:00"
      }
     ]
    },
@@ -25882,6 +26011,12 @@
       "veiculo": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-protegeu-cidades-durante-seca-diz-estudo",
       "visto_em": "2026-12-19T12:30:06-03:00"
+     },
+     {
+      "titulo": "Transposição do Velho Chico protegeu cidades durante seca, diz estudo",
+      "veiculo": "Criativa On Line",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcEZQSDQxT0p6Szh2YS1US1dWVlg0RnVPUHJfc0laaUN5czRRbWR3cjVxckkwSTFsTjRiRDVUa2FqcEp2TnBVZkRndGFkOXZkbWQzSWRpSm1HTkRGdVlNSlB5ZEwwX0NVckdUUkJlZURiUmVLZ0lJVFNmTWlBZUVyT3ZzQ0FybHFZTHlCRTB2ejZMV3ZIeXFaS09rTHpRX18y?oc=5",
+      "visto_em": "2026-12-19T19:30:06-03:00"
      }
     ]
    },
@@ -28373,43 +28508,44 @@
   ]
  },
  "contagem": {
-  "publicados": 201,
+  "publicados": 203,
   "em_acompanhamento": 31,
   "aguardando": 54
  },
  "rodada": {
-  "ultima_rodada": "2026-12-19T19:00:06-03:00",
+  "ultima_rodada": "2026-12-19T19:30:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 85,
-   "itens_unicos": 73,
+   "itens_brutos": 80,
+   "itens_unicos": 71,
    "completa": true,
-   "novos": 17,
+   "novos": 18,
    "descartes_filtro": 5
   },
   "triagem": {
    "executada": true,
-   "na_fila": 17,
-   "passaram_passo1": 7,
-   "lidas_passo2": 7,
-   "eventos_extraidos": 5,
-   "eventos_decididos": 0,
+   "na_fila": 18,
+   "passaram_passo1": 8,
+   "lidas_passo2": 8,
+   "eventos_extraidos": 6,
+   "eventos_decididos": 4,
    "pendentes": 0,
-   "ana_na_midia": 0,
+   "ana_na_midia": 1,
    "caso": 0,
-   "custo_rodada_usd": 0.004473,
-   "chamadas": 8,
+   "custo_rodada_usd": 0.049868,
+   "chamadas": 13,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.004473
+    "claude-haiku-5-5": 0.005604,
+    "claude-sonnet-5-5": 0.044264
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.7772,
-  "mes_usd": 20.2149,
+  "hoje_usd": 0.8271,
+  "mes_usd": 20.2647,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
