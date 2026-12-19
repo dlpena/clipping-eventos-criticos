@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T22:34:01-03:00",
+ "gerado_em": "2026-12-18T23:03:29-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -30727,39 +30727,40 @@
   "aguardando": 72
  },
  "rodada": {
-  "ultima_rodada": "2026-12-18T22:30:05-03:00",
+  "ultima_rodada": "2026-12-18T23:00:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
-   "buscas": 39,
-   "itens_brutos": 79,
-   "itens_unicos": 53,
-   "completa": true,
-   "novos": 15,
-   "descartes_filtro": 0
+   "buscas": 38,
+   "itens_brutos": 59,
+   "itens_unicos": 40,
+   "completa": false,
+   "novos": 6,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
-   "na_fila": 15,
-   "passaram_passo1": 7,
-   "lidas_passo2": 7,
-   "eventos_extraidos": 7,
-   "eventos_decididos": 2,
+   "na_fila": 6,
+   "passaram_passo1": 2,
+   "lidas_passo2": 2,
+   "eventos_extraidos": 1,
+   "eventos_decididos": 0,
    "pendentes": 0,
    "ana_na_midia": 0,
-   "caso": 1,
-   "custo_rodada_usd": 0.018295,
-   "chamadas": 10,
+   "caso": 0,
+   "custo_rodada_usd": 0.002512,
+   "chamadas": 3,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.005053,
-    "claude-sonnet-5-5": 0.013242
+    "claude-haiku-5-5": 0.002512
    }
   },
-  "avisos": []
+  "avisos": [
+   "busca 'acidente \"usina hidrelétrica\" OR PCH': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+  ]
  },
  "custo": {
-  "hoje_usd": 1.3177,
-  "mes_usd": 19.4328,
+  "hoje_usd": 1.3202,
+  "mes_usd": 19.4353,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
