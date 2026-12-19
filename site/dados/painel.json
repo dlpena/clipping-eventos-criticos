@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T19:34:08-03:00",
+ "gerado_em": "2026-12-19T20:04:19-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,22 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
-   "atualizado_em": "2026-12-19T19:04:28-03:00",
+   "atualizado_em": "2026-12-19T20:03:45-03:00",
    "outros_locais": [],
-   "n_fontes": 418,
+   "n_fontes": 419,
    "n_veiculos": 151,
    "fonte_unica": false,
-   "com_evidencia": 414,
-   "com_texto": 377,
+   "com_evidencia": 415,
+   "com_texto": 378,
    "fontes": [
+    {
+     "titulo": "Vento, raio e alagamentos: Chuvas intensas colocam cidade em estado de alerta",
+     "veiculo": "Bnews",
+     "url": "https://www.bnews.com.br/noticias/cidades/vento-raio-e-alagamentos-fortes-chuvas-colocam-cidade-em-estado-de-alerta.html",
+     "publicado_rss": "2026-12-19T22:21:39+00:00",
+     "visto_em": "2026-12-19T20:00:06-03:00",
+     "evidencia": "Ao menos três zonas de São Paulo, além da Marginal Tiêtê passaram pouco mais de quatro horas em estado de atenção para alagamentos, neste sábado, 19"
+    },
     {
      "titulo": "ALICE FERRAZ | Faltando poucos dias para o Natal, quando muitas famílias trocam presentes, a cidade de São Paulo parou. Foram mil quilômetros de congestionamento causados por enchentes e transbordamentos de rios e córregos. ⁣ ⁣ Para o comércio",
      "veiculo": "Instagram",
@@ -5136,6 +5144,53 @@
      "publicado_rss": "2026-12-02T17:23:06+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "O corpo da criança de cinco anos que estava desaparecida desde o último sábado (28), após ser arrastada por uma enxurrada para dentro de uma galeria de águas pluviais em Guararapes, no interior de São Paulo, foi encontrado pelo Corpo de Bombeiros nesta quarta-feira (2)."
+    }
+   ]
+  },
+  {
+   "id": "531a37249bd8",
+   "secao": "desastres",
+   "tipo_evento": "deslizamento",
+   "titulo": "Chuva derruba casas em Francisco Morato e Cotia (SP); pessoa fica soterrada",
+   "resumo": "Chuvas de 19/12 causaram o desabamento de uma casa em Francisco Morato, onde uma pessoa inconsciente ficou soterrada, e de outra em Cotia, segundo os Bombeiros. A Marginal Tietê entrou em estado de atenção para alagamentos e houve cinco quedas de árvores na capital e na região metropolitana.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Francisco Morato",
+   "uf": "SP",
+   "cod_ibge": "3516309",
+   "lat": -23.2737,
+   "lon": -46.7235,
+   "localizacao": "município",
+   "corpo_hidrico": "rio Tietê",
+   "data_evento": "2026-12-19",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-19T20:00:06-03:00",
+   "atualizado_em": "2026-12-19T20:03:20-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Marginal Tietê, centro e zonas norte e leste de São Paulo entram em estado de atenção para alagamentos",
+     "veiculo": "Termômetro da Política",
+     "url": "https://www.termometrodapolitica.com.br/geral/noticia/2026/12/19/marginal-tiete-centro-e-zonas-norte-e-leste-de-sao-paulo-entram-em-estado-de-atencao-para-alagamentos/",
+     "publicado_rss": "2026-12-19T22:51:00+00:00",
+     "visto_em": "2026-12-19T20:00:06-03:00",
+     "evidencia": "Uma casa desmoronou na rua Nilo Peçanha, segundo o Corpo de Bombeiros."
     }
    ]
   },
@@ -11297,100 +11352,6 @@
    ]
   },
   {
-   "id": "e8ab404e3489",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Vista Gaúcha (RS) decreta situação de emergência após chuva de mais de 200 mm",
-   "resumo": "A prefeitura de Vista Gaúcha decretou situação de emergência em todo o município após chuva superior a 200 mm em 14/12, que causou deslizamentos, submergiu pontes e pontilhões e invadiu residências. Rompimento de encanamentos e alagamento de poços comprometeram o fornecimento de água em várias localidades.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Vista Gaúcha",
-   "uf": null,
-   "cod_ibge": null,
-   "lat": null,
-   "lon": null,
-   "localizacao": "sem localização",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-19T18:00:06-03:00",
-   "atualizado_em": "2026-12-19T18:04:08-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Vista Gaúcha decreta situação de emergência após chuva superior a 200 milímetros",
-     "veiculo": "Sistema Província de Comunicação",
-     "url": "https://www.clicportela.com.br/noticia/185874/vista-gaucha-decreta-situacao-de-emergencia-apos-chuva-superior-a-200-milimetros",
-     "publicado_rss": "2026-12-19T20:26:20+00:00",
-     "visto_em": "2026-12-19T18:00:06-03:00",
-     "evidencia": "Com um acumulado superior a 200 milímetros em um único dia, a precipitação deixou um rastro de destruição nas áreas urbana e rural"
-    }
-   ]
-  },
-  {
-   "id": "38e1855211b4",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporais afetam 80 mil pessoas em 80 municípios do RS",
-   "resumo": "Balanço preliminar da Defesa Civil estadual aponta 80.727 pessoas afetadas em 80 municípios desde 11/12, com 35 desabrigados, 168 desalojados e 3 feridos, sem mortes registradas. Santo Ângelo concentra 50 mil afetados, e as ocorrências mais recentes foram em 18/12, em Jaguari e Saldanha Marinho.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Santo Ângelo",
-   "uf": "RS",
-   "cod_ibge": "4317509",
-   "lat": -28.2505,
-   "lon": -54.2977,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-19",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 203,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-19T17:00:05-03:00",
-   "atualizado_em": "2026-12-19T17:05:39-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Temporais afetam mais de 80 mil pessoas em 80 municípios do Rio Grande do Sul",
-     "veiculo": "Leouve",
-     "url": "https://leouve.com.br/geral/temporais-afetam-mais-de-80-mil-pessoas-em-80-municipios-do-rio-grande-do-sul/",
-     "publicado_rss": "2026-12-19T19:30:00+00:00",
-     "visto_em": "2026-12-19T17:00:05-03:00",
-     "evidencia": "Os temporais que atingem o Rio Grande do Sul desde 11 de dezembro já afetaram 80.727 pessoas em 80 municípios gaúchos."
-    }
-   ]
-  },
-  {
    "id": "e3dc6e6f59a7",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -11419,7 +11380,7 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-10T09:30:05-03:00",
-   "atualizado_em": "2026-12-18T22:33:30-03:00",
+   "atualizado_em": "2026-12-19T20:04:15-03:00",
    "outros_locais": [
     "Americana",
     "Santa Bárbara d’Oeste",
@@ -11428,12 +11389,20 @@
     "Americana, Capivari, Corumbataí, Mombuca, Monte Mor, Nova Odessa, Piracicaba, Rafard, Santa Bárbara d’Oeste, Sumaré e Tambaú",
     "Vários municípios (11)"
    ],
-   "n_fontes": 16,
-   "n_veiculos": 15,
+   "n_fontes": 17,
+   "n_veiculos": 16,
    "fonte_unica": false,
-   "com_evidencia": 16,
-   "com_texto": 16,
+   "com_evidencia": 17,
+   "com_texto": 17,
    "fontes": [
+    {
+     "titulo": "Defesa Civil emite alerta vermelho para temporais em Campinas, Mogi e Piracicaba",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/19/defesa-civil-alerta-para-temporais-em-mogi-piracicaba-e-campinas/",
+     "publicado_rss": "2026-12-19T22:38:05+00:00",
+     "visto_em": "2026-12-19T20:00:06-03:00",
+     "evidencia": "O estado já declarou situação de emergência em dez municípios por meio de decreto válido por 180 dias, englobando Americana, Capivari, Corumbataí, Mombuca, Monte Mor, Nova Odessa, Piracicaba, Rafard, Santa Bárbara d’Oeste e Sumaré."
+    },
     {
      "titulo": "Vítimas da enchente fazem manifestação neste sábado na Praça do Jardim Conceição",
      "veiculo": "SB24Horas",
@@ -11561,6 +11530,100 @@
      "publicado_rss": "2026-12-10T10:13:31+00:00",
      "visto_em": "2026-12-10T09:30:05-03:00",
      "evidencia": "O governador Tarcísio de Freitas assinou nesta quarta-feira (9) um decreto que declara situação de emergência em dez municípios do estado de São Paulo afetados por fortes chuvas nos dias 6 e 7 de dezembro."
+    }
+   ]
+  },
+  {
+   "id": "e8ab404e3489",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Vista Gaúcha (RS) decreta situação de emergência após chuva de mais de 200 mm",
+   "resumo": "A prefeitura de Vista Gaúcha decretou situação de emergência em todo o município após chuva superior a 200 mm em 14/12, que causou deslizamentos, submergiu pontes e pontilhões e invadiu residências. Rompimento de encanamentos e alagamento de poços comprometeram o fornecimento de água em várias localidades.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Vista Gaúcha",
+   "uf": null,
+   "cod_ibge": null,
+   "lat": null,
+   "lon": null,
+   "localizacao": "sem localização",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-19T18:00:06-03:00",
+   "atualizado_em": "2026-12-19T18:04:08-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Vista Gaúcha decreta situação de emergência após chuva superior a 200 milímetros",
+     "veiculo": "Sistema Província de Comunicação",
+     "url": "https://www.clicportela.com.br/noticia/185874/vista-gaucha-decreta-situacao-de-emergencia-apos-chuva-superior-a-200-milimetros",
+     "publicado_rss": "2026-12-19T20:26:20+00:00",
+     "visto_em": "2026-12-19T18:00:06-03:00",
+     "evidencia": "Com um acumulado superior a 200 milímetros em um único dia, a precipitação deixou um rastro de destruição nas áreas urbana e rural"
+    }
+   ]
+  },
+  {
+   "id": "38e1855211b4",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporais afetam 80 mil pessoas em 80 municípios do RS",
+   "resumo": "Balanço preliminar da Defesa Civil estadual aponta 80.727 pessoas afetadas em 80 municípios desde 11/12, com 35 desabrigados, 168 desalojados e 3 feridos, sem mortes registradas. Santo Ângelo concentra 50 mil afetados, e as ocorrências mais recentes foram em 18/12, em Jaguari e Saldanha Marinho.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Santo Ângelo",
+   "uf": "RS",
+   "cod_ibge": "4317509",
+   "lat": -28.2505,
+   "lon": -54.2977,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-19",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 203,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-19T17:00:05-03:00",
+   "atualizado_em": "2026-12-19T17:05:39-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Temporais afetam mais de 80 mil pessoas em 80 municípios do Rio Grande do Sul",
+     "veiculo": "Leouve",
+     "url": "https://leouve.com.br/geral/temporais-afetam-mais-de-80-mil-pessoas-em-80-municipios-do-rio-grande-do-sul/",
+     "publicado_rss": "2026-12-19T19:30:00+00:00",
+     "visto_em": "2026-12-19T17:00:05-03:00",
+     "evidencia": "Os temporais que atingem o Rio Grande do Sul desde 11 de dezembro já afetaram 80.727 pessoas em 80 municípios gaúchos."
     }
    ]
   },
@@ -13427,6 +13490,212 @@
    ]
   },
   {
+   "id": "1ed1a3fd001f",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Tempestade inunda ruas no bairro Lagoa de Santo Antônio, em Pedro Leopoldo (MG)",
+   "resumo": "Forte chuva na tarde de 19/12 inundou ruas do bairro Lagoa de Santo Antônio, em Pedro Leopoldo, segundo vídeos de moradores, e derrubou árvores em Matozinhos e na MG-424. A Defesa Civil local diz que não recebeu chamados de ocorrência até o momento.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Pedro Leopoldo",
+   "uf": "MG",
+   "cod_ibge": "3149309",
+   "lat": -19.6399,
+   "lon": -44.0527,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-19",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-19T18:00:06-03:00",
+   "atualizado_em": "2026-12-19T20:03:49-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Rua Santa Luzia fica alagada no Centro de Pedro Leopoldo",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/rua-santa-luzia-alagada-centro-pedro-leopoldo/",
+     "publicado_rss": "2026-12-19T22:47:00+00:00",
+     "visto_em": "2026-12-19T20:00:06-03:00",
+     "evidencia": "A água cobriu a pista e os carros passavam devagar pelo local, já no início da noite, depois da chuva forte que caiu sobre a cidade e a região."
+    },
+    {
+     "titulo": "Defesa Civil de Pedro Leopoldo não registrou ocorrência na tempestade",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/defesa-civil-pedro-leopoldo-sem-ocorrencia-tempestade/",
+     "publicado_rss": "2026-12-19T20:56:00+00:00",
+     "visto_em": "2026-12-19T18:00:06-03:00",
+     "evidencia": "A tempestade derrubou árvores em Matozinhos e na MG-424 e inundou ruas na Lagoa de Santo Antônio, em Pedro Leopoldo, mas, segundo a Defesa Civil, nenhum chamado de ocorrência foi registrado na cidade até agora."
+    },
+    {
+     "titulo": "Outro vídeo mostra rua inundada na Lagoa de Santo Antônio",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/outro-video-rua-inundada-lagoa-santo-antonio-pedro-leopoldo/",
+     "publicado_rss": "2026-12-19T20:36:00+00:00",
+     "visto_em": "2026-12-19T18:00:06-03:00",
+     "evidencia": "Gravado de dentro de um veículo, o vídeo mostra a água barrenta tomando a via e dificultando a passagem, enquanto a chuva cai forte e o limpador de para-brisa trabalha sem parar."
+    }
+   ]
+  },
+  {
+   "id": "ff8bccf5a56a",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal causa alagamentos e enxurradas no Rio e na Baixada Fluminense",
+   "resumo": "Forte temporal atingiu o estado do Rio em 16/12 e causou alagamentos e enxurradas na capital, em São Gonçalo e na Baixada, com inundação em viaduto de acesso à Rio-Niterói. Ao menos 70 sirenes foram acionadas e bairros ficaram sem energia elétrica.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Rio de Janeiro",
+   "uf": "RJ",
+   "cod_ibge": "3304557",
+   "lat": -22.9255,
+   "lon": -43.458,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-16",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-16T19:30:07-03:00",
+   "atualizado_em": "2026-12-19T20:03:35-03:00",
+   "outros_locais": null,
+   "n_fontes": 13,
+   "n_veiculos": 12,
+   "fonte_unica": false,
+   "com_evidencia": 13,
+   "com_texto": 13,
+   "fontes": [
+    {
+     "titulo": "Temporal causa estragos no Rio; São Januário é afetado",
+     "veiculo": "Diário do Estado",
+     "url": "https://diariodoestadogo.com.br/temporal-causa-estragos-no-rio-sao-januario-e-afetado/",
+     "publicado_rss": "2026-12-19T22:26:13+00:00",
+     "visto_em": "2026-12-19T20:00:06-03:00",
+     "evidencia": "Um temporal que atingiu o Rio de Janeiro no sábado (19) provocou danos significativos na cidade, incluindo a queda da estrutura da cobertura na entrada do estádio do Vasco, em São Januário."
+    },
+    {
+     "titulo": "Temporal causa alagamentos e derruba árvores em diversos pontos do Rio de Janeiro",
+     "veiculo": "RioPress",
+     "url": "https://riopress.com.br/temporal-causa-alagamentos-e-derruba-arvores-em-diversos-pontos-do-rio-de-janeiro/",
+     "publicado_rss": "2026-12-19T21:03:27+00:00",
+     "visto_em": "2026-12-19T18:30:07-03:00",
+     "evidencia": "Na capital fluminense, os impactos foram sentidos em diferentes zonas."
+    },
+    {
+     "titulo": "Chuva forte provoca alagamentos e queda de árvore em diferentes regiões do Rio de Janeiro",
+     "veiculo": "Diário do Rio",
+     "url": "https://diariodorio.com/meio-ambiente/2026/12/19/chuva-forte-provoca-alagamentos-e-queda-de-arvore-em-diferentes-regioes-do-rio-de-janeiro.html",
+     "publicado_rss": "2026-12-19T20:47:00+00:00",
+     "visto_em": "2026-12-19T18:00:06-03:00",
+     "evidencia": "Na Grande Tijuca, o temporal causou a queda de uma árvore na Avenida Marechal Rondon."
+    },
+    {
+     "titulo": "Mais de 36 horas após temporal, bairros do Rio de Janeiro ainda registram alagamentos",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/18/mais-de-36-horas-apos-temporal-bairros-do-rio-de-janeiro-ainda-registram-alagamentos/",
+     "publicado_rss": "2026-12-18T13:39:57+00:00",
+     "visto_em": "2026-12-18T11:00:06-03:00",
+     "evidencia": "Em Barra do Piraí, no Sul Fluminense, uma mulher morreu após o desabamento de uma residência."
+    },
+    {
+     "titulo": "Rio de Janeiro segue em alerta para chuva forte; sul do Espírito Santo também tem instabilidades",
+     "veiculo": "Climatempo",
+     "url": "https://www.climatempo.com.br/noticia/sudeste/rio-de-janeiro-segue-em-alerta-para-chuva-forte-sul-do-espirito-santo-tambem-tem-instabilidades",
+     "publicado_rss": "2026-12-17T20:05:00+00:00",
+     "visto_em": "2026-12-17T17:30:07-03:00",
+     "evidencia": "Diversos rios chegaram a transbordar, e episódios de alagamentos, inundações e deslizamentos foram registrados no estado."
+    },
+    {
+     "titulo": "Temporal atinge o Rio e deixa ruas alagadas em vários pontos",
+     "veiculo": "TV Prefeito",
+     "url": "https://tvprefeito.com/temporal-atinge-o-rio-e-deixa-ruas-alagadas-em-varios-pontos/",
+     "publicado_rss": "2026-12-17T11:31:27+00:00",
+     "visto_em": "2026-12-17T09:00:06-03:00",
+     "evidencia": "Uma forte chuva atingiu diferentes regiões do Rio de Janeiro no fim da tarde desta quarta-feira (16), provocando alagamentos e transtornos para moradores."
+    },
+    {
+     "titulo": "Chuva provoca alagamentos e quedas de árvores em vários bairros do Rio",
+     "veiculo": "Agenda do Poder",
+     "url": "https://agendadopoder.com.br/chuva-provoca-alagamentos-e-quedas-de-arvores-em-varios-bairros-do-rio/",
+     "publicado_rss": "2026-12-17T10:21:00+00:00",
+     "visto_em": "2026-12-17T07:30:06-03:00",
+     "evidencia": "A chuva que atingiu a cidade do Rio desde a tarde de quarta-feira (16) provocou bolsões d’água, quedas de árvores e pontos de alagamento em diferentes regiões."
+    },
+    {
+     "titulo": "Temporal atinge o Rio, Grande Rio e deixa ruas alagadas em vários pontos",
+     "veiculo": "Rádio Manchete Rio",
+     "url": "https://mancheterio.com.br/temporal-atinge-o-rio-grande-rio-e-deixa-ruas-alagadas-em-varios-pontos/",
+     "publicado_rss": "2026-12-17T09:47:00+00:00",
+     "visto_em": "2026-12-17T07:00:07-03:00",
+     "evidencia": "Uma forte chuva atingiu diferentes regiões do Rio de Janeiro no fim da tarde e noite desta quarta-feira (16), provocando alagamentos e transtornos para moradores."
+    },
+    {
+     "titulo": "Temporal desaba no Grande Rio e provoca alagamentos na Câmara de Niterói (vídeos) - O São Gonçalo",
+     "veiculo": "O São Gonçalo",
+     "url": "https://www.osaogoncalo.com.br/geral/181100/temporal-desaba-no-grande-rio-e-provoca-alagamentos-na-camara-de-niteroi-videos",
+     "publicado_rss": "2026-12-17T00:38:32+00:00",
+     "visto_em": "2026-12-16T23:00:06-03:00",
+     "evidencia": "Ruas ficaram alagadas, moradores enfrentaram dificuldades e até o funcionamento da Câmara Municipal de Niterói foi afetado."
+    },
+    {
+     "titulo": "Temporal provoca enxurradas e alagamentos no Rio e na Baixada Fluminense",
+     "veiculo": "R7",
+     "url": "https://record.r7.com/cidade-alerta-rj/video/temporal-provoca-enxurradas-e-alagamentos-no-rio-e-na-baixada-fluminense-16122026/",
+     "publicado_rss": "2026-12-16T22:11:08+00:00",
+     "visto_em": "2026-12-16T21:00:05-03:00",
+     "evidencia": "Moradores enfrentam transtornos por conta de alagamentos e enxurradas, especialmente na região metropolitana e na Baixada Fluminense."
+    },
+    {
+     "titulo": "Chuvas provocam alagamentos, interdições e queda de árvore em cidades do RJ",
+     "veiculo": "tmc.com.br",
+     "url": "https://tmc.com.br/brasil/chuvas-provocam-alagamentos-interdicoes-e-queda-de-arvore-em-cidades-do-rj/",
+     "publicado_rss": "2026-12-16T23:45:43+00:00",
+     "visto_em": "2026-12-16T21:00:05-03:00",
+     "evidencia": "foram registrados pontos de alagamento na Rua Sizenando Nabuco, em Manguinhos"
+    },
+    {
+     "titulo": "Temporal provoca enxurrada e alagamentos no Rio e na Baixada Fluminense",
+     "veiculo": "R7",
+     "url": "https://record.r7.com/cidade-alerta-rj/video/temporal-provoca-enxurrada-e-alagamentos-no-rio-e-na-baixada-fluminense-16122026/",
+     "publicado_rss": "2026-12-16T22:11:08+00:00",
+     "visto_em": "2026-12-16T19:30:07-03:00",
+     "evidencia": "Moradores enfrentam transtornos por conta de alagamentos e enxurradas, especialmente na região metropolitana e na Baixada Fluminense."
+    },
+    {
+     "titulo": "Chuva forte atinge cidades do Rio de Janeiro",
+     "veiculo": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/geral/2026/12/16/1046759-chuva-forte-atinge-cidades-do-rio-de-janeiro",
+     "publicado_rss": "2026-12-16T21:52:45+00:00",
+     "visto_em": "2026-12-16T19:30:07-03:00",
+     "evidencia": "provocando alagamentos e deixando bairros e residências sem energia elétrica"
+    }
+   ]
+  },
+  {
    "id": "432f341a7f48",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -14007,141 +14276,6 @@
    ]
   },
   {
-   "id": "ff8bccf5a56a",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal causa alagamentos e enxurradas no Rio e na Baixada Fluminense",
-   "resumo": "Forte temporal atingiu o estado do Rio em 16/12 e causou alagamentos e enxurradas na capital, em São Gonçalo e na Baixada, com inundação em viaduto de acesso à Rio-Niterói. Ao menos 70 sirenes foram acionadas e bairros ficaram sem energia elétrica.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Rio de Janeiro",
-   "uf": "RJ",
-   "cod_ibge": "3304557",
-   "lat": -22.9255,
-   "lon": -43.458,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-16",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-16T19:30:07-03:00",
-   "atualizado_em": "2026-12-19T18:33:44-03:00",
-   "outros_locais": null,
-   "n_fontes": 12,
-   "n_veiculos": 11,
-   "fonte_unica": false,
-   "com_evidencia": 12,
-   "com_texto": 12,
-   "fontes": [
-    {
-     "titulo": "Temporal causa alagamentos e derruba árvores em diversos pontos do Rio de Janeiro",
-     "veiculo": "RioPress",
-     "url": "https://riopress.com.br/temporal-causa-alagamentos-e-derruba-arvores-em-diversos-pontos-do-rio-de-janeiro/",
-     "publicado_rss": "2026-12-19T21:03:27+00:00",
-     "visto_em": "2026-12-19T18:30:07-03:00",
-     "evidencia": "Na capital fluminense, os impactos foram sentidos em diferentes zonas."
-    },
-    {
-     "titulo": "Chuva forte provoca alagamentos e queda de árvore em diferentes regiões do Rio de Janeiro",
-     "veiculo": "Diário do Rio",
-     "url": "https://diariodorio.com/meio-ambiente/2026/12/19/chuva-forte-provoca-alagamentos-e-queda-de-arvore-em-diferentes-regioes-do-rio-de-janeiro.html",
-     "publicado_rss": "2026-12-19T20:47:00+00:00",
-     "visto_em": "2026-12-19T18:00:06-03:00",
-     "evidencia": "Na Grande Tijuca, o temporal causou a queda de uma árvore na Avenida Marechal Rondon."
-    },
-    {
-     "titulo": "Mais de 36 horas após temporal, bairros do Rio de Janeiro ainda registram alagamentos",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/18/mais-de-36-horas-apos-temporal-bairros-do-rio-de-janeiro-ainda-registram-alagamentos/",
-     "publicado_rss": "2026-12-18T13:39:57+00:00",
-     "visto_em": "2026-12-18T11:00:06-03:00",
-     "evidencia": "Em Barra do Piraí, no Sul Fluminense, uma mulher morreu após o desabamento de uma residência."
-    },
-    {
-     "titulo": "Rio de Janeiro segue em alerta para chuva forte; sul do Espírito Santo também tem instabilidades",
-     "veiculo": "Climatempo",
-     "url": "https://www.climatempo.com.br/noticia/sudeste/rio-de-janeiro-segue-em-alerta-para-chuva-forte-sul-do-espirito-santo-tambem-tem-instabilidades",
-     "publicado_rss": "2026-12-17T20:05:00+00:00",
-     "visto_em": "2026-12-17T17:30:07-03:00",
-     "evidencia": "Diversos rios chegaram a transbordar, e episódios de alagamentos, inundações e deslizamentos foram registrados no estado."
-    },
-    {
-     "titulo": "Temporal atinge o Rio e deixa ruas alagadas em vários pontos",
-     "veiculo": "TV Prefeito",
-     "url": "https://tvprefeito.com/temporal-atinge-o-rio-e-deixa-ruas-alagadas-em-varios-pontos/",
-     "publicado_rss": "2026-12-17T11:31:27+00:00",
-     "visto_em": "2026-12-17T09:00:06-03:00",
-     "evidencia": "Uma forte chuva atingiu diferentes regiões do Rio de Janeiro no fim da tarde desta quarta-feira (16), provocando alagamentos e transtornos para moradores."
-    },
-    {
-     "titulo": "Chuva provoca alagamentos e quedas de árvores em vários bairros do Rio",
-     "veiculo": "Agenda do Poder",
-     "url": "https://agendadopoder.com.br/chuva-provoca-alagamentos-e-quedas-de-arvores-em-varios-bairros-do-rio/",
-     "publicado_rss": "2026-12-17T10:21:00+00:00",
-     "visto_em": "2026-12-17T07:30:06-03:00",
-     "evidencia": "A chuva que atingiu a cidade do Rio desde a tarde de quarta-feira (16) provocou bolsões d’água, quedas de árvores e pontos de alagamento em diferentes regiões."
-    },
-    {
-     "titulo": "Temporal atinge o Rio, Grande Rio e deixa ruas alagadas em vários pontos",
-     "veiculo": "Rádio Manchete Rio",
-     "url": "https://mancheterio.com.br/temporal-atinge-o-rio-grande-rio-e-deixa-ruas-alagadas-em-varios-pontos/",
-     "publicado_rss": "2026-12-17T09:47:00+00:00",
-     "visto_em": "2026-12-17T07:00:07-03:00",
-     "evidencia": "Uma forte chuva atingiu diferentes regiões do Rio de Janeiro no fim da tarde e noite desta quarta-feira (16), provocando alagamentos e transtornos para moradores."
-    },
-    {
-     "titulo": "Temporal desaba no Grande Rio e provoca alagamentos na Câmara de Niterói (vídeos) - O São Gonçalo",
-     "veiculo": "O São Gonçalo",
-     "url": "https://www.osaogoncalo.com.br/geral/181100/temporal-desaba-no-grande-rio-e-provoca-alagamentos-na-camara-de-niteroi-videos",
-     "publicado_rss": "2026-12-17T00:38:32+00:00",
-     "visto_em": "2026-12-16T23:00:06-03:00",
-     "evidencia": "Ruas ficaram alagadas, moradores enfrentaram dificuldades e até o funcionamento da Câmara Municipal de Niterói foi afetado."
-    },
-    {
-     "titulo": "Temporal provoca enxurradas e alagamentos no Rio e na Baixada Fluminense",
-     "veiculo": "R7",
-     "url": "https://record.r7.com/cidade-alerta-rj/video/temporal-provoca-enxurradas-e-alagamentos-no-rio-e-na-baixada-fluminense-16122026/",
-     "publicado_rss": "2026-12-16T22:11:08+00:00",
-     "visto_em": "2026-12-16T21:00:05-03:00",
-     "evidencia": "Moradores enfrentam transtornos por conta de alagamentos e enxurradas, especialmente na região metropolitana e na Baixada Fluminense."
-    },
-    {
-     "titulo": "Chuvas provocam alagamentos, interdições e queda de árvore em cidades do RJ",
-     "veiculo": "tmc.com.br",
-     "url": "https://tmc.com.br/brasil/chuvas-provocam-alagamentos-interdicoes-e-queda-de-arvore-em-cidades-do-rj/",
-     "publicado_rss": "2026-12-16T23:45:43+00:00",
-     "visto_em": "2026-12-16T21:00:05-03:00",
-     "evidencia": "foram registrados pontos de alagamento na Rua Sizenando Nabuco, em Manguinhos"
-    },
-    {
-     "titulo": "Temporal provoca enxurrada e alagamentos no Rio e na Baixada Fluminense",
-     "veiculo": "R7",
-     "url": "https://record.r7.com/cidade-alerta-rj/video/temporal-provoca-enxurrada-e-alagamentos-no-rio-e-na-baixada-fluminense-16122026/",
-     "publicado_rss": "2026-12-16T22:11:08+00:00",
-     "visto_em": "2026-12-16T19:30:07-03:00",
-     "evidencia": "Moradores enfrentam transtornos por conta de alagamentos e enxurradas, especialmente na região metropolitana e na Baixada Fluminense."
-    },
-    {
-     "titulo": "Chuva forte atinge cidades do Rio de Janeiro",
-     "veiculo": "Tribuna do Sertão",
-     "url": "https://www.tribunadosertao.com.br/geral/2026/12/16/1046759-chuva-forte-atinge-cidades-do-rio-de-janeiro",
-     "publicado_rss": "2026-12-16T21:52:45+00:00",
-     "visto_em": "2026-12-16T19:30:07-03:00",
-     "evidencia": "provocando alagamentos e deixando bairros e residências sem energia elétrica"
-    }
-   ]
-  },
-  {
    "id": "e3176ae41252",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -14384,61 +14518,6 @@
      "publicado_rss": "2026-12-14T13:16:43+00:00",
      "visto_em": "2026-12-14T10:30:06-03:00",
      "evidencia": "Segundo o boletim da Sala de Situação do Instituto de Meio Ambiente de Mato Grosso do Sul (Imasul), divulgado na sexta-feira (11), o Rio Dourados atingiu 4,19 metros, ultrapassando a cota de emergência, estabelecida em 4 metros."
-    }
-   ]
-  },
-  {
-   "id": "1ed1a3fd001f",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Tempestade inunda ruas no bairro Lagoa de Santo Antônio, em Pedro Leopoldo (MG)",
-   "resumo": "Forte chuva na tarde de 19/12 inundou ruas do bairro Lagoa de Santo Antônio, em Pedro Leopoldo, segundo vídeos de moradores, e derrubou árvores em Matozinhos e na MG-424. A Defesa Civil local diz que não recebeu chamados de ocorrência até o momento.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Pedro Leopoldo",
-   "uf": "MG",
-   "cod_ibge": "3149309",
-   "lat": -19.6399,
-   "lon": -44.0527,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-19",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-19T18:00:06-03:00",
-   "atualizado_em": "2026-12-19T18:03:46-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Defesa Civil de Pedro Leopoldo não registrou ocorrência na tempestade",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/defesa-civil-pedro-leopoldo-sem-ocorrencia-tempestade/",
-     "publicado_rss": "2026-12-19T20:56:00+00:00",
-     "visto_em": "2026-12-19T18:00:06-03:00",
-     "evidencia": "A tempestade derrubou árvores em Matozinhos e na MG-424 e inundou ruas na Lagoa de Santo Antônio, em Pedro Leopoldo, mas, segundo a Defesa Civil, nenhum chamado de ocorrência foi registrado na cidade até agora."
-    },
-    {
-     "titulo": "Outro vídeo mostra rua inundada na Lagoa de Santo Antônio",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/outro-video-rua-inundada-lagoa-santo-antonio-pedro-leopoldo/",
-     "publicado_rss": "2026-12-19T20:36:00+00:00",
-     "visto_em": "2026-12-19T18:00:06-03:00",
-     "evidencia": "Gravado de dentro de um veículo, o vídeo mostra a água barrenta tomando a via e dificultando a passagem, enquanto a chuva cai forte e o limpador de para-brisa trabalha sem parar."
     }
    ]
   },
@@ -22187,136 +22266,265 @@
    ]
   },
   {
-   "id": "11724407b2fb",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Miranda passa da cota de emergência em Miranda (MS)",
-   "resumo": "O Rio Miranda atingiu 763 cm em Miranda na terça (15), 63 cm acima da cota de emergência de 700 cm, segundo boletim do Imasul. O Cemtec prevê chuvas e tempestades até quinta (17), e o Rio Pardo está próximo da cota de emergência.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Miranda",
-   "uf": "MS",
-   "cod_ibge": "5005608",
-   "lat": -20.1212,
-   "lon": -56.5962,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Miranda",
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-15T19:30:04-03:00",
-   "atualizado_em": "2026-12-16T19:36:48-03:00",
-   "outros_locais": null,
-   "n_fontes": 6,
-   "n_veiculos": 6,
-   "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Rio Miranda supera nível de emergência e previsão indica mais chuvas em MS",
-     "veiculo": "Pix News MS",
-     "url": "https://www.pixnewsms.com.br/cidades/2026/12/16/rio-miranda-supera-nivel-de-emergencia-e-previsao-indica-mais-chuvas-em-ms.html",
-     "publicado_rss": "2026-12-16T21:18:00+00:00",
-     "visto_em": "2026-12-16T19:30:07-03:00",
-     "evidencia": "O Rio Miranda atingiu 763 centímetros na estação de monitoramento localizada no município de Miranda, ultrapassando em 63 centímetros a cota de emergência, estabelecida em 700 centímetros."
-    },
-    {
-     "titulo": "Com 7,63 metros, Rio Miranda supera cota de emergência e Rio Pardo fica a 7 cm do limite crítico",
-     "veiculo": "RCN 67",
-     "url": "https://www.rcn67.com.br/campo-grande/com-763-metros-rio-miranda-supera-cota-de-emergencia-e-rio-pardo-fica-a-7-cm-do-limite-critico/",
-     "publicado_rss": "2026-12-16T15:16:03+00:00",
-     "visto_em": "2026-12-16T13:00:06-03:00",
-     "evidencia": "O Rio Miranda ultrapassou a cota de emergência e atingiu 763 centímetros (7,63 metros) na estação de monitoramento do município de Miranda, enquanto o Rio Pardo chegou a 623 centímetros na estação Fazenda Buriti, ficando a apenas sete centímetros do limite crítico de 630 centímetros."
-    },
-    {
-     "titulo": "Rio Miranda supera cota de emergência e chega a 763 centímetros",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/16/rio-miranda-supera-cota-emergencia-nivel-763-centimetros/",
-     "publicado_rss": "2026-12-16T12:00:48+00:00",
-     "visto_em": "2026-12-16T09:30:07-03:00",
-     "evidencia": "O nível do Rio Miranda chegou a 763 centímetros na estação instalada em Miranda, ultrapassando em 63 centímetros a cota de emergência, de 700 centímetros."
-    },
-    {
-     "titulo": "Rio Miranda ultrapassa cota de emergência em Mato Grosso do Sul",
-     "veiculo": "MRNews",
-     "url": "https://mrnews.com.br/index.php/2026/12/15/rio-miranda-ultrapassa-cota-de-emergencia-em-mato-grosso-do-sul/",
-     "publicado_rss": "2026-12-16T02:06:47+00:00",
-     "visto_em": "2026-12-15T23:30:05-03:00",
-     "evidencia": "O Rio Miranda superou a cota de emergência e alcançou a marca de 763 centímetros na estação de monitoramento localizada no município de Miranda"
-    },
-    {
-     "titulo": "Rio Miranda ultrapassa cota de emergência e população é alertada",
-     "veiculo": "viamorena",
-     "url": "https://www.viamorena.com/meio-ambiente/rio-miranda-ultrapassa-cota-de-emergencia-e-populacao-e-alertada/",
-     "publicado_rss": "2026-12-16T01:37:58+00:00",
-     "visto_em": "2026-12-15T23:00:05-03:00",
-     "evidencia": "O Rio Miranda ultrapassou a cota de emergência e atingiu 763 centímetros na estação de monitoramento de Miranda"
-    },
-    {
-     "titulo": "Rio Miranda ultrapassa cota de emergência e Imasul alerta população",
-     "veiculo": "pontaporaemdia",
-     "url": "https://www.pontaporaemdia.com.br/noticia/87233/rio-miranda-ultrapassa-cota-de-emergencia-e-imasul-alerta-populacao",
-     "publicado_rss": "2026-12-15T22:11:57+00:00",
-     "visto_em": "2026-12-15T19:30:04-03:00",
-     "evidencia": "O Rio Miranda ultrapassou a cota de emergência e atingiu 763 centímetros na estação de monitoramento de Miranda"
-    }
-   ]
-  },
-  {
-   "id": "74f6e1a49667",
+   "id": "2b21bf3da082",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada interdita MS-384 em Antônio João (MS)",
-   "resumo": "Enxurrada avançou sobre a MS-384, entre Antônio João e Ponta Porã, neste sábado (19), e a pista foi interditada e depois liberada. O estado tinha 32 pontos de interdição em rodovias às 14h, e o prefeito pediu que moradores evitem viagens.",
+   "titulo": "Temporal alaga ruas do bairro Tirol, no Barreiro, em Belo Horizonte",
+   "resumo": "A forte chuva da tarde de 7/12 provocou alagamentos em ruas do bairro Tirol, na região do Barreiro, em Belo Horizonte, segundo vídeos de moradores. Mais cedo, a Defesa Civil havia emitido alerta de chuvas intensas com risco de enxurradas e alagamentos para o Barreiro.",
    "gravidade": 3,
    "urgencia": "dias",
-   "municipio": "Antônio João",
-   "uf": "MS",
-   "cod_ibge": "5000906",
-   "lat": -22.2057,
-   "lon": -55.9696,
+   "municipio": "Belo Horizonte",
+   "uf": "MG",
+   "cod_ibge": "3106200",
+   "lat": -19.9027,
+   "lon": -43.96,
    "localizacao": "município",
    "corpo_hidrico": null,
-   "data_evento": "2026-12-19",
+   "data_evento": "2026-12-07",
    "indicadores": {
-    "mortes": 0,
+    "mortes": 5,
     "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
+    "desabrigados_ou_desalojados": 3063,
+    "decreto": "situacao_de_emergencia",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
     "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
+    "alerta": "risco_localizado"
    },
-   "primeiro_visto_em": "2026-12-19T19:30:06-03:00",
-   "atualizado_em": "2026-12-19T19:33:33-03:00",
+   "primeiro_visto_em": "2026-12-07T18:00:06-03:00",
+   "atualizado_em": "2026-12-19T20:04:01-03:00",
    "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
+   "n_fontes": 28,
+   "n_veiculos": 12,
+   "fonte_unica": false,
+   "com_evidencia": 28,
+   "com_texto": 25,
    "fontes": [
     {
-     "titulo": "Enxurrada toma MS-384 e prefeito alerta moradores na fronteira; veja vídeo",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/19/enxurrada-toma-ms-384-e-prefeito-alerta-moradores-na-fronteira-veja-video.html",
-     "publicado_rss": "2026-12-19T21:58:00+00:00",
-     "visto_em": "2026-12-19T19:30:06-03:00",
-     "evidencia": "A MS-384, rodovia que liga Antônio João a Ponta Porã, foi novamente interditada após o avanço das águas sobre a pista."
+     "titulo": "Chuva forte atinge Belo Horizonte e cidades da Grande BH; há registros de alagamentos e queda de árvores",
+     "veiculo": "Impactto News",
+     "url": "https://portalimpactto.com.br/noticia/20278/chuva-forte-atinge-belo-horizonte-e-cidades-da-grande-bh-ha-registros-de-alagamentos-e-queda-de-arvores",
+     "publicado_rss": "2026-12-19T22:39:16+00:00",
+     "visto_em": "2026-12-19T20:00:06-03:00",
+     "evidencia": "Venda Nova esteve entre as áreas atingidas com maior intensidade"
+    },
+    {
+     "titulo": "Forte chuva causa alagamentos e queda de árvores na Grande BH",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/forte-chuva-atinge-grande-bh-causa-alagamentos-e-derruba-arvores/",
+     "publicado_rss": "2026-12-19T22:26:59+00:00",
+     "visto_em": "2026-12-19T20:00:06-03:00",
+     "evidencia": "Na tarde deste sábado (19), uma forte chuva atingiu Belo Horizonte e a Região Metropolitana, resultando em alagamentos e quedas de árvores."
+    },
+    {
+     "titulo": "Avenida Heráclito Mourão alaga e motoqueiro se arrisca em BH",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/avenida-heraclito-mourao-alaga-motoqueiro-bh/",
+     "publicado_rss": "2026-12-19T22:53:00+00:00",
+     "visto_em": "2026-12-19T20:00:06-03:00",
+     "evidencia": "A Avenida Heráclito Mourão de Miranda, em Belo Horizonte, ficou alagada na noite deste sábado (19), durante a tempestade que atingiu a capital e a região metropolitana."
+    },
+    {
+     "titulo": "Temporal provoca alagamentos no Barreiro e arrasta carro pela Avenida Olinto Meireles, em BH",
+     "veiculo": "BH 24 Horas",
+     "url": "https://bh24horas.com.br/minas-gerais/temporal-provoca-alagamentos-no-barreiro-e-arrasta-carro-pela-avenida-olinto-meireles-em-bh/",
+     "publicado_rss": "2026-12-18T05:28:00+00:00",
+     "visto_em": "2026-12-18T07:00:05-03:00",
+     "evidencia": "Um carro foi levado pela força da enxurrada durante a tempestade que atingiu Belo Horizonte na noite desta quarta-feira (16)."
+    },
+    {
+     "titulo": "Prefeito de Belo Horizonte visita moradores atingidos pelo temporal no Vale do Jatobá e promete obras contra alagamentos",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/prefeito-de-belo-horizonte-visita-moradores-atingidos-pelo-temporal-no-vale-do-jatoba-e-promete-obras-contra-alagamentos/",
+     "publicado_rss": "2026-12-17T20:40:00+00:00",
+     "visto_em": "2026-12-17T18:00:06-03:00",
+     "evidencia": "A forte chuva provocou alagamentos em vários pontos do Barreiro."
+    },
+    {
+     "titulo": "Moradores de BH pedem socorro após enxurradas que invadem casas",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/moradores-cobram-socorro-apos-enxurrada-invadir-casas-e-comercios-em-bh/",
+     "publicado_rss": "2026-12-17T20:24:16+00:00",
+     "visto_em": "2026-12-17T17:30:07-03:00",
+     "evidencia": "Na noite da última quarta-feira (16/12), a chuva forte em Belo Horizonte causou alagamentos em diversas regiões da cidade, especialmente no beco 57, entre a avenida Tereza Cristina e o Anel Rodoviário."
+    },
+    {
+     "titulo": "Moradores cobram socorro após enxurrada invadir casas e comércios em BH",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/17/moradores-cobram-socorro-apos-enxurrada-invadir-casas-e-comercios-em-bh",
+     "publicado_rss": "2026-12-17T19:27:26+00:00",
+     "visto_em": "2026-12-17T17:00:06-03:00",
+     "evidencia": "A enxurrada durante o temporal de quarta atingiu mais de um metro de altura."
+    },
+    {
+     "titulo": "Chuva forte causa alagamento na Avenida Otacílio Negrão de Lima, na Pampulha",
+     "veiculo": "BH 24 Horas",
+     "url": "https://bh24horas.com.br/minas-gerais/chuva-forte-causa-alagamento-na-avenida-otacilio-negrao-de-lima-na-pampulha/",
+     "publicado_rss": "2026-12-17T14:05:37+00:00",
+     "visto_em": "2026-12-17T14:00:06-03:00",
+     "evidencia": "Um dos trechos afetados fica nas proximidades da Associação Atlética Banco do Brasil (AABB), no bairro Garças, onde a água se acumulou sobre a pista."
+    },
+    {
+     "titulo": "50 mil imóveis em BH e região são afetados por temporal",
+     "veiculo": "BH 24 Horas",
+     "url": "https://bh24horas.com.br/minas-gerais/temporal-com-ventos-de-82-km-h-interrompe-energia-para-50-mil-imoveis-em-bh-e-regiao/",
+     "publicado_rss": "2026-12-17T12:16:10+00:00",
+     "visto_em": "2026-12-17T09:30:06-03:00",
+     "evidencia": "Uma tempestade atingiu Belo Horizonte e cidades da Região Metropolitana na noite desta quarta-feira (16/12), provocando ventos de até 82 km/h, alagamentos, enxurradas e interrupções no fornecimento de energia elétrica."
+    },
+    {
+     "titulo": "Chuva forte causa alagamentos, danos estruturais e interrupções de energia em BH e região metropolitana",
+     "veiculo": "BH 24 Horas",
+     "url": "https://bh24horas.com.br/minas-gerais/chuva-forte-causa-alagamentos-danos-estruturais-e-interrupcoes-de-energia-em-bh-e-na-grande-bh/",
+     "publicado_rss": "2026-12-17T12:16:06+00:00",
+     "visto_em": "2026-12-17T09:30:06-03:00",
+     "evidencia": "Na avenida Olinto Meireles, a força da água arrastou um carro, que acabou submerso durante o temporal."
+    },
+    {
+     "titulo": "Temporal alaga avenida da Pampulha e Defesa Civil emite alerta de granizo em BH",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/temporal-alaga-avenida-da-pampulha-e-defesa-civil-emite-alerta-de-granizo-em-bh/",
+     "publicado_rss": "2026-12-17T11:50:00+00:00",
+     "visto_em": "2026-12-17T09:00:06-03:00",
+     "evidencia": "Além dos alagamentos, a Defesa Civil emitiu alerta para a possibilidade de queda de granizo em Belo Horizonte."
+    },
+    {
+     "titulo": "Temporal arrasta carro, derruba motos e provoca alagamentos em BH e Contagem",
+     "veiculo": "Plox",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcjJOenBMc2N4eVdLM2IyczhNVE5QQWZJZE9iNXVyanlkUVpiMVJ0SmR4ZXNRQzdVc3VQVDNWcUlFbFdZOE5STThTUTVYV2tiZTVJWDVNdThrMHdSNldtWXpfcTczVVRMN0xCdGhoMjVabGt3UWN3QnRVMkJNRjBGamdrbFBMdU9MWlVyTjFPNlg?oc=5",
+     "publicado_rss": "2026-12-17T10:50:00+00:00",
+     "visto_em": "2026-12-17T08:30:06-03:00",
+     "evidencia": "Temporal arrasta carro, derruba motos e provoca alagamentos em BH e Contagem"
+    },
+    {
+     "titulo": "Após temporal, previsão é de céu nublado e altas temperaturas em BH; confira",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/17/apos-temporal-previsao-e-de-ceu-nublado-e-altas-temperaturas-em-bh-confira",
+     "publicado_rss": "2026-12-17T08:52:43+00:00",
+     "visto_em": "2026-12-17T07:30:06-03:00",
+     "evidencia": "Após o forte temporal que atingiu Belo Horizonte na noite de ontem, o dia será de céu parcialmente nublado a nublado nesta quinta-feira (17/12)."
+    },
+    {
+     "titulo": "Avenida Otacílio Negrão de Lima tem alagamentos em BH; granizo alerta",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/avenida-na-pampulha-fica-alagada-durante-temporal-e-alerta-de-granizo-em-bh-veja-imagens/",
+     "publicado_rss": "2026-12-17T09:52:49+00:00",
+     "visto_em": "2026-12-17T07:30:06-03:00",
+     "evidencia": "A Avenida Otacílio Negrão de Lima, localizada na Região da Pampulha, em Belo Horizonte, registrou pontos de alagamento durante o forte temporal que atingiu a capital na noite de quarta-feira (16)."
+    },
+    {
+     "titulo": "Temporal transforma avenidas do Barreiro em rios durante chuva forte em BH; veja vídeo",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/temporal-transforma-avenidas-do-barreiro-em-rios-durante-chuva-forte-em-bh/",
+     "publicado_rss": "2026-12-17T02:43:24+00:00",
+     "visto_em": "2026-12-17T07:00:07-03:00",
+     "evidencia": "Um carro foi arrastado pela enxurrada após uma tempestade alagar ruas e avenidas do Barreiro, em Belo Horizonte, na noite desta quarta-feira (16)."
+    },
+    {
+     "titulo": "Temporal com ventos de 82 km/h deixa 50 mil imóveis sem luz em BH",
+     "veiculo": "n3news.com.br",
+     "url": "https://www.n3news.com.br/2026/12/temporal-com-ventos-de-82-kmh-deixa-50-mil-imoveis-sem-luz-em-bh",
+     "publicado_rss": "2026-12-17T03:49:00+00:00",
+     "visto_em": "2026-12-17T07:00:07-03:00",
+     "evidencia": "No Barreiro, a enxurrada arrastou um carro na Avenida Olinto Meireles."
+    },
+    {
+     "titulo": "Enxurrada em BH submerge carro em avenida do Barreiro; assista",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/enxurrada-deixa-carro-submerso-durante-tempestade-em-avenida-no-barreiro-em-bh-veja-video/",
+     "publicado_rss": "2026-12-17T02:33:04+00:00",
+     "visto_em": "2026-12-17T07:00:07-03:00",
+     "evidencia": "Uma enxurrada provocada pela tempestade que atinge Belo Horizonte na noite desta quarta-feira (16/12) arrastou e deixou um carro submerso na avenida Olinto Meireles, na região do Barreiro."
+    },
+    {
+     "titulo": "Enxurrada deixa carro submerso durante tempestade em avenida no Barreiro, em BH; veja vídeo",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/16/enxurrada-deixa-carro-submerso-durante-tempestade-em-avenida-no-barreiro-em-bh-veja-video",
+     "publicado_rss": "2026-12-17T02:05:46+00:00",
+     "visto_em": "2026-12-16T23:30:06-03:00",
+     "evidencia": "Uma enxurrada provocada pela tempestade que atinge Belo Horizonte na noite desta quarta-feira (16/12) arrastou e deixou um carro submerso na avenida Olinto Meireles, na região do Barreiro."
+    },
+    {
+     "titulo": "Chuva forte causa inundação na Praça da Febem, no Barreiro, em Belo Horizonte",
+     "veiculo": "BH 24 Horas",
+     "url": "https://bh24horas.com.br/minas-gerais/chuva-forte-causa-inundacao-na-praca-da-febem-no-barreiro-em-belo-horizonte/",
+     "publicado_rss": "2026-12-16T01:13:14+00:00",
+     "visto_em": "2026-12-15T22:30:03-03:00",
+     "evidencia": "Chuva forte causa inundação na Praça da Febem, no Barreiro, em Belo Horizonte"
+    },
+    {
+     "titulo": "Chuva forte causa alagamento e transtornos na Avenida Cristiano Machado",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/video-impressionante-forte-chuva-provoca-alagamento-e-cascata-na-avenida-cristiano-machado-em-bh/",
+     "publicado_rss": "2026-12-13T23:53:16+00:00",
+     "visto_em": "2026-12-13T22:30:06-03:00",
+     "evidencia": "Vídeos mostram a pista completamente submersa por uma enxurrada de água barrenta, com uma correnteza intensa."
+    },
+    {
+     "titulo": "Chuva provoca transtornos na Grande BH",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/mg2/video/chuva-provoca-transtornos-na-grande-bh-15330634.ghtml",
+     "publicado_rss": "2026-12-12T22:44:19+00:00",
+     "visto_em": "2026-12-12T21:00:05-03:00",
+     "evidencia": "Chuva provoca transtornos na Grande BH"
+    },
+    {
+     "titulo": "Por que parte de Minas enfrenta onda de calor e outra sofre com chuvas",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/minas-gerais/por-que-parte-de-minas-enfrenta-onda-de-calor-e-outra-sofre-com-chuvas",
+     "publicado_rss": "2026-12-11T05:45:00+00:00",
+     "visto_em": "2026-12-11T07:00:07-03:00",
+     "evidencia": "Em Minas Gerais, cinco pessoas morreram em decorrência das chuvas."
+    },
+    {
+     "titulo": "Chuva forte provoca alagamentos em Belo Horizonte",
+     "veiculo": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/meio-ambiente/audio/2026-12/chuva-forte-provoca-alagamentos-em-belo-horizonte",
+     "publicado_rss": "2026-12-10T14:32:00+00:00",
+     "visto_em": "2026-12-10T14:00:05-03:00",
+     "evidencia": "A forte chuva que atingiu Belo Horizonte durante a madrugada desta quinta-feira (10) provocou alagamentos em pontos da capital e elevou os acumulados de dezembro."
+    },
+    {
+     "titulo": "Alagamentos em Belo Horizonte devido à forte chuva na madrugada de quinta-feira",
+     "veiculo": "Metrô News Jornal",
+     "url": "https://metronews.com.br/alagamentos-em-belo-horizonte-devido-a-forte-chuva-na-madrugada-de-quinta-feira/",
+     "publicado_rss": "2026-12-10T15:02:00+00:00",
+     "visto_em": "2026-12-10T12:30:05-03:00",
+     "evidencia": "A madrugada de quinta-feira (10) trouxe chuvas intensas para Belo Horizonte, resultando em alagamentos em várias áreas da cidade e aumentando os totais de precipitação do mês de dezembro."
+    },
+    {
+     "titulo": "Chuva forte atinge BH durante a madrugada e previsão é de temporais em Minas Gerais; VÍDEO",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/google/amp/mg/minas-gerais/bom-dia-minas/noticia/2026/12/10/chuva-forte-atinge-bh-durante-a-madrugada-e-previsao-e-de-temporais-em-minas-gerais-video.ghtml",
+     "publicado_rss": "2026-12-10T10:14:05+00:00",
+     "visto_em": "2026-12-10T09:00:05-03:00",
+     "evidencia": "A via ficou completamente alagada, com a água correndo como se fosse um rio"
+    },
+    {
+     "titulo": "Alagamentos no Tirol, em BH, após forte chuva; veja vídeos",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios-veja-video/",
+     "publicado_rss": "2026-12-08T08:38:07+00:00",
+     "visto_em": "2026-12-08T07:00:06-03:00",
+     "evidencia": "Uma forte chuva atingiu Belo Horizonte na tarde desta segunda-feira (7/12), resultando em alagamentos nas ruas do bairro Tirol, localizado na região do Barreiro."
+    },
+    {
+     "titulo": "Temporal em BH causa alagamentos no Tirol, no Barreiro; assista!",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/7/temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios-veja-video",
+     "publicado_rss": "2026-12-07T20:39:08+00:00",
+     "visto_em": "2026-12-07T18:00:06-03:00",
+     "evidencia": "A forte chuva que atinge Belo Horizonte na tarde desta segunda-feira (7/12) provocou alagamentos em ruas do bairro Tirol, na região do Barreiro."
+    },
+    {
+     "titulo": "VÍDEO: temporal no Barreiro, em BH, provoca alagamentos e transforma ruas do Tirol em rios",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/7/video-temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios",
+     "publicado_rss": "2026-12-07T20:39:08+00:00",
+     "visto_em": "2026-12-07T18:00:06-03:00",
+     "evidencia": "provocou alagamentos em ruas do bairro Tirol, na região do Barreiro"
     }
    ]
   },
@@ -22349,14 +22557,22 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-04T12:00:06-03:00",
-   "atualizado_em": "2026-12-19T17:33:20-03:00",
+   "atualizado_em": "2026-12-19T20:03:28-03:00",
    "outros_locais": null,
-   "n_fontes": 218,
+   "n_fontes": 219,
    "n_veiculos": 43,
    "fonte_unica": false,
-   "com_evidencia": 215,
-   "com_texto": 203,
+   "com_evidencia": 216,
+   "com_texto": 204,
    "fontes": [
+    {
+     "titulo": "Atingidos por enchentes em Piracicaba tentam recomeçar a vida após temporais: 'Muito aterrorizante', diz moradora",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/19/atingidos-por-enchentes-em-piracicaba-tentam-recomecar-a-vida-apos-temporais-muito-aterrorizante-diz-moradora.ghtml",
+     "publicado_rss": "2026-12-19T22:40:41+00:00",
+     "visto_em": "2026-12-19T20:00:06-03:00",
+     "evidencia": "Moradores do Morumbi enfrentaram novos alagamentos na tarde deste sábado (19)."
+    },
     {
      "titulo": "Alagamentos transformam ruas em rios em Piracicaba durante chuvas; veja pontos atingidos",
      "veiculo": "G1",
@@ -24104,6 +24320,53 @@
    ]
   },
   {
+   "id": "74f6e1a49667",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada interdita MS-384 em Antônio João (MS)",
+   "resumo": "Enxurrada avançou sobre a MS-384, entre Antônio João e Ponta Porã, neste sábado (19), e a pista foi interditada e depois liberada. O estado tinha 32 pontos de interdição em rodovias às 14h, e o prefeito pediu que moradores evitem viagens.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Antônio João",
+   "uf": "MS",
+   "cod_ibge": "5000906",
+   "lat": -22.2057,
+   "lon": -55.9696,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-19",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-19T19:30:06-03:00",
+   "atualizado_em": "2026-12-19T19:33:33-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Enxurrada toma MS-384 e prefeito alerta moradores na fronteira; veja vídeo",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/19/enxurrada-toma-ms-384-e-prefeito-alerta-moradores-na-fronteira-veja-video.html",
+     "publicado_rss": "2026-12-19T21:58:00+00:00",
+     "visto_em": "2026-12-19T19:30:06-03:00",
+     "evidencia": "A MS-384, rodovia que liga Antônio João a Ponta Porã, foi novamente interditada após o avanço das águas sobre a pista."
+    }
+   ]
+  },
+  {
    "id": "4a761a8d6352",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -24963,245 +25226,6 @@
    ]
   },
   {
-   "id": "2b21bf3da082",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga ruas do bairro Tirol, no Barreiro, em Belo Horizonte",
-   "resumo": "A forte chuva da tarde de 7/12 provocou alagamentos em ruas do bairro Tirol, na região do Barreiro, em Belo Horizonte, segundo vídeos de moradores. Mais cedo, a Defesa Civil havia emitido alerta de chuvas intensas com risco de enxurradas e alagamentos para o Barreiro.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Belo Horizonte",
-   "uf": "MG",
-   "cod_ibge": "3106200",
-   "lat": -19.9027,
-   "lon": -43.96,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-07",
-   "indicadores": {
-    "mortes": 5,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 3063,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-07T18:00:06-03:00",
-   "atualizado_em": "2026-12-18T07:04:58-03:00",
-   "outros_locais": null,
-   "n_fontes": 25,
-   "n_veiculos": 11,
-   "fonte_unica": false,
-   "com_evidencia": 25,
-   "com_texto": 22,
-   "fontes": [
-    {
-     "titulo": "Temporal provoca alagamentos no Barreiro e arrasta carro pela Avenida Olinto Meireles, em BH",
-     "veiculo": "BH 24 Horas",
-     "url": "https://bh24horas.com.br/minas-gerais/temporal-provoca-alagamentos-no-barreiro-e-arrasta-carro-pela-avenida-olinto-meireles-em-bh/",
-     "publicado_rss": "2026-12-18T05:28:00+00:00",
-     "visto_em": "2026-12-18T07:00:05-03:00",
-     "evidencia": "Um carro foi levado pela força da enxurrada durante a tempestade que atingiu Belo Horizonte na noite desta quarta-feira (16)."
-    },
-    {
-     "titulo": "Prefeito de Belo Horizonte visita moradores atingidos pelo temporal no Vale do Jatobá e promete obras contra alagamentos",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/prefeito-de-belo-horizonte-visita-moradores-atingidos-pelo-temporal-no-vale-do-jatoba-e-promete-obras-contra-alagamentos/",
-     "publicado_rss": "2026-12-17T20:40:00+00:00",
-     "visto_em": "2026-12-17T18:00:06-03:00",
-     "evidencia": "A forte chuva provocou alagamentos em vários pontos do Barreiro."
-    },
-    {
-     "titulo": "Moradores de BH pedem socorro após enxurradas que invadem casas",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/moradores-cobram-socorro-apos-enxurrada-invadir-casas-e-comercios-em-bh/",
-     "publicado_rss": "2026-12-17T20:24:16+00:00",
-     "visto_em": "2026-12-17T17:30:07-03:00",
-     "evidencia": "Na noite da última quarta-feira (16/12), a chuva forte em Belo Horizonte causou alagamentos em diversas regiões da cidade, especialmente no beco 57, entre a avenida Tereza Cristina e o Anel Rodoviário."
-    },
-    {
-     "titulo": "Moradores cobram socorro após enxurrada invadir casas e comércios em BH",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/17/moradores-cobram-socorro-apos-enxurrada-invadir-casas-e-comercios-em-bh",
-     "publicado_rss": "2026-12-17T19:27:26+00:00",
-     "visto_em": "2026-12-17T17:00:06-03:00",
-     "evidencia": "A enxurrada durante o temporal de quarta atingiu mais de um metro de altura."
-    },
-    {
-     "titulo": "Chuva forte causa alagamento na Avenida Otacílio Negrão de Lima, na Pampulha",
-     "veiculo": "BH 24 Horas",
-     "url": "https://bh24horas.com.br/minas-gerais/chuva-forte-causa-alagamento-na-avenida-otacilio-negrao-de-lima-na-pampulha/",
-     "publicado_rss": "2026-12-17T14:05:37+00:00",
-     "visto_em": "2026-12-17T14:00:06-03:00",
-     "evidencia": "Um dos trechos afetados fica nas proximidades da Associação Atlética Banco do Brasil (AABB), no bairro Garças, onde a água se acumulou sobre a pista."
-    },
-    {
-     "titulo": "50 mil imóveis em BH e região são afetados por temporal",
-     "veiculo": "BH 24 Horas",
-     "url": "https://bh24horas.com.br/minas-gerais/temporal-com-ventos-de-82-km-h-interrompe-energia-para-50-mil-imoveis-em-bh-e-regiao/",
-     "publicado_rss": "2026-12-17T12:16:10+00:00",
-     "visto_em": "2026-12-17T09:30:06-03:00",
-     "evidencia": "Uma tempestade atingiu Belo Horizonte e cidades da Região Metropolitana na noite desta quarta-feira (16/12), provocando ventos de até 82 km/h, alagamentos, enxurradas e interrupções no fornecimento de energia elétrica."
-    },
-    {
-     "titulo": "Chuva forte causa alagamentos, danos estruturais e interrupções de energia em BH e região metropolitana",
-     "veiculo": "BH 24 Horas",
-     "url": "https://bh24horas.com.br/minas-gerais/chuva-forte-causa-alagamentos-danos-estruturais-e-interrupcoes-de-energia-em-bh-e-na-grande-bh/",
-     "publicado_rss": "2026-12-17T12:16:06+00:00",
-     "visto_em": "2026-12-17T09:30:06-03:00",
-     "evidencia": "Na avenida Olinto Meireles, a força da água arrastou um carro, que acabou submerso durante o temporal."
-    },
-    {
-     "titulo": "Temporal alaga avenida da Pampulha e Defesa Civil emite alerta de granizo em BH",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/temporal-alaga-avenida-da-pampulha-e-defesa-civil-emite-alerta-de-granizo-em-bh/",
-     "publicado_rss": "2026-12-17T11:50:00+00:00",
-     "visto_em": "2026-12-17T09:00:06-03:00",
-     "evidencia": "Além dos alagamentos, a Defesa Civil emitiu alerta para a possibilidade de queda de granizo em Belo Horizonte."
-    },
-    {
-     "titulo": "Temporal arrasta carro, derruba motos e provoca alagamentos em BH e Contagem",
-     "veiculo": "Plox",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcjJOenBMc2N4eVdLM2IyczhNVE5QQWZJZE9iNXVyanlkUVpiMVJ0SmR4ZXNRQzdVc3VQVDNWcUlFbFdZOE5STThTUTVYV2tiZTVJWDVNdThrMHdSNldtWXpfcTczVVRMN0xCdGhoMjVabGt3UWN3QnRVMkJNRjBGamdrbFBMdU9MWlVyTjFPNlg?oc=5",
-     "publicado_rss": "2026-12-17T10:50:00+00:00",
-     "visto_em": "2026-12-17T08:30:06-03:00",
-     "evidencia": "Temporal arrasta carro, derruba motos e provoca alagamentos em BH e Contagem"
-    },
-    {
-     "titulo": "Após temporal, previsão é de céu nublado e altas temperaturas em BH; confira",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/17/apos-temporal-previsao-e-de-ceu-nublado-e-altas-temperaturas-em-bh-confira",
-     "publicado_rss": "2026-12-17T08:52:43+00:00",
-     "visto_em": "2026-12-17T07:30:06-03:00",
-     "evidencia": "Após o forte temporal que atingiu Belo Horizonte na noite de ontem, o dia será de céu parcialmente nublado a nublado nesta quinta-feira (17/12)."
-    },
-    {
-     "titulo": "Avenida Otacílio Negrão de Lima tem alagamentos em BH; granizo alerta",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/avenida-na-pampulha-fica-alagada-durante-temporal-e-alerta-de-granizo-em-bh-veja-imagens/",
-     "publicado_rss": "2026-12-17T09:52:49+00:00",
-     "visto_em": "2026-12-17T07:30:06-03:00",
-     "evidencia": "A Avenida Otacílio Negrão de Lima, localizada na Região da Pampulha, em Belo Horizonte, registrou pontos de alagamento durante o forte temporal que atingiu a capital na noite de quarta-feira (16)."
-    },
-    {
-     "titulo": "Temporal transforma avenidas do Barreiro em rios durante chuva forte em BH; veja vídeo",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/temporal-transforma-avenidas-do-barreiro-em-rios-durante-chuva-forte-em-bh/",
-     "publicado_rss": "2026-12-17T02:43:24+00:00",
-     "visto_em": "2026-12-17T07:00:07-03:00",
-     "evidencia": "Um carro foi arrastado pela enxurrada após uma tempestade alagar ruas e avenidas do Barreiro, em Belo Horizonte, na noite desta quarta-feira (16)."
-    },
-    {
-     "titulo": "Temporal com ventos de 82 km/h deixa 50 mil imóveis sem luz em BH",
-     "veiculo": "n3news.com.br",
-     "url": "https://www.n3news.com.br/2026/12/temporal-com-ventos-de-82-kmh-deixa-50-mil-imoveis-sem-luz-em-bh",
-     "publicado_rss": "2026-12-17T03:49:00+00:00",
-     "visto_em": "2026-12-17T07:00:07-03:00",
-     "evidencia": "No Barreiro, a enxurrada arrastou um carro na Avenida Olinto Meireles."
-    },
-    {
-     "titulo": "Enxurrada em BH submerge carro em avenida do Barreiro; assista",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/enxurrada-deixa-carro-submerso-durante-tempestade-em-avenida-no-barreiro-em-bh-veja-video/",
-     "publicado_rss": "2026-12-17T02:33:04+00:00",
-     "visto_em": "2026-12-17T07:00:07-03:00",
-     "evidencia": "Uma enxurrada provocada pela tempestade que atinge Belo Horizonte na noite desta quarta-feira (16/12) arrastou e deixou um carro submerso na avenida Olinto Meireles, na região do Barreiro."
-    },
-    {
-     "titulo": "Enxurrada deixa carro submerso durante tempestade em avenida no Barreiro, em BH; veja vídeo",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/16/enxurrada-deixa-carro-submerso-durante-tempestade-em-avenida-no-barreiro-em-bh-veja-video",
-     "publicado_rss": "2026-12-17T02:05:46+00:00",
-     "visto_em": "2026-12-16T23:30:06-03:00",
-     "evidencia": "Uma enxurrada provocada pela tempestade que atinge Belo Horizonte na noite desta quarta-feira (16/12) arrastou e deixou um carro submerso na avenida Olinto Meireles, na região do Barreiro."
-    },
-    {
-     "titulo": "Chuva forte causa inundação na Praça da Febem, no Barreiro, em Belo Horizonte",
-     "veiculo": "BH 24 Horas",
-     "url": "https://bh24horas.com.br/minas-gerais/chuva-forte-causa-inundacao-na-praca-da-febem-no-barreiro-em-belo-horizonte/",
-     "publicado_rss": "2026-12-16T01:13:14+00:00",
-     "visto_em": "2026-12-15T22:30:03-03:00",
-     "evidencia": "Chuva forte causa inundação na Praça da Febem, no Barreiro, em Belo Horizonte"
-    },
-    {
-     "titulo": "Chuva forte causa alagamento e transtornos na Avenida Cristiano Machado",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/video-impressionante-forte-chuva-provoca-alagamento-e-cascata-na-avenida-cristiano-machado-em-bh/",
-     "publicado_rss": "2026-12-13T23:53:16+00:00",
-     "visto_em": "2026-12-13T22:30:06-03:00",
-     "evidencia": "Vídeos mostram a pista completamente submersa por uma enxurrada de água barrenta, com uma correnteza intensa."
-    },
-    {
-     "titulo": "Chuva provoca transtornos na Grande BH",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/mg2/video/chuva-provoca-transtornos-na-grande-bh-15330634.ghtml",
-     "publicado_rss": "2026-12-12T22:44:19+00:00",
-     "visto_em": "2026-12-12T21:00:05-03:00",
-     "evidencia": "Chuva provoca transtornos na Grande BH"
-    },
-    {
-     "titulo": "Por que parte de Minas enfrenta onda de calor e outra sofre com chuvas",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/minas-gerais/por-que-parte-de-minas-enfrenta-onda-de-calor-e-outra-sofre-com-chuvas",
-     "publicado_rss": "2026-12-11T05:45:00+00:00",
-     "visto_em": "2026-12-11T07:00:07-03:00",
-     "evidencia": "Em Minas Gerais, cinco pessoas morreram em decorrência das chuvas."
-    },
-    {
-     "titulo": "Chuva forte provoca alagamentos em Belo Horizonte",
-     "veiculo": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/meio-ambiente/audio/2026-12/chuva-forte-provoca-alagamentos-em-belo-horizonte",
-     "publicado_rss": "2026-12-10T14:32:00+00:00",
-     "visto_em": "2026-12-10T14:00:05-03:00",
-     "evidencia": "A forte chuva que atingiu Belo Horizonte durante a madrugada desta quinta-feira (10) provocou alagamentos em pontos da capital e elevou os acumulados de dezembro."
-    },
-    {
-     "titulo": "Alagamentos em Belo Horizonte devido à forte chuva na madrugada de quinta-feira",
-     "veiculo": "Metrô News Jornal",
-     "url": "https://metronews.com.br/alagamentos-em-belo-horizonte-devido-a-forte-chuva-na-madrugada-de-quinta-feira/",
-     "publicado_rss": "2026-12-10T15:02:00+00:00",
-     "visto_em": "2026-12-10T12:30:05-03:00",
-     "evidencia": "A madrugada de quinta-feira (10) trouxe chuvas intensas para Belo Horizonte, resultando em alagamentos em várias áreas da cidade e aumentando os totais de precipitação do mês de dezembro."
-    },
-    {
-     "titulo": "Chuva forte atinge BH durante a madrugada e previsão é de temporais em Minas Gerais; VÍDEO",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/google/amp/mg/minas-gerais/bom-dia-minas/noticia/2026/12/10/chuva-forte-atinge-bh-durante-a-madrugada-e-previsao-e-de-temporais-em-minas-gerais-video.ghtml",
-     "publicado_rss": "2026-12-10T10:14:05+00:00",
-     "visto_em": "2026-12-10T09:00:05-03:00",
-     "evidencia": "A via ficou completamente alagada, com a água correndo como se fosse um rio"
-    },
-    {
-     "titulo": "Alagamentos no Tirol, em BH, após forte chuva; veja vídeos",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios-veja-video/",
-     "publicado_rss": "2026-12-08T08:38:07+00:00",
-     "visto_em": "2026-12-08T07:00:06-03:00",
-     "evidencia": "Uma forte chuva atingiu Belo Horizonte na tarde desta segunda-feira (7/12), resultando em alagamentos nas ruas do bairro Tirol, localizado na região do Barreiro."
-    },
-    {
-     "titulo": "Temporal em BH causa alagamentos no Tirol, no Barreiro; assista!",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/7/temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios-veja-video",
-     "publicado_rss": "2026-12-07T20:39:08+00:00",
-     "visto_em": "2026-12-07T18:00:06-03:00",
-     "evidencia": "A forte chuva que atinge Belo Horizonte na tarde desta segunda-feira (7/12) provocou alagamentos em ruas do bairro Tirol, na região do Barreiro."
-    },
-    {
-     "titulo": "VÍDEO: temporal no Barreiro, em BH, provoca alagamentos e transforma ruas do Tirol em rios",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/7/video-temporal-no-barreiro-em-bh-provoca-alagamentos-e-transforma-ruas-do-tirol-em-rios",
-     "publicado_rss": "2026-12-07T20:39:08+00:00",
-     "visto_em": "2026-12-07T18:00:06-03:00",
-     "evidencia": "provocou alagamentos em ruas do bairro Tirol, na região do Barreiro"
-    }
-   ]
-  },
-  {
    "id": "435ae07d248d",
    "secao": "agua_barragens",
    "tipo_evento": "usina_hidreletrica",
@@ -25972,6 +25996,12 @@
       "veiculo": "Jovem Pan",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWXM1aUl5Q2pvanJZdTNpQ3R1anhCR05OdmZNb0ZhVnlTSno1RllmdEc0S2pweDBOdWVxWkM0eEl2S01pNlRmLVB6LTVMLUx2ZTNQWTI1dktFRGpXMmhxdnVtamhLZk9oS1ZsUm1YOUFUTk43MVRPSm5kazVhRmk1ejhWTy1BcVUtbVdYWURCRVpkTTF2RGZySzRUaw?oc=5",
       "visto_em": "2026-12-19T19:30:06-03:00"
+     },
+     {
+      "titulo": "Cantareira recebe em 7 dias o equivalente a 20 dias de captação",
+      "veiculo": "Diario de Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS2lUSVBhY21vUkxJTUpyTjR4TmduWm05RGFPeWh1NFVZXzRCcnJnTGFJb0VqN0RZU2dvLTREaHU3bjh0MWpHUlVPbkY1VlBkTDA0eXdDMThSSVhZaVl2aHdzMDNjdFhCanpWcUVYc1FLblNseUs0NU13QTdCZUpEanlNdm9HYmtwbXhKRm9qMm1PMjRYdEVFckhpMUFlNHYxTDV1c1ZEUkJqd2tzQVA0cUpCSXkxelFOZ25VdkdrQVQ0a0dLUXp3a3puUGo1Xzg?oc=5",
+      "visto_em": "2026-12-19T20:00:06-03:00"
      }
     ]
    },
@@ -28509,43 +28539,43 @@
  },
  "contagem": {
   "publicados": 203,
-  "em_acompanhamento": 31,
+  "em_acompanhamento": 30,
   "aguardando": 54
  },
  "rodada": {
-  "ultima_rodada": "2026-12-19T19:30:06-03:00",
+  "ultima_rodada": "2026-12-19T20:00:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 80,
-   "itens_unicos": 71,
+   "itens_brutos": 75,
+   "itens_unicos": 66,
    "completa": true,
-   "novos": 18,
-   "descartes_filtro": 5
+   "novos": 19,
+   "descartes_filtro": 4
   },
   "triagem": {
    "executada": true,
-   "na_fila": 18,
-   "passaram_passo1": 8,
-   "lidas_passo2": 8,
-   "eventos_extraidos": 6,
-   "eventos_decididos": 4,
+   "na_fila": 19,
+   "passaram_passo1": 10,
+   "lidas_passo2": 10,
+   "eventos_extraidos": 9,
+   "eventos_decididos": 1,
    "pendentes": 0,
-   "ana_na_midia": 1,
+   "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.049868,
-   "chamadas": 13,
+   "custo_rodada_usd": 0.024489,
+   "chamadas": 12,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.005604,
-    "claude-sonnet-5-5": 0.044264
+    "claude-haiku-5-5": 0.006047,
+    "claude-sonnet-5-5": 0.018442
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.8271,
-  "mes_usd": 20.2647,
+  "hoje_usd": 0.8516,
+  "mes_usd": 20.2892,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
