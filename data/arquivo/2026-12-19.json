@@ -262,7 +262,7 @@
   "resumo": "Chuva torrencial atingiu Kaloré neste sábado (19) e provocou alagamentos na saída para Borrazópolis e perto do ginásio de esportes. Água e lama invadiram a UBS que abriga o Hospital Municipal, e ainda não há balanço dos prejuízos nem informação sobre prejuízo aos atendimentos.",
   "titulo": "Chuva alaga ruas e água e lama invadem unidade de saúde em Kaloré (PR)",
   "primeiro_visto_em": "2026-12-19T09:30:06-03:00",
-  "atualizado_em": "2026-12-19T11:03:58-03:00",
+  "atualizado_em": "2026-12-19T12:05:01-03:00",
   "fontes": [
    {
     "id": "7919ef7d68c0",
@@ -307,6 +307,17 @@
     "visto_em": "2026-12-19T11:00:07-03:00",
     "evidencia": "Na entrada da cidade, na saída em direção a Borrazópolis, o grande volume de água provocou alagamentos e transtornos.",
     "tem_texto": true
+   },
+   {
+    "id": "76af93fcda85",
+    "titulo": "Água e lama invadem unidade de saúde em Kaloré após temporal",
+    "veiculo": "TNOnline",
+    "site": "https://tnonline.uol.com.br",
+    "url": "https://tnonline.uol.com.br/noticias/tribunaplay/geral/agua-e-lama-invadem-unidade-de-saude-em-kalore-apos-temporal-1183835",
+    "publicado_rss": "2026-12-19T13:19:04+00:00",
+    "visto_em": "2026-12-19T12:00:07-03:00",
+    "evidencia": "Água e lama invadem unidade de saúde em Kaloré após temporal",
+    "tem_texto": false
    }
   ],
   "status": "publicado",
@@ -315,6 +326,58 @@
    "publicar": true,
    "motivo": "Fato real e atual (19/12/2026), em Kaloré (PR): chuva torrencial causou alagamentos e invasão de água e lama na UBS que abriga o Hospital Municipal, relatado por três notícias. Impacto local, sem vítimas, desabrigados ou decreto, então gravidade 3 e não 4 como indicou o primeiro leitor. Não é o mesmo evento de nenhum já publicado: o item 14 é Borrazópolis e o 15 é Lidianópolis, acontecimentos distintos.",
    "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "7b5c7f28d0af",
+  "chave": "seca|sem-local|3c208349945f",
+  "secao": "agua_barragens",
+  "tipo_evento": "seca_estiagem",
+  "municipio": null,
+  "uf": null,
+  "cod_ibge": null,
+  "lat": null,
+  "lon": null,
+  "localizacao": "sem localização",
+  "corpo_hidrico": "Rio Branco",
+  "data_evento": "2026-12-18",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "calamidade_publica",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "acompanhamento",
+  "resumo": "Levantamento do Cemaden aponta 93 municípios do Norte com a primavera mais seca desde 1998, e a ANA indica seca extrema em cerca de 8% da região em novembro. Normandia, Bonfim e Caracaraí (RR) têm emergência reconhecida, e Jordão (AC) declarou calamidade pública, com abastecimento e navegação comprometidos.",
+  "titulo": "Seca histórica atinge 93 municípios do Norte, com calamidade em Jordão (AC)",
+  "primeiro_visto_em": "2026-12-19T12:00:07-03:00",
+  "atualizado_em": "2026-12-19T12:05:10-03:00",
+  "fontes": [
+   {
+    "id": "3c208349945f",
+    "titulo": "Seca histórica atinge 93 cidades do Norte e provoca crise em Roraima, Acre e Amapá",
+    "veiculo": "NCNews",
+    "site": "https://ncnews.com.br",
+    "url": "https://ncnews.com.br/2026/12/19/seca-historica-regiao-norte-roraima-acre-amapa/",
+    "publicado_rss": "2026-12-19T14:55:05+00:00",
+    "visto_em": "2026-12-19T12:00:07-03:00",
+    "evidencia": "Em Jordão, a prefeitura declarou estado de calamidade pública nas áreas atingidas pela estiagem.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-19T12:05:34-03:00",
+   "publicar": true,
+   "motivo": "O texto descreve estiagem em curso no Norte, com impacto concreto: emergência reconhecida em Normandia, Bonfim e Caracaraí (RR), calamidade pública declarada em Jordão (AC), rios baixos e navegação prejudicada. Os dados do Cemaden e da ANA são recentes (divulgados em 18/12). A ficha traz gravidade 5, mas a calamidade é local e a situação é de seca lenta, sem mortes nem colapso de cidade, então reduzo para 4.",
+   "gravidade_primeiro_leitor": 5
   }
  }
 ]
