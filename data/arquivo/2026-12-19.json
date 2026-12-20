@@ -1752,5 +1752,57 @@
    "motivo": "A notícia, de 19/12/2026, relata estiagem em curso no Brasil com impacto concreto: 346 municípios em situação de emergência e 43% das cidades do Ceará com decreto estadual em vigor, com reservatórios perdendo volume. Isso se enquadra em seca ou estiagem com situação de emergência. Não há desabrigados nem colapso de abastecimento, mas a situação de emergência decretada justifica gravidade 4. É situação lenta, logo urgência de acompanhamento.",
    "gravidade_primeiro_leitor": 4
   }
+ },
+ {
+  "id": "ba241f8069aa",
+  "chave": "agua|2412104",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "São João do Sabugi",
+  "uf": "RN",
+  "cod_ibge": "2412104",
+  "lat": -6.6904,
+  "lon": -37.1885,
+  "localizacao": "município",
+  "corpo_hidrico": "açude",
+  "data_evento": "2026-12-19",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "A Caern suspendeu o abastecimento de São João do Sabugi após vazamento na adutora de água bruta dentro do açude. A religação está prevista para as 18h de domingo (20), e a normalização completa pode levar até 72 horas, até quarta-feira (23).",
+  "titulo": "Vazamento em adutora deixa São João do Sabugi (RN) sem água",
+  "primeiro_visto_em": "2026-12-19T22:30:06-03:00",
+  "atualizado_em": "2026-12-19T22:33:40-03:00",
+  "fontes": [
+   {
+    "id": "3c6eecb89ccc",
+    "titulo": "Vazamento em adutora dentro de açude deixa São João do Sabugi, no Seridó, sem água",
+    "veiculo": "Agora RN",
+    "site": "https://agorarn.com.br",
+    "url": "https://agorarn.com.br/rn/sao-joao-do-sabugi-sem-agua/",
+    "publicado_rss": "2026-12-20T00:13:10+00:00",
+    "visto_em": "2026-12-19T22:30:06-03:00",
+    "evidencia": "Um vazamento na adutora de água bruta que atende São João do Sabugi, no Seridó potiguar, obrigou a Companhia de Águas e Esgotos do Rio Grande do Norte (Caern) a suspender o abastecimento da cidade na manhã de hoje.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-19T22:33:44-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato ocorrido hoje: vazamento na adutora suspendeu o abastecimento de uma cidade inteira (5.956 moradores), com religação prevista para 20/12 e normalização até 23/12. Está no Brasil, é recente e se enquadra em falta de água para uma cidade. Não há decreto nem outro agravante, então a gravidade fica em 3.",
+   "gravidade_primeiro_leitor": 4
+  }
  }
 ]
