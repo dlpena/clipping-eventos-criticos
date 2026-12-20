@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T11:34:10-03:00",
+ "gerado_em": "2026-12-20T12:03:18-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-20T08:34:34-03:00",
+   "atualizado_em": "2026-12-20T12:03:18-03:00",
    "outros_locais": [],
-   "n_fontes": 73,
+   "n_fontes": 74,
    "n_veiculos": 24,
    "fonte_unica": false,
-   "com_evidencia": 73,
-   "com_texto": 60,
+   "com_evidencia": 74,
+   "com_texto": 61,
    "fontes": [
+    {
+     "titulo": "Governo anuncia medidas de infraestrutura e apoio humanitário em Porto Murtinho",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/2026/12/20/governo-anuncia-medidas-de-infraestrutura-e-apoio-humanitario-em-porto-murtinho.html",
+     "publicado_rss": "2026-12-20T14:00:00+00:00",
+     "visto_em": "2026-12-20T12:00:05-03:00",
+     "evidencia": "a cidade vive uma situação de emergência"
+    },
     {
      "titulo": "Riedel visita Porto Murtinho e diz que Estado começa a reconstrução com recursos próprios",
      "veiculo": "A Crítica de Campo Grande",
@@ -20288,141 +20296,6 @@
    ]
   },
   {
-   "id": "ea49e457a353",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Vazamento em adutora deixa bairros de Belém e Ananindeua sem água",
-   "resumo": "Vazamento de grande porte em adutora na Marambaia interrompeu o abastecimento em dezenas de bairros de Belém e Ananindeua desde as 22h de 10/12. A Águas do Pará faz reparo emergencial, com conclusão prevista para as 4h de 11/12 e retomada gradual do fornecimento.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Belém",
-   "uf": "PA",
-   "cod_ibge": "1501402",
-   "lat": -1.2407,
-   "lon": -48.4599,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-10",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-10T19:00:06-03:00",
-   "atualizado_em": "2026-12-17T11:36:59-03:00",
-   "outros_locais": null,
-   "n_fontes": 12,
-   "n_veiculos": 8,
-   "fonte_unica": false,
-   "com_evidencia": 12,
-   "com_texto": 8,
-   "fontes": [
-    {
-     "titulo": "Falta de água atinge Belém nesta quinta (17); confira os bairros",
-     "veiculo": "Expresso222",
-     "url": "https://expresso222.com.br/expresso-norte/falta-de-agua-atinge-bairros-de-belem-nesta-quinta-feira-17-veja-as-areas-afetadas/",
-     "publicado_rss": "2026-12-17T13:40:50+00:00",
-     "visto_em": "2026-12-17T11:00:07-03:00",
-     "evidencia": "Falta de água atinge Belém nesta quinta (17); confira os bairros"
-    },
-    {
-     "titulo": "Falta de água em Belém atinge bairros nesta terça",
-     "veiculo": "Expresso222",
-     "url": "https://expresso222.com.br/expresso-norte/belem-tera-bairros-sem-agua-ainda-nesta-terca-feira-confira-se-o-seu-esta-na-lista/",
-     "publicado_rss": "2026-12-15T23:08:44+00:00",
-     "visto_em": "2026-12-15T22:00:03-03:00",
-     "evidencia": "A situação está relacionada à falha elétrica registrada no sistema da Cosanpa, que comprometeu a produção de água destinada ao abastecimento de Belém."
-    },
-    {
-     "titulo": "Falha elétrica deixa vários bairros de Belém sem água nesta terça-feira (15)",
-     "veiculo": "DOL",
-     "url": "https://dol.com.br/noticias/servico/971125/falha-eletrica-deixa-varios-bairros-de-belem-sem-agua-nesta-terca-feira-15",
-     "publicado_rss": "2026-12-15T23:02:25+00:00",
-     "visto_em": "2026-12-15T20:30:04-03:00",
-     "evidencia": "Três bairros ficarão totalmente sem abastecimento durante o problema."
-    },
-    {
-     "titulo": "Belém terá bairros sem água ainda nesta terça-feira; confira se o seu está na lista",
-     "veiculo": "Diário do Pará",
-     "url": "https://diariodopara.com.br/belem/belem-tera-bairros-sem-agua-ainda-nesta-terca-feira-confira-se-o-seu-esta-na-lista/",
-     "publicado_rss": "2026-12-15T22:52:11+00:00",
-     "visto_em": "2026-12-15T20:00:03-03:00",
-     "evidencia": "Falha elétrica no sistema da Cosanpa compromete o abastecimento de água em Belém nesta terça-feira, 15."
-    },
-    {
-     "titulo": "Moradores Do Costa E Silva Denunciam Falta De água Diária Em Belém",
-     "veiculo": "Portal & TV Gurupi",
-     "url": "https://portalgurupi.com.br/moradores-do-costa-e-silva-denunciam-falta-de-agua-diaria-em-belem/",
-     "publicado_rss": "2026-12-15T02:42:10+00:00",
-     "visto_em": "2026-12-15T07:00:07-03:00",
-     "evidencia": "Segundo relatos, as torneiras secam por volta das 13h e só voltam a ter água por volta das 17h."
-    },
-    {
-     "titulo": "Água falta todos os dias no Costa e Silva e moradores questionam manutenção permanente da Águas do Pará",
-     "veiculo": "Estado do Pará Online",
-     "url": "https://estadodoparaonline.com/agua-falta-todos-os-dias-no-costa-e-silva-e-moradores-questionam-manutencao-permanente-da-aguas-do-para/",
-     "publicado_rss": "2026-12-15T02:25:54+00:00",
-     "visto_em": "2026-12-14T23:30:06-03:00",
-     "evidencia": "Segundo moradores, diariamente, por volta das 13h, as torneiras secam e o abastecimento só costuma ser restabelecido às 17h."
-    },
-    {
-     "titulo": "Moradores do Castanheira reclamam do desabastecimento de água no bairro, em Belém",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/pa/para/videos-jornal-liberal-1-edicao/video/moradores-do-castanheira-reclamam-do-desabastecimento-de-agua-no-bairro-em-belem-15334395.ghtml",
-     "publicado_rss": "2026-12-14T21:23:07+00:00",
-     "visto_em": "2026-12-14T19:30:06-03:00",
-     "evidencia": "Moradores do Castanheira reclamam do desabastecimento de água no bairro, em Belém"
-    },
-    {
-     "titulo": "Moradores de Belém sofrem com falta de água durante temperaturas altas",
-     "veiculo": "O Liberal",
-     "url": "https://www.oliberal.com/belem/moradores-de-belem-sofrem-com-falta-de-agua-durante-temperaturas-altas-1.1204414",
-     "publicado_rss": "2026-12-14T22:18:45+00:00",
-     "visto_em": "2026-12-14T19:30:06-03:00",
-     "evidencia": "O abastecimento de água irregular ocorre em vários conjuntos habitacionais nos bairros do Coqueiro."
-    },
-    {
-     "titulo": "Moradores de bairros de Belém enfrentam altas temperaturas sem água nas torneiras",
-     "veiculo": "G1",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWER3UG5SdVBmVjItbXlrZ3g0Z3lEUHMteDcwWXlSdGpldlhVMkxVQlFDRV90Z3BGa0ZNeXZDVWctV0YtUVM5Y1dfSU1VS2pzTlhoM2pMelNFR0dYdXVFMzgtb19NYlo0M19CSVpwdWcwRlk4bEFlN2MzVUEwWl8xeGhzSjFGOUZIOWJoSmFkZURLb3NlRHFCQzgxM2VLc01hRWdZNXBQNmVtVlh6YlBuN1lhaGxRRG0xTkZvTENVNmZZN2NrcjR3dXk3b1hHR3p10gHfAUFVX3lxTFBUaEIxa3FNVFJ3ekt5dWxxREpMVXdRcUVadGppejlJVjdqWWlLUE92aWhlbkFMdWhLT05PYlE5dFlPckZQR29vSllwOVQxSkl3cHVmS0Fwb1lMMXB2WHlxbDJSZUJ4dHd2U2JiRF9fa1dJMjEzSnNqdTRvY0N1OWxHai1UTmUzMGJKQU1ZRDBPMlI1S3plVjc1czVBRTBGZDZ6NlRMVWU5LTBOa201a3VRN1RMVXlaVjFpZi1kNnlfRHpHVXBqaGVHdF9MX2Y1NTdHRGRhbXVWT0NYZ0tjVEE?oc=5",
-     "publicado_rss": "2026-12-14T14:05:12+00:00",
-     "visto_em": "2026-12-14T11:30:06-03:00",
-     "evidencia": "Moradores de bairros de Belém enfrentam altas temperaturas sem água nas torneiras"
-    },
-    {
-     "titulo": "Moradores relatam falta de água e problemas de esgoto no Conjunto Costa e Silva, em Belém",
-     "veiculo": "Portal & TV Gurupi",
-     "url": "https://portalgurupi.com.br/moradores-relatam-falta-de-agua-e-problemas-de-esgoto-no-conjunto-costa-e-silva-em-belem/",
-     "publicado_rss": "2026-12-13T21:04:06+00:00",
-     "visto_em": "2026-12-13T18:30:06-03:00",
-     "evidencia": "Segundo os relatos encaminhados ao Estado do Pará Online (EPOL), a falta d’água ocorre todos os dias e há casos de entupimento e retorno de esgoto na região."
-    },
-    {
-     "titulo": "Vazamento em adutora deixa bairros de Belém e Ananindeua sem água",
-     "veiculo": "Ver-o-Fato",
-     "url": "https://ver-o-fato.com.br/vazamento-em-adutora-deixa-bairros-de-belem-e-ananindeua-sem-agua/",
-     "publicado_rss": "2026-12-11T01:41:15+00:00",
-     "visto_em": "2026-12-10T23:00:05-03:00",
-     "evidencia": "Moradores de Belém e Ananindeua estão com o abastecimento de água interrompido temporariamente a partir das 22h desta quinta-feira (10)."
-    },
-    {
-     "titulo": "Falta de água em Belém e Ananindeua: vazamento em adutora afeta dezenas de bairros; veja lista",
-     "veiculo": "G1",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRTJOT1N2THI1ckN5Z2lWWnhlSUdzc3ZkaExuQXlLX18yeGstTzBQaTlHaVNQTFhNSkp2Yi12SEJxeHRFZ3VlNXczVFM4T3dKSkU1REFpMGl1eFlfbjdZVjA5NzhRMlA1b2UtWnltWXZVVW5zM1pkUXNWNFItejFkSmdodUxUSkdoaERuMC1BWWhGSlpvSk1qVjJnZTdHQ3ZIbkllVU43YVlfQVd0UWsxU1M0UFd6NlFxQ0ZqMzBTT3NYU3NlVUxGcnZ0akd4WFl5b2tGQ052Zl9NYTdtVTdF0gHuAUFVX3lxTE1RdjdaYUpzNzlLbkZ2RTdJUXFUVHNCOWtRMUhKdmNSWTJjal92a1R4VkpVM0ZDQTFIVkRZTW1sTWtQMGFLVWxCNlpYbTFhbjFjd21ReWM3bFBocEdMbkx1dTlpcHQyeENIa1hDUlg4SHlKT1FUSWtvZXN6MjJ4X3NjaG1zbXNNckRfLW5ld2FudWozNDU5blNEUU5KZ3lCSGlCV3E4QmRHSFdBQklGRE1IM1NyX0tDUElBZHNxdUQ1YmVLVzZLbTNDaGhQNzNpVWp4b1B1UDdoWDZDbEVMQnZkWUxuNmxnU0oybzhuNFE?oc=5",
-     "publicado_rss": "2026-12-10T21:51:40+00:00",
-     "visto_em": "2026-12-10T19:00:06-03:00",
-     "evidencia": "Falta de água em Belém e Ananindeua: vazamento em adutora afeta dezenas de bairros; veja lista"
-    }
-   ]
-  },
-  {
    "id": "83e241235ec1",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -25452,25 +25325,6 @@
       "visto_em": "2026-12-14T10:00:05-03:00"
      }
     ]
-   },
-   {
-    "data": "2026-12-13T15:00:00+00:00",
-    "titulo": "Seca no Nordeste: 102 açudes estão com menos de 20% da capacidade",
-    "resumo": "A ANA divulgou o Boletim Mensal do Painel El Niño, em que 102 de 389 açudes monitorados estavam com menos de 20% da capacidade.",
-    "fontes": [
-     {
-      "titulo": "Seca no Nordeste: 102 açudes estão com menos de 20% da capacidade",
-      "veiculo": "Brasil 61",
-      "url": "https://brasil61.com/n/seca-no-nordeste-102-acudes-estao-com-menos-de-20-da-capacidade-bras2617613.amp",
-      "visto_em": "2026-12-14T09:48:22-03:00"
-     },
-     {
-      "titulo": "Seca no Nordeste: 102 açudes estão com menos de 20% da capacidade",
-      "veiculo": "Blog do Paulo Pereira",
-      "url": "https://blogdopaulopereira.com.br/amp/noticia/20540/seca-no-nordeste-102-acudes-estao-com-menos-de-20-da-capacidade",
-      "visto_em": "2026-12-14T09:48:22-03:00"
-     }
-    ]
    }
   ]
  },
@@ -26975,44 +26829,43 @@
   ]
  },
  "contagem": {
-  "publicados": 189,
+  "publicados": 188,
   "em_acompanhamento": 30,
   "aguardando": 46
  },
  "rodada": {
-  "ultima_rodada": "2026-12-20T11:30:06-03:00",
-  "janela_horas": 3,
+  "ultima_rodada": "2026-12-20T12:00:05-03:00",
+  "janela_horas": 2,
   "coleta": {
-   "janela_horas": 3,
+   "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 105,
-   "itens_unicos": 82,
+   "itens_brutos": 55,
+   "itens_unicos": 45,
    "completa": true,
-   "novos": 22,
-   "descartes_filtro": 2
+   "novos": 4,
+   "descartes_filtro": 0
   },
   "triagem": {
    "executada": true,
-   "na_fila": 22,
-   "passaram_passo1": 9,
-   "lidas_passo2": 9,
-   "eventos_extraidos": 9,
-   "eventos_decididos": 3,
+   "na_fila": 4,
+   "passaram_passo1": 1,
+   "lidas_passo2": 1,
+   "eventos_extraidos": 1,
+   "eventos_decididos": 0,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.052619,
-   "chamadas": 15,
+   "custo_rodada_usd": 0.001771,
+   "chamadas": 2,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.005583,
-    "claude-sonnet-5-5": 0.047036
+    "claude-haiku-5-5": 0.001771
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.2937,
-  "mes_usd": 20.6853,
+  "hoje_usd": 0.2954,
+  "mes_usd": 20.6871,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
