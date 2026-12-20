@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T12:03:18-03:00",
+ "gerado_em": "2026-12-20T12:36:00-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-20T12:03:18-03:00",
+   "atualizado_em": "2026-12-20T12:35:16-03:00",
    "outros_locais": [],
-   "n_fontes": 74,
+   "n_fontes": 75,
    "n_veiculos": 24,
    "fonte_unica": false,
-   "com_evidencia": 74,
-   "com_texto": 61,
+   "com_evidencia": 75,
+   "com_texto": 62,
    "fontes": [
+    {
+     "titulo": "Rio Paraguai sobe 12cm em Porto Murtinho e entra na cota de emergência",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/20/rio-paraguai-sobe-12cm-em-porto-murtinho-e-entra-na-cota-de-emergencia.html",
+     "publicado_rss": "2026-12-20T15:00:00+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "Na comunidade de Ilha Margarida, as cerca de 70 casas estão praticamente todas alagadas."
+    },
     {
      "titulo": "Governo anuncia medidas de infraestrutura e apoio humanitário em Porto Murtinho",
      "veiculo": "Dourados News",
@@ -667,14 +675,22 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
-   "atualizado_em": "2026-12-20T07:33:14-03:00",
+   "atualizado_em": "2026-12-20T12:34:53-03:00",
    "outros_locais": [],
-   "n_fontes": 423,
+   "n_fontes": 424,
    "n_veiculos": 151,
    "fonte_unica": false,
-   "com_evidencia": 419,
-   "com_texto": 382,
+   "com_evidencia": 420,
+   "com_texto": 383,
    "fontes": [
+    {
+     "titulo": "Tarcísio admite que não sabe como resolver alagamentos em SP",
+     "veiculo": "Área VIP",
+     "url": "https://www.areavip.com.br/noticias/brasil/tarcisio-admite-que-nao-sabe-como-resolver-alagamentos-em-sp/",
+     "publicado_rss": "2026-12-20T15:02:09+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "O sistema de barragens, que é de contenção de cheias, chegou no limite, está extravasando."
+    },
     {
      "titulo": "Enchente invade casa durante a madrugada, idosa fica cercada pela água com tomadas ligadas e relata o que viveu ao escapar da enxurrada que derrubou quatro imóveis na Zona Norte de São Paulo",
      "veiculo": "Gazeta de São Paulo",
@@ -4530,14 +4546,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-20T11:33:35-03:00",
+   "atualizado_em": "2026-12-20T12:35:12-03:00",
    "outros_locais": [],
-   "n_fontes": 54,
-   "n_veiculos": 30,
+   "n_fontes": 55,
+   "n_veiculos": 31,
    "fonte_unica": false,
-   "com_evidencia": 52,
-   "com_texto": 19,
+   "com_evidencia": 53,
+   "com_texto": 20,
    "fontes": [
+    {
+     "titulo": "Tarcísio admite dificuldades para solucionar enchentes em cidades de São Paulo",
+     "veiculo": "Vero Notícias",
+     "url": "https://veronoticias.com/politica/tarcisio-admite-dificuldades-para-solucionar-enchentes-em-cidades-de-sao-paulo/",
+     "publicado_rss": "2026-12-20T15:15:00+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "Durante visita a municípios atingidos pelas chuvas, ele defendeu a elaboração de um plano de longo prazo para enfrentar o problema."
+    },
     {
      "titulo": "Enxurrada arrasta carros durante forte chuva em SP; veja vídeo",
      "veiculo": "FOLHAMAX",
@@ -4973,6 +4997,259 @@
    ]
   },
   {
+   "id": "ee79728274ca",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Governo de MS decreta situação de emergência por chuvas extremas",
+   "resumo": "O governador Eduardo Riedel decretou, em 15/12, situação de emergência por 180 dias nas áreas do estado atingidas por chuvas extremas. Mato Grosso do Sul tinha 14 interdições em rodovias estaduais e 4 bloqueios totais em federais, e Dourados acumulou 312,8 mm em dezembro, contra média de 173,2 mm.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Dourados",
+   "uf": "MS",
+   "cod_ibge": "5003702",
+   "lat": -22.1449,
+   "lon": -54.8389,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-15T17:30:05-03:00",
+   "atualizado_em": "2026-12-20T12:35:53-03:00",
+   "outros_locais": [],
+   "n_fontes": 14,
+   "n_veiculos": 13,
+   "fonte_unica": false,
+   "com_evidencia": 14,
+   "com_texto": 13,
+   "fontes": [
+    {
+     "titulo": "Chuvas isolam comunidades e deixam cidades em situação de emergência em MS",
+     "veiculo": "Santa Portal",
+     "url": "https://santaportal.com.br/geral/chuvas-isolam-comunidades-e-deixam-cidades-em-situacao-de-emergencia-em-ms/",
+     "publicado_rss": "2026-12-20T14:59:21+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "O governador Eduardo Riedel (PP) decretou situação de emergência por 180 dias nas áreas urbanas e rurais atingidas pelas chuvas."
+    },
+    {
+     "titulo": "Dourados deve ter domingo de tempestade e temperatura de até 32°C",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/dourados/2026/12/20/dourados-deve-ter-domingo-de-tempestade-e-temperatura-de-ate-32c.html",
+     "publicado_rss": "2026-12-20T11:15:00+00:00",
+     "visto_em": "2026-12-20T08:30:07-03:00",
+     "evidencia": "Dourados decreta situação de emergência devido às chuvas intensas"
+    },
+    {
+     "titulo": "Prefeitura de Dourados decreta emergência após chuvas ficarem 81,6% acima da média",
+     "veiculo": "RCN 67",
+     "url": "https://www.rcn67.com.br/dourados/prefeitura-de-dourados-decreta-emergencia-apos-chuvas-ficarem-816-acima-da-media/",
+     "publicado_rss": "2026-12-18T19:25:42+00:00",
+     "visto_em": "2026-12-18T17:00:06-03:00",
+     "evidencia": "A Prefeitura de Dourados declarou situação de emergência nas áreas urbana e rural do município por causa das chuvas intensas que atingem a região."
+    },
+    {
+     "titulo": "Com 314,6mm de chuvas, Dourados decreta emergência",
+     "veiculo": "Douranews",
+     "url": "https://www.douranews.com.br/cidades/2026/12/18/com-3146mm-de-chuvas-dourados-decreta-emergencia.html",
+     "publicado_rss": "2026-12-18T18:34:00+00:00",
+     "visto_em": "2026-12-18T17:00:06-03:00",
+     "evidencia": "A Prefeitura de Dourados publicou nesta quinta-feira (17), em edição suplementar do Diário Oficial do Município, o Decreto número 951, de 17 de dezembro de 2026, declarando situação de emergência nas áreas urbana e rural do município, afetadas pelas chuvas intensas que estão atingindo a região."
+    },
+    {
+     "titulo": "Dourados decreta emergência e se torna o 40º município de MS afetado pelas chuvas",
+     "veiculo": "JD1 Notícias",
+     "url": "https://www.jd1noticias.com/clima/2026/12/18/dourados-decreta-emergencia-e-se-torna-o-40o-municipio-de-ms-afetado-pelas-chuvas.html",
+     "publicado_rss": "2026-12-18T18:39:00+00:00",
+     "visto_em": "2026-12-18T16:00:07-03:00",
+     "evidencia": "Dourados, a 226 quilômetros de Campo Grande, é a cidade mais recente a integrar a lista, após a publicação do decreto de emergência nesta quinta-feira (17)."
+    },
+    {
+     "titulo": "Dourados decreta situação de emergência e se torna o 40º município de MS afetado pelas chuvas",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/dourados-decreta-situacao-emergencia-torna-40o-municipio-ms-afetado-chuvas/",
+     "publicado_rss": "2026-12-18T16:10:00+00:00",
+     "visto_em": "2026-12-18T15:30:06-03:00",
+     "evidencia": "Dourados decreta situação de emergência e se torna o 40º município de MS afetado pelas chuvas"
+    },
+    {
+     "titulo": "Com chuva 81% acima da média e ruas esburacadas, Dourados decreta emergência",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/com-chuva-81-acima-da-media-e-ruas-esburacadas-dourados-decreta-emergencia",
+     "publicado_rss": "2026-12-18T15:51:00+00:00",
+     "visto_em": "2026-12-18T13:00:06-03:00",
+     "evidencia": "Dourados decretou situação de emergência nas áreas urbana e rural."
+    },
+    {
+     "titulo": "Marçal Filho decreta emergência após Dourados registrar 314,6 mm em dezembro",
+     "veiculo": "Dourados Informa",
+     "url": "https://douradosinforma.com.br/noticias/dourados/marcal-filho-decreta-emergencia-apos-dourados-registrar-3146-mm-em-dezembro",
+     "publicado_rss": "2026-12-18T13:31:00+00:00",
+     "visto_em": "2026-12-18T12:00:05-03:00",
+     "evidencia": "A medida foi oficializada pelo Decreto nº 951, assinado pelo prefeito Marçal Filho e publicado ontem, em edição suplementar do Diário Oficial do Município."
+    },
+    {
+     "titulo": "Com chuvas 81,6% acima da média, Dourados decreta situação de emergência por 180 dias",
+     "veiculo": "Dourados Agora",
+     "url": "https://www.douradosagora.com.br/noticias/dourados/com-chuvas-816-acima-da-media-dourados-decreta-situacao-de-emergencia-por-180-dias",
+     "publicado_rss": "2026-12-18T13:18:00+00:00",
+     "visto_em": "2026-12-18T12:00:05-03:00",
+     "evidencia": "A medida consta no Decreto nº 951, publicado em edição suplementar do Diário Oficial nesta quinta-feira (17), e terá validade de 180 dias."
+    },
+    {
+     "titulo": "Com 314,6 mm de chuvas somente em dezembro, prefeitura decreta emergência em Dourados",
+     "veiculo": "msemfoco.com.br",
+     "url": "https://msemfoco.com.br/noticia/7554/com-314-6-mm-de-chuvas-somente-em-dezembro-prefeitura-decreta-emergencia-em-dourados",
+     "publicado_rss": "2026-12-18T13:22:00+00:00",
+     "visto_em": "2026-12-18T11:30:06-03:00",
+     "evidencia": "Com 314,6 mm de chuva acumulada somente no mês de dezembro, Prefeitura de Dourados edita decreto de situação de emergência por 180 dias"
+    },
+    {
+     "titulo": "Dourados decreta situação de emergência por 180 dias após estragos causados pelas chuvas",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/dourados-decreta-situacao-de-emergencia-por-180-dias-apos-estragos-causados-pelas-chuvas/",
+     "publicado_rss": "2026-12-18T10:43:43+00:00",
+     "visto_em": "2026-12-18T08:00:06-03:00",
+     "evidencia": "Na quinta-feira (17), o Departamento Nacional de Infraestrutura de Transportes (DNIT) interditou a ponte sobre o Rio Dourados, no km 28 da BR-463, após a elevação do nível do rio aumentar a pressão sobre as vigas da estrutura."
+    },
+    {
+     "titulo": "Dourados decreta situação de emergência por chuvas intensas, com validade de 180 dias",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/meio-ambiente/dourados-decreta-situacao-de-emergencia-chuvas-decreto-951/",
+     "publicado_rss": "2026-12-18T10:11:15+00:00",
+     "visto_em": "2026-12-18T07:30:05-03:00",
+     "evidencia": "O prefeito de Dourados, Marçal Filho, decretou situação de emergência nas áreas urbana e rural do município por causa das chuvas intensas."
+    },
+    {
+     "titulo": "Mato Grosso do Sul decreta emergência, soja alaga em Dourados e temporais seguem no Centro-Oeste",
+     "veiculo": "Notícias Agrícolas",
+     "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/433160-mato-grosso-do-sul-decreta-emergencia-soja-alaga-em-dourados-e-temporais-seguem-no-centro-oeste.html",
+     "publicado_rss": "2026-12-16T16:04:11+00:00",
+     "visto_em": "2026-12-16T13:30:06-03:00",
+     "evidencia": "Na terça-feira (15), o governo estadual decretou situação de emergência por 180 dias nas áreas urbanas e rurais atingidas, com 37 municípios afetados, 14 diretamente e 23 indiretamente, e 28 municípios já em emergência ou calamidade."
+    },
+    {
+     "titulo": "Chuva acumulada em Dourados já supera em 80% a média histórica de dezembro",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/dourados/2026/12/15/chuva-acumulada-em-dourados-ja-supera-em-80-a-media-historica-de-dezembro.html",
+     "publicado_rss": "2026-12-15T19:36:00+00:00",
+     "visto_em": "2026-12-15T17:30:05-03:00",
+     "evidencia": "Nesta terça-feira, o governador Eduardo Riedel (PP) decretou situação de emergência nas áreas urbanas e rurais do Estado atingidas pelas chuvas extremas registradas nos últimos meses."
+    }
+   ]
+  },
+  {
+   "id": "1938b5cee274",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Altônia (PR) decreta situação de emergência e cheia do Rio Paraná inunda balneário",
+   "resumo": "A cheia do Rio Paraná inundou uma lanchonete no Balneário de Vila Yara, em Altônia. A prefeitura decretou situação de emergência em 17/12, com vigência de 180 dias, por danos a estradas, pontes, vias, residências e prédios públicos.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Altônia",
+   "uf": "PR",
+   "cod_ibge": "4100509",
+   "lat": -23.9026,
+   "lon": -53.9488,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Paraná",
+   "data_evento": "2026-12-17",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-18T18:00:08-03:00",
+   "atualizado_em": "2026-12-20T12:35:38-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Estado reconhece emergência por chuva forte e enxurradas em Altônia, Rondon e Tuneiras do Oeste",
+     "veiculo": "Jornal Plural",
+     "url": "https://www.plural.jor.br/emergencia-altonia-rondon-tuneiras-do-oeste/",
+     "publicado_rss": "2026-12-20T15:00:00+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "Em Altônia, o desastre registrado foi uma tempestade local com chuvas intensas, e a prefeitura declarou emergência pelo Decreto Municipal 221, de 17 de dezembro."
+    },
+    {
+     "titulo": "Enchete do Rio Paraná inunda lanchonete no Balneário de Vila Yara, em Altônia",
+     "veiculo": "OBemdito",
+     "url": "https://obemdito.com.br/noticia/482801/enchete-no-rio-parana-inunda-lanchonete-no-balneario-de-vila-yara-em-altonia",
+     "publicado_rss": "2026-12-18T20:29:00+00:00",
+     "visto_em": "2026-12-18T18:00:08-03:00",
+     "evidencia": "Por meio do Decreto nº 221/2026, de 17 de dezembro, a Prefeitura Municipal declarou Situação de Emergência nas áreas afetadas pelos temporais."
+    }
+   ]
+  },
+  {
+   "id": "10ee41b011c6",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Cheia do Rio Dourados invade captação da Sanesul e compromete abastecimento em Fátima do Sul (MS)",
+   "resumo": "A Sanesul desligou os equipamentos da estação de captação do Rio Dourados, invadida pela cheia, e um poço artesiano também foi atingido; a empresa pede economia total de água. A BR-376 está interditada e moradores da Vila dos Navegantes e do Jardim Brasilândia deixaram suas casas alagadas.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Fátima do Sul",
+   "uf": "MS",
+   "cod_ibge": "5003801",
+   "lat": -22.3373,
+   "lon": -54.4397,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Dourados",
+   "data_evento": "2026-12-20",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 2,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "alerta",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-20T12:30:06-03:00",
+   "atualizado_em": "2026-12-20T12:35:29-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Água invade estação e Sanesul desliga bombas de captação em Fátima do Sul",
+     "veiculo": "msnews.com.br",
+     "url": "https://www.msnews.com.br/noticia/175439/agua-invade-estacao-e-sanesul-desliga-bombas-de-captacao-em-fatima-do-sul",
+     "publicado_rss": "2026-12-20T13:56:00+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "O motivo é a cheia histórica do rio, que invadiu a estação e compromete o funcionamento dos equipamentos que fazem a sucção da água para tratamento e fornecimento à população local."
+    }
+   ]
+  },
+  {
    "id": "e6c6a2bd418d",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -5001,14 +5278,38 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-15T09:00:07-03:00",
-   "atualizado_em": "2026-12-20T11:05:24-03:00",
+   "atualizado_em": "2026-12-20T12:34:58-03:00",
    "outros_locais": [],
-   "n_fontes": 61,
-   "n_veiculos": 25,
+   "n_fontes": 64,
+   "n_veiculos": 28,
    "fonte_unica": false,
-   "com_evidencia": 59,
-   "com_texto": 46,
+   "com_evidencia": 62,
+   "com_texto": 49,
    "fontes": [
+    {
+     "titulo": "Tarcísio de Freitas diz não saber como resolver as enchentes na Grande São Paulo, mas anuncia R$ 230 milhões para cidades atingidas",
+     "veiculo": "Gazeta de São Paulo",
+     "url": "https://www.gazetasp.com.br/politica/tarcisio-de-freitas-diz-nao-saber-como-resolver-as-enchentes-na-grande-sao-paulo-mas-anuncia-r-230-milhoes-para-cidades-atingidas/",
+     "publicado_rss": "2026-12-20T15:00:00+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "Mogi das Cruzes já decretou situação de emergência nas áreas afetadas."
+    },
+    {
+     "titulo": "'Como é que resolve? Não sei', diz Tarcísio sobre enchentes em SP",
+     "veiculo": "Correio Braziliense",
+     "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7557420-como-e-que-resolve-nao-sei-diz-tarcisio-sobre-enchentes-em-sp.html",
+     "publicado_rss": "2026-12-20T14:12:00+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "O governador visitou Mogi das Cruzes, Suzano e Itaquaquecetuba, cidades atingidas pelas enchentes."
+    },
+    {
+     "titulo": "Tarcísio admite não saber como resolver enchentes de imediato em São Paulo: “Não sei”",
+     "veiculo": "Plox",
+     "url": "https://plox.com.br/noticia/20/12/2026/tarcisio-admite-nao-saber-como-resolver-enchentes-imediato-grande-sao-paulo",
+     "publicado_rss": "2026-12-20T14:23:00+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "Durante visita às áreas afetadas pelas fortes chuvas, ele defendeu investimentos de longo prazo e anunciou medidas de assistência às famílias prejudicadas."
+    },
     {
      "titulo": "“Como é que resolve? Não sei”, diz Tarcísio sobre enchentes em cidades de SP",
      "veiculo": "InfoMoney",
@@ -7401,149 +7702,6 @@
    ]
   },
   {
-   "id": "ee79728274ca",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Governo de MS decreta situação de emergência por chuvas extremas",
-   "resumo": "O governador Eduardo Riedel decretou, em 15/12, situação de emergência por 180 dias nas áreas do estado atingidas por chuvas extremas. Mato Grosso do Sul tinha 14 interdições em rodovias estaduais e 4 bloqueios totais em federais, e Dourados acumulou 312,8 mm em dezembro, contra média de 173,2 mm.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Dourados",
-   "uf": "MS",
-   "cod_ibge": "5003702",
-   "lat": -22.1449,
-   "lon": -54.8389,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-15T17:30:05-03:00",
-   "atualizado_em": "2026-12-20T08:34:47-03:00",
-   "outros_locais": null,
-   "n_fontes": 13,
-   "n_veiculos": 12,
-   "fonte_unica": false,
-   "com_evidencia": 13,
-   "com_texto": 12,
-   "fontes": [
-    {
-     "titulo": "Dourados deve ter domingo de tempestade e temperatura de até 32°C",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/dourados/2026/12/20/dourados-deve-ter-domingo-de-tempestade-e-temperatura-de-ate-32c.html",
-     "publicado_rss": "2026-12-20T11:15:00+00:00",
-     "visto_em": "2026-12-20T08:30:07-03:00",
-     "evidencia": "Dourados decreta situação de emergência devido às chuvas intensas"
-    },
-    {
-     "titulo": "Prefeitura de Dourados decreta emergência após chuvas ficarem 81,6% acima da média",
-     "veiculo": "RCN 67",
-     "url": "https://www.rcn67.com.br/dourados/prefeitura-de-dourados-decreta-emergencia-apos-chuvas-ficarem-816-acima-da-media/",
-     "publicado_rss": "2026-12-18T19:25:42+00:00",
-     "visto_em": "2026-12-18T17:00:06-03:00",
-     "evidencia": "A Prefeitura de Dourados declarou situação de emergência nas áreas urbana e rural do município por causa das chuvas intensas que atingem a região."
-    },
-    {
-     "titulo": "Com 314,6mm de chuvas, Dourados decreta emergência",
-     "veiculo": "Douranews",
-     "url": "https://www.douranews.com.br/cidades/2026/12/18/com-3146mm-de-chuvas-dourados-decreta-emergencia.html",
-     "publicado_rss": "2026-12-18T18:34:00+00:00",
-     "visto_em": "2026-12-18T17:00:06-03:00",
-     "evidencia": "A Prefeitura de Dourados publicou nesta quinta-feira (17), em edição suplementar do Diário Oficial do Município, o Decreto número 951, de 17 de dezembro de 2026, declarando situação de emergência nas áreas urbana e rural do município, afetadas pelas chuvas intensas que estão atingindo a região."
-    },
-    {
-     "titulo": "Dourados decreta emergência e se torna o 40º município de MS afetado pelas chuvas",
-     "veiculo": "JD1 Notícias",
-     "url": "https://www.jd1noticias.com/clima/2026/12/18/dourados-decreta-emergencia-e-se-torna-o-40o-municipio-de-ms-afetado-pelas-chuvas.html",
-     "publicado_rss": "2026-12-18T18:39:00+00:00",
-     "visto_em": "2026-12-18T16:00:07-03:00",
-     "evidencia": "Dourados, a 226 quilômetros de Campo Grande, é a cidade mais recente a integrar a lista, após a publicação do decreto de emergência nesta quinta-feira (17)."
-    },
-    {
-     "titulo": "Dourados decreta situação de emergência e se torna o 40º município de MS afetado pelas chuvas",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/dourados-decreta-situacao-emergencia-torna-40o-municipio-ms-afetado-chuvas/",
-     "publicado_rss": "2026-12-18T16:10:00+00:00",
-     "visto_em": "2026-12-18T15:30:06-03:00",
-     "evidencia": "Dourados decreta situação de emergência e se torna o 40º município de MS afetado pelas chuvas"
-    },
-    {
-     "titulo": "Com chuva 81% acima da média e ruas esburacadas, Dourados decreta emergência",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/com-chuva-81-acima-da-media-e-ruas-esburacadas-dourados-decreta-emergencia",
-     "publicado_rss": "2026-12-18T15:51:00+00:00",
-     "visto_em": "2026-12-18T13:00:06-03:00",
-     "evidencia": "Dourados decretou situação de emergência nas áreas urbana e rural."
-    },
-    {
-     "titulo": "Marçal Filho decreta emergência após Dourados registrar 314,6 mm em dezembro",
-     "veiculo": "Dourados Informa",
-     "url": "https://douradosinforma.com.br/noticias/dourados/marcal-filho-decreta-emergencia-apos-dourados-registrar-3146-mm-em-dezembro",
-     "publicado_rss": "2026-12-18T13:31:00+00:00",
-     "visto_em": "2026-12-18T12:00:05-03:00",
-     "evidencia": "A medida foi oficializada pelo Decreto nº 951, assinado pelo prefeito Marçal Filho e publicado ontem, em edição suplementar do Diário Oficial do Município."
-    },
-    {
-     "titulo": "Com chuvas 81,6% acima da média, Dourados decreta situação de emergência por 180 dias",
-     "veiculo": "Dourados Agora",
-     "url": "https://www.douradosagora.com.br/noticias/dourados/com-chuvas-816-acima-da-media-dourados-decreta-situacao-de-emergencia-por-180-dias",
-     "publicado_rss": "2026-12-18T13:18:00+00:00",
-     "visto_em": "2026-12-18T12:00:05-03:00",
-     "evidencia": "A medida consta no Decreto nº 951, publicado em edição suplementar do Diário Oficial nesta quinta-feira (17), e terá validade de 180 dias."
-    },
-    {
-     "titulo": "Com 314,6 mm de chuvas somente em dezembro, prefeitura decreta emergência em Dourados",
-     "veiculo": "msemfoco.com.br",
-     "url": "https://msemfoco.com.br/noticia/7554/com-314-6-mm-de-chuvas-somente-em-dezembro-prefeitura-decreta-emergencia-em-dourados",
-     "publicado_rss": "2026-12-18T13:22:00+00:00",
-     "visto_em": "2026-12-18T11:30:06-03:00",
-     "evidencia": "Com 314,6 mm de chuva acumulada somente no mês de dezembro, Prefeitura de Dourados edita decreto de situação de emergência por 180 dias"
-    },
-    {
-     "titulo": "Dourados decreta situação de emergência por 180 dias após estragos causados pelas chuvas",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/dourados-decreta-situacao-de-emergencia-por-180-dias-apos-estragos-causados-pelas-chuvas/",
-     "publicado_rss": "2026-12-18T10:43:43+00:00",
-     "visto_em": "2026-12-18T08:00:06-03:00",
-     "evidencia": "Na quinta-feira (17), o Departamento Nacional de Infraestrutura de Transportes (DNIT) interditou a ponte sobre o Rio Dourados, no km 28 da BR-463, após a elevação do nível do rio aumentar a pressão sobre as vigas da estrutura."
-    },
-    {
-     "titulo": "Dourados decreta situação de emergência por chuvas intensas, com validade de 180 dias",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/meio-ambiente/dourados-decreta-situacao-de-emergencia-chuvas-decreto-951/",
-     "publicado_rss": "2026-12-18T10:11:15+00:00",
-     "visto_em": "2026-12-18T07:30:05-03:00",
-     "evidencia": "O prefeito de Dourados, Marçal Filho, decretou situação de emergência nas áreas urbana e rural do município por causa das chuvas intensas."
-    },
-    {
-     "titulo": "Mato Grosso do Sul decreta emergência, soja alaga em Dourados e temporais seguem no Centro-Oeste",
-     "veiculo": "Notícias Agrícolas",
-     "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/433160-mato-grosso-do-sul-decreta-emergencia-soja-alaga-em-dourados-e-temporais-seguem-no-centro-oeste.html",
-     "publicado_rss": "2026-12-16T16:04:11+00:00",
-     "visto_em": "2026-12-16T13:30:06-03:00",
-     "evidencia": "Na terça-feira (15), o governo estadual decretou situação de emergência por 180 dias nas áreas urbanas e rurais atingidas, com 37 municípios afetados, 14 diretamente e 23 indiretamente, e 28 municípios já em emergência ou calamidade."
-    },
-    {
-     "titulo": "Chuva acumulada em Dourados já supera em 80% a média histórica de dezembro",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/dourados/2026/12/15/chuva-acumulada-em-dourados-ja-supera-em-80-a-media-historica-de-dezembro.html",
-     "publicado_rss": "2026-12-15T19:36:00+00:00",
-     "visto_em": "2026-12-15T17:30:05-03:00",
-     "evidencia": "Nesta terça-feira, o governador Eduardo Riedel (PP) decretou situação de emergência nas áreas urbanas e rurais do Estado atingidas pelas chuvas extremas registradas nos últimos meses."
-    }
-   ]
-  },
-  {
    "id": "3e0e173348a3",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -9395,53 +9553,6 @@
    ]
   },
   {
-   "id": "1938b5cee274",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Altônia (PR) decreta situação de emergência e cheia do Rio Paraná inunda balneário",
-   "resumo": "A cheia do Rio Paraná inundou uma lanchonete no Balneário de Vila Yara, em Altônia. A prefeitura decretou situação de emergência em 17/12, com vigência de 180 dias, por danos a estradas, pontes, vias, residências e prédios públicos.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Altônia",
-   "uf": "PR",
-   "cod_ibge": "4100509",
-   "lat": -23.9026,
-   "lon": -53.9488,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Paraná",
-   "data_evento": "2026-12-17",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-18T18:00:08-03:00",
-   "atualizado_em": "2026-12-18T18:03:23-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Enchete do Rio Paraná inunda lanchonete no Balneário de Vila Yara, em Altônia",
-     "veiculo": "OBemdito",
-     "url": "https://obemdito.com.br/noticia/482801/enchete-no-rio-parana-inunda-lanchonete-no-balneario-de-vila-yara-em-altonia",
-     "publicado_rss": "2026-12-18T20:29:00+00:00",
-     "visto_em": "2026-12-18T18:00:08-03:00",
-     "evidencia": "Por meio do Decreto nº 221/2026, de 17 de dezembro, a Prefeitura Municipal declarou Situação de Emergência nas áreas afetadas pelos temporais."
-    }
-   ]
-  },
-  {
    "id": "bbcf8bb9ac36",
    "secao": "desastres",
    "tipo_evento": "deslizamento",
@@ -10139,6 +10250,53 @@
    ]
   },
   {
+   "id": "739294d28152",
+   "secao": "desastres",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Chuvas extremas deixam 44 municípios de MS com áreas isoladas e 26 em emergência",
+   "resumo": "Balanço de sábado (19) aponta ao menos 44 municípios de Mato Grosso do Sul com áreas isoladas pelas chuvas, 26 deles com situação de emergência decretada e 18 em estado de atenção. Há comunidades rurais e aldeias indígenas sem acesso por terra devido a pontes destruídas e rios transbordados.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": null,
+   "uf": "MS",
+   "cod_ibge": null,
+   "lat": -21.1878,
+   "lon": -54.4729,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "bacias do Alto Paraguai e do Paraná",
+   "data_evento": "2026-12-19",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-20T12:30:06-03:00",
+   "atualizado_em": "2026-12-20T12:35:46-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Super El Niño influencia chuvas extremas em Mato Grosso do Sul; entenda o fenômeno",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/meio-ambiente/super-el-nino-influencia-chuvas-extremas-em-mato-grosso-do-sul-entenda-o-fenomeno/",
+     "publicado_rss": "2026-12-20T14:50:00+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "Desse total, 26 decretaram situação de emergência e outros 18 estão em estado de atenção."
+    }
+   ]
+  },
+  {
    "id": "e3dc6e6f59a7",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -10804,53 +10962,6 @@
      "publicado_rss": "2026-12-17T17:45:26+00:00",
      "visto_em": "2026-12-17T15:00:07-03:00",
      "evidencia": "o Governo Federal reconheceu oficialmente a situação de emergência nas áreas afetadas pelas fortes chuvas que atingiram o município desde o mês passado"
-    }
-   ]
-  },
-  {
-   "id": "1fd49bf350fe",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Angélica (MS) decreta situação de emergência por 180 dias após chuvas",
-   "resumo": "O prefeito de Angélica assinou em 16/12 decreto de situação de emergência por 180 dias, após chuvas e enxurradas que destruíram pontes e danificaram estradas vicinais. A Defesa Civil municipal registrou 970,8 mm de chuva em quatro meses.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Angélica",
-   "uf": "MS",
-   "cod_ibge": "5000856",
-   "lat": -22.0624,
-   "lon": -53.8658,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-16",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-17T12:00:06-03:00",
-   "atualizado_em": "2026-12-17T12:07:41-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Angélica decreta situação de emergência por 180 dias devido às fortes chuvas e danos nas estradas rurais",
-     "veiculo": "Diário MS News",
-     "url": "https://diariomsnews.com.br/noticias/angelica-decreta-situacao-de-emergencia-por-180-dias-devido-as-fortes-chuvas-e-danos-nas-estradas-rurais/",
-     "publicado_rss": "2026-12-17T15:00:00+00:00",
-     "visto_em": "2026-12-17T12:00:06-03:00",
-     "evidencia": "O prefeito de Angélica, Edinho Cassuci, assinou, nesta quarta-feira (16 de dezembro), o decreto que declara Situação de Emergência no município pelo prazo de 180 dias"
     }
    ]
   },
@@ -12037,6 +12148,412 @@
    ]
   },
   {
+   "id": "5a92f53e9439",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Dourados transborda e invade acesso a Fátima do Sul (MS)",
+   "resumo": "O Rio Dourados transbordou e, em 16/12, invadiu a pista de acesso a Fátima do Sul, segundo a prefeitura, deixando a área ao redor alagada. Em 13/12 uma fazenda havia sido alagada e o rio estava acima da cota de emergência de 4 m no boletim do Imasul de 11/12.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Fátima do Sul",
+   "uf": "MS",
+   "cod_ibge": "5003801",
+   "lat": -22.3373,
+   "lon": -54.4397,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Dourados",
+   "data_evento": "2026-12-13",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-14T10:30:06-03:00",
+   "atualizado_em": "2026-12-20T12:35:24-03:00",
+   "outros_locais": null,
+   "n_fontes": 20,
+   "n_veiculos": 15,
+   "fonte_unica": false,
+   "com_evidencia": 19,
+   "com_texto": 18,
+   "fontes": [
+    {
+     "titulo": "Cheia atinge imóveis em Fátima do Sul (vídeo)",
+     "veiculo": "MS Notícias",
+     "url": "https://www.msnoticias.com.br/interior-mato-grosso-sul/2026/12/20/cheia-atinge-imoveis-em-fatima-do-sul-video.html",
+     "publicado_rss": "2026-12-20T15:10:00+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "As imagens mostram diversos imóveis, localizados a cerca de 200 metros do Rio Dourado, já atingidos pela água da cheia."
+    },
+    {
+     "titulo": "Cheia frustra tentativa de reabrir ponte entre Fátima do Sul e Dourados",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/cheia-frustra-tentativa-de-reabrir-ponte-entre-fatima-do-sul-e-dourados",
+     "publicado_rss": "2026-12-19T23:43:00+00:00",
+     "visto_em": "2026-12-19T21:00:05-03:00",
+     "evidencia": "A PRF voltou a bloquear a BR-376 no fim da tarde após constatar elevação do nível do rio"
+    },
+    {
+     "titulo": "Cheia interdita BR-376 entre Fátima do Sul e Dourados; MS mantém 32 bloqueios",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/cheia-interdita-br-376-entre-fatima-do-sul-e-dourados-ms-mantem-32-bloqueios",
+     "publicado_rss": "2026-12-19T20:41:00+00:00",
+     "visto_em": "2026-12-19T18:00:06-03:00",
+     "evidencia": "A elevação do nível do Rio Dourados provocou a interdição total da BR-376, entre Fátima do Sul e Dourados, neste sábado (19)."
+    },
+    {
+     "titulo": "Cheia do Rio Dourados provoca interdição de ponte na BR-376 em Fátima do Sul",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/cheia-rio-dourados-interdicao-ponte-br-376-fatima-do-sul/",
+     "publicado_rss": "2026-12-19T18:40:00+00:00",
+     "visto_em": "2026-12-19T16:00:07-03:00",
+     "evidencia": null
+    },
+    {
+     "titulo": "Ponte da BR-376 em Fátima do Sul é liberada após avaliação do DNIT",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/ponte-da-br-376-em-fatima-do-sul-e-liberada-apos-avaliacao-do-dnit/",
+     "publicado_rss": "2026-12-19T18:46:52+00:00",
+     "visto_em": "2026-12-19T16:00:07-03:00",
+     "evidencia": "O nível do Rio Dourados permanece elevado e, conforme o secretário, chegou a aproximadamente cinco vezes a média habitual."
+    },
+    {
+     "titulo": "Ponte de Fátima do Sul é interditada após nova cheia do Rio Dourados",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/ponte-de-fatima-do-sul-e-interditada-apos-nova-cheia-do-rio-dourados/",
+     "publicado_rss": "2026-12-19T17:58:53+00:00",
+     "visto_em": "2026-12-19T15:00:05-03:00",
+     "evidencia": "A água do rio já está atingindo a ponte, com a correnteza bastante forte."
+    },
+    {
+     "titulo": "Ponte da BR-463 é liberada, mas avanço da cheia do Rio Dourados deixa Fátima do Sul em alerta",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/19/ponte-da-br-463-e-liberada-mas-avanco-da-cheia-do-rio-dourados-deixa-fatima-do-sul-em-alerta.html",
+     "publicado_rss": "2026-12-19T17:00:00+00:00",
+     "visto_em": "2026-12-19T14:30:06-03:00",
+     "evidencia": "Às 8h o local ainda não apresentava água sobre o asfalto."
+    },
+    {
+     "titulo": "Governo de MS avalia estragos da chuva e ações de recuperação nas cidades",
+     "veiculo": "Fronteira News",
+     "url": "http://fronteiranews.com/governo-de-ms-avalia-estragos-da-chuva-e-acoes-de-recuperacao-nas-cidades/",
+     "publicado_rss": "2026-12-18T18:22:11+00:00",
+     "visto_em": "2026-12-18T15:30:06-03:00",
+     "evidencia": "Em Fátima do Sul, o Rio Dourados transbordou e avançou sobre extensas áreas, com reflexos também em trechos da malha rodoviária federal, na BR-276."
+    },
+    {
+     "titulo": "Agesul mapeia estragos da chuva em 33 rodovias de MS",
+     "veiculo": "MS Notícias",
+     "url": "https://www.msnoticias.com.br/geral-ms-noticias/2026/12/18/agesul-mapeia-estragos-da-chuva-em-33-rodovias-de-ms.html",
+     "publicado_rss": "2026-12-18T16:23:00+00:00",
+     "visto_em": "2026-12-18T14:00:06-03:00",
+     "evidencia": "Em Fátima do Sul, o Rio Dourados transbordou e atingiu extensas áreas, com impactos também na malha rodoviária federal."
+    },
+    {
+     "titulo": "Do alto, Governo de MS mapeia rastro de destruição deixado pelas chuvas",
+     "veiculo": "A Onça",
+     "url": "https://www.aonca.com.br/do-alto-governo-de-ms-mapeia-rastro-de-destruicao-deixado-pelas-chuvas/",
+     "publicado_rss": "2026-12-18T15:09:00+00:00",
+     "visto_em": "2026-12-18T12:30:06-03:00",
+     "evidencia": "Em Fátima do Sul, o transbordamento do Rio Dourados atingiu extensas áreas e comprometeu também trechos da BR-276."
+    },
+    {
+     "titulo": "Sobrevoo expõe cenário crítico das rodovias atingidas pelas chuvas",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/sobrevoo-expoe-cenario-critico-das-rodovias-atingidas-pelas-chuvas",
+     "publicado_rss": "2026-12-18T12:52:00+00:00",
+     "visto_em": "2026-12-18T10:30:08-03:00",
+     "evidencia": "Rios transbordaram em Fátima do Sul, e a MS-475 teve parte da pista destruída."
+    },
+    {
+     "titulo": "Sobrevoo identifica 61 ocorrências e 28 trechos bloqueados nas rodovias de MS",
+     "veiculo": "Capital do Pantanal",
+     "url": "https://www.capitaldopantanal.com.br/meio-ambiente/2026/12/18/sobrevoo-identifica-61-ocorrencias-e-28-trechos-bloqueados-nas-rodovias-de-ms",
+     "publicado_rss": "2026-12-18T12:15:00+00:00",
+     "visto_em": "2026-12-18T10:30:08-03:00",
+     "evidencia": "Em Fátima do Sul, o transbordamento do Rio Dourados alagou áreas extensas e afetou a BR-276."
+    },
+    {
+     "titulo": "Chuvas afetam 33 rodovias e mantêm 28 pontos interditados em MS",
+     "veiculo": "Jornal da Nova",
+     "url": "https://jornaldanova.com.br/noticia/477562/chuvas-afetam-33-rodovias-e-mantem-28-pontos-interditados-em-ms",
+     "publicado_rss": "2026-12-18T12:01:00+00:00",
+     "visto_em": "2026-12-18T09:30:04-03:00",
+     "evidencia": "Em Fátima do Sul, o transbordamento do Rio Dourados inundou extensas áreas e afetou trechos da BR-376."
+    },
+    {
+     "titulo": "Rio Dourados invade acesso a Fátima do Sul e BR-163 tem trecho liberado totalmente em Caarapó",
+     "veiculo": "Caarapó News",
+     "url": "https://www.caaraponews.com.br/noticia/175629/rio-dourados-invade-acesso-a-fatima-do-sul-e-br163-tem-trecho-liberado-totalmente-em-caarapo",
+     "publicado_rss": "2026-12-17T16:22:00+00:00",
+     "visto_em": "2026-12-17T14:30:06-03:00",
+     "evidencia": "A água avançou sobre a pista de acesso a Fátima do Sul na quarta-feira (16), deixando áreas próximas completamente alagadas."
+    },
+    {
+     "titulo": "Maior cheia da história de Fátima do Sul: Moradores antigos comparam enchente a episódios de 1965 e 2015",
+     "veiculo": "Fátima em Dia",
+     "url": "https://fatimaemdia.com.br/noticia/44944/maior-cheia-da-historia-de-fatima-do-sul-moradores-antigos-comparam-enchente-a-episodios",
+     "publicado_rss": "2026-12-17T14:06:58+00:00",
+     "visto_em": "2026-12-17T14:00:06-03:00",
+     "evidencia": "deixando completamente submersas a Avenida 9 de Julho e a pista da BR-376, em seu trecho urbano"
+    },
+    {
+     "titulo": "Rio Dourados invade acesso a Fátima do Sul e BR-163 tem trecho liberado em Caarapó",
+     "veiculo": "Dourados Agora",
+     "url": "http://www.douradosagora.com.br/noticias/cidades/rio-dourados-invade-acesso-a-fatima-do-sul-e-br-163-tem-trecho-liberado-em-caarapo",
+     "publicado_rss": "2026-12-17T14:15:00+00:00",
+     "visto_em": "2026-12-17T12:30:05-03:00",
+     "evidencia": "A água avançou sobre a pista de acesso a Fátima do Sul na quarta-feira (16), deixando áreas próximas completamente alagadas."
+    },
+    {
+     "titulo": "PRF libera km 238 da BR-163 em Caarapó, mas Rio Dourados invade acesso a Fátima do Sul",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/17/prf-libera-km-238-da-br-163-em-caarapo-mas-rio-dourados-invade-acesso-a-fatima-do-sul.html",
+     "publicado_rss": "2026-12-17T12:38:00+00:00",
+     "visto_em": "2026-12-17T10:30:07-03:00",
+     "evidencia": "A água do Rio Dourados invadiu a pista no trecho de entrada e saída de Fátima do Sul na quarta-feira (16), após a elevação do nível do rio, conforme informou a prefeitura."
+    },
+    {
+     "titulo": "Jornal Midiamax. . Um vídeo publicado nas redes sociais mostra imagens aéreas da cidade de Fátima do Sul, a 237 quilômetros de Campo Grande, após as tempestades que atingiram Mato Grosso do Sul nos últimos dias. A cidade, segundo o Inmet (Instituto Nacional de Meteorologia), registrou mais de 200 milímetros de chuva desde o dia 8 de dezembro.\n\nNas imagens, os arredores do município aparecem completamente cobertos por água, enquanto parte da cidade ainda fica acima do nível da água. Fátima do Sul também registrou estragos após o Córrego do Tubão avançar sobre a MS-147 no distrito de Culturama. Apesar disso, a cidade ainda não decretou situação de emergência ou calamidade.\n\n🤳@antonioferreirafatima\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/um-v%C3%ADdeo-publicado-nas-redes-sociais-mostra-imagens-a%C3%A9reas-da-cidade-de-f%C3%A1tima-d/1469125621492476/",
+     "publicado_rss": "2026-12-16T23:19:16+00:00",
+     "visto_em": "2026-12-16T21:30:06-03:00",
+     "evidencia": "Nas imagens, os arredores do município aparecem completamente cobertos por água, enquanto parte da cidade ainda fica acima do nível da água."
+    },
+    {
+     "titulo": "Vídeo mostra imagens aéreas de Fátima do Sul alagada após tempestades em MS",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/video-mostra-imagens-aereas-fatima-sul-alagada-apos-tempestades-ms/",
+     "publicado_rss": "2026-12-16T11:15:00+00:00",
+     "visto_em": "2026-12-16T09:30:07-03:00",
+     "evidencia": "Vídeo mostra imagens aéreas de Fátima do Sul alagada após tempestades em MS"
+    },
+    {
+     "titulo": "Vídeo: Rio Dourados transborda, alaga fazenda e água se aproxima de casas em Fátima do Sul",
+     "veiculo": "CompreRural",
+     "url": "https://www.comprerural.com/video-rio-dourados-transborda-alaga-fazenda-e-agua-se-aproxima-de-casas-em-fatima-do-sul/",
+     "publicado_rss": "2026-12-14T13:16:43+00:00",
+     "visto_em": "2026-12-14T10:30:06-03:00",
+     "evidencia": "Segundo o boletim da Sala de Situação do Instituto de Meio Ambiente de Mato Grosso do Sul (Imasul), divulgado na sexta-feira (11), o Rio Dourados atingiu 4,19 metros, ultrapassando a cota de emergência, estabelecida em 4 metros."
+    }
+   ]
+  },
+  {
+   "id": "ff8bccf5a56a",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal causa alagamentos e enxurradas no Rio e na Baixada Fluminense",
+   "resumo": "Forte temporal atingiu o estado do Rio em 16/12 e causou alagamentos e enxurradas na capital, em São Gonçalo e na Baixada, com inundação em viaduto de acesso à Rio-Niterói. Ao menos 70 sirenes foram acionadas e bairros ficaram sem energia elétrica.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Rio de Janeiro",
+   "uf": "RJ",
+   "cod_ibge": "3304557",
+   "lat": -22.9255,
+   "lon": -43.458,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-16",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-16T19:30:07-03:00",
+   "atualizado_em": "2026-12-20T12:34:38-03:00",
+   "outros_locais": null,
+   "n_fontes": 21,
+   "n_veiculos": 19,
+   "fonte_unica": false,
+   "com_evidencia": 21,
+   "com_texto": 21,
+   "fontes": [
+    {
+     "titulo": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas",
+     "veiculo": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas",
+     "publicado_rss": "2026-12-20T15:10:00+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "De acordo com o governo estadual, 29 municípios apresentam risco hidrológico alto, isto é elevada probabilidade de ocorrência de alagamentos, enxurradas e transbordamentos de rios e córregos."
+    },
+    {
+     "titulo": "Temporal com ventos de até 112 km/h provoca estragos, alagamentos e falta de luz no RJ",
+     "veiculo": "R7",
+     "url": "https://noticias.r7.com/rio-de-janeiro/temporal-com-ventos-de-ate-112-kmh-provoca-estragos-alagamentos-e-falta-de-luz-no-rj-20122026/",
+     "publicado_rss": "2026-12-20T13:43:36+00:00",
+     "visto_em": "2026-12-20T11:00:05-03:00",
+     "evidencia": "Um deslizamento de terra atingiu a Serra de Paracambi, na RJ-127, na noite de sábado, segundo relatos atribuídos ao temporal."
+    },
+    {
+     "titulo": "Temporal com rajadas de vento de até 112 km/h derruba árvores e deixa moradores sem luz no Rio",
+     "veiculo": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/temporal-com-rajadas-de-vento-de-ate-112-kmh-derruba-arvores-e-deixa-moradores-sem-luz-no-rio.shtml",
+     "publicado_rss": "2026-12-20T01:56:00+00:00",
+     "visto_em": "2026-12-20T07:00:07-03:00",
+     "evidencia": "Não há informações sobre vítimas."
+    },
+    {
+     "titulo": "Rio de Janeiro segue em Estágio 2 após tempestade; Defesa Civil alerta para ventos de até 112,7 km/h e risco de alagamentos.",
+     "veiculo": "Repórter Maceió",
+     "url": "https://reportermaceio.com.br/rio-de-janeiro-segue-em-estagio-2-apos-tempestade-defesa-civil-alerta-para-ventos-de-ate-1127-km-h-e-risco-de-alagamentos/",
+     "publicado_rss": "2026-12-20T04:38:00+00:00",
+     "visto_em": "2026-12-20T07:00:07-03:00",
+     "evidencia": "Entre os registros do COR estavam ocorrências de quedas de árvores e acúmulos de água em várias regiões, tornando necessário um monitoramento contínuo da situação."
+    },
+    {
+     "titulo": "Temporal provoca queda de árvores, derruba estrutura no estádio do Vasco e causa alagamentos no Rio e na Baixada",
+     "veiculo": "Diário do Rio",
+     "url": "https://diariodorio.com/seguranca/2026/12/19/temporal-provoca-queda-de-arvores-derruba-estrutura-no-estadio-do-vasco-e-causa-alagamentos-no-rio-e-na-baixada.html",
+     "publicado_rss": "2026-12-20T01:42:36+00:00",
+     "visto_em": "2026-12-19T23:00:05-03:00",
+     "evidencia": "São João de Meriti, Duque de Caxias, Belford Roxo e Nilópolis registraram pontos de alagamento e enchentes."
+    },
+    {
+     "titulo": "Chuva e ventania provocam alagamentos e estragos no Rio de Janeiro",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/19/chuva-e-ventania-provocam-alagamentos-e-estragos-no-rio-de-janeiro.ghtml",
+     "publicado_rss": "2026-12-20T00:03:38+00:00",
+     "visto_em": "2026-12-19T21:30:05-03:00",
+     "evidencia": "Na Zona Norte do Rio, muitas ruas ficaram alagadas."
+    },
+    {
+     "titulo": "Forte temporal coloca Rio de Janeiro em Estágio 2 e causa danos em São Januário",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/forte-temporal-coloca-rio-de-janeiro-em-estagio-2-e-causa-danos-em-sao-januario/",
+     "publicado_rss": "2026-12-19T22:59:57+00:00",
+     "visto_em": "2026-12-19T20:30:05-03:00",
+     "evidencia": "A cidade do Rio de Janeiro entrou em Estágio 2, na noite deste sábado (19), devido às fortes chuvas e rajadas de vento que atingiram o município no fim da tarde."
+    },
+    {
+     "titulo": "Temporal e ventania provocam caos no Rio; torre de São Januário desaba",
+     "veiculo": "O Dia",
+     "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7333387-temporal-e-ventania-provocam-caos-no-rio-torre-de-sao-januario-desaba.html",
+     "publicado_rss": "2026-12-19T22:55:00+00:00",
+     "visto_em": "2026-12-19T20:30:05-03:00",
+     "evidencia": "Um forte temporal atingiu as ruas do Rio na tarde deste sábado (19), causando pânico entre cariocas e provocando a queda de árvores e postes, além da formação de bolsões d'água em diversas vias da cidade."
+    },
+    {
+     "titulo": "Temporal causa estragos no Rio; São Januário é afetado",
+     "veiculo": "Diário do Estado",
+     "url": "https://diariodoestadogo.com.br/temporal-causa-estragos-no-rio-sao-januario-e-afetado/",
+     "publicado_rss": "2026-12-19T22:26:13+00:00",
+     "visto_em": "2026-12-19T20:00:06-03:00",
+     "evidencia": "Um temporal que atingiu o Rio de Janeiro no sábado (19) provocou danos significativos na cidade, incluindo a queda da estrutura da cobertura na entrada do estádio do Vasco, em São Januário."
+    },
+    {
+     "titulo": "Temporal causa alagamentos e derruba árvores em diversos pontos do Rio de Janeiro",
+     "veiculo": "RioPress",
+     "url": "https://riopress.com.br/temporal-causa-alagamentos-e-derruba-arvores-em-diversos-pontos-do-rio-de-janeiro/",
+     "publicado_rss": "2026-12-19T21:03:27+00:00",
+     "visto_em": "2026-12-19T18:30:07-03:00",
+     "evidencia": "Na capital fluminense, os impactos foram sentidos em diferentes zonas."
+    },
+    {
+     "titulo": "Chuva forte provoca alagamentos e queda de árvore em diferentes regiões do Rio de Janeiro",
+     "veiculo": "Diário do Rio",
+     "url": "https://diariodorio.com/meio-ambiente/2026/12/19/chuva-forte-provoca-alagamentos-e-queda-de-arvore-em-diferentes-regioes-do-rio-de-janeiro.html",
+     "publicado_rss": "2026-12-19T20:47:00+00:00",
+     "visto_em": "2026-12-19T18:00:06-03:00",
+     "evidencia": "Na Grande Tijuca, o temporal causou a queda de uma árvore na Avenida Marechal Rondon."
+    },
+    {
+     "titulo": "Mais de 36 horas após temporal, bairros do Rio de Janeiro ainda registram alagamentos",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/18/mais-de-36-horas-apos-temporal-bairros-do-rio-de-janeiro-ainda-registram-alagamentos/",
+     "publicado_rss": "2026-12-18T13:39:57+00:00",
+     "visto_em": "2026-12-18T11:00:06-03:00",
+     "evidencia": "Em Barra do Piraí, no Sul Fluminense, uma mulher morreu após o desabamento de uma residência."
+    },
+    {
+     "titulo": "Rio de Janeiro segue em alerta para chuva forte; sul do Espírito Santo também tem instabilidades",
+     "veiculo": "Climatempo",
+     "url": "https://www.climatempo.com.br/noticia/sudeste/rio-de-janeiro-segue-em-alerta-para-chuva-forte-sul-do-espirito-santo-tambem-tem-instabilidades",
+     "publicado_rss": "2026-12-17T20:05:00+00:00",
+     "visto_em": "2026-12-17T17:30:07-03:00",
+     "evidencia": "Diversos rios chegaram a transbordar, e episódios de alagamentos, inundações e deslizamentos foram registrados no estado."
+    },
+    {
+     "titulo": "Temporal atinge o Rio e deixa ruas alagadas em vários pontos",
+     "veiculo": "TV Prefeito",
+     "url": "https://tvprefeito.com/temporal-atinge-o-rio-e-deixa-ruas-alagadas-em-varios-pontos/",
+     "publicado_rss": "2026-12-17T11:31:27+00:00",
+     "visto_em": "2026-12-17T09:00:06-03:00",
+     "evidencia": "Uma forte chuva atingiu diferentes regiões do Rio de Janeiro no fim da tarde desta quarta-feira (16), provocando alagamentos e transtornos para moradores."
+    },
+    {
+     "titulo": "Chuva provoca alagamentos e quedas de árvores em vários bairros do Rio",
+     "veiculo": "Agenda do Poder",
+     "url": "https://agendadopoder.com.br/chuva-provoca-alagamentos-e-quedas-de-arvores-em-varios-bairros-do-rio/",
+     "publicado_rss": "2026-12-17T10:21:00+00:00",
+     "visto_em": "2026-12-17T07:30:06-03:00",
+     "evidencia": "A chuva que atingiu a cidade do Rio desde a tarde de quarta-feira (16) provocou bolsões d’água, quedas de árvores e pontos de alagamento em diferentes regiões."
+    },
+    {
+     "titulo": "Temporal atinge o Rio, Grande Rio e deixa ruas alagadas em vários pontos",
+     "veiculo": "Rádio Manchete Rio",
+     "url": "https://mancheterio.com.br/temporal-atinge-o-rio-grande-rio-e-deixa-ruas-alagadas-em-varios-pontos/",
+     "publicado_rss": "2026-12-17T09:47:00+00:00",
+     "visto_em": "2026-12-17T07:00:07-03:00",
+     "evidencia": "Uma forte chuva atingiu diferentes regiões do Rio de Janeiro no fim da tarde e noite desta quarta-feira (16), provocando alagamentos e transtornos para moradores."
+    },
+    {
+     "titulo": "Temporal desaba no Grande Rio e provoca alagamentos na Câmara de Niterói (vídeos) - O São Gonçalo",
+     "veiculo": "O São Gonçalo",
+     "url": "https://www.osaogoncalo.com.br/geral/181100/temporal-desaba-no-grande-rio-e-provoca-alagamentos-na-camara-de-niteroi-videos",
+     "publicado_rss": "2026-12-17T00:38:32+00:00",
+     "visto_em": "2026-12-16T23:00:06-03:00",
+     "evidencia": "Ruas ficaram alagadas, moradores enfrentaram dificuldades e até o funcionamento da Câmara Municipal de Niterói foi afetado."
+    },
+    {
+     "titulo": "Temporal provoca enxurradas e alagamentos no Rio e na Baixada Fluminense",
+     "veiculo": "R7",
+     "url": "https://record.r7.com/cidade-alerta-rj/video/temporal-provoca-enxurradas-e-alagamentos-no-rio-e-na-baixada-fluminense-16122026/",
+     "publicado_rss": "2026-12-16T22:11:08+00:00",
+     "visto_em": "2026-12-16T21:00:05-03:00",
+     "evidencia": "Moradores enfrentam transtornos por conta de alagamentos e enxurradas, especialmente na região metropolitana e na Baixada Fluminense."
+    },
+    {
+     "titulo": "Chuvas provocam alagamentos, interdições e queda de árvore em cidades do RJ",
+     "veiculo": "tmc.com.br",
+     "url": "https://tmc.com.br/brasil/chuvas-provocam-alagamentos-interdicoes-e-queda-de-arvore-em-cidades-do-rj/",
+     "publicado_rss": "2026-12-16T23:45:43+00:00",
+     "visto_em": "2026-12-16T21:00:05-03:00",
+     "evidencia": "foram registrados pontos de alagamento na Rua Sizenando Nabuco, em Manguinhos"
+    },
+    {
+     "titulo": "Temporal provoca enxurrada e alagamentos no Rio e na Baixada Fluminense",
+     "veiculo": "R7",
+     "url": "https://record.r7.com/cidade-alerta-rj/video/temporal-provoca-enxurrada-e-alagamentos-no-rio-e-na-baixada-fluminense-16122026/",
+     "publicado_rss": "2026-12-16T22:11:08+00:00",
+     "visto_em": "2026-12-16T19:30:07-03:00",
+     "evidencia": "Moradores enfrentam transtornos por conta de alagamentos e enxurradas, especialmente na região metropolitana e na Baixada Fluminense."
+    },
+    {
+     "titulo": "Chuva forte atinge cidades do Rio de Janeiro",
+     "veiculo": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/geral/2026/12/16/1046759-chuva-forte-atinge-cidades-do-rio-de-janeiro",
+     "publicado_rss": "2026-12-16T21:52:45+00:00",
+     "visto_em": "2026-12-16T19:30:07-03:00",
+     "evidencia": "provocando alagamentos e deixando bairros e residências sem energia elétrica"
+    }
+   ]
+  },
+  {
    "id": "f53796d39255",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -12237,205 +12754,6 @@
      "publicado_rss": "2026-12-20T13:54:19+00:00",
      "visto_em": "2026-12-20T11:00:05-03:00",
      "evidencia": "Além disso, a chuva forte provocou pontos de acúmulo de água e alagamentos na cidade."
-    }
-   ]
-  },
-  {
-   "id": "ff8bccf5a56a",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal causa alagamentos e enxurradas no Rio e na Baixada Fluminense",
-   "resumo": "Forte temporal atingiu o estado do Rio em 16/12 e causou alagamentos e enxurradas na capital, em São Gonçalo e na Baixada, com inundação em viaduto de acesso à Rio-Niterói. Ao menos 70 sirenes foram acionadas e bairros ficaram sem energia elétrica.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Rio de Janeiro",
-   "uf": "RJ",
-   "cod_ibge": "3304557",
-   "lat": -22.9255,
-   "lon": -43.458,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-16",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-16T19:30:07-03:00",
-   "atualizado_em": "2026-12-20T11:04:37-03:00",
-   "outros_locais": null,
-   "n_fontes": 20,
-   "n_veiculos": 18,
-   "fonte_unica": false,
-   "com_evidencia": 20,
-   "com_texto": 20,
-   "fontes": [
-    {
-     "titulo": "Temporal com ventos de até 112 km/h provoca estragos, alagamentos e falta de luz no RJ",
-     "veiculo": "R7",
-     "url": "https://noticias.r7.com/rio-de-janeiro/temporal-com-ventos-de-ate-112-kmh-provoca-estragos-alagamentos-e-falta-de-luz-no-rj-20122026/",
-     "publicado_rss": "2026-12-20T13:43:36+00:00",
-     "visto_em": "2026-12-20T11:00:05-03:00",
-     "evidencia": "Um deslizamento de terra atingiu a Serra de Paracambi, na RJ-127, na noite de sábado, segundo relatos atribuídos ao temporal."
-    },
-    {
-     "titulo": "Temporal com rajadas de vento de até 112 km/h derruba árvores e deixa moradores sem luz no Rio",
-     "veiculo": "Folha de S.Paulo",
-     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/temporal-com-rajadas-de-vento-de-ate-112-kmh-derruba-arvores-e-deixa-moradores-sem-luz-no-rio.shtml",
-     "publicado_rss": "2026-12-20T01:56:00+00:00",
-     "visto_em": "2026-12-20T07:00:07-03:00",
-     "evidencia": "Não há informações sobre vítimas."
-    },
-    {
-     "titulo": "Rio de Janeiro segue em Estágio 2 após tempestade; Defesa Civil alerta para ventos de até 112,7 km/h e risco de alagamentos.",
-     "veiculo": "Repórter Maceió",
-     "url": "https://reportermaceio.com.br/rio-de-janeiro-segue-em-estagio-2-apos-tempestade-defesa-civil-alerta-para-ventos-de-ate-1127-km-h-e-risco-de-alagamentos/",
-     "publicado_rss": "2026-12-20T04:38:00+00:00",
-     "visto_em": "2026-12-20T07:00:07-03:00",
-     "evidencia": "Entre os registros do COR estavam ocorrências de quedas de árvores e acúmulos de água em várias regiões, tornando necessário um monitoramento contínuo da situação."
-    },
-    {
-     "titulo": "Temporal provoca queda de árvores, derruba estrutura no estádio do Vasco e causa alagamentos no Rio e na Baixada",
-     "veiculo": "Diário do Rio",
-     "url": "https://diariodorio.com/seguranca/2026/12/19/temporal-provoca-queda-de-arvores-derruba-estrutura-no-estadio-do-vasco-e-causa-alagamentos-no-rio-e-na-baixada.html",
-     "publicado_rss": "2026-12-20T01:42:36+00:00",
-     "visto_em": "2026-12-19T23:00:05-03:00",
-     "evidencia": "São João de Meriti, Duque de Caxias, Belford Roxo e Nilópolis registraram pontos de alagamento e enchentes."
-    },
-    {
-     "titulo": "Chuva e ventania provocam alagamentos e estragos no Rio de Janeiro",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/19/chuva-e-ventania-provocam-alagamentos-e-estragos-no-rio-de-janeiro.ghtml",
-     "publicado_rss": "2026-12-20T00:03:38+00:00",
-     "visto_em": "2026-12-19T21:30:05-03:00",
-     "evidencia": "Na Zona Norte do Rio, muitas ruas ficaram alagadas."
-    },
-    {
-     "titulo": "Forte temporal coloca Rio de Janeiro em Estágio 2 e causa danos em São Januário",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/forte-temporal-coloca-rio-de-janeiro-em-estagio-2-e-causa-danos-em-sao-januario/",
-     "publicado_rss": "2026-12-19T22:59:57+00:00",
-     "visto_em": "2026-12-19T20:30:05-03:00",
-     "evidencia": "A cidade do Rio de Janeiro entrou em Estágio 2, na noite deste sábado (19), devido às fortes chuvas e rajadas de vento que atingiram o município no fim da tarde."
-    },
-    {
-     "titulo": "Temporal e ventania provocam caos no Rio; torre de São Januário desaba",
-     "veiculo": "O Dia",
-     "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7333387-temporal-e-ventania-provocam-caos-no-rio-torre-de-sao-januario-desaba.html",
-     "publicado_rss": "2026-12-19T22:55:00+00:00",
-     "visto_em": "2026-12-19T20:30:05-03:00",
-     "evidencia": "Um forte temporal atingiu as ruas do Rio na tarde deste sábado (19), causando pânico entre cariocas e provocando a queda de árvores e postes, além da formação de bolsões d'água em diversas vias da cidade."
-    },
-    {
-     "titulo": "Temporal causa estragos no Rio; São Januário é afetado",
-     "veiculo": "Diário do Estado",
-     "url": "https://diariodoestadogo.com.br/temporal-causa-estragos-no-rio-sao-januario-e-afetado/",
-     "publicado_rss": "2026-12-19T22:26:13+00:00",
-     "visto_em": "2026-12-19T20:00:06-03:00",
-     "evidencia": "Um temporal que atingiu o Rio de Janeiro no sábado (19) provocou danos significativos na cidade, incluindo a queda da estrutura da cobertura na entrada do estádio do Vasco, em São Januário."
-    },
-    {
-     "titulo": "Temporal causa alagamentos e derruba árvores em diversos pontos do Rio de Janeiro",
-     "veiculo": "RioPress",
-     "url": "https://riopress.com.br/temporal-causa-alagamentos-e-derruba-arvores-em-diversos-pontos-do-rio-de-janeiro/",
-     "publicado_rss": "2026-12-19T21:03:27+00:00",
-     "visto_em": "2026-12-19T18:30:07-03:00",
-     "evidencia": "Na capital fluminense, os impactos foram sentidos em diferentes zonas."
-    },
-    {
-     "titulo": "Chuva forte provoca alagamentos e queda de árvore em diferentes regiões do Rio de Janeiro",
-     "veiculo": "Diário do Rio",
-     "url": "https://diariodorio.com/meio-ambiente/2026/12/19/chuva-forte-provoca-alagamentos-e-queda-de-arvore-em-diferentes-regioes-do-rio-de-janeiro.html",
-     "publicado_rss": "2026-12-19T20:47:00+00:00",
-     "visto_em": "2026-12-19T18:00:06-03:00",
-     "evidencia": "Na Grande Tijuca, o temporal causou a queda de uma árvore na Avenida Marechal Rondon."
-    },
-    {
-     "titulo": "Mais de 36 horas após temporal, bairros do Rio de Janeiro ainda registram alagamentos",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/18/mais-de-36-horas-apos-temporal-bairros-do-rio-de-janeiro-ainda-registram-alagamentos/",
-     "publicado_rss": "2026-12-18T13:39:57+00:00",
-     "visto_em": "2026-12-18T11:00:06-03:00",
-     "evidencia": "Em Barra do Piraí, no Sul Fluminense, uma mulher morreu após o desabamento de uma residência."
-    },
-    {
-     "titulo": "Rio de Janeiro segue em alerta para chuva forte; sul do Espírito Santo também tem instabilidades",
-     "veiculo": "Climatempo",
-     "url": "https://www.climatempo.com.br/noticia/sudeste/rio-de-janeiro-segue-em-alerta-para-chuva-forte-sul-do-espirito-santo-tambem-tem-instabilidades",
-     "publicado_rss": "2026-12-17T20:05:00+00:00",
-     "visto_em": "2026-12-17T17:30:07-03:00",
-     "evidencia": "Diversos rios chegaram a transbordar, e episódios de alagamentos, inundações e deslizamentos foram registrados no estado."
-    },
-    {
-     "titulo": "Temporal atinge o Rio e deixa ruas alagadas em vários pontos",
-     "veiculo": "TV Prefeito",
-     "url": "https://tvprefeito.com/temporal-atinge-o-rio-e-deixa-ruas-alagadas-em-varios-pontos/",
-     "publicado_rss": "2026-12-17T11:31:27+00:00",
-     "visto_em": "2026-12-17T09:00:06-03:00",
-     "evidencia": "Uma forte chuva atingiu diferentes regiões do Rio de Janeiro no fim da tarde desta quarta-feira (16), provocando alagamentos e transtornos para moradores."
-    },
-    {
-     "titulo": "Chuva provoca alagamentos e quedas de árvores em vários bairros do Rio",
-     "veiculo": "Agenda do Poder",
-     "url": "https://agendadopoder.com.br/chuva-provoca-alagamentos-e-quedas-de-arvores-em-varios-bairros-do-rio/",
-     "publicado_rss": "2026-12-17T10:21:00+00:00",
-     "visto_em": "2026-12-17T07:30:06-03:00",
-     "evidencia": "A chuva que atingiu a cidade do Rio desde a tarde de quarta-feira (16) provocou bolsões d’água, quedas de árvores e pontos de alagamento em diferentes regiões."
-    },
-    {
-     "titulo": "Temporal atinge o Rio, Grande Rio e deixa ruas alagadas em vários pontos",
-     "veiculo": "Rádio Manchete Rio",
-     "url": "https://mancheterio.com.br/temporal-atinge-o-rio-grande-rio-e-deixa-ruas-alagadas-em-varios-pontos/",
-     "publicado_rss": "2026-12-17T09:47:00+00:00",
-     "visto_em": "2026-12-17T07:00:07-03:00",
-     "evidencia": "Uma forte chuva atingiu diferentes regiões do Rio de Janeiro no fim da tarde e noite desta quarta-feira (16), provocando alagamentos e transtornos para moradores."
-    },
-    {
-     "titulo": "Temporal desaba no Grande Rio e provoca alagamentos na Câmara de Niterói (vídeos) - O São Gonçalo",
-     "veiculo": "O São Gonçalo",
-     "url": "https://www.osaogoncalo.com.br/geral/181100/temporal-desaba-no-grande-rio-e-provoca-alagamentos-na-camara-de-niteroi-videos",
-     "publicado_rss": "2026-12-17T00:38:32+00:00",
-     "visto_em": "2026-12-16T23:00:06-03:00",
-     "evidencia": "Ruas ficaram alagadas, moradores enfrentaram dificuldades e até o funcionamento da Câmara Municipal de Niterói foi afetado."
-    },
-    {
-     "titulo": "Temporal provoca enxurradas e alagamentos no Rio e na Baixada Fluminense",
-     "veiculo": "R7",
-     "url": "https://record.r7.com/cidade-alerta-rj/video/temporal-provoca-enxurradas-e-alagamentos-no-rio-e-na-baixada-fluminense-16122026/",
-     "publicado_rss": "2026-12-16T22:11:08+00:00",
-     "visto_em": "2026-12-16T21:00:05-03:00",
-     "evidencia": "Moradores enfrentam transtornos por conta de alagamentos e enxurradas, especialmente na região metropolitana e na Baixada Fluminense."
-    },
-    {
-     "titulo": "Chuvas provocam alagamentos, interdições e queda de árvore em cidades do RJ",
-     "veiculo": "tmc.com.br",
-     "url": "https://tmc.com.br/brasil/chuvas-provocam-alagamentos-interdicoes-e-queda-de-arvore-em-cidades-do-rj/",
-     "publicado_rss": "2026-12-16T23:45:43+00:00",
-     "visto_em": "2026-12-16T21:00:05-03:00",
-     "evidencia": "foram registrados pontos de alagamento na Rua Sizenando Nabuco, em Manguinhos"
-    },
-    {
-     "titulo": "Temporal provoca enxurrada e alagamentos no Rio e na Baixada Fluminense",
-     "veiculo": "R7",
-     "url": "https://record.r7.com/cidade-alerta-rj/video/temporal-provoca-enxurrada-e-alagamentos-no-rio-e-na-baixada-fluminense-16122026/",
-     "publicado_rss": "2026-12-16T22:11:08+00:00",
-     "visto_em": "2026-12-16T19:30:07-03:00",
-     "evidencia": "Moradores enfrentam transtornos por conta de alagamentos e enxurradas, especialmente na região metropolitana e na Baixada Fluminense."
-    },
-    {
-     "titulo": "Chuva forte atinge cidades do Rio de Janeiro",
-     "veiculo": "Tribuna do Sertão",
-     "url": "https://www.tribunadosertao.com.br/geral/2026/12/16/1046759-chuva-forte-atinge-cidades-do-rio-de-janeiro",
-     "publicado_rss": "2026-12-16T21:52:45+00:00",
-     "visto_em": "2026-12-16T19:30:07-03:00",
-     "evidencia": "provocando alagamentos e deixando bairros e residências sem energia elétrica"
     }
    ]
   },
@@ -13639,197 +13957,6 @@
      "publicado_rss": "2026-12-20T00:13:10+00:00",
      "visto_em": "2026-12-19T22:30:06-03:00",
      "evidencia": "Um vazamento na adutora de água bruta que atende São João do Sabugi, no Seridó potiguar, obrigou a Companhia de Águas e Esgotos do Rio Grande do Norte (Caern) a suspender o abastecimento da cidade na manhã de hoje."
-    }
-   ]
-  },
-  {
-   "id": "5a92f53e9439",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Dourados transborda e invade acesso a Fátima do Sul (MS)",
-   "resumo": "O Rio Dourados transbordou e, em 16/12, invadiu a pista de acesso a Fátima do Sul, segundo a prefeitura, deixando a área ao redor alagada. Em 13/12 uma fazenda havia sido alagada e o rio estava acima da cota de emergência de 4 m no boletim do Imasul de 11/12.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Fátima do Sul",
-   "uf": "MS",
-   "cod_ibge": "5003801",
-   "lat": -22.3373,
-   "lon": -54.4397,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Dourados",
-   "data_evento": "2026-12-13",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-14T10:30:06-03:00",
-   "atualizado_em": "2026-12-19T21:03:34-03:00",
-   "outros_locais": null,
-   "n_fontes": 19,
-   "n_veiculos": 15,
-   "fonte_unica": false,
-   "com_evidencia": 18,
-   "com_texto": 17,
-   "fontes": [
-    {
-     "titulo": "Cheia frustra tentativa de reabrir ponte entre Fátima do Sul e Dourados",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/cheia-frustra-tentativa-de-reabrir-ponte-entre-fatima-do-sul-e-dourados",
-     "publicado_rss": "2026-12-19T23:43:00+00:00",
-     "visto_em": "2026-12-19T21:00:05-03:00",
-     "evidencia": "A PRF voltou a bloquear a BR-376 no fim da tarde após constatar elevação do nível do rio"
-    },
-    {
-     "titulo": "Cheia interdita BR-376 entre Fátima do Sul e Dourados; MS mantém 32 bloqueios",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/cheia-interdita-br-376-entre-fatima-do-sul-e-dourados-ms-mantem-32-bloqueios",
-     "publicado_rss": "2026-12-19T20:41:00+00:00",
-     "visto_em": "2026-12-19T18:00:06-03:00",
-     "evidencia": "A elevação do nível do Rio Dourados provocou a interdição total da BR-376, entre Fátima do Sul e Dourados, neste sábado (19)."
-    },
-    {
-     "titulo": "Cheia do Rio Dourados provoca interdição de ponte na BR-376 em Fátima do Sul",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/cheia-rio-dourados-interdicao-ponte-br-376-fatima-do-sul/",
-     "publicado_rss": "2026-12-19T18:40:00+00:00",
-     "visto_em": "2026-12-19T16:00:07-03:00",
-     "evidencia": null
-    },
-    {
-     "titulo": "Ponte da BR-376 em Fátima do Sul é liberada após avaliação do DNIT",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/ponte-da-br-376-em-fatima-do-sul-e-liberada-apos-avaliacao-do-dnit/",
-     "publicado_rss": "2026-12-19T18:46:52+00:00",
-     "visto_em": "2026-12-19T16:00:07-03:00",
-     "evidencia": "O nível do Rio Dourados permanece elevado e, conforme o secretário, chegou a aproximadamente cinco vezes a média habitual."
-    },
-    {
-     "titulo": "Ponte de Fátima do Sul é interditada após nova cheia do Rio Dourados",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/ponte-de-fatima-do-sul-e-interditada-apos-nova-cheia-do-rio-dourados/",
-     "publicado_rss": "2026-12-19T17:58:53+00:00",
-     "visto_em": "2026-12-19T15:00:05-03:00",
-     "evidencia": "A água do rio já está atingindo a ponte, com a correnteza bastante forte."
-    },
-    {
-     "titulo": "Ponte da BR-463 é liberada, mas avanço da cheia do Rio Dourados deixa Fátima do Sul em alerta",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/19/ponte-da-br-463-e-liberada-mas-avanco-da-cheia-do-rio-dourados-deixa-fatima-do-sul-em-alerta.html",
-     "publicado_rss": "2026-12-19T17:00:00+00:00",
-     "visto_em": "2026-12-19T14:30:06-03:00",
-     "evidencia": "Às 8h o local ainda não apresentava água sobre o asfalto."
-    },
-    {
-     "titulo": "Governo de MS avalia estragos da chuva e ações de recuperação nas cidades",
-     "veiculo": "Fronteira News",
-     "url": "http://fronteiranews.com/governo-de-ms-avalia-estragos-da-chuva-e-acoes-de-recuperacao-nas-cidades/",
-     "publicado_rss": "2026-12-18T18:22:11+00:00",
-     "visto_em": "2026-12-18T15:30:06-03:00",
-     "evidencia": "Em Fátima do Sul, o Rio Dourados transbordou e avançou sobre extensas áreas, com reflexos também em trechos da malha rodoviária federal, na BR-276."
-    },
-    {
-     "titulo": "Agesul mapeia estragos da chuva em 33 rodovias de MS",
-     "veiculo": "MS Notícias",
-     "url": "https://www.msnoticias.com.br/geral-ms-noticias/2026/12/18/agesul-mapeia-estragos-da-chuva-em-33-rodovias-de-ms.html",
-     "publicado_rss": "2026-12-18T16:23:00+00:00",
-     "visto_em": "2026-12-18T14:00:06-03:00",
-     "evidencia": "Em Fátima do Sul, o Rio Dourados transbordou e atingiu extensas áreas, com impactos também na malha rodoviária federal."
-    },
-    {
-     "titulo": "Do alto, Governo de MS mapeia rastro de destruição deixado pelas chuvas",
-     "veiculo": "A Onça",
-     "url": "https://www.aonca.com.br/do-alto-governo-de-ms-mapeia-rastro-de-destruicao-deixado-pelas-chuvas/",
-     "publicado_rss": "2026-12-18T15:09:00+00:00",
-     "visto_em": "2026-12-18T12:30:06-03:00",
-     "evidencia": "Em Fátima do Sul, o transbordamento do Rio Dourados atingiu extensas áreas e comprometeu também trechos da BR-276."
-    },
-    {
-     "titulo": "Sobrevoo expõe cenário crítico das rodovias atingidas pelas chuvas",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/sobrevoo-expoe-cenario-critico-das-rodovias-atingidas-pelas-chuvas",
-     "publicado_rss": "2026-12-18T12:52:00+00:00",
-     "visto_em": "2026-12-18T10:30:08-03:00",
-     "evidencia": "Rios transbordaram em Fátima do Sul, e a MS-475 teve parte da pista destruída."
-    },
-    {
-     "titulo": "Sobrevoo identifica 61 ocorrências e 28 trechos bloqueados nas rodovias de MS",
-     "veiculo": "Capital do Pantanal",
-     "url": "https://www.capitaldopantanal.com.br/meio-ambiente/2026/12/18/sobrevoo-identifica-61-ocorrencias-e-28-trechos-bloqueados-nas-rodovias-de-ms",
-     "publicado_rss": "2026-12-18T12:15:00+00:00",
-     "visto_em": "2026-12-18T10:30:08-03:00",
-     "evidencia": "Em Fátima do Sul, o transbordamento do Rio Dourados alagou áreas extensas e afetou a BR-276."
-    },
-    {
-     "titulo": "Chuvas afetam 33 rodovias e mantêm 28 pontos interditados em MS",
-     "veiculo": "Jornal da Nova",
-     "url": "https://jornaldanova.com.br/noticia/477562/chuvas-afetam-33-rodovias-e-mantem-28-pontos-interditados-em-ms",
-     "publicado_rss": "2026-12-18T12:01:00+00:00",
-     "visto_em": "2026-12-18T09:30:04-03:00",
-     "evidencia": "Em Fátima do Sul, o transbordamento do Rio Dourados inundou extensas áreas e afetou trechos da BR-376."
-    },
-    {
-     "titulo": "Rio Dourados invade acesso a Fátima do Sul e BR-163 tem trecho liberado totalmente em Caarapó",
-     "veiculo": "Caarapó News",
-     "url": "https://www.caaraponews.com.br/noticia/175629/rio-dourados-invade-acesso-a-fatima-do-sul-e-br163-tem-trecho-liberado-totalmente-em-caarapo",
-     "publicado_rss": "2026-12-17T16:22:00+00:00",
-     "visto_em": "2026-12-17T14:30:06-03:00",
-     "evidencia": "A água avançou sobre a pista de acesso a Fátima do Sul na quarta-feira (16), deixando áreas próximas completamente alagadas."
-    },
-    {
-     "titulo": "Maior cheia da história de Fátima do Sul: Moradores antigos comparam enchente a episódios de 1965 e 2015",
-     "veiculo": "Fátima em Dia",
-     "url": "https://fatimaemdia.com.br/noticia/44944/maior-cheia-da-historia-de-fatima-do-sul-moradores-antigos-comparam-enchente-a-episodios",
-     "publicado_rss": "2026-12-17T14:06:58+00:00",
-     "visto_em": "2026-12-17T14:00:06-03:00",
-     "evidencia": "deixando completamente submersas a Avenida 9 de Julho e a pista da BR-376, em seu trecho urbano"
-    },
-    {
-     "titulo": "Rio Dourados invade acesso a Fátima do Sul e BR-163 tem trecho liberado em Caarapó",
-     "veiculo": "Dourados Agora",
-     "url": "http://www.douradosagora.com.br/noticias/cidades/rio-dourados-invade-acesso-a-fatima-do-sul-e-br-163-tem-trecho-liberado-em-caarapo",
-     "publicado_rss": "2026-12-17T14:15:00+00:00",
-     "visto_em": "2026-12-17T12:30:05-03:00",
-     "evidencia": "A água avançou sobre a pista de acesso a Fátima do Sul na quarta-feira (16), deixando áreas próximas completamente alagadas."
-    },
-    {
-     "titulo": "PRF libera km 238 da BR-163 em Caarapó, mas Rio Dourados invade acesso a Fátima do Sul",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/17/prf-libera-km-238-da-br-163-em-caarapo-mas-rio-dourados-invade-acesso-a-fatima-do-sul.html",
-     "publicado_rss": "2026-12-17T12:38:00+00:00",
-     "visto_em": "2026-12-17T10:30:07-03:00",
-     "evidencia": "A água do Rio Dourados invadiu a pista no trecho de entrada e saída de Fátima do Sul na quarta-feira (16), após a elevação do nível do rio, conforme informou a prefeitura."
-    },
-    {
-     "titulo": "Jornal Midiamax. . Um vídeo publicado nas redes sociais mostra imagens aéreas da cidade de Fátima do Sul, a 237 quilômetros de Campo Grande, após as tempestades que atingiram Mato Grosso do Sul nos últimos dias. A cidade, segundo o Inmet (Instituto Nacional de Meteorologia), registrou mais de 200 milímetros de chuva desde o dia 8 de dezembro.\n\nNas imagens, os arredores do município aparecem completamente cobertos por água, enquanto parte da cidade ainda fica acima do nível da água. Fátima do Sul também registrou estragos após o Córrego do Tubão avançar sobre a MS-147 no distrito de Culturama. Apesar disso, a cidade ainda não decretou situação de emergência ou calamidade.\n\n🤳@antonioferreirafatima\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/um-v%C3%ADdeo-publicado-nas-redes-sociais-mostra-imagens-a%C3%A9reas-da-cidade-de-f%C3%A1tima-d/1469125621492476/",
-     "publicado_rss": "2026-12-16T23:19:16+00:00",
-     "visto_em": "2026-12-16T21:30:06-03:00",
-     "evidencia": "Nas imagens, os arredores do município aparecem completamente cobertos por água, enquanto parte da cidade ainda fica acima do nível da água."
-    },
-    {
-     "titulo": "Vídeo mostra imagens aéreas de Fátima do Sul alagada após tempestades em MS",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/video-mostra-imagens-aereas-fatima-sul-alagada-apos-tempestades-ms/",
-     "publicado_rss": "2026-12-16T11:15:00+00:00",
-     "visto_em": "2026-12-16T09:30:07-03:00",
-     "evidencia": "Vídeo mostra imagens aéreas de Fátima do Sul alagada após tempestades em MS"
-    },
-    {
-     "titulo": "Vídeo: Rio Dourados transborda, alaga fazenda e água se aproxima de casas em Fátima do Sul",
-     "veiculo": "CompreRural",
-     "url": "https://www.comprerural.com/video-rio-dourados-transborda-alaga-fazenda-e-agua-se-aproxima-de-casas-em-fatima-do-sul/",
-     "publicado_rss": "2026-12-14T13:16:43+00:00",
-     "visto_em": "2026-12-14T10:30:06-03:00",
-     "evidencia": "Segundo o boletim da Sala de Situação do Instituto de Meio Ambiente de Mato Grosso do Sul (Imasul), divulgado na sexta-feira (11), o Rio Dourados atingiu 4,19 metros, ultrapassando a cota de emergência, estabelecida em 4 metros."
     }
    ]
   },
@@ -20209,93 +20336,6 @@
    ]
   },
   {
-   "id": "dbdaac15096c",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "energia",
-   "titulo": "Temporal deixa cerca de 50 mil imóveis sem energia e alaga vias em Belo Horizonte",
-   "resumo": "Temporal na noite de 16/12 trouxe ventos de até 82 km/h e deixou cerca de 50 mil imóveis sem energia em Belo Horizonte, segundo a Cemig, que restabelece o fornecimento de forma gradual. Houve alagamentos no Barreiro e na Pampulha, e um carro foi arrastado pela enxurrada na Avenida Olinto Meireles.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Belo Horizonte",
-   "uf": "MG",
-   "cod_ibge": "3106200",
-   "lat": -19.9027,
-   "lon": -43.96,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-16",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-17T07:00:07-03:00",
-   "atualizado_em": "2026-12-17T12:07:55-03:00",
-   "outros_locais": [],
-   "n_fontes": 6,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Tempestade com ventos de 82 km/h deixa 50 mil imóveis sem energia em Belo Horizonte",
-     "veiculo": "BH 24 Horas",
-     "url": "https://bh24horas.com.br/minas-gerais/tempestade-com-ventos-de-82-km-h-deixa-50-mil-imoveis-sem-energia-em-belo-horizonte/",
-     "publicado_rss": "2026-12-17T14:46:28+00:00",
-     "visto_em": "2026-12-17T12:00:06-03:00",
-     "evidencia": "Uma tempestade atingiu Belo Horizonte na noite desta quarta-feira (16), provocou rajadas de vento de até 82 km/h e interrompeu o fornecimento de energia elétrica para aproximadamente 50 mil imóveis em diferentes regiões da capital mineira."
-    },
-    {
-     "titulo": "Chuva forte deixa cerca de 50 mil imóveis sem energia e provoca alagamentos em Belo Horizonte",
-     "veiculo": "BH 24 Horas",
-     "url": "https://bh24horas.com.br/minas-gerais/chuva-forte-deixa-cerca-de-50-mil-imoveis-sem-energia-e-provoca-alagamentos-em-belo-horizonte/",
-     "publicado_rss": "2026-12-17T13:50:37+00:00",
-     "visto_em": "2026-12-17T11:00:07-03:00",
-     "evidencia": "Conforme a Cemig, aproximadamente 50 mil imóveis ficaram sem luz durante a passagem da chuva."
-    },
-    {
-     "titulo": "Temporal provoca falta de energia em 50 mil imóveis e alagamentos em Belo Horizonte",
-     "veiculo": "Impactto News",
-     "url": "https://portalimpactto.com.br/noticia/20175/temporal-provoca-falta-de-energia-em-50-mil-imoveis-e-alagamentos-em-belo-horizonte",
-     "publicado_rss": "2026-12-17T09:57:33+00:00",
-     "visto_em": "2026-12-17T07:30:06-03:00",
-     "evidencia": "Belo Horizonte foi atingida por um temporal na noite desta quarta-feira (16), com ventos de até 82 km/h e interrupção no fornecimento de energia elétrica para cerca de 50 mil imóveis, segundo informações repassadas pela Companhia Energética de Minas Gerais (Cemig)."
-    },
-    {
-     "titulo": "Temporal com ventos de 82 km/h deixa cerca de 50 mil imóveis sem energia em BH",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/temporal-com-ventos-de-82-km-h-deixa-cerca-de-50-mil-imoveis-sem-energia-em-bh/",
-     "publicado_rss": "2026-12-17T02:51:41+00:00",
-     "visto_em": "2026-12-17T07:00:07-03:00",
-     "evidencia": "cerca de 50 mil imóveis tiveram o fornecimento de energia interrompido em todo o município"
-    },
-    {
-     "titulo": "Bairros de BH ficam no escuro durante temporal nesta quarta-feira (16); veja vídeo",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/bairros-de-bh-ficam-no-escuro-durante-temporal-nesta-quarta-feira-16/",
-     "publicado_rss": "2026-12-17T02:03:06+00:00",
-     "visto_em": "2026-12-17T07:00:07-03:00",
-     "evidencia": "Procurada pela Itatiaia, a Cemig informou que cerca de 50 mil imóveis tiveram o fornecimento de energia interrompido no município."
-    },
-    {
-     "titulo": "Forte chuva derruba árvores, bloqueia vias e provoca alertas em BH e em cidades da Região Metropolitana",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/16/forte-chuva-derruba-arvores-bloqueia-vias-e-provoca-alertas-em-bh-e-em-cidades-da-regiao-metropolitana.ghtml",
-     "publicado_rss": "2026-12-17T02:38:33+00:00",
-     "visto_em": "2026-12-17T07:00:07-03:00",
-     "evidencia": "Na MG-060, no bairro Dumaville, em Esmeraldas, uma árvore caiu e bloqueou completamente a rodovia."
-    }
-   ]
-  },
-  {
    "id": "83e241235ec1",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -24118,6 +24158,19 @@
   "dias": 7,
   "itens": [
    {
+    "data": "2026-12-20T15:15:58+00:00",
+    "titulo": "Casal terá estrutura tarifária adequada à reforma tributária em 2027",
+    "resumo": "A ANA, por meio da Resolução nº 312/2026, orientou as entidades reguladoras sobre a atualização das tabelas tarifárias do saneamento diante da reforma tributária.",
+    "fontes": [
+     {
+      "titulo": "Casal terá estrutura tarifária adequada à reforma tributária em 2027",
+      "veiculo": "al1.com.br",
+      "url": "https://al1.com.br/noticias/noticias/215191-casal-tera-estrutura-tarifaria-adequada-a-reforma-tributaria-em-2027",
+      "visto_em": "2026-12-20T12:30:06-03:00"
+     }
+    ]
+   },
+   {
     "data": "2026-12-20T12:48:32+00:00",
     "titulo": "Cantareira ganha, em 7 dias, volume equivalente a 20 dias de captação",
     "resumo": "A ANA anunciou, com a SP-Águas, a mudança que autorizou a Sabesp a captar até 33.000 litros por segundo no Sistema Cantareira.",
@@ -26834,38 +26887,41 @@
   "aguardando": 46
  },
  "rodada": {
-  "ultima_rodada": "2026-12-20T12:00:05-03:00",
+  "ultima_rodada": "2026-12-20T12:30:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
-   "buscas": 39,
-   "itens_brutos": 55,
-   "itens_unicos": 45,
-   "completa": true,
-   "novos": 4,
-   "descartes_filtro": 0
+   "buscas": 38,
+   "itens_brutos": 62,
+   "itens_unicos": 49,
+   "completa": false,
+   "novos": 25,
+   "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 4,
-   "passaram_passo1": 1,
-   "lidas_passo2": 1,
-   "eventos_extraidos": 1,
-   "eventos_decididos": 0,
+   "na_fila": 25,
+   "passaram_passo1": 14,
+   "lidas_passo2": 14,
+   "eventos_extraidos": 13,
+   "eventos_decididos": 3,
    "pendentes": 0,
-   "ana_na_midia": 0,
+   "ana_na_midia": 1,
    "caso": 0,
-   "custo_rodada_usd": 0.001771,
-   "chamadas": 2,
+   "custo_rodada_usd": 0.050784,
+   "chamadas": 20,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.001771
+    "claude-haiku-5-5": 0.009218,
+    "claude-sonnet-5-5": 0.041566
    }
   },
-  "avisos": []
+  "avisos": [
+   "busca '\"cheia do rio\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+  ]
  },
  "custo": {
-  "hoje_usd": 0.2954,
-  "mes_usd": 20.6871,
+  "hoje_usd": 0.3462,
+  "mes_usd": 20.7378,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
