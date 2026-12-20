@@ -1,33 +1,35 @@
 {
- "ultima_rodada": "2026-12-20T10:30:06-03:00",
+ "ultima_rodada": "2026-12-20T11:00:05-03:00",
  "janela_horas": 2,
  "ultima_coleta_completa": "2026-12-20T10:30:06-03:00",
- "duracao_s": 292,
+ "duracao_s": 326,
  "coleta": {
   "janela_horas": 2,
-  "buscas": 39,
-  "itens_brutos": 71,
-  "itens_unicos": 53,
-  "completa": true,
-  "novos": 13,
+  "buscas": 38,
+  "itens_brutos": 56,
+  "itens_unicos": 48,
+  "completa": false,
+  "novos": 14,
   "descartes_filtro": 1
  },
  "triagem": {
   "executada": true,
-  "na_fila": 13,
-  "passaram_passo1": 7,
-  "lidas_passo2": 7,
-  "eventos_extraidos": 6,
-  "eventos_decididos": 2,
+  "na_fila": 14,
+  "passaram_passo1": 12,
+  "lidas_passo2": 12,
+  "eventos_extraidos": 11,
+  "eventos_decididos": 4,
   "pendentes": 0,
   "ana_na_midia": 0,
   "caso": 0,
-  "custo_rodada_usd": 0.023858,
-  "chamadas": 9,
+  "custo_rodada_usd": 0.035469,
+  "chamadas": 15,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.00431,
-   "claude-sonnet-5-5": 0.019548
+   "claude-haiku-5-5": 0.007052,
+   "claude-sonnet-5-5": 0.028417
   }
  },
- "avisos": []
+ "avisos": [
+  "busca '\"cheia do rio\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+ ]
 }
