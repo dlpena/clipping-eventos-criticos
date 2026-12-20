@@ -1,33 +1,35 @@
 {
- "ultima_rodada": "2026-12-20T15:30:06-03:00",
+ "ultima_rodada": "2026-12-20T16:00:06-03:00",
  "janela_horas": 2,
  "ultima_coleta_completa": "2026-12-20T15:30:06-03:00",
- "duracao_s": 248,
+ "duracao_s": 220,
  "coleta": {
   "janela_horas": 2,
-  "buscas": 39,
-  "itens_brutos": 43,
-  "itens_unicos": 39,
-  "completa": true,
-  "novos": 14,
-  "descartes_filtro": 1
+  "buscas": 38,
+  "itens_brutos": 44,
+  "itens_unicos": 38,
+  "completa": false,
+  "novos": 11,
+  "descartes_filtro": 3
  },
  "triagem": {
   "executada": true,
-  "na_fila": 14,
-  "passaram_passo1": 9,
-  "lidas_passo2": 9,
-  "eventos_extraidos": 7,
+  "na_fila": 11,
+  "passaram_passo1": 6,
+  "lidas_passo2": 6,
+  "eventos_extraidos": 4,
   "eventos_decididos": 1,
   "pendentes": 0,
   "ana_na_midia": 0,
   "caso": 0,
-  "custo_rodada_usd": 0.024444,
-  "chamadas": 11,
+  "custo_rodada_usd": 0.018203,
+  "chamadas": 8,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.006652,
-   "claude-sonnet-5-5": 0.017792
+   "claude-haiku-5-5": 0.003759,
+   "claude-sonnet-5-5": 0.014444
   }
  },
- "avisos": []
+ "avisos": [
+  "busca '\"plano de ação de emergência\" barragem': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+ ]
 }
