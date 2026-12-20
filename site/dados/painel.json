@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T23:04:25-03:00",
+ "gerado_em": "2026-12-19T23:33:17-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -4506,14 +4506,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-19T17:33:54-03:00",
+   "atualizado_em": "2026-12-19T23:33:16-03:00",
    "outros_locais": [],
-   "n_fontes": 52,
+   "n_fontes": 53,
    "n_veiculos": 29,
    "fonte_unica": false,
-   "com_evidencia": 50,
+   "com_evidencia": 51,
    "com_texto": 19,
    "fontes": [
+    {
+     "titulo": "Moradores de SP ficam presos em trânsito causado por alagamento: ‘Desesperador’",
+     "veiculo": "Estadão",
+     "url": "https://www.estadao.com.br/em-alta/sao-paulo/moradores-de-sp-ficam-presos-em-transito-causado-por-alagamento-desesperador/",
+     "publicado_rss": "2026-12-20T01:31:51+00:00",
+     "visto_em": "2026-12-19T23:30:06-03:00",
+     "evidencia": "Moradores de SP ficam presos em trânsito causado por alagamento: ‘Desesperador’"
+    },
     {
      "titulo": "Tarcísio visita cidades alagadas e diz não saber como resolver o problema",
      "veiculo": "UOL Notícias",
@@ -28257,40 +28265,40 @@
   "aguardando": 52
  },
  "rodada": {
-  "ultima_rodada": "2026-12-19T23:00:05-03:00",
-  "janela_horas": 2,
+  "ultima_rodada": "2026-12-19T23:30:06-03:00",
+  "janela_horas": 3,
   "coleta": {
-   "janela_horas": 2,
+   "janela_horas": 3,
    "buscas": 38,
-   "itens_brutos": 39,
-   "itens_unicos": 30,
+   "itens_brutos": 61,
+   "itens_unicos": 50,
    "completa": false,
-   "novos": 7,
-   "descartes_filtro": 2
+   "novos": 3,
+   "descartes_filtro": 4
   },
   "triagem": {
    "executada": true,
-   "na_fila": 7,
-   "passaram_passo1": 3,
-   "lidas_passo2": 3,
-   "eventos_extraidos": 2,
+   "na_fila": 3,
+   "passaram_passo1": 1,
+   "lidas_passo2": 1,
+   "eventos_extraidos": 1,
    "eventos_decididos": 0,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.001981,
-   "chamadas": 4,
+   "custo_rodada_usd": 0.001446,
+   "chamadas": 2,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.001981
+    "claude-haiku-5-5": 0.001446
    }
   },
   "avisos": [
-   "busca 'evacuação barragem': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "busca 'desalojados chuva': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ]
  },
  "custo": {
-  "hoje_usd": 0.9525,
-  "mes_usd": 20.3902,
+  "hoje_usd": 0.954,
+  "mes_usd": 20.3916,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
