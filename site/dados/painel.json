@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T18:07:33-03:00",
+ "gerado_em": "2026-12-21T18:37:56-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -8,11 +8,11 @@
  },
  "eventos": [
   {
-   "id": "c845b1de0cd9",
+   "id": "9b651dc61270",
    "secao": "desastres",
-   "tipo_evento": "outro",
-   "titulo": "Desabamentos de casas em Juiz de Fora (MG) deixam mortos e desaparecidos",
-   "resumo": "Duas casas desabaram em Juiz de Fora no domingo (20), nos bairros Granbery e Borboleta. No Granbery os bombeiros confirmaram a morte de uma mulher e depois de uma segunda vítima, e no Borboleta quatro pessoas foram retiradas com vida e oito estavam desaparecidas; a Defesa Civil evacuou imóveis vizinhos.",
+   "tipo_evento": "deslizamento",
+   "titulo": "Casa desaba no Granbery, em Juiz de Fora, após chuva forte; buscas em andamento",
+   "resumo": "Uma casa de três andares desabou no bairro Granbery, em Juiz de Fora (MG), neste domingo (20), depois de fortes chuvas. Uma jovem de 25 anos foi resgatada com vida e as equipes seguem procurando outras pessoas da família, que tinha quatro moradores no imóvel. A chuva também causou alagamentos e enxurradas em vários bairros.",
    "gravidade": 5,
    "urgencia": "imediata",
    "municipio": "Juiz de Fora",
@@ -24,57 +24,113 @@
    "corpo_hidrico": null,
    "data_evento": "2026-12-20",
    "indicadores": {
-    "mortes": 2,
-    "desaparecidos": 8,
+    "mortes": 0,
+    "desaparecidos": 0,
     "desabrigados_ou_desalojados": 0,
     "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
-    "evacuacao": true,
+    "evacuacao": false,
     "cota": "nao_informada",
     "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-21T08:00:06-03:00",
-   "atualizado_em": "2026-12-21T18:05:56-03:00",
-   "outros_locais": [],
-   "n_fontes": 4,
-   "n_veiculos": 4,
+   "primeiro_visto_em": "2026-12-20T20:30:07-03:00",
+   "atualizado_em": "2026-12-21T18:35:50-03:00",
+   "outros_locais": null,
+   "n_fontes": 11,
+   "n_veiculos": 10,
    "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
+   "com_evidencia": 11,
+   "com_texto": 11,
    "fontes": [
     {
-     "titulo": "Desabamentos em Juiz de Fora (MG) deixam 4 mortos, entre eles uma criança",
-     "veiculo": "SBT News",
-     "url": "https://sbtnews.sbt.com.br/noticia/brasil/desabamentos-em-juiz-de-fora-mg-deixam-4-mortos-entre-eles-uma-crianca",
-     "publicado_rss": "2026-12-21T20:31:49+00:00",
-     "visto_em": "2026-12-21T18:00:09-03:00",
-     "evidencia": "O desabamento de dois imóveis deixou quatro mortos em Juiz de Fora, na Zona da Mata de Minas Gerais, em meio às fortes chuvas que atingiram a cidade no domingo (20)."
+     "titulo": "Sobe para quatro o número de mortes em desabamentos em Juiz de Fora (MG)",
+     "veiculo": "Jornal de Brasília",
+     "url": "https://jornaldebrasilia.com.br/noticias/brasil/sobe-para-quatro-o-numero-de-mortes-em-desabamentos-em-juiz-de-fora-mg/",
+     "publicado_rss": "2026-12-21T21:03:19+00:00",
+     "visto_em": "2026-12-21T18:30:07-03:00",
+     "evidencia": "Subiu para quatro o número de mortes em desabamentos em Juiz de Fora, Minas Gerais, após fortes chuvas."
     },
     {
-     "titulo": "Após tragédia, Prefeitura de Juiz de Fora prepara novo decreto de calamidade pública",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/juizdefora/apos-tragedia-prefeitura-de-juiz-de-fora-prepara-novo-decreto-de-calamidade-publica/",
-     "publicado_rss": "2026-12-21T17:28:05+00:00",
-     "visto_em": "2026-12-21T15:00:05-03:00",
-     "evidencia": "A Prefeitura de Juiz de Fora anunciou que vai decretar situação de calamidade pública após as fortes chuvas e a tragédia que matou quatro pessoas e deixou sete feridos neste fim de semana."
+     "titulo": "Mortos nos desabamentos em Juiz de Fora sobem para quatro: bombeiros encontram corpos de criança e de homem nos escombros",
+     "veiculo": "Folha de Curitiba",
+     "url": "https://folhadecuritiba.com.br/desabamentos-juiz-de-fora-quatro-mortos/",
+     "publicado_rss": "2026-12-21T21:02:12+00:00",
+     "visto_em": "2026-12-21T18:30:07-03:00",
+     "evidencia": "Desabamentos em Juiz de Fora deixaram quatro mortos."
     },
     {
-     "titulo": "Juiz de Fora decreta estado de calamidade pública e luto oficial de três dias após desabamento de dois ...",
-     "veiculo": "Acessa.com",
-     "url": "https://www.acessa.com/cidade/2026/12/346641-juiz-de-fora-decreta-estado-de-calamidade-publica-e-luto-oficial-de-tres-dias-apos-desabamento-de-dois-predios.html",
-     "publicado_rss": "2026-12-21T13:52:30+00:00",
-     "visto_em": "2026-12-21T11:30:06-03:00",
-     "evidencia": "A prefeita de Juiz de Fora, Margarida Salomão, decretou na manhã desta segunda-feira (21) estado de calamidade pública e luto oficial de três dias no município após o desabamento total de dois prédios particulares nos bairros Granbery e Borboleta."
+     "titulo": "CBMMG encontra corpos de criança e homem soterrados após desabamentos em JF",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/mg/cbmmg-encontra-corpos-de-crianca-e-homem-soterrados-apos-desabamentos-em-jf",
+     "publicado_rss": "2026-12-21T20:00:13+00:00",
+     "visto_em": "2026-12-21T17:30:06-03:00",
+     "evidencia": "sobe para quatro o número de mortos na tragédia"
     },
     {
-     "titulo": "Desabamentos deixam mortos e desaparecidos em Juiz de Fora",
+     "titulo": "Sobe para quatro o número de mortos após chuvas em Juiz de Fora",
      "veiculo": "www.n3news.com.br",
-     "url": "https://www.n3news.com.br/2026/12/juiz-de-fora-registra-dois-desabamentos",
-     "publicado_rss": "2026-12-21T10:19:00+00:00",
-     "visto_em": "2026-12-21T08:00:06-03:00",
-     "evidencia": "Dois desabamentos em Juiz de Fora deixam mortos e desaparecidos; Defesa Civil evacua imóveis próximos"
+     "url": "https://www.n3news.com.br/2026/12/juiz-de-fora-registra-quatro-mortos-em-desabamentos",
+     "publicado_rss": "2026-12-21T19:23:00+00:00",
+     "visto_em": "2026-12-21T17:00:05-03:00",
+     "evidencia": "Dois imóveis desabaram durante chuvas em Juiz de Fora, deixando quatro mortos e seis resgatados com vida nos bairros Borboleta e Granbery"
+    },
+    {
+     "titulo": "Juiz de Fora: bombeiros acham mais dois corpos após chuvas",
+     "veiculo": "ES Brasil",
+     "url": "https://esbrasil.com.br/chuvas-juiz-de-fora-quatro-mortos/",
+     "publicado_rss": "2026-12-21T18:59:50+00:00",
+     "visto_em": "2026-12-21T16:30:06-03:00",
+     "evidencia": "Com as novas vítimas, o Corpo de Bombeiros Militar de Minas Gerais contabiliza quatro mortes na cidade."
+    },
+    {
+     "titulo": "Forte temporal deixa casal morto, seis feridos e provoca destruição em Juiz de Fora",
+     "veiculo": "Lavras 24 Horas",
+     "url": "https://www.lavras24horas.com.br/portal/forte-temporal-deixa-casal-morto-seis-feridos-e-provoca-destruicao-em-juiz-de-fora/",
+     "publicado_rss": "2026-12-21T17:57:00+00:00",
+     "visto_em": "2026-12-21T15:30:07-03:00",
+     "evidencia": "Duas pessoas morreram e outras seis ficaram feridas após o desabamento de residências em diferentes bairros da cidade."
+    },
+    {
+     "titulo": "Desabamentos em Juiz de Fora causam mortes e feridos após forte chuva",
+     "veiculo": "boca.com.br",
+     "url": "https://boca.com.br/brasil/desabamentos-juiz-de-fora-forte-chuva",
+     "publicado_rss": "2026-12-21T14:14:48+00:00",
+     "visto_em": "2026-12-21T12:30:06-03:00",
+     "evidencia": "Um temporal em Juiz de Fora, na Zona da Mata mineira, resultou em desabamentos no domingo, 20, deixando duas pessoas mortas e várias outras feridas."
+    },
+    {
+     "titulo": "Tragédia no Borboleta em JF: corpos de homem e criança de 10 anos são encontrados sob escombros",
+     "veiculo": "Acessa.com",
+     "url": "https://www.acessa.com/cidade/2026/12/346650-tragedia-no-borboleta-em-jf-corpos-de-homem-e-crianca-de-10-anos-sao-encontrados-sob-escombros.html",
+     "publicado_rss": "2026-12-21T15:13:27+00:00",
+     "visto_em": "2026-12-21T12:30:06-03:00",
+     "evidencia": "Um homem, de 35 anos e de uma criança, de 11, foram encontrados sem vida sob os escombros do prédio que desabou no bairro Borboleta, em Juiz de Fora"
+    },
+    {
+     "titulo": "Luto em Juiz de Fora: Dois Desabamentos deixam Casal Morto e Seis Resgatados com Vida; Prefeitura Decreta Calamidade e Luto Oficial",
+     "veiculo": "cerqueirasnoticias.com.br",
+     "url": "https://cerqueirasnoticias.com.br/minas-gerais/luto-em-juiz-de-fora-dois-desabamentos-deixam-casal-morto-e-seis-resgatados-com-vida-prefeitura-decreta-calamidade-e-luto-oficial",
+     "publicado_rss": "2026-12-21T12:45:00+00:00",
+     "visto_em": "2026-12-21T11:00:07-03:00",
+     "evidencia": "Dois desabamentos graves — registrados nos bairros Granbery e Borboleta — deixaram um casal morto, pelo menos sete pessoas feridas e provocaram a decretação de luto oficial de três dias e situação de calamidade pública no município."
+    },
+    {
+     "titulo": "Prefeitura de Juiz de Fora abre abrigo emergencial em Santa Luzia para famílias afetadas pela chuva",
+     "veiculo": "Acessa.com",
+     "url": "https://www.acessa.com/cidade/2026/12/346632-prefeitura-de-juiz-de-fora-abre-abrigo-emergencial-em-santa-luzia-para-familias-afetadas-pela-chuva.html",
+     "publicado_rss": "2026-12-21T10:58:24+00:00",
+     "visto_em": "2026-12-21T09:00:07-03:00",
+     "evidencia": "O cenário mais grave foi marcado por dois desabamentos registrados entre a tarde e a noite de domingo: no bairro Granbery, na região central, o colapso de uma casa de três andares deixou dois mortos e uma jovem ferida"
+    },
+    {
+     "titulo": "Desabamento no Granbery: jovem é resgatada com vida em Juiz de Fora",
+     "veiculo": "Agenda do Poder",
+     "url": "https://agendadopoder.com.br/desabamento-granbery-resgate-juiz-fora/",
+     "publicado_rss": "2026-12-20T22:47:00+00:00",
+     "visto_em": "2026-12-20T20:30:07-03:00",
+     "evidencia": "Uma jovem de 25 anos foi resgatada com vida após um desabamento no Granbery, bairro da região central de Juiz de Fora (MG), neste domingo (20)."
     }
    ]
   },
@@ -107,14 +163,46 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
-   "atualizado_em": "2026-12-21T18:04:45-03:00",
+   "atualizado_em": "2026-12-21T18:35:02-03:00",
    "outros_locais": [],
-   "n_fontes": 455,
-   "n_veiculos": 155,
+   "n_fontes": 459,
+   "n_veiculos": 156,
    "fonte_unica": false,
-   "com_evidencia": 451,
-   "com_texto": 414,
+   "com_evidencia": 455,
+   "com_texto": 418,
    "fontes": [
+    {
+     "titulo": "SP instala bombas gigantes no Rio Tietê para evitar enchentes na capital",
+     "veiculo": "bra1.com.br",
+     "url": "https://www.bra1.com.br/geral/id-755946/sp_instala_bombas_gigantes_no_rio_tiete_para_evitar_enchentes_na_capital",
+     "publicado_rss": "2026-12-21T21:10:05+00:00",
+     "visto_em": "2026-12-21T18:30:07-03:00",
+     "evidencia": "O projeto foi elaborado depois que o governador visitou, no sábado (19), as áreas atingidas em Mogi das Cruzes, Suzano e Itaquaquecetuba."
+    },
+    {
+     "titulo": "Governo de SP reúne secretarias e órgãos para reforçar ajuda aos moradores do Jardim Pantanal atingidos pelas enchentes",
+     "veiculo": "O Repórter Regional",
+     "url": "https://www.oreporterregional.com.br/noticia/141612/governo-de-sp-reune-secretarias-e-orgaos-para-reforcar-ajuda-aos-moradores-do-jardim-pantanal-atingidos-pelas-enchentes",
+     "publicado_rss": "2026-12-21T18:50:05+00:00",
+     "visto_em": "2026-12-21T18:30:07-03:00",
+     "evidencia": "Governo de SP envia ajuda humanitária para famílias afetadas pela chuva no Jardim Pantanal e em Mogi das Cruzes"
+    },
+    {
+     "titulo": "Governo de SP intensifica combate a enchentes com novas bombas na Barragem do Retiro e obras no Alto Tietê",
+     "veiculo": "Jornal Digital da Região Oeste",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/governo-de-sp-intensifica-combate-a-enchentes-com-novas-bombas-na-barragem-do-retiro-e-obras-no-alto-tiete/",
+     "publicado_rss": "2026-12-21T20:55:42+00:00",
+     "visto_em": "2026-12-21T18:30:07-03:00",
+     "evidencia": "20 bombas já operam na drenagem de áreas alagadas"
+    },
+    {
+     "titulo": "Defesa Civil e Fundo Social destinam mais de 15 mil litros de água e 4,2 mil itens de ajuda humanitária após as fortes chuvas",
+     "veiculo": "O Repórter Regional",
+     "url": "https://www.oreporterregional.com.br/noticia/141611/defesa-civil-e-fundo-social-destinam-mais-de-15-mil-litros-de-agua-e-4-2-mil-itens-de-ajuda-humanitaria-apos-as-fortes-chuvas",
+     "publicado_rss": "2026-12-21T18:39:05+00:00",
+     "visto_em": "2026-12-21T18:30:07-03:00",
+     "evidencia": "Defesa Civil do Estado e o Fundo Social de São Paulo reforçaram, entre sexta-feira (18) e segunda-feira (21), as ações de ajuda humanitária às famílias afetadas pelas fortes chuvas dos últimos dias."
+    },
     {
      "titulo": "Tarcísio rebate críticas sobre enchentes e admite limitações no combate aos alagamentos: 'Queria eu saber de tudo'",
      "veiculo": "Agenda do Poder",
@@ -3758,11 +3846,11 @@
    ]
   },
   {
-   "id": "9b651dc61270",
+   "id": "c845b1de0cd9",
    "secao": "desastres",
-   "tipo_evento": "deslizamento",
-   "titulo": "Casa desaba no Granbery, em Juiz de Fora, após chuva forte; buscas em andamento",
-   "resumo": "Uma casa de três andares desabou no bairro Granbery, em Juiz de Fora (MG), neste domingo (20), depois de fortes chuvas. Uma jovem de 25 anos foi resgatada com vida e as equipes seguem procurando outras pessoas da família, que tinha quatro moradores no imóvel. A chuva também causou alagamentos e enxurradas em vários bairros.",
+   "tipo_evento": "outro",
+   "titulo": "Desabamentos de casas em Juiz de Fora (MG) deixam mortos e desaparecidos",
+   "resumo": "Duas casas desabaram em Juiz de Fora no domingo (20), nos bairros Granbery e Borboleta. No Granbery os bombeiros confirmaram a morte de uma mulher e depois de uma segunda vítima, e no Borboleta quatro pessoas foram retiradas com vida e oito estavam desaparecidas; a Defesa Civil evacuou imóveis vizinhos.",
    "gravidade": 5,
    "urgencia": "imediata",
    "municipio": "Juiz de Fora",
@@ -3774,97 +3862,57 @@
    "corpo_hidrico": null,
    "data_evento": "2026-12-20",
    "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
+    "mortes": 2,
+    "desaparecidos": 8,
     "desabrigados_ou_desalojados": 0,
     "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
-    "evacuacao": false,
+    "evacuacao": true,
     "cota": "nao_informada",
     "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-20T20:30:07-03:00",
-   "atualizado_em": "2026-12-21T17:35:49-03:00",
-   "outros_locais": null,
-   "n_fontes": 9,
-   "n_veiculos": 8,
+   "primeiro_visto_em": "2026-12-21T08:00:06-03:00",
+   "atualizado_em": "2026-12-21T18:05:56-03:00",
+   "outros_locais": [],
+   "n_fontes": 4,
+   "n_veiculos": 4,
    "fonte_unica": false,
-   "com_evidencia": 9,
-   "com_texto": 9,
+   "com_evidencia": 4,
+   "com_texto": 4,
    "fontes": [
     {
-     "titulo": "CBMMG encontra corpos de criança e homem soterrados após desabamentos em JF",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/mg/cbmmg-encontra-corpos-de-crianca-e-homem-soterrados-apos-desabamentos-em-jf",
-     "publicado_rss": "2026-12-21T20:00:13+00:00",
-     "visto_em": "2026-12-21T17:30:06-03:00",
-     "evidencia": "sobe para quatro o número de mortos na tragédia"
+     "titulo": "Desabamentos em Juiz de Fora (MG) deixam 4 mortos, entre eles uma criança",
+     "veiculo": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/desabamentos-em-juiz-de-fora-mg-deixam-4-mortos-entre-eles-uma-crianca",
+     "publicado_rss": "2026-12-21T20:31:49+00:00",
+     "visto_em": "2026-12-21T18:00:09-03:00",
+     "evidencia": "O desabamento de dois imóveis deixou quatro mortos em Juiz de Fora, na Zona da Mata de Minas Gerais, em meio às fortes chuvas que atingiram a cidade no domingo (20)."
     },
     {
-     "titulo": "Sobe para quatro o número de mortos após chuvas em Juiz de Fora",
+     "titulo": "Após tragédia, Prefeitura de Juiz de Fora prepara novo decreto de calamidade pública",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/juizdefora/apos-tragedia-prefeitura-de-juiz-de-fora-prepara-novo-decreto-de-calamidade-publica/",
+     "publicado_rss": "2026-12-21T17:28:05+00:00",
+     "visto_em": "2026-12-21T15:00:05-03:00",
+     "evidencia": "A Prefeitura de Juiz de Fora anunciou que vai decretar situação de calamidade pública após as fortes chuvas e a tragédia que matou quatro pessoas e deixou sete feridos neste fim de semana."
+    },
+    {
+     "titulo": "Juiz de Fora decreta estado de calamidade pública e luto oficial de três dias após desabamento de dois ...",
+     "veiculo": "Acessa.com",
+     "url": "https://www.acessa.com/cidade/2026/12/346641-juiz-de-fora-decreta-estado-de-calamidade-publica-e-luto-oficial-de-tres-dias-apos-desabamento-de-dois-predios.html",
+     "publicado_rss": "2026-12-21T13:52:30+00:00",
+     "visto_em": "2026-12-21T11:30:06-03:00",
+     "evidencia": "A prefeita de Juiz de Fora, Margarida Salomão, decretou na manhã desta segunda-feira (21) estado de calamidade pública e luto oficial de três dias no município após o desabamento total de dois prédios particulares nos bairros Granbery e Borboleta."
+    },
+    {
+     "titulo": "Desabamentos deixam mortos e desaparecidos em Juiz de Fora",
      "veiculo": "www.n3news.com.br",
-     "url": "https://www.n3news.com.br/2026/12/juiz-de-fora-registra-quatro-mortos-em-desabamentos",
-     "publicado_rss": "2026-12-21T19:23:00+00:00",
-     "visto_em": "2026-12-21T17:00:05-03:00",
-     "evidencia": "Dois imóveis desabaram durante chuvas em Juiz de Fora, deixando quatro mortos e seis resgatados com vida nos bairros Borboleta e Granbery"
-    },
-    {
-     "titulo": "Juiz de Fora: bombeiros acham mais dois corpos após chuvas",
-     "veiculo": "ES Brasil",
-     "url": "https://esbrasil.com.br/chuvas-juiz-de-fora-quatro-mortos/",
-     "publicado_rss": "2026-12-21T18:59:50+00:00",
-     "visto_em": "2026-12-21T16:30:06-03:00",
-     "evidencia": "Com as novas vítimas, o Corpo de Bombeiros Militar de Minas Gerais contabiliza quatro mortes na cidade."
-    },
-    {
-     "titulo": "Forte temporal deixa casal morto, seis feridos e provoca destruição em Juiz de Fora",
-     "veiculo": "Lavras 24 Horas",
-     "url": "https://www.lavras24horas.com.br/portal/forte-temporal-deixa-casal-morto-seis-feridos-e-provoca-destruicao-em-juiz-de-fora/",
-     "publicado_rss": "2026-12-21T17:57:00+00:00",
-     "visto_em": "2026-12-21T15:30:07-03:00",
-     "evidencia": "Duas pessoas morreram e outras seis ficaram feridas após o desabamento de residências em diferentes bairros da cidade."
-    },
-    {
-     "titulo": "Desabamentos em Juiz de Fora causam mortes e feridos após forte chuva",
-     "veiculo": "boca.com.br",
-     "url": "https://boca.com.br/brasil/desabamentos-juiz-de-fora-forte-chuva",
-     "publicado_rss": "2026-12-21T14:14:48+00:00",
-     "visto_em": "2026-12-21T12:30:06-03:00",
-     "evidencia": "Um temporal em Juiz de Fora, na Zona da Mata mineira, resultou em desabamentos no domingo, 20, deixando duas pessoas mortas e várias outras feridas."
-    },
-    {
-     "titulo": "Tragédia no Borboleta em JF: corpos de homem e criança de 10 anos são encontrados sob escombros",
-     "veiculo": "Acessa.com",
-     "url": "https://www.acessa.com/cidade/2026/12/346650-tragedia-no-borboleta-em-jf-corpos-de-homem-e-crianca-de-10-anos-sao-encontrados-sob-escombros.html",
-     "publicado_rss": "2026-12-21T15:13:27+00:00",
-     "visto_em": "2026-12-21T12:30:06-03:00",
-     "evidencia": "Um homem, de 35 anos e de uma criança, de 11, foram encontrados sem vida sob os escombros do prédio que desabou no bairro Borboleta, em Juiz de Fora"
-    },
-    {
-     "titulo": "Luto em Juiz de Fora: Dois Desabamentos deixam Casal Morto e Seis Resgatados com Vida; Prefeitura Decreta Calamidade e Luto Oficial",
-     "veiculo": "cerqueirasnoticias.com.br",
-     "url": "https://cerqueirasnoticias.com.br/minas-gerais/luto-em-juiz-de-fora-dois-desabamentos-deixam-casal-morto-e-seis-resgatados-com-vida-prefeitura-decreta-calamidade-e-luto-oficial",
-     "publicado_rss": "2026-12-21T12:45:00+00:00",
-     "visto_em": "2026-12-21T11:00:07-03:00",
-     "evidencia": "Dois desabamentos graves — registrados nos bairros Granbery e Borboleta — deixaram um casal morto, pelo menos sete pessoas feridas e provocaram a decretação de luto oficial de três dias e situação de calamidade pública no município."
-    },
-    {
-     "titulo": "Prefeitura de Juiz de Fora abre abrigo emergencial em Santa Luzia para famílias afetadas pela chuva",
-     "veiculo": "Acessa.com",
-     "url": "https://www.acessa.com/cidade/2026/12/346632-prefeitura-de-juiz-de-fora-abre-abrigo-emergencial-em-santa-luzia-para-familias-afetadas-pela-chuva.html",
-     "publicado_rss": "2026-12-21T10:58:24+00:00",
-     "visto_em": "2026-12-21T09:00:07-03:00",
-     "evidencia": "O cenário mais grave foi marcado por dois desabamentos registrados entre a tarde e a noite de domingo: no bairro Granbery, na região central, o colapso de uma casa de três andares deixou dois mortos e uma jovem ferida"
-    },
-    {
-     "titulo": "Desabamento no Granbery: jovem é resgatada com vida em Juiz de Fora",
-     "veiculo": "Agenda do Poder",
-     "url": "https://agendadopoder.com.br/desabamento-granbery-resgate-juiz-fora/",
-     "publicado_rss": "2026-12-20T22:47:00+00:00",
-     "visto_em": "2026-12-20T20:30:07-03:00",
-     "evidencia": "Uma jovem de 25 anos foi resgatada com vida após um desabamento no Granbery, bairro da região central de Juiz de Fora (MG), neste domingo (20)."
+     "url": "https://www.n3news.com.br/2026/12/juiz-de-fora-registra-dois-desabamentos",
+     "publicado_rss": "2026-12-21T10:19:00+00:00",
+     "visto_em": "2026-12-21T08:00:06-03:00",
+     "evidencia": "Dois desabamentos em Juiz de Fora deixam mortos e desaparecidos; Defesa Civil evacua imóveis próximos"
     }
    ]
   },
@@ -5106,455 +5154,6 @@
    ]
   },
   {
-   "id": "b9c0defd7ea2",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do Rio Apa alaga casas e base da PMA em Bela Vista (MS)",
-   "resumo": "A cheia do Rio Apa fez a água chegar à cintura e alagou casas e a base da PMA, segundo o Midiamax. Em Bela Vista, pelo menos 2 mil famílias foram afetadas pelas chuvas, segundo a prefeitura, conforme o G1.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": null,
-   "uf": "MS",
-   "cod_ibge": null,
-   "lat": -21.1878,
-   "lon": -54.4729,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "Rio Apa",
-   "data_evento": "2026-12-18",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-18T10:00:08-03:00",
-   "atualizado_em": "2026-12-21T18:05:52-03:00",
-   "outros_locais": [
-    "Bela Vista"
-   ],
-   "n_fontes": 51,
-   "n_veiculos": 30,
-   "fonte_unica": false,
-   "com_evidencia": 50,
-   "com_texto": 41,
-   "fontes": [
-    {
-     "titulo": "Ações do Governo de MS atendem pessoas e cidades atingidas pelas chuvas",
-     "veiculo": "A Gazeta News",
-     "url": "https://www.agazetanews.com.br/2026/12/21/acoes-do-governo-de-ms-atendem-pessoas-e-cidades-atingidas-pelas-chuvas/",
-     "publicado_rss": "2026-12-21T20:51:22+00:00",
-     "visto_em": "2026-12-21T18:00:09-03:00",
-     "evidencia": "Com danos registrados em cerca de 75 municípios, 40 deles com decretos de situação de emergência ou calamidade pública, Mato Grosso do Sul enfrenta um período de chuvas intensas que exige mobilização de diferentes áreas do poder público."
-    },
-    {
-     "titulo": "Cheia em Bela Vista: indígenas ilhados recebem socorro e bairros ficam sem água",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/cheia-em-bela-vista-indigenas-ilhados-recebem-socorro-e-bairros-ficam-sem-agua",
-     "publicado_rss": "2026-12-21T17:31:00+00:00",
-     "visto_em": "2026-12-21T15:00:05-03:00",
-     "evidencia": "Um dia depois de a força das águas do Rio Apa destruir a ponte de acesso à Aldeia Pirakuá, uma força-tarefa conseguiu chegar de barco, nesta segunda-feira (21), à comunidade indígena, onde vivem cerca de 700 pessoas."
-    },
-    {
-     "titulo": "Enchentes devastam cidades de MS, deixam famílias fora de casa e destroem pontes e rodovias",
-     "veiculo": "Esportes & Notícias",
-     "url": "https://en.com.br/enchentes-devastam-cidades-de-ms-deixam-familias-fora-de-casa-e-destroem-pontes-e-rodovias/",
-     "publicado_rss": "2026-12-21T11:24:00+00:00",
-     "visto_em": "2026-12-21T09:30:06-03:00",
-     "evidencia": "Em Bela Vista, na fronteira com o Paraguai, a elevação do Rio Apa obrigou 109 famílias a deixar suas casas."
-    },
-    {
-     "titulo": "Cheia do Rio Apa derruba ponte e deixa centenas de moradores isolados em Bela Vista",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/cheia-rio-apa-derruba-ponte-aldeia-pirakua-bela-vista/",
-     "publicado_rss": "2026-12-21T09:22:51+00:00",
-     "visto_em": "2026-12-21T07:00:05-03:00",
-     "evidencia": "A correnteza do Rio Apa destruiu no domingo (20) a ponte de madeira que dava acesso à Aldeia Pirakuá, na zona rural de Bela Vista, em Mato Grosso do Sul."
-    },
-    {
-     "titulo": "Bela Vista cria gabinete de crise para atuar durante emergência por chuvas",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/bela-vista-cria-gabinete-crise-atuar-durante-emergencia-chuvas/",
-     "publicado_rss": "2026-12-20T18:54:00+00:00",
-     "visto_em": "2026-12-20T17:30:06-03:00",
-     "evidencia": "Bela Vista cria gabinete de crise para atuar durante emergência por chuvas"
-    },
-    {
-     "titulo": "Moradores de Bela Vista, MS começam a voltar para casa depois de enchente histórica",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/jornal-hoje/video/moradores-de-bela-vista-ms-comecam-a-voltar-para-casa-depois-de-enchente-historica-15348795.ghtml",
-     "publicado_rss": "2026-12-19T17:19:37+00:00",
-     "visto_em": "2026-12-19T15:00:05-03:00",
-     "evidencia": "Moradores de Bela Vista, MS começam a voltar para casa depois de enchente histórica"
-    },
-    {
-     "titulo": "Fortes chuvas em Bela Vista destroem Praia do Pompilho (vídeo)",
-     "veiculo": "Top Mídia News",
-     "url": "https://www.topmidianews.com.br/2026/12/19/fortes-chuvas-em-bela-vista-destroem-praia-do-pompilho-video.html",
-     "publicado_rss": "2026-12-19T13:51:00+00:00",
-     "visto_em": "2026-12-19T12:00:07-03:00",
-     "evidencia": "As famílias perderam animais e móveis na enchente."
-    },
-    {
-     "titulo": "Com água na cintura, moradora mostra casa inundada pela cheia do Rio Apa em MS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/g1-em-1-minuto/video/com-agua-na-cintura-moradora-mostra-casa-inundada-pela-cheia-do-rio-apa-em-ms-15348221.ghtml",
-     "publicado_rss": "2026-12-19T10:53:48+00:00",
-     "visto_em": "2026-12-19T10:30:06-03:00",
-     "evidencia": "Com água na cintura, moradora mostra casa inundada pela cheia do Rio Apa em MS"
-    },
-    {
-     "titulo": "Governo de MS reconhece situação de emergência em Bela Vista após cheia histórica do Rio Apa",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/governo-de-ms-reconhece-situacao-de-emergencia-em-bela-vista-apos-cheia-historica-do-rio-apa/",
-     "publicado_rss": "2026-12-18T21:45:00+00:00",
-     "visto_em": "2026-12-18T19:00:07-03:00",
-     "evidencia": "Mais de 46 famílias estão fora de casa, sendo seis desabrigadas, acolhidas em duas escolas municipais que funcionam como abrigo, e mais de 40 desalojadas, em casas de parentes ou imóveis alugados."
-    },
-    {
-     "titulo": "'O meu Estado está clamando por ajuda': influenciadora pede ajuda humanitária para famílias atingidas pelas cheias em MS (vídeo)",
-     "veiculo": "Top Mídia News",
-     "url": "https://www.topmidianews.com.br/cidades/2026/12/19/o-meu-estado-esta-clamando-por-ajuda-influenciadora-pede-ajuda-humanitaria-para-familias-atingidas-pelas-cheias-em-ms-video.html",
-     "publicado_rss": "2026-12-18T19:51:00+00:00",
-     "visto_em": "2026-12-18T18:30:07-03:00",
-     "evidencia": "O Rio Apa chegou a 11 metros acima do nível normal, deixando mais de 46 famílias fora de suas casas."
-    },
-    {
-     "titulo": "Vídeo mostra impacto após cheia do Rio Apa e mobiliza resgates no Mato Grosso do Sul",
-     "veiculo": "Perfil Brasil",
-     "url": "https://brasil.perfil.com/brasil/video-mostra-impacto-da-cheia-do-rio-apa-em-residencia-e-cidade-mobiliza-resgates-em-mato-grosso-do-sul.phtml",
-     "publicado_rss": "2026-12-18T20:16:54+00:00",
-     "visto_em": "2026-12-18T17:30:07-03:00",
-     "evidencia": "Durante o pico do temporal, a cheia do Rio Apa fez o nível da água subir mais de seis metros, obrigando o município a abrir quatro escolas para servir como abrigos provisórios."
-    },
-    {
-     "titulo": "Chuvas atingem 37 cidades e mantêm 28 trechos de rodovias interditados em Mato Grosso do Sul",
-     "veiculo": "BH 24 Horas",
-     "url": "https://bh24horas.com.br/noticias/brasil/chuvas-atingem-37-cidades-e-mantem-28-trechos-de-rodovias-interditados-em-mato-grosso-do-sul/",
-     "publicado_rss": "2026-12-18T18:44:18+00:00",
-     "visto_em": "2026-12-18T16:00:07-03:00",
-     "evidencia": "As chuvas registradas nos últimos dias afetaram 37 dos 79 municípios de Mato Grosso do Sul e provocaram interdições em 28 trechos de rodovias estaduais e federais."
-    },
-    {
-     "titulo": "Governo do Estado reconhece emergência em Bela Vista após cheia do Rio Apa",
-     "veiculo": "Fronteira News",
-     "url": "http://fronteiranews.com/governo-do-estado-reconhece-emergencia-em-bela-vista-apos-cheia-do-rio-apa/",
-     "publicado_rss": "2026-12-18T17:52:07+00:00",
-     "visto_em": "2026-12-18T15:00:07-03:00",
-     "evidencia": "O Rio Apa chegou a 11 metros acima do nível normal entre os dias 16 e 17 de dezembro, segundo a Defesa Civil Municipal."
-    },
-    {
-     "titulo": "Moradora mostra casa alagada em Bela Vista e vídeo ganha repercussão nacional",
-     "veiculo": "Marco Eusébio",
-     "url": "https://www.marcoeusebio.com.br/coluna/moradora-mostra-casa-alagada-em-bela-vista-e-video-ganha-repercussao-nacional/87669",
-     "publicado_rss": "2026-12-18T16:40:00+00:00",
-     "visto_em": "2026-12-18T15:00:07-03:00",
-     "evidencia": "Segundo a prefeitura, pelo menos 2 mil famílias foram afetadas pelas chuvas no município, 324 km distante de Campo Grande."
-    },
-    {
-     "titulo": "Locutora mostra casa alagada pela cheia do Rio Apa em Mato Grosso do Sul",
-     "veiculo": "Diário de São Paulo",
-     "url": "https://spdiario.com.br/noticias/policia/locutora-mostra-casa-alagada-pela-cheia-do-rio-apa-em-mato-grosso-do-sul.html",
-     "publicado_rss": "2026-12-18T15:24:32+00:00",
-     "visto_em": "2026-12-18T13:30:05-03:00",
-     "evidencia": "O abastecimento de água do município também foi interrompido."
-    },
-    {
-     "titulo": "Chuva afeta 37 municípios e interdita 28 trechos de rodovias em MS",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/chuva-afeta-37-municipios-e-interdita-28-trechos-de-rodovias-em-ms",
-     "publicado_rss": "2026-12-18T14:38:00+00:00",
-     "visto_em": "2026-12-18T12:30:06-03:00",
-     "evidencia": "A chuva intensa que atingiu o Mato Grosso do Sul nos últimos dias afeta ao menos 37 dos 79 municípios do estado."
-    },
-    {
-     "titulo": "Cheia histórica de rio no MS deixa água na cintura e desaloja 40 famílias",
-     "veiculo": "Diário do Grande ABC",
-     "url": "https://www.dgabc.com.br/Noticia/4375165/cheia-historica-de-rio-no-ms-deixa-agua-na-cintura-e-desaloja-40-familias",
-     "publicado_rss": "2026-12-18T13:20:00+00:00",
-     "visto_em": "2026-12-18T12:00:05-03:00",
-     "evidencia": "O avanço da enxurrada já deixou mais de 40 famílias desalojadas no município, além de ao menos seis grupos familiares desabrigados que precisaram de acolhimento imediato."
-    },
-    {
-     "titulo": "Com água na cintura, moradora mostra casa inundada no MS; veja vídeo",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/centro-oeste/ms/com-agua-na-cintura-moradora-mostra-casa-inundada-no-ms-veja-video/",
-     "publicado_rss": "2026-12-18T13:57:53+00:00",
-     "visto_em": "2026-12-18T11:30:06-03:00",
-     "evidencia": "A Prefeitura de Bela Vista estima que pelo menos 2 mil famílias foram afetadas pelas chuvas dos últimos dias."
-    },
-    {
-     "titulo": "Cheia do Rio Apa deixa família com casa inundada em Bela Vista",
-     "veiculo": "www.capitalnews.com.br",
-     "url": "https://www.capitalnews.com.br/cotidiano/meio-ambiente/cheia-do-rio-apa-deixa-familia-com-casa-inundada-em-bela-vista/451865",
-     "publicado_rss": "2026-12-18T13:00:00+00:00",
-     "visto_em": "2026-12-18T11:30:06-03:00",
-     "evidencia": "Cheia do Rio Apa deixa família com casa inundada em Bela Vista"
-    },
-    {
-     "titulo": "Jornal Midiamax. . A cheia histórica do Rio Apa, que chegou a atingir 11 metros, deixou casas completamente alagadas e mais de 40 famílias desalojadas em Bela Vista, município a 324 quilômetros de Campo Grande. \n\nDiante dos estragos provocados pelas chuvas, o Governo de Mato Grosso do Sul reconheceu, em decreto publicado no Diário Oficial  desta sexta-feira (18), a situação de emergência em partes das áreas urbana e rural da cidade.\n\nO decreto reconhece, pelo prazo de 180 dias, a situação de emergência decretada pelo prefeito de Bela Vista em 8 de dezembro. O documento considera os danos provocados pelas tempestades que atingiram o município entre 21 de novembro e 1º de dezembro.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax  #noticias #matogrossodosul #belavistams #chuva #rioapa",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/a-cheia-hist%C3%B3rica-do-rio-apa-que-chegou-a-atingir-11-metros-deixou-casas-complet/1209601275082249/",
-     "publicado_rss": "2026-12-18T14:22:48+00:00",
-     "visto_em": "2026-12-18T11:30:06-03:00",
-     "evidencia": "deixou casas completamente alagadas e mais de 40 famílias desalojadas em Bela Vista"
-    },
-    {
-     "titulo": "Vídeo mostra moradora com água na cintura dentro de casa inundada pela cheia do Rio Apa em MS",
-     "veiculo": "Terra",
-     "url": "https://www.terra.com.br/noticias/videos/video-mostra-moradora-com-agua-na-cintura-dentro-de-casa-inundada-pela-cheia-do-rio-apa-em-ms,1e7aa74b4bf6589ad73e9b1d6aec072812rb0kn7.html",
-     "publicado_rss": "2026-12-18T13:38:00+00:00",
-     "visto_em": "2026-12-18T11:00:06-03:00",
-     "evidencia": "Segundo a prefeitura, pelo menos 2 mil famílias foram afetadas pelas chuvas no município, localizado a 324 quilômetros de Campo Grande."
-    },
-    {
-     "titulo": "Jornal Midiamax. . A cheia histórica do Rio Apa, que chegou a atingir 11 metros, fez o nível da água chegar na altura da cintura de moradores, alagando por completo casas de famílias ribeirinhas. \n\nEm vídeo divulgado em suas redes sociais, a comunicadora Larissa Escobar relatou a situação do alagamento em sua casa, em Bela Vista, cidade a 324 km de Campo Grande.\n\nMoradora da região há anos, ela afirma que a inundação jamais atingiu tamanha proporção. “Não é engraçado, mas rindo de nervoso. É ‘chorrindo’. Eu já chorei demais”, conta Larissa, em vídeo que já acumula mais de 3 milhões de visualizações e 128 mil curtidas. \n\nSua residência fica de frente para o Rio Apa, a cerca de 50 metros, e foi completamente tomada pela água.\n\nCréditos imagens: @larissaescobar_11\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #rioapa #noticias #matogrossodosul #belavistams",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/a-cheia-hist%C3%B3rica-do-rio-apa-que-chegou-a-atingir-11-metros-fez-o-n%C3%ADvel-da-%C3%A1gua-/1810175614443244/",
-     "publicado_rss": "2026-12-18T13:24:06+00:00",
-     "visto_em": "2026-12-18T10:30:08-03:00",
-     "evidencia": "A cheia histórica do Rio Apa, que chegou a atingir 11 metros, fez o nível da água chegar na altura da cintura de moradores, alagando por completo casas de famílias ribeirinhas."
-    },
-    {
-     "titulo": "Moradora viraliza ao mostrar casa inundada pela cheia do Rio Apa em MS",
-     "veiculo": "O Liberal",
-     "url": "https://www.oliberal.com/brasil/moradora-viraliza-ao-mostrar-casa-inundada-pela-cheia-do-rio-apa-em-ms-1.1205556",
-     "publicado_rss": "2026-12-18T13:03:20+00:00",
-     "visto_em": "2026-12-18T10:30:08-03:00",
-     "evidencia": "Para acolher as famílias que precisaram deixar suas residências, quatro escolas da rede municipal foram transformadas em abrigos temporários."
-    },
-    {
-     "titulo": "Moradora mostra casa inundada pela cheia do Rio Apa em MS: “água chegou à cintura”",
-     "veiculo": "Hojemais.com.br",
-     "url": "https://www.hojemais.com.br/tres-lagoas/noticia/cotidiano/moradora-mostra-casa-inundada-pela-cheia-do-rio-apa-em-ms-agua-chegou-a-cintura",
-     "publicado_rss": "2026-12-18T11:56:00+00:00",
-     "visto_em": "2026-12-18T10:30:08-03:00",
-     "evidencia": "quatro escolas municipais passaram a funcionar como abrigos temporários para receber famílias que precisaram deixar suas casas"
-    },
-    {
-     "titulo": "Ribeirinha há 2 décadas, moradora entra na água para mostrar cheia histórica",
-     "veiculo": "Portal da Cidade Caarapó / MS",
-     "url": "https://caarapo.portaldacidade.com/noticias/regiao/ribeirinha-ha-2-decadas-moradora-entra-na-agua-para-mostrar-cheia-historica-1426",
-     "publicado_rss": "2026-12-18T13:10:00+00:00",
-     "visto_em": "2026-12-18T10:30:08-03:00",
-     "evidencia": "A cidade está em situação de emergência desde 8 de dezembro, em razão das inundações, dos danos à infraestrutura urbana e rural e do isolamento de comunidades."
-    },
-    {
-     "titulo": "Cheia do Rio Apa inunda casas e deixa famílias fora de casa em Mato Grosso do Sul",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/18/cheia-rio-apa-inunda-casas-bela-vista-ms/",
-     "publicado_rss": "2026-12-18T13:02:30+00:00",
-     "visto_em": "2026-12-18T10:30:08-03:00",
-     "evidencia": "O levantamento da Defesa Civil de Bela Vista aponta que mais de 40 famílias ficaram desalojadas em consequência dos alagamentos."
-    },
-    {
-     "titulo": "VÍDEO: Cheia do Rio Apa faz nível da água chegar na cintura, alaga casas e base da PMA",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/video-cheia-rio-apa-faz-nivel-agua-chegar-cintura-alaga-casas-base-pma/",
-     "publicado_rss": "2026-12-18T11:29:00+00:00",
-     "visto_em": "2026-12-18T10:00:08-03:00",
-     "evidencia": "Cheia do Rio Apa faz nível da água chegar na cintura, alaga casas e base da PMA"
-    },
-    {
-     "titulo": "Com água na cintura, moradora mostra casa inundada pela cheia do Rio Apa em MS; veja vídeo",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/18/com-agua-na-cintura-moradora-mostra-casa-inundada-pela-cheia-do-rio-apa-em-ms-veja-video.ghtml",
-     "publicado_rss": "2026-12-18T08:00:00+00:00",
-     "visto_em": "2026-12-18T07:00:05-03:00",
-     "evidencia": "A prefeitura de Bela Vista estima que mais de 2 mil pessoas foram afetadas pelas chuvas na cidade."
-    },
-    {
-     "titulo": "Vistoria nesta quinta-feira define se ponte entre MS e Paraguai poderá ser reaberta",
-     "veiculo": "Top Mídia News",
-     "url": "https://www.topmidianews.com.br/interior/2026/12/17/cheia-do-rio-apa-e-queda-de-arvore-fecham-ponte-internacional-entre-ms-e-paraguai.html",
-     "publicado_rss": "2026-12-17T15:11:00+00:00",
-     "visto_em": "2026-12-17T13:30:06-03:00",
-     "evidencia": "A ponte foi interditada na noite de quarta-feira (16), depois que a elevação do nível do Rio Apa fez a água se aproximar da estrutura."
-    },
-    {
-     "titulo": "Cheia histórica do Rio Apa tira famílias de casa de madrugada em Bela Vista",
-     "veiculo": "Jornal O Sul-Mato-Grossense",
-     "url": "https://osulmatogrossense.com.br/noticia/41585/cheia-historica-do-rio-apa-tira-familias-de-casa-de-madrugada-em-bela-vista",
-     "publicado_rss": "2026-12-17T12:38:00+00:00",
-     "visto_em": "2026-12-17T10:30:07-03:00",
-     "evidencia": "Entre 15 e 20 famílias tiveram de sair de casa na madrugada desta quinta-feira (17) em Bela Vista, a 322 quilômetros de Campo Grande, na fronteira com o Paraguai, por causa da cheia do Rio Apa."
-    },
-    {
-     "titulo": "Enchente histórica no Rio Apa alaga Bela Vista e coloca ponte internacional em alerta",
-     "veiculo": "Fronteira News",
-     "url": "http://fronteiranews.com/enchente-historica-no-rio-apa-alaga-bela-vista-e-coloca-ponte-internacional-em-alerta/",
-     "publicado_rss": "2026-12-17T12:45:42+00:00",
-     "visto_em": "2026-12-17T10:00:06-03:00",
-     "evidencia": "Imagens nesta quarta-feira (16) mostram ruas e áreas próximas ao Rio Apa tomadas pela água, além de operações de resgate de pessoas e animais."
-    },
-    {
-     "titulo": "Cheia histórica do Rio Apa ameaça deixar cidade da fronteira sem água",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/cheia-historica-do-rio-apa-ameaca-deixar-cidade-da-fronteira-sem-agua",
-     "publicado_rss": "2026-12-17T12:42:00+00:00",
-     "visto_em": "2026-12-17T10:00:06-03:00",
-     "evidencia": "Famílias de Bela Vista foram retiradas de suas casas na madrugada e ponte tem tráfego restrito"
-    },
-    {
-     "titulo": "Rio Apa atinge 11 metros e deixa mais de 40 famílias desabrigadas em Bela Vista",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/rio-apa-atinge-11-metros-deixa-mais-40-familias-desabrigadas-bela-vista/",
-     "publicado_rss": "2026-12-17T10:29:00+00:00",
-     "visto_em": "2026-12-17T09:00:06-03:00",
-     "evidencia": "Rio Apa atinge 11 metros e deixa mais de 40 famílias desabrigadas em Bela Vista"
-    },
-    {
-     "titulo": "Elevação do Rio Apa provoca fechamento da Ponte Internacional em Bela Vista",
-     "veiculo": "MS em Foco",
-     "url": "https://msemfoco.com.br/noticia/7411/elevacao-do-rio-apa-provoca-fechamento-da-ponte-internacional-em-bela-vistan",
-     "publicado_rss": "2026-12-17T07:32:00+00:00",
-     "visto_em": "2026-12-17T07:00:07-03:00",
-     "evidencia": "A elevação do nível do Rio Apa provocou o fechamento da Ponte Internacional que liga Brasil e Paraguai, entre Bela Vista no Mato Grosso do Sul e Bella Vista Norte no Departamento de Amambay, na noite desta quarta-feira (16)."
-    },
-    {
-     "titulo": "Enchente histórica no Rio Apa alaga Bela Vista e coloca ponte internacional em alerta (vídeo)",
-     "veiculo": "Top Mídia News",
-     "url": "https://www.topmidianews.com.br/interior/2026/12/16/enchente-historica-no-rio-apa-alaga-bela-vista-e-coloca-ponte-internacional-em-alerta-video.html",
-     "publicado_rss": "2026-12-16T20:39:00+00:00",
-     "visto_em": "2026-12-16T19:00:06-03:00",
-     "evidencia": "Imagens enviadas por moradores ao TopMídiaNews nesta quarta-feira (16) mostram ruas e áreas próximas ao Rio Apa tomadas pela água, além de operações de resgate de pessoas e animais."
-    },
-    {
-     "titulo": "Jornal Midiamax. . Uma família foi resgatada no Rio Apa, em Bela Vista, após ficar ilhada na tarde da última terça-feira (15). Registrada na região conhecida como Pesqueiro do Paulão, a situação mobilizou populares e o GPMA (Grupamento de Polícia Militar Ambiental) do município.\n\nConforme o portal Fronteira News MS, o grupo de pessoas teria ficado preso em cima do telhado de um rancho de pesca após a elevação do nível do rio. Ao todo, sete pessoas foram resgatadas, incluindo um homem, sua esposa gestante, dois filhos do casal e outras três pessoas.\n\n📸: @fronteiranewsms\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/uma-fam%C3%ADlia-foi-resgatada-no-rio-apa-em-bela-vista-ap%C3%B3s-ficar-ilhada-na-tarde-da/1126508853715730/",
-     "publicado_rss": "2026-12-16T20:52:51+00:00",
-     "visto_em": "2026-12-16T19:00:06-03:00",
-     "evidencia": "Ao todo, sete pessoas foram resgatadas, incluindo um homem, sua esposa gestante, dois filhos do casal e outras três pessoas."
-    },
-    {
-     "titulo": "Rio Apa sobe nove metros após chuva e provoca alagamentos em Bela Vista",
-     "veiculo": "JD1 Notícias",
-     "url": "https://www.jd1noticias.com/cidade/2026/12/16/rio-apa-sobe-nove-metros-apos-chuva-e-provoca-alagamentos-em-bela-vista.html",
-     "publicado_rss": "2026-12-16T15:23:00+00:00",
-     "visto_em": "2026-12-16T12:30:06-03:00",
-     "evidencia": "O nível do Rio Apa subiu nove metros durante a madrugada desta quarta-feira (16), após Bela Vista registrar mais de 115 milímetros de chuva nas últimas 24 horas."
-    },
-    {
-     "titulo": "Família passa madrugada em telhado e é resgatada após alagamento em Bela Vista",
-     "veiculo": "O Estado Online",
-     "url": "https://oestadoonline.com.br/cidades/familia-passa-madrugada-em-telhado-e-e-resgatada-apos-alagamento-em-bela-vista/",
-     "publicado_rss": "2026-12-16T12:05:00+00:00",
-     "visto_em": "2026-12-16T11:00:06-03:00",
-     "evidencia": "Uma família precisou se refugiar no telhado de uma casa para escapar da inundação provocada pela cheia do Rio Apa, em Bela Vista."
-    },
-    {
-     "titulo": "Gestante, marido e duas crianças são resgatados de telhado após inundação em Bela Vista",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/16/gestante-criancas-resgatadas-telhado-enchente-bela-vista/",
-     "publicado_rss": "2026-12-16T13:00:00+00:00",
-     "visto_em": "2026-12-16T10:30:06-03:00",
-     "evidencia": "Uma gestante, o marido e duas crianças foram resgatados de barco na manhã de terça-feira (15), após ficarem isolados no telhado de uma residência"
-    },
-    {
-     "titulo": "Cheia do Rio Apa deixa sete pessoas ilhadas e mobiliza resgate em Bela Vista",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/cheia-rio-apa-deixa-sete-pessoas-ilhadas-mobiliza-resgate-bela-vista/",
-     "publicado_rss": "2026-12-16T11:16:00+00:00",
-     "visto_em": "2026-12-16T09:30:07-03:00",
-     "evidencia": "Cheia do Rio Apa deixa sete pessoas ilhadas e mobiliza resgate em Bela Vista"
-    },
-    {
-     "titulo": "Chuva passa de 100 mm em quatro cidades de MS e interdita acesso em Bela Vista",
-     "veiculo": "Jornal Notícias do Estado",
-     "url": "https://jnediario.com.br/chuva-passa-de-100-mm-em-quatro-cidades-de-ms-e-interdita-acesso-em-bela-vista/",
-     "publicado_rss": "2026-12-16T10:17:50+00:00",
-     "visto_em": "2026-12-16T07:30:05-03:00",
-     "evidencia": "Um veículo foi arrastado pela correnteza ao tentar atravessar o trecho alagado."
-    },
-    {
-     "titulo": "Chuva supera 100 mm em 4 cidades de MS e interdita acesso em Bela Vista",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/meio-ambiente/chuva-supera-100-mm-em-4-cidades-de-ms-e-interdita-acesso-em-bela-vista",
-     "publicado_rss": "2026-12-15T21:37:00+00:00",
-     "visto_em": "2026-12-15T19:00:04-03:00",
-     "evidencia": "Segundo a prefeitura, um veículo foi arrastado pela correnteza ao tentar passar pelo trecho alagado, e o resgate foi feito com cordas."
-    },
-    {
-     "titulo": "Cheia do Rio Apa afeta 40 famílias, mobiliza Exército e força moradores a serem abrigados em escolas de Bela Vista",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/cheia-do-rio-apa-afeta-40-familias-mobiliza-exercito-e-forca-moradores-a-serem-abrigados-em-escolas-de-bela-vista.ghtml",
-     "publicado_rss": "2026-12-14T23:04:53+00:00",
-     "visto_em": "2026-12-14T20:30:06-03:00",
-     "evidencia": "Quatro delas precisaram deixar suas casas e foram encaminhadas para abrigos temporários montados em duas escolas da rede municipal da cidade."
-    },
-    {
-     "titulo": "Ponte sobre o Rio Piripucu é interditada; Rio Apa passou dos oito metros acima do nível normal",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/ponte-sobre-o-rio-piripucu-e-interditada-rio-apa-passou-dos-oito-metros-acima-do-nivel-normal/",
-     "publicado_rss": "2026-12-14T21:05:35+00:00",
-     "visto_em": "2026-12-14T18:30:07-03:00",
-     "evidencia": "A medida foi tomada em razão do grande volume de água e da elevação do nível do rio, que coloca em risco a estrutura e a segurança dos usuários."
-    },
-    {
-     "titulo": "Bela Vista decreta estado de alerta com Rio Apa oito metros acima do nível normal",
-     "veiculo": "JD1 Notícias",
-     "url": "https://www.jd1noticias.com/cidade/2026/12/13/bela-vista-decreta-estado-de-alerta-com-rio-apa-oito-metros-acima-do-nivel-normal.html",
-     "publicado_rss": "2026-12-13T14:47:00+00:00",
-     "visto_em": "2026-12-13T12:00:05-03:00",
-     "evidencia": "A Prefeitura de Bela Vista decretou estado de alerta, após o Rio Apa atingir oito metros acima do nível normal, conforme monitoramento da Defesa Civil."
-    },
-    {
-     "titulo": "Com Rio Apa 8 metros acima do normal, Bela Vista decreta estado de alerta por 30 dias",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/meio-ambiente/bela-vista-estado-de-alerta-rio-apa-8-metros-decreto-11067/",
-     "publicado_rss": "2026-12-13T01:20:00+00:00",
-     "visto_em": "2026-12-12T22:30:06-03:00",
-     "evidencia": "O Rio Apa está 8 metros acima do nível normal em Bela Vista, segundo a Defesa Civil do município."
-    },
-    {
-     "titulo": "Chuva provoca erosão sob ponte e interdita pista",
-     "veiculo": "MS Notícias",
-     "url": "https://www.msnoticias.com.br/interior-mato-grosso-sul/2026/12/12/chuva-provoca-erosao-sob-ponte-e-interdita-pista.html",
-     "publicado_rss": "2026-12-12T10:26:00+00:00",
-     "visto_em": "2026-12-12T08:00:05-03:00",
-     "evidencia": "Bela Vista decretou situação de emergência de Nível II nas áreas urbanas e rurais afetadas pelas chuvas."
-    },
-    {
-     "titulo": "Rio Apa sobe mais de 6 metros e Bela Vista prepara abrigos para famílias",
-     "veiculo": "Fronteira News",
-     "url": "http://fronteiranews.com/rio-apa-sobe-mais-de-6-metros-e-bela-vista-prepara-abrigos-para-familias/",
-     "publicado_rss": "2026-12-12T03:23:35+00:00",
-     "visto_em": "2026-12-12T07:00:06-03:00",
-     "evidencia": "O Rio Apa subiu mais de seis metros nesta sexta-feira (11), após novas chuvas atingirem o município na fronteira com o Paraguai."
-    },
-    {
-     "titulo": "Rio Apa sobe mais de seis metros e escolas de Bela Vista serão abrigo para moradores",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/noticias/rio-apa-sobe-mais-de-6-metros-e-bela-vista-prepara-abrigos-para-familias/",
-     "publicado_rss": "2026-12-12T00:30:00+00:00",
-     "visto_em": "2026-12-11T22:00:03-03:00",
-     "evidencia": "O Rio Apa subiu mais de seis metros nesta sexta-feira (11), após novas chuvas atingirem o município na fronteira com o Paraguai."
-    },
-    {
-     "titulo": "Cheia do Rio Apa deixa moradores desalojados e compromete trecho da BR-060",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/cheia-do-rio-apa-deixa-moradores-desalojados-e-compromete-trecho-da-br-060",
-     "publicado_rss": "2026-12-11T20:33:00+00:00",
-     "visto_em": "2026-12-11T18:00:03-03:00",
-     "evidencia": "A cheia do Rio Apa obrigou três famílias da região da Baixa do Corinthiano, em Bela Vista (MS), a deixarem suas casas nesta sexta-feira (11)."
-    },
-    {
-     "titulo": "Após chuva de 87,1 mm, Rio Apa sobe mais de seis metros e ameaça transbordar em Bela Vista",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/apos-chuva-de-871-mm-rio-apa-sobe-mais-de-seis-metros-e-ameaca-transbordar-em-bela-vista/",
-     "publicado_rss": "2026-12-11T18:33:26+00:00",
-     "visto_em": "2026-12-11T17:00:03-03:00",
-     "evidencia": null
-    }
-   ]
-  },
-  {
    "id": "65c83ddb2784",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -5583,16 +5182,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-21T18:05:47-03:00",
+   "atualizado_em": "2026-12-21T18:35:46-03:00",
    "outros_locais": [
     "Caarapó"
    ],
-   "n_fontes": 144,
+   "n_fontes": 145,
    "n_veiculos": 58,
    "fonte_unica": false,
-   "com_evidencia": 144,
-   "com_texto": 101,
+   "com_evidencia": 145,
+   "com_texto": 102,
    "fontes": [
+    {
+     "titulo": "Chuvas causaram danos em 75 cidades de MS; 40 decretaram emergência",
+     "veiculo": "diariodigital.com.br",
+     "url": "https://www.diariodigital.com.br/geral/chuvas-causaram-danos-em-75-cidades-de-ms-40-decretaram-emergencia",
+     "publicado_rss": "2026-12-21T21:09:00+00:00",
+     "visto_em": "2026-12-21T18:30:07-03:00",
+     "evidencia": "As chuvas intensas causaram danos em 75 municípios de Mato Grosso do Sul, sendo que 40 deles publicaram decretos de situação de emergência ou calamidade pública"
+    },
     {
      "titulo": "ADEPOL-MS abre ponto de coleta para ajudar famílias atingidas pelas enchentes",
      "veiculo": "Midiamax",
@@ -6776,14 +6383,38 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-15T09:00:07-03:00",
-   "atualizado_em": "2026-12-21T18:05:33-03:00",
+   "atualizado_em": "2026-12-21T18:34:58-03:00",
    "outros_locais": [],
-   "n_fontes": 95,
-   "n_veiculos": 40,
+   "n_fontes": 98,
+   "n_veiculos": 41,
    "fonte_unica": false,
-   "com_evidencia": 93,
-   "com_texto": 79,
+   "com_evidencia": 96,
+   "com_texto": 82,
    "fontes": [
+    {
+     "titulo": "Governo de SP instala novas bombas e define ações contra enchentes no Alto Tietê",
+     "veiculo": "bra1.com.br",
+     "url": "https://www.bra1.com.br/geral/id-755953/governo_de_sp_instala_novas_bombas_e_define_acoes_contra_enchentes_no_alto_tiete",
+     "publicado_rss": "2026-12-21T21:10:47+00:00",
+     "visto_em": "2026-12-21T18:30:07-03:00",
+     "evidencia": "Governo de São Paulo começa a instalar nesta segunda-feira (21) novas bombas para acelerar o escoamento da água em Mogi das Cruzes."
+    },
+    {
+     "titulo": "Governo de SP instala dez bombas para escoar água das enchentes em Mogi das Cruzes",
+     "veiculo": "bra1.com.br",
+     "url": "https://www.bra1.com.br/geral/id-755952/governo_de_sp_instala_dez_bombas_para_escoar_agua_das_enchentes_em_mogi_das_cruzes",
+     "publicado_rss": "2026-12-21T21:10:42+00:00",
+     "visto_em": "2026-12-21T18:30:07-03:00",
+     "evidencia": "Nesta segunda-feira (21), mais oito bombas da Sabesp chegaram ao município."
+    },
+    {
+     "titulo": "Trecho da avenida Antônio de Almeida é reaberto após alagamento em Mogi das Cruzes",
+     "veiculo": "Hoje Diário",
+     "url": "https://hojediario.com/2026/12/21/trecho-da-avenida-antonio-de-almeida-e-reaberto-apos-alagamento-em-mogi-das-cruzes/",
+     "publicado_rss": "2026-12-21T20:35:11+00:00",
+     "visto_em": "2026-12-21T18:30:07-03:00",
+     "evidencia": "deixando moradores do residencial ilhados"
+    },
     {
      "titulo": "Governo de São Paulo instala novas bombas em Mogi das Cruzes e prepara obras contra enchentes no Alto Tietê",
      "veiculo": "Hoje Diário",
@@ -7543,6 +7174,455 @@
      "publicado_rss": "2026-12-15T11:49:57+00:00",
      "visto_em": "2026-12-15T09:00:07-03:00",
      "evidencia": "Um temporal provocou o transbordamento do Rio Tietê e de córregos, derrubou muros de duas unidades de ensino e alagou ruas em Mogi das Cruzes entre a noite desta segunda-feira (14) e a madrugada desta terça-feira (15)."
+    }
+   ]
+  },
+  {
+   "id": "b9c0defd7ea2",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Rio Apa alaga casas e base da PMA em Bela Vista (MS)",
+   "resumo": "A cheia do Rio Apa fez a água chegar à cintura e alagou casas e a base da PMA, segundo o Midiamax. Em Bela Vista, pelo menos 2 mil famílias foram afetadas pelas chuvas, segundo a prefeitura, conforme o G1.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": null,
+   "uf": "MS",
+   "cod_ibge": null,
+   "lat": -21.1878,
+   "lon": -54.4729,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Rio Apa",
+   "data_evento": "2026-12-18",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-18T10:00:08-03:00",
+   "atualizado_em": "2026-12-21T18:05:52-03:00",
+   "outros_locais": [
+    "Bela Vista"
+   ],
+   "n_fontes": 51,
+   "n_veiculos": 30,
+   "fonte_unica": false,
+   "com_evidencia": 50,
+   "com_texto": 41,
+   "fontes": [
+    {
+     "titulo": "Ações do Governo de MS atendem pessoas e cidades atingidas pelas chuvas",
+     "veiculo": "A Gazeta News",
+     "url": "https://www.agazetanews.com.br/2026/12/21/acoes-do-governo-de-ms-atendem-pessoas-e-cidades-atingidas-pelas-chuvas/",
+     "publicado_rss": "2026-12-21T20:51:22+00:00",
+     "visto_em": "2026-12-21T18:00:09-03:00",
+     "evidencia": "Com danos registrados em cerca de 75 municípios, 40 deles com decretos de situação de emergência ou calamidade pública, Mato Grosso do Sul enfrenta um período de chuvas intensas que exige mobilização de diferentes áreas do poder público."
+    },
+    {
+     "titulo": "Cheia em Bela Vista: indígenas ilhados recebem socorro e bairros ficam sem água",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/cheia-em-bela-vista-indigenas-ilhados-recebem-socorro-e-bairros-ficam-sem-agua",
+     "publicado_rss": "2026-12-21T17:31:00+00:00",
+     "visto_em": "2026-12-21T15:00:05-03:00",
+     "evidencia": "Um dia depois de a força das águas do Rio Apa destruir a ponte de acesso à Aldeia Pirakuá, uma força-tarefa conseguiu chegar de barco, nesta segunda-feira (21), à comunidade indígena, onde vivem cerca de 700 pessoas."
+    },
+    {
+     "titulo": "Enchentes devastam cidades de MS, deixam famílias fora de casa e destroem pontes e rodovias",
+     "veiculo": "Esportes & Notícias",
+     "url": "https://en.com.br/enchentes-devastam-cidades-de-ms-deixam-familias-fora-de-casa-e-destroem-pontes-e-rodovias/",
+     "publicado_rss": "2026-12-21T11:24:00+00:00",
+     "visto_em": "2026-12-21T09:30:06-03:00",
+     "evidencia": "Em Bela Vista, na fronteira com o Paraguai, a elevação do Rio Apa obrigou 109 famílias a deixar suas casas."
+    },
+    {
+     "titulo": "Cheia do Rio Apa derruba ponte e deixa centenas de moradores isolados em Bela Vista",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/cheia-rio-apa-derruba-ponte-aldeia-pirakua-bela-vista/",
+     "publicado_rss": "2026-12-21T09:22:51+00:00",
+     "visto_em": "2026-12-21T07:00:05-03:00",
+     "evidencia": "A correnteza do Rio Apa destruiu no domingo (20) a ponte de madeira que dava acesso à Aldeia Pirakuá, na zona rural de Bela Vista, em Mato Grosso do Sul."
+    },
+    {
+     "titulo": "Bela Vista cria gabinete de crise para atuar durante emergência por chuvas",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/bela-vista-cria-gabinete-crise-atuar-durante-emergencia-chuvas/",
+     "publicado_rss": "2026-12-20T18:54:00+00:00",
+     "visto_em": "2026-12-20T17:30:06-03:00",
+     "evidencia": "Bela Vista cria gabinete de crise para atuar durante emergência por chuvas"
+    },
+    {
+     "titulo": "Moradores de Bela Vista, MS começam a voltar para casa depois de enchente histórica",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/jornal-hoje/video/moradores-de-bela-vista-ms-comecam-a-voltar-para-casa-depois-de-enchente-historica-15348795.ghtml",
+     "publicado_rss": "2026-12-19T17:19:37+00:00",
+     "visto_em": "2026-12-19T15:00:05-03:00",
+     "evidencia": "Moradores de Bela Vista, MS começam a voltar para casa depois de enchente histórica"
+    },
+    {
+     "titulo": "Fortes chuvas em Bela Vista destroem Praia do Pompilho (vídeo)",
+     "veiculo": "Top Mídia News",
+     "url": "https://www.topmidianews.com.br/2026/12/19/fortes-chuvas-em-bela-vista-destroem-praia-do-pompilho-video.html",
+     "publicado_rss": "2026-12-19T13:51:00+00:00",
+     "visto_em": "2026-12-19T12:00:07-03:00",
+     "evidencia": "As famílias perderam animais e móveis na enchente."
+    },
+    {
+     "titulo": "Com água na cintura, moradora mostra casa inundada pela cheia do Rio Apa em MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/g1-em-1-minuto/video/com-agua-na-cintura-moradora-mostra-casa-inundada-pela-cheia-do-rio-apa-em-ms-15348221.ghtml",
+     "publicado_rss": "2026-12-19T10:53:48+00:00",
+     "visto_em": "2026-12-19T10:30:06-03:00",
+     "evidencia": "Com água na cintura, moradora mostra casa inundada pela cheia do Rio Apa em MS"
+    },
+    {
+     "titulo": "Governo de MS reconhece situação de emergência em Bela Vista após cheia histórica do Rio Apa",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/governo-de-ms-reconhece-situacao-de-emergencia-em-bela-vista-apos-cheia-historica-do-rio-apa/",
+     "publicado_rss": "2026-12-18T21:45:00+00:00",
+     "visto_em": "2026-12-18T19:00:07-03:00",
+     "evidencia": "Mais de 46 famílias estão fora de casa, sendo seis desabrigadas, acolhidas em duas escolas municipais que funcionam como abrigo, e mais de 40 desalojadas, em casas de parentes ou imóveis alugados."
+    },
+    {
+     "titulo": "'O meu Estado está clamando por ajuda': influenciadora pede ajuda humanitária para famílias atingidas pelas cheias em MS (vídeo)",
+     "veiculo": "Top Mídia News",
+     "url": "https://www.topmidianews.com.br/cidades/2026/12/19/o-meu-estado-esta-clamando-por-ajuda-influenciadora-pede-ajuda-humanitaria-para-familias-atingidas-pelas-cheias-em-ms-video.html",
+     "publicado_rss": "2026-12-18T19:51:00+00:00",
+     "visto_em": "2026-12-18T18:30:07-03:00",
+     "evidencia": "O Rio Apa chegou a 11 metros acima do nível normal, deixando mais de 46 famílias fora de suas casas."
+    },
+    {
+     "titulo": "Vídeo mostra impacto após cheia do Rio Apa e mobiliza resgates no Mato Grosso do Sul",
+     "veiculo": "Perfil Brasil",
+     "url": "https://brasil.perfil.com/brasil/video-mostra-impacto-da-cheia-do-rio-apa-em-residencia-e-cidade-mobiliza-resgates-em-mato-grosso-do-sul.phtml",
+     "publicado_rss": "2026-12-18T20:16:54+00:00",
+     "visto_em": "2026-12-18T17:30:07-03:00",
+     "evidencia": "Durante o pico do temporal, a cheia do Rio Apa fez o nível da água subir mais de seis metros, obrigando o município a abrir quatro escolas para servir como abrigos provisórios."
+    },
+    {
+     "titulo": "Chuvas atingem 37 cidades e mantêm 28 trechos de rodovias interditados em Mato Grosso do Sul",
+     "veiculo": "BH 24 Horas",
+     "url": "https://bh24horas.com.br/noticias/brasil/chuvas-atingem-37-cidades-e-mantem-28-trechos-de-rodovias-interditados-em-mato-grosso-do-sul/",
+     "publicado_rss": "2026-12-18T18:44:18+00:00",
+     "visto_em": "2026-12-18T16:00:07-03:00",
+     "evidencia": "As chuvas registradas nos últimos dias afetaram 37 dos 79 municípios de Mato Grosso do Sul e provocaram interdições em 28 trechos de rodovias estaduais e federais."
+    },
+    {
+     "titulo": "Governo do Estado reconhece emergência em Bela Vista após cheia do Rio Apa",
+     "veiculo": "Fronteira News",
+     "url": "http://fronteiranews.com/governo-do-estado-reconhece-emergencia-em-bela-vista-apos-cheia-do-rio-apa/",
+     "publicado_rss": "2026-12-18T17:52:07+00:00",
+     "visto_em": "2026-12-18T15:00:07-03:00",
+     "evidencia": "O Rio Apa chegou a 11 metros acima do nível normal entre os dias 16 e 17 de dezembro, segundo a Defesa Civil Municipal."
+    },
+    {
+     "titulo": "Moradora mostra casa alagada em Bela Vista e vídeo ganha repercussão nacional",
+     "veiculo": "Marco Eusébio",
+     "url": "https://www.marcoeusebio.com.br/coluna/moradora-mostra-casa-alagada-em-bela-vista-e-video-ganha-repercussao-nacional/87669",
+     "publicado_rss": "2026-12-18T16:40:00+00:00",
+     "visto_em": "2026-12-18T15:00:07-03:00",
+     "evidencia": "Segundo a prefeitura, pelo menos 2 mil famílias foram afetadas pelas chuvas no município, 324 km distante de Campo Grande."
+    },
+    {
+     "titulo": "Locutora mostra casa alagada pela cheia do Rio Apa em Mato Grosso do Sul",
+     "veiculo": "Diário de São Paulo",
+     "url": "https://spdiario.com.br/noticias/policia/locutora-mostra-casa-alagada-pela-cheia-do-rio-apa-em-mato-grosso-do-sul.html",
+     "publicado_rss": "2026-12-18T15:24:32+00:00",
+     "visto_em": "2026-12-18T13:30:05-03:00",
+     "evidencia": "O abastecimento de água do município também foi interrompido."
+    },
+    {
+     "titulo": "Chuva afeta 37 municípios e interdita 28 trechos de rodovias em MS",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/chuva-afeta-37-municipios-e-interdita-28-trechos-de-rodovias-em-ms",
+     "publicado_rss": "2026-12-18T14:38:00+00:00",
+     "visto_em": "2026-12-18T12:30:06-03:00",
+     "evidencia": "A chuva intensa que atingiu o Mato Grosso do Sul nos últimos dias afeta ao menos 37 dos 79 municípios do estado."
+    },
+    {
+     "titulo": "Cheia histórica de rio no MS deixa água na cintura e desaloja 40 famílias",
+     "veiculo": "Diário do Grande ABC",
+     "url": "https://www.dgabc.com.br/Noticia/4375165/cheia-historica-de-rio-no-ms-deixa-agua-na-cintura-e-desaloja-40-familias",
+     "publicado_rss": "2026-12-18T13:20:00+00:00",
+     "visto_em": "2026-12-18T12:00:05-03:00",
+     "evidencia": "O avanço da enxurrada já deixou mais de 40 famílias desalojadas no município, além de ao menos seis grupos familiares desabrigados que precisaram de acolhimento imediato."
+    },
+    {
+     "titulo": "Com água na cintura, moradora mostra casa inundada no MS; veja vídeo",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/centro-oeste/ms/com-agua-na-cintura-moradora-mostra-casa-inundada-no-ms-veja-video/",
+     "publicado_rss": "2026-12-18T13:57:53+00:00",
+     "visto_em": "2026-12-18T11:30:06-03:00",
+     "evidencia": "A Prefeitura de Bela Vista estima que pelo menos 2 mil famílias foram afetadas pelas chuvas dos últimos dias."
+    },
+    {
+     "titulo": "Cheia do Rio Apa deixa família com casa inundada em Bela Vista",
+     "veiculo": "www.capitalnews.com.br",
+     "url": "https://www.capitalnews.com.br/cotidiano/meio-ambiente/cheia-do-rio-apa-deixa-familia-com-casa-inundada-em-bela-vista/451865",
+     "publicado_rss": "2026-12-18T13:00:00+00:00",
+     "visto_em": "2026-12-18T11:30:06-03:00",
+     "evidencia": "Cheia do Rio Apa deixa família com casa inundada em Bela Vista"
+    },
+    {
+     "titulo": "Jornal Midiamax. . A cheia histórica do Rio Apa, que chegou a atingir 11 metros, deixou casas completamente alagadas e mais de 40 famílias desalojadas em Bela Vista, município a 324 quilômetros de Campo Grande. \n\nDiante dos estragos provocados pelas chuvas, o Governo de Mato Grosso do Sul reconheceu, em decreto publicado no Diário Oficial  desta sexta-feira (18), a situação de emergência em partes das áreas urbana e rural da cidade.\n\nO decreto reconhece, pelo prazo de 180 dias, a situação de emergência decretada pelo prefeito de Bela Vista em 8 de dezembro. O documento considera os danos provocados pelas tempestades que atingiram o município entre 21 de novembro e 1º de dezembro.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax  #noticias #matogrossodosul #belavistams #chuva #rioapa",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/a-cheia-hist%C3%B3rica-do-rio-apa-que-chegou-a-atingir-11-metros-deixou-casas-complet/1209601275082249/",
+     "publicado_rss": "2026-12-18T14:22:48+00:00",
+     "visto_em": "2026-12-18T11:30:06-03:00",
+     "evidencia": "deixou casas completamente alagadas e mais de 40 famílias desalojadas em Bela Vista"
+    },
+    {
+     "titulo": "Vídeo mostra moradora com água na cintura dentro de casa inundada pela cheia do Rio Apa em MS",
+     "veiculo": "Terra",
+     "url": "https://www.terra.com.br/noticias/videos/video-mostra-moradora-com-agua-na-cintura-dentro-de-casa-inundada-pela-cheia-do-rio-apa-em-ms,1e7aa74b4bf6589ad73e9b1d6aec072812rb0kn7.html",
+     "publicado_rss": "2026-12-18T13:38:00+00:00",
+     "visto_em": "2026-12-18T11:00:06-03:00",
+     "evidencia": "Segundo a prefeitura, pelo menos 2 mil famílias foram afetadas pelas chuvas no município, localizado a 324 quilômetros de Campo Grande."
+    },
+    {
+     "titulo": "Jornal Midiamax. . A cheia histórica do Rio Apa, que chegou a atingir 11 metros, fez o nível da água chegar na altura da cintura de moradores, alagando por completo casas de famílias ribeirinhas. \n\nEm vídeo divulgado em suas redes sociais, a comunicadora Larissa Escobar relatou a situação do alagamento em sua casa, em Bela Vista, cidade a 324 km de Campo Grande.\n\nMoradora da região há anos, ela afirma que a inundação jamais atingiu tamanha proporção. “Não é engraçado, mas rindo de nervoso. É ‘chorrindo’. Eu já chorei demais”, conta Larissa, em vídeo que já acumula mais de 3 milhões de visualizações e 128 mil curtidas. \n\nSua residência fica de frente para o Rio Apa, a cerca de 50 metros, e foi completamente tomada pela água.\n\nCréditos imagens: @larissaescobar_11\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #rioapa #noticias #matogrossodosul #belavistams",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/a-cheia-hist%C3%B3rica-do-rio-apa-que-chegou-a-atingir-11-metros-fez-o-n%C3%ADvel-da-%C3%A1gua-/1810175614443244/",
+     "publicado_rss": "2026-12-18T13:24:06+00:00",
+     "visto_em": "2026-12-18T10:30:08-03:00",
+     "evidencia": "A cheia histórica do Rio Apa, que chegou a atingir 11 metros, fez o nível da água chegar na altura da cintura de moradores, alagando por completo casas de famílias ribeirinhas."
+    },
+    {
+     "titulo": "Moradora viraliza ao mostrar casa inundada pela cheia do Rio Apa em MS",
+     "veiculo": "O Liberal",
+     "url": "https://www.oliberal.com/brasil/moradora-viraliza-ao-mostrar-casa-inundada-pela-cheia-do-rio-apa-em-ms-1.1205556",
+     "publicado_rss": "2026-12-18T13:03:20+00:00",
+     "visto_em": "2026-12-18T10:30:08-03:00",
+     "evidencia": "Para acolher as famílias que precisaram deixar suas residências, quatro escolas da rede municipal foram transformadas em abrigos temporários."
+    },
+    {
+     "titulo": "Moradora mostra casa inundada pela cheia do Rio Apa em MS: “água chegou à cintura”",
+     "veiculo": "Hojemais.com.br",
+     "url": "https://www.hojemais.com.br/tres-lagoas/noticia/cotidiano/moradora-mostra-casa-inundada-pela-cheia-do-rio-apa-em-ms-agua-chegou-a-cintura",
+     "publicado_rss": "2026-12-18T11:56:00+00:00",
+     "visto_em": "2026-12-18T10:30:08-03:00",
+     "evidencia": "quatro escolas municipais passaram a funcionar como abrigos temporários para receber famílias que precisaram deixar suas casas"
+    },
+    {
+     "titulo": "Ribeirinha há 2 décadas, moradora entra na água para mostrar cheia histórica",
+     "veiculo": "Portal da Cidade Caarapó / MS",
+     "url": "https://caarapo.portaldacidade.com/noticias/regiao/ribeirinha-ha-2-decadas-moradora-entra-na-agua-para-mostrar-cheia-historica-1426",
+     "publicado_rss": "2026-12-18T13:10:00+00:00",
+     "visto_em": "2026-12-18T10:30:08-03:00",
+     "evidencia": "A cidade está em situação de emergência desde 8 de dezembro, em razão das inundações, dos danos à infraestrutura urbana e rural e do isolamento de comunidades."
+    },
+    {
+     "titulo": "Cheia do Rio Apa inunda casas e deixa famílias fora de casa em Mato Grosso do Sul",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/18/cheia-rio-apa-inunda-casas-bela-vista-ms/",
+     "publicado_rss": "2026-12-18T13:02:30+00:00",
+     "visto_em": "2026-12-18T10:30:08-03:00",
+     "evidencia": "O levantamento da Defesa Civil de Bela Vista aponta que mais de 40 famílias ficaram desalojadas em consequência dos alagamentos."
+    },
+    {
+     "titulo": "VÍDEO: Cheia do Rio Apa faz nível da água chegar na cintura, alaga casas e base da PMA",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/video-cheia-rio-apa-faz-nivel-agua-chegar-cintura-alaga-casas-base-pma/",
+     "publicado_rss": "2026-12-18T11:29:00+00:00",
+     "visto_em": "2026-12-18T10:00:08-03:00",
+     "evidencia": "Cheia do Rio Apa faz nível da água chegar na cintura, alaga casas e base da PMA"
+    },
+    {
+     "titulo": "Com água na cintura, moradora mostra casa inundada pela cheia do Rio Apa em MS; veja vídeo",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/18/com-agua-na-cintura-moradora-mostra-casa-inundada-pela-cheia-do-rio-apa-em-ms-veja-video.ghtml",
+     "publicado_rss": "2026-12-18T08:00:00+00:00",
+     "visto_em": "2026-12-18T07:00:05-03:00",
+     "evidencia": "A prefeitura de Bela Vista estima que mais de 2 mil pessoas foram afetadas pelas chuvas na cidade."
+    },
+    {
+     "titulo": "Vistoria nesta quinta-feira define se ponte entre MS e Paraguai poderá ser reaberta",
+     "veiculo": "Top Mídia News",
+     "url": "https://www.topmidianews.com.br/interior/2026/12/17/cheia-do-rio-apa-e-queda-de-arvore-fecham-ponte-internacional-entre-ms-e-paraguai.html",
+     "publicado_rss": "2026-12-17T15:11:00+00:00",
+     "visto_em": "2026-12-17T13:30:06-03:00",
+     "evidencia": "A ponte foi interditada na noite de quarta-feira (16), depois que a elevação do nível do Rio Apa fez a água se aproximar da estrutura."
+    },
+    {
+     "titulo": "Cheia histórica do Rio Apa tira famílias de casa de madrugada em Bela Vista",
+     "veiculo": "Jornal O Sul-Mato-Grossense",
+     "url": "https://osulmatogrossense.com.br/noticia/41585/cheia-historica-do-rio-apa-tira-familias-de-casa-de-madrugada-em-bela-vista",
+     "publicado_rss": "2026-12-17T12:38:00+00:00",
+     "visto_em": "2026-12-17T10:30:07-03:00",
+     "evidencia": "Entre 15 e 20 famílias tiveram de sair de casa na madrugada desta quinta-feira (17) em Bela Vista, a 322 quilômetros de Campo Grande, na fronteira com o Paraguai, por causa da cheia do Rio Apa."
+    },
+    {
+     "titulo": "Enchente histórica no Rio Apa alaga Bela Vista e coloca ponte internacional em alerta",
+     "veiculo": "Fronteira News",
+     "url": "http://fronteiranews.com/enchente-historica-no-rio-apa-alaga-bela-vista-e-coloca-ponte-internacional-em-alerta/",
+     "publicado_rss": "2026-12-17T12:45:42+00:00",
+     "visto_em": "2026-12-17T10:00:06-03:00",
+     "evidencia": "Imagens nesta quarta-feira (16) mostram ruas e áreas próximas ao Rio Apa tomadas pela água, além de operações de resgate de pessoas e animais."
+    },
+    {
+     "titulo": "Cheia histórica do Rio Apa ameaça deixar cidade da fronteira sem água",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/cheia-historica-do-rio-apa-ameaca-deixar-cidade-da-fronteira-sem-agua",
+     "publicado_rss": "2026-12-17T12:42:00+00:00",
+     "visto_em": "2026-12-17T10:00:06-03:00",
+     "evidencia": "Famílias de Bela Vista foram retiradas de suas casas na madrugada e ponte tem tráfego restrito"
+    },
+    {
+     "titulo": "Rio Apa atinge 11 metros e deixa mais de 40 famílias desabrigadas em Bela Vista",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/rio-apa-atinge-11-metros-deixa-mais-40-familias-desabrigadas-bela-vista/",
+     "publicado_rss": "2026-12-17T10:29:00+00:00",
+     "visto_em": "2026-12-17T09:00:06-03:00",
+     "evidencia": "Rio Apa atinge 11 metros e deixa mais de 40 famílias desabrigadas em Bela Vista"
+    },
+    {
+     "titulo": "Elevação do Rio Apa provoca fechamento da Ponte Internacional em Bela Vista",
+     "veiculo": "MS em Foco",
+     "url": "https://msemfoco.com.br/noticia/7411/elevacao-do-rio-apa-provoca-fechamento-da-ponte-internacional-em-bela-vistan",
+     "publicado_rss": "2026-12-17T07:32:00+00:00",
+     "visto_em": "2026-12-17T07:00:07-03:00",
+     "evidencia": "A elevação do nível do Rio Apa provocou o fechamento da Ponte Internacional que liga Brasil e Paraguai, entre Bela Vista no Mato Grosso do Sul e Bella Vista Norte no Departamento de Amambay, na noite desta quarta-feira (16)."
+    },
+    {
+     "titulo": "Enchente histórica no Rio Apa alaga Bela Vista e coloca ponte internacional em alerta (vídeo)",
+     "veiculo": "Top Mídia News",
+     "url": "https://www.topmidianews.com.br/interior/2026/12/16/enchente-historica-no-rio-apa-alaga-bela-vista-e-coloca-ponte-internacional-em-alerta-video.html",
+     "publicado_rss": "2026-12-16T20:39:00+00:00",
+     "visto_em": "2026-12-16T19:00:06-03:00",
+     "evidencia": "Imagens enviadas por moradores ao TopMídiaNews nesta quarta-feira (16) mostram ruas e áreas próximas ao Rio Apa tomadas pela água, além de operações de resgate de pessoas e animais."
+    },
+    {
+     "titulo": "Jornal Midiamax. . Uma família foi resgatada no Rio Apa, em Bela Vista, após ficar ilhada na tarde da última terça-feira (15). Registrada na região conhecida como Pesqueiro do Paulão, a situação mobilizou populares e o GPMA (Grupamento de Polícia Militar Ambiental) do município.\n\nConforme o portal Fronteira News MS, o grupo de pessoas teria ficado preso em cima do telhado de um rancho de pesca após a elevação do nível do rio. Ao todo, sete pessoas foram resgatadas, incluindo um homem, sua esposa gestante, dois filhos do casal e outras três pessoas.\n\n📸: @fronteiranewsms\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/uma-fam%C3%ADlia-foi-resgatada-no-rio-apa-em-bela-vista-ap%C3%B3s-ficar-ilhada-na-tarde-da/1126508853715730/",
+     "publicado_rss": "2026-12-16T20:52:51+00:00",
+     "visto_em": "2026-12-16T19:00:06-03:00",
+     "evidencia": "Ao todo, sete pessoas foram resgatadas, incluindo um homem, sua esposa gestante, dois filhos do casal e outras três pessoas."
+    },
+    {
+     "titulo": "Rio Apa sobe nove metros após chuva e provoca alagamentos em Bela Vista",
+     "veiculo": "JD1 Notícias",
+     "url": "https://www.jd1noticias.com/cidade/2026/12/16/rio-apa-sobe-nove-metros-apos-chuva-e-provoca-alagamentos-em-bela-vista.html",
+     "publicado_rss": "2026-12-16T15:23:00+00:00",
+     "visto_em": "2026-12-16T12:30:06-03:00",
+     "evidencia": "O nível do Rio Apa subiu nove metros durante a madrugada desta quarta-feira (16), após Bela Vista registrar mais de 115 milímetros de chuva nas últimas 24 horas."
+    },
+    {
+     "titulo": "Família passa madrugada em telhado e é resgatada após alagamento em Bela Vista",
+     "veiculo": "O Estado Online",
+     "url": "https://oestadoonline.com.br/cidades/familia-passa-madrugada-em-telhado-e-e-resgatada-apos-alagamento-em-bela-vista/",
+     "publicado_rss": "2026-12-16T12:05:00+00:00",
+     "visto_em": "2026-12-16T11:00:06-03:00",
+     "evidencia": "Uma família precisou se refugiar no telhado de uma casa para escapar da inundação provocada pela cheia do Rio Apa, em Bela Vista."
+    },
+    {
+     "titulo": "Gestante, marido e duas crianças são resgatados de telhado após inundação em Bela Vista",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/16/gestante-criancas-resgatadas-telhado-enchente-bela-vista/",
+     "publicado_rss": "2026-12-16T13:00:00+00:00",
+     "visto_em": "2026-12-16T10:30:06-03:00",
+     "evidencia": "Uma gestante, o marido e duas crianças foram resgatados de barco na manhã de terça-feira (15), após ficarem isolados no telhado de uma residência"
+    },
+    {
+     "titulo": "Cheia do Rio Apa deixa sete pessoas ilhadas e mobiliza resgate em Bela Vista",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/cheia-rio-apa-deixa-sete-pessoas-ilhadas-mobiliza-resgate-bela-vista/",
+     "publicado_rss": "2026-12-16T11:16:00+00:00",
+     "visto_em": "2026-12-16T09:30:07-03:00",
+     "evidencia": "Cheia do Rio Apa deixa sete pessoas ilhadas e mobiliza resgate em Bela Vista"
+    },
+    {
+     "titulo": "Chuva passa de 100 mm em quatro cidades de MS e interdita acesso em Bela Vista",
+     "veiculo": "Jornal Notícias do Estado",
+     "url": "https://jnediario.com.br/chuva-passa-de-100-mm-em-quatro-cidades-de-ms-e-interdita-acesso-em-bela-vista/",
+     "publicado_rss": "2026-12-16T10:17:50+00:00",
+     "visto_em": "2026-12-16T07:30:05-03:00",
+     "evidencia": "Um veículo foi arrastado pela correnteza ao tentar atravessar o trecho alagado."
+    },
+    {
+     "titulo": "Chuva supera 100 mm em 4 cidades de MS e interdita acesso em Bela Vista",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/meio-ambiente/chuva-supera-100-mm-em-4-cidades-de-ms-e-interdita-acesso-em-bela-vista",
+     "publicado_rss": "2026-12-15T21:37:00+00:00",
+     "visto_em": "2026-12-15T19:00:04-03:00",
+     "evidencia": "Segundo a prefeitura, um veículo foi arrastado pela correnteza ao tentar passar pelo trecho alagado, e o resgate foi feito com cordas."
+    },
+    {
+     "titulo": "Cheia do Rio Apa afeta 40 famílias, mobiliza Exército e força moradores a serem abrigados em escolas de Bela Vista",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/cheia-do-rio-apa-afeta-40-familias-mobiliza-exercito-e-forca-moradores-a-serem-abrigados-em-escolas-de-bela-vista.ghtml",
+     "publicado_rss": "2026-12-14T23:04:53+00:00",
+     "visto_em": "2026-12-14T20:30:06-03:00",
+     "evidencia": "Quatro delas precisaram deixar suas casas e foram encaminhadas para abrigos temporários montados em duas escolas da rede municipal da cidade."
+    },
+    {
+     "titulo": "Ponte sobre o Rio Piripucu é interditada; Rio Apa passou dos oito metros acima do nível normal",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/ponte-sobre-o-rio-piripucu-e-interditada-rio-apa-passou-dos-oito-metros-acima-do-nivel-normal/",
+     "publicado_rss": "2026-12-14T21:05:35+00:00",
+     "visto_em": "2026-12-14T18:30:07-03:00",
+     "evidencia": "A medida foi tomada em razão do grande volume de água e da elevação do nível do rio, que coloca em risco a estrutura e a segurança dos usuários."
+    },
+    {
+     "titulo": "Bela Vista decreta estado de alerta com Rio Apa oito metros acima do nível normal",
+     "veiculo": "JD1 Notícias",
+     "url": "https://www.jd1noticias.com/cidade/2026/12/13/bela-vista-decreta-estado-de-alerta-com-rio-apa-oito-metros-acima-do-nivel-normal.html",
+     "publicado_rss": "2026-12-13T14:47:00+00:00",
+     "visto_em": "2026-12-13T12:00:05-03:00",
+     "evidencia": "A Prefeitura de Bela Vista decretou estado de alerta, após o Rio Apa atingir oito metros acima do nível normal, conforme monitoramento da Defesa Civil."
+    },
+    {
+     "titulo": "Com Rio Apa 8 metros acima do normal, Bela Vista decreta estado de alerta por 30 dias",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/meio-ambiente/bela-vista-estado-de-alerta-rio-apa-8-metros-decreto-11067/",
+     "publicado_rss": "2026-12-13T01:20:00+00:00",
+     "visto_em": "2026-12-12T22:30:06-03:00",
+     "evidencia": "O Rio Apa está 8 metros acima do nível normal em Bela Vista, segundo a Defesa Civil do município."
+    },
+    {
+     "titulo": "Chuva provoca erosão sob ponte e interdita pista",
+     "veiculo": "MS Notícias",
+     "url": "https://www.msnoticias.com.br/interior-mato-grosso-sul/2026/12/12/chuva-provoca-erosao-sob-ponte-e-interdita-pista.html",
+     "publicado_rss": "2026-12-12T10:26:00+00:00",
+     "visto_em": "2026-12-12T08:00:05-03:00",
+     "evidencia": "Bela Vista decretou situação de emergência de Nível II nas áreas urbanas e rurais afetadas pelas chuvas."
+    },
+    {
+     "titulo": "Rio Apa sobe mais de 6 metros e Bela Vista prepara abrigos para famílias",
+     "veiculo": "Fronteira News",
+     "url": "http://fronteiranews.com/rio-apa-sobe-mais-de-6-metros-e-bela-vista-prepara-abrigos-para-familias/",
+     "publicado_rss": "2026-12-12T03:23:35+00:00",
+     "visto_em": "2026-12-12T07:00:06-03:00",
+     "evidencia": "O Rio Apa subiu mais de seis metros nesta sexta-feira (11), após novas chuvas atingirem o município na fronteira com o Paraguai."
+    },
+    {
+     "titulo": "Rio Apa sobe mais de seis metros e escolas de Bela Vista serão abrigo para moradores",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/noticias/rio-apa-sobe-mais-de-6-metros-e-bela-vista-prepara-abrigos-para-familias/",
+     "publicado_rss": "2026-12-12T00:30:00+00:00",
+     "visto_em": "2026-12-11T22:00:03-03:00",
+     "evidencia": "O Rio Apa subiu mais de seis metros nesta sexta-feira (11), após novas chuvas atingirem o município na fronteira com o Paraguai."
+    },
+    {
+     "titulo": "Cheia do Rio Apa deixa moradores desalojados e compromete trecho da BR-060",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/cheia-do-rio-apa-deixa-moradores-desalojados-e-compromete-trecho-da-br-060",
+     "publicado_rss": "2026-12-11T20:33:00+00:00",
+     "visto_em": "2026-12-11T18:00:03-03:00",
+     "evidencia": "A cheia do Rio Apa obrigou três famílias da região da Baixa do Corinthiano, em Bela Vista (MS), a deixarem suas casas nesta sexta-feira (11)."
+    },
+    {
+     "titulo": "Após chuva de 87,1 mm, Rio Apa sobe mais de seis metros e ameaça transbordar em Bela Vista",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/apos-chuva-de-871-mm-rio-apa-sobe-mais-de-seis-metros-e-ameaca-transbordar-em-bela-vista/",
+     "publicado_rss": "2026-12-11T18:33:26+00:00",
+     "visto_em": "2026-12-11T17:00:03-03:00",
+     "evidencia": null
     }
    ]
   },
@@ -10841,53 +10921,6 @@
    ]
   },
   {
-   "id": "7838d25aae20",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Jóia (RS) decreta emergência após vendaval e mantém famílias sem água e energia",
-   "resumo": "Vendaval com ventos acima de 160 km/h em 14 de dezembro causou destelhamentos, queda de árvores e postes e danos à rede elétrica em Jóia, que decretou situação de emergência. No quarto dia ainda há famílias sem energia e sem água, e um caminhão-pipa do Exército auxilia no abastecimento.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Jóia",
-   "uf": "RS",
-   "cod_ibge": "4311155",
-   "lat": -28.7665,
-   "lon": -54.1548,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-18T18:30:07-03:00",
-   "atualizado_em": "2026-12-18T18:34:09-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Jóia mobiliza equipes e o Exército após vendaval",
-     "veiculo": "NP Expresso",
-     "url": "https://npexpresso.com.br/geral/joia-mobiliza-equipes-e-o-exercito-apos-vendaval",
-     "publicado_rss": "2026-12-18T21:28:02+00:00",
-     "visto_em": "2026-12-18T18:30:07-03:00",
-     "evidencia": "A falta de energia comprometeu o fornecimento de água para o consumo das famílias e dos animais."
-    }
-   ]
-  },
-  {
    "id": "9ff92726d08d",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -12775,6 +12808,212 @@
    ]
   },
   {
+   "id": "432f341a7f48",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva torrencial alaga ruas e rios transbordam em Borrazópolis (PR)",
+   "resumo": "A chuva torrencial de 19/12 provocou alagamentos na região do Lago Municipal e em outros pontos de Borrazópolis, além do transbordamento do Rio Cambutinha. A enxurrada deixou barro e pedras sobre a pista perto da ponte do Rio Bom, e o trecho do Bairro Lajeadão chegou a ser interditado.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Borrazópolis",
+   "uf": "PR",
+   "cod_ibge": "4103305",
+   "lat": -23.9392,
+   "lon": -51.592,
+   "localizacao": "município",
+   "corpo_hidrico": "Lago Municipal",
+   "data_evento": "2026-12-19",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "calamidade_publica",
+    "rompimento_de_barragem": true,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-19T08:00:05-03:00",
+   "atualizado_em": "2026-12-21T18:35:40-03:00",
+   "outros_locais": null,
+   "n_fontes": 13,
+   "n_veiculos": 7,
+   "fonte_unica": false,
+   "com_evidencia": 13,
+   "com_texto": 12,
+   "fontes": [
+    {
+     "titulo": "Chuvas destroem pontes, condenam estradas e deixam famílias ilhadas em Borrazópolis; veja vídeos",
+     "veiculo": "Banda B",
+     "url": "https://www.bandab.com.br/noticias-parana/chuvas-destroem-pontes-condenam-estradas-deixam-familias-ilhadas-borrazopolis/",
+     "publicado_rss": "2026-12-21T20:48:00+00:00",
+     "visto_em": "2026-12-21T18:30:07-03:00",
+     "evidencia": "A força da água também provocou o rompimento da represa Galvão, que espalhou água e lama pela região."
+    },
+    {
+     "titulo": "DER/PR libera tráfego em cinco trechos de rodovias no Norte do Paraná: PR-466, PR-650 e PR-082 voltam a ter fluxo nos dois sentidos",
+     "veiculo": "Folha de Curitiba",
+     "url": "https://folhadecuritiba.com.br/der-pr-libera-trafego-cinco-trechos-rodovias-norte/",
+     "publicado_rss": "2026-12-20T21:47:00+00:00",
+     "visto_em": "2026-12-20T19:00:07-03:00",
+     "evidencia": "Os trechos haviam sido interditados no sábado (19), após o transbordamento dos rios Guaimbê, Bom e Lajeado e de córregos da região"
+    },
+    {
+     "titulo": "Ponte entre Borrazópolis e Kaloré aguarda vistoria após cheia de rio",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/vale-do-ivai/ponte-entre-borrazopolis-e-kalore-aguarda-vistoria-apos-cheia-de-rio-1183938",
+     "publicado_rss": "2026-12-20T12:36:59+00:00",
+     "visto_em": "2026-12-20T10:00:08-03:00",
+     "evidencia": "Ponte entre Borrazópolis e Kaloré aguarda vistoria após cheia de rio"
+    },
+    {
+     "titulo": "PRE confirma interdição da ponte entre Borrazópolis e Kaloré",
+     "veiculo": "Nova Era News",
+     "url": "https://novaeranews.com.br/pre-confirma-interdicao-da-ponte-entre-borrazopolis-e-kalore/",
+     "publicado_rss": "2026-12-19T21:59:00+00:00",
+     "visto_em": "2026-12-19T19:30:06-03:00",
+     "evidencia": "em decorrência do transbordamento do Rio Bom, a ponte que interliga os municípios de Borrazópolis e Kaloré foi temporariamente interditada neste sábado (19)."
+    },
+    {
+     "titulo": "Polícia Rodoviária confirmou interdição da ponte entre Borrazópolis e Rio Bom",
+     "veiculo": "blog do berimbau",
+     "url": "https://blogdoberimbau.com/policia-rodoviaria-confirmou-interdicao-da-ponte-entre-borrazopolis-e-rio-bom/",
+     "publicado_rss": "2026-12-19T21:53:30+00:00",
+     "visto_em": "2026-12-19T19:00:06-03:00",
+     "evidencia": "A Polícia Rodoviária Estadual (PRE) informou que, em decorrência do transbordamento do Rio Bom, a ponte que interliga os municípios de Borrazópolis e Kaloré foi temporariamente interditada neste sábado, dia 19 de dezembro de 2026."
+    },
+    {
+     "titulo": "Chuva torrencial bloqueia passagem na ponte do Rio Bom entre Borrazópolis e Kaloré",
+     "veiculo": "Jornal Repórter do Vale",
+     "url": "https://jornalreporterdovale.com/chuva-torrencial-bloqueia-passagem-na-ponte-do-rio-bom-entre-borrazopolis-e-kalore/",
+     "publicado_rss": "2026-12-19T16:36:58+00:00",
+     "visto_em": "2026-12-19T14:00:06-03:00",
+     "evidencia": "A enxurrada arrastou uma grande quantidade de água, barro e pedras, que se acumularam na cabeceira e sobre a ponte, comprometendo as condições de tráfego no trecho."
+    },
+    {
+     "titulo": "Ruas ficam alagadas e estrada é bloqueada após chuva forte atingir Borrazópolis; vídeo mostra estragos",
+     "veiculo": "Banda B",
+     "url": "https://www.bandab.com.br/noticias-parana/ruas-ficam-alagadas-estrada-bloqueada-apos-chuva-forte-atingir-borrazopolis-video-mostra-estragos/",
+     "publicado_rss": "2026-12-19T15:28:00+00:00",
+     "visto_em": "2026-12-19T13:00:06-03:00",
+     "evidencia": "Uma chuva forte provocou alagamentos e diversos transtornos em Borrazópolis, no Norte do Paraná, durante a madrugada deste sábado (19)."
+    },
+    {
+     "titulo": "Ponte entre Borrazópolis e Kaloré segue bloqueada pelo Rio Bom",
+     "veiculo": "Nova Era News",
+     "url": "https://novaeranews.com.br/ponte-entre-borrazopolis-e-kalore-segue-bloqueada-pelo-rio-bom/",
+     "publicado_rss": "2026-12-19T15:07:00+00:00",
+     "visto_em": "2026-12-19T12:30:06-03:00",
+     "evidencia": "Chuvas torrenciais registradas desde a madrugada deste sábado (19) provocaram o transbordamento do Rio Bom, impedindo o tráfego de veículos na ponte que liga Borrazópolis e Kaloré."
+    },
+    {
+     "titulo": "Força da água impressiona e provoca transbordamento do Rio Cambutinha entre Borrazópolis e Novo Itacolomi",
+     "veiculo": "Nova Era News",
+     "url": "https://novaeranews.com.br/forca-da-agua-impressiona-e-provoca-transbordamento-do-rio-cambutinha-entre-borrazopolis-e-novo-itacolomi/",
+     "publicado_rss": "2026-12-19T14:16:00+00:00",
+     "visto_em": "2026-12-19T11:30:07-03:00",
+     "evidencia": "As fortes chuvas registradas neste sábado (19) provocaram o transbordamento do Rio Cambutinha, na região do Bairro Ponte Preta, entre Borrazópolis e Novo Itacolomi, próximo à entrada do sítio do Graneiro, às margens da PR-170."
+    },
+    {
+     "titulo": "Entre Borrazópolis e Novo Itacolomi veja o que a força da água provocou no “Rio Cambutinha”",
+     "veiculo": "blog do berimbau",
+     "url": "https://blogdoberimbau.com/entre-borrazopolis-e-novo-itacolomi-veja-o-que-a-forca-da-agua-provocou-no-rio-cambutinha/",
+     "publicado_rss": "2026-12-19T13:33:39+00:00",
+     "visto_em": "2026-12-19T11:00:07-03:00",
+     "evidencia": "Embora o transbordamento não tenha provocado a interdição da PR-170, houve acúmulo de barro sobre a pista."
+    },
+    {
+     "titulo": "Chuva transborda rio e causa deslizamentos entre Borrazópolis e Novo Itacolomi",
+     "veiculo": "Nova Era News",
+     "url": "https://novaeranews.com.br/chuva-transborda-rio-e-causa-deslizamentos-entre-borrazopolis-e-novo-itacolomi/",
+     "publicado_rss": "2026-12-19T13:58:00+00:00",
+     "visto_em": "2026-12-19T11:00:07-03:00",
+     "evidencia": "Chuvas torrenciais provocaram o transbordamento do Rio Cambutinha, na divisa entre Borrazópolis e Novo Itacolomi, neste sábado (19 de dezembro de 2026)."
+    },
+    {
+     "titulo": "Chuva torrencial volta a comprometer passagem pela ponte entre Borrazópolis e Kaloré",
+     "veiculo": "Cambira Notícias",
+     "url": "https://cambiranoticias.com.br/chuva-torrencial-volta-a-comprometer-passagem-pela-ponte-entre-borrazopolis-e-kalore/",
+     "publicado_rss": "2026-12-19T12:37:56+00:00",
+     "visto_em": "2026-12-19T10:30:06-03:00",
+     "evidencia": "Com a força da enxurrada, um grande volume de água, barro e pedras foi arrastado para a cabeceira e sobre a ponte, impossibilitando a passagem de veículos naquele momento."
+    },
+    {
+     "titulo": "BORRAZÓPOLIS – Chuva torrencial provoca alagamentos na região do Lago Municipal e Bairro Lajeadão",
+     "veiculo": "blog do berimbau",
+     "url": "https://blogdoberimbau.com/borrazopolis-chuva-torrencial-provoca-alagamentos-na-regiao-do-lago-municipal-e-bairro-lajeadao/",
+     "publicado_rss": "2026-12-19T10:48:02+00:00",
+     "visto_em": "2026-12-19T08:00:05-03:00",
+     "evidencia": "A chuva torrencial que atingiu Borrazópolis na madrugada deste sábado, dia 19 de dezembro de 2026, provocou alagamentos em diversos pontos da cidade, principalmente na região do Lago Municipal."
+    }
+   ]
+  },
+  {
+   "id": "b3f36b06b7f2",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga ruas e derruba árvores em Uberlândia (MG)",
+   "resumo": "Chuva forte alagou ruas e avenidas de Uberlândia e derrubou árvores, com Pampulha, Santa Mônica e Tibery entre os bairros mais atingidos. A Defesa Civil emitiu alerta amarelo e o Inmet, aviso de tempestade para o Triângulo Mineiro.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Uberlândia",
+   "uf": "MG",
+   "cod_ibge": "3170206",
+   "lat": -19.0278,
+   "lon": -48.3317,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-21",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-21T10:30:07-03:00",
+   "atualizado_em": "2026-12-21T18:34:35-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Chuva forte provoca alagamentos e queda de árvores em Uberlândia",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/triangulo-mineiro/mg1-uberlandia/video/chuva-forte-provoca-alagamentos-e-queda-de-arvores-em-uberlandia-15353740.ghtml",
+     "publicado_rss": "2026-12-21T18:47:51+00:00",
+     "visto_em": "2026-12-21T18:30:07-03:00",
+     "evidencia": "Chuva forte provoca alagamentos e queda de árvores em Uberlândia G1"
+    },
+    {
+     "titulo": "VÍDEO: Temporal provoca alagamentos e quedas de árvores em Uberlândia",
+     "veiculo": "Diário de Uberlândia",
+     "url": "https://diariodeuberlandia.com.br/noticia/42168/video-temporal-provoca-alagamentos-e-quedas-de-arvores-em-uberlandia",
+     "publicado_rss": "2026-12-21T13:00:00+00:00",
+     "visto_em": "2026-12-21T11:30:06-03:00",
+     "evidencia": "A chuva que atingiu Uberlândia na tarde deste domingo (20) provocou pontos de alagamento na cidade."
+    },
+    {
+     "titulo": "Temporal e alagamentos: chuva forte alaga ruas e derruba árvores em Uberlândia",
+     "veiculo": "V9 Vitoriosa",
+     "url": "https://v9vitoriosa.com.br/temporal-e-alagamentos-chuva-forte-alaga-ruas-e-derruba-arvores-em-uberlandia",
+     "publicado_rss": "2026-12-21T13:12:03+00:00",
+     "visto_em": "2026-12-21T10:30:07-03:00",
+     "evidencia": "Ruas e avenidas de Uberlândia ficaram tomadas pela água durante um temporal."
+    }
+   ]
+  },
+  {
    "id": "756b89c15658",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -13927,61 +14166,6 @@
    ]
   },
   {
-   "id": "b3f36b06b7f2",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga ruas e derruba árvores em Uberlândia (MG)",
-   "resumo": "Chuva forte alagou ruas e avenidas de Uberlândia e derrubou árvores, com Pampulha, Santa Mônica e Tibery entre os bairros mais atingidos. A Defesa Civil emitiu alerta amarelo e o Inmet, aviso de tempestade para o Triângulo Mineiro.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Uberlândia",
-   "uf": "MG",
-   "cod_ibge": "3170206",
-   "lat": -19.0278,
-   "lon": -48.3317,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-21",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-21T10:30:07-03:00",
-   "atualizado_em": "2026-12-21T11:34:40-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "VÍDEO: Temporal provoca alagamentos e quedas de árvores em Uberlândia",
-     "veiculo": "Diário de Uberlândia",
-     "url": "https://diariodeuberlandia.com.br/noticia/42168/video-temporal-provoca-alagamentos-e-quedas-de-arvores-em-uberlandia",
-     "publicado_rss": "2026-12-21T13:00:00+00:00",
-     "visto_em": "2026-12-21T11:30:06-03:00",
-     "evidencia": "A chuva que atingiu Uberlândia na tarde deste domingo (20) provocou pontos de alagamento na cidade."
-    },
-    {
-     "titulo": "Temporal e alagamentos: chuva forte alaga ruas e derruba árvores em Uberlândia",
-     "veiculo": "V9 Vitoriosa",
-     "url": "https://v9vitoriosa.com.br/temporal-e-alagamentos-chuva-forte-alaga-ruas-e-derruba-arvores-em-uberlandia",
-     "publicado_rss": "2026-12-21T13:12:03+00:00",
-     "visto_em": "2026-12-21T10:30:07-03:00",
-     "evidencia": "Ruas e avenidas de Uberlândia ficaram tomadas pela água durante um temporal."
-    }
-   ]
-  },
-  {
    "id": "5e6d8ca9b4ee",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -14798,141 +14982,6 @@
      "publicado_rss": "2026-12-20T23:11:00+00:00",
      "visto_em": "2026-12-20T20:30:07-03:00",
      "evidencia": "A rodovia foi fechada na noite de sábado (19), depois que grandes rochas deslizaram sobre a pista."
-    }
-   ]
-  },
-  {
-   "id": "432f341a7f48",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva alaga Borrazópolis e Rio Cambutinha transborda na PR-170 (PR)",
-   "resumo": "A chuva torrencial de sábado (19) causou alagamentos na região do Lago Municipal e no Bairro Lajeadão, em Borrazópolis, e a enxurrada deixou a ponte sobre o Rio Bom, na ligação com Kaloré, sem condições de tráfego. O Rio Cambutinha transbordou entre Borrazópolis e Novo Itacolomi, com barro e deslizamentos na PR-170, sem interdição da pista.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Borrazópolis",
-   "uf": "PR",
-   "cod_ibge": "4103305",
-   "lat": -23.9392,
-   "lon": -51.592,
-   "localizacao": "município",
-   "corpo_hidrico": "Lago Municipal",
-   "data_evento": "2026-12-19",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-19T08:00:05-03:00",
-   "atualizado_em": "2026-12-20T19:04:07-03:00",
-   "outros_locais": null,
-   "n_fontes": 12,
-   "n_veiculos": 7,
-   "fonte_unica": false,
-   "com_evidencia": 12,
-   "com_texto": 11,
-   "fontes": [
-    {
-     "titulo": "DER/PR libera tráfego em cinco trechos de rodovias no Norte do Paraná: PR-466, PR-650 e PR-082 voltam a ter fluxo nos dois sentidos",
-     "veiculo": "Folha de Curitiba",
-     "url": "https://folhadecuritiba.com.br/der-pr-libera-trafego-cinco-trechos-rodovias-norte/",
-     "publicado_rss": "2026-12-20T21:47:00+00:00",
-     "visto_em": "2026-12-20T19:00:07-03:00",
-     "evidencia": "Os trechos haviam sido interditados no sábado (19), após o transbordamento dos rios Guaimbê, Bom e Lajeado e de córregos da região"
-    },
-    {
-     "titulo": "Ponte entre Borrazópolis e Kaloré aguarda vistoria após cheia de rio",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/vale-do-ivai/ponte-entre-borrazopolis-e-kalore-aguarda-vistoria-apos-cheia-de-rio-1183938",
-     "publicado_rss": "2026-12-20T12:36:59+00:00",
-     "visto_em": "2026-12-20T10:00:08-03:00",
-     "evidencia": "Ponte entre Borrazópolis e Kaloré aguarda vistoria após cheia de rio"
-    },
-    {
-     "titulo": "PRE confirma interdição da ponte entre Borrazópolis e Kaloré",
-     "veiculo": "Nova Era News",
-     "url": "https://novaeranews.com.br/pre-confirma-interdicao-da-ponte-entre-borrazopolis-e-kalore/",
-     "publicado_rss": "2026-12-19T21:59:00+00:00",
-     "visto_em": "2026-12-19T19:30:06-03:00",
-     "evidencia": "em decorrência do transbordamento do Rio Bom, a ponte que interliga os municípios de Borrazópolis e Kaloré foi temporariamente interditada neste sábado (19)."
-    },
-    {
-     "titulo": "Polícia Rodoviária confirmou interdição da ponte entre Borrazópolis e Rio Bom",
-     "veiculo": "blog do berimbau",
-     "url": "https://blogdoberimbau.com/policia-rodoviaria-confirmou-interdicao-da-ponte-entre-borrazopolis-e-rio-bom/",
-     "publicado_rss": "2026-12-19T21:53:30+00:00",
-     "visto_em": "2026-12-19T19:00:06-03:00",
-     "evidencia": "A Polícia Rodoviária Estadual (PRE) informou que, em decorrência do transbordamento do Rio Bom, a ponte que interliga os municípios de Borrazópolis e Kaloré foi temporariamente interditada neste sábado, dia 19 de dezembro de 2026."
-    },
-    {
-     "titulo": "Chuva torrencial bloqueia passagem na ponte do Rio Bom entre Borrazópolis e Kaloré",
-     "veiculo": "Jornal Repórter do Vale",
-     "url": "https://jornalreporterdovale.com/chuva-torrencial-bloqueia-passagem-na-ponte-do-rio-bom-entre-borrazopolis-e-kalore/",
-     "publicado_rss": "2026-12-19T16:36:58+00:00",
-     "visto_em": "2026-12-19T14:00:06-03:00",
-     "evidencia": "A enxurrada arrastou uma grande quantidade de água, barro e pedras, que se acumularam na cabeceira e sobre a ponte, comprometendo as condições de tráfego no trecho."
-    },
-    {
-     "titulo": "Ruas ficam alagadas e estrada é bloqueada após chuva forte atingir Borrazópolis; vídeo mostra estragos",
-     "veiculo": "Banda B",
-     "url": "https://www.bandab.com.br/noticias-parana/ruas-ficam-alagadas-estrada-bloqueada-apos-chuva-forte-atingir-borrazopolis-video-mostra-estragos/",
-     "publicado_rss": "2026-12-19T15:28:00+00:00",
-     "visto_em": "2026-12-19T13:00:06-03:00",
-     "evidencia": "Uma chuva forte provocou alagamentos e diversos transtornos em Borrazópolis, no Norte do Paraná, durante a madrugada deste sábado (19)."
-    },
-    {
-     "titulo": "Ponte entre Borrazópolis e Kaloré segue bloqueada pelo Rio Bom",
-     "veiculo": "Nova Era News",
-     "url": "https://novaeranews.com.br/ponte-entre-borrazopolis-e-kalore-segue-bloqueada-pelo-rio-bom/",
-     "publicado_rss": "2026-12-19T15:07:00+00:00",
-     "visto_em": "2026-12-19T12:30:06-03:00",
-     "evidencia": "Chuvas torrenciais registradas desde a madrugada deste sábado (19) provocaram o transbordamento do Rio Bom, impedindo o tráfego de veículos na ponte que liga Borrazópolis e Kaloré."
-    },
-    {
-     "titulo": "Força da água impressiona e provoca transbordamento do Rio Cambutinha entre Borrazópolis e Novo Itacolomi",
-     "veiculo": "Nova Era News",
-     "url": "https://novaeranews.com.br/forca-da-agua-impressiona-e-provoca-transbordamento-do-rio-cambutinha-entre-borrazopolis-e-novo-itacolomi/",
-     "publicado_rss": "2026-12-19T14:16:00+00:00",
-     "visto_em": "2026-12-19T11:30:07-03:00",
-     "evidencia": "As fortes chuvas registradas neste sábado (19) provocaram o transbordamento do Rio Cambutinha, na região do Bairro Ponte Preta, entre Borrazópolis e Novo Itacolomi, próximo à entrada do sítio do Graneiro, às margens da PR-170."
-    },
-    {
-     "titulo": "Entre Borrazópolis e Novo Itacolomi veja o que a força da água provocou no “Rio Cambutinha”",
-     "veiculo": "blog do berimbau",
-     "url": "https://blogdoberimbau.com/entre-borrazopolis-e-novo-itacolomi-veja-o-que-a-forca-da-agua-provocou-no-rio-cambutinha/",
-     "publicado_rss": "2026-12-19T13:33:39+00:00",
-     "visto_em": "2026-12-19T11:00:07-03:00",
-     "evidencia": "Embora o transbordamento não tenha provocado a interdição da PR-170, houve acúmulo de barro sobre a pista."
-    },
-    {
-     "titulo": "Chuva transborda rio e causa deslizamentos entre Borrazópolis e Novo Itacolomi",
-     "veiculo": "Nova Era News",
-     "url": "https://novaeranews.com.br/chuva-transborda-rio-e-causa-deslizamentos-entre-borrazopolis-e-novo-itacolomi/",
-     "publicado_rss": "2026-12-19T13:58:00+00:00",
-     "visto_em": "2026-12-19T11:00:07-03:00",
-     "evidencia": "Chuvas torrenciais provocaram o transbordamento do Rio Cambutinha, na divisa entre Borrazópolis e Novo Itacolomi, neste sábado (19 de dezembro de 2026)."
-    },
-    {
-     "titulo": "Chuva torrencial volta a comprometer passagem pela ponte entre Borrazópolis e Kaloré",
-     "veiculo": "Cambira Notícias",
-     "url": "https://cambiranoticias.com.br/chuva-torrencial-volta-a-comprometer-passagem-pela-ponte-entre-borrazopolis-e-kalore/",
-     "publicado_rss": "2026-12-19T12:37:56+00:00",
-     "visto_em": "2026-12-19T10:30:06-03:00",
-     "evidencia": "Com a força da enxurrada, um grande volume de água, barro e pedras foi arrastado para a cabeceira e sobre a ponte, impossibilitando a passagem de veículos naquele momento."
-    },
-    {
-     "titulo": "BORRAZÓPOLIS – Chuva torrencial provoca alagamentos na região do Lago Municipal e Bairro Lajeadão",
-     "veiculo": "blog do berimbau",
-     "url": "https://blogdoberimbau.com/borrazopolis-chuva-torrencial-provoca-alagamentos-na-regiao-do-lago-municipal-e-bairro-lajeadao/",
-     "publicado_rss": "2026-12-19T10:48:02+00:00",
-     "visto_em": "2026-12-19T08:00:05-03:00",
-     "evidencia": "A chuva torrencial que atingiu Borrazópolis na madrugada deste sábado, dia 19 de dezembro de 2026, provocou alagamentos em diversos pontos da cidade, principalmente na região do Lago Municipal."
     }
    ]
   },
@@ -17872,476 +17921,6 @@
      "publicado_rss": "2026-12-18T21:34:27+00:00",
      "visto_em": "2026-12-18T19:00:07-03:00",
      "evidencia": "Com as chuvas intensas desta semana, trechos das tubulações foram arrastados pela enxurrada."
-    }
-   ]
-  },
-  {
-   "id": "2611fe3c709a",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada interdita BR-163 e MS-141 e isola Naviraí (MS)",
-   "resumo": "A enxurrada deixou Naviraí isolada, com a BR-163 (km 117) e a MS-141 interditadas, e dois pacientes foram transferidos de avião em 13/12. A cidade tem ruas com buracos e erosão, mas sem registro de alagamento em residências.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Naviraí",
-   "uf": "MS",
-   "cod_ibge": "5005707",
-   "lat": -23.0225,
-   "lon": -54.0257,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-09",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 5,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-10T07:30:05-03:00",
-   "atualizado_em": "2026-12-18T18:33:59-03:00",
-   "outros_locais": null,
-   "n_fontes": 48,
-   "n_veiculos": 31,
-   "fonte_unica": false,
-   "com_evidencia": 48,
-   "com_texto": 44,
-   "fontes": [
-    {
-     "titulo": "BR-163 pode ser liberada em Naviraí e Itaquiraí nesta sexta ou sábado",
-     "veiculo": "Portal Alto Piquiri",
-     "url": "https://www.portalaltopiquiri.com.br/noticia/45815/br-163-pode-ser-liberada-em-navirai-e-itaquirai-nesta-sexta-ou-sabado",
-     "publicado_rss": "2026-12-18T19:48:00+00:00",
-     "visto_em": "2026-12-18T18:30:07-03:00",
-     "evidencia": "sofreu danos após a cheia do Rio Amambai"
-    },
-    {
-     "titulo": "Hidrelétrica eleva vazão e caos das cheias em MS tende a piorar",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/18/hidreletrica-eleva-vazao-e-caos-das-cheias-em-ms-tende-a-piorar.html",
-     "publicado_rss": "2026-12-18T14:45:00+00:00",
-     "visto_em": "2026-12-18T12:30:06-03:00",
-     "evidencia": "já estão alagando rodovias e milhares de hectares de terras em Mato Grosso do Sul desde o último sábado (12)"
-    },
-    {
-     "titulo": "Rio Amambai recua, mas interdição da BR-163 deve durar dias",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/18/veja-estado-da-br-163-em-navirai.html",
-     "publicado_rss": "2026-12-18T11:29:00+00:00",
-     "visto_em": "2026-12-18T09:30:04-03:00",
-     "evidencia": "Embora o a água do Rio Amambai ainda esteja encobrindo um trecho da BR-163 em Naviraí, imagens aéres divulgadas pelo Portal do Conesul revelam que a pista de rolamento sofreu danos significativos depois de ficar submersa durante sete dias."
-    },
-    {
-     "titulo": "Eduardo Riedel destaca apoio da União contra chuvas",
-     "veiculo": "Fátima News",
-     "url": "https://www.fatimanews.com.br/mato-grosso-do-sul/eduardo-riedel-destaca-apoio-da-uniao-contra-chuvas/1009622/",
-     "publicado_rss": "2026-12-17T19:13:07+00:00",
-     "visto_em": "2026-12-17T17:00:06-03:00",
-     "evidencia": "O acesso ao Porto Caioá foi comprometido, e a estrada concentra um fluxo intenso de caminhões."
-    },
-    {
-     "titulo": "Gestantes e pacientes em estado grave atravessam rio de lancha para receber atendimento em MS",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/17/cheia-rio-amambai-transporte-pacientes-lancha-navirai/",
-     "publicado_rss": "2026-12-17T15:40:00+00:00",
-     "visto_em": "2026-12-17T13:00:06-03:00",
-     "evidencia": "A cheia do Rio Amambai atingiu o km 117 da BR-163, bloqueando inicialmente os dois sentidos da rodovia e comprometendo o acesso de moradores de Itaquiraí, Eldorado e Mundo Novo às unidades de saúde de Naviraí."
-    },
-    {
-     "titulo": "BR-163 em MS segue com bloqueios após chuva e caminhoneiro precisa redobrar atenção",
-     "veiculo": "Brasil do Trecho",
-     "url": "https://brasildotrecho.com.br/2026/12/br-163-ms-bloqueios-chuva-navirai-itaquirai/",
-     "publicado_rss": "2026-12-17T14:14:41+00:00",
-     "visto_em": "2026-12-17T11:30:06-03:00",
-     "evidencia": "A cheia do Rio Amambai invadiu a pista e danificou o pavimento na região dos quilômetros 116 a 118, mantendo interdições nos acessos ao trecho."
-    },
-    {
-     "titulo": "Cheia do Rio Amambai alaga estradas, retém caminhões e ameaça abastecimento em MS",
-     "veiculo": "CompreRural",
-     "url": "https://www.comprerural.com/cheia-do-rio-amambai-alaga-estradas-retem-caminhoes-e-ameaca-abastecimento-em-ms/",
-     "publicado_rss": "2026-12-17T13:23:57+00:00",
-     "visto_em": "2026-12-17T11:00:07-03:00",
-     "evidencia": "A via está interditada para veículos de carga desde sábado (12), quando a cheia do Rio Amambai avançou sobre a pista e impossibilitou a passagem."
-    },
-    {
-     "titulo": "Chuvas mantêm pontos de bloqueio na BR-163 em Mato Grosso do Sul; confira os trechos",
-     "veiculo": "Veja Folha",
-     "url": "https://vejafolha.com.br/noticias/chuvas-mantem-pontos-de-bloqueio-na-br-163-em-mato-grosso-do-sul-confira-os-trechos/",
-     "publicado_rss": "2026-12-17T11:55:00+00:00",
-     "visto_em": "2026-12-17T10:30:07-03:00",
-     "evidencia": "As chuvas e a elevação do nível do Rio Amambai continuam afetando o tráfego na BR-163, em Mato Grosso do Sul."
-    },
-    {
-     "titulo": "Cheia do Rio Amambai força transporte de pacientes graves por barco até Naviraí",
-     "veiculo": "Dourados Agora",
-     "url": "https://www.douradosagora.com.br/noticias/cidades/cheia-do-rio-amambai-forca-transporte-de-pacientes-graves-por-barco-ate-navirai",
-     "publicado_rss": "2026-12-17T12:07:00+00:00",
-     "visto_em": "2026-12-17T10:30:07-03:00",
-     "evidencia": "Os bloqueios provocados pelo transbordamento do Rio Amambai transformaram o transporte de pacientes em um desafio no sul de Mato Grosso do Sul."
-    },
-    {
-     "titulo": "Isoladas após cheia do Rio Amambai, 60 pessoas são resgatadas de barco pela polícia",
-     "veiculo": "Fronteira News",
-     "url": "http://fronteiranews.com/isoladas-apos-cheia-do-rio-amambai-60-pessoas-sao-resgatadas-de-barco-pela-policia/",
-     "publicado_rss": "2026-12-17T12:55:21+00:00",
-     "visto_em": "2026-12-17T10:00:06-03:00",
-     "evidencia": "O Rio Amambai transbordou após as fortes chuvas na região sul de Mato Grosso do Sul e provocou a interdição da BR-163, nos dois sentidos, na altura do km 117"
-    },
-    {
-     "titulo": "Com cheia persistente, pacientes com covid e infartada são levados de barco",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/com-cheia-persistente-pacientes-com-covid-e-infartada-sao-levados-de-barco",
-     "publicado_rss": "2026-12-17T10:48:00+00:00",
-     "visto_em": "2026-12-17T08:00:06-03:00",
-     "evidencia": "Cerca de 60 pessoas precisaram atravessar o Rio Amambai de lancha nesta quarta-feira (16) para chegar a Naviraí, a 359 km de Campo Grande."
-    },
-    {
-     "titulo": "Naviraí segue ilhada: cheia do Rio Amambai interdita a BR-163 e bloqueia outros acessos",
-     "veiculo": "diariodigital.com.br",
-     "url": "https://www.diariodigital.com.br/navirai-segue-ilhada-cheia-do-rio-amambai-interdita-a-br-163-e-bloqueia-outros-acessos",
-     "publicado_rss": "2026-12-16T20:53:00+00:00",
-     "visto_em": "2026-12-16T19:30:07-03:00",
-     "evidencia": "Naviraí segue ilhada: cheia do Rio Amambai interdita a BR-163 e bloqueia outros acessos"
-    },
-    {
-     "titulo": "Cheia do Rio Amambai deixa Naviraí praticamente isolada e ameaça abastecimento",
-     "veiculo": "Portal Bueno",
-     "url": "https://www.portalbueno.com.br/post.php?id=56563&t=cheia-do-rio-amambai-deixa-navirai-praticamente-isolada-e-ameaca-abastecimento",
-     "publicado_rss": "2026-12-16T21:24:21+00:00",
-     "visto_em": "2026-12-16T18:30:06-03:00",
-     "evidencia": "A via está completamente interditada desde sábado (12), quando a cheia do Rio Amambai cobriu a pista."
-    },
-    {
-     "titulo": "Rio Amambai transborda e isola Naviraí em MS",
-     "veiculo": "SpaceMoney",
-     "url": "https://www.spacemoney.com.br/economia/rio-amambai-transborda-isola-navirai/",
-     "publicado_rss": "2026-12-16T20:30:08+00:00",
-     "visto_em": "2026-12-16T18:00:05-03:00",
-     "evidencia": "O transbordamento do Rio Amambai bloqueou a via NV-27, que conecta a MS-489 à BR-487 em Naviraí (MS), e deixou o município praticamente isolado."
-    },
-    {
-     "titulo": "Pacientes cruzam rio de barco para hemodiálise após cheia fechar estradas em Naviraí",
-     "veiculo": "Jornal O Sul-Mato-Grossense",
-     "url": "https://osulmatogrossense.com.br/noticia/41553/pacientes-cruzam-rio-de-barco-para-hemodialise-apos-cheia-fechar-estradas-em-navirai",
-     "publicado_rss": "2026-12-16T20:21:45+00:00",
-     "visto_em": "2026-12-16T17:30:06-03:00",
-     "evidencia": "A cheia cobriu a BR-163 entre as duas cidades e, no mesmo dia, levou a cabeceira de uma ponte na BR-487, que ainda servia de alternativa."
-    },
-    {
-     "titulo": "Cheia do Rio Amambai provoca alagamentos em estradas de MS e isola Naviraí",
-     "veiculo": "Canal Rural",
-     "url": "https://www.canalrural.com.br/nacional/cheia-do-rio-amambai-provoca-alagamentos-em-estradas-de-ms-e-isola-navirai/",
-     "publicado_rss": "2026-12-16T19:52:49+00:00",
-     "visto_em": "2026-12-16T17:00:06-03:00",
-     "evidencia": "O local está sem acesso para veículos de carga desde o último sábado (12), quando a cheia do Rio Amambai deixou a via transitável submersa"
-    },
-    {
-     "titulo": "Cheia do Rio Amambai provoca alagamentos na BR-163 e isola Naviraí (MS)",
-     "veiculo": "Howl.Link",
-     "url": "https://t.co/kJBHQuCSy1",
-     "publicado_rss": "2026-12-16T19:10:28+00:00",
-     "visto_em": "2026-12-16T17:00:06-03:00",
-     "evidencia": "Cheia do Rio Amambai provoca alagamentos na BR-163 e isola Naviraí (MS)"
-    },
-    {
-     "titulo": "Sem acesso pela rodovia, pacientes atravessam rio de barco para fazer hemodiálise em MS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/16/sem-acesso-pela-rodovia-pacientes-atravessam-rio-de-barco-para-fazer-hemodialise-em-ms.ghtml",
-     "publicado_rss": "2026-12-16T14:06:23+00:00",
-     "visto_em": "2026-12-16T11:30:06-03:00",
-     "evidencia": "O bloqueio interrompeu a ligação terrestre entre os municípios e exigiu o uso de embarcações para manter o transporte de pacientes e de materiais necessários ao atendimento de saúde."
-    },
-    {
-     "titulo": "No rompimento anterior, BR-487 levou 9 meses para ser refeita",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/16/no-rompimento-anterior-br-487-levou-9-meses-para-ser-refeita.html",
-     "publicado_rss": "2026-12-16T13:56:00+00:00",
-     "visto_em": "2026-12-16T11:30:06-03:00",
-     "evidencia": "a força da correnteza destruiu nesta terça-feira (15) a cabeceira de uma das pontes da BR-487"
-    },
-    {
-     "titulo": "Medo de desabastecimento provoca correria a postos e mercados",
-     "veiculo": "Sou Agro",
-     "url": "https://souagro.net/?p=98127",
-     "publicado_rss": "2026-12-16T10:32:26+00:00",
-     "visto_em": "2026-12-16T08:30:06-03:00",
-     "evidencia": "As fortes chuvas que atingem a região de Naviraí (MS) e causaram interdições em rodovias que dão acesso à cidade"
-    },
-    {
-     "titulo": "Isolada, Prefeitura de Naviraí pede para não estocar alimentos: \"comprar só o que precisa hoje garante que não falte amanhã!\"",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/isolada-prefeitura-de-navirai-pede-para-nao-estocar-alimentos-comprar-so-o-que-precisa-hoje-garante-que-nao-falte-amanha/",
-     "publicado_rss": "2026-12-15T22:53:34+00:00",
-     "visto_em": "2026-12-15T20:00:03-03:00",
-     "evidencia": "O acesso ao município está interrompido há pelo menos quatro dias em todas as rotas viárias possíveis."
-    },
-    {
-     "titulo": "Com 37 cidades atingidas, MS pode ter mais 256 mm de chuva até o fim do ano",
-     "veiculo": "Blog do Nélio",
-     "url": "https://blogdonelio.com.br/com-37-cidades-atingidas-ms-pode-ter-mais-256-mm-de-chuva-ate-o-fim-do-ano/",
-     "publicado_rss": "2026-12-15T21:59:49+00:00",
-     "visto_em": "2026-12-15T19:00:04-03:00",
-     "evidencia": "Nesta terça-feira (15), o secretário estadual de Meio Ambiente, Desenvolvimento, Ciência, Tecnologia e Inovação (Semadesc), Artur Falcette, informou que 37 municípios já foram afetados pelas chuvas, enquanto 15 pontos de rodovias estaduais e federais estão totalmente interditados e outros dois apresentam bloqueios parciais."
-    },
-    {
-     "titulo": "Atoleiro na MS-489 bloqueia único acesso a Naviraí e provoca filas de veículos",
-     "veiculo": "Ponta Porã Informa",
-     "url": "https://www.pontaporainforma.com.br/atoleiro-na-ms-489-bloqueia-navirai/",
-     "publicado_rss": "2026-12-15T19:25:00+00:00",
-     "visto_em": "2026-12-15T18:00:08-03:00",
-     "evidencia": "O rio amanheceu com mais de um metro sobre a pista nesta terça-feira próximo à área urbana de Naviraí."
-    },
-    {
-     "titulo": "Jornal Midiamax. . A enchente que isolou Naviraí também afeta caminhoneiros que trafegam pela região. Cerca de 30 veículos de carga estão parados na divisa com Itaquiraí, onde a BR-163 permanece interditada por causa da cheia do Rio Amambai. O trecho é uma das principais vias de acesso a municípios da região e ao estado do Paraná.\n\nApesar de afirmar que, não há falta de produtos na cidade, o prefeito de Naviraí, Rodrigo Sacuno (PL), prevê dificuldades no abastecimento caso a situação das estradas não seja normalizada. \n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/a-enchente-que-isolou-navira%C3%AD-tamb%C3%A9m-afeta-caminhoneiros-que-trafegam-pela-regi%C3%A3/1800143794380530/",
-     "publicado_rss": "2026-12-15T19:15:54+00:00",
-     "visto_em": "2026-12-15T17:30:05-03:00",
-     "evidencia": "Cerca de 30 veículos de carga estão parados na divisa com Itaquiraí, onde a BR-163 permanece interditada por causa da cheia do Rio Amambai."
-    },
-    {
-     "titulo": "Caminhoneiros de Ampére e região ficam ilhados no MS",
-     "veiculo": "Rádio Ampére",
-     "url": "https://radioampere.com.br/caminhoneiros-de-ampere-e-regiao-ficam-ilhados-no-ms/",
-     "publicado_rss": "2026-12-15T19:57:22+00:00",
-     "visto_em": "2026-12-15T17:30:05-03:00",
-     "evidencia": "A cheia do Rio Amambai encobriu um trecho da BR-163."
-    },
-    {
-     "titulo": "MS tem 17 pontos de interdição em rodovias; maioria no Cone-Sul",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/15/ms-tem-17-pontos-de-interdicao-em-rodovias-maioria-no-cone-sul.html",
-     "publicado_rss": "2026-12-15T17:54:00+00:00",
-     "visto_em": "2026-12-15T16:30:07-03:00",
-     "evidencia": "Na BR-163, o Rio Amambai invadiu a pista no km 116, em Itaquiraí, gerando interdição parcial no sentido norte monitorada pela Polícia Rodoviária Federal (PRF)."
-    },
-    {
-     "titulo": "Após liberação de trechos, BR-163 volta a ter novos bloqueios",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/apos-liberacao-de-trechos-br-163-volta-a-ter-novos-bloqueios",
-     "publicado_rss": "2026-12-15T17:39:00+00:00",
-     "visto_em": "2026-12-15T16:00:06-03:00",
-     "evidencia": "As fortes chuvas que atingiram o sul de Mato Grosso do Sul na madrugada desta terça-feira (15) fizeram dobrar o número de pontos de bloqueio na BR-163."
-    },
-    {
-     "titulo": "Jornal Midiamax. . Ainda isolada, Naviraí, a 359 quilômetros de Campo Grande, enfrenta os impactos da cheia do Rio Amambai. Com a BR-163 encoberta pelas águas, moradores passaram a utilizar barcos como alternativa para atravessar a região alagada e manter a comunicação com municípios vizinhos.\n\nImagens registradas pelo professor de artes Juliano Ferreira mostram a dimensão da inundação, que transformou pastagens em extensas áreas alagadas e encobriu parte da rodovia. Na manhã desta terça-feira (15), ele percorreu a região entre Naviraí e Itaquiraí para registrar a situação.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/ainda-isolada-navira%C3%AD-a-359-quil%C3%B4metros-de-campo-grande-enfrenta-os-impactos-da/1727863042463759/",
-     "publicado_rss": "2026-12-15T17:09:03+00:00",
-     "visto_em": "2026-12-15T15:00:07-03:00",
-     "evidencia": "Com a BR-163 encoberta pelas águas, moradores passaram a utilizar barcos como alternativa para atravessar a região alagada e manter a comunicação com municípios vizinhos."
-    },
-    {
-     "titulo": "Naviraí deixa o isolamento após liberação da Motiva Pantanal de trechos da BR-163",
-     "veiculo": "Região News",
-     "url": "https://www.regiaonews.com.br/transito/navirai-deixa-o-isolamento-apos-liberacao-da-motiva-pantanal-de-trechos-da-br-163",
-     "publicado_rss": "2026-12-15T11:39:00+00:00",
-     "visto_em": "2026-12-15T10:30:06-03:00",
-     "evidencia": "A situação continua crítica na saída sul de Naviraí, em direção a Itaquiraí, onde o transbordamento do Rio Amambai mantém trechos da BR-163 submersos."
-    },
-    {
-     "titulo": "Dilúvio: Chuva causa novo bloqueio na BR-163 e volta a isolar Naviraí",
-     "veiculo": "Ponta Porã Informa",
-     "url": "https://www.pontaporainforma.com.br/chuva-causa-novo-bloqueio-na-br-163-e-volta-a-isolar-navirai/",
-     "publicado_rss": "2026-12-15T13:23:39+00:00",
-     "visto_em": "2026-12-15T10:30:06-03:00",
-     "evidencia": "Com a BR-163 novamente bloqueada e a MS-489 fechada para caminhões, Naviraí volta a enfrentar o risco de desabastecimento, já que a MS-141 e a chamada Estrada da Balsinha, outras vias de acesso, também estão interditadas para por conta das chuvas sem precedentes que atingiram a região desde sexta-feira (11)"
-    },
-    {
-     "titulo": "Chuvas travam rodovias no sul e deixam desabrigados no oeste",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/15/chuvas-travam-rodovias-no-sul-e-deixam-desabrigados-no-oeste.html",
-     "publicado_rss": "2026-12-15T11:51:00+00:00",
-     "visto_em": "2026-12-15T09:00:07-03:00",
-     "evidencia": "Além de Naviraí, Miranda é outra cidade que sofre com o alto volume de chuva."
-    },
-    {
-     "titulo": "Naviraí sai do isolamento, mas BR-163 segue debaixo d’água ao sul",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/14/navirai-sai-do-isolamento-mas-br-163-segue-debaixo-dagua-ao-sul.html",
-     "publicado_rss": "2026-12-14T23:28:00+00:00",
-     "visto_em": "2026-12-14T21:00:06-03:00",
-     "evidencia": "Trecho da BR-163 permanece submerso pelas águas do Rio Amambai, em Naviraí, e segue sem previsão de reabertura."
-    },
-    {
-     "titulo": "BR-163 é liberada em Juti e Caarapó, e Naviraí sai do isolamento",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/14/br-163-e-liberada-em-juti-e-caarapo-e-navirai-sai-do-isolamento.html",
-     "publicado_rss": "2026-12-14T23:09:00+00:00",
-     "visto_em": "2026-12-14T20:30:06-03:00",
-     "evidencia": "As pontes sobre o Rio Amambai e suas várzeas continuam embaixo d'água, e não há previsão de liberação desse trecho."
-    },
-    {
-     "titulo": "Com acessos parcialmente comprometidos, Naviraí enfrenta risco de desabastecimento",
-     "veiculo": "Região News",
-     "url": "https://www.regiaonews.com.br/geral/com-acessos-parcialmente-comprometidos-navirai-enfrenta-risco-de-desabastecimento",
-     "publicado_rss": "2026-12-14T20:28:00+00:00",
-     "visto_em": "2026-12-14T18:30:07-03:00",
-     "evidencia": "Rio Amambai continuava subindo nesta segunda-feira e unça estrada de acesso, a MS-489, não permitia a passagem de caminhões."
-    },
-    {
-     "titulo": "Com a BR-163 debaixo d'água, Naviraí depende de desvio de 100 km e teme falta de produtos",
-     "veiculo": "Jornal O Sul-Mato-Grossense",
-     "url": "https://osulmatogrossense.com.br/noticia/41403/com-a-br-163-debaixo-d-agua-navirai-depende-de-desvio-de-100-km-e-teme-falta-de-produtos",
-     "publicado_rss": "2026-12-14T20:32:51+00:00",
-     "visto_em": "2026-12-14T18:00:06-03:00",
-     "evidencia": "Desde sábado (12), a cheia do Rio Amambai cobre a BR-163 no km 117."
-    },
-    {
-     "titulo": "Mais um rio pode transbordar na BR-163 em MS; concessionária monitora",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/14/mais-um-rio-pode-transbordar-na-br-163-em-ms-concessionaria-monitora.html",
-     "publicado_rss": "2026-12-14T20:39:00+00:00",
-     "visto_em": "2026-12-14T18:00:06-03:00",
-     "evidencia": "O Rio Amambai e outras duas vazantes transbordaram nas três pontes do complexo e também nos aterros construídos sobre as várzeas do rio."
-    },
-    {
-     "titulo": "Com nível do Rio Amambai em elevação, BR-163 segue bloqueada em Naviraí",
-     "veiculo": "A Gazeta News",
-     "url": "https://www.agazetanews.com.br/2026/12/14/com-nivel-do-rio-amambai-em-elevacao-br-163-segue-bloqueada-em-navirai/",
-     "publicado_rss": "2026-12-14T20:53:15+00:00",
-     "visto_em": "2026-12-14T18:00:06-03:00",
-     "evidencia": "Em alguns trechos, a rodovia está com mais de um metro de água sobre a pista e, por volta das 15 horas desta segunda-feira, o nível já atingia a cabeceira da terceira ponte."
-    },
-    {
-     "titulo": "Governo de MS mobiliza kits de emergência para vítimas das chuvas",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/14/governo-de-ms-mobiliza-kits-de-emergencia-para-vitimas-das-chuvas.html",
-     "publicado_rss": "2026-12-14T20:23:00+00:00",
-     "visto_em": "2026-12-14T17:30:07-03:00",
-     "evidencia": "Em Naviraí, município com aproximadamente 53,3 mil habitantes, o transbordamento do Rio Amambai e os danos na BR-163 e na MS-141 deixaram a cidade praticamente isolada."
-    },
-    {
-     "titulo": "Naviraí enfrenta risco de desabastecimento após cheia do Rio Amambai",
-     "veiculo": "Ponta Porã Informa",
-     "url": "https://www.pontaporainforma.com.br/navirai-enfrenta-risco-de-esgotamento/",
-     "publicado_rss": "2026-12-14T19:30:00+00:00",
-     "visto_em": "2026-12-14T17:00:06-03:00",
-     "evidencia": "Com acesso somente para veículos leves desde o último sábado, os cerca de 53 mil moradores da cidade de Naviraí, no sul de Mato Grosso do Sul, correm sério risco de sofrer desabastecimento ao longo desta semana"
-    },
-    {
-     "titulo": "Rio Amambai continua subindo e agrava situação da BR-163 em Naviraí",
-     "veiculo": "Fátima News",
-     "url": "https://www.fatimanews.com.br/cidades/rio-amambai-continua-subindo-e-agrava-situacao-da-br-163-em-navirai/1008847/",
-     "publicado_rss": "2026-12-14T18:19:29+00:00",
-     "visto_em": "2026-12-14T15:30:06-03:00",
-     "evidencia": "em alguns trechos a rodovia está mais de um metro sob a água e por volta das 10 horas desta segunda-feira o nível já atingia a cabeceira da terceira ponte."
-    },
-    {
-     "titulo": "Parcialmente isolada, Naviraí vive temor do desabastecimento",
-     "veiculo": "Fátima News",
-     "url": "https://www.fatimanews.com.br/cidades/parcialmente-isolada-navirai-vive-temor-do-desabastecimento/1008875/",
-     "publicado_rss": "2026-12-14T17:57:51+00:00",
-     "visto_em": "2026-12-14T15:00:06-03:00",
-     "evidencia": "Com acesso somente para veículos leves desde o último sábado, os cerca de 53 mil moradores da cidade de Naviraí, no sul de Mato Grosso do Sul, correm sério risco de sofrer desabastecimento ao longo desta semana"
-    },
-    {
-     "titulo": "Obras emergenciais na BR-163 avançam para a liberação da pista",
-     "veiculo": "MS em Foco",
-     "url": "https://msemfoco.com.br/noticia/7173/obras-emergenciais-na-br-163-avancam-para-a-liberacao-da-pistan",
-     "publicado_rss": "2026-12-14T16:05:00+00:00",
-     "visto_em": "2026-12-14T14:30:06-03:00",
-     "evidencia": "O volume de chuva causou erosão no pavimento nos dois sentidos e manteve a pista alagada, agravada pela elevação do nível do Rio Amambai, que invadiu a rodovia no km 116."
-    },
-    {
-     "titulo": "Com previsão de chuva recorde, MS tem 12 interdições totais e cinco pontos de atenção",
-     "veiculo": "O Jacaré",
-     "url": "https://www.ojacare.com.br/2026/12/14/com-previsao-de-chuva-recorde-ms-tem-12-interdicoes-totais-e-cinco-pontos-de-atencao/",
-     "publicado_rss": "2026-12-14T14:24:15+00:00",
-     "visto_em": "2026-12-14T13:00:05-03:00",
-     "evidencia": "Ao todo, 22 cidades do Estado possuem decretos de situação de emergência por conta de estragos provocados pelas chuvas das últimas semanas."
-    },
-    {
-     "titulo": "Temporais isolam cidades, destroem estradas e colocam Mato Grosso do Sul em alerta",
-     "veiculo": "Portal Água Clara MS",
-     "url": "https://www.aguaclarams.com.br/artigo/temporais-isolam-cidades-destroem-estradas-e-colocam-mato-grosso-do-sul-em-alerta",
-     "publicado_rss": "2026-12-14T12:44:42+00:00",
-     "visto_em": "2026-12-14T10:00:05-03:00",
-     "evidencia": "Neste domingo (13), Naviraí chegou a ficar completamente isolada por via terrestre."
-    },
-    {
-     "titulo": "Motorista se arrisca na travessia em trecho alagado da BR-163 entre Naviraí e Itaquiraí (Vídeo)",
-     "veiculo": "TáNaMídia Naviraí",
-     "url": "https://www.tanamidianavirai.com.br/noticia/66470/motorista-se-arrisca-na-travessia-em-trecho-alagado-da-br-163-entre-navirai-e-itaquirai-video",
-     "publicado_rss": "2026-12-13T20:30:00+00:00",
-     "visto_em": "2026-12-13T18:00:06-03:00",
-     "evidencia": "a cheia do Rio Amambai fez com que as águas avançassem sobre a pista, formando uma lâmina d'água barrenta e com forte correnteza."
-    },
-    {
-     "titulo": "Pacientes são transferidos de avião após chuva destruir rodovias e isolar cidade de MS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/pacientes-sao-transferidos-de-aviao-apos-chuva-destruir-rodovias-e-isolar-cidade-de-ms.ghtml",
-     "publicado_rss": "2026-12-13T17:16:38+00:00",
-     "visto_em": "2026-12-13T14:30:07-03:00",
-     "evidencia": "Dois pacientes que estavam internados no hospital de Naviraí, no sul de Mato Grosso do Sul, foram transferidos de avião para outras unidades de saúde do estado neste domingo (13)."
-    },
-    {
-     "titulo": "Fortes chuvas causam alagamentos e interditam totalmente quatro trechos da BR-163 em MS",
-     "veiculo": "Hoje Cidades",
-     "url": "https://hojecidades.com.br/fortes-chuvas-causam-alagamentos-e-interditam-totalmente-quatro-trechos-da-br-163-em-ms/",
-     "publicado_rss": "2026-12-12T18:51:13+00:00",
-     "visto_em": "2026-12-12T16:00:06-03:00",
-     "evidencia": "O trânsito na BR-163 está totalmente interditado em quatro pontos da região sul de Mato Grosso do Sul devido a alagamentos provocados pelas fortes chuvas."
-    },
-    {
-     "titulo": "Estrada NV-28 é interditada em Naviraí depois que chuva rompe aterro na zona rural",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/navirai-estrada-nv-28-interditada-chuva-aterro/",
-     "publicado_rss": "2026-12-10T10:09:10+00:00",
-     "visto_em": "2026-12-10T07:30:05-03:00",
-     "evidencia": "A enxurrada rompeu o aterro da pista no trecho entre as fazendas Novo Rumo e Santa Umbelina, abriu uma cratera e danificou as tubulações de drenagem."
-    }
-   ]
-  },
-  {
-   "id": "979bc66ad69e",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Paraná alaga área do bairro Jupiá em Três Lagoas (MS)",
-   "resumo": "A cheia do Rio Paraná alagou áreas de lazer às margens do bairro Jupiá, em Três Lagoas, com postes e bancos parcialmente submersos. A UHE Jupiá liberava cerca de 12,5 milhões de litros por segundo ao meio-dia de 18/12, quase o dobro de 14/12, com o reservatório dentro dos limites operacionais, segundo a CTG Brasil.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Três Lagoas",
-   "uf": "MS",
-   "cod_ibge": "5008305",
-   "lat": -20.4389,
-   "lon": -52.2112,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Paraná",
-   "data_evento": "2026-12-18",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-18T18:30:07-03:00",
-   "atualizado_em": "2026-12-18T18:33:51-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Rio Paraná sobe e alaga ponto turístico da 3ª maior cidade de MS",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/18/rio-parana-sobe-e-alaga-ponto-turistico-da-3a-maior-cidade-de-ms.html",
-     "publicado_rss": "2026-12-18T21:04:00+00:00",
-     "visto_em": "2026-12-18T18:30:07-03:00",
-     "evidencia": "Em meio às fortes chuvas que castigam Mato Grosso do Sul, as águas do Rio Paraná avançam sobre áreas às margens do rio em Três Lagoas, terceira maior cidade do Estado."
     }
    ]
   },
@@ -25011,48 +24590,48 @@
   ]
  },
  "contagem": {
-  "publicados": 139,
+  "publicados": 136,
   "em_acompanhamento": 22,
   "aguardando": 32
  },
  "rodada": {
-  "ultima_rodada": "2026-12-21T18:00:09-03:00",
-  "janela_horas": 2,
+  "ultima_rodada": "2026-12-21T18:30:07-03:00",
+  "janela_horas": 3,
   "coleta": {
-   "janela_horas": 2,
+   "janela_horas": 3,
    "buscas": 38,
-   "itens_brutos": 146,
-   "itens_unicos": 104,
+   "itens_brutos": 203,
+   "itens_unicos": 154,
    "completa": false,
-   "novos": 26,
-   "descartes_filtro": 11
+   "novos": 21,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
-   "na_fila": 26,
+   "na_fila": 21,
    "passaram_passo1": 18,
    "lidas_passo2": 18,
    "eventos_extraidos": 17,
-   "eventos_decididos": 6,
-   "fora_do_lote": 0,
-   "espera_lote_s": 84,
+   "eventos_decididos": 3,
+   "fora_do_lote": 1,
+   "espera_lote_s": 115,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.027119,
-   "chamadas": 24,
+   "custo_rodada_usd": 0.037349,
+   "chamadas": 22,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.010673,
-    "claude-sonnet-5-5": 0.016446
+    "claude-haiku-5-5": 0.009238,
+    "claude-sonnet-5-5": 0.028111
    }
   },
   "avisos": [
-   "busca 'estiagem \"situação de emergência\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "busca '\"nível do rio\" alerta': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ]
  },
  "custo": {
-  "hoje_usd": 0.9928,
-  "mes_usd": 22.2186,
+  "hoje_usd": 1.0302,
+  "mes_usd": 22.2559,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
