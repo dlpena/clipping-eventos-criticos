@@ -13,6 +13,7 @@ descarta fica em data/descartes.json com o motivo, para a falha da triagem não 
 
 import json
 import re
+import time
 
 import anthropic
 from rapidfuzz import fuzz
@@ -20,6 +21,8 @@ from rapidfuzz import fuzz
 from .config import CONFIG, DADOS, agora, gravar_json, ler_json, ler_yaml, sem_acento
 
 ARQ_CUSTO = DADOS / "custo.json"
+INTERVALO_LOTE_S = 10        # de quanto em quanto tempo se pergunta se o lote terminou
+ESPERA_CANCELAMENTO_S = 60   # lote cancelado por demora: tempo para ele encerrar e entregar o que já fez
 SECOES = ["agua_barragens", "desastres", "abastecimento_energia"]
 TIPOS = ["cheia_inundacao", "seca_estiagem", "barragem", "usina_hidreletrica", "deslizamento",
          "enxurrada_alagamento", "decreto_emergencia_calamidade", "alerta_oficial", "falta_de_agua",
@@ -171,19 +174,24 @@ class Custo:
         if self.gasto_mes() >= self.cfg["orcamento_mensal_usd"]:
             raise OrcamentoEsgotado(f"teto mensal de US$ {self.cfg['orcamento_mensal_usd']:.2f} atingido")
 
-    def somar(self, modelo: str, usage) -> None:
+    def somar(self, modelo: str, usage, fator: float = 1.0) -> None:
+        """fator: 0,5 para o que foi processado em lote, que a API cobra pela metade."""
         p = self.cfg["precos"].get(modelo)
         if not p:
             return
+        # A escrita de cache de 1 hora custa mais que a de 5 minutos; a API informa as duas separadas.
+        escrita = getattr(usage, "cache_creation_input_tokens", 0) or 0
+        escrita_1h = getattr(getattr(usage, "cache_creation", None), "ephemeral_1h_input_tokens", 0) or 0
         usd = (
             (usage.input_tokens or 0) * p["entrada"]
             + (usage.output_tokens or 0) * p["saida"]
             + (getattr(usage, "cache_read_input_tokens", 0) or 0) * p["cache_leitura"]
-            + (getattr(usage, "cache_creation_input_tokens", 0) or 0) * p["cache_escrita"]
-        ) / 1_000_000
+            + (escrita - escrita_1h) * p["cache_escrita"]
+            + escrita_1h * p["cache_escrita_1h"]
+        ) / 1_000_000 * fator
         tokens = {"entrada": usage.input_tokens or 0, "saida": usage.output_tokens or 0,
                   "cache_leitura": getattr(usage, "cache_read_input_tokens", 0) or 0,
-                  "cache_escrita": getattr(usage, "cache_creation_input_tokens", 0) or 0}
+                  "cache_escrita": escrita, "cache_escrita_1h": escrita_1h}
         dia = self._hoje()
         if self.teste:
             dia = dia.setdefault("teste", {"usd": 0.0, "chamadas": 0, "por_modelo": {}})
@@ -210,21 +218,26 @@ class Triagem:
         self.orcamento_esgotado: str | None = None
         self._fallback_servidor = True
 
+    def _pedido(self, passo: str, papel: str, usuario: str, esquema: dict, max_tokens: int,
+                sistema: str | None = None) -> dict:
+        """O corpo da chamada, igual no envio direto e no lote."""
+        cfg = self.cfg[passo]
+        return dict(
+            model=cfg["modelo"], max_tokens=max_tokens,
+            system=[{"type": "text", "text": sistema or PAPEL + self.rubrica + "\n\n" + papel,
+                     "cache_control": {"type": "ephemeral", "ttl": self.cfg.get("cache_duracao", "5m")}}],
+            messages=[{"role": "user", "content": usuario}],
+            output_config={"effort": cfg.get("esforco", "low"),
+                           "format": {"type": "json_schema", "schema": esquema}},
+        )
+
     def _chamar(self, passo: str, papel: str, usuario: str, esquema: dict, max_tokens: int,
                 sistema: str | None = None) -> dict | None:
         """Uma chamada com saída estruturada. Devolve o dict, ou None em recusa, corte ou erro da API.
         'sistema' troca a instrução inteira (papel e rubrica de eventos) por outra."""
         self.custo.conferir()
-        cfg = self.cfg[passo]
-        modelo = cfg["modelo"]
-        comum = dict(
-            model=modelo, max_tokens=max_tokens,
-            system=[{"type": "text", "text": sistema or PAPEL + self.rubrica + "\n\n" + papel,
-                     "cache_control": {"type": "ephemeral"}}],
-            messages=[{"role": "user", "content": usuario}],
-            output_config={"effort": cfg.get("esforco", "low"),
-                           "format": {"type": "json_schema", "schema": esquema}},
-        )
+        comum = self._pedido(passo, papel, usuario, esquema, max_tokens, sistema)
+        modelo = comum["model"]
         try:
             # O Sonnet 5.5 pode recusar por classificador de segurança; o fallback do servidor refaz a
             # chamada em outro modelo. O Haiku 5.5 não tem esse recurso.
@@ -307,6 +320,58 @@ class Triagem:
 
     # Passo 3 ---------------------------------------------------------------------------------------
     def passo3(self, evento: dict, noticias: list[dict], abertos: list[dict] | None = None) -> dict | None:
+        r = self._chamar("passo3_confirmacao", PAPEL_PASSO3, self._usuario_passo3(evento, noticias, abertos),
+                         ESQUEMA_PASSO3, 4000)
+        return None if r is None else self._ajustar_passo3(r, abertos)
+
+    def passo3_lote(self, casos: list[tuple[dict, list[dict], list[dict]]], espera_s: float) -> dict[str, dict]:
+        """Decide vários eventos num lote da API, pela metade do preço. Mesmo pedido do envio direto, sem o
+        fallback do servidor, que o lote não aceita. Devolve {id do evento: decisão} só do que voltou bem em até
+        'espera_s' segundos; o que faltar (demora, erro, recusa) quem chamou decide pelo envio direto."""
+        self.custo.conferir()
+        pedidos = [{"custom_id": ev["id"],
+                    "params": self._pedido("passo3_confirmacao", PAPEL_PASSO3, self._usuario_passo3(ev, ns, ab),
+                                           ESQUEMA_PASSO3, 4000)} for ev, ns, ab in casos]
+        abertos = {ev["id"]: ab for ev, _, ab in casos}
+        lotes = self.cliente.messages.batches
+        try:
+            lote = lotes.create(requests=pedidos)
+            lote = self._esperar_lote(lote, espera_s)
+            if lote.processing_status != "ended":
+                # O que ainda não foi processado é cancelado sem cobrança; o que já saiu é aproveitado.
+                lote = self._esperar_lote(lotes.cancel(lote.id), ESPERA_CANCELAMENTO_S)
+            resultados = list(lotes.results(lote.id)) if lote.processing_status == "ended" else []
+        except anthropic.APIError as e:
+            self.falhas.append(f"passo3_confirmacao: lote falhou ({str(e)[:120]}); decisão pelo envio direto")
+            return {}
+        saida = {}
+        for x in resultados:
+            if x.result.type != "succeeded":
+                continue
+            m = x.result.message
+            modelo = self.cfg["passo3_confirmacao"]["modelo"]
+            self.custo.somar(m.model if m.model in self.cfg["precos"] else modelo, m.usage, fator=0.5)
+            if m.stop_reason != "end_turn":
+                continue
+            try:
+                r = json.loads(next((b.text for b in m.content if b.type == "text"), ""))
+            except ValueError:
+                continue
+            saida[x.custom_id] = self._ajustar_passo3(r, abertos[x.custom_id])
+        return saida
+
+    def _esperar_lote(self, lote, segundos: float):
+        prazo = time.monotonic() + segundos
+        while lote.processing_status != "ended" and time.monotonic() < prazo:
+            time.sleep(INTERVALO_LOTE_S)
+            try:
+                lote = self.cliente.messages.batches.retrieve(lote.id)
+            except anthropic.APIConnectionError:  # queda passageira da rede: o lote segue na API
+                continue
+        return lote
+
+    @staticmethod
+    def _usuario_passo3(evento: dict, noticias: list[dict], abertos: list[dict] | None) -> str:
         blocos = []
         for n in noticias[:3]:
             corpo = (n.get("texto") or "")[:6000] or f"(texto indisponível) {n.get('trecho', '')}"
@@ -318,17 +383,18 @@ class Triagem:
         lista = "\n".join(
             f"{n}. {a['titulo']} | {a.get('municipio') or 'sem município'} | {a.get('data_evento') or 'sem data'} | "
             f"{a['resumo'][:200]}" for n, a in enumerate(abertos or [], 1)) or "(nenhum)"
-        usuario = (f"Hoje é {agora():%d/%m/%Y}.\nFicha do primeiro leitor:\n"
-                   f"{json.dumps(ficha, ensure_ascii=False, indent=1)}\n\n"
-                   f"Eventos já publicados no mesmo estado:\n{lista}\n\n"
-                   + "\n\n".join(f"<noticia>\n{b}\n</noticia>" for b in blocos))
-        r = self._chamar("passo3_confirmacao", PAPEL_PASSO3, usuario, ESQUEMA_PASSO3, 4000)
-        if r is not None:
-            r["gravidade"] = max(1, min(5, int(r["gravidade"])))
-            n = int(r.get("mesmo_evento_que") or 0)
-            r["mesmo_evento_que"] = n if 1 <= n <= len(abertos or []) else 0
-            for campo in ("titulo", "resumo"):  # o modelo às vezes deixa uma chave solta no fim do texto
-                r[campo] = r[campo].strip().rstrip("}").strip()
+        return (f"Hoje é {agora():%d/%m/%Y}.\nFicha do primeiro leitor:\n"
+                f"{json.dumps(ficha, ensure_ascii=False, indent=1)}\n\n"
+                f"Eventos já publicados no mesmo estado:\n{lista}\n\n"
+                + "\n\n".join(f"<noticia>\n{b}\n</noticia>" for b in blocos))
+
+    @staticmethod
+    def _ajustar_passo3(r: dict, abertos: list[dict] | None) -> dict:
+        r["gravidade"] = max(1, min(5, int(r["gravidade"])))
+        n = int(r.get("mesmo_evento_que") or 0)
+        r["mesmo_evento_que"] = n if 1 <= n <= len(abertos or []) else 0
+        for campo in ("titulo", "resumo"):  # o modelo às vezes deixa uma chave solta no fim do texto
+            r[campo] = r[campo].strip().rstrip("}").strip()
         return r
 
 

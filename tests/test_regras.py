@@ -1,9 +1,11 @@
 """Testes das travas de código: trecho literal, escalada de gravidade, localização e filtro."""
 
+import types
 import unittest
+from unittest import mock
 
-from clipping import geo
-from clipping.config import sem_acento
+from clipping import geo, triagem
+from clipping.config import ler_yaml, sem_acento
 from clipping.triagem import evidencia_confere, gravidade_por_regra
 
 TEXTO = ("A Defesa Civil de Além Paraíba informou nesta quinta-feira que o rio Paraíba do Sul atingiu "
@@ -99,6 +101,34 @@ class Localizacao(unittest.TestCase):
 class Texto(unittest.TestCase):
     def test_sem_acento(self):
         self.assertEqual(sem_acento("  Inundação   em SÃO Paulo "), "inundacao em sao paulo")
+
+
+class Cache(unittest.TestCase):
+    """Instrução fixa guardada por 1 hora: o pedido leva a duração e a conta usa o preço de cada escrita."""
+
+    def test_preco_da_escrita_de_1_hora_e_de_5_minutos(self):
+        with mock.patch.object(triagem, "ler_json", lambda *a: {"dias": {}}):
+            c = triagem.Custo(ler_yaml("modelos.yml"))
+        uso = types.SimpleNamespace(input_tokens=0, output_tokens=0, cache_read_input_tokens=1_000_000,
+                                    cache_creation_input_tokens=3_000_000,
+                                    cache_creation=types.SimpleNamespace(ephemeral_1h_input_tokens=1_000_000,
+                                                                         ephemeral_5m_input_tokens=2_000_000))
+        c.somar("claude-sonnet-5-5", uso)
+        self.assertAlmostEqual(c.rodada["usd"], 0.10 + 2 * 2.50 + 4.00)
+
+    def test_pedido_leva_a_duracao_do_cache(self):
+        pedidos = []
+
+        def criar(**kw):
+            pedidos.append(kw)
+            uso = types.SimpleNamespace(input_tokens=1, output_tokens=1, cache_read_input_tokens=0,
+                                        cache_creation_input_tokens=0)
+            return types.SimpleNamespace(model=kw["model"], usage=uso, stop_reason="end_turn",
+                                         content=[types.SimpleNamespace(type="text", text="{}")])
+
+        cliente = types.SimpleNamespace(messages=types.SimpleNamespace(create=criar))
+        triagem.Triagem(cliente, teste=True)._chamar("passo2_texto", "papel", "texto", {}, 100)
+        self.assertEqual(pedidos[0]["system"][0]["cache_control"], {"type": "ephemeral", "ttl": "1h"})
 
 
 if __name__ == "__main__":

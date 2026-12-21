@@ -13,6 +13,7 @@ volta ao Claude; o que não deu para triar (teto de custo, erro da API, --limite
 
 import argparse
 import sys
+import time
 
 from dotenv import load_dotenv
 
@@ -20,6 +21,8 @@ from . import agrupa, ana, caso, coleta, filtro, geo, publica, texto, triagem
 from .config import RAIZ, agora, gravar_json, ler_json, ler_yaml
 
 GRAVIDADE_MINIMA_PAGINA = publica.GRAVIDADE_MINIMA_PAGINA
+ESPERA_MINIMA_LOTE_S = 60       # com menos tempo que isso não vale abrir um lote (em 21/12/2026 levavam 70 a 90 s)
+LIMITE_ANTES_DO_FIM_S = 18 * 60  # a rodada local é derrubada aos 25 min: o lote não espera além dos 18
 
 
 def _noticias_do_evento(ev: dict, textos: dict) -> list[dict]:
@@ -33,24 +36,36 @@ def _noticias_do_evento(ev: dict, textos: dict) -> list[dict]:
     return saida
 
 
-def _decidir(ev: dict, tri, textos: dict, descartes: list[dict], eventos: list[dict]) -> None:
-    """Aplica as travas de código e, passando por elas, pede a decisão do passo 3."""
+def _precisa_do_passo3(ev: dict, tri) -> bool:
+    """Aplica as travas de código. Falso quando elas já definem o status do evento."""
     r = agrupa.resumo_fontes(ev)
     if ev["gravidade"] < GRAVIDADE_MINIMA_PAGINA:
         ev["status"] = "monitorar"
-        return
+        return False
     if r["com_evidencia"] == 0:
         ev["status"] = "barrado: trecho citado não foi encontrado no texto"
-        return
+        return False
     if r["com_texto"] == 0 and r["fonte_unica"]:
         ev["status"] = "aguardando segunda fonte"  # só título e trecho, de um veículo só
-        return
+        return False
     if ev["gravidade"] < tri.cfg["passo3_confirmacao"].get("gravidade_minima", 3):
         ev["status"] = "publicado"  # abaixo do corte da confirmação: vale a leitura do passo 2
+        return False
+    return True
+
+
+def _abertos(ev: dict, eventos: list[dict]) -> list[dict]:
+    """Eventos já publicados no mesmo estado, para o passo 3 dizer se é o mesmo acontecimento."""
+    return [e for e in eventos if e is not ev and e["status"] == "publicado"
+            and e.get("uf") and e["uf"] == ev.get("uf")][:15]
+
+
+def _decidir(ev: dict, tri, textos: dict, descartes: list[dict], eventos: list[dict]) -> None:
+    """Travas de código e, passando por elas, a decisão do passo 3 pelo envio direto."""
+    if not _precisa_do_passo3(ev, tri):
         return
+    abertos = _abertos(ev, eventos)
     try:
-        abertos = [e for e in eventos if e is not ev and e["status"] == "publicado"
-                   and e.get("uf") and e["uf"] == ev.get("uf")][:15]
         d = tri.passo3(ev, _noticias_do_evento(ev, textos), abertos)
     except triagem.OrcamentoEsgotado as e:  # o evento espera a próxima rodada
         ev["status"] = "aguardando confirmação"
@@ -59,6 +74,45 @@ def _decidir(ev: dict, tri, textos: dict, descartes: list[dict], eventos: list[d
     if d is None:
         ev["status"] = "aguardando confirmação"
         return
+    _aplicar_decisao(ev, d, abertos, descartes)
+
+
+def _decidir_em_lote(fila: list[dict], tri, textos: dict, descartes: list[dict], eventos: list[dict],
+                     prazo: float, pronto) -> list[dict]:
+    """Decide a fila em lotes, pela metade do preço, até o instante 'prazo'. Devolve o que sobrou para o envio
+    direto. Cada lote leva um evento por estado: o seguinte do mesmo estado espera a decisão do anterior, para
+    o passo 3 poder reconhecer que é o mesmo acontecimento. 'pronto' é chamado a cada evento resolvido."""
+    sobra, fila = [], list(fila)
+    while fila and prazo - time.monotonic() >= ESPERA_MINIMA_LOTE_S:
+        vez, depois, estados = [], [], set()
+        for ev in fila:
+            if ev.get("uf") and ev["uf"] in estados:
+                depois.append(ev)
+                continue
+            if not _precisa_do_passo3(ev, tri):
+                pronto(ev)
+                continue
+            estados.add(ev.get("uf"))
+            vez.append((ev, _noticias_do_evento(ev, textos), _abertos(ev, eventos)))
+        fila = depois
+        if not vez:
+            continue
+        try:
+            decisoes = tri.passo3_lote(vez, prazo - time.monotonic())
+        except triagem.OrcamentoEsgotado:  # o envio direto registra o teto e deixa os eventos na espera
+            return sobra + [ev for ev, _, _ in vez] + fila
+        for ev, _, abertos in vez:
+            if ev["id"] in decisoes:
+                _aplicar_decisao(ev, decisoes[ev["id"]], abertos, descartes)
+                pronto(ev)
+            else:
+                sobra.append(ev)
+        if not decisoes:  # lote com problema: não insiste nesta rodada
+            break
+    return sobra + fila
+
+
+def _aplicar_decisao(ev: dict, d: dict, abertos: list[dict], descartes: list[dict]) -> None:
     ev["confirmacao"] = {"em": agora().isoformat(timespec="seconds"), "publicar": d["publicar"],
                          "motivo": d["motivo"], "gravidade_primeiro_leitor": ev["gravidade"]}
     if d.get("mesmo_evento_que"):  # mesmo acontecimento de um evento já publicado: as fontes se somam a ele
@@ -163,10 +217,29 @@ def rodar(args) -> int:
                 ev["a_confirmar"] = True
 
         salvar_parcial(pendentes)
-        for ev in a_confirmar.values():
-            _decidir(ev, tri, textos, descartes, eventos)
+
+        def pronto(ev: dict) -> None:
             ev.pop("a_confirmar", None)
             salvar_parcial(pendentes)
+
+        # Os mais graves são decididos na hora; os demais vão em lote e, se ele demorar, também na hora.
+        cfg_lote = cfg["passo3_confirmacao"].get("lote") or {}
+        corte = cfg_lote.get("gravidade_maxima", 4) if cfg_lote.get("ativo") else 0
+        fila_direta = [e for e in a_confirmar.values() if e["gravidade"] > corte]
+        fila_lote = [e for e in a_confirmar.values() if e["gravidade"] <= corte]
+        for ev in fila_direta:
+            _decidir(ev, tri, textos, descartes, eventos)
+            pronto(ev)
+        sobra = fila_lote
+        inicio_lote = time.monotonic()
+        if corte:
+            limite = min(cfg_lote.get("espera_max_min", 10) * 60,
+                         LIMITE_ANTES_DO_FIM_S - (agora() - inicio).total_seconds())
+            sobra = _decidir_em_lote(fila_lote, tri, textos, descartes, eventos, inicio_lote + limite, pronto)
+        espera_lote = round(time.monotonic() - inicio_lote)
+        for ev in sobra:
+            _decidir(ev, tri, textos, descartes, eventos)
+            pronto(ev)
 
         tri.custo.gravar()
         if tri.orcamento_esgotado:
@@ -174,7 +247,8 @@ def rodar(args) -> int:
         avisos += tri.falhas
         res_tri = {"executada": True, "na_fila": len(agora_fila), "passaram_passo1": len(seguem),
                    "lidas_passo2": n_extraidas, "eventos_extraidos": n_evento,
-                   "eventos_decididos": len(a_confirmar), "pendentes": len(pendentes), "ana_na_midia": n_ana,
+                   "eventos_decididos": len(a_confirmar),
+                   "fora_do_lote": len(fila_direta) + len(sobra), "espera_lote_s": espera_lote, "pendentes": len(pendentes), "ana_na_midia": n_ana,
                    "caso": n_caso,
                    "custo_rodada_usd": tri.custo.rodada["usd"], "chamadas": tri.custo.rodada["chamadas"],
                    "custo_por_modelo_usd": tri.custo.rodada["por_modelo"]}

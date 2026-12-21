@@ -38,8 +38,31 @@ class ClienteFalso:
 
     def __init__(self, passo2: dict, passo3: dict):
         self.passo2, self.passo3, self.chamadas = passo2, passo3, []
-        self.messages = types.SimpleNamespace(create=self._create)
+        self.lotes, self.lote_trava, self.lote_perde = [], False, set()
+        lote = types.SimpleNamespace(create=self._lote_criar, retrieve=self._lote_ver, cancel=self._lote_cancelar,
+                                     results=lambda _id: self.resultados)
+        self.messages = types.SimpleNamespace(create=self._create, batches=lote)
         self.beta = types.SimpleNamespace(messages=types.SimpleNamespace(create=self._create))
+
+    # Lote falso: termina na hora. lote_trava: só termina ao ser cancelado, sem resultado.
+    # lote_perde: ids (pela ordem no lote) que voltam com erro.
+    def _lote_criar(self, requests):
+        self.lotes.append([r["custom_id"] for r in requests])
+        self.resultados = []
+        for n, r in enumerate(requests):
+            if self.lote_trava or n in self.lote_perde:
+                res = types.SimpleNamespace(type="canceled" if self.lote_trava else "errored")
+            else:
+                res = types.SimpleNamespace(type="succeeded", message=self._create(**r["params"]))
+            self.resultados.append(types.SimpleNamespace(custom_id=r["custom_id"], result=res))
+        return types.SimpleNamespace(id="l1", processing_status="in_progress" if self.lote_trava else "ended")
+
+    def _lote_ver(self, _id):
+        return types.SimpleNamespace(id="l1", processing_status="in_progress")
+
+    def _lote_cancelar(self, _id):
+        self.cancelado = True
+        return types.SimpleNamespace(id="l1", processing_status="ended")
 
     def _create(self, **kw):
         sistema, usuario = kw["system"][0]["text"], kw["messages"][0]["content"]
@@ -282,6 +305,63 @@ class Fluxo(unittest.TestCase):
         self.assertEqual(len(painel["eventos"]), 2)
         eventos = json.loads((self.d / "eventos.json").read_text(encoding="utf-8"))
         self.assertFalse(any(e.get("a_confirmar") for e in eventos))
+
+    def _tres_eventos(self):
+        """Dois eventos em Minas e um no Rio, todos de gravidade 4."""
+        desal = {**IND0, "desabrigados_ou_desalojados": 300}
+        itens = [_item("Rio sobe e desaloja 300 em Além Paraíba", "Jornal A", 1),
+                 _item("Temporal alaga Volta Grande e desaloja famílias", "Jornal B", 2),
+                 _item("Cheia desaloja moradores em Itaperuna", "Jornal C", 3)]
+        return itens, {"Rio sobe": _extr(indicadores=desal),
+                       "Volta Grande": _extr(municipio="Volta Grande", indicadores=desal),
+                       "Itaperuna": _extr(municipio="Itaperuna", uf="RJ", indicadores=desal)}
+
+    def test_lote_leva_um_evento_por_estado_e_custa_a_metade(self):
+        itens, r2 = self._tres_eventos()
+        cliente = ClienteFalso(r2, dict(SIM))
+        painel = self._rodar(itens, cliente)
+        self.assertEqual([len(x) for x in cliente.lotes], [2, 1], "o segundo evento de MG espera o primeiro")
+        self.assertIn("1. T | Além Paraíba", cliente.usuario_passo3, "e recebe a decisão dele na lista do estado")
+        self.assertEqual(len(painel["eventos"]), 3)
+        self.assertEqual(painel["rodada"]["triagem"]["fora_do_lote"], 0)
+        dia = json.loads((self.d / "custo.json").read_text(encoding="utf-8"))["dias"][agora().date().isoformat()]
+        self.assertAlmostEqual(dia["por_modelo"]["claude-sonnet-5-5"], 3 * (1000 * 2 + 200 * 10) / 1e6 / 2, 6)
+
+    def test_evento_de_gravidade_5_nao_espera_o_lote(self):
+        cliente = ClienteFalso({"Rio sobe": _extr(indicadores={**IND0, "mortes": 2})}, {**SIM, "gravidade": 5})
+        painel = self._rodar([_item("Rio sobe e mata dois em Além Paraíba", "Jornal A", 1)], cliente)
+        self.assertEqual((cliente.lotes, len(painel["eventos"])), ([], 1))
+
+    def test_lote_que_demora_e_cancelado_e_a_decisao_sai_na_hora(self):
+        itens, r2 = self._tres_eventos()
+        cliente = ClienteFalso(r2, dict(SIM))
+        cliente.lote_trava = True
+        relogio = iter(range(0, 10**6, 200))
+        with mock.patch.object(triagem.time, "sleep", lambda s: None), \
+             mock.patch.object(triagem.time, "monotonic", lambda: next(relogio)):
+            painel = self._rodar(itens, cliente)
+        self.assertTrue(cliente.cancelado)
+        self.assertEqual((len(painel["eventos"]), painel["rodada"]["triagem"]["fora_do_lote"]), (3, 3))
+
+    def test_item_que_falha_no_lote_e_decidido_na_hora(self):
+        itens, r2 = self._tres_eventos()
+        cliente = ClienteFalso(r2, dict(SIM))
+        cliente.lote_perde = {1}
+        painel = self._rodar(itens, cliente)
+        self.assertEqual(len(painel["eventos"]), 3)
+        self.assertEqual(painel["rodada"]["triagem"]["fora_do_lote"], 1)
+
+    def test_lote_recusado_pela_api_nao_derruba_a_rodada(self):
+        itens, r2 = self._tres_eventos()
+        cliente = ClienteFalso(r2, dict(SIM))
+
+        def recusa(requests):
+            raise triagem.anthropic.APIConnectionError(request=None)
+
+        cliente.messages.batches.create = recusa
+        painel = self._rodar(itens, cliente)
+        self.assertEqual(len(painel["eventos"]), 3)
+        self.assertTrue(any("lote falhou" in a for a in painel["rodada"]["avisos"]))
 
     def test_teto_de_custo_para_a_triagem_e_guarda_pendentes(self):
         (self.d / "custo.json").write_text(json.dumps(

@@ -19,6 +19,7 @@ relógio (cron-job.org, 30 min, 7h às 0h) -> GitHub Actions -> python -m clippi
   5. travas de código                         o trecho tem de existir no texto; indicadores sobem a gravidade
   6. agrupamento                              várias notícias do mesmo evento viram um item
   7. passo 3, Sonnet, uma vez por evento      decide o que é publicado
+                                              gravidade 3 e 4 em lote (metade do preço, até 10 min); 5 na hora
   8. site/dados/painel.json                   o arquivo que a página (a desenhar) vai ler
 ```
 

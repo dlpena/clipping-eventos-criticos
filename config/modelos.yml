@@ -20,6 +20,13 @@ passo3_confirmacao:  # Sonnet, uma vez por evento (não por notícia): decide o 
   # 3 = tudo o que a página mostra é confirmado. 4 = só os graves; os de gravidade 3 seriam publicados
   # pelo Haiku sozinho (mais barato, mais risco de falso positivo).
   gravidade_minima: 3
+  # Em lote a API cobra metade do preço, com o mesmo modelo e o mesmo texto, e responde em alguns minutos.
+  # Teste de 21/12/2026: 24 lotes voltaram em 68 a 91 segundos. A Anthropic não garante o prazo; o que não
+  # voltar em espera_max_min é decidido pelo envio direto. Para desligar: ativo: false.
+  lote:
+    ativo: true
+    gravidade_maxima: 4   # acima disso (gravidade 5) a decisão é na hora
+    espera_max_min: 10    # limite somado da rodada, não de cada lote
 ana_na_midia:        # Haiku, lote de notícias que citam a ANA: diz se a Agência é assunto ou fonte (clipping/ana.py)
   modelo: claude-haiku-5-5
   esforco: low
@@ -27,15 +34,20 @@ caso:                # Haiku, lote de notícias do caso em acompanhamento: diz s
   modelo: claude-haiku-5-5
   esforco: low
 
+# Quanto tempo a instrução fixa (papel e rubrica) fica guardada na API entre as chamadas: "5m" ou "1h".
+# Com rodada a cada 30 minutos, a de 5 minutos vencia entre uma rodada e outra e a instrução era regravada a
+# preço cheio. 21/12/2026: passou para 1 hora; cada leitura renova o prazo. Não muda o que o modelo lê.
+cache_duracao: 1h
+
 # Tetos em dólares. Passou de um deles, a triagem para até o dia (ou o mês) seguinte e a página avisa.
 # 16/12/2026: o Diego subiu o mensal de US$ 40 para 60; o diário acompanha (60 / 31 dias, arredondado).
 orcamento_diario_usd: 2.00
 orcamento_mensal_usd: 60.00
 
-# Preço por milhão de tokens, em US$. Entrada e saída: tabela da skill claude-api (03/11/2026); o Haiku 5.5
-# vale até 100 mil tokens de prompt. Cache de leitura do Sonnet: mesma tabela. Os demais valores de cache
-# foram estimados pela regra geral (leitura 0,1x e escrita 1,25x a entrada).
+# Preço por milhão de tokens, em US$, conferido em 21/12/2026 na tabela oficial
+# (platform.claude.com/docs/en/about-claude/pricing); o Haiku 5.5 vale até 100 mil tokens de prompt.
+# cache_escrita é a de 5 minutos; cache_escrita_1h, a de 1 hora.
 # Usado apenas para somar o gasto; confira com o Console da Anthropic.
 precos:
-  claude-haiku-5-5:  {entrada: 0.10, saida: 0.50, cache_leitura: 0.01, cache_escrita: 0.125}
-  claude-sonnet-5-5: {entrada: 2.00, saida: 10.00, cache_leitura: 0.10, cache_escrita: 2.50}
+  claude-haiku-5-5:  {entrada: 0.10, saida: 0.50, cache_leitura: 0.01, cache_escrita: 0.125, cache_escrita_1h: 0.20}
+  claude-sonnet-5-5: {entrada: 2.00, saida: 10.00, cache_leitura: 0.10, cache_escrita: 2.50, cache_escrita_1h: 4.00}
