@@ -1,5 +1,68 @@
 [
  {
+  "id": "70540fcae404",
+  "chave": "seca|PB|",
+  "secao": "agua_barragens",
+  "tipo_evento": "seca_estiagem",
+  "municipio": null,
+  "uf": "PB",
+  "cod_ibge": null,
+  "lat": -7.0631,
+  "lon": -36.6432,
+  "localizacao": "aproximada (UF)",
+  "corpo_hidrico": null,
+  "data_evento": "2026-11-30",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "situacao_de_emergencia",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "acompanhamento",
+  "resumo": "A Paraíba chegou a 132 cidades em situação de emergência por estiagem, cerca de 60% dos municípios, com novos reconhecimentos da Defesa Civil Nacional. O Monitor de Secas aponta seca em 100% do território paraibano, com seca grave em 65% da área em novembro.",
+  "titulo": "Paraíba chega a 132 municípios em situação de emergência por estiagem",
+  "primeiro_visto_em": "2026-12-21T07:30:07-03:00",
+  "atualizado_em": "2026-12-21T16:35:00-03:00",
+  "fontes": [
+   {
+    "id": "96eccf092b21",
+    "titulo": "Seca grave avança e atinge 65% da Paraíba, aponta Monitor de Secas",
+    "veiculo": "Repórter PB",
+    "site": "https://www.reporterpb.com.br",
+    "url": "https://www.reporterpb.com.br/noticia/gerais/2026/12/21/seca-grave-avanca-e-atinge-65-da-paraiba-aponta-monitor-de-secas/196036.html",
+    "publicado_rss": "2026-12-21T10:10:00+00:00",
+    "visto_em": "2026-12-21T07:30:07-03:00",
+    "evidencia": "Seca grave: subiu de 61% (em outubro) para 65% (em novembro);",
+    "tem_texto": true
+   },
+   {
+    "id": "1bd23a925863",
+    "titulo": "Paraíba tem quase 60% das cidades em situação de emergência por causa da estiagem",
+    "veiculo": "Portal Correio",
+    "site": "https://portalcorreio.com.br",
+    "url": "https://portalcorreio.com.br/paraiba-tem-quase-60-das-cidades-em-situacao-de-emergencia-por-causa-da-estiagem/",
+    "publicado_rss": "2026-12-21T19:22:44+00:00",
+    "visto_em": "2026-12-21T16:30:06-03:00",
+    "evidencia": "Nesta segunda-feira (21), a Paraíba alcançou a marca de 132 cidades em situação de emergência por causa da estiagem.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-21T16:35:56-03:00",
+   "publicar": true,
+   "motivo": "O texto do Portal Correio, de 21/12, relata fato em curso: 132 municípios da Paraíba com situação de emergência por estiagem reconhecida pela Defesa Civil Nacional, com novos reconhecimentos recentes. O Monitor de Secas confirma seca em 100% do território. A data_evento da ficha (30/11) é anterior, mas o reconhecimento é atual. Não há evento publicado no estado para comparar.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
   "id": "0c4f342699bd",
   "chave": "agua|3141801",
   "secao": "abastecimento_energia",
@@ -1247,6 +1310,58 @@
    "publicar": true,
    "motivo": "O decreto de situação de emergência foi publicado em 21/12/2026 e o texto relata danos concretos e em curso: ponte sobre o Rio Iguatemi arrastada com interdição desde 13/12, açudes e barragens rurais rompidos, isolamento terrestre e falhas de energia. É um evento real no Brasil, dentro da rubrica. É um acontecimento próprio de Iguatemi, distinto dos eventos listados (o nº 11 é Mundo Novo). A gravidade 5 do primeiro leitor não se sustenta: não há mortes, desaparecidos, calamidade nem evacuação, e o rompimento é de açudes rurais. Corrigida para 4, por situação de emergência decretada.",
    "gravidade_primeiro_leitor": 5
+  }
+ },
+ {
+  "id": "9ff92726d08d",
+  "chave": "decreto|5004809",
+  "secao": "desastres",
+  "tipo_evento": "decreto_emergencia_calamidade",
+  "municipio": "Japorã",
+  "uf": "MS",
+  "cod_ibge": "5004809",
+  "lat": -23.8108,
+  "lon": -54.5381,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Iguatemi",
+  "data_evento": "2026-12-13",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "situacao_de_emergencia",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "dias",
+  "resumo": "A travessia da MS-180 sobre o Rio Iguatemi está bloqueada desde 13/12, após as águas destruírem as duas cabeceiras da ponte. Japorã está em situação de emergência desde 16/12, por decreto com validade de 180 dias, e a Agesul define a empresa para as obras emergenciais.",
+  "titulo": "Cheia do Rio Iguatemi destrói cabeceiras de ponte da MS-180 em Japorã (MS)",
+  "primeiro_visto_em": "2026-12-21T16:30:06-03:00",
+  "atualizado_em": "2026-12-21T16:35:05-03:00",
+  "fontes": [
+   {
+    "id": "bb1174f19092",
+    "titulo": "Prefeitura de Japorã atua como parceira estratégica do Estado para acelerar recuperação da ponte sobre o Rio Iguatemi",
+    "veiculo": "A Gazeta News",
+    "site": "https://www.agazetanews.com.br",
+    "url": "https://www.agazetanews.com.br/2026/12/21/prefeitura-de-japora-atua-como-parceira-estrategica-do-estado-para-acelerar-recuperacao-da-ponte-sobre-o-rio-iguatemi/",
+    "publicado_rss": "2026-12-21T19:15:03+00:00",
+    "visto_em": "2026-12-21T16:30:06-03:00",
+    "evidencia": "A travessia está bloqueada desde o dia 13 de dezembro, após a força das águas destruir as duas cabeceiras da estrutura.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-21T16:36:00-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta fato real e recente no Brasil: a ponte sobre o Rio Iguatemi na MS-180 está bloqueada desde 13/12 após as águas destruírem as cabeceiras, e Japorã está em situação de emergência desde 16/12 (Decreto 2.229/2026). A matéria é de 21/12 e a travessia continua bloqueada. É um acontecimento distinto dos eventos já listados, que tratam de outros municípios ou do decreto estadual.",
+   "gravidade_primeiro_leitor": 4
   }
  }
 ]
