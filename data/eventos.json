@@ -25209,105 +25209,6 @@
   ]
  },
  {
-  "id": "372897111662",
-  "chave": "decreto|3303708",
-  "secao": "desastres",
-  "tipo_evento": "decreto_emergencia_calamidade",
-  "municipio": "Paraíba do Sul",
-  "uf": "RJ",
-  "cod_ibge": "3303708",
-  "lat": -22.182,
-  "lon": -43.3043,
-  "localizacao": "município",
-  "corpo_hidrico": "rio Paraíba do Sul",
-  "data_evento": "2026-12-17",
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
-   "decreto": "situacao_de_emergencia",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": false,
-   "alerta": "nenhum"
-  },
-  "gravidade": 4,
-  "urgencia": "imediata",
-  "resumo": "Paraíba do Sul decreta situação de emergência nesta quinta-feira, segundo o G1, sem detalhes da causa no texto disponível.",
-  "titulo": "Paraíba do Sul decreta situação de emergência nesta quinta-feira",
-  "primeiro_visto_em": "2026-12-17T22:00:03-03:00",
-  "atualizado_em": "2026-12-17T22:03:29-03:00",
-  "fontes": [
-   {
-    "id": "b7fbd812db5d",
-    "titulo": "Paraíba do Sul decreta situação de emergência nesta quinta-feira",
-    "veiculo": "G1",
-    "site": "https://g1.globo.com",
-    "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/videos-rj2-tv-rio-sul/video/paraiba-do-sul-decreta-situacao-de-emergencia-nesta-quinta-feira-15344194.ghtml",
-    "publicado_rss": "2026-12-17T23:40:56+00:00",
-    "visto_em": "2026-12-17T22:00:03-03:00",
-    "evidencia": "Paraíba do Sul decreta situação de emergência nesta quinta-feira",
-    "tem_texto": false
-   }
-  ],
-  "status": "aguardando segunda fonte",
-  "confirmacao": null
- },
- {
-  "id": "54b2c5094816",
-  "chave": "cheia|MS|rio dourados e rio brilhante",
-  "secao": "agua_barragens",
-  "tipo_evento": "cheia_inundacao",
-  "municipio": null,
-  "uf": "MS",
-  "cod_ibge": null,
-  "lat": -21.1878,
-  "lon": -54.4729,
-  "localizacao": "aproximada (UF)",
-  "corpo_hidrico": "Rio Dourados e Rio Brilhante",
-  "data_evento": "2026-12-17",
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
-   "decreto": "nenhum",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": false,
-   "alerta": "aviso_meteorologico"
-  },
-  "gravidade": 3,
-  "urgencia": "imediata",
-  "resumo": "O DNIT interditou totalmente, nesta quinta (17), a ponte do Rio Dourados (BR-463, km 28) e a do Rio Brilhante (BR-267, km 347), por causa da pressão da subida dos rios sobre as vigas. A liberação está prevista para sexta (18), após avaliação técnica.",
-  "titulo": "Cheia dos rios Dourados e Brilhante interdita pontes das BR-463 e BR-267 em MS",
-  "primeiro_visto_em": "2026-12-17T22:00:03-03:00",
-  "atualizado_em": "2026-12-17T22:03:37-03:00",
-  "fontes": [
-   {
-    "id": "7ddb2949644d",
-    "titulo": "BR-463 e BR-267: cheia dos rios interdita pontes em Mato Grosso do Sul",
-    "veiculo": "A Crítica de Campo Grande",
-    "site": "https://acritica.net",
-    "url": "https://acritica.net/cidades/br-463-br-267-pontes-interditadas-cheia-rios-mato-grosso-do-sul/",
-    "publicado_rss": "2026-12-18T00:36:00+00:00",
-    "visto_em": "2026-12-17T22:00:03-03:00",
-    "evidencia": "Segundo o órgão, a subida dos rios provoca pressão sobre as vigas da superestrutura das duas pontes, o que exige o bloqueio preventivo.",
-    "tem_texto": true
-   }
-  ],
-  "status": "publicado",
-  "confirmacao": {
-   "em": "2026-12-17T22:03:40-03:00",
-   "publicar": true,
-   "motivo": "O DNIT informa a interdição total de duas pontes (BR-463 km 28 e BR-267 km 347) nesta quinta (17) pela subida dos rios Dourados e Brilhante, fato ocorrido e atual no Brasil. O impacto é local e sem vítimas ou decreto novo, então gravidade 3. A rubrica não cita cota de alerta, e o evento é novo, distinto dos já publicados (o nº 14 trata de transbordamento em Fátima do Sul no dia 13).",
-   "gravidade_primeiro_leitor": 3
-  }
- },
- {
   "id": "c2e54f892764",
   "chave": "agua|1600238",
   "secao": "agua_barragens",
@@ -38100,6 +38001,105 @@
     "visto_em": "2026-12-20T22:00:06-03:00",
     "evidencia": "Moradores de quatro bairros de Cassilândia, a 419 quilômetros de Campo Grande, enfrentavam problemas no fornecimento de energia elétrica no início da noite deste domingo (20), em consequência do temporal que atingiu o município durante a tarde.",
     "tem_texto": true
+   }
+  ],
+  "status": "monitorar",
+  "confirmacao": null
+ },
+ {
+  "id": "e848f53ddc2c",
+  "chave": "cheia|RS|itaqui e uruguaiana",
+  "secao": "agua_barragens",
+  "tipo_evento": "cheia_inundacao",
+  "municipio": "Itaqui e Uruguaiana",
+  "uf": "RS",
+  "cod_ibge": null,
+  "lat": -28.957,
+  "lon": -52.6127,
+  "localizacao": "aproximada (UF)",
+  "corpo_hidrico": "Rio Uruguai",
+  "data_evento": "2026-12-20",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "inundacao",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "A Defesa Civil estadual informou no domingo (20) que o Rio Uruguai permanece acima da cota de inundação em Itaqui e Uruguaiana, com tendência de estabilidade ou recuo. A previsão para as 24 horas seguintes é de que o nível continue acima da cota, e o Cemaden classificou como moderado o risco regional de inundações.",
+  "titulo": "Rio Uruguai segue acima da cota de inundação em Itaqui e Uruguaiana (RS)",
+  "primeiro_visto_em": "2026-12-20T22:30:06-03:00",
+  "atualizado_em": "2026-12-20T22:33:20-03:00",
+  "fontes": [
+   {
+    "id": "4f7cac0f410c",
+    "titulo": "Fronteira Hoje | Cheias, investimentos e segurança marcam o domingo",
+    "veiculo": "Portal Alegrete Tudo",
+    "site": "https://www.alegretetudo.com.br",
+    "url": "https://www.alegretetudo.com.br/fronteira-hoje-cheias-investimentos-e-seguranca-marcam-o-domingo/",
+    "publicado_rss": "2026-12-21T01:16:34+00:00",
+    "visto_em": "2026-12-20T22:30:06-03:00",
+    "evidencia": "A Defesa Civil estadual informou neste domingo que o Rio Uruguai permanece acima da cota de inundação em Itaqui e Uruguaiana, embora apresente tendência de estabilidade ou recuo.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-20T22:33:29-03:00",
+   "publicar": true,
+   "motivo": "O texto, de 20/12/2026, relata fato em curso: o Rio Uruguai permanece acima da cota de inundação em Itaqui e Uruguaiana, segundo a Defesa Civil estadual, com previsão de manter-se acima nas próximas 24 h. A ficha traz gravidade 4, mas o texto não menciona desabrigados, decreto nem áreas urbanas atingidas, só rio acima da cota com tendência de estabilidade ou recuo, o que corresponde à gravidade 3. Já há eventos publicados sobre o mesmo rio e cidades (Itaqui, Uruguaiana), mas o número 5 trata de Itaqui em 17/12 e o 10 de Uruguaiana em 18/12; este é um boletim novo de 20/12 que abrange as duas cidades, e na dúvida respondo 0.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "7ce5ac5d7c0d",
+  "chave": "energia|5006606",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "energia",
+  "municipio": "Ponta Porã",
+  "uf": "MS",
+  "cod_ibge": "5006606",
+  "lat": -22.2023,
+  "lon": -55.5836,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-20",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 2,
+  "urgencia": "dias",
+  "resumo": "Ponta Porã e Antônio João (MS) enfrentam falta de energia após chuva forte, segundo o Midiamax.",
+  "titulo": "Ponta Porã e Antônio João enfrentam falta de energia após chuva forte",
+  "primeiro_visto_em": "2026-12-20T22:30:06-03:00",
+  "atualizado_em": "2026-12-20T22:33:25-03:00",
+  "fontes": [
+   {
+    "id": "1eb60fc876c2",
+    "titulo": "Ponta Porã e Antônio João enfrentam falta de energia após chuva forte",
+    "veiculo": "Midiamax",
+    "site": "https://midiamax.com.br",
+    "url": "https://midiamax.com.br/cotidiano/2026/ponta-pora-antonio-joao-enfrentam-falta-energia-apos-chuva-forte/",
+    "publicado_rss": "2026-12-21T00:13:00+00:00",
+    "visto_em": "2026-12-20T22:30:06-03:00",
+    "evidencia": "Ponta Porã e Antônio João enfrentam falta de energia após chuva forte",
+    "tem_texto": false
    }
   ],
   "status": "monitorar",
