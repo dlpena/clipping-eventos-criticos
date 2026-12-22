@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T19:06:59-03:00",
+ "gerado_em": "2026-12-22T19:36:03-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,53 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "9805fd582569",
+   "secao": "agua_barragens",
+   "tipo_evento": "barragem",
+   "titulo": "Barragem da UHE São João rompe em Ponta Porã (MS) e agrava cheia do Rio Dourados",
+   "resumo": "A barragem da UHE São João, em Ponta Porã, rompeu e agravou a cheia do Rio Dourados, que invadiu casas no distrito de Itahum, em Dourados, e deixou moradores ilhados. A Sanesul perdeu a estação de bombeamento e pediu economia de água; há desaparecidos e mais de 430 pessoas fora de casa nas enchentes no estado.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Dourados",
+   "uf": "MS",
+   "cod_ibge": "5003702",
+   "lat": -22.1449,
+   "lon": -54.8389,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Dourados",
+   "data_evento": "2026-12-21",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 2,
+    "desabrigados_ou_desalojados": 430,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": true,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "inundacao",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-22T19:30:06-03:00",
+   "atualizado_em": "2026-12-22T19:33:23-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Barragem de hidrelétrica rompe e agrava enchente do rio Dourados em MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/22/barragem-de-hidreletrica-rompe-e-agrava-enchente-do-rio-dourados-em-ms.ghtml",
+     "publicado_rss": "2026-12-22T22:15:22+00:00",
+     "visto_em": "2026-12-22T19:30:06-03:00",
+     "evidencia": "A barragem da Usina Hidrelétrica São João, localizada em Ponta Porã, rompeu e agravou a situação de enchente do Rio Dourados."
+    }
+   ]
+  },
   {
    "id": "ffe2d7bc5e69",
    "secao": "desastres",
@@ -5673,6 +5720,61 @@
    ]
   },
   {
+   "id": "27b47c39101d",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "contaminacao_de_agua",
+   "titulo": "Aimorés (MG) entra em situação de emergência por falta de água após derramamento químico",
+   "resumo": "A Prefeitura de Aimorés informou em 22/12 que o município entrou em situação de emergência por falta de água, ligada ao derramamento de arseniato de cobre cromatado no Córrego São Domingos, em Lajinha, em 15/12. Não há previsão de normalização do abastecimento.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Aimorés",
+   "uf": "MG",
+   "cod_ibge": "3101102",
+   "lat": -19.6252,
+   "lon": -41.2139,
+   "localizacao": "município",
+   "corpo_hidrico": "Córrego São Domingos",
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-22T17:00:05-03:00",
+   "atualizado_em": "2026-12-22T19:34:24-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Contaminação de rio mantém captação de água suspensa em Aimorés",
+     "veiculo": "Estado de Minas",
+     "url": "https://www.em.com.br/gerais/2026/12/7558560-contaminacao-de-rio-mantem-captacao-de-agua-suspensa-em-aimores.html",
+     "publicado_rss": "2026-12-22T22:10:00+00:00",
+     "visto_em": "2026-12-22T19:30:06-03:00",
+     "evidencia": "A captação de água no Rio Manhuaçu permanece interrompida por orientação da Vigilância Sanitária, e a prefeitura mantém uma operação emergencial com caminhões-pipa para abastecer os reservatórios."
+    },
+    {
+     "titulo": "Aimorés entra em situação de emergência por falta de água após derramamento químico em Lajinha",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/22/aimores-entra-em-situacao-de-emergencia-por-falta-de-agua-apos-derramamento-quimico-em-lajinha.ghtml",
+     "publicado_rss": "2026-12-22T19:37:25+00:00",
+     "visto_em": "2026-12-22T17:00:05-03:00",
+     "evidencia": "O município de Aimorés, no Leste de Minas, entrou em situação de emergência devido à falta de água provocada pelo acidente com um caminhão que transportava produto químico em Lajinha."
+    }
+   ]
+  },
+  {
    "id": "9f74d666e3be",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -5701,14 +5803,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-22T11:30:07-03:00",
-   "atualizado_em": "2026-12-22T19:06:50-03:00",
+   "atualizado_em": "2026-12-22T19:33:38-03:00",
    "outros_locais": null,
-   "n_fontes": 16,
-   "n_veiculos": 13,
+   "n_fontes": 17,
+   "n_veiculos": 14,
    "fonte_unica": false,
-   "com_evidencia": 15,
-   "com_texto": 14,
+   "com_evidencia": 16,
+   "com_texto": 15,
    "fontes": [
+    {
+     "titulo": "Dourados enfrenta racionamento de água e aguarda reparos",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/22/dourados-enfrenta-racionamento-de-agua-e-aguarda-reparos.html",
+     "publicado_rss": "2026-12-22T22:14:00+00:00",
+     "visto_em": "2026-12-22T19:30:06-03:00",
+     "evidencia": "A dois dias da véspera de Natal, Dourados enfrenta racionamento de água após a cheia do Rio Dourados inundar os motores da estação de captação que abastece o município."
+    },
     {
      "titulo": "Água diminui em estação, e Sanesul pode realizar manutenção de bombas durante a noite",
      "veiculo": "Enfoque MS",
@@ -5836,6 +5946,109 @@
      "publicado_rss": "2026-12-22T13:19:00+00:00",
      "visto_em": "2026-12-22T11:30:07-03:00",
      "evidencia": "O abastecimento de água em Dourados enfrenta um cenário crítico em razão das enchentes que atingiram o município, agravadas pelo rompimento de uma hidrelétrica"
+    }
+   ]
+  },
+  {
+   "id": "10ee41b011c6",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Cheia do Rio Dourados invade captação da Sanesul e compromete abastecimento em Fátima do Sul (MS)",
+   "resumo": "A Sanesul desligou os equipamentos da estação de captação do Rio Dourados, invadida pela cheia, e um poço artesiano também foi atingido; a empresa pede economia total de água. A BR-376 está interditada e moradores da Vila dos Navegantes e do Jardim Brasilândia deixaram suas casas alagadas.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Fátima do Sul",
+   "uf": "MS",
+   "cod_ibge": "5003801",
+   "lat": -22.3373,
+   "lon": -54.4397,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Dourados",
+   "data_evento": "2026-12-20",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 2,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "alerta",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-20T12:30:06-03:00",
+   "atualizado_em": "2026-12-22T19:33:28-03:00",
+   "outros_locais": null,
+   "n_fontes": 8,
+   "n_veiculos": 7,
+   "fonte_unica": false,
+   "com_evidencia": 8,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Gerador e adaptações emergenciais normalizam abastecimento de água em Fátima do Sul",
+     "veiculo": "Dourados Informa",
+     "url": "https://douradosinforma.com.br/noticias/regiao/gerador-e-adaptacoes-emergenciais-normalizam-abastecimento-de-agua-em-fatima-do-sul",
+     "publicado_rss": "2026-12-22T20:55:00+00:00",
+     "visto_em": "2026-12-22T19:30:06-03:00",
+     "evidencia": "O sistema havia sido desligado no domingo (20), depois que a cheia do Rio Dourados inundou a estrutura de captação e atingiu instalações elétricas."
+    },
+    {
+     "titulo": "Com gerador e adaptações, abastecimento de água é normalizado em Fátima do Sul",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/com-gerador-e-adaptacoes-abastecimento-de-agua-e-normalizado-em-fatima-do-sul",
+     "publicado_rss": "2026-12-22T21:27:00+00:00",
+     "visto_em": "2026-12-22T19:00:08-03:00",
+     "evidencia": "O sistema havia sido desligado no domingo (20), devido à cheia do Rio Dourados, que inundou a estrutura de captação e colocou em risco as instalações elétricas."
+    },
+    {
+     "titulo": "Fátima do Sul raciona água após alagamentos afetarem mais de 6 mil ligações",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/fatima-sul-raciona-agua-apos-alagamentos-afetarem-mais-6-mil-ligacoes/",
+     "publicado_rss": "2026-12-22T12:24:00+00:00",
+     "visto_em": "2026-12-22T10:30:07-03:00",
+     "evidencia": "Fátima do Sul raciona água após alagamentos afetarem mais de 6 mil ligações"
+    },
+    {
+     "titulo": "Sanesul suspende captação de água após cheia do Rio Dourados",
+     "veiculo": "Rádio Grande FM",
+     "url": "https://www.grandefm.com.br/sanesul-suspende-captacao-de-agua-apos-cheia-do-rio-dourados",
+     "publicado_rss": "2026-12-21T16:58:59+00:00",
+     "visto_em": "2026-12-21T15:30:07-03:00",
+     "evidencia": "A Sanesul suspendeu temporariamente a captação de água em Fátima do Sul na manhã de domingo (20), após o transbordamento do Rio Dourados provocar a inundação das instalações."
+    },
+    {
+     "titulo": "Sanesul interrompe captação após água invadir estrutura de abastecimento em Fátima",
+     "veiculo": "Fátima News",
+     "url": "https://www.fatimanews.com.br/cidades/fatima-do-sul/sanesul-interrompe-captacao-apos-agua-invadir-estrutura-de-abastecimento-em-fatima/1010247/",
+     "publicado_rss": "2026-12-20T23:17:00+00:00",
+     "visto_em": "2026-12-20T21:30:06-03:00",
+     "evidencia": "Com a estrutura de captação cercada pela inundação e instalações elétricas atingidas pela água, a Sanesul, concessionária de água e saneamento de Mato Grosso do Sul, precisou desligar o sistema na manhã deste domingo (20/12), diante do risco de danos aos equipamentos."
+    },
+    {
+     "titulo": "Cheia do Rio Dourados atinge captação e ameaça abastecimento em Fátima do Sul",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/cheia-do-rio-dourados-atinge-captacao-e-ameaca-abastecimento-em-fatima-do-sul/",
+     "publicado_rss": "2026-12-20T22:22:40+00:00",
+     "visto_em": "2026-12-20T19:30:06-03:00",
+     "evidencia": "A inundação provocada pela elevação do Rio Dourados obrigou a Sanesul a interromper temporariamente a captação de água em Fátima do Sul, neste domingo (20)."
+    },
+    {
+     "titulo": "Cheia do Rio Dourados paralisa captação de água em Fátima do Sul",
+     "veiculo": "Dourados Informa",
+     "url": "https://douradosinforma.com.br/noticias/regiao/cheia-do-rio-dourados-paralisa-captacao-de-agua-em-fatima-do-sul",
+     "publicado_rss": "2026-12-20T17:21:00+00:00",
+     "visto_em": "2026-12-20T15:30:06-03:00",
+     "evidencia": "Com a estrutura de captação cercada pela inundação e instalações elétricas atingidas pela água, a Sanesul, concessionária de água e saneamento de Mato Grosso do Sul, precisou desligar o sistema na manhã deste domingo (20/12), diante do risco de danos aos equipamentos."
+    },
+    {
+     "titulo": "Água invade estação e Sanesul desliga bombas de captação em Fátima do Sul",
+     "veiculo": "msnews.com.br",
+     "url": "https://www.msnews.com.br/noticia/175439/agua-invade-estacao-e-sanesul-desliga-bombas-de-captacao-em-fatima-do-sul",
+     "publicado_rss": "2026-12-20T13:56:00+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "O motivo é a cheia histórica do rio, que invadiu a estação e compromete o funcionamento dos equipamentos que fazem a sucção da água para tratamento e fornecimento à população local."
     }
    ]
   },
@@ -8272,101 +8485,6 @@
    ]
   },
   {
-   "id": "10ee41b011c6",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Cheia do Rio Dourados invade captação da Sanesul e compromete abastecimento em Fátima do Sul (MS)",
-   "resumo": "A Sanesul desligou os equipamentos da estação de captação do Rio Dourados, invadida pela cheia, e um poço artesiano também foi atingido; a empresa pede economia total de água. A BR-376 está interditada e moradores da Vila dos Navegantes e do Jardim Brasilândia deixaram suas casas alagadas.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Fátima do Sul",
-   "uf": "MS",
-   "cod_ibge": "5003801",
-   "lat": -22.3373,
-   "lon": -54.4397,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Dourados",
-   "data_evento": "2026-12-20",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 2,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "alerta",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-20T12:30:06-03:00",
-   "atualizado_em": "2026-12-22T19:05:38-03:00",
-   "outros_locais": null,
-   "n_fontes": 7,
-   "n_veiculos": 7,
-   "fonte_unica": false,
-   "com_evidencia": 7,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Com gerador e adaptações, abastecimento de água é normalizado em Fátima do Sul",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/com-gerador-e-adaptacoes-abastecimento-de-agua-e-normalizado-em-fatima-do-sul",
-     "publicado_rss": "2026-12-22T21:27:00+00:00",
-     "visto_em": "2026-12-22T19:00:08-03:00",
-     "evidencia": "O sistema havia sido desligado no domingo (20), devido à cheia do Rio Dourados, que inundou a estrutura de captação e colocou em risco as instalações elétricas."
-    },
-    {
-     "titulo": "Fátima do Sul raciona água após alagamentos afetarem mais de 6 mil ligações",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/fatima-sul-raciona-agua-apos-alagamentos-afetarem-mais-6-mil-ligacoes/",
-     "publicado_rss": "2026-12-22T12:24:00+00:00",
-     "visto_em": "2026-12-22T10:30:07-03:00",
-     "evidencia": "Fátima do Sul raciona água após alagamentos afetarem mais de 6 mil ligações"
-    },
-    {
-     "titulo": "Sanesul suspende captação de água após cheia do Rio Dourados",
-     "veiculo": "Rádio Grande FM",
-     "url": "https://www.grandefm.com.br/sanesul-suspende-captacao-de-agua-apos-cheia-do-rio-dourados",
-     "publicado_rss": "2026-12-21T16:58:59+00:00",
-     "visto_em": "2026-12-21T15:30:07-03:00",
-     "evidencia": "A Sanesul suspendeu temporariamente a captação de água em Fátima do Sul na manhã de domingo (20), após o transbordamento do Rio Dourados provocar a inundação das instalações."
-    },
-    {
-     "titulo": "Sanesul interrompe captação após água invadir estrutura de abastecimento em Fátima",
-     "veiculo": "Fátima News",
-     "url": "https://www.fatimanews.com.br/cidades/fatima-do-sul/sanesul-interrompe-captacao-apos-agua-invadir-estrutura-de-abastecimento-em-fatima/1010247/",
-     "publicado_rss": "2026-12-20T23:17:00+00:00",
-     "visto_em": "2026-12-20T21:30:06-03:00",
-     "evidencia": "Com a estrutura de captação cercada pela inundação e instalações elétricas atingidas pela água, a Sanesul, concessionária de água e saneamento de Mato Grosso do Sul, precisou desligar o sistema na manhã deste domingo (20/12), diante do risco de danos aos equipamentos."
-    },
-    {
-     "titulo": "Cheia do Rio Dourados atinge captação e ameaça abastecimento em Fátima do Sul",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/cheia-do-rio-dourados-atinge-captacao-e-ameaca-abastecimento-em-fatima-do-sul/",
-     "publicado_rss": "2026-12-20T22:22:40+00:00",
-     "visto_em": "2026-12-20T19:30:06-03:00",
-     "evidencia": "A inundação provocada pela elevação do Rio Dourados obrigou a Sanesul a interromper temporariamente a captação de água em Fátima do Sul, neste domingo (20)."
-    },
-    {
-     "titulo": "Cheia do Rio Dourados paralisa captação de água em Fátima do Sul",
-     "veiculo": "Dourados Informa",
-     "url": "https://douradosinforma.com.br/noticias/regiao/cheia-do-rio-dourados-paralisa-captacao-de-agua-em-fatima-do-sul",
-     "publicado_rss": "2026-12-20T17:21:00+00:00",
-     "visto_em": "2026-12-20T15:30:06-03:00",
-     "evidencia": "Com a estrutura de captação cercada pela inundação e instalações elétricas atingidas pela água, a Sanesul, concessionária de água e saneamento de Mato Grosso do Sul, precisou desligar o sistema na manhã deste domingo (20/12), diante do risco de danos aos equipamentos."
-    },
-    {
-     "titulo": "Água invade estação e Sanesul desliga bombas de captação em Fátima do Sul",
-     "veiculo": "msnews.com.br",
-     "url": "https://www.msnews.com.br/noticia/175439/agua-invade-estacao-e-sanesul-desliga-bombas-de-captacao-em-fatima-do-sul",
-     "publicado_rss": "2026-12-20T13:56:00+00:00",
-     "visto_em": "2026-12-20T12:30:06-03:00",
-     "evidencia": "O motivo é a cheia histórica do rio, que invadiu a estação e compromete o funcionamento dos equipamentos que fazem a sucção da água para tratamento e fornecimento à população local."
-    }
-   ]
-  },
-  {
    "id": "3e0e173348a3",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -9365,53 +9483,6 @@
      "publicado_rss": "2026-12-21T14:48:22+00:00",
      "visto_em": "2026-12-21T12:00:05-03:00",
      "evidencia": "Nesta segunda-feira (21), Ponta Porã está totalmente sem energia elétrica, rede de telefone ou internet, e água encanada."
-    }
-   ]
-  },
-  {
-   "id": "27b47c39101d",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "contaminacao_de_agua",
-   "titulo": "Aimorés (MG) entra em situação de emergência por falta de água após derramamento químico",
-   "resumo": "A Prefeitura de Aimorés informou em 22/12 que o município entrou em situação de emergência por falta de água, ligada ao derramamento de arseniato de cobre cromatado no Córrego São Domingos, em Lajinha, em 15/12. Não há previsão de normalização do abastecimento.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Aimorés",
-   "uf": "MG",
-   "cod_ibge": "3101102",
-   "lat": -19.6252,
-   "lon": -41.2139,
-   "localizacao": "município",
-   "corpo_hidrico": "Córrego São Domingos",
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-22T17:00:05-03:00",
-   "atualizado_em": "2026-12-22T17:04:56-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Aimorés entra em situação de emergência por falta de água após derramamento químico em Lajinha",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/22/aimores-entra-em-situacao-de-emergencia-por-falta-de-agua-apos-derramamento-quimico-em-lajinha.ghtml",
-     "publicado_rss": "2026-12-22T19:37:25+00:00",
-     "visto_em": "2026-12-22T17:00:05-03:00",
-     "evidencia": "O município de Aimorés, no Leste de Minas, entrou em situação de emergência devido à falta de água provocada pelo acidente com um caminhão que transportava produto químico em Lajinha."
     }
    ]
   },
@@ -13930,6 +14001,85 @@
    ]
   },
   {
+   "id": "378055738019",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Moradores de Maceió bloqueiam avenida após cerca de dois meses sem água na Levada",
+   "resumo": "Moradores do bairro da Levada, em Maceió, bloquearam a Av. Senador Rui Palmeira em protesto contra a falta de água, que segundo relatos dura cerca de dois meses. Citam dificuldades com idosos e crianças e cobram a concessionária BRK, que não respondeu até o fechamento.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Maceió",
+   "uf": "AL",
+   "cod_ibge": "2704302",
+   "lat": -9.5224,
+   "lon": -35.7114,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-21",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-21T19:30:07-03:00",
+   "atualizado_em": "2026-12-22T19:34:19-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Falta de energia no sistema Pratagy compromete abastecimento de água em 20 bairros de Maceió",
+     "veiculo": "Tribuna Hoje",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVjFQRG5Rc1hSQV81R3ZsUHVpZ2Y2bzBrWGg4c2Ztb2dpNlgtZWRRUzZpQzZrME1rNzVNTHpPeGN5aDBIOU94NkdJSDRzbUFmZUkzYVZDQTBZVXhoNEI2UDB5VHcyeHZhaGl5MmFGNHd5bXk4cHBLakdCSHJ6UHo1UkV5bEhYUE9oVTNnSmpMNGs5WG16ejU1bl9KbERBeGRENkh5UVNSbUwyX3BMbm1LZUx1emg3TFhiSmpFdXdpZzhSYTlzbjhvMGlqeHY2N1ZQMnBLR0NLaHFRRTZ0WmxOdlNROXBSUQ?oc=5",
+     "publicado_rss": "2026-12-22T21:37:00+00:00",
+     "visto_em": "2026-12-22T19:30:06-03:00",
+     "evidencia": "Falta de energia no sistema Pratagy compromete abastecimento de água em 20 bairros de Maceió"
+    },
+    {
+     "titulo": "Moradores protestam contra falta de água e interditam avenida Senador Rui Palmeira",
+     "veiculo": "TNH1",
+     "url": "https://www.tnh1.com.br/videos/single-de-video/vid/moradores-protestam-contra-falta-de-agua-e-interditam-avenida-senador-rui-palmeira-VqGhXD-TJ0k/",
+     "publicado_rss": "2026-12-21T22:49:47+00:00",
+     "visto_em": "2026-12-21T20:30:06-03:00",
+     "evidencia": "Há dois meses sem água na Cambona."
+    },
+    {
+     "titulo": "Moradores bloqueiam avenida na Levada e cobram BRK após quase dois meses sem água",
+     "veiculo": "Francês News",
+     "url": "https://francesnews.com.br/post/2026/12/21/50462-moradores-bloqueiam-avenida-na-levada-e-cobram-brk-apos-quase-dois-meses-sem-agua",
+     "publicado_rss": "2026-12-21T23:20:00+00:00",
+     "visto_em": "2026-12-21T20:30:06-03:00",
+     "evidencia": "Segundo os manifestantes, o problema já dura quase dois meses."
+    },
+    {
+     "titulo": "Moradores de Maceió protestam contra falta d'água há quase dois meses e interditam avenida em busca de solução urgente da BRK Ambiental.",
+     "veiculo": "Repórter Maceió",
+     "url": "https://reportermaceio.com.br/moradores-de-maceio-protestam-contra-falta-dagua-ha-quase-dois-meses-e-interditam-avenida-em-busca-de-solucao-urgente-da-brk-ambiental/",
+     "publicado_rss": "2026-12-21T22:05:00+00:00",
+     "visto_em": "2026-12-21T19:30:07-03:00",
+     "evidencia": "A cena do protesto foi marcada por pneus queimados e a colocação de um contêiner na via, dificultando a passagem de veículos."
+    },
+    {
+     "titulo": "Falta d’água: Moradores bloqueiam trecho da Av. Senador Rui Palmeira",
+     "veiculo": "Alagoas 24 Horas",
+     "url": "https://www.alagoas24horas.com.br/1782086/falta-dagua-moradores-bloqueiam-trecho-da-av-senador-rui-palmeira/",
+     "publicado_rss": "2026-12-21T22:04:00+00:00",
+     "visto_em": "2026-12-21T19:30:07-03:00",
+     "evidencia": "De acordo com relatos, o abastecimento estaria interrompido há cerca de dois meses."
+    }
+   ]
+  },
+  {
    "id": "e55944d0bbee",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -15865,77 +16015,6 @@
      "publicado_rss": "2026-12-21T20:10:08+00:00",
      "visto_em": "2026-12-21T17:30:06-03:00",
      "evidencia": "diante de novos episódios de falta de água registrados em diferentes bairros nos últimos dias."
-    }
-   ]
-  },
-  {
-   "id": "378055738019",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Moradores de Maceió bloqueiam avenida após cerca de dois meses sem água na Levada",
-   "resumo": "Moradores do bairro da Levada, em Maceió, bloquearam a Av. Senador Rui Palmeira em protesto contra a falta de água, que segundo relatos dura cerca de dois meses. Citam dificuldades com idosos e crianças e cobram a concessionária BRK, que não respondeu até o fechamento.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Maceió",
-   "uf": "AL",
-   "cod_ibge": "2704302",
-   "lat": -9.5224,
-   "lon": -35.7114,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-21",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-21T19:30:07-03:00",
-   "atualizado_em": "2026-12-21T20:34:17-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Moradores protestam contra falta de água e interditam avenida Senador Rui Palmeira",
-     "veiculo": "TNH1",
-     "url": "https://www.tnh1.com.br/videos/single-de-video/vid/moradores-protestam-contra-falta-de-agua-e-interditam-avenida-senador-rui-palmeira-VqGhXD-TJ0k/",
-     "publicado_rss": "2026-12-21T22:49:47+00:00",
-     "visto_em": "2026-12-21T20:30:06-03:00",
-     "evidencia": "Há dois meses sem água na Cambona."
-    },
-    {
-     "titulo": "Moradores bloqueiam avenida na Levada e cobram BRK após quase dois meses sem água",
-     "veiculo": "Francês News",
-     "url": "https://francesnews.com.br/post/2026/12/21/50462-moradores-bloqueiam-avenida-na-levada-e-cobram-brk-apos-quase-dois-meses-sem-agua",
-     "publicado_rss": "2026-12-21T23:20:00+00:00",
-     "visto_em": "2026-12-21T20:30:06-03:00",
-     "evidencia": "Segundo os manifestantes, o problema já dura quase dois meses."
-    },
-    {
-     "titulo": "Moradores de Maceió protestam contra falta d'água há quase dois meses e interditam avenida em busca de solução urgente da BRK Ambiental.",
-     "veiculo": "Repórter Maceió",
-     "url": "https://reportermaceio.com.br/moradores-de-maceio-protestam-contra-falta-dagua-ha-quase-dois-meses-e-interditam-avenida-em-busca-de-solucao-urgente-da-brk-ambiental/",
-     "publicado_rss": "2026-12-21T22:05:00+00:00",
-     "visto_em": "2026-12-21T19:30:07-03:00",
-     "evidencia": "A cena do protesto foi marcada por pneus queimados e a colocação de um contêiner na via, dificultando a passagem de veículos."
-    },
-    {
-     "titulo": "Falta d’água: Moradores bloqueiam trecho da Av. Senador Rui Palmeira",
-     "veiculo": "Alagoas 24 Horas",
-     "url": "https://www.alagoas24horas.com.br/1782086/falta-dagua-moradores-bloqueiam-trecho-da-av-senador-rui-palmeira/",
-     "publicado_rss": "2026-12-21T22:04:00+00:00",
-     "visto_em": "2026-12-21T19:30:07-03:00",
-     "evidencia": "De acordo com relatos, o abastecimento estaria interrompido há cerca de dois meses."
     }
    ]
   },
@@ -18991,221 +19070,6 @@
    ]
   },
   {
-   "id": "96533f1d4188",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva de 140 mm alaga ruas de Uruguaiana (RS)",
-   "resumo": "Chuva de mais de 140 mm entre sábado (12) e domingo (13) alagou ruas de Uruguaiana, e moradores da União das Vilas usaram barcos para sair de casa. A Defesa Civil distribuiu lonas a algumas famílias, não houve feridos e o Rio Uruguai, em cerca de 4 m, segue abaixo da cota de inundação de 8,5 m.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Uruguaiana",
-   "uf": "RS",
-   "cod_ibge": "4322400",
-   "lat": -29.8406,
-   "lon": -56.7294,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-12",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 4,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-13T20:30:06-03:00",
-   "atualizado_em": "2026-12-22T19:05:33-03:00",
-   "outros_locais": null,
-   "n_fontes": 22,
-   "n_veiculos": 13,
-   "fonte_unica": false,
-   "com_evidencia": 22,
-   "com_texto": 22,
-   "fontes": [
-    {
-     "titulo": "Rio Uruguai deixa a cota de inundação",
-     "veiculo": "jornalcidade.net.br",
-     "url": "https://jornalcidade.net.br/noticias/geral/rio-uruguai-deixa-a-cota-de-inundacao/",
-     "publicado_rss": "2026-12-22T21:32:51+00:00",
-     "visto_em": "2026-12-22T19:00:08-03:00",
-     "evidencia": "Conforme a Defesa Civil de Uruguaiana, seis pessoas de duas famílias permanecem desabrigadas e estão acolhidas no abrigo montado no Centro Esportivo Zona Leste, no bairro Santo Inácio."
-    },
-    {
-     "titulo": "Defesa Civil mantém alerta de tempestades severas nesta terça no Oeste, na Campanha e no Sul do RS",
-     "veiculo": "Porto Alegre 24 Horas",
-     "url": "https://poa24horas.com.br/tempo/2026/12/defesa-civil-mantem-alerta-de-tempestades-severas-nesta-terca-no-oeste-na-campanha-e-no-sul-do-rs/",
-     "publicado_rss": "2026-12-22T16:00:58+00:00",
-     "visto_em": "2026-12-22T13:30:06-03:00",
-     "evidencia": "Em Uruguaiana, a leitura das 10h15 de segunda-feira (21) apontava 8,62 metros, acima da cota de inundação de 8,50 metros, com seis pessoas desabrigadas, segundo a Defesa Civil municipal"
-    },
-    {
-     "titulo": "Temporal derruba árvores e deixa mais de 700 consumidores sem luz",
-     "veiculo": "jornalcidade.net.br",
-     "url": "https://jornalcidade.net.br/noticias/geral/temporal-derruba-arvores-e-deixa-mais-de-700-consumidores-sem-luz/",
-     "publicado_rss": "2026-12-22T15:05:13+00:00",
-     "visto_em": "2026-12-22T12:30:06-03:00",
-     "evidencia": "O temporal que atingiu Uruguaiana durante a madrugada desta terça-feira, 22/12, provocou quedas de árvores e galhos, pontos de alagamento e interrupções no fornecimento de energia elétrica."
-    },
-    {
-     "titulo": "Temporal causa alagamento e deixa consumidores sem energia durante a madrugada em Uruguaiana",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/temporal-causa-alagamento-e-deixa-consumidores-sem-energia-durante-a-madrugada-em-uruguaiana-1.1774919",
-     "publicado_rss": "2026-12-22T13:52:30+00:00",
-     "visto_em": "2026-12-22T11:00:07-03:00",
-     "evidencia": "O temporal que atingiu a cidade de Uruguaiana a partir das 3h desta terça-feira provocou alguns pontos de alagamento, segundo a Coordenadoria Municipal de Defesa Civil, que acompanha as condições climáticas"
-    },
-    {
-     "titulo": "Fronteira Hoje | Cheia deixa duas famílias em abrigo em Uruguaiana",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/fronteira-hoje-cheia-deixa-duas-familias-em-abrigo-em-uruguaiana/",
-     "publicado_rss": "2026-12-21T23:37:32+00:00",
-     "visto_em": "2026-12-21T21:00:07-03:00",
-     "evidencia": "Seis pessoas, pertencentes a duas famílias, permaneciam acolhidas no abrigo municipal de Uruguaiana nesta segunda-feira (21), em razão da elevação do nível do Rio Uruguai."
-    },
-    {
-     "titulo": "Ronda PAT — Fronteira Oeste | Cheia do Rio Uruguai, orçamento municipal e mudanças no atendimento do CRAS",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/ronda-pat-fronteira-oeste-cheia-do-rio-uruguai-orcamento-municipal-e-mudancas-no-atendimento-do-cras/",
-     "publicado_rss": "2026-12-21T14:09:37+00:00",
-     "visto_em": "2026-12-21T11:30:06-03:00",
-     "evidencia": "No domingo (20), o boletim diurno da Defesa Civil do Rio Grande do Sul apontava que o nível do Rio Uruguai permanecia acima das cotas de inundação no trecho entre Itaqui e Uruguaiana, com tendência de estabilidade ou recuo."
-    },
-    {
-     "titulo": "Tempestades severas, granizo e risco de tornado colocam o Rio Grande do Sul em alerta nesta terça-feira",
-     "veiculo": "Notícias Agrícolas",
-     "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/433382-tempestades-severas-granizo-e-risco-de-tornado-colocam-o-rio-grande-do-sul-em-alerta-nesta-terca-feira.html",
-     "publicado_rss": "2026-12-21T13:18:18+00:00",
-     "visto_em": "2026-12-21T11:00:07-03:00",
-     "evidencia": "Em Uruguaiana, o nível estava em 8,66 metros na manhã desta segunda-feira (21), acima da cota de inundação de 8,50 metros."
-    },
-    {
-     "titulo": "Ronda PAT| Fronteira Oeste: risco de inundação diminui, prazo para quitar dívidas rurais termina e região tem eventos neste domingo",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/ronda-pat-fronteira-oeste-risco-de-inundacao-diminui-prazo-para-quitar-dividas-rurais-termina-e-regiao-tem-eventos-neste-domingo/",
-     "publicado_rss": "2026-12-20T15:45:19+00:00",
-     "visto_em": "2026-12-20T13:00:05-03:00",
-     "evidencia": "O Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden) reduziu de alto para moderado o risco de ocorrência ou permanência de inundações na região geográfica intermediária de Uruguaiana."
-    },
-    {
-     "titulo": "Cheia do Rio Uruguai leva à retirada preventiva de duas famílias em Uruguaiana",
-     "veiculo": "Agora RS",
-     "url": "https://agorars.com/rs/fronteira-oeste/cheia-rio-uruguai-familias-abrigo-uruguaiana/",
-     "publicado_rss": "2026-12-20T02:53:57+00:00",
-     "visto_em": "2026-12-20T07:00:07-03:00",
-     "evidencia": "Duas famílias ribeirinhas deixaram preventivamente suas casas em Uruguaiana neste sábado (19) devido à cheia do rio Uruguai e à previsão de novas chuvas nos próximos dias."
-    },
-    {
-     "titulo": "Rio Uruguai se aproxima da cota de inundação",
-     "veiculo": "jornalcidade.net.br",
-     "url": "https://jornalcidade.net.br/noticias/geral/rio-uruguai-se-aproxima-da-cota-de-inundacao/",
-     "publicado_rss": "2026-12-19T00:26:00+00:00",
-     "visto_em": "2026-12-18T21:30:05-03:00",
-     "evidencia": "Em Itaqui, o Rio Uruguai já ultrapassou a cota de inundação."
-    },
-    {
-     "titulo": "Defesa Civil prevê retirada de famílias no sábado",
-     "veiculo": "jornalcidade.net.br",
-     "url": "https://jornalcidade.net.br/noticias/geral/defesa-civil-preve-retirada-de-familias-no-sabado/",
-     "publicado_rss": "2026-12-18T01:22:49+00:00",
-     "visto_em": "2026-12-17T22:30:03-03:00",
-     "evidencia": "Em Itaqui, a estação registrou 8,39 metros às 17h desta quinta-feira, nove centímetros acima da cota de inundação, que é de 8,30 metros."
-    },
-    {
-     "titulo": "Centro de Monitoramento da Defesa Civil atualiza as condições hidrológicas para os próximos dias",
-     "veiculo": "Defesa Civil do Rio Grande do Sul",
-     "url": "https://www.defesacivil.rs.gov.br/centro-de-monitoramento-da-defesa-civil-atualiza-as-condicoes-hidrologicas-para-os-proximos-dias-6b1c21f93d982-6b21679f3855d",
-     "publicado_rss": "2026-12-15T16:17:20+00:00",
-     "visto_em": "2026-12-15T13:30:06-03:00",
-     "evidencia": "A cheia também deve avançar pelo rio Uruguai, cujo nível está em limiar de alerta, próximo da cota de inundação em Porto Mauá e São Borja, e segue em elevação a jusante."
-    },
-    {
-     "titulo": "Temporal provocou alagamentos e deixou 500 casas sem energia",
-     "veiculo": "jornalcidade.net.br",
-     "url": "https://jornalcidade.net.br/noticias/geral/temporal-provocou-alagamentos-e-deixou-500-casas-sem-energia/",
-     "publicado_rss": "2026-12-14T22:04:22+00:00",
-     "visto_em": "2026-12-14T19:30:06-03:00",
-     "evidencia": "cerca de 500 casas permaneciam sem fornecimento de energia elétrica"
-    },
-    {
-     "titulo": "Temporais provocam alagamentos, destelhamentos e deixam milhares de atingidos na Fronteira Oeste e Missões",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/temporais-provocam-alagamentos-destelhamentos-e-deixam-milhares-de-atingidos-na-fronteira-oeste-e-missoes/",
-     "publicado_rss": "2026-12-14T15:04:47+00:00",
-     "visto_em": "2026-12-14T12:30:06-03:00",
-     "evidencia": "Em Uruguaiana, onde o acumulado de chuva chegou a 140 milímetros, moradores da União das Vilas precisaram utilizar barcos para sair de suas residências."
-    },
-    {
-     "titulo": "Temporal causa alagamentos em Uruguaiana",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/temporal-causa-alagamentos-em-uruguaiana-1.1772827",
-     "publicado_rss": "2026-12-14T13:49:40+00:00",
-     "visto_em": "2026-12-14T11:00:05-03:00",
-     "evidencia": "Uruguaiana, na Fronteira Oeste, foi atingida por uma forte chuva, que causou diversos pontos de alagamento em diferentes regiões da cidade."
-    },
-    {
-     "titulo": "Chuva intensa de 140 mm em 24 horas causa alagamentos e estragos em Uruguaiana",
-     "veiculo": "www.bra1.com.br",
-     "url": "https://www.bra1.com.br/geral/id-746347/chuva_intensa_de_140_mm_em_24_horas_causa_alagamentos_e_estragos_em_uruguaiana",
-     "publicado_rss": "2026-12-14T11:20:29+00:00",
-     "visto_em": "2026-12-14T09:30:06-03:00",
-     "evidencia": "Segundo a prefeitura, alagamentos ocorreram em diferentes regiões da cidade, inclusive em residências."
-    },
-    {
-     "titulo": "Uruguaiana registra diversos estragos após acumulado de 140 milímetros de chuva",
-     "veiculo": "Paraná Urgente",
-     "url": "https://www.paranaurgente.com.br/noticia/uruguaiana-registra-diversos-estragos-apos-acumulado-de-140-milimetros-de-chuva",
-     "publicado_rss": "2026-12-14T10:37:00+00:00",
-     "visto_em": "2026-12-14T08:00:05-03:00",
-     "evidencia": "alagamentos ocorreram em diferentes regiões da cidade, atingindo residências"
-    },
-    {
-     "titulo": "Uruguaiana (RS) tem estragos após 140 milímetros de chuva em 24 horas",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/uruguaiana-rs-tem-estragos-apos-140-milimetros-de-chuva-em-24-horas/",
-     "publicado_rss": "2026-12-14T10:16:22+00:00",
-     "visto_em": "2026-12-14T07:30:07-03:00",
-     "evidencia": "alagamentos ocorreram em diferentes regiões da cidade, inclusive em residências."
-    },
-    {
-     "titulo": "Chuva intensa de até 100 mm em 24h deve atingir o RS nesta semana",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/chuva-intensa-de-ate-100m-em-24h-deve-atingir-o-rs-nesta-semana.ghtml",
-     "publicado_rss": "2026-12-14T03:00:00+00:00",
-     "visto_em": "2026-12-14T07:00:06-03:00",
-     "evidencia": "Já no domingo (13), um temporal com 140 mm de chuva causou alagamentos em Uruguaiana e moradores precisaram se deslocar de barco pelas ruas."
-    },
-    {
-     "titulo": "Chuva de 140 mm alaga casas em Uruguaiana",
-     "veiculo": "Real News",
-     "url": "https://realnews.com.br/uruguaiana-temporal-alagamentos-140-mm-dezembro-2026/",
-     "publicado_rss": "2026-12-14T06:04:17+00:00",
-     "visto_em": "2026-12-14T07:00:06-03:00",
-     "evidencia": "A água entrou em casas da Rua Íris Valls, em Uruguaiana, depois de a cidade registrar 140 milímetros de chuva em 24 horas entre a noite de sábado (12) e o domingo (13)."
-    },
-    {
-     "titulo": "VÍDEO: Homem usa barco e pá para remar nas ruas alagadas de cidade do RS atingida por temporal",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/google/amp/rs/rio-grande-do-sul/noticia/2026/12/13/homem-usa-barco-e-pa-para-remar.ghtml",
-     "publicado_rss": "2026-12-13T23:16:28+00:00",
-     "visto_em": "2026-12-13T22:00:06-03:00",
-     "evidencia": "Como resultado, algumas ruas da cidade ficaram alagadas."
-    },
-    {
-     "titulo": "Uruguaiana tem chuva forte, ruas alagadas e alerta de granizo neste fim de semana",
-     "veiculo": "GZH",
-     "url": "https://gauchazh.clicrbs.com.br/geral/noticia/2026/12/uruguaiana-tem-chuva-forte-ruas-alagadas-e-alerta-de-granizo-neste-fim-de-semana-cmxmguj2w02c8016ieufm10q7.html",
-     "publicado_rss": "2026-12-13T23:21:27+00:00",
-     "visto_em": "2026-12-13T20:30:06-03:00",
-     "evidencia": "Muita chuva em um curto período de tempo causa alagamento em alguns pontos da cidade."
-    }
-   ]
-  },
-  {
    "id": "5a92f53e9439",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -19234,14 +19098,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-14T10:30:06-03:00",
-   "atualizado_em": "2026-12-22T17:33:44-03:00",
+   "atualizado_em": "2026-12-22T19:33:34-03:00",
    "outros_locais": null,
-   "n_fontes": 77,
+   "n_fontes": 78,
    "n_veiculos": 42,
    "fonte_unica": false,
-   "com_evidencia": 76,
-   "com_texto": 72,
+   "com_evidencia": 77,
+   "com_texto": 73,
    "fontes": [
+    {
+     "titulo": "Solidariedade em São Gabriel do Oeste: doações para vítimas das enchentes lotam caminhonete",
+     "veiculo": "Veja Folha",
+     "url": "https://vejafolha.com.br/noticias/solidariedade-em-sao-gabriel-do-oeste-doacoes-para-vitimas-das-enchentes-lotam-caminhonete/",
+     "publicado_rss": "2026-12-22T21:10:00+00:00",
+     "visto_em": "2026-12-22T19:30:06-03:00",
+     "evidencia": "A expectativa é que os materiais arrecadados ajudem famílias que enfrentam os prejuízos provocados pelo avanço das águas."
+    },
     {
      "titulo": "Cheia suspende até travessia de moradores por barco em Fátima do Sul",
      "veiculo": "Correio do Estado",
@@ -19857,6 +19729,221 @@
      "publicado_rss": "2026-12-14T13:16:43+00:00",
      "visto_em": "2026-12-14T10:30:06-03:00",
      "evidencia": "Segundo o boletim da Sala de Situação do Instituto de Meio Ambiente de Mato Grosso do Sul (Imasul), divulgado na sexta-feira (11), o Rio Dourados atingiu 4,19 metros, ultrapassando a cota de emergência, estabelecida em 4 metros."
+    }
+   ]
+  },
+  {
+   "id": "96533f1d4188",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva de 140 mm alaga ruas de Uruguaiana (RS)",
+   "resumo": "Chuva de mais de 140 mm entre sábado (12) e domingo (13) alagou ruas de Uruguaiana, e moradores da União das Vilas usaram barcos para sair de casa. A Defesa Civil distribuiu lonas a algumas famílias, não houve feridos e o Rio Uruguai, em cerca de 4 m, segue abaixo da cota de inundação de 8,5 m.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Uruguaiana",
+   "uf": "RS",
+   "cod_ibge": "4322400",
+   "lat": -29.8406,
+   "lon": -56.7294,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-12",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 4,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-13T20:30:06-03:00",
+   "atualizado_em": "2026-12-22T19:05:33-03:00",
+   "outros_locais": null,
+   "n_fontes": 22,
+   "n_veiculos": 13,
+   "fonte_unica": false,
+   "com_evidencia": 22,
+   "com_texto": 22,
+   "fontes": [
+    {
+     "titulo": "Rio Uruguai deixa a cota de inundação",
+     "veiculo": "jornalcidade.net.br",
+     "url": "https://jornalcidade.net.br/noticias/geral/rio-uruguai-deixa-a-cota-de-inundacao/",
+     "publicado_rss": "2026-12-22T21:32:51+00:00",
+     "visto_em": "2026-12-22T19:00:08-03:00",
+     "evidencia": "Conforme a Defesa Civil de Uruguaiana, seis pessoas de duas famílias permanecem desabrigadas e estão acolhidas no abrigo montado no Centro Esportivo Zona Leste, no bairro Santo Inácio."
+    },
+    {
+     "titulo": "Defesa Civil mantém alerta de tempestades severas nesta terça no Oeste, na Campanha e no Sul do RS",
+     "veiculo": "Porto Alegre 24 Horas",
+     "url": "https://poa24horas.com.br/tempo/2026/12/defesa-civil-mantem-alerta-de-tempestades-severas-nesta-terca-no-oeste-na-campanha-e-no-sul-do-rs/",
+     "publicado_rss": "2026-12-22T16:00:58+00:00",
+     "visto_em": "2026-12-22T13:30:06-03:00",
+     "evidencia": "Em Uruguaiana, a leitura das 10h15 de segunda-feira (21) apontava 8,62 metros, acima da cota de inundação de 8,50 metros, com seis pessoas desabrigadas, segundo a Defesa Civil municipal"
+    },
+    {
+     "titulo": "Temporal derruba árvores e deixa mais de 700 consumidores sem luz",
+     "veiculo": "jornalcidade.net.br",
+     "url": "https://jornalcidade.net.br/noticias/geral/temporal-derruba-arvores-e-deixa-mais-de-700-consumidores-sem-luz/",
+     "publicado_rss": "2026-12-22T15:05:13+00:00",
+     "visto_em": "2026-12-22T12:30:06-03:00",
+     "evidencia": "O temporal que atingiu Uruguaiana durante a madrugada desta terça-feira, 22/12, provocou quedas de árvores e galhos, pontos de alagamento e interrupções no fornecimento de energia elétrica."
+    },
+    {
+     "titulo": "Temporal causa alagamento e deixa consumidores sem energia durante a madrugada em Uruguaiana",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/temporal-causa-alagamento-e-deixa-consumidores-sem-energia-durante-a-madrugada-em-uruguaiana-1.1774919",
+     "publicado_rss": "2026-12-22T13:52:30+00:00",
+     "visto_em": "2026-12-22T11:00:07-03:00",
+     "evidencia": "O temporal que atingiu a cidade de Uruguaiana a partir das 3h desta terça-feira provocou alguns pontos de alagamento, segundo a Coordenadoria Municipal de Defesa Civil, que acompanha as condições climáticas"
+    },
+    {
+     "titulo": "Fronteira Hoje | Cheia deixa duas famílias em abrigo em Uruguaiana",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/fronteira-hoje-cheia-deixa-duas-familias-em-abrigo-em-uruguaiana/",
+     "publicado_rss": "2026-12-21T23:37:32+00:00",
+     "visto_em": "2026-12-21T21:00:07-03:00",
+     "evidencia": "Seis pessoas, pertencentes a duas famílias, permaneciam acolhidas no abrigo municipal de Uruguaiana nesta segunda-feira (21), em razão da elevação do nível do Rio Uruguai."
+    },
+    {
+     "titulo": "Ronda PAT — Fronteira Oeste | Cheia do Rio Uruguai, orçamento municipal e mudanças no atendimento do CRAS",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/ronda-pat-fronteira-oeste-cheia-do-rio-uruguai-orcamento-municipal-e-mudancas-no-atendimento-do-cras/",
+     "publicado_rss": "2026-12-21T14:09:37+00:00",
+     "visto_em": "2026-12-21T11:30:06-03:00",
+     "evidencia": "No domingo (20), o boletim diurno da Defesa Civil do Rio Grande do Sul apontava que o nível do Rio Uruguai permanecia acima das cotas de inundação no trecho entre Itaqui e Uruguaiana, com tendência de estabilidade ou recuo."
+    },
+    {
+     "titulo": "Tempestades severas, granizo e risco de tornado colocam o Rio Grande do Sul em alerta nesta terça-feira",
+     "veiculo": "Notícias Agrícolas",
+     "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/433382-tempestades-severas-granizo-e-risco-de-tornado-colocam-o-rio-grande-do-sul-em-alerta-nesta-terca-feira.html",
+     "publicado_rss": "2026-12-21T13:18:18+00:00",
+     "visto_em": "2026-12-21T11:00:07-03:00",
+     "evidencia": "Em Uruguaiana, o nível estava em 8,66 metros na manhã desta segunda-feira (21), acima da cota de inundação de 8,50 metros."
+    },
+    {
+     "titulo": "Ronda PAT| Fronteira Oeste: risco de inundação diminui, prazo para quitar dívidas rurais termina e região tem eventos neste domingo",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/ronda-pat-fronteira-oeste-risco-de-inundacao-diminui-prazo-para-quitar-dividas-rurais-termina-e-regiao-tem-eventos-neste-domingo/",
+     "publicado_rss": "2026-12-20T15:45:19+00:00",
+     "visto_em": "2026-12-20T13:00:05-03:00",
+     "evidencia": "O Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden) reduziu de alto para moderado o risco de ocorrência ou permanência de inundações na região geográfica intermediária de Uruguaiana."
+    },
+    {
+     "titulo": "Cheia do Rio Uruguai leva à retirada preventiva de duas famílias em Uruguaiana",
+     "veiculo": "Agora RS",
+     "url": "https://agorars.com/rs/fronteira-oeste/cheia-rio-uruguai-familias-abrigo-uruguaiana/",
+     "publicado_rss": "2026-12-20T02:53:57+00:00",
+     "visto_em": "2026-12-20T07:00:07-03:00",
+     "evidencia": "Duas famílias ribeirinhas deixaram preventivamente suas casas em Uruguaiana neste sábado (19) devido à cheia do rio Uruguai e à previsão de novas chuvas nos próximos dias."
+    },
+    {
+     "titulo": "Rio Uruguai se aproxima da cota de inundação",
+     "veiculo": "jornalcidade.net.br",
+     "url": "https://jornalcidade.net.br/noticias/geral/rio-uruguai-se-aproxima-da-cota-de-inundacao/",
+     "publicado_rss": "2026-12-19T00:26:00+00:00",
+     "visto_em": "2026-12-18T21:30:05-03:00",
+     "evidencia": "Em Itaqui, o Rio Uruguai já ultrapassou a cota de inundação."
+    },
+    {
+     "titulo": "Defesa Civil prevê retirada de famílias no sábado",
+     "veiculo": "jornalcidade.net.br",
+     "url": "https://jornalcidade.net.br/noticias/geral/defesa-civil-preve-retirada-de-familias-no-sabado/",
+     "publicado_rss": "2026-12-18T01:22:49+00:00",
+     "visto_em": "2026-12-17T22:30:03-03:00",
+     "evidencia": "Em Itaqui, a estação registrou 8,39 metros às 17h desta quinta-feira, nove centímetros acima da cota de inundação, que é de 8,30 metros."
+    },
+    {
+     "titulo": "Centro de Monitoramento da Defesa Civil atualiza as condições hidrológicas para os próximos dias",
+     "veiculo": "Defesa Civil do Rio Grande do Sul",
+     "url": "https://www.defesacivil.rs.gov.br/centro-de-monitoramento-da-defesa-civil-atualiza-as-condicoes-hidrologicas-para-os-proximos-dias-6b1c21f93d982-6b21679f3855d",
+     "publicado_rss": "2026-12-15T16:17:20+00:00",
+     "visto_em": "2026-12-15T13:30:06-03:00",
+     "evidencia": "A cheia também deve avançar pelo rio Uruguai, cujo nível está em limiar de alerta, próximo da cota de inundação em Porto Mauá e São Borja, e segue em elevação a jusante."
+    },
+    {
+     "titulo": "Temporal provocou alagamentos e deixou 500 casas sem energia",
+     "veiculo": "jornalcidade.net.br",
+     "url": "https://jornalcidade.net.br/noticias/geral/temporal-provocou-alagamentos-e-deixou-500-casas-sem-energia/",
+     "publicado_rss": "2026-12-14T22:04:22+00:00",
+     "visto_em": "2026-12-14T19:30:06-03:00",
+     "evidencia": "cerca de 500 casas permaneciam sem fornecimento de energia elétrica"
+    },
+    {
+     "titulo": "Temporais provocam alagamentos, destelhamentos e deixam milhares de atingidos na Fronteira Oeste e Missões",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/temporais-provocam-alagamentos-destelhamentos-e-deixam-milhares-de-atingidos-na-fronteira-oeste-e-missoes/",
+     "publicado_rss": "2026-12-14T15:04:47+00:00",
+     "visto_em": "2026-12-14T12:30:06-03:00",
+     "evidencia": "Em Uruguaiana, onde o acumulado de chuva chegou a 140 milímetros, moradores da União das Vilas precisaram utilizar barcos para sair de suas residências."
+    },
+    {
+     "titulo": "Temporal causa alagamentos em Uruguaiana",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/temporal-causa-alagamentos-em-uruguaiana-1.1772827",
+     "publicado_rss": "2026-12-14T13:49:40+00:00",
+     "visto_em": "2026-12-14T11:00:05-03:00",
+     "evidencia": "Uruguaiana, na Fronteira Oeste, foi atingida por uma forte chuva, que causou diversos pontos de alagamento em diferentes regiões da cidade."
+    },
+    {
+     "titulo": "Chuva intensa de 140 mm em 24 horas causa alagamentos e estragos em Uruguaiana",
+     "veiculo": "www.bra1.com.br",
+     "url": "https://www.bra1.com.br/geral/id-746347/chuva_intensa_de_140_mm_em_24_horas_causa_alagamentos_e_estragos_em_uruguaiana",
+     "publicado_rss": "2026-12-14T11:20:29+00:00",
+     "visto_em": "2026-12-14T09:30:06-03:00",
+     "evidencia": "Segundo a prefeitura, alagamentos ocorreram em diferentes regiões da cidade, inclusive em residências."
+    },
+    {
+     "titulo": "Uruguaiana registra diversos estragos após acumulado de 140 milímetros de chuva",
+     "veiculo": "Paraná Urgente",
+     "url": "https://www.paranaurgente.com.br/noticia/uruguaiana-registra-diversos-estragos-apos-acumulado-de-140-milimetros-de-chuva",
+     "publicado_rss": "2026-12-14T10:37:00+00:00",
+     "visto_em": "2026-12-14T08:00:05-03:00",
+     "evidencia": "alagamentos ocorreram em diferentes regiões da cidade, atingindo residências"
+    },
+    {
+     "titulo": "Uruguaiana (RS) tem estragos após 140 milímetros de chuva em 24 horas",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/uruguaiana-rs-tem-estragos-apos-140-milimetros-de-chuva-em-24-horas/",
+     "publicado_rss": "2026-12-14T10:16:22+00:00",
+     "visto_em": "2026-12-14T07:30:07-03:00",
+     "evidencia": "alagamentos ocorreram em diferentes regiões da cidade, inclusive em residências."
+    },
+    {
+     "titulo": "Chuva intensa de até 100 mm em 24h deve atingir o RS nesta semana",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/chuva-intensa-de-ate-100m-em-24h-deve-atingir-o-rs-nesta-semana.ghtml",
+     "publicado_rss": "2026-12-14T03:00:00+00:00",
+     "visto_em": "2026-12-14T07:00:06-03:00",
+     "evidencia": "Já no domingo (13), um temporal com 140 mm de chuva causou alagamentos em Uruguaiana e moradores precisaram se deslocar de barco pelas ruas."
+    },
+    {
+     "titulo": "Chuva de 140 mm alaga casas em Uruguaiana",
+     "veiculo": "Real News",
+     "url": "https://realnews.com.br/uruguaiana-temporal-alagamentos-140-mm-dezembro-2026/",
+     "publicado_rss": "2026-12-14T06:04:17+00:00",
+     "visto_em": "2026-12-14T07:00:06-03:00",
+     "evidencia": "A água entrou em casas da Rua Íris Valls, em Uruguaiana, depois de a cidade registrar 140 milímetros de chuva em 24 horas entre a noite de sábado (12) e o domingo (13)."
+    },
+    {
+     "titulo": "VÍDEO: Homem usa barco e pá para remar nas ruas alagadas de cidade do RS atingida por temporal",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/google/amp/rs/rio-grande-do-sul/noticia/2026/12/13/homem-usa-barco-e-pa-para-remar.ghtml",
+     "publicado_rss": "2026-12-13T23:16:28+00:00",
+     "visto_em": "2026-12-13T22:00:06-03:00",
+     "evidencia": "Como resultado, algumas ruas da cidade ficaram alagadas."
+    },
+    {
+     "titulo": "Uruguaiana tem chuva forte, ruas alagadas e alerta de granizo neste fim de semana",
+     "veiculo": "GZH",
+     "url": "https://gauchazh.clicrbs.com.br/geral/noticia/2026/12/uruguaiana-tem-chuva-forte-ruas-alagadas-e-alerta-de-granizo-neste-fim-de-semana-cmxmguj2w02c8016ieufm10q7.html",
+     "publicado_rss": "2026-12-13T23:21:27+00:00",
+     "visto_em": "2026-12-13T20:30:06-03:00",
+     "evidencia": "Muita chuva em um curto período de tempo causa alagamento em alguns pontos da cidade."
     }
    ]
   },
@@ -24866,6 +24953,20 @@
   "sai_apos_dias": 7,
   "itens": [
    {
+    "data": "2026-12-22T22:10:00+00:00",
+    "titulo": "Contaminação de rio mantém captação de água suspensa em Aimorés",
+    "oficial": false,
+    "resumo": "A captação de água do Rio Manhuaçu em Aimorés segue suspensa por orientação da Vigilância Sanitária, e a prefeitura usa caminhões-pipa para abastecer os reservatórios.",
+    "fontes": [
+     {
+      "titulo": "Contaminação de rio mantém captação de água suspensa em Aimorés",
+      "veiculo": "Estado de Minas",
+      "url": "https://www.em.com.br/gerais/2026/12/7558560-contaminacao-de-rio-mantem-captacao-de-agua-suspensa-em-aimores.html",
+      "visto_em": "2026-12-22T19:30:06-03:00"
+     }
+    ]
+   },
+   {
     "data": "2026-12-22T19:37:25+00:00",
     "titulo": "Aimorés entra em situação de emergência por falta de água após derramamento químico em Lajinha",
     "oficial": false,
@@ -26470,45 +26571,46 @@
   ]
  },
  "contagem": {
-  "publicados": 156,
+  "publicados": 157,
   "em_acompanhamento": 17,
-  "aguardando": 46
+  "aguardando": 47
  },
  "rodada": {
-  "ultima_rodada": "2026-12-22T19:00:08-03:00",
-  "janela_horas": 3,
+  "ultima_rodada": "2026-12-22T19:30:06-03:00",
+  "janela_horas": 2,
   "coleta": {
-   "janela_horas": 3,
+   "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 189,
-   "itens_unicos": 146,
+   "itens_brutos": 134,
+   "itens_unicos": 95,
    "completa": true,
-   "novos": 24,
-   "descartes_filtro": 4
+   "novos": 18,
+   "descartes_filtro": 3
   },
   "triagem": {
    "executada": true,
-   "na_fila": 24,
-   "passaram_passo1": 16,
-   "lidas_passo2": 16,
-   "eventos_extraidos": 15,
-   "eventos_decididos": 0,
-   "fora_do_lote": 0,
-   "espera_lote_s": 0,
+   "na_fila": 18,
+   "passaram_passo1": 11,
+   "lidas_passo2": 11,
+   "eventos_extraidos": 10,
+   "eventos_decididos": 4,
+   "fora_do_lote": 1,
+   "espera_lote_s": 95,
    "pendentes": 0,
    "ana_na_midia": 0,
-   "caso": 0,
-   "custo_rodada_usd": 0.010213,
-   "chamadas": 18,
+   "caso": 1,
+   "custo_rodada_usd": 0.033892,
+   "chamadas": 15,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.010213
+    "claude-haiku-5-5": 0.006554,
+    "claude-sonnet-5-5": 0.027338
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.8016,
-  "mes_usd": 23.2627,
+  "hoje_usd": 0.8355,
+  "mes_usd": 23.2965,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
