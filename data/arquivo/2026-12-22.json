@@ -1104,7 +1104,7 @@
   "resumo": "A cheia do Rio Dourados submergiu os motores do sistema de captação da Sanesul, que desligou o bombeamento convencional. A cidade será abastecida por poços, com racionamento e redução de pressão, e não havia previsão de normalização.",
   "titulo": "Cheia inunda captação da Sanesul e Dourados (MS) entra em racionamento de água",
   "primeiro_visto_em": "2026-12-22T11:30:07-03:00",
-  "atualizado_em": "2026-12-22T15:04:50-03:00",
+  "atualizado_em": "2026-12-22T15:34:31-03:00",
   "fontes": [
    {
     "id": "9b06dc2fc087",
@@ -1192,6 +1192,17 @@
     "publicado_rss": "2026-12-22T17:32:00+00:00",
     "visto_em": "2026-12-22T15:00:06-03:00",
     "evidencia": "As enchentes do Rio Dourados provocaram a inundação dos motores do sistema de captação de água do município, comprometendo o abastecimento em toda a cidade.",
+    "tem_texto": true
+   },
+   {
+    "id": "9e235ea6ba7c",
+    "titulo": "Enchentes submergem motores de captação e fazem 2ª maior cidade de MS racionar água",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/22/enchentes-submergem-motores-de-captacao-e-fazem-2a-maior-cidade-de-ms-racionar-agua.ghtml",
+    "publicado_rss": "2026-12-22T18:16:38+00:00",
+    "visto_em": "2026-12-22T15:30:07-03:00",
+    "evidencia": "Infelizmente perdemos a estação de bombeamento do Rio Dourados, nem posso falar o nível do rio porque ele cobriu, passou a régua de medição, algo jamais imaginado",
     "tem_texto": true
    }
   ],
@@ -1713,6 +1724,58 @@
    "publicar": true,
    "motivo": "A notícia, de 22/12/2026, relata situação em curso: famílias de duas fazendas rurais de Dom Basílio (BA) vivem com 2000 litros de água por mês, fornecidos por carros-pipa da prefeitura. O impacto é local, restrito a duas localidades rurais, e baseado em relato de moradora, sem decreto nem indicação de colapso do abastecimento municipal. A gravidade 4 do primeiro leitor está superestimada, por isso a reduzo para 3. Não é o mesmo evento do item 1, que trata de decretos de emergência em outros municípios.",
    "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "d97b20180965",
+  "chave": "barragem|3502804",
+  "secao": "agua_barragens",
+  "tipo_evento": "usina_hidreletrica",
+  "municipio": "Araçatuba",
+  "uf": "SP",
+  "cod_ibge": "3502804",
+  "lat": -21.1139,
+  "lon": -50.5745,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Tietê; Rio Paraná",
+  "data_evento": "2026-12-15",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "O alto volume de chuvas levou à abertura simultânea dos vertedouros de cinco usinas hidrelétricas na região de Araçatuba, com a primeira abertura em 2/12 e a mais recente, em Ilha Solteira, em 18/12. A abertura é coordenada pelo ONS e, segundo o texto, é um procedimento comum em período de chuvas significativas.",
+  "titulo": "Cinco usinas abrem vertedouros nos rios Tietê e Paraná na região de Araçatuba (SP)",
+  "primeiro_visto_em": "2026-12-22T15:30:07-03:00",
+  "atualizado_em": "2026-12-22T15:35:07-03:00",
+  "fontes": [
+   {
+    "id": "23ef19da84ba",
+    "titulo": "Cinco usinas da região estão com as comportas abertas",
+    "veiculo": "O LIBERAL REGIONAL",
+    "site": "https://lr1.com.br",
+    "url": "https://lr1.com.br/cidades/cinco-usinas-da-regiao-estao-com-as-comportas-abertas/",
+    "publicado_rss": "2026-12-22T18:02:56+00:00",
+    "visto_em": "2026-12-22T15:30:07-03:00",
+    "evidencia": "O alto volume de chuvas registrado neste ano levou à abertura simultânea dos vertedouros de cinco usinas hidrelétricas na região de Araçatuba.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-22T15:36:38-03:00",
+   "publicar": true,
+   "motivo": "O texto relata vertedouros de cinco usinas abertos em dezembro (Ilha Solteira em 18/12, Três Irmãos em 15/12), com operação em curso, no Brasil. Cabe em abertura de comportas e vertimento. O texto não relata impacto a jusante, alerta ou vítimas, e diz que o procedimento é comum em período de chuvas, então a gravidade fica baixa e a notícia tem pouca base para destaque. Mantida a publicação por ser fato em curso, com gravidade 3 por causa da abertura simultânea de várias usinas, algo raro.",
+   "gravidade_primeiro_leitor": 3
   }
  }
 ]
