@@ -2219,7 +2219,7 @@
   "resumo": "A Apac informou em 22/12 que 32 dos 99 reservatórios monitorados em Pernambuco estão com menos de 10% da capacidade e sete estão com 0%, a maioria no Sertão. O quadro piorou em relação a 9 de novembro, quando eram 29 em colapso e seis vazios.",
   "titulo": "Pernambuco tem 32 reservatórios em colapso e sete secos, aponta Apac",
   "primeiro_visto_em": "2026-12-22T16:00:06-03:00",
-  "atualizado_em": "2026-12-22T16:04:25-03:00",
+  "atualizado_em": "2026-12-22T20:35:31-03:00",
   "fontes": [
    {
     "id": "e2aa6f297e9a",
@@ -2231,6 +2231,17 @@
     "visto_em": "2026-12-22T16:00:06-03:00",
     "evidencia": "O estado de Pernambuco tem 32 reservatórios com menos de 10% da capacidade de armazenamento, sendo que sete estão completamente sem água.",
     "tem_texto": true
+   },
+   {
+    "id": "46ba00432e6c",
+    "titulo": "Pernambuco tem 32 reservatórios em colapso e outros 18 em situação de pré-colapso ou alerta",
+    "veiculo": "Pernambuco Notícias",
+    "site": "https://pernambuconoticias.com.br",
+    "url": "https://pernambuconoticias.com.br/pernambuco-tem-32-reservatorios-em-colapso-e-outros-18-em-situacao-de-pre-colapso-ou-alerta/",
+    "publicado_rss": "2026-12-22T23:19:46+00:00",
+    "visto_em": "2026-12-22T20:30:07-03:00",
+    "evidencia": "Dos 99 reservatórios monitorados pela Agência Pernambucana de Águas e Clima (Apac), 32 estão em situação de colapso, com menos de 10% da capacidade de armazenamento de água.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -2239,7 +2250,13 @@
    "publicar": true,
    "motivo": "O boletim da Apac divulgado em 22/12/2026 traz fato concreto e atual: 32 reservatórios em colapso e sete zerados, piora em relação a 9 de novembro. Enquadra-se como seca com impacto (reservatórios em nível crítico). Não há decreto, interrupção de abastecimento nem racionamento no texto, então a gravidade fica em 3 e a urgência em acompanhamento. Não é o mesmo evento dos itens 1 e 2, que tratam de rodízio e falta de água em cidades específicas.",
    "gravidade_primeiro_leitor": 3
-  }
+  },
+  "chaves_extras": [
+   "seca|2604106"
+  ],
+  "outros_locais": [
+   "Caruaru"
+  ]
  },
  {
   "id": "e208726daa5e",
@@ -2717,6 +2734,110 @@
    "em": "2026-12-22T20:06:39-03:00",
    "publicar": true,
    "motivo": "O texto relata fatos ocorridos hoje (22/12) em São Paulo: temporal com 84 chamados por queda de árvores, 8 por alagamentos e quase meio milhão de clientes da Enel sem luz, caindo para 93 mil. É apagão de grande alcance na Grande SP, o que se enquadra na rubrica. Não há mortes, desabrigados nem decreto, então a gravidade é moderada. Não é o mesmo evento da chuva de 14-15/12 (evento 5).",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "8ca645ecc648",
+  "chave": "cheia|5005707",
+  "secao": "agua_barragens",
+  "tipo_evento": "cheia_inundacao",
+  "municipio": "Naviraí",
+  "uf": "MS",
+  "cod_ibge": "5005707",
+  "lat": -23.0225,
+  "lon": -54.0257,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Paraná",
+  "data_evento": "2026-12-22",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "A PMA constatou que o acesso à travessia da balsa no Porto Caiuá, em Naviraí, permanece interditado, com trecho intrafegável por atoleiros. Na margem paranaense, em Porto Felício (PR), moradores deixaram seus ranchos por causa da cheia do Rio Paraná; não houve resgates na margem sul-mato-grossense, segundo ribeirinhos.",
+  "titulo": "Acesso à balsa do Porto Caiuá, em Naviraí (MS), segue interditado após cheia do Rio Paraná",
+  "primeiro_visto_em": "2026-12-22T20:30:07-03:00",
+  "atualizado_em": "2026-12-22T20:33:51-03:00",
+  "fontes": [
+   {
+    "id": "965ed7f70786",
+    "titulo": "PMA monitora áreas de risco em Naviraí e região; acesso ao Porto Caiuá continua interditado",
+    "veiculo": "MS em Foco",
+    "site": "https://msemfoco.com.br",
+    "url": "https://msemfoco.com.br/noticia/7790/pma-monitora-areas-de-risco-em-navirai-e-regiao-acesso-ao-porto-caiua-continua-interditado",
+    "publicado_rss": "2026-12-22T22:13:00+00:00",
+    "visto_em": "2026-12-22T20:30:07-03:00",
+    "evidencia": "Já no Porto Caiuá, na rodovia MS-489, o acesso à travessia da balsa permanece interditado.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-22T20:36:24-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fatos ocorridos: acesso à balsa do Porto Caiuá (MS-489) interditado, trecho intrafegável por atoleiros e moradores de ranchos em Porto Felício (PR) forçados a sair pela cheia do Rio Paraná, em operação da PMA de 22/12. Impacto local e sem vítimas, e o nível do Rio Amambai está em queda. Não é o mesmo evento do nº 6 (Batayporã), que é outro município e outra data.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "742aeeb39eb3",
+  "chave": "agua|3550308",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "São Paulo",
+  "uf": "SP",
+  "cod_ibge": "3550308",
+  "lat": -23.6501,
+  "lon": -46.6481,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-22",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Segundo a Sabesp, a falta de energia elétrica impediu o bombeamento e afetou o abastecimento em imóveis das zonas leste e oeste de São Paulo e em São Bernardo do Campo. A empresa aguardava previsão da Enel para o restabelecimento da energia, condição para retomar a água.",
+  "titulo": "Queda de energia interrompe abastecimento de água em bairros de São Paulo e São Bernardo do Campo",
+  "primeiro_visto_em": "2026-12-22T20:30:07-03:00",
+  "atualizado_em": "2026-12-22T20:33:56-03:00",
+  "fontes": [
+   {
+    "id": "08528bf6f6ae",
+    "titulo": "Falta de energia afeta abastecimento de água na Grande SP, diz Sabesp",
+    "veiculo": "Metrópoles",
+    "site": "https://www.metropoles.com",
+    "url": "https://www.metropoles.com/sao-paulo/falta-de-energia-afeta-abastecimento-de-agua-na-grande-sp-diz-sabesp",
+    "publicado_rss": "2026-12-22T22:58:00+00:00",
+    "visto_em": "2026-12-22T20:30:07-03:00",
+    "evidencia": "A queda no fornecimento de energia elétrica afetou o abastecimento de água em imóveis nas zonas leste e oeste de São Paulo, além de São Bernardo do Campo (ABC).",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-22T20:35:31-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato ocorrido hoje (22/12) em São Paulo e São Bernardo do Campo: a queda de energia impediu o bombeamento e afetou o abastecimento de água em bairros nomeados. O impacto é em bairros, sem colapso de cidade inteira e com solução dependente do restabelecimento da energia, então a gravidade 4 do primeiro leitor é exagerada; corrijo para 3. Não coincide com nenhum evento publicado.",
    "gravidade_primeiro_leitor": 4
   }
  }
