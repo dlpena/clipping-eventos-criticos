@@ -1,37 +1,35 @@
 {
- "ultima_rodada": "2026-12-21T22:00:07-03:00",
- "janela_horas": 3,
- "ultima_coleta_completa": "2026-12-21T20:30:06-03:00",
- "duracao_s": 371,
+ "ultima_rodada": "2026-12-21T22:30:06-03:00",
+ "janela_horas": 4,
+ "ultima_coleta_completa": "2026-12-21T22:30:06-03:00",
+ "duracao_s": 330,
  "coleta": {
-  "janela_horas": 3,
-  "buscas": 38,
-  "itens_brutos": 125,
-  "itens_unicos": 94,
-  "completa": false,
-  "novos": 10,
-  "descartes_filtro": 5
+  "janela_horas": 4,
+  "buscas": 39,
+  "itens_brutos": 169,
+  "itens_unicos": 132,
+  "completa": true,
+  "novos": 12,
+  "descartes_filtro": 3
  },
  "triagem": {
   "executada": true,
-  "na_fila": 10,
-  "passaram_passo1": 7,
-  "lidas_passo2": 7,
-  "eventos_extraidos": 6,
-  "eventos_decididos": 3,
-  "fora_do_lote": 0,
-  "espera_lote_s": 76,
+  "na_fila": 12,
+  "passaram_passo1": 10,
+  "lidas_passo2": 10,
+  "eventos_extraidos": 10,
+  "eventos_decididos": 4,
+  "fora_do_lote": 2,
+  "espera_lote_s": 74,
   "pendentes": 0,
   "ana_na_midia": 0,
   "caso": 0,
-  "custo_rodada_usd": 0.022716,
-  "chamadas": 10,
+  "custo_rodada_usd": 0.037971,
+  "chamadas": 13,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.004359,
-   "claude-sonnet-5-5": 0.018357
+   "claude-haiku-5-5": 0.005935,
+   "claude-sonnet-5-5": 0.032036
   }
  },
- "avisos": [
-  "busca 'desabrigados chuva': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
- ]
+ "avisos": []
 }
