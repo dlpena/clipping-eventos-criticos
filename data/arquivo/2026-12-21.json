@@ -1587,6 +1587,80 @@
   }
  },
  {
+  "id": "21fe7040091e",
+  "chave": "agua|3518305",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Guararema",
+  "uf": "SP",
+  "cod_ibge": "3518305",
+  "lat": -23.4276,
+  "lon": -46.0586,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-21",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Guararema registra novos episódios de falta de água em diversos bairros nos últimos dias, segundo a Prefeitura, que vai pedir à Justiça o cumprimento de sentença de 2023 contra a Sabesp. O prefeito cobrou mais caminhões-pipa; a Sabesp ainda não se manifestou.",
+  "titulo": "Falta de água atinge bairros de Guararema (SP) e Prefeitura aciona Justiça contra a Sabesp",
+  "primeiro_visto_em": "2026-12-21T17:30:06-03:00",
+  "atualizado_em": "2026-12-21T22:05:02-03:00",
+  "fontes": [
+   {
+    "id": "d80494923139",
+    "titulo": "Prefeitura de Guararema acionará Justiça para obrigar Sabesp a regularizar fornecimento de água",
+    "veiculo": "Gazeta Popular",
+    "site": "https://gazetapopularoficial.com.br",
+    "url": "https://gazetapopularoficial.com.br/prefeitura-de-guararema-acionara-justica-para-obrigar-sabesp-a-regularizar-fornecimento-de-agua/",
+    "publicado_rss": "2026-12-21T20:10:08+00:00",
+    "visto_em": "2026-12-21T17:30:06-03:00",
+    "evidencia": "diante de novos episódios de falta de água registrados em diferentes bairros nos últimos dias.",
+    "tem_texto": true
+   },
+   {
+    "id": "824c091530b5",
+    "titulo": "Prefeitura de Guararema vai acionar Justiça contra Sabesp por falta de água",
+    "veiculo": "Notícias de Mogi",
+    "site": "https://noticiasdemogi.com.br",
+    "url": "https://noticiasdemogi.com.br/prefeitura-de-guararema-vai-acionar-justica-contra-sabesp-por-falta-de-agua/",
+    "publicado_rss": "2026-12-21T22:20:00+00:00",
+    "visto_em": "2026-12-21T19:30:07-03:00",
+    "evidencia": "Falta de água é coisa séria e afeta diretamente a rotina dos moradores.",
+    "tem_texto": true
+   },
+   {
+    "id": "daf05c2430f3",
+    "titulo": "Na cidade do senador eleito André do Prado, Prefeitura de Guararema vai à Justiça contra Sabesp por falta de água",
+    "veiculo": "Vale 360 News",
+    "site": "https://www.vale360news.com.br",
+    "url": "https://www.vale360news.com.br/na-cidade-do-senador-eleito-andre-do-prado-prefeitura-de-guararema-vai-a-justica-contra-sabesp-por-falta-de-agua/",
+    "publicado_rss": "2026-12-22T00:52:51+00:00",
+    "visto_em": "2026-12-21T22:00:07-03:00",
+    "evidencia": "O prefeito disse que acompanha os problemas de abastecimento desde a semana passada e que cobra diariamente soluções da Sabesp.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-21T22:06:18-03:00",
+   "publicar": true,
+   "motivo": "Os textos relatam falta de água em diversos bairros de Guararema nos últimos dias (prefeito acompanha desde a semana passada, pede mais caminhões-pipa), em curso em 21/12/2026. Há impacto em vários bairros, mas faltam dados sobre quais bairros, quantos imóveis ou população atingida, e o abastecimento não está colapsado na cidade inteira. Isso sustenta gravidade 3, não 4. Não é o mesmo evento de nenhum dos publicados (o 14 é Sumaré, o 15 é Carapicuíba).",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
   "id": "756b89c15658",
   "chave": "agua|2705002",
   "secao": "abastecimento_energia",
@@ -1825,6 +1899,58 @@
    "publicar": true,
    "motivo": "Os dois veículos relatam protesto ocorrido em 21/12/2026 no bairro da Levada, em Maceió, por falta de água há cerca de dois meses. É falta de abastecimento em bairro, atual e no Brasil. Não há decreto, e o alcance (um bairro, segundo relatos de moradores) não sustenta colapso de cidade, então a gravidade fica em 3. Não é o mesmo evento de nenhum dos publicados.",
    "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "3e6ea41ed03e",
+  "chave": "cheia|sem-local|253df1c6b34d",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Faxinal",
+  "uf": null,
+  "cod_ibge": null,
+  "lat": null,
+  "lon": null,
+  "localizacao": "sem localização",
+  "corpo_hidrico": "Rio São Pedro; Rio Bufadeira",
+  "data_evento": "2026-12-19",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "Chuva de mais de 140 mm em algumas localidades de Faxinal na madrugada de 19/12 provocou transbordamento dos rios São Pedro e Bufadeira, deslizamentos e alagamentos. Três pontes sobre o Rio São Pedro foram arrastadas, comunidades ficaram isoladas e alguns moradores da área urbana deixaram temporariamente suas casas.",
+  "titulo": "Chuva torrencial causa transbordamento de rios e derruba três pontes em Faxinal",
+  "primeiro_visto_em": "2026-12-21T22:00:07-03:00",
+  "atualizado_em": "2026-12-21T22:04:41-03:00",
+  "fontes": [
+   {
+    "id": "253df1c6b34d",
+    "titulo": "Prefeitura de Faxinal intensifica trabalhos para desobstrução de estradas danificadas com a chuva torrencial que atingiu o município no último sábado (19)",
+    "veiculo": "Jornal Repórter do Vale",
+    "site": "https://jornalreporterdovale.com",
+    "url": "https://jornalreporterdovale.com/prefeitura-de-faxinal-intensifica-trabalhos-para-desobstrucao-de-estradas-danificadas-com-a-chuva-torrencial-que-atingiu-o-municipio-no-ultimo-sabado-19/",
+    "publicado_rss": "2026-12-22T00:26:00+00:00",
+    "visto_em": "2026-12-21T22:00:07-03:00",
+    "evidencia": "Em algumas localidades, o volume de chuva ultrapassou 140 milímetros, provocando a elevação do nível dos rios que cortam Faxinal.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-21T22:06:18-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato real e recente (chuva de 19/12, dentro de 72h) em Faxinal: transbordamento dos rios São Pedro e Bufadeira, três pontes arrastadas, deslizamentos, comunidades isoladas e moradores que deixaram casas temporariamente. Impacto local sem mortes, sem decreto e sem número de desabrigados, o que sustenta gravidade 3. O estado (UF) não consta no texto, mas o município e o veículo indicam o Brasil.",
+   "gravidade_primeiro_leitor": 3
   }
  }
 ]
