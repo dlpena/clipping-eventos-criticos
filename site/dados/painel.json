@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T17:06:35-03:00",
+ "gerado_em": "2026-12-23T17:34:58-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,53 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "62543c9a048c",
+   "secao": "desastres",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Enchentes atingem 65 dos 79 municípios de MS, com duas mortes e 976 desalojados",
+   "resumo": "Enchentes atingem 65 dos 79 municípios de Mato Grosso do Sul, com 976 pessoas desabrigadas ou desalojadas, duas mortes e uma mulher desaparecida. Em Dourados, a captação do Rio Dourados foi inundada e a cidade racionou água; há 40 bloqueios totais em rodovias e 42 decretos municipais.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Mato Grosso do Sul",
+   "uf": "MS",
+   "cod_ibge": null,
+   "lat": -21.1878,
+   "lon": -54.4729,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Rio Dourados",
+   "data_evento": "2026-12-23",
+   "indicadores": {
+    "mortes": 2,
+    "desaparecidos": 1,
+    "desabrigados_ou_desalojados": 976,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-23T17:30:07-03:00",
+   "atualizado_em": "2026-12-23T17:33:30-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Quase mil pessoas estão desalojadas após enchentes que atingem 82% das cidades de MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/23/quase-mil-pessoas-estao-desalojadas-apos-enchentes-que-atingem-82percent-das-cidades-de-ms.ghtml",
+     "publicado_rss": "2026-12-23T20:15:44+00:00",
+     "visto_em": "2026-12-23T17:30:07-03:00",
+     "evidencia": "Mais da metade dos municípios decretou situação de emergência ou estado de calamidade pública."
+    }
+   ]
+  },
   {
    "id": "ffe2d7bc5e69",
    "secao": "desastres",
@@ -6323,1069 +6370,6 @@
    ]
   },
   {
-   "id": "e6c6a2bd418d",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Rio Tietê transborda e alaga bairros em Mogi das Cruzes e Poá (SP)",
-   "resumo": "Temporal entre a noite de 14/12 e a madrugada de 15/12 fez o Rio Tietê chegar a 4,10 m e transbordar em Mogi das Cruzes, além de córregos, com alagamentos em bairros e queda de muros de duas escolas. Poá também registrou alagamentos, e a Prefeitura mobilizou força-tarefa e Assistência Social para atender famílias na Ponte Grande e na Vila Estação.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Mogi das Cruzes",
-   "uf": "SP",
-   "cod_ibge": "3530607",
-   "lat": -23.5696,
-   "lon": -46.1861,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Tietê",
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-15T09:00:07-03:00",
-   "atualizado_em": "2026-12-23T17:04:44-03:00",
-   "outros_locais": [],
-   "n_fontes": 128,
-   "n_veiculos": 51,
-   "fonte_unica": false,
-   "com_evidencia": 126,
-   "com_texto": 107,
-   "fontes": [
-    {
-     "titulo": "Mogi das Cruzes normaliza trajetos de 11 linhas de ônibus após cheia do Tietê",
-     "veiculo": "Hoje Diário",
-     "url": "https://hojediario.com/2026/12/23/mogi-das-cruzes-normaliza-trajetos-de-11-linhas-de-onibus-apos-cheia-do-tiete/",
-     "publicado_rss": "2026-12-23T19:45:24+00:00",
-     "visto_em": "2026-12-23T17:00:07-03:00",
-     "evidencia": "Os percursos haviam sido modificados na semana passada em razão dos alagamentos provocados pela cheia do rio Tietê no bairro do Mogilar."
-    },
-    {
-     "titulo": "Com a redução do volume de água nas áreas atingidas pela cheia do rio Tietê, 11 linhas do transporte coletivo municipal de Mogi das Cruzes retomaram seus itinerários habituais na tarde desta terça-feira (22). Os ônibus circulavam com desvios desde a se",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/p/DhSrW0DxUTb/",
-     "publicado_rss": "2026-12-23T12:57:26+00:00",
-     "visto_em": "2026-12-23T10:00:06-03:00",
-     "evidencia": "Com a redução do volume de água nas áreas atingidas pela cheia do rio Tietê, 11 linhas do transporte coletivo municipal de Mogi das Cruzes retomaram seus itinerários habituais na tarde desta terça-feira (22)."
-    },
-    {
-     "titulo": "A Prefeitura de Mogi das Cruzes instalou um abrigo temporário para animais de famílias afetadas pela cheia do Rio Tietê no Ginásio Hugo Ramos, no Mogilar. Atualmente, a estrutura acolhe 16 animais, sendo sete cães, seis gatos, dois periquitos e um coelh",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/p/DhRPy2GPijB/",
-     "publicado_rss": "2026-12-23T11:23:07+00:00",
-     "visto_em": "2026-12-23T09:00:06-03:00",
-     "evidencia": "A Prefeitura de Mogi das Cruzes instalou um abrigo temporário para animais de famílias afetadas pela cheia do Rio Tietê no Ginásio Hugo Ramos, no Mogilar."
-    },
-    {
-     "titulo": "São Paulo instala bombas para reduzir risco de enchentes no Rio Tietê",
-     "veiculo": "Brasil 61",
-     "url": "https://brasil61.com/n/sao-paulo-instala-bombas-para-reduzir-risco-de-enchentes-no-rio-tiete-bras2617674",
-     "publicado_rss": "2026-12-23T07:00:00+00:00",
-     "visto_em": "2026-12-23T07:00:05-03:00",
-     "evidencia": "Em Mogi das Cruzes, o governo estadual iniciou a execução de um projeto para direcionar a água das áreas inundadas para cavas, que são grandes depressões no terreno."
-    },
-    {
-     "titulo": "Linhas de ônibus afetadas por alagamentos voltam aos trajetos normais em Mogi das Cruzes",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/22/linhas-de-onibus-afetadas-por-alagamentos-voltam-aos-trajetos-normais-em-mogi-das-cruzes.ghtml",
-     "publicado_rss": "2026-12-22T22:24:52+00:00",
-     "visto_em": "2026-12-22T20:00:07-03:00",
-     "evidencia": "Ruas do Jardim Náutico, em Mogi das Cruzes, estão tomadas pela água"
-    },
-    {
-     "titulo": "A Prefeitura de Mogi das Cruzes iniciou, na manhã desta terça-feira (22), um mutirão de limpeza e recuperação das áreas atingidas pelo extravasamento do Rio Tietê. A mobilização reúne equipes de diversas secretarias municipais e contempla os bairros do",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/p/DhRFxVEvPZi/",
-     "publicado_rss": "2026-12-22T22:09:44+00:00",
-     "visto_em": "2026-12-22T20:00:07-03:00",
-     "evidencia": "A Prefeitura de Mogi das Cruzes iniciou, na manhã desta terça-feira (22), um mutirão de limpeza e recuperação das áreas atingidas pelo extravasamento do Rio Tietê."
-    },
-    {
-     "titulo": "Após cheia do Tietê, Prefeitura de Mogi acolhe animais de famílias que precisaram deixar suas casas",
-     "veiculo": "Vanguarda Alto Tietê",
-     "url": "https://vanguardaaltotiete.com.br/apos-cheia-do-tiete-prefeitura-de-mogi-acolhe-animais-de-familias-que-precisaram-deixar-suas-casas/",
-     "publicado_rss": "2026-12-22T19:57:22+00:00",
-     "visto_em": "2026-12-22T19:00:08-03:00",
-     "evidencia": "A enchente provocada pelo extravasamento do rio Tietê em Mogi das Cruzes também exigiu medidas de proteção aos animais domésticos das famílias atingidas."
-    },
-    {
-     "titulo": "Prefeitura de Mogi inicia mutirão de limpeza e recuperação de bairros atingidos pelas enchentes",
-     "veiculo": "Notícias de Mogi",
-     "url": "https://noticiasdemogi.com.br/prefeitura-de-mogi-inicia-mutirao-de-limpeza-e-recuperacao-de-bairros-atingidos-pelas-enchentes/",
-     "publicado_rss": "2026-12-22T21:56:00+00:00",
-     "visto_em": "2026-12-22T19:00:08-03:00",
-     "evidencia": "Apesar da diminuição, o rio permanece acima da cota de extravasamento, estabelecida em 3,60 metros."
-    },
-    {
-     "titulo": "Alagamentos continuam causando transtornos em Mogi das Cruzes",
-     "veiculo": "avozdocampo.com",
-     "url": "https://avozdocampo.com/brasil/alagamentos-continuam-causando-transtornos-em-mogi-das-cruzes/",
-     "publicado_rss": "2026-12-22T21:00:21+00:00",
-     "visto_em": "2026-12-22T18:30:06-03:00",
-     "evidencia": "Ruas ainda estão tomadas pela água, assustando moradores e dificultando a circulação na cidade."
-    },
-    {
-     "titulo": "Prefeitura de Mogi das Cruzes concede auxílio a famílias da Ponte Grande",
-     "veiculo": "Guarulhos Online",
-     "url": "https://www.guarulhosonline.com.br/assistencia-prefeitura-mogi-auxilio-familias-ponte-grande/",
-     "publicado_rss": "2026-12-22T19:20:09+00:00",
-     "visto_em": "2026-12-22T18:00:07-03:00",
-     "evidencia": "após o transbordamento do rio Tietê, que comprometeu a estrutura das moradias e impossibilitou o retorno dos moradores aos imóveis por questões de segurança."
-    },
-    {
-     "titulo": "Prefeitura de Mogi inicia megamutirão de limpeza e recuperação das áreas atingidas pelos alagamentos",
-     "veiculo": "Vanguarda Alto Tietê",
-     "url": "https://vanguardaaltotiete.com.br/prefeitura-de-mogi-inicia-megamutirao-de-limpeza-e-recuperacao-das-areas-atingidas-pelos-alagamentos/",
-     "publicado_rss": "2026-12-22T19:17:13+00:00",
-     "visto_em": "2026-12-22T17:30:07-03:00",
-     "evidencia": "A administração municipal também decretou situação de emergência restrita às áreas atingidas pelo extravasamento do Tietê."
-    },
-    {
-     "titulo": "Altitude da Barragem da Penha afasta influência em enchentes na região",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/22/altitude-da-barragem-da-penha-afasta-influencia-em-enchentes-na-regiao.html",
-     "publicado_rss": "2026-12-22T19:56:00+00:00",
-     "visto_em": "2026-12-22T17:30:07-03:00",
-     "evidencia": "O governo de São Paulo afirma que a operação da Barragem da Penha não influencia os alagamentos registrados em municípios do Alto Tietê, como Mogi das Cruzes, Suzano, Poá e Itaquaquecetuba."
-    },
-    {
-     "titulo": "Abrigo no Ginásio Hugo Ramos mantém 16 animais, com alimentação e cuidados veterinários diários em Mogi",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/22/abrigo-no-ginasio-hugo-ramos-mantem-16-animais-com-alimentacao-e-cuidados-veterinarios-diarios-em-mogi.html",
-     "publicado_rss": "2026-12-22T19:38:00+00:00",
-     "visto_em": "2026-12-22T17:00:05-03:00",
-     "evidencia": "instalou um abrigo para animais de famílias afetadas pela cheia do rio Tietê no Ginásio Municipal de Esportes Professor Hugo Ramos"
-    },
-    {
-     "titulo": "Famílias atingidas pela cheia do rio Tietê na Ponte Grande receberão auxílio-moradia em Mogi das Cruzes",
-     "veiculo": "Hoje Diário",
-     "url": "https://hojediario.com/2026/12/22/familias-atingidas-pela-cheia-do-rio-tiete-na-ponte-grande-receberao-auxilio-moradia-em-mogi-das-cruzes/",
-     "publicado_rss": "2026-12-22T19:32:21+00:00",
-     "visto_em": "2026-12-22T17:00:05-03:00",
-     "evidencia": "As 15 famílias que perderam suas casas após a cheia do rio Tietê, no bairro Ponte Grande, em Mogi das Cruzes, serão encaminhadas para um hotel e receberão auxílio-moradia de R$ 540 mensais."
-    },
-    {
-     "titulo": "Governo de SP mobiliza pacote de R$ 230 milhões e novas obras estruturais para enfrentar enchentes",
-     "veiculo": "Jornal Digital da Região Oeste",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/governo-de-sp-mobiliza-pacote-de-r-230-milhoes-e-novas-obras-estruturais-para-enfrentar-enchentes/",
-     "publicado_rss": "2026-12-22T18:10:50+00:00",
-     "visto_em": "2026-12-22T16:30:07-03:00",
-     "evidencia": "Diante dos impactos severos causados pelos temporais na capital paulista, no Alto Tietê e na região de Campinas, o Governo do Estado de São Paulo estruturou uma resposta abrangente."
-    },
-    {
-     "titulo": "De bombas para reduzir enchentes a pacote de R$ 230 milhões: veja as ações do Governo de SP para apoiar municípios e famílias afetados por fortes chuvas",
-     "veiculo": "www.agenciasp.sp.gov.br",
-     "url": "https://www.agenciasp.sp.gov.br/social/de-bombas-para-reduzir-enchentes-a-pacote-de-r-230-milhoes-veja-as-acoes-do-governo-de-sp-para-apoiar-municipios-e-familias-afetados-por-fortes-chuvas/",
-     "publicado_rss": "2026-12-22T17:52:50+00:00",
-     "visto_em": "2026-12-22T15:00:06-03:00",
-     "evidencia": "Instalação de bombas para ampliar o controle de cheias do Rio Tietê, pacote emergencial de R$ 230 milhões para as cidades mais atingidas, construção de 2,7 mil moradias e auxílio de R$ 1 mil por família estão entre as ações do Governo de São Paulo para combater as enchentes e apoiar a população afetada pelas chuvas na Capital, no Alto Tietê e na região de Campinas."
-    },
-    {
-     "titulo": "Após alagamentos intensos no Alto Tietê, governo de SP amplia operação em Mogi das Cruzes com dez bombas para escoar água",
-     "veiculo": "Gazeta de São Paulo",
-     "url": "https://www.gazetasp.com.br/brasil/apos-alagamentos-intensos-no-alto-tiete-governo-de-sp-amplia-operacao-em-mogi-das-cruzes-com-dez-bombas-para-escoar-agua/",
-     "publicado_rss": "2026-12-22T16:54:46+00:00",
-     "visto_em": "2026-12-22T14:00:07-03:00",
-     "evidencia": "Após os alagamentos intensos que atingiram municípios do Alto Tietê, o Governo de São Paulo ampliou a operação para acelerar o escoamento da água acumulada em Mogi das Cruzes."
-    },
-    {
-     "titulo": "Enchentes: Prefeitura de Mogi anuncia plano para atender famílias que não poderão voltar para casa",
-     "veiculo": "Vanguarda Alto Tietê",
-     "url": "https://vanguardaaltotiete.com.br/enchentes-prefeitura-de-mogi-anuncia-plano-para-atender-familias-que-nao-poderao-voltar-para-casa/",
-     "publicado_rss": "2026-12-22T15:00:54+00:00",
-     "visto_em": "2026-12-22T13:30:06-03:00",
-     "evidencia": "Atualmente abrigadas no Ginásio Poliesportivo José Carlos Miller da Silveira (Tuta), no Mogilar, as 38 pessoas, inicialmente, serão transferidas para um hotel parceiro da administração municipal, onde terão hospedagem e alimentação gratuitas até o dia 4 de janeiro de 2027."
-    },
-    {
-     "titulo": "Quinze famílias do bairro da Ponte Grande, em Mogi das Cruzes, que tiveram suas casas atingidas pela cheia do Rio Tietê, não poderão retornar aos imóveis, mesmo após o recuo das águas, devido a questões de segurança. A informação foi divulgada pela",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/p/DhQaydcxq-3/",
-     "publicado_rss": "2026-12-22T15:53:47+00:00",
-     "visto_em": "2026-12-22T13:00:05-03:00",
-     "evidencia": "Quinze famílias do bairro da Ponte Grande, em Mogi das Cruzes, que tiveram suas casas atingidas pela cheia do Rio Tietê, não poderão retornar aos imóveis, mesmo após o recuo das águas, devido a questões de segurança."
-    },
-    {
-     "titulo": "15 famílias atingidas pela enchente na Ponte Grande, em Mogi, não poderão retornar às suas casas",
-     "veiculo": "Notícias de Mogi",
-     "url": "https://noticiasdemogi.com.br/15-familias-atingidas-pela-enchente-na-ponte-grande-em-mogi-nao-poderao-retornar-as-suas-casas/",
-     "publicado_rss": "2026-12-22T15:47:00+00:00",
-     "visto_em": "2026-12-22T13:00:05-03:00",
-     "evidencia": "que tiveram suas casas atingidas pela cheia do Rio Tietê"
-    },
-    {
-     "titulo": "Mogi das Cruzes recebe reforço no combate às enchentes",
-     "veiculo": "www.correiodamanha.com.br",
-     "url": "https://www.correiodamanha.com.br/nacional/sao-paulo/grande-sao-paulo/2026/12/345561-mogi-das-cruzes-recebe-reforco-no-combate-as-enchentes.html",
-     "publicado_rss": "2026-12-22T15:16:00+00:00",
-     "visto_em": "2026-12-22T12:30:06-03:00",
-     "evidencia": "O Estado decretou emergência em dez municípios atingidos pelas chuvas de 6 e 7 de dezembro, por 180 dias."
-    },
-    {
-     "titulo": "Tarcísio de Freitas anuncia medidas contra enchentes em São Paulo e no Alto Tietê",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/93336/tarcisio-de-freitas-anuncia-medidas-contra-enchentes-em-sao-paulo-e-no-alto-tiete",
-     "publicado_rss": "2026-12-22T03:03:55+00:00",
-     "visto_em": "2026-12-22T07:00:05-03:00",
-     "evidencia": "As novas medidas complementam o pacote de R$ 230 milhões anunciado no sábado, 19, para apoiar municípios do Alto Tietê atingidos pelas chuvas."
-    },
-    {
-     "titulo": "Tarcísio anuncia novas medidas contra enchentes em SP",
-     "veiculo": "Revista Oeste",
-     "url": "https://revistaoeste.com/politica/tarcisio-anuncia-novas-medidas-contra-enchentes-em-sp/",
-     "publicado_rss": "2026-12-22T02:55:26+00:00",
-     "visto_em": "2026-12-22T07:00:05-03:00",
-     "evidencia": "As novas medidas complementam o pacote de R$ 230 milhões anunciado no sábado 19, para apoiar municípios do Alto Tietê atingidos pelas chuvas."
-    },
-    {
-     "titulo": "Governo de SP reforça bombeamento contra enchentes no Alto Tietê",
-     "veiculo": "MAUÁ AGORA!",
-     "url": "https://mauaagora.com.br/2026/12/22/governo-de-sp-reforca-bombeamento-contra-enchentes-no-alto-tiete/",
-     "publicado_rss": "2026-12-22T04:06:19+00:00",
-     "visto_em": "2026-12-22T07:00:05-03:00",
-     "evidencia": "O Governo de São Paulo deu início, nesta segunda-feira (21), a uma força-tarefa para conter os danos causados pelas fortes chuvas que atingiram o Alto Tietê."
-    },
-    {
-     "titulo": "Sabesp age para tirar água das ruas após temporais em SP",
-     "veiculo": "Capital Política",
-     "url": "https://capitalpolitica.com.br/sabesp-chuvas-alagamentos-sp/",
-     "publicado_rss": "2026-12-22T01:03:00+00:00",
-     "visto_em": "2026-12-21T22:30:06-03:00",
-     "evidencia": "Com ruas submersas, residências invadidas pela água e famílias que perderam móveis e pertences, a urgência por socorro mobiliza diferentes frentes do poder público."
-    },
-    {
-     "titulo": "Governo de SP vai instalar bombas em barragem na capital para reduzir nível do Rio Tietê e prevenir enchentes",
-     "veiculo": "Notícias de Mogi",
-     "url": "https://noticiasdemogi.com.br/governo-de-sp-vai-instalar-bombas-em-barragem-na-capital-para-reduzir-nivel-do-rio-tiete-e-prevenir-enchentes/",
-     "publicado_rss": "2026-12-22T00:07:00+00:00",
-     "visto_em": "2026-12-21T22:30:06-03:00",
-     "evidencia": "20 bombas estão em funcionamento nas áreas atingidas pelas enchentes em Mogi das Cruzes, Suzano, Itaquaquecetuba e no Jardim Pantanal, na zona leste da capital"
-    },
-    {
-     "titulo": "O Fundo Social de Mogi das Cruzes segue arrecadando doações para auxiliar as famílias atingidas pelos alagamentos provocados pelo transbordamento do Rio Tietê. Neste momento, os itens de maior necessidade são produtos de limpeza e leite em pó, co",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/p/DhOoAGinwc2/",
-     "publicado_rss": "2026-12-21T23:09:36+00:00",
-     "visto_em": "2026-12-21T20:30:06-03:00",
-     "evidencia": "O Fundo Social de Mogi das Cruzes segue arrecadando doações para auxiliar as famílias atingidas pelos alagamentos provocados pelo transbordamento do Rio Tietê."
-    },
-    {
-     "titulo": "Saiba como ajudar as famílias atingidas pelas enchentes em Mogi das Cruzes",
-     "veiculo": "Notícias de Mogi",
-     "url": "https://noticiasdemogi.com.br/saiba-como-ajudar-as-familias-atingidas-pelas-enchentes-em-mogi-das-cruzes/",
-     "publicado_rss": "2026-12-21T22:49:00+00:00",
-     "visto_em": "2026-12-21T20:00:06-03:00",
-     "evidencia": "Na sexta-feira (18), a prefeita Mara Bertaiolli decretou situação de emergência nas áreas do município afetadas pelas chuvas intensas."
-    },
-    {
-     "titulo": "Tarcísio chama cheias no Tietê de 'problema histórico' ao anunciar obra",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/governo-de-sp-abre-canal-em-mogi-das-cruzes-para-conter-cheias-do-tiete",
-     "publicado_rss": "2026-12-21T21:59:04+00:00",
-     "visto_em": "2026-12-21T19:30:07-03:00",
-     "evidencia": "Estamos lidando com um problema histórico e desafiador, mas é para construir soluções inovadoras que estamos aqui."
-    },
-    {
-     "titulo": "Tarcísio anuncia medidas para enfrentar enchentes em SP",
-     "veiculo": "Pleno.News",
-     "url": "https://pleno.news/brasil/cidades/tarcisio-anuncia-medidas-para-enfrentar-enchentes-em-sp.html",
-     "publicado_rss": "2026-12-21T21:52:00+00:00",
-     "visto_em": "2026-12-21T19:30:07-03:00",
-     "evidencia": "Em Mogi das Cruzes, o governo iniciou nesta segunda-feira (21) os trabalhos para melhorar o escoamento da água acumulada."
-    },
-    {
-     "titulo": "Governo de SP instala novas bombas e define ações contra enchentes no Alto Tietê",
-     "veiculo": "bra1.com.br",
-     "url": "https://www.bra1.com.br/geral/id-755953/governo_de_sp_instala_novas_bombas_e_define_acoes_contra_enchentes_no_alto_tiete",
-     "publicado_rss": "2026-12-21T21:10:47+00:00",
-     "visto_em": "2026-12-21T18:30:07-03:00",
-     "evidencia": "Governo de São Paulo começa a instalar nesta segunda-feira (21) novas bombas para acelerar o escoamento da água em Mogi das Cruzes."
-    },
-    {
-     "titulo": "Governo de SP instala dez bombas para escoar água das enchentes em Mogi das Cruzes",
-     "veiculo": "bra1.com.br",
-     "url": "https://www.bra1.com.br/geral/id-755952/governo_de_sp_instala_dez_bombas_para_escoar_agua_das_enchentes_em_mogi_das_cruzes",
-     "publicado_rss": "2026-12-21T21:10:42+00:00",
-     "visto_em": "2026-12-21T18:30:07-03:00",
-     "evidencia": "Nesta segunda-feira (21), mais oito bombas da Sabesp chegaram ao município."
-    },
-    {
-     "titulo": "Trecho da avenida Antônio de Almeida é reaberto após alagamento em Mogi das Cruzes",
-     "veiculo": "Hoje Diário",
-     "url": "https://hojediario.com/2026/12/21/trecho-da-avenida-antonio-de-almeida-e-reaberto-apos-alagamento-em-mogi-das-cruzes/",
-     "publicado_rss": "2026-12-21T20:35:11+00:00",
-     "visto_em": "2026-12-21T18:30:07-03:00",
-     "evidencia": "deixando moradores do residencial ilhados"
-    },
-    {
-     "titulo": "Governo de São Paulo instala novas bombas em Mogi das Cruzes e prepara obras contra enchentes no Alto Tietê",
-     "veiculo": "Hoje Diário",
-     "url": "https://hojediario.com/2026/12/21/governo-de-sao-paulo-instala-novas-bombas-em-mogi-das-cruzes-e-prepara-obras-contra-enchentes-no-alto-tiete/",
-     "publicado_rss": "2026-12-21T20:53:17+00:00",
-     "visto_em": "2026-12-21T18:00:09-03:00",
-     "evidencia": "Mogi das Cruzes vai receber novos equipamentos de bombeamento nesta segunda-feira (21) para acelerar a retirada da água das áreas atingidas pelas enchentes."
-    },
-    {
-     "titulo": "“Queria eu saber de tudo”, diz Tarcísio ao explicar fala sobre falta de solução para enchentes",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/21/tarcisio-explica-fala-enchentes-medidas/",
-     "publicado_rss": "2026-12-21T20:36:38+00:00",
-     "visto_em": "2026-12-21T18:00:09-03:00",
-     "evidencia": "No pronunciamento, Tarcísio detalhou ações para acelerar o escoamento da água acumulada no Alto Tietê e em áreas da Grande São Paulo."
-    },
-    {
-     "titulo": "Câmara de Mogi aprova isenção de água por 90 dias e alívio em taxas para vítimas de enchentes",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/21/camara-de-mogi-aprova-isencao-de-agua-por-90-dias-e-alivio-em-taxas-para-vitimas-de-enchentes.html",
-     "publicado_rss": "2026-12-21T20:28:00+00:00",
-     "visto_em": "2026-12-21T18:00:09-03:00",
-     "evidencia": "o nível do Rio Tietê chegou a 4,10 metros na régua da Ponte Grande, acima da cota de inundação de 3,60 metros"
-    },
-    {
-     "titulo": "Prefeitura de Mogi das Cruzes anuncia piscinão natural e mutirão de limpeza após enchentes no município",
-     "veiculo": "Hoje Diário",
-     "url": "https://hojediario.com/2026/12/21/prefeitura-de-mogi-das-cruzes-anuncia-piscinao-natural-e-mutirao-de-limpeza-apos-enchentes-no-municipio/",
-     "publicado_rss": "2026-12-21T20:44:27+00:00",
-     "visto_em": "2026-12-21T18:00:09-03:00",
-     "evidencia": "A medida faz parte das ações de prevenção e recuperação das regiões atingidas pela cheia do rio Tietê."
-    },
-    {
-     "titulo": "Governo de SP reforça operação em Mogi das Cruzes com 10 bombas da Sabesp e pacote de R$ 230 milhões para o Alto Tietê",
-     "veiculo": "ABC Agora",
-     "url": "https://abcagora.com.br/2026/12/21/sp-10-bombas-mogi-pacote-alto-tiete/",
-     "publicado_rss": "2026-12-21T19:40:40+00:00",
-     "visto_em": "2026-12-21T17:30:06-03:00",
-     "evidencia": "Governo de São Paulo realiza uma grande operação em Mogi das Cruzes para acelerar o escoamento da água e reduzir os pontos de alagamento causados pelas enchentes no Alto Tietê."
-    },
-    {
-     "titulo": "Megaobras de R$ 230 milhões beneficiam mais de 1,1 milhão de moradores que sofrem com enchentes em SP; novas bombas chegam a 10 mil litros por segundo",
-     "veiculo": "ND Mais",
-     "url": "https://ndmais.com.br/infraestrutura/slug-governo-sp-enchentes-alto-tiete-bombas-10-mil-litros-pacote-230-milhoes/",
-     "publicado_rss": "2026-12-21T19:58:04+00:00",
-     "visto_em": "2026-12-21T17:30:06-03:00",
-     "evidencia": "O Governo de São Paulo começa a instalar nesta segunda-feira (21) novas bombas para acelerar o escoamento da água em Mogi das Cruzes"
-    },
-    {
-     "titulo": "Governo amplia bombeamento e anuncia pacote de R$ 230 milhões contra enchentes em SP",
-     "veiculo": "www.correiodamanha.com.br",
-     "url": "https://www.correiodamanha.com.br/nacional/sao-paulo/estado-de-sao-paulo/2026/12/345334-governo-amplia-bombeamento-e-anuncia-pacote-de-rs-230-milhoes-contra-enchentes-em-sp.html",
-     "publicado_rss": "2026-12-21T19:47:00+00:00",
-     "visto_em": "2026-12-21T17:00:05-03:00",
-     "evidencia": "As enchentes que atingiram municípios do Alto Tietê e o Jardim Pantanal, na zona leste da capital paulista, levaram o governo estadual a ampliar as operações emergenciais de drenagem e assistência às famílias afetadas."
-    },
-    {
-     "titulo": "Governo de SP instala novas bombas em Mogi das Cruzes e lança plano contra enchentes no Alto Tietê",
-     "veiculo": "ABC Agora",
-     "url": "https://abcagora.com.br/2026/12/21/sp-instala-bombas-mogi-plano-tiete/",
-     "publicado_rss": "2026-12-21T19:09:41+00:00",
-     "visto_em": "2026-12-21T16:30:06-03:00",
-     "evidencia": "As iniciativas integram a Operação SP Sempre Alerta – El Niño, que reúne ações de prevenção, resposta emergencial e assistência à população para reduzir os impactos dos eventos climáticos extremos."
-    },
-    {
-     "titulo": "SP monta operação com bombas para escoar água das enchentes em Mogi das Cruzes",
-     "veiculo": "Semil",
-     "url": "https://semil.sp.gov.br/2026/12/governo-de-sp-monta-grande-operacao-para-instalar-bombas-e-escoar-agua-das-enchentes-em-mogi-das-cruzes/",
-     "publicado_rss": "2026-12-21T19:02:08+00:00",
-     "visto_em": "2026-12-21T16:30:06-03:00",
-     "evidencia": "O Governo de São Paulo realiza uma grande operação em Mogi das Cruzes para acelerar o escoamento da água e reduzir os pontos de alagamento causados pelas enchentes no Alto Tietê."
-    },
-    {
-     "titulo": "Governo amplia bombeamento de água e define novas ações de combate às enchentes no Alto Tietê",
-     "veiculo": "BNews SP",
-     "url": "https://www.bnewssaopaulo.com.br/noticias/politica/governo-amplia-bombeamento-de-agua-e-define-novas-acoes-de-combate-as-enchentes-no-alto-tiete.html",
-     "publicado_rss": "2026-12-21T17:37:02+00:00",
-     "visto_em": "2026-12-21T15:30:07-03:00",
-     "evidencia": "Governo de São Paulo começa a instalar nesta segunda-feira (21) novas bombas para acelerar o escoamento da água em Mogi das Cruzes."
-    },
-    {
-     "titulo": "Governo de SP monta grande operação para instalar bombas e escoar água das enchentes em Mogi",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/21/governo-de-sp-monta-grande-operacao-para-instalar-bombas-e-escoar-agua-das-enchentes-em-mogi.html",
-     "publicado_rss": "2026-12-21T17:36:00+00:00",
-     "visto_em": "2026-12-21T15:00:05-03:00",
-     "evidencia": "Nesta segunda-feira (21), mais oito bombas da Sabesp chegaram ao município."
-    },
-    {
-     "titulo": "“Não sei”: Tarcísio admite não saber resolver enchentes em São Paulo",
-     "veiculo": "Jornal de Brasília",
-     "url": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/nao-sei-tarcisio-admite-nao-saber-resolver-enchentes-em-sao-paulo/",
-     "publicado_rss": "2026-12-21T17:45:00+00:00",
-     "visto_em": "2026-12-21T15:00:05-03:00",
-     "evidencia": "Ele visitou Mogi das Cruzes, Suzano e Itaquaquecetuba, cidades afetadas pela cheia do Rio Tietê e por alagamentos após dias de chuva intensa."
-    },
-    {
-     "titulo": "Prefeita Mara Bertaiolli recebe governador Tarcísio de Freitas em Mogi das Cruzes para tratar dos impactos da cheia do rio Tietê",
-     "veiculo": "Gazeta Popular",
-     "url": "https://gazetapopularoficial.com.br/prefeita-mara-bertaiolli-recebe-governador-tarcisio-de-freitas-em-mogi-das-cruzes-para-tratar-dos-impactos-da-cheia-do-rio-tiete/",
-     "publicado_rss": "2026-12-21T16:59:48+00:00",
-     "visto_em": "2026-12-21T14:30:05-03:00",
-     "evidencia": "Estamos diante de uma cheia do rio Tietê como não se via há cerca de 30 anos"
-    },
-    {
-     "titulo": "Governo de SP anuncia novas medidas contra enchentes em Mogi das Cruzes e no Alto Tietê",
-     "veiculo": "Notícias de Mogi",
-     "url": "https://noticiasdemogi.com.br/governo-de-sp-anuncia-novas-medidas-contra-enchentes-em-mogi-das-cruzes-e-no-alto-tiete/",
-     "publicado_rss": "2026-12-21T16:40:00+00:00",
-     "visto_em": "2026-12-21T14:00:06-03:00",
-     "evidencia": "Os equipamentos vão se somar aos que já operam nos três municípios atingidos pelo transbordamento do Rio Tietê."
-    },
-    {
-     "titulo": "Governo de SP prevê novas bombas e obras de escoamento para combater enchentes na Grande SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/21/governo-de-sp-preve-novas-bombas-e-obras-de-escoamento-para-combater-enchentes-na-grande-sp.ghtml",
-     "publicado_rss": "2026-12-21T15:57:05+00:00",
-     "visto_em": "2026-12-21T13:30:05-03:00",
-     "evidencia": "Em Mogi, a Prefeitura decretou situação de emergência nas áreas atingidas pelas fortes chuvas e pelos alagamentos."
-    },
-    {
-     "titulo": "Governo de SP intensifica drenagem em Mogi das Cruzes com novas bombas para escoar enchentes",
-     "veiculo": "Fato Paulista",
-     "url": "https://fatopaulista.com.br/governo-sp-bombas-mogi-das-cruzes-enchentes/",
-     "publicado_rss": "2026-12-21T16:03:27+00:00",
-     "visto_em": "2026-12-21T13:30:05-03:00",
-     "evidencia": "Na segunda-feira (21), mais oito bombas da Sabesp chegaram ao município paulista para reforçar o trabalho de drenagem nas ruas e vias afetadas."
-    },
-    {
-     "titulo": "Oito bombas reforçam drenagem de enchentes em Mogi das Cruzes",
-     "veiculo": "Jornal Diário do Povo",
-     "url": "https://diario.dopovo.com.br/2026/12/21/oito-bombas-reforcam-drenagem-de-enchentes-em-mogi-das-cruzes/",
-     "publicado_rss": "2026-12-21T16:17:00+00:00",
-     "visto_em": "2026-12-21T13:30:05-03:00",
-     "evidencia": "Oito novas bombas da Sabesp chegaram a Mogi das Cruzes na segunda-feira (21) para reforçar o escoamento da água acumulada pelas enchentes."
-    },
-    {
-     "titulo": "Governo de SP amplia bombeamento contra enchentes no Alto Tietê",
-     "veiculo": "Portal ABC do ABC",
-     "url": "https://www.abcdoabc.com.br/alto-tiete-acoes-contra-enchentes-drenagem/",
-     "publicado_rss": "2026-12-21T15:39:28+00:00",
-     "visto_em": "2026-12-21T13:00:05-03:00",
-     "evidencia": "As frentes de trabalho avançaram ao longo da madrugada para agilizar a montagem das estruturas em Mogi das Cruzes."
-    },
-    {
-     "titulo": "Governo de SP monta grande operação para instalar bombas e escoar água das enchentes em Mogi das Cruzes",
-     "veiculo": "www.agenciasp.sp.gov.br",
-     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-monta-grande-operacao-para-instalar-bombas-e-escoar-agua-das-enchentes-em-mogi-das-cruzes/",
-     "publicado_rss": "2026-12-21T15:40:14+00:00",
-     "visto_em": "2026-12-21T13:00:05-03:00",
-     "evidencia": "Elas se juntam às duas que já operam desde sexta-feira (18), e a cidade passa a contar com dez equipamentos em funcionamento para drenar a água acumulada nas ruas e vias."
-    },
-    {
-     "titulo": "Governo de SP amplia bombeamento de água e define novas ações de combate às enchentes no Alto Tietê",
-     "veiculo": "agenciasp.sp.gov.br",
-     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-amplia-bombeamento-de-agua-e-define-novas-acoes-de-combate-as-enchentes-no-alto-tiete/",
-     "publicado_rss": "2026-12-21T14:30:07+00:00",
-     "visto_em": "2026-12-21T12:00:05-03:00",
-     "evidencia": "O Governo de São Paulo começa a instalar nesta segunda-feira (21) novas bombas para acelerar o escoamento da água em Mogi das Cruzes."
-    },
-    {
-     "titulo": "\"Fraqueza é fingir que sabe\", diz Tarcísio sobre enchentes",
-     "veiculo": "Crusoé",
-     "url": "https://crusoe.com.br/diario/fraqueza-e-fingir-que-sabe-diz-tarcisio-sobre-enchentes/",
-     "publicado_rss": "2026-12-21T13:35:09+00:00",
-     "visto_em": "2026-12-21T11:30:06-03:00",
-     "evidencia": "Dezenas de bombas já estão trabalhando no esgotamento das águas para áreas mais baixas em Mogi das Cruzes, em Suzano, em Itaquaquecetuba e no Jardim Pantanal."
-    },
-    {
-     "titulo": "Tarcísio responde a morador sobre enchentes no Alto Tietê",
-     "veiculo": "Expresso222",
-     "url": "https://expresso222.com.br/expresso-mais/tarcisio-resposta-morador-enchentes-alto-tiete/",
-     "publicado_rss": "2026-12-21T13:56:52+00:00",
-     "visto_em": "2026-12-21T11:30:06-03:00",
-     "evidencia": "Mogi das Cruzes, Suzano, Itaquaquecetuba, Arujá e Poá estão entre os municípios afetados pelas chuvas."
-    },
-    {
-     "titulo": "Sob pressão em áreas alagadas, Tarcísio diz que 'não tem o que fazer' diante de enchentes",
-     "veiculo": "www.plantaobrasil.net",
-     "url": "https://www.plantaobrasil.net/noticias/170385-sob-pressao-em-areas-alagadas-tarcisio-diz-que-nao-tem-o-que-fazer-diante-de-enchentes",
-     "publicado_rss": "2026-12-21T13:48:10+00:00",
-     "visto_em": "2026-12-21T11:00:07-03:00",
-     "evidencia": "Durante visita a municípios do Alto Tietê atingidos por fortes chuvas neste sábado (19), o governador Tarcísio de Freitas (Republicanos) protagonizou um momento de tensão"
-    },
-    {
-     "titulo": "Governo de SP afirma que fechamento da Barragem da Penha não provoca enchentes no Alto Tietê",
-     "veiculo": "Notícias de Mogi",
-     "url": "https://noticiasdemogi.com.br/governo-de-sp-afirma-que-fechamento-da-barragem-da-penha-nao-provoca-enchentes-no-alto-tiete/",
-     "publicado_rss": "2026-12-20T23:07:00+00:00",
-     "visto_em": "2026-12-20T20:30:07-03:00",
-     "evidencia": "não é responsável pelos alagamentos registrados nos municípios do Alto Tietê em decorrência do transbordamento do Rio Tietê."
-    },
-    {
-     "titulo": "Tarcísio rebate cobrança e diz que enchentes em SP são inevitáveis",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/20/tem-horas-que-a-gente-nao-consegue-evitar-diz-tarcisio-sobre-enchentes/",
-     "publicado_rss": "2026-12-20T22:44:04+00:00",
-     "visto_em": "2026-12-20T20:00:11-03:00",
-     "evidencia": "A situação crítica levou a prefeitura de Mogi das Cruzes a decretar situação de emergência na sexta-feira (18.dez)."
-    },
-    {
-     "titulo": "“Tem horas que a gente não consegue evitar”, diz Tarcísio sobre enchentes",
-     "veiculo": "Poder360",
-     "url": "https://www.poder360.com.br/poder-brasil/tem-horas-que-a-gente-nao-consegue-evitar-diz-tarcisio-sobre-enchentes/",
-     "publicado_rss": "2026-12-20T22:05:27+00:00",
-     "visto_em": "2026-12-20T19:30:06-03:00",
-     "evidencia": "A prefeitura de Mogi das Cruzes decretou situação de emergência na 6ª feira (18.dez)."
-    },
-    {
-     "titulo": "Erika Hilton desmonta discurso de Tarcísio sobre enchentes em SP: \"Incompetente\"",
-     "veiculo": "Revista Fórum",
-     "url": "https://revistaforum.com.br/politica/erika-hilton-tarcisio-enchentes-sp/",
-     "publicado_rss": "2026-12-20T22:19:18+00:00",
-     "visto_em": "2026-12-20T19:30:06-03:00",
-     "evidencia": "A declaração foi feita durante visita a municípios do Alto Tietê, que enfrentam graves alagamentos desde o temporal de quarta-feira (16)."
-    },
-    {
-     "titulo": "Após dias de alagamento, trecho de avenida é liberado em Mogi das Cruzes",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/20/apos-dias-de-alagamento-trecho-de-avenida-e-liberado-em-mogi-das-cruzes.ghtml",
-     "publicado_rss": "2026-12-20T22:16:46+00:00",
-     "visto_em": "2026-12-20T19:30:06-03:00",
-     "evidencia": "Segundo os moradores, desde quarta-feira (16), eles precisavam atravessar a área alagada para entrar ou sair do condomínio."
-    },
-    {
-     "titulo": "Após as fortes chuvas que provocaram o transbordamento do Rio Tietê e deixaram bairros de Mogi das Cruzes alagados, a previsão do tempo indica uma semana de temperaturas elevadas e volumes menores de precipitação no município, inclusive na vésp",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/p/DhL6x4mPd2R/",
-     "publicado_rss": "2026-12-20T21:56:40+00:00",
-     "visto_em": "2026-12-20T19:00:07-03:00",
-     "evidencia": "deixaram bairros de Mogi das Cruzes alagados"
-    },
-    {
-     "titulo": "\"Como que resolve? Não sei\", diz Tarcísio sobre enchentes em SP",
-     "veiculo": "Poder360",
-     "url": "https://www.poder360.com.br/poder-brasil/como-que-resolve-nao-sei-diz-tarcisio-sobre-enchentes-em-sp/",
-     "publicado_rss": "2026-12-20T20:04:59+00:00",
-     "visto_em": "2026-12-20T17:30:06-03:00",
-     "evidencia": "Em Mogi das Cruzes, a prefeitura decretou emergência nas áreas atingidas pelos alagamentos."
-    },
-    {
-     "titulo": "Abordado por morador na enchente, Tarcísio responde: “tem hora que não tem o que fazer”",
-     "veiculo": "Expresso222",
-     "url": "https://expresso222.com.br/destaque/abordado-por-morador-na-enchente-tarcisio-responde-tem-hora-que-nao-tem-o-que-fazer/",
-     "publicado_rss": "2026-12-20T15:06:44+00:00",
-     "visto_em": "2026-12-20T13:30:06-03:00",
-     "evidencia": "Entre os municípios mais atingidos estão Mogi das Cruzes, Suzano, Itaquaquecetuba, Arujá e Poá."
-    },
-    {
-     "titulo": "Tarcísio de Freitas diz não saber como resolver as enchentes na Grande São Paulo, mas anuncia R$ 230 milhões para cidades atingidas",
-     "veiculo": "Gazeta de São Paulo",
-     "url": "https://www.gazetasp.com.br/politica/tarcisio-de-freitas-diz-nao-saber-como-resolver-as-enchentes-na-grande-sao-paulo-mas-anuncia-r-230-milhoes-para-cidades-atingidas/",
-     "publicado_rss": "2026-12-20T15:00:00+00:00",
-     "visto_em": "2026-12-20T12:30:06-03:00",
-     "evidencia": "Mogi das Cruzes já decretou situação de emergência nas áreas afetadas."
-    },
-    {
-     "titulo": "'Como é que resolve? Não sei', diz Tarcísio sobre enchentes em SP",
-     "veiculo": "Correio Braziliense",
-     "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7557420-como-e-que-resolve-nao-sei-diz-tarcisio-sobre-enchentes-em-sp.html",
-     "publicado_rss": "2026-12-20T14:12:00+00:00",
-     "visto_em": "2026-12-20T12:30:06-03:00",
-     "evidencia": "O governador visitou Mogi das Cruzes, Suzano e Itaquaquecetuba, cidades atingidas pelas enchentes."
-    },
-    {
-     "titulo": "Tarcísio admite não saber como resolver enchentes de imediato em São Paulo: “Não sei”",
-     "veiculo": "Plox",
-     "url": "https://plox.com.br/noticia/20/12/2026/tarcisio-admite-nao-saber-como-resolver-enchentes-imediato-grande-sao-paulo",
-     "publicado_rss": "2026-12-20T14:23:00+00:00",
-     "visto_em": "2026-12-20T12:30:06-03:00",
-     "evidencia": "Durante visita às áreas afetadas pelas fortes chuvas, ele defendeu investimentos de longo prazo e anunciou medidas de assistência às famílias prejudicadas."
-    },
-    {
-     "titulo": "“Como é que resolve? Não sei”, diz Tarcísio sobre enchentes em cidades de SP",
-     "veiculo": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/como-e-que-resolve-nao-sei-diz-tarcisio-sobre-enchentes-em-cidades-de-sp/",
-     "publicado_rss": "2026-12-20T13:17:30+00:00",
-     "visto_em": "2026-12-20T11:00:05-03:00",
-     "evidencia": "O governador visitou Mogi das Cruzes, Suzano e Itaquaquecetuba, cidades atingidas pelas enchentes."
-    },
-    {
-     "titulo": "Tarcísio diz que não há solução imediata para alagamentos em SP",
-     "veiculo": "BNews SP",
-     "url": "https://www.bnewssaopaulo.com.br/noticias/politica/tarcisio-diz-que-nao-ha-solucao-imediata-para-alagamentos-em-sp.html",
-     "publicado_rss": "2026-12-20T12:30:37+00:00",
-     "visto_em": "2026-12-20T11:00:05-03:00",
-     "evidencia": "Segundo ele, o cenário dificulta o direcionamento do volume acumulado nas regiões atingidas."
-    },
-    {
-     "titulo": "\"Como é que resolve? Não sei\", diz Tarcísio sobre enchentes em cidades do estado de SP",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/cotidiano/como-e-que-resolve-nao-sei-diz-tarcisio-sobre-enchentes-em-cidades-do-estado-de-sp-1183941",
-     "publicado_rss": "2026-12-20T12:41:00+00:00",
-     "visto_em": "2026-12-20T11:00:05-03:00",
-     "evidencia": "O governador visitou Mogi das Cruzes, Suzano e Itaquaquecetuba, cidades atingidas pelas enchentes."
-    },
-    {
-     "titulo": "Sob pressão em áreas alagadas, Tarcísio admite falta de solução para enchentes",
-     "veiculo": "www.plantaobrasil.net",
-     "url": "https://www.plantaobrasil.net/noticias/170260-sob-pressao-em-areas-alagadas-tarcisio-admite-falta-de-solucao-para-enchentes",
-     "publicado_rss": "2026-12-20T13:58:06+00:00",
-     "visto_em": "2026-12-20T11:00:05-03:00",
-     "evidencia": "Bairros que permanecem submersos"
-    },
-    {
-     "titulo": "“Como resolver? Não sei”: Tarcísio fala sobre enchentes em SP",
-     "veiculo": "Portal ABC do ABC",
-     "url": "https://www.abcdoabc.com.br/tarcisio-de-freitas-nao-sei-resolver-enchentes/",
-     "publicado_rss": "2026-12-20T12:30:44+00:00",
-     "visto_em": "2026-12-20T10:00:08-03:00",
-     "evidencia": "Questionado por jornalistas sobre bairros inteiros de Mogi das Cruzes seguirem alagados três dias após o temporal de quarta-feira (16), o governador atribuiu o cenário à falta de planejamento urbano."
-    },
-    {
-     "titulo": "‘Como é que resolve? Não sei’, diz Tarcísio sobre enchentes em cidades do Estado de SP",
-     "veiculo": "Estadão",
-     "url": "https://www.estadao.com.br/sao-paulo/como-e-que-resolve-nao-sei-diz-tarcisio-sobre-enchentes-em-cidades-do-estado-de-sp-npr/",
-     "publicado_rss": "2026-12-20T11:58:00+00:00",
-     "visto_em": "2026-12-20T09:30:06-03:00",
-     "evidencia": "Ao menos 13 bairros de Jaú ficaram alagados."
-    },
-    {
-     "titulo": "Tarcísio diz não saber resolver enchentes que atingem a Grande São Paulo: 'Gostaria de ter solução'",
-     "veiculo": "Terra",
-     "url": "https://www.terra.com.br/noticias/brasil/cidades/tarcisio-diz-nao-saber-resolver-enchentes-que-atingem-a-grande-sao-paulo-gostaria-de-ter-solucao,8c1f0d879e150d1b5d14eb7e811fab334fzuuusp.html",
-     "publicado_rss": "2026-12-20T00:59:00+00:00",
-     "visto_em": "2026-12-19T22:30:06-03:00",
-     "evidencia": "Tarcísio de Freitas (Republicanos) visitou neste sábado, 19, as cidades de Mogi das Cruzes, Suzano e Itaquaquecetuba, municípios da Grande São Paulo que estão sendo atingidos pelas enchentes provocadas pela cheia do rio Tietê."
-    },
-    {
-     "titulo": "Tarcísio diz que não há solução imediata para alagamentos em SP: ‘Não tem mágica’",
-     "veiculo": "Agenda do Poder",
-     "url": "https://agendadopoder.com.br/tarcisio-diz-que-nao-ha-solucao-imediata-para-alagamentos-em-sp-nao-tem-magica/",
-     "publicado_rss": "2026-12-20T01:21:00+00:00",
-     "visto_em": "2026-12-19T22:30:06-03:00",
-     "evidencia": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), disse neste sábado (19) que não há uma solução imediata para os alagamentos provocados pelas fortes chuvas no estado."
-    },
-    {
-     "titulo": "Em visita ao Alto Tietê, Tarcísio afirma não ter solução imediata para enchentes",
-     "veiculo": "VEJA",
-     "url": "https://veja.abril.com.br/brasil/em-visita-ao-alto-tiete-tarcisio-afirma-nao-ter-solucao-imediata-para-enchentes/",
-     "publicado_rss": "2026-12-20T00:29:24+00:00",
-     "visto_em": "2026-12-19T22:00:07-03:00",
-     "evidencia": "Os temporais levaram Mogi das Cruzes a decretar situação de emergência na sexta-feira, 18, deixaram ao menos 320 desalojados em Itaquaquecetuba"
-    },
-    {
-     "titulo": "Tarcísio diz não saber como resolver enchentes em SP e expõe incompetência de sua gestão",
-     "veiculo": "Revista Fórum",
-     "url": "https://revistaforum.com.br/politica/tarcisio-diz-nao-saber-como-resolver-enchentes-em-sp/",
-     "publicado_rss": "2026-12-19T23:52:27+00:00",
-     "visto_em": "2026-12-19T21:00:05-03:00",
-     "evidencia": "bairros de Mogi das Cruzes que permanecem submersos"
-    },
-    {
-     "titulo": "Tarcísio admite falta de solução para enchentes em SP e gera críticas",
-     "veiculo": "www.plantaobrasil.net",
-     "url": "https://www.plantaobrasil.net/noticias/170224",
-     "publicado_rss": "2026-12-19T23:58:07+00:00",
-     "visto_em": "2026-12-19T21:00:05-03:00",
-     "evidencia": "Em visita aos municípios do Alto Tietê atingidos por fortes temporais desde a última quarta-feira (16), o governador Tarcísio de Freitas (Republicanos) admitiu, neste sábado (19), não ter uma solução imediata para o problema das enchentes na Grande São Paulo."
-    },
-    {
-     "titulo": "Tarcísio admite falta de solução para enchentes no Alto Tietê e anuncia auxílio",
-     "veiculo": "www.plantaobrasil.net",
-     "url": "https://www.plantaobrasil.net/noticias/170221-tarcisio-admite-falta-de-solucao-para-enchentes-no-alto-tiete-e-anuncia-auxilio",
-     "publicado_rss": "2026-12-19T23:23:06+00:00",
-     "visto_em": "2026-12-19T20:30:05-03:00",
-     "evidencia": "Durante visita a municípios do Alto Tietê afetados por fortes temporais, o governador de São Paulo, Tarcísio de Freitas (Republicanos), reconheceu a dificuldade do Estado em conter as inundações que atingem a região."
-    },
-    {
-     "titulo": "Comerciantes fecham as portas e entregadores mudam rotas após enchente em Mogi das Cruzes",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/19/comerciantes-fecham-as-portas-e-entregadores-mudam-rotas-apos-enchente-em-mogi-das-cruzes.ghtml",
-     "publicado_rss": "2026-12-19T21:22:09+00:00",
-     "visto_em": "2026-12-19T18:30:07-03:00",
-     "evidencia": "Além das casas inundadas, estabelecimentos tiveram que fechar as portas, encomendas foram canceladas e profissionais que dependem das ruas para trabalhar enfrentam dificuldades para circular pela região."
-    },
-    {
-     "titulo": "Em meio ao caos das enchentes, Tarcísio admite falta de solução para a Grande São Paulo",
-     "veiculo": "www.plantaobrasil.net",
-     "url": "https://www.plantaobrasil.net/noticias/170212-em-meio-ao-caos-das-enchentes-tarcisio-admite-falta-de-solucao-para-a-grande-sao-paulo",
-     "publicado_rss": "2026-12-19T21:28:07+00:00",
-     "visto_em": "2026-12-19T18:30:07-03:00",
-     "evidencia": "o governador Tarcísio de Freitas (Republicanos) admitiu não ter uma resposta imediata para o drama das inundações que assolam a Região Metropolitana de São Paulo"
-    },
-    {
-     "titulo": "Como é que resolve? Não sei”, diz Tarcísio sobre impactos das chuvas em SP; governador promete ampliar obras",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/19/tarcisio-sobre-chuvas-em-sp/",
-     "publicado_rss": "2026-12-19T20:31:59+00:00",
-     "visto_em": "2026-12-19T18:00:06-03:00",
-     "evidencia": "Em Mogi das Cruzes, um balanço divulgado na quinta-feira (17) apontava aproximadamente 50 famílias desalojadas e outras dez desabrigadas."
-    },
-    {
-     "titulo": "Governador Tarcísio de Freitas aponta reservatórios cheios e nível do Tietê para demora da água baixar",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/19/governador-tarcisio-de-freitas-aponta-reservatorios-cheios-e-nivel-do-tiete-para-demora-da-agua-baixar.ghtml",
-     "publicado_rss": "2026-12-19T18:58:47+00:00",
-     "visto_em": "2026-12-19T17:00:05-03:00",
-     "evidencia": "Mogi das Cruzes decretou situação de emergência em áreas atingidas por fortes chuvas e alagamentos."
-    },
-    {
-     "titulo": "Mara recebe Tarcísio para tratar da cheia do Tietê em Mogi",
-     "veiculo": "Portal Gazeta Regional",
-     "url": "https://portalgazetaregional.com.br/mara-bertaiolli-tarcisio-cheia-rio-tiete-mogi-das-cruzes/",
-     "publicado_rss": "2026-12-19T18:46:23+00:00",
-     "visto_em": "2026-12-19T16:00:07-03:00",
-     "evidencia": "Estamos diante de uma cheia do rio Tietê como não se via há cerca de 30 anos"
-    },
-    {
-     "titulo": "Durante visita a Mogi das Cruzes neste sábado (19), o governador Tarcísio de Freitas disse não ter uma solução imediata para drenar a água das áreas alagadas na cidade. “A gente não sabe exatamente como resolver esse problema”, afirmou ele à impren",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/reel/DhI2z6ZPO_Q/",
-     "publicado_rss": "2026-12-19T17:25:25+00:00",
-     "visto_em": "2026-12-19T14:30:06-03:00",
-     "evidencia": "Durante visita a Mogi das Cruzes neste sábado (19), o governador Tarcísio de Freitas disse não ter uma solução imediata para drenar a água das áreas alagadas na cidade."
-    },
-    {
-     "titulo": "Durante a visita de Tarcísio de Freitas a Mogi das Cruzes neste sábado (19), o governador e a prefeita Mara Bertaiolli foram cobrados pela população por medidas imediatas contra as enchentes que atingem a região 🎥 Leandro Cesaroni/NM #mogidascruze",
-     "veiculo": "Instagram",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBITjc5RUJNLVpCOUpWVGJSRlBJbjFicEdLMzhzckt6eVdWM1ZEME4xdm53d3hOd1RKb0xjaHlBSjRBOGRVRWF1WnBFeko3UXdwUE5yUjBn?oc=5",
-     "publicado_rss": "2026-12-19T16:59:45+00:00",
-     "visto_em": "2026-12-19T14:30:06-03:00",
-     "evidencia": "Durante a visita de Tarcísio de Freitas a Mogi das Cruzes neste sábado (19), o governador e a prefeita Mara Bertaiolli foram cobrados pela população por medidas imediatas contra as enchentes que atingem a região"
-    },
-    {
-     "titulo": "O governador de São Paulo, Tarcísio de Freitas, esteve em Mogi das Cruzes na manhã deste sábado (19) para acompanhar a situação das famílias atingidas pelas enchentes provocadas pelo transbordamento do Rio Tietê. Após se reunir com a prefeita Mar",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/reel/DhIwvAovLge/",
-     "publicado_rss": "2026-12-19T16:31:40+00:00",
-     "visto_em": "2026-12-19T14:00:06-03:00",
-     "evidencia": "O governador de São Paulo, Tarcísio de Freitas, esteve em Mogi das Cruzes na manhã deste sábado (19) para acompanhar a situação das famílias atingidas pelas enchentes provocadas pelo transbordamento do Rio Tietê."
-    },
-    {
-     "titulo": "Prefeita Mara Bertaiolli recebe governador Tarcísio de Freitas em Mogi para tratar dos impactos da cheia do rio Tietê",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/19/prefeita-mara-bertaiolli-recebe-governador-tarcisio-de-freitas-em-mogi-para-tratar-dos-impactos-da-cheia-do-rio-tiete.html",
-     "publicado_rss": "2026-12-19T16:40:00+00:00",
-     "visto_em": "2026-12-19T14:00:06-03:00",
-     "evidencia": null
-    },
-    {
-     "titulo": "Gabinete de crise: governador visita áreas atingidas pelas enchentes em Suzano, Mogi das Cruzes e Itaquaquecetuba neste sábado (19)",
-     "veiculo": "Hoje Diário",
-     "url": "https://hojediario.com/2026/12/19/gabinete-de-crise-governador-visita-areas-atingidas-pelas-enchentes-em-suzano-mogi-das-cruzes-e-itaquaquecetuba-neste-sabado-19/",
-     "publicado_rss": "2026-12-19T14:01:11+00:00",
-     "visto_em": "2026-12-19T11:30:07-03:00",
-     "evidencia": "Na sexta-feira (18), a chefe do Executivo municipal assinou um decreto de emergência."
-    },
-    {
-     "titulo": "Tarcísio visita cidades atingidas por temporais em SP",
-     "veiculo": "O Antagonista",
-     "url": "https://oantagonista.com.br/brasil/tarcisio-visita-cidades-atingidas-por-temporais-em-sp/",
-     "publicado_rss": "2026-12-19T13:48:00+00:00",
-     "visto_em": "2026-12-19T11:00:07-03:00",
-     "evidencia": "Chuvas deixaram mais de 2 mil pessoas desalojadas e 49 desabrigadas em todo o estado."
-    },
-    {
-     "titulo": "O governador Tarcísio de Freitas está em Mogi das Cruzes na manhã deste sábado (19) para anunciar medidas contra as enchentes que tem atingido bairros como Mogilar, Ponte Grande e Rodeio. Ele se encontrou com a prefeita Mara Bertaiolli na Prefeitur",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/reel/DhIZ-abPLuC/",
-     "publicado_rss": "2026-12-19T13:14:00+00:00",
-     "visto_em": "2026-12-19T10:30:06-03:00",
-     "evidencia": "O governador Tarcísio de Freitas está em Mogi das Cruzes na manhã deste sábado (19) para anunciar medidas contra as enchentes que tem atingido bairros como Mogilar, Ponte Grande e Rodeio."
-    },
-    {
-     "titulo": "Tarcísio visita cidades do Alto Tietê atingidas pelas chuvas em SP",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/sao-paulo/tarcisio-visita-cidades-do-alto-tiete-atingidas-pelas-chuvas-em-sp",
-     "publicado_rss": "2026-12-19T12:42:00+00:00",
-     "visto_em": "2026-12-19T10:30:06-03:00",
-     "evidencia": "As fortes chuvas da última terça-feira (16/12) deixaram mais de 2 mil desalojados e 49 desabrigados em todo o estado."
-    },
-    {
-     "titulo": "Governador de SP visita abrigos e áreas atingidas pelas chuvas no Alto Tietê",
-     "veiculo": "O Repórter Regional",
-     "url": "https://www.oreporterregional.com.br/noticia/141506/governador-de-sp-visita-abrigos-e-areas-atingidas-pelas-chuvas-no-alto-tiete",
-     "publicado_rss": "2026-12-19T12:34:10+00:00",
-     "visto_em": "2026-12-19T10:30:06-03:00",
-     "evidencia": "o governador Tarcísio de Freitas visita neste sábado (19) os municípios de Mogi das Cruzes, Suzano e Itaquaquecetuba, no Alto Tietê, para acompanhar a situação das áreas atingidas pelas chuvas extremas dos últimos dias"
-    },
-    {
-     "titulo": "Emergência regional",
-     "veiculo": "Portal News",
-     "url": "https://portalnews.com.br/opiniao/2026/12/emergencia-13",
-     "publicado_rss": "2026-12-19T06:36:01+00:00",
-     "visto_em": "2026-12-19T07:00:07-03:00",
-     "evidencia": "Um balanço recente de Itaquá aponta mais de 2.600 moradias potencialmente afetadas pelas chuvas, e uma estimativa inicial de mais de 300 desalojados nos bairros Vila Japão, Vila Maria Augusta, Vila Sônia e Jardim Fiorelo, que ainda enfrentam alagamentos."
-    },
-    {
-     "titulo": "Mogi garante auxílio humanitário às regiões afetadas pelas chuvas após reunião online com o Estado",
-     "veiculo": "Vanguarda Alto Tietê",
-     "url": "https://vanguardaaltotiete.com.br/mogi-garante-auxilio-humanitario-as-regioes-afetadas-pelas-chuvas-apos-reuniao-online-com-o-estado/",
-     "publicado_rss": "2026-12-18T23:55:14+00:00",
-     "visto_em": "2026-12-18T22:30:05-03:00",
-     "evidencia": "Nesta sexta-feira (18), a prefeita Mara Bertaiolli decretou Situação de Emergência nas áreas do município de Mogi das Cruzes atingidas por chuvas intensas, ocorridas entre os dias 14 e 17 de dezembro de 2026."
-    },
-    {
-     "titulo": "Mogi das Cruzes decreta situação de emergências em áreas atingidas por fortes chuvas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/videos-diario-tv-2-edicao/video/mogi-das-cruzes-decreta-situacao-de-emergencias-em-areas-atingidas-por-fortes-chuvas-15347461.ghtml",
-     "publicado_rss": "2026-12-18T23:52:00+00:00",
-     "visto_em": "2026-12-18T22:30:05-03:00",
-     "evidencia": "Mogi das Cruzes decreta situação de emergências em áreas atingidas por fortes chuvas"
-    },
-    {
-     "titulo": "Tarcísio se reúne com prefeitos do Alto Tietê e anuncia medidas de apoio após enchentes",
-     "veiculo": "Notícias de Mogi",
-     "url": "https://noticiasdemogi.com.br/tarcisio-se-reune-com-prefeitos-do-alto-tiete-e-anuncia-medidas-de-apoio-apos-enchentes/",
-     "publicado_rss": "2026-12-19T00:37:00+00:00",
-     "visto_em": "2026-12-18T22:00:06-03:00",
-     "evidencia": "Até a tarde desta sexta-feira, Mogi das Cruzes contabilizava 32 pessoas desabrigadas, pertencentes a 11 famílias."
-    },
-    {
-     "titulo": "Governo de SP amplia ajuda humanitária com geladeiras e fogões para mais famílias afetadas pelas enchentes",
-     "veiculo": "www.agenciasp.sp.gov.br",
-     "url": "https://www.agenciasp.sp.gov.br/sem-categoria/governo-de-sp-amplia-ajuda-humanitaria-com-geladeiras-e-fogoes-para-mais-familias-afetadas-pelas-enchentes/",
-     "publicado_rss": "2026-12-18T23:17:53+00:00",
-     "visto_em": "2026-12-18T20:30:06-03:00",
-     "evidencia": "O governador de São Paulo, Tarcísio de Freitas, se reuniu nesta sexta-feira (18) com prefeitos do Alto Tietê e da capital para discutir auxílio às famílias impactadas pelas fortes chuvas desta semana."
-    },
-    {
-     "titulo": "Mogi das Cruzes decreta situação de emergência após chuvas; medida prevê isenções e saque do FGTS",
-     "veiculo": "Notícias de Mogi",
-     "url": "https://noticiasdemogi.com.br/mogi-das-cruzes-decreta-situacao-de-emergencia-apos-chuvas-medida-preve-isencoes-e-saque-do-fgts/",
-     "publicado_rss": "2026-12-18T19:19:00+00:00",
-     "visto_em": "2026-12-18T16:30:07-03:00",
-     "evidencia": "subiu para 35 o número de pessoas desabrigadas em Mogi das Cruzes, distribuídas em 11 famílias, sendo dez da Ponte Grande e uma do Mogilar."
-    },
-    {
-     "titulo": "Mogi decreta situação de emergência após chuvas e prevê benefícios a atingidos",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/18/mogi-decreta-situacao-de-emergencia-apos-chuvas-e-preve-beneficios-a-atingidos.html",
-     "publicado_rss": "2026-12-18T19:05:00+00:00",
-     "visto_em": "2026-12-18T16:30:07-03:00",
-     "evidencia": "A Prefeitura de Mogi das Cruzes decretou situação de emergência nas áreas atingidas pelas fortes chuvas registradas entre os dias 14 e 17 de dezembro."
-    },
-    {
-     "titulo": "A prefeita de Mogi das Cruzes, Mara Bertaiolli, decretou, nesta sexta-feira (18), situação de emergência nas áreas do município atingidas pelas fortes chuvas registradas entre os dias 14 e 17 de dezembro, que provocaram o transbordamento do Rio Tietê, al",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/p/DhGf-JCPrtL/",
-     "publicado_rss": "2026-12-18T19:29:31+00:00",
-     "visto_em": "2026-12-18T16:30:07-03:00",
-     "evidencia": "A prefeita de Mogi das Cruzes, Mara Bertaiolli, decretou, nesta sexta-feira (18), situação de emergência nas áreas do município atingidas pelas fortes chuvas registradas entre os dias 14 e 17 de dezembro, que provocaram o transbordamento do Rio Tietê"
-    },
-    {
-     "titulo": "Mogi das Cruzes decreta situação de emergências em áreas atingidas por fortes chuvas e alagamentos",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/18/mogi-das-cruzes-decreta-situacao-de-emergencias-em-areas-atingidas-por-fortes-chuvas-e-alagamentos.ghtml",
-     "publicado_rss": "2026-12-18T18:09:13+00:00",
-     "visto_em": "2026-12-18T15:30:06-03:00",
-     "evidencia": null
-    },
-    {
-     "titulo": "Chuvas em Mogi: 29 pessoas estão desabrigadas e Rio Tietê segue acima do nível de extravasamento",
-     "veiculo": "Portal Gazeta Regional",
-     "url": "https://portalgazetaregional.com.br/chuvas-em-mogi-29-pessoas-estao-desabrigadas-e-rio-tiete-segue-acima-do-nivel-de-extravasamento/",
-     "publicado_rss": "2026-12-18T13:30:37+00:00",
-     "visto_em": "2026-12-18T11:00:06-03:00",
-     "evidencia": "Mogi das Cruzes contabiliza dez famílias desabrigadas, totalizando 29 pessoas, em decorrência dos alagamentos provocados pelas fortes chuvas e pelo transbordamento do Rio Tietê."
-    },
-    {
-     "titulo": "Alagamentos atingem principalmente Ponte Grande e Mogilar, em Mogi das Cruzes",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/videos-bom-dia-diario/video/alagamentos-atingem-principalmente-ponte-grande-e-mogilar-em-mogi-das-cruzes-15344941.ghtml",
-     "publicado_rss": "2026-12-18T11:59:05+00:00",
-     "visto_em": "2026-12-18T09:30:04-03:00",
-     "evidencia": "Alagamentos atingem principalmente Ponte Grande e Mogilar, em Mogi das Cruzes"
-    },
-    {
-     "titulo": "Rio Tietê transborda no Alto Tietê apesar de investimento de R$ 177 milhões em obras de desassoreamento",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/18/rio-tiete-transborda-no-alto-tiete-apesar-de-investimento-de-r-177-milhoes-em-obras-de-desassoreamento.ghtml",
-     "publicado_rss": "2026-12-18T10:06:36+00:00",
-     "visto_em": "2026-12-18T07:30:05-03:00",
-     "evidencia": "O rio Tietê permanece acima da cota de extravasamento em Mogi das Cruzes e Itaquaquecetuba."
-    },
-    {
-     "titulo": "Mara Bertaiolli anuncia isenção do IPTU para imóveis atingidos pelas chuvas em Mogi das Cruzes",
-     "veiculo": "Vanguarda Alto Tietê",
-     "url": "https://vanguardaaltotiete.com.br/mara-bertaiolli-anuncia-isencao-do-iptu-para-imoveis-atingidos-pelas-chuvas-em-mogi-das-cruzes/",
-     "publicado_rss": "2026-12-17T20:02:21+00:00",
-     "visto_em": "2026-12-17T19:30:05-03:00",
-     "evidencia": "Na medição realizada pela manhã, o Rio Tietê atingiu 4,20 metros, dez centímetros acima do registrado na quarta-feira (16) e 60 centímetros acima do limite de extravasamento, que é de 3,60 metros."
-    },
-    {
-     "titulo": "Prefeita de Mogi das Cruzes Mara Bertaiolli deve isentar do IPTU famílias atingidas pelas enchentes; comporta da represa não será aberta, confira outras ações",
-     "veiculo": "Jornal Impresso Brasil",
-     "url": "https://jornalimpressobrasil.com.br/2026/12/17/prefeita-de-mogi-das-cruzes-mara-bertaiolli-deve-isentar-do-iptu-familias-atingidas-pelas-enchentes-comporta-da-represa-nao-sera-aberta-confira-outras-acoes/",
-     "publicado_rss": "2026-12-17T21:23:00+00:00",
-     "visto_em": "2026-12-17T19:30:05-03:00",
-     "evidencia": "Rio Tietê: 4,60 metros (medição do meio-dia desta quinta-feira)."
-    },
-    {
-     "titulo": "Mesmo não tendo chovido nesta quinta-feira (17), moradores do região da Ponte Grande, em Mogi das Cruzes, ainda enfrentam transtornos causados pelas chuvas dos últimos dias. Diversas ruas do bairro seguem alagadas - e com o nível da água bastante",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/reel/DhEJ46TP_Wv/",
-     "publicado_rss": "2026-12-17T21:39:42+00:00",
-     "visto_em": "2026-12-17T19:30:05-03:00",
-     "evidencia": "Diversas ruas do bairro seguem alagadas - e com o nível da água bastante"
-    },
-    {
-     "titulo": "Desabrigados após chuvas em Mogi das Cruzes são recebidos em abrigo emergencial; Jundiapeba terá ponto de atendimento",
-     "veiculo": "Hoje Diário",
-     "url": "https://hojediario.com/2026/12/17/desabrigados-apos-chuvas-em-mogi-das-cruzes-sao-recebidos-em-abrigo-emergencial-jundiapeba-tera-ponto-de-atendimento/",
-     "publicado_rss": "2026-12-17T18:58:36+00:00",
-     "visto_em": "2026-12-17T16:30:07-03:00",
-     "evidencia": "As chuvas em Mogi das Cruzes levaram 29 pessoas de 10 famílias a buscar abrigo emergencial no Ginásio Poliesportivo Professor José Carlos Miller da Silveira, o Tuta, no Mogilar."
-    },
-    {
-     "titulo": "Prefeitos da região acompanham ocorrências causadas pelas chuvas",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/17/prefeitos-da-regiao-acompanham-ocorrencias-causadas-pelas-chuvas.html",
-     "publicado_rss": "2026-12-17T15:56:00+00:00",
-     "visto_em": "2026-12-17T13:30:06-03:00",
-     "evidencia": "Mais de 10 mil pessoas foram impactadas com os alagamentos de Itaquaquecetuba."
-    },
-    {
-     "titulo": "Alto Tietê acolhe mais de 100 pessoas em abrigos por conta das chuvas",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/2026/12/17/alto-tiete-acolhe-100-pessoas-em-abrigos-por-conta-das-chuvas.html",
-     "publicado_rss": "2026-12-17T16:00:00+00:00",
-     "visto_em": "2026-12-17T13:30:06-03:00",
-     "evidencia": "O Rio Tietê transbordou, ficando 60 centímetros acima da cota, e deixou ruas alagadas em Suzano, Mogi e Itaquá."
-    },
-    {
-     "titulo": "Mogi das Cruzes divulga informações sobre chuvas e alagamentos em canal no WhatsApp",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/17/mogi-das-cruzes-divulga-informacoes-sobre-chuvas-e-alagamentos-em-canal-no-whatsapp.ghtml",
-     "publicado_rss": "2026-12-17T15:02:55+00:00",
-     "visto_em": "2026-12-17T12:30:05-03:00",
-     "evidencia": "O transbordamento do Rio Tietê mantém ruas alagadas em diferentes regiões, principalmente na Ponte Grande e no Mogilar."
-    },
-    {
-     "titulo": "As chuvas que atingem Mogi das Cruzes desde o início da semana levaram 29 pessoas de 10 famílias a buscar acolhimento no abrigo emergencial instalado pela Prefeitura no Ginásio Poliesportivo Professor José Carlos Miller da Silveira, o Tuta, no Mogilar,",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/p/DhDaEVkxmz5/",
-     "publicado_rss": "2026-12-17T14:37:07+00:00",
-     "visto_em": "2026-12-17T12:00:06-03:00",
-     "evidencia": "As chuvas que atingem Mogi das Cruzes desde o início da semana levaram 29 pessoas de 10 famílias a buscar acolhimento no abrigo emergencial instalado pela Prefeitura"
-    },
-    {
-     "titulo": "Chuva deixa famílias desabrigadas e provoca alagamentos no Alto Tietê",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/17/chuva-deixa-familias-desabrigadas-e-provoca-alagamentos-no-alto-tiete.ghtml",
-     "publicado_rss": "2026-12-17T14:17:31+00:00",
-     "visto_em": "2026-12-17T11:30:06-03:00",
-     "evidencia": "Em Mogi das Cruzes, 29 pessoas de 10 famílias, todas moradoras do bairro Ponte Grande, estão acolhidas no Ginásio Poliesportivo Professor José Carlos Miller da Silveira, o Tuta."
-    },
-    {
-     "titulo": "Chuvas atingem ao menos 48 famílias em Mogi das Cruzes; Rio Tietê transborda e ruas seguem alagadas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/17/chuvas-atingem-ao-menos-48-familias-em-mogi-das-cruzes-rio-tiete-transborda-e-ruas-seguem-alagadas.ghtml",
-     "publicado_rss": "2026-12-17T12:19:25+00:00",
-     "visto_em": "2026-12-17T09:30:06-03:00",
-     "evidencia": "O Rio Tietê atingiu 4,10 metros na régua de monitoramento da Ponte Grande nesta quarta-feira (16), ultrapassando em 50 centímetros o nível de transbordamento, que é de 3,60 metros."
-    },
-    {
-     "titulo": "Vídeos enviados por seguidores do @noticiasdemogi mostram as condições em que ficou o bairro do Mogilar, em Mogi das Cruzes, após a chuva desta quarta-feira (16) Confira mais vídeos em nossos stories #mogidascruzes",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/reel/DhBq4GOPOVj/",
-     "publicado_rss": "2026-12-17T04:04:31+00:00",
-     "visto_em": "2026-12-17T07:00:07-03:00",
-     "evidencia": "Vídeos enviados por seguidores do @noticiasdemogi mostram as condições em que ficou o bairro do Mogilar, em Mogi das Cruzes, após a chuva desta quarta-feira (16)"
-    },
-    {
-     "titulo": "Mogi das Cruzes prepara abrigo emergencial no Ginásio Tuta para famílias atingidas por alagamentos",
-     "veiculo": "Notícias de Mogi",
-     "url": "https://noticiasdemogi.com.br/mogi-das-cruzes-prepara-abrigo-emergencial-no-ginasio-tuta-para-familias-atingidas-por-alagamentos/",
-     "publicado_rss": "2026-12-16T23:13:00+00:00",
-     "visto_em": "2026-12-16T21:30:06-03:00",
-     "evidencia": "O transbordamento do Rio Tietê provocou alagamentos em bairros próximos ao manancial, como Mogilar, Nova Mogilar, Ponte Grande, Jardim Rodeio e Vila Estação."
-    },
-    {
-     "titulo": "Mogi realiza força-tarefa na Ponte Grande para atendimento às famílias atingidas pelas chuvas",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/16/mogi-realiza-forca-tarefa-na-ponte-grande-para-atendimento-as-familias-atingidas-pelas-chuvas.html",
-     "publicado_rss": "2026-12-16T23:35:00+00:00",
-     "visto_em": "2026-12-16T21:00:05-03:00",
-     "evidencia": "O nível do Rio Tietê atingiu 4,10 metros, acima da cota de extravasamento, que é de 3,60 metros na régua da Ponte Grande."
-    },
-    {
-     "titulo": "Um morador do Mogilar, em Mogi das Cruzes, enviou ao @noticiasdemogi imagens que mostram sua casa inundada devido aos alagamentos que vem ocorrendo no bairro. “Minha casa está inundada pela segunda vez. Já tínhamos limpado mas com as chu",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/reel/DhBWk6sRzcj/",
-     "publicado_rss": "2026-12-16T19:28:08+00:00",
-     "visto_em": "2026-12-16T17:00:06-03:00",
-     "evidencia": "Minha casa está inundada pela segunda vez."
-    },
-    {
-     "titulo": "Além do Mogilar e Ponte Grande, principais focos de alagamentos em Mogi das Cruzes nesta quarta-feira (16), a região do Jardim Rodeio também vem registrando transtornos por conta das chuvas, que persistem desde a noite de segunda (14) #mogidascru",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/reel/DhBKP_lRqTZ/",
-     "publicado_rss": "2026-12-16T17:41:25+00:00",
-     "visto_em": "2026-12-16T15:00:06-03:00",
-     "evidencia": "Além do Mogilar e Ponte Grande, principais focos de alagamentos em Mogi das Cruzes nesta quarta-feira (16), a região do Jardim Rodeio também vem registrando transtornos por conta das chuvas, que persistem desde a noite de segunda (14)"
-    },
-    {
-     "titulo": "🌧️ ALAGAMENTO NO MOGILAR Vídeo gravado pela leitora Fernanda mostra a situação na Avenida Teophilo Salustiano, no bairro Mogilar, em Mogi das Cruzes. As chuvas persistem desde a noite de segunda-feira. No vídeo, Fernanda cobra melhorias da",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/reel/DhBHvAexPDN/",
-     "publicado_rss": "2026-12-16T17:18:27+00:00",
-     "visto_em": "2026-12-16T14:30:06-03:00",
-     "evidencia": "ALAGAMENTO NO MOGILAR Vídeo gravado pela leitora Fernanda mostra a situação na Avenida Teophilo Salustiano, no bairro Mogilar, em Mogi das Cruzes."
-    },
-    {
-     "titulo": "Escola Chicão é evacuada após infiltração no piso causada pelas chuvas em Mogi das Cruzes",
-     "veiculo": "radioviramundo.com",
-     "url": "https://www.radioviramundo.com/news-escola-chicao-e-evacuada-apos-infiltracao-no-piso-causada-pelas-chuvas-em-mogi-das-cruzes",
-     "publicado_rss": "2026-12-16T15:19:04+00:00",
-     "visto_em": "2026-12-16T13:00:06-03:00",
-     "evidencia": "Na manhã desta quarta-feira (16), o rio estava com 3,95 metros, acima da cota de extravasamento, que é de 3,60 metros."
-    },
-    {
-     "titulo": "Mulher é carregada em canoa por rua alagada de Mogi das Cruzes",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/15/mulher-e-carregada-em-canoa-por-rua-alagada-de-mogi-das-cruzes.ghtml",
-     "publicado_rss": "2026-12-15T23:45:09+00:00",
-     "visto_em": "2026-12-15T21:00:04-03:00",
-     "evidencia": "Uma mulher foi carregada em canoa para atravessar a rua João José Costa Neves Filho, que ficou alagada na tarde desta terça-feira (15), em Mogi das Cruzes."
-    },
-    {
-     "titulo": "Temporal causa novos alagamentos, interdições e queda de muros em Mogi das Cruzes",
-     "veiculo": "Vanguarda Alto Tietê",
-     "url": "https://vanguardaaltotiete.com.br/temporal-causa-novos-alagamentos-interdicoes-e-queda-de-muros-em-mogi-das-cruzes/",
-     "publicado_rss": "2026-12-15T20:36:57+00:00",
-     "visto_em": "2026-12-15T19:30:04-03:00",
-     "evidencia": "O rio Tietê e córregos que cortam o município transbordaram, causando alagamentos em ruas e avenidas."
-    },
-    {
-     "titulo": "A forte chuva que atingiu Mogi das Cruzes entre a noite desta segunda-feira (14) e a madrugada desta terça-feira (15) provocou alagamentos em diversos bairros, transbordamento de córregos, quedas de árvores e muros, além da interdição de vias públicas",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/p/Dg-OJJnkT-r/",
-     "publicado_rss": "2026-12-15T14:15:48+00:00",
-     "visto_em": "2026-12-15T11:30:06-03:00",
-     "evidencia": "A forte chuva que atingiu Mogi das Cruzes entre a noite desta segunda-feira (14) e a madrugada desta terça-feira (15) provocou alagamentos em diversos bairros, transbordamento de córregos, quedas de árvores e muros, além da interdição de vias públicas"
-    },
-    {
-     "titulo": "Chuva provoca alagamentos, transbordamento de córregos e interdição de vias em Mogi das Cruzes",
-     "veiculo": "Notícias de Mogi",
-     "url": "https://noticiasdemogi.com.br/chuva-provoca-alagamentos-transbordamento-de-corregos-e-interdicao-de-vias-em-mogi-das-cruzes/",
-     "publicado_rss": "2026-12-15T13:56:00+00:00",
-     "visto_em": "2026-12-15T11:30:06-03:00",
-     "evidencia": "A forte chuva que atingiu Mogi das Cruzes entre a noite desta segunda-feira (14) e a madrugada desta terça-feira (15) provocou alagamentos em diversos bairros, transbordamento de córregos, quedas de árvores e muros, além da interdição de vias públicas."
-    },
-    {
-     "titulo": "Devido às fortes chuvas registradas entre a noite de segunda (14) e a madrugada desta terça-feira (15), a cidade de Mogi das Cruzes amanheceu com diversos pontos de alagamento. Siga o @noticiasdemogi para ficar por dentro de tudo o que acontece na",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/reel/Dg-EDCmReTv/",
-     "publicado_rss": "2026-12-15T12:49:02+00:00",
-     "visto_em": "2026-12-15T11:00:06-03:00",
-     "evidencia": "Devido às fortes chuvas registradas entre a noite de segunda (14) e a madrugada desta terça-feira (15), a cidade de Mogi das Cruzes amanheceu com diversos pontos de alagamento."
-    },
-    {
-     "titulo": "Temporal provoca transbordamentos, derruba muros e alaga ruas em cidades do Alto Tietê",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/15/temporal-provoca-transbordamentos-derruba-muros-e-alaga-ruas-em-cidades-do-alto-tiete.ghtml",
-     "publicado_rss": "2026-12-15T11:49:57+00:00",
-     "visto_em": "2026-12-15T09:00:07-03:00",
-     "evidencia": "Um temporal provocou o transbordamento do Rio Tietê e de córregos, derrubou muros de duas unidades de ensino e alagou ruas em Mogi das Cruzes entre a noite desta segunda-feira (14) e a madrugada desta terça-feira (15)."
-    }
-   ]
-  },
-  {
    "id": "65c83ddb2784",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -7414,16 +6398,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-23T17:04:26-03:00",
+   "atualizado_em": "2026-12-23T17:34:50-03:00",
    "outros_locais": [
     "Caarapó"
    ],
-   "n_fontes": 202,
+   "n_fontes": 203,
    "n_veiculos": 75,
    "fonte_unica": false,
-   "com_evidencia": 202,
-   "com_texto": 130,
+   "com_evidencia": 203,
+   "com_texto": 131,
    "fontes": [
+    {
+     "titulo": "MP aponta falhas em 38 barragens de cidades afetadas pelas chuvas e cobra ação do Imasul",
+     "veiculo": "RCN 67",
+     "url": "https://www.rcn67.com.br/campo-grande/mp-aponta-falhas-em-38-barragens-de-cidades-afetadas-pelas-chuvas-e-cobra-acao-do-imasul/",
+     "publicado_rss": "2026-12-23T20:05:59+00:00",
+     "visto_em": "2026-12-23T17:30:07-03:00",
+     "evidencia": "Agora, esses dados foram cruzados com os 43 municípios que decretaram emergência ou calamidade até esta quarta-feira (23)."
+    },
     {
      "titulo": "Mais de 400 pessoas já foram resgatadas em áreas atingidas por enchentes em MS",
      "veiculo": "Midiamax",
@@ -9071,14 +8063,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-22T11:30:07-03:00",
-   "atualizado_em": "2026-12-23T15:33:53-03:00",
+   "atualizado_em": "2026-12-23T17:34:41-03:00",
    "outros_locais": null,
-   "n_fontes": 23,
+   "n_fontes": 24,
    "n_veiculos": 15,
    "fonte_unica": false,
    "com_evidencia": 22,
-   "com_texto": 20,
+   "com_texto": 21,
    "fontes": [
+    {
+     "titulo": "Equipes retiram motores de bombas da Sanesul para tentar normalizar captação no Rio Dourados",
+     "veiculo": "RCN 67",
+     "url": "https://www.rcn67.com.br/dourados/equipes-retiram-motores-de-bombas-da-sanesul-para-tentar-normalizar-captacao-no-rio-dourados/",
+     "publicado_rss": "2026-12-23T19:58:21+00:00",
+     "visto_em": "2026-12-23T17:30:07-03:00",
+     "evidencia": null
+    },
     {
      "titulo": "Sanesul trabalha para restabelecer sistema de água em Dourados",
      "veiculo": "Douranews",
@@ -9262,6 +8262,1069 @@
      "publicado_rss": "2026-12-22T13:19:00+00:00",
      "visto_em": "2026-12-22T11:30:07-03:00",
      "evidencia": "O abastecimento de água em Dourados enfrenta um cenário crítico em razão das enchentes que atingiram o município, agravadas pelo rompimento de uma hidrelétrica"
+    }
+   ]
+  },
+  {
+   "id": "e6c6a2bd418d",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Rio Tietê transborda e alaga bairros em Mogi das Cruzes e Poá (SP)",
+   "resumo": "Temporal entre a noite de 14/12 e a madrugada de 15/12 fez o Rio Tietê chegar a 4,10 m e transbordar em Mogi das Cruzes, além de córregos, com alagamentos em bairros e queda de muros de duas escolas. Poá também registrou alagamentos, e a Prefeitura mobilizou força-tarefa e Assistência Social para atender famílias na Ponte Grande e na Vila Estação.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Mogi das Cruzes",
+   "uf": "SP",
+   "cod_ibge": "3530607",
+   "lat": -23.5696,
+   "lon": -46.1861,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Tietê",
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-15T09:00:07-03:00",
+   "atualizado_em": "2026-12-23T17:04:44-03:00",
+   "outros_locais": [],
+   "n_fontes": 128,
+   "n_veiculos": 51,
+   "fonte_unica": false,
+   "com_evidencia": 126,
+   "com_texto": 107,
+   "fontes": [
+    {
+     "titulo": "Mogi das Cruzes normaliza trajetos de 11 linhas de ônibus após cheia do Tietê",
+     "veiculo": "Hoje Diário",
+     "url": "https://hojediario.com/2026/12/23/mogi-das-cruzes-normaliza-trajetos-de-11-linhas-de-onibus-apos-cheia-do-tiete/",
+     "publicado_rss": "2026-12-23T19:45:24+00:00",
+     "visto_em": "2026-12-23T17:00:07-03:00",
+     "evidencia": "Os percursos haviam sido modificados na semana passada em razão dos alagamentos provocados pela cheia do rio Tietê no bairro do Mogilar."
+    },
+    {
+     "titulo": "Com a redução do volume de água nas áreas atingidas pela cheia do rio Tietê, 11 linhas do transporte coletivo municipal de Mogi das Cruzes retomaram seus itinerários habituais na tarde desta terça-feira (22). Os ônibus circulavam com desvios desde a se",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/p/DhSrW0DxUTb/",
+     "publicado_rss": "2026-12-23T12:57:26+00:00",
+     "visto_em": "2026-12-23T10:00:06-03:00",
+     "evidencia": "Com a redução do volume de água nas áreas atingidas pela cheia do rio Tietê, 11 linhas do transporte coletivo municipal de Mogi das Cruzes retomaram seus itinerários habituais na tarde desta terça-feira (22)."
+    },
+    {
+     "titulo": "A Prefeitura de Mogi das Cruzes instalou um abrigo temporário para animais de famílias afetadas pela cheia do Rio Tietê no Ginásio Hugo Ramos, no Mogilar. Atualmente, a estrutura acolhe 16 animais, sendo sete cães, seis gatos, dois periquitos e um coelh",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/p/DhRPy2GPijB/",
+     "publicado_rss": "2026-12-23T11:23:07+00:00",
+     "visto_em": "2026-12-23T09:00:06-03:00",
+     "evidencia": "A Prefeitura de Mogi das Cruzes instalou um abrigo temporário para animais de famílias afetadas pela cheia do Rio Tietê no Ginásio Hugo Ramos, no Mogilar."
+    },
+    {
+     "titulo": "São Paulo instala bombas para reduzir risco de enchentes no Rio Tietê",
+     "veiculo": "Brasil 61",
+     "url": "https://brasil61.com/n/sao-paulo-instala-bombas-para-reduzir-risco-de-enchentes-no-rio-tiete-bras2617674",
+     "publicado_rss": "2026-12-23T07:00:00+00:00",
+     "visto_em": "2026-12-23T07:00:05-03:00",
+     "evidencia": "Em Mogi das Cruzes, o governo estadual iniciou a execução de um projeto para direcionar a água das áreas inundadas para cavas, que são grandes depressões no terreno."
+    },
+    {
+     "titulo": "Linhas de ônibus afetadas por alagamentos voltam aos trajetos normais em Mogi das Cruzes",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/22/linhas-de-onibus-afetadas-por-alagamentos-voltam-aos-trajetos-normais-em-mogi-das-cruzes.ghtml",
+     "publicado_rss": "2026-12-22T22:24:52+00:00",
+     "visto_em": "2026-12-22T20:00:07-03:00",
+     "evidencia": "Ruas do Jardim Náutico, em Mogi das Cruzes, estão tomadas pela água"
+    },
+    {
+     "titulo": "A Prefeitura de Mogi das Cruzes iniciou, na manhã desta terça-feira (22), um mutirão de limpeza e recuperação das áreas atingidas pelo extravasamento do Rio Tietê. A mobilização reúne equipes de diversas secretarias municipais e contempla os bairros do",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/p/DhRFxVEvPZi/",
+     "publicado_rss": "2026-12-22T22:09:44+00:00",
+     "visto_em": "2026-12-22T20:00:07-03:00",
+     "evidencia": "A Prefeitura de Mogi das Cruzes iniciou, na manhã desta terça-feira (22), um mutirão de limpeza e recuperação das áreas atingidas pelo extravasamento do Rio Tietê."
+    },
+    {
+     "titulo": "Após cheia do Tietê, Prefeitura de Mogi acolhe animais de famílias que precisaram deixar suas casas",
+     "veiculo": "Vanguarda Alto Tietê",
+     "url": "https://vanguardaaltotiete.com.br/apos-cheia-do-tiete-prefeitura-de-mogi-acolhe-animais-de-familias-que-precisaram-deixar-suas-casas/",
+     "publicado_rss": "2026-12-22T19:57:22+00:00",
+     "visto_em": "2026-12-22T19:00:08-03:00",
+     "evidencia": "A enchente provocada pelo extravasamento do rio Tietê em Mogi das Cruzes também exigiu medidas de proteção aos animais domésticos das famílias atingidas."
+    },
+    {
+     "titulo": "Prefeitura de Mogi inicia mutirão de limpeza e recuperação de bairros atingidos pelas enchentes",
+     "veiculo": "Notícias de Mogi",
+     "url": "https://noticiasdemogi.com.br/prefeitura-de-mogi-inicia-mutirao-de-limpeza-e-recuperacao-de-bairros-atingidos-pelas-enchentes/",
+     "publicado_rss": "2026-12-22T21:56:00+00:00",
+     "visto_em": "2026-12-22T19:00:08-03:00",
+     "evidencia": "Apesar da diminuição, o rio permanece acima da cota de extravasamento, estabelecida em 3,60 metros."
+    },
+    {
+     "titulo": "Alagamentos continuam causando transtornos em Mogi das Cruzes",
+     "veiculo": "avozdocampo.com",
+     "url": "https://avozdocampo.com/brasil/alagamentos-continuam-causando-transtornos-em-mogi-das-cruzes/",
+     "publicado_rss": "2026-12-22T21:00:21+00:00",
+     "visto_em": "2026-12-22T18:30:06-03:00",
+     "evidencia": "Ruas ainda estão tomadas pela água, assustando moradores e dificultando a circulação na cidade."
+    },
+    {
+     "titulo": "Prefeitura de Mogi das Cruzes concede auxílio a famílias da Ponte Grande",
+     "veiculo": "Guarulhos Online",
+     "url": "https://www.guarulhosonline.com.br/assistencia-prefeitura-mogi-auxilio-familias-ponte-grande/",
+     "publicado_rss": "2026-12-22T19:20:09+00:00",
+     "visto_em": "2026-12-22T18:00:07-03:00",
+     "evidencia": "após o transbordamento do rio Tietê, que comprometeu a estrutura das moradias e impossibilitou o retorno dos moradores aos imóveis por questões de segurança."
+    },
+    {
+     "titulo": "Prefeitura de Mogi inicia megamutirão de limpeza e recuperação das áreas atingidas pelos alagamentos",
+     "veiculo": "Vanguarda Alto Tietê",
+     "url": "https://vanguardaaltotiete.com.br/prefeitura-de-mogi-inicia-megamutirao-de-limpeza-e-recuperacao-das-areas-atingidas-pelos-alagamentos/",
+     "publicado_rss": "2026-12-22T19:17:13+00:00",
+     "visto_em": "2026-12-22T17:30:07-03:00",
+     "evidencia": "A administração municipal também decretou situação de emergência restrita às áreas atingidas pelo extravasamento do Tietê."
+    },
+    {
+     "titulo": "Altitude da Barragem da Penha afasta influência em enchentes na região",
+     "veiculo": "Diário de Suzano",
+     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/22/altitude-da-barragem-da-penha-afasta-influencia-em-enchentes-na-regiao.html",
+     "publicado_rss": "2026-12-22T19:56:00+00:00",
+     "visto_em": "2026-12-22T17:30:07-03:00",
+     "evidencia": "O governo de São Paulo afirma que a operação da Barragem da Penha não influencia os alagamentos registrados em municípios do Alto Tietê, como Mogi das Cruzes, Suzano, Poá e Itaquaquecetuba."
+    },
+    {
+     "titulo": "Abrigo no Ginásio Hugo Ramos mantém 16 animais, com alimentação e cuidados veterinários diários em Mogi",
+     "veiculo": "Diário de Suzano",
+     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/22/abrigo-no-ginasio-hugo-ramos-mantem-16-animais-com-alimentacao-e-cuidados-veterinarios-diarios-em-mogi.html",
+     "publicado_rss": "2026-12-22T19:38:00+00:00",
+     "visto_em": "2026-12-22T17:00:05-03:00",
+     "evidencia": "instalou um abrigo para animais de famílias afetadas pela cheia do rio Tietê no Ginásio Municipal de Esportes Professor Hugo Ramos"
+    },
+    {
+     "titulo": "Famílias atingidas pela cheia do rio Tietê na Ponte Grande receberão auxílio-moradia em Mogi das Cruzes",
+     "veiculo": "Hoje Diário",
+     "url": "https://hojediario.com/2026/12/22/familias-atingidas-pela-cheia-do-rio-tiete-na-ponte-grande-receberao-auxilio-moradia-em-mogi-das-cruzes/",
+     "publicado_rss": "2026-12-22T19:32:21+00:00",
+     "visto_em": "2026-12-22T17:00:05-03:00",
+     "evidencia": "As 15 famílias que perderam suas casas após a cheia do rio Tietê, no bairro Ponte Grande, em Mogi das Cruzes, serão encaminhadas para um hotel e receberão auxílio-moradia de R$ 540 mensais."
+    },
+    {
+     "titulo": "Governo de SP mobiliza pacote de R$ 230 milhões e novas obras estruturais para enfrentar enchentes",
+     "veiculo": "Jornal Digital da Região Oeste",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/governo-de-sp-mobiliza-pacote-de-r-230-milhoes-e-novas-obras-estruturais-para-enfrentar-enchentes/",
+     "publicado_rss": "2026-12-22T18:10:50+00:00",
+     "visto_em": "2026-12-22T16:30:07-03:00",
+     "evidencia": "Diante dos impactos severos causados pelos temporais na capital paulista, no Alto Tietê e na região de Campinas, o Governo do Estado de São Paulo estruturou uma resposta abrangente."
+    },
+    {
+     "titulo": "De bombas para reduzir enchentes a pacote de R$ 230 milhões: veja as ações do Governo de SP para apoiar municípios e famílias afetados por fortes chuvas",
+     "veiculo": "www.agenciasp.sp.gov.br",
+     "url": "https://www.agenciasp.sp.gov.br/social/de-bombas-para-reduzir-enchentes-a-pacote-de-r-230-milhoes-veja-as-acoes-do-governo-de-sp-para-apoiar-municipios-e-familias-afetados-por-fortes-chuvas/",
+     "publicado_rss": "2026-12-22T17:52:50+00:00",
+     "visto_em": "2026-12-22T15:00:06-03:00",
+     "evidencia": "Instalação de bombas para ampliar o controle de cheias do Rio Tietê, pacote emergencial de R$ 230 milhões para as cidades mais atingidas, construção de 2,7 mil moradias e auxílio de R$ 1 mil por família estão entre as ações do Governo de São Paulo para combater as enchentes e apoiar a população afetada pelas chuvas na Capital, no Alto Tietê e na região de Campinas."
+    },
+    {
+     "titulo": "Após alagamentos intensos no Alto Tietê, governo de SP amplia operação em Mogi das Cruzes com dez bombas para escoar água",
+     "veiculo": "Gazeta de São Paulo",
+     "url": "https://www.gazetasp.com.br/brasil/apos-alagamentos-intensos-no-alto-tiete-governo-de-sp-amplia-operacao-em-mogi-das-cruzes-com-dez-bombas-para-escoar-agua/",
+     "publicado_rss": "2026-12-22T16:54:46+00:00",
+     "visto_em": "2026-12-22T14:00:07-03:00",
+     "evidencia": "Após os alagamentos intensos que atingiram municípios do Alto Tietê, o Governo de São Paulo ampliou a operação para acelerar o escoamento da água acumulada em Mogi das Cruzes."
+    },
+    {
+     "titulo": "Enchentes: Prefeitura de Mogi anuncia plano para atender famílias que não poderão voltar para casa",
+     "veiculo": "Vanguarda Alto Tietê",
+     "url": "https://vanguardaaltotiete.com.br/enchentes-prefeitura-de-mogi-anuncia-plano-para-atender-familias-que-nao-poderao-voltar-para-casa/",
+     "publicado_rss": "2026-12-22T15:00:54+00:00",
+     "visto_em": "2026-12-22T13:30:06-03:00",
+     "evidencia": "Atualmente abrigadas no Ginásio Poliesportivo José Carlos Miller da Silveira (Tuta), no Mogilar, as 38 pessoas, inicialmente, serão transferidas para um hotel parceiro da administração municipal, onde terão hospedagem e alimentação gratuitas até o dia 4 de janeiro de 2027."
+    },
+    {
+     "titulo": "Quinze famílias do bairro da Ponte Grande, em Mogi das Cruzes, que tiveram suas casas atingidas pela cheia do Rio Tietê, não poderão retornar aos imóveis, mesmo após o recuo das águas, devido a questões de segurança. A informação foi divulgada pela",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/p/DhQaydcxq-3/",
+     "publicado_rss": "2026-12-22T15:53:47+00:00",
+     "visto_em": "2026-12-22T13:00:05-03:00",
+     "evidencia": "Quinze famílias do bairro da Ponte Grande, em Mogi das Cruzes, que tiveram suas casas atingidas pela cheia do Rio Tietê, não poderão retornar aos imóveis, mesmo após o recuo das águas, devido a questões de segurança."
+    },
+    {
+     "titulo": "15 famílias atingidas pela enchente na Ponte Grande, em Mogi, não poderão retornar às suas casas",
+     "veiculo": "Notícias de Mogi",
+     "url": "https://noticiasdemogi.com.br/15-familias-atingidas-pela-enchente-na-ponte-grande-em-mogi-nao-poderao-retornar-as-suas-casas/",
+     "publicado_rss": "2026-12-22T15:47:00+00:00",
+     "visto_em": "2026-12-22T13:00:05-03:00",
+     "evidencia": "que tiveram suas casas atingidas pela cheia do Rio Tietê"
+    },
+    {
+     "titulo": "Mogi das Cruzes recebe reforço no combate às enchentes",
+     "veiculo": "www.correiodamanha.com.br",
+     "url": "https://www.correiodamanha.com.br/nacional/sao-paulo/grande-sao-paulo/2026/12/345561-mogi-das-cruzes-recebe-reforco-no-combate-as-enchentes.html",
+     "publicado_rss": "2026-12-22T15:16:00+00:00",
+     "visto_em": "2026-12-22T12:30:06-03:00",
+     "evidencia": "O Estado decretou emergência em dez municípios atingidos pelas chuvas de 6 e 7 de dezembro, por 180 dias."
+    },
+    {
+     "titulo": "Tarcísio de Freitas anuncia medidas contra enchentes em São Paulo e no Alto Tietê",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/93336/tarcisio-de-freitas-anuncia-medidas-contra-enchentes-em-sao-paulo-e-no-alto-tiete",
+     "publicado_rss": "2026-12-22T03:03:55+00:00",
+     "visto_em": "2026-12-22T07:00:05-03:00",
+     "evidencia": "As novas medidas complementam o pacote de R$ 230 milhões anunciado no sábado, 19, para apoiar municípios do Alto Tietê atingidos pelas chuvas."
+    },
+    {
+     "titulo": "Tarcísio anuncia novas medidas contra enchentes em SP",
+     "veiculo": "Revista Oeste",
+     "url": "https://revistaoeste.com/politica/tarcisio-anuncia-novas-medidas-contra-enchentes-em-sp/",
+     "publicado_rss": "2026-12-22T02:55:26+00:00",
+     "visto_em": "2026-12-22T07:00:05-03:00",
+     "evidencia": "As novas medidas complementam o pacote de R$ 230 milhões anunciado no sábado 19, para apoiar municípios do Alto Tietê atingidos pelas chuvas."
+    },
+    {
+     "titulo": "Governo de SP reforça bombeamento contra enchentes no Alto Tietê",
+     "veiculo": "MAUÁ AGORA!",
+     "url": "https://mauaagora.com.br/2026/12/22/governo-de-sp-reforca-bombeamento-contra-enchentes-no-alto-tiete/",
+     "publicado_rss": "2026-12-22T04:06:19+00:00",
+     "visto_em": "2026-12-22T07:00:05-03:00",
+     "evidencia": "O Governo de São Paulo deu início, nesta segunda-feira (21), a uma força-tarefa para conter os danos causados pelas fortes chuvas que atingiram o Alto Tietê."
+    },
+    {
+     "titulo": "Sabesp age para tirar água das ruas após temporais em SP",
+     "veiculo": "Capital Política",
+     "url": "https://capitalpolitica.com.br/sabesp-chuvas-alagamentos-sp/",
+     "publicado_rss": "2026-12-22T01:03:00+00:00",
+     "visto_em": "2026-12-21T22:30:06-03:00",
+     "evidencia": "Com ruas submersas, residências invadidas pela água e famílias que perderam móveis e pertences, a urgência por socorro mobiliza diferentes frentes do poder público."
+    },
+    {
+     "titulo": "Governo de SP vai instalar bombas em barragem na capital para reduzir nível do Rio Tietê e prevenir enchentes",
+     "veiculo": "Notícias de Mogi",
+     "url": "https://noticiasdemogi.com.br/governo-de-sp-vai-instalar-bombas-em-barragem-na-capital-para-reduzir-nivel-do-rio-tiete-e-prevenir-enchentes/",
+     "publicado_rss": "2026-12-22T00:07:00+00:00",
+     "visto_em": "2026-12-21T22:30:06-03:00",
+     "evidencia": "20 bombas estão em funcionamento nas áreas atingidas pelas enchentes em Mogi das Cruzes, Suzano, Itaquaquecetuba e no Jardim Pantanal, na zona leste da capital"
+    },
+    {
+     "titulo": "O Fundo Social de Mogi das Cruzes segue arrecadando doações para auxiliar as famílias atingidas pelos alagamentos provocados pelo transbordamento do Rio Tietê. Neste momento, os itens de maior necessidade são produtos de limpeza e leite em pó, co",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/p/DhOoAGinwc2/",
+     "publicado_rss": "2026-12-21T23:09:36+00:00",
+     "visto_em": "2026-12-21T20:30:06-03:00",
+     "evidencia": "O Fundo Social de Mogi das Cruzes segue arrecadando doações para auxiliar as famílias atingidas pelos alagamentos provocados pelo transbordamento do Rio Tietê."
+    },
+    {
+     "titulo": "Saiba como ajudar as famílias atingidas pelas enchentes em Mogi das Cruzes",
+     "veiculo": "Notícias de Mogi",
+     "url": "https://noticiasdemogi.com.br/saiba-como-ajudar-as-familias-atingidas-pelas-enchentes-em-mogi-das-cruzes/",
+     "publicado_rss": "2026-12-21T22:49:00+00:00",
+     "visto_em": "2026-12-21T20:00:06-03:00",
+     "evidencia": "Na sexta-feira (18), a prefeita Mara Bertaiolli decretou situação de emergência nas áreas do município afetadas pelas chuvas intensas."
+    },
+    {
+     "titulo": "Tarcísio chama cheias no Tietê de 'problema histórico' ao anunciar obra",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/governo-de-sp-abre-canal-em-mogi-das-cruzes-para-conter-cheias-do-tiete",
+     "publicado_rss": "2026-12-21T21:59:04+00:00",
+     "visto_em": "2026-12-21T19:30:07-03:00",
+     "evidencia": "Estamos lidando com um problema histórico e desafiador, mas é para construir soluções inovadoras que estamos aqui."
+    },
+    {
+     "titulo": "Tarcísio anuncia medidas para enfrentar enchentes em SP",
+     "veiculo": "Pleno.News",
+     "url": "https://pleno.news/brasil/cidades/tarcisio-anuncia-medidas-para-enfrentar-enchentes-em-sp.html",
+     "publicado_rss": "2026-12-21T21:52:00+00:00",
+     "visto_em": "2026-12-21T19:30:07-03:00",
+     "evidencia": "Em Mogi das Cruzes, o governo iniciou nesta segunda-feira (21) os trabalhos para melhorar o escoamento da água acumulada."
+    },
+    {
+     "titulo": "Governo de SP instala novas bombas e define ações contra enchentes no Alto Tietê",
+     "veiculo": "bra1.com.br",
+     "url": "https://www.bra1.com.br/geral/id-755953/governo_de_sp_instala_novas_bombas_e_define_acoes_contra_enchentes_no_alto_tiete",
+     "publicado_rss": "2026-12-21T21:10:47+00:00",
+     "visto_em": "2026-12-21T18:30:07-03:00",
+     "evidencia": "Governo de São Paulo começa a instalar nesta segunda-feira (21) novas bombas para acelerar o escoamento da água em Mogi das Cruzes."
+    },
+    {
+     "titulo": "Governo de SP instala dez bombas para escoar água das enchentes em Mogi das Cruzes",
+     "veiculo": "bra1.com.br",
+     "url": "https://www.bra1.com.br/geral/id-755952/governo_de_sp_instala_dez_bombas_para_escoar_agua_das_enchentes_em_mogi_das_cruzes",
+     "publicado_rss": "2026-12-21T21:10:42+00:00",
+     "visto_em": "2026-12-21T18:30:07-03:00",
+     "evidencia": "Nesta segunda-feira (21), mais oito bombas da Sabesp chegaram ao município."
+    },
+    {
+     "titulo": "Trecho da avenida Antônio de Almeida é reaberto após alagamento em Mogi das Cruzes",
+     "veiculo": "Hoje Diário",
+     "url": "https://hojediario.com/2026/12/21/trecho-da-avenida-antonio-de-almeida-e-reaberto-apos-alagamento-em-mogi-das-cruzes/",
+     "publicado_rss": "2026-12-21T20:35:11+00:00",
+     "visto_em": "2026-12-21T18:30:07-03:00",
+     "evidencia": "deixando moradores do residencial ilhados"
+    },
+    {
+     "titulo": "Governo de São Paulo instala novas bombas em Mogi das Cruzes e prepara obras contra enchentes no Alto Tietê",
+     "veiculo": "Hoje Diário",
+     "url": "https://hojediario.com/2026/12/21/governo-de-sao-paulo-instala-novas-bombas-em-mogi-das-cruzes-e-prepara-obras-contra-enchentes-no-alto-tiete/",
+     "publicado_rss": "2026-12-21T20:53:17+00:00",
+     "visto_em": "2026-12-21T18:00:09-03:00",
+     "evidencia": "Mogi das Cruzes vai receber novos equipamentos de bombeamento nesta segunda-feira (21) para acelerar a retirada da água das áreas atingidas pelas enchentes."
+    },
+    {
+     "titulo": "“Queria eu saber de tudo”, diz Tarcísio ao explicar fala sobre falta de solução para enchentes",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/21/tarcisio-explica-fala-enchentes-medidas/",
+     "publicado_rss": "2026-12-21T20:36:38+00:00",
+     "visto_em": "2026-12-21T18:00:09-03:00",
+     "evidencia": "No pronunciamento, Tarcísio detalhou ações para acelerar o escoamento da água acumulada no Alto Tietê e em áreas da Grande São Paulo."
+    },
+    {
+     "titulo": "Câmara de Mogi aprova isenção de água por 90 dias e alívio em taxas para vítimas de enchentes",
+     "veiculo": "Diário de Suzano",
+     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/21/camara-de-mogi-aprova-isencao-de-agua-por-90-dias-e-alivio-em-taxas-para-vitimas-de-enchentes.html",
+     "publicado_rss": "2026-12-21T20:28:00+00:00",
+     "visto_em": "2026-12-21T18:00:09-03:00",
+     "evidencia": "o nível do Rio Tietê chegou a 4,10 metros na régua da Ponte Grande, acima da cota de inundação de 3,60 metros"
+    },
+    {
+     "titulo": "Prefeitura de Mogi das Cruzes anuncia piscinão natural e mutirão de limpeza após enchentes no município",
+     "veiculo": "Hoje Diário",
+     "url": "https://hojediario.com/2026/12/21/prefeitura-de-mogi-das-cruzes-anuncia-piscinao-natural-e-mutirao-de-limpeza-apos-enchentes-no-municipio/",
+     "publicado_rss": "2026-12-21T20:44:27+00:00",
+     "visto_em": "2026-12-21T18:00:09-03:00",
+     "evidencia": "A medida faz parte das ações de prevenção e recuperação das regiões atingidas pela cheia do rio Tietê."
+    },
+    {
+     "titulo": "Governo de SP reforça operação em Mogi das Cruzes com 10 bombas da Sabesp e pacote de R$ 230 milhões para o Alto Tietê",
+     "veiculo": "ABC Agora",
+     "url": "https://abcagora.com.br/2026/12/21/sp-10-bombas-mogi-pacote-alto-tiete/",
+     "publicado_rss": "2026-12-21T19:40:40+00:00",
+     "visto_em": "2026-12-21T17:30:06-03:00",
+     "evidencia": "Governo de São Paulo realiza uma grande operação em Mogi das Cruzes para acelerar o escoamento da água e reduzir os pontos de alagamento causados pelas enchentes no Alto Tietê."
+    },
+    {
+     "titulo": "Megaobras de R$ 230 milhões beneficiam mais de 1,1 milhão de moradores que sofrem com enchentes em SP; novas bombas chegam a 10 mil litros por segundo",
+     "veiculo": "ND Mais",
+     "url": "https://ndmais.com.br/infraestrutura/slug-governo-sp-enchentes-alto-tiete-bombas-10-mil-litros-pacote-230-milhoes/",
+     "publicado_rss": "2026-12-21T19:58:04+00:00",
+     "visto_em": "2026-12-21T17:30:06-03:00",
+     "evidencia": "O Governo de São Paulo começa a instalar nesta segunda-feira (21) novas bombas para acelerar o escoamento da água em Mogi das Cruzes"
+    },
+    {
+     "titulo": "Governo amplia bombeamento e anuncia pacote de R$ 230 milhões contra enchentes em SP",
+     "veiculo": "www.correiodamanha.com.br",
+     "url": "https://www.correiodamanha.com.br/nacional/sao-paulo/estado-de-sao-paulo/2026/12/345334-governo-amplia-bombeamento-e-anuncia-pacote-de-rs-230-milhoes-contra-enchentes-em-sp.html",
+     "publicado_rss": "2026-12-21T19:47:00+00:00",
+     "visto_em": "2026-12-21T17:00:05-03:00",
+     "evidencia": "As enchentes que atingiram municípios do Alto Tietê e o Jardim Pantanal, na zona leste da capital paulista, levaram o governo estadual a ampliar as operações emergenciais de drenagem e assistência às famílias afetadas."
+    },
+    {
+     "titulo": "Governo de SP instala novas bombas em Mogi das Cruzes e lança plano contra enchentes no Alto Tietê",
+     "veiculo": "ABC Agora",
+     "url": "https://abcagora.com.br/2026/12/21/sp-instala-bombas-mogi-plano-tiete/",
+     "publicado_rss": "2026-12-21T19:09:41+00:00",
+     "visto_em": "2026-12-21T16:30:06-03:00",
+     "evidencia": "As iniciativas integram a Operação SP Sempre Alerta – El Niño, que reúne ações de prevenção, resposta emergencial e assistência à população para reduzir os impactos dos eventos climáticos extremos."
+    },
+    {
+     "titulo": "SP monta operação com bombas para escoar água das enchentes em Mogi das Cruzes",
+     "veiculo": "Semil",
+     "url": "https://semil.sp.gov.br/2026/12/governo-de-sp-monta-grande-operacao-para-instalar-bombas-e-escoar-agua-das-enchentes-em-mogi-das-cruzes/",
+     "publicado_rss": "2026-12-21T19:02:08+00:00",
+     "visto_em": "2026-12-21T16:30:06-03:00",
+     "evidencia": "O Governo de São Paulo realiza uma grande operação em Mogi das Cruzes para acelerar o escoamento da água e reduzir os pontos de alagamento causados pelas enchentes no Alto Tietê."
+    },
+    {
+     "titulo": "Governo amplia bombeamento de água e define novas ações de combate às enchentes no Alto Tietê",
+     "veiculo": "BNews SP",
+     "url": "https://www.bnewssaopaulo.com.br/noticias/politica/governo-amplia-bombeamento-de-agua-e-define-novas-acoes-de-combate-as-enchentes-no-alto-tiete.html",
+     "publicado_rss": "2026-12-21T17:37:02+00:00",
+     "visto_em": "2026-12-21T15:30:07-03:00",
+     "evidencia": "Governo de São Paulo começa a instalar nesta segunda-feira (21) novas bombas para acelerar o escoamento da água em Mogi das Cruzes."
+    },
+    {
+     "titulo": "Governo de SP monta grande operação para instalar bombas e escoar água das enchentes em Mogi",
+     "veiculo": "Diário de Suzano",
+     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/21/governo-de-sp-monta-grande-operacao-para-instalar-bombas-e-escoar-agua-das-enchentes-em-mogi.html",
+     "publicado_rss": "2026-12-21T17:36:00+00:00",
+     "visto_em": "2026-12-21T15:00:05-03:00",
+     "evidencia": "Nesta segunda-feira (21), mais oito bombas da Sabesp chegaram ao município."
+    },
+    {
+     "titulo": "“Não sei”: Tarcísio admite não saber resolver enchentes em São Paulo",
+     "veiculo": "Jornal de Brasília",
+     "url": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/nao-sei-tarcisio-admite-nao-saber-resolver-enchentes-em-sao-paulo/",
+     "publicado_rss": "2026-12-21T17:45:00+00:00",
+     "visto_em": "2026-12-21T15:00:05-03:00",
+     "evidencia": "Ele visitou Mogi das Cruzes, Suzano e Itaquaquecetuba, cidades afetadas pela cheia do Rio Tietê e por alagamentos após dias de chuva intensa."
+    },
+    {
+     "titulo": "Prefeita Mara Bertaiolli recebe governador Tarcísio de Freitas em Mogi das Cruzes para tratar dos impactos da cheia do rio Tietê",
+     "veiculo": "Gazeta Popular",
+     "url": "https://gazetapopularoficial.com.br/prefeita-mara-bertaiolli-recebe-governador-tarcisio-de-freitas-em-mogi-das-cruzes-para-tratar-dos-impactos-da-cheia-do-rio-tiete/",
+     "publicado_rss": "2026-12-21T16:59:48+00:00",
+     "visto_em": "2026-12-21T14:30:05-03:00",
+     "evidencia": "Estamos diante de uma cheia do rio Tietê como não se via há cerca de 30 anos"
+    },
+    {
+     "titulo": "Governo de SP anuncia novas medidas contra enchentes em Mogi das Cruzes e no Alto Tietê",
+     "veiculo": "Notícias de Mogi",
+     "url": "https://noticiasdemogi.com.br/governo-de-sp-anuncia-novas-medidas-contra-enchentes-em-mogi-das-cruzes-e-no-alto-tiete/",
+     "publicado_rss": "2026-12-21T16:40:00+00:00",
+     "visto_em": "2026-12-21T14:00:06-03:00",
+     "evidencia": "Os equipamentos vão se somar aos que já operam nos três municípios atingidos pelo transbordamento do Rio Tietê."
+    },
+    {
+     "titulo": "Governo de SP prevê novas bombas e obras de escoamento para combater enchentes na Grande SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/21/governo-de-sp-preve-novas-bombas-e-obras-de-escoamento-para-combater-enchentes-na-grande-sp.ghtml",
+     "publicado_rss": "2026-12-21T15:57:05+00:00",
+     "visto_em": "2026-12-21T13:30:05-03:00",
+     "evidencia": "Em Mogi, a Prefeitura decretou situação de emergência nas áreas atingidas pelas fortes chuvas e pelos alagamentos."
+    },
+    {
+     "titulo": "Governo de SP intensifica drenagem em Mogi das Cruzes com novas bombas para escoar enchentes",
+     "veiculo": "Fato Paulista",
+     "url": "https://fatopaulista.com.br/governo-sp-bombas-mogi-das-cruzes-enchentes/",
+     "publicado_rss": "2026-12-21T16:03:27+00:00",
+     "visto_em": "2026-12-21T13:30:05-03:00",
+     "evidencia": "Na segunda-feira (21), mais oito bombas da Sabesp chegaram ao município paulista para reforçar o trabalho de drenagem nas ruas e vias afetadas."
+    },
+    {
+     "titulo": "Oito bombas reforçam drenagem de enchentes em Mogi das Cruzes",
+     "veiculo": "Jornal Diário do Povo",
+     "url": "https://diario.dopovo.com.br/2026/12/21/oito-bombas-reforcam-drenagem-de-enchentes-em-mogi-das-cruzes/",
+     "publicado_rss": "2026-12-21T16:17:00+00:00",
+     "visto_em": "2026-12-21T13:30:05-03:00",
+     "evidencia": "Oito novas bombas da Sabesp chegaram a Mogi das Cruzes na segunda-feira (21) para reforçar o escoamento da água acumulada pelas enchentes."
+    },
+    {
+     "titulo": "Governo de SP amplia bombeamento contra enchentes no Alto Tietê",
+     "veiculo": "Portal ABC do ABC",
+     "url": "https://www.abcdoabc.com.br/alto-tiete-acoes-contra-enchentes-drenagem/",
+     "publicado_rss": "2026-12-21T15:39:28+00:00",
+     "visto_em": "2026-12-21T13:00:05-03:00",
+     "evidencia": "As frentes de trabalho avançaram ao longo da madrugada para agilizar a montagem das estruturas em Mogi das Cruzes."
+    },
+    {
+     "titulo": "Governo de SP monta grande operação para instalar bombas e escoar água das enchentes em Mogi das Cruzes",
+     "veiculo": "www.agenciasp.sp.gov.br",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-monta-grande-operacao-para-instalar-bombas-e-escoar-agua-das-enchentes-em-mogi-das-cruzes/",
+     "publicado_rss": "2026-12-21T15:40:14+00:00",
+     "visto_em": "2026-12-21T13:00:05-03:00",
+     "evidencia": "Elas se juntam às duas que já operam desde sexta-feira (18), e a cidade passa a contar com dez equipamentos em funcionamento para drenar a água acumulada nas ruas e vias."
+    },
+    {
+     "titulo": "Governo de SP amplia bombeamento de água e define novas ações de combate às enchentes no Alto Tietê",
+     "veiculo": "agenciasp.sp.gov.br",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-amplia-bombeamento-de-agua-e-define-novas-acoes-de-combate-as-enchentes-no-alto-tiete/",
+     "publicado_rss": "2026-12-21T14:30:07+00:00",
+     "visto_em": "2026-12-21T12:00:05-03:00",
+     "evidencia": "O Governo de São Paulo começa a instalar nesta segunda-feira (21) novas bombas para acelerar o escoamento da água em Mogi das Cruzes."
+    },
+    {
+     "titulo": "\"Fraqueza é fingir que sabe\", diz Tarcísio sobre enchentes",
+     "veiculo": "Crusoé",
+     "url": "https://crusoe.com.br/diario/fraqueza-e-fingir-que-sabe-diz-tarcisio-sobre-enchentes/",
+     "publicado_rss": "2026-12-21T13:35:09+00:00",
+     "visto_em": "2026-12-21T11:30:06-03:00",
+     "evidencia": "Dezenas de bombas já estão trabalhando no esgotamento das águas para áreas mais baixas em Mogi das Cruzes, em Suzano, em Itaquaquecetuba e no Jardim Pantanal."
+    },
+    {
+     "titulo": "Tarcísio responde a morador sobre enchentes no Alto Tietê",
+     "veiculo": "Expresso222",
+     "url": "https://expresso222.com.br/expresso-mais/tarcisio-resposta-morador-enchentes-alto-tiete/",
+     "publicado_rss": "2026-12-21T13:56:52+00:00",
+     "visto_em": "2026-12-21T11:30:06-03:00",
+     "evidencia": "Mogi das Cruzes, Suzano, Itaquaquecetuba, Arujá e Poá estão entre os municípios afetados pelas chuvas."
+    },
+    {
+     "titulo": "Sob pressão em áreas alagadas, Tarcísio diz que 'não tem o que fazer' diante de enchentes",
+     "veiculo": "www.plantaobrasil.net",
+     "url": "https://www.plantaobrasil.net/noticias/170385-sob-pressao-em-areas-alagadas-tarcisio-diz-que-nao-tem-o-que-fazer-diante-de-enchentes",
+     "publicado_rss": "2026-12-21T13:48:10+00:00",
+     "visto_em": "2026-12-21T11:00:07-03:00",
+     "evidencia": "Durante visita a municípios do Alto Tietê atingidos por fortes chuvas neste sábado (19), o governador Tarcísio de Freitas (Republicanos) protagonizou um momento de tensão"
+    },
+    {
+     "titulo": "Governo de SP afirma que fechamento da Barragem da Penha não provoca enchentes no Alto Tietê",
+     "veiculo": "Notícias de Mogi",
+     "url": "https://noticiasdemogi.com.br/governo-de-sp-afirma-que-fechamento-da-barragem-da-penha-nao-provoca-enchentes-no-alto-tiete/",
+     "publicado_rss": "2026-12-20T23:07:00+00:00",
+     "visto_em": "2026-12-20T20:30:07-03:00",
+     "evidencia": "não é responsável pelos alagamentos registrados nos municípios do Alto Tietê em decorrência do transbordamento do Rio Tietê."
+    },
+    {
+     "titulo": "Tarcísio rebate cobrança e diz que enchentes em SP são inevitáveis",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/20/tem-horas-que-a-gente-nao-consegue-evitar-diz-tarcisio-sobre-enchentes/",
+     "publicado_rss": "2026-12-20T22:44:04+00:00",
+     "visto_em": "2026-12-20T20:00:11-03:00",
+     "evidencia": "A situação crítica levou a prefeitura de Mogi das Cruzes a decretar situação de emergência na sexta-feira (18.dez)."
+    },
+    {
+     "titulo": "“Tem horas que a gente não consegue evitar”, diz Tarcísio sobre enchentes",
+     "veiculo": "Poder360",
+     "url": "https://www.poder360.com.br/poder-brasil/tem-horas-que-a-gente-nao-consegue-evitar-diz-tarcisio-sobre-enchentes/",
+     "publicado_rss": "2026-12-20T22:05:27+00:00",
+     "visto_em": "2026-12-20T19:30:06-03:00",
+     "evidencia": "A prefeitura de Mogi das Cruzes decretou situação de emergência na 6ª feira (18.dez)."
+    },
+    {
+     "titulo": "Erika Hilton desmonta discurso de Tarcísio sobre enchentes em SP: \"Incompetente\"",
+     "veiculo": "Revista Fórum",
+     "url": "https://revistaforum.com.br/politica/erika-hilton-tarcisio-enchentes-sp/",
+     "publicado_rss": "2026-12-20T22:19:18+00:00",
+     "visto_em": "2026-12-20T19:30:06-03:00",
+     "evidencia": "A declaração foi feita durante visita a municípios do Alto Tietê, que enfrentam graves alagamentos desde o temporal de quarta-feira (16)."
+    },
+    {
+     "titulo": "Após dias de alagamento, trecho de avenida é liberado em Mogi das Cruzes",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/20/apos-dias-de-alagamento-trecho-de-avenida-e-liberado-em-mogi-das-cruzes.ghtml",
+     "publicado_rss": "2026-12-20T22:16:46+00:00",
+     "visto_em": "2026-12-20T19:30:06-03:00",
+     "evidencia": "Segundo os moradores, desde quarta-feira (16), eles precisavam atravessar a área alagada para entrar ou sair do condomínio."
+    },
+    {
+     "titulo": "Após as fortes chuvas que provocaram o transbordamento do Rio Tietê e deixaram bairros de Mogi das Cruzes alagados, a previsão do tempo indica uma semana de temperaturas elevadas e volumes menores de precipitação no município, inclusive na vésp",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/p/DhL6x4mPd2R/",
+     "publicado_rss": "2026-12-20T21:56:40+00:00",
+     "visto_em": "2026-12-20T19:00:07-03:00",
+     "evidencia": "deixaram bairros de Mogi das Cruzes alagados"
+    },
+    {
+     "titulo": "\"Como que resolve? Não sei\", diz Tarcísio sobre enchentes em SP",
+     "veiculo": "Poder360",
+     "url": "https://www.poder360.com.br/poder-brasil/como-que-resolve-nao-sei-diz-tarcisio-sobre-enchentes-em-sp/",
+     "publicado_rss": "2026-12-20T20:04:59+00:00",
+     "visto_em": "2026-12-20T17:30:06-03:00",
+     "evidencia": "Em Mogi das Cruzes, a prefeitura decretou emergência nas áreas atingidas pelos alagamentos."
+    },
+    {
+     "titulo": "Abordado por morador na enchente, Tarcísio responde: “tem hora que não tem o que fazer”",
+     "veiculo": "Expresso222",
+     "url": "https://expresso222.com.br/destaque/abordado-por-morador-na-enchente-tarcisio-responde-tem-hora-que-nao-tem-o-que-fazer/",
+     "publicado_rss": "2026-12-20T15:06:44+00:00",
+     "visto_em": "2026-12-20T13:30:06-03:00",
+     "evidencia": "Entre os municípios mais atingidos estão Mogi das Cruzes, Suzano, Itaquaquecetuba, Arujá e Poá."
+    },
+    {
+     "titulo": "Tarcísio de Freitas diz não saber como resolver as enchentes na Grande São Paulo, mas anuncia R$ 230 milhões para cidades atingidas",
+     "veiculo": "Gazeta de São Paulo",
+     "url": "https://www.gazetasp.com.br/politica/tarcisio-de-freitas-diz-nao-saber-como-resolver-as-enchentes-na-grande-sao-paulo-mas-anuncia-r-230-milhoes-para-cidades-atingidas/",
+     "publicado_rss": "2026-12-20T15:00:00+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "Mogi das Cruzes já decretou situação de emergência nas áreas afetadas."
+    },
+    {
+     "titulo": "'Como é que resolve? Não sei', diz Tarcísio sobre enchentes em SP",
+     "veiculo": "Correio Braziliense",
+     "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7557420-como-e-que-resolve-nao-sei-diz-tarcisio-sobre-enchentes-em-sp.html",
+     "publicado_rss": "2026-12-20T14:12:00+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "O governador visitou Mogi das Cruzes, Suzano e Itaquaquecetuba, cidades atingidas pelas enchentes."
+    },
+    {
+     "titulo": "Tarcísio admite não saber como resolver enchentes de imediato em São Paulo: “Não sei”",
+     "veiculo": "Plox",
+     "url": "https://plox.com.br/noticia/20/12/2026/tarcisio-admite-nao-saber-como-resolver-enchentes-imediato-grande-sao-paulo",
+     "publicado_rss": "2026-12-20T14:23:00+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "Durante visita às áreas afetadas pelas fortes chuvas, ele defendeu investimentos de longo prazo e anunciou medidas de assistência às famílias prejudicadas."
+    },
+    {
+     "titulo": "“Como é que resolve? Não sei”, diz Tarcísio sobre enchentes em cidades de SP",
+     "veiculo": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/como-e-que-resolve-nao-sei-diz-tarcisio-sobre-enchentes-em-cidades-de-sp/",
+     "publicado_rss": "2026-12-20T13:17:30+00:00",
+     "visto_em": "2026-12-20T11:00:05-03:00",
+     "evidencia": "O governador visitou Mogi das Cruzes, Suzano e Itaquaquecetuba, cidades atingidas pelas enchentes."
+    },
+    {
+     "titulo": "Tarcísio diz que não há solução imediata para alagamentos em SP",
+     "veiculo": "BNews SP",
+     "url": "https://www.bnewssaopaulo.com.br/noticias/politica/tarcisio-diz-que-nao-ha-solucao-imediata-para-alagamentos-em-sp.html",
+     "publicado_rss": "2026-12-20T12:30:37+00:00",
+     "visto_em": "2026-12-20T11:00:05-03:00",
+     "evidencia": "Segundo ele, o cenário dificulta o direcionamento do volume acumulado nas regiões atingidas."
+    },
+    {
+     "titulo": "\"Como é que resolve? Não sei\", diz Tarcísio sobre enchentes em cidades do estado de SP",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/cotidiano/como-e-que-resolve-nao-sei-diz-tarcisio-sobre-enchentes-em-cidades-do-estado-de-sp-1183941",
+     "publicado_rss": "2026-12-20T12:41:00+00:00",
+     "visto_em": "2026-12-20T11:00:05-03:00",
+     "evidencia": "O governador visitou Mogi das Cruzes, Suzano e Itaquaquecetuba, cidades atingidas pelas enchentes."
+    },
+    {
+     "titulo": "Sob pressão em áreas alagadas, Tarcísio admite falta de solução para enchentes",
+     "veiculo": "www.plantaobrasil.net",
+     "url": "https://www.plantaobrasil.net/noticias/170260-sob-pressao-em-areas-alagadas-tarcisio-admite-falta-de-solucao-para-enchentes",
+     "publicado_rss": "2026-12-20T13:58:06+00:00",
+     "visto_em": "2026-12-20T11:00:05-03:00",
+     "evidencia": "Bairros que permanecem submersos"
+    },
+    {
+     "titulo": "“Como resolver? Não sei”: Tarcísio fala sobre enchentes em SP",
+     "veiculo": "Portal ABC do ABC",
+     "url": "https://www.abcdoabc.com.br/tarcisio-de-freitas-nao-sei-resolver-enchentes/",
+     "publicado_rss": "2026-12-20T12:30:44+00:00",
+     "visto_em": "2026-12-20T10:00:08-03:00",
+     "evidencia": "Questionado por jornalistas sobre bairros inteiros de Mogi das Cruzes seguirem alagados três dias após o temporal de quarta-feira (16), o governador atribuiu o cenário à falta de planejamento urbano."
+    },
+    {
+     "titulo": "‘Como é que resolve? Não sei’, diz Tarcísio sobre enchentes em cidades do Estado de SP",
+     "veiculo": "Estadão",
+     "url": "https://www.estadao.com.br/sao-paulo/como-e-que-resolve-nao-sei-diz-tarcisio-sobre-enchentes-em-cidades-do-estado-de-sp-npr/",
+     "publicado_rss": "2026-12-20T11:58:00+00:00",
+     "visto_em": "2026-12-20T09:30:06-03:00",
+     "evidencia": "Ao menos 13 bairros de Jaú ficaram alagados."
+    },
+    {
+     "titulo": "Tarcísio diz não saber resolver enchentes que atingem a Grande São Paulo: 'Gostaria de ter solução'",
+     "veiculo": "Terra",
+     "url": "https://www.terra.com.br/noticias/brasil/cidades/tarcisio-diz-nao-saber-resolver-enchentes-que-atingem-a-grande-sao-paulo-gostaria-de-ter-solucao,8c1f0d879e150d1b5d14eb7e811fab334fzuuusp.html",
+     "publicado_rss": "2026-12-20T00:59:00+00:00",
+     "visto_em": "2026-12-19T22:30:06-03:00",
+     "evidencia": "Tarcísio de Freitas (Republicanos) visitou neste sábado, 19, as cidades de Mogi das Cruzes, Suzano e Itaquaquecetuba, municípios da Grande São Paulo que estão sendo atingidos pelas enchentes provocadas pela cheia do rio Tietê."
+    },
+    {
+     "titulo": "Tarcísio diz que não há solução imediata para alagamentos em SP: ‘Não tem mágica’",
+     "veiculo": "Agenda do Poder",
+     "url": "https://agendadopoder.com.br/tarcisio-diz-que-nao-ha-solucao-imediata-para-alagamentos-em-sp-nao-tem-magica/",
+     "publicado_rss": "2026-12-20T01:21:00+00:00",
+     "visto_em": "2026-12-19T22:30:06-03:00",
+     "evidencia": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), disse neste sábado (19) que não há uma solução imediata para os alagamentos provocados pelas fortes chuvas no estado."
+    },
+    {
+     "titulo": "Em visita ao Alto Tietê, Tarcísio afirma não ter solução imediata para enchentes",
+     "veiculo": "VEJA",
+     "url": "https://veja.abril.com.br/brasil/em-visita-ao-alto-tiete-tarcisio-afirma-nao-ter-solucao-imediata-para-enchentes/",
+     "publicado_rss": "2026-12-20T00:29:24+00:00",
+     "visto_em": "2026-12-19T22:00:07-03:00",
+     "evidencia": "Os temporais levaram Mogi das Cruzes a decretar situação de emergência na sexta-feira, 18, deixaram ao menos 320 desalojados em Itaquaquecetuba"
+    },
+    {
+     "titulo": "Tarcísio diz não saber como resolver enchentes em SP e expõe incompetência de sua gestão",
+     "veiculo": "Revista Fórum",
+     "url": "https://revistaforum.com.br/politica/tarcisio-diz-nao-saber-como-resolver-enchentes-em-sp/",
+     "publicado_rss": "2026-12-19T23:52:27+00:00",
+     "visto_em": "2026-12-19T21:00:05-03:00",
+     "evidencia": "bairros de Mogi das Cruzes que permanecem submersos"
+    },
+    {
+     "titulo": "Tarcísio admite falta de solução para enchentes em SP e gera críticas",
+     "veiculo": "www.plantaobrasil.net",
+     "url": "https://www.plantaobrasil.net/noticias/170224",
+     "publicado_rss": "2026-12-19T23:58:07+00:00",
+     "visto_em": "2026-12-19T21:00:05-03:00",
+     "evidencia": "Em visita aos municípios do Alto Tietê atingidos por fortes temporais desde a última quarta-feira (16), o governador Tarcísio de Freitas (Republicanos) admitiu, neste sábado (19), não ter uma solução imediata para o problema das enchentes na Grande São Paulo."
+    },
+    {
+     "titulo": "Tarcísio admite falta de solução para enchentes no Alto Tietê e anuncia auxílio",
+     "veiculo": "www.plantaobrasil.net",
+     "url": "https://www.plantaobrasil.net/noticias/170221-tarcisio-admite-falta-de-solucao-para-enchentes-no-alto-tiete-e-anuncia-auxilio",
+     "publicado_rss": "2026-12-19T23:23:06+00:00",
+     "visto_em": "2026-12-19T20:30:05-03:00",
+     "evidencia": "Durante visita a municípios do Alto Tietê afetados por fortes temporais, o governador de São Paulo, Tarcísio de Freitas (Republicanos), reconheceu a dificuldade do Estado em conter as inundações que atingem a região."
+    },
+    {
+     "titulo": "Comerciantes fecham as portas e entregadores mudam rotas após enchente em Mogi das Cruzes",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/19/comerciantes-fecham-as-portas-e-entregadores-mudam-rotas-apos-enchente-em-mogi-das-cruzes.ghtml",
+     "publicado_rss": "2026-12-19T21:22:09+00:00",
+     "visto_em": "2026-12-19T18:30:07-03:00",
+     "evidencia": "Além das casas inundadas, estabelecimentos tiveram que fechar as portas, encomendas foram canceladas e profissionais que dependem das ruas para trabalhar enfrentam dificuldades para circular pela região."
+    },
+    {
+     "titulo": "Em meio ao caos das enchentes, Tarcísio admite falta de solução para a Grande São Paulo",
+     "veiculo": "www.plantaobrasil.net",
+     "url": "https://www.plantaobrasil.net/noticias/170212-em-meio-ao-caos-das-enchentes-tarcisio-admite-falta-de-solucao-para-a-grande-sao-paulo",
+     "publicado_rss": "2026-12-19T21:28:07+00:00",
+     "visto_em": "2026-12-19T18:30:07-03:00",
+     "evidencia": "o governador Tarcísio de Freitas (Republicanos) admitiu não ter uma resposta imediata para o drama das inundações que assolam a Região Metropolitana de São Paulo"
+    },
+    {
+     "titulo": "Como é que resolve? Não sei”, diz Tarcísio sobre impactos das chuvas em SP; governador promete ampliar obras",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/19/tarcisio-sobre-chuvas-em-sp/",
+     "publicado_rss": "2026-12-19T20:31:59+00:00",
+     "visto_em": "2026-12-19T18:00:06-03:00",
+     "evidencia": "Em Mogi das Cruzes, um balanço divulgado na quinta-feira (17) apontava aproximadamente 50 famílias desalojadas e outras dez desabrigadas."
+    },
+    {
+     "titulo": "Governador Tarcísio de Freitas aponta reservatórios cheios e nível do Tietê para demora da água baixar",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/19/governador-tarcisio-de-freitas-aponta-reservatorios-cheios-e-nivel-do-tiete-para-demora-da-agua-baixar.ghtml",
+     "publicado_rss": "2026-12-19T18:58:47+00:00",
+     "visto_em": "2026-12-19T17:00:05-03:00",
+     "evidencia": "Mogi das Cruzes decretou situação de emergência em áreas atingidas por fortes chuvas e alagamentos."
+    },
+    {
+     "titulo": "Mara recebe Tarcísio para tratar da cheia do Tietê em Mogi",
+     "veiculo": "Portal Gazeta Regional",
+     "url": "https://portalgazetaregional.com.br/mara-bertaiolli-tarcisio-cheia-rio-tiete-mogi-das-cruzes/",
+     "publicado_rss": "2026-12-19T18:46:23+00:00",
+     "visto_em": "2026-12-19T16:00:07-03:00",
+     "evidencia": "Estamos diante de uma cheia do rio Tietê como não se via há cerca de 30 anos"
+    },
+    {
+     "titulo": "Durante visita a Mogi das Cruzes neste sábado (19), o governador Tarcísio de Freitas disse não ter uma solução imediata para drenar a água das áreas alagadas na cidade. “A gente não sabe exatamente como resolver esse problema”, afirmou ele à impren",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/reel/DhI2z6ZPO_Q/",
+     "publicado_rss": "2026-12-19T17:25:25+00:00",
+     "visto_em": "2026-12-19T14:30:06-03:00",
+     "evidencia": "Durante visita a Mogi das Cruzes neste sábado (19), o governador Tarcísio de Freitas disse não ter uma solução imediata para drenar a água das áreas alagadas na cidade."
+    },
+    {
+     "titulo": "Durante a visita de Tarcísio de Freitas a Mogi das Cruzes neste sábado (19), o governador e a prefeita Mara Bertaiolli foram cobrados pela população por medidas imediatas contra as enchentes que atingem a região 🎥 Leandro Cesaroni/NM #mogidascruze",
+     "veiculo": "Instagram",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBITjc5RUJNLVpCOUpWVGJSRlBJbjFicEdLMzhzckt6eVdWM1ZEME4xdm53d3hOd1RKb0xjaHlBSjRBOGRVRWF1WnBFeko3UXdwUE5yUjBn?oc=5",
+     "publicado_rss": "2026-12-19T16:59:45+00:00",
+     "visto_em": "2026-12-19T14:30:06-03:00",
+     "evidencia": "Durante a visita de Tarcísio de Freitas a Mogi das Cruzes neste sábado (19), o governador e a prefeita Mara Bertaiolli foram cobrados pela população por medidas imediatas contra as enchentes que atingem a região"
+    },
+    {
+     "titulo": "O governador de São Paulo, Tarcísio de Freitas, esteve em Mogi das Cruzes na manhã deste sábado (19) para acompanhar a situação das famílias atingidas pelas enchentes provocadas pelo transbordamento do Rio Tietê. Após se reunir com a prefeita Mar",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/reel/DhIwvAovLge/",
+     "publicado_rss": "2026-12-19T16:31:40+00:00",
+     "visto_em": "2026-12-19T14:00:06-03:00",
+     "evidencia": "O governador de São Paulo, Tarcísio de Freitas, esteve em Mogi das Cruzes na manhã deste sábado (19) para acompanhar a situação das famílias atingidas pelas enchentes provocadas pelo transbordamento do Rio Tietê."
+    },
+    {
+     "titulo": "Prefeita Mara Bertaiolli recebe governador Tarcísio de Freitas em Mogi para tratar dos impactos da cheia do rio Tietê",
+     "veiculo": "Diário de Suzano",
+     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/19/prefeita-mara-bertaiolli-recebe-governador-tarcisio-de-freitas-em-mogi-para-tratar-dos-impactos-da-cheia-do-rio-tiete.html",
+     "publicado_rss": "2026-12-19T16:40:00+00:00",
+     "visto_em": "2026-12-19T14:00:06-03:00",
+     "evidencia": null
+    },
+    {
+     "titulo": "Gabinete de crise: governador visita áreas atingidas pelas enchentes em Suzano, Mogi das Cruzes e Itaquaquecetuba neste sábado (19)",
+     "veiculo": "Hoje Diário",
+     "url": "https://hojediario.com/2026/12/19/gabinete-de-crise-governador-visita-areas-atingidas-pelas-enchentes-em-suzano-mogi-das-cruzes-e-itaquaquecetuba-neste-sabado-19/",
+     "publicado_rss": "2026-12-19T14:01:11+00:00",
+     "visto_em": "2026-12-19T11:30:07-03:00",
+     "evidencia": "Na sexta-feira (18), a chefe do Executivo municipal assinou um decreto de emergência."
+    },
+    {
+     "titulo": "Tarcísio visita cidades atingidas por temporais em SP",
+     "veiculo": "O Antagonista",
+     "url": "https://oantagonista.com.br/brasil/tarcisio-visita-cidades-atingidas-por-temporais-em-sp/",
+     "publicado_rss": "2026-12-19T13:48:00+00:00",
+     "visto_em": "2026-12-19T11:00:07-03:00",
+     "evidencia": "Chuvas deixaram mais de 2 mil pessoas desalojadas e 49 desabrigadas em todo o estado."
+    },
+    {
+     "titulo": "O governador Tarcísio de Freitas está em Mogi das Cruzes na manhã deste sábado (19) para anunciar medidas contra as enchentes que tem atingido bairros como Mogilar, Ponte Grande e Rodeio. Ele se encontrou com a prefeita Mara Bertaiolli na Prefeitur",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/reel/DhIZ-abPLuC/",
+     "publicado_rss": "2026-12-19T13:14:00+00:00",
+     "visto_em": "2026-12-19T10:30:06-03:00",
+     "evidencia": "O governador Tarcísio de Freitas está em Mogi das Cruzes na manhã deste sábado (19) para anunciar medidas contra as enchentes que tem atingido bairros como Mogilar, Ponte Grande e Rodeio."
+    },
+    {
+     "titulo": "Tarcísio visita cidades do Alto Tietê atingidas pelas chuvas em SP",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/tarcisio-visita-cidades-do-alto-tiete-atingidas-pelas-chuvas-em-sp",
+     "publicado_rss": "2026-12-19T12:42:00+00:00",
+     "visto_em": "2026-12-19T10:30:06-03:00",
+     "evidencia": "As fortes chuvas da última terça-feira (16/12) deixaram mais de 2 mil desalojados e 49 desabrigados em todo o estado."
+    },
+    {
+     "titulo": "Governador de SP visita abrigos e áreas atingidas pelas chuvas no Alto Tietê",
+     "veiculo": "O Repórter Regional",
+     "url": "https://www.oreporterregional.com.br/noticia/141506/governador-de-sp-visita-abrigos-e-areas-atingidas-pelas-chuvas-no-alto-tiete",
+     "publicado_rss": "2026-12-19T12:34:10+00:00",
+     "visto_em": "2026-12-19T10:30:06-03:00",
+     "evidencia": "o governador Tarcísio de Freitas visita neste sábado (19) os municípios de Mogi das Cruzes, Suzano e Itaquaquecetuba, no Alto Tietê, para acompanhar a situação das áreas atingidas pelas chuvas extremas dos últimos dias"
+    },
+    {
+     "titulo": "Emergência regional",
+     "veiculo": "Portal News",
+     "url": "https://portalnews.com.br/opiniao/2026/12/emergencia-13",
+     "publicado_rss": "2026-12-19T06:36:01+00:00",
+     "visto_em": "2026-12-19T07:00:07-03:00",
+     "evidencia": "Um balanço recente de Itaquá aponta mais de 2.600 moradias potencialmente afetadas pelas chuvas, e uma estimativa inicial de mais de 300 desalojados nos bairros Vila Japão, Vila Maria Augusta, Vila Sônia e Jardim Fiorelo, que ainda enfrentam alagamentos."
+    },
+    {
+     "titulo": "Mogi garante auxílio humanitário às regiões afetadas pelas chuvas após reunião online com o Estado",
+     "veiculo": "Vanguarda Alto Tietê",
+     "url": "https://vanguardaaltotiete.com.br/mogi-garante-auxilio-humanitario-as-regioes-afetadas-pelas-chuvas-apos-reuniao-online-com-o-estado/",
+     "publicado_rss": "2026-12-18T23:55:14+00:00",
+     "visto_em": "2026-12-18T22:30:05-03:00",
+     "evidencia": "Nesta sexta-feira (18), a prefeita Mara Bertaiolli decretou Situação de Emergência nas áreas do município de Mogi das Cruzes atingidas por chuvas intensas, ocorridas entre os dias 14 e 17 de dezembro de 2026."
+    },
+    {
+     "titulo": "Mogi das Cruzes decreta situação de emergências em áreas atingidas por fortes chuvas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/videos-diario-tv-2-edicao/video/mogi-das-cruzes-decreta-situacao-de-emergencias-em-areas-atingidas-por-fortes-chuvas-15347461.ghtml",
+     "publicado_rss": "2026-12-18T23:52:00+00:00",
+     "visto_em": "2026-12-18T22:30:05-03:00",
+     "evidencia": "Mogi das Cruzes decreta situação de emergências em áreas atingidas por fortes chuvas"
+    },
+    {
+     "titulo": "Tarcísio se reúne com prefeitos do Alto Tietê e anuncia medidas de apoio após enchentes",
+     "veiculo": "Notícias de Mogi",
+     "url": "https://noticiasdemogi.com.br/tarcisio-se-reune-com-prefeitos-do-alto-tiete-e-anuncia-medidas-de-apoio-apos-enchentes/",
+     "publicado_rss": "2026-12-19T00:37:00+00:00",
+     "visto_em": "2026-12-18T22:00:06-03:00",
+     "evidencia": "Até a tarde desta sexta-feira, Mogi das Cruzes contabilizava 32 pessoas desabrigadas, pertencentes a 11 famílias."
+    },
+    {
+     "titulo": "Governo de SP amplia ajuda humanitária com geladeiras e fogões para mais famílias afetadas pelas enchentes",
+     "veiculo": "www.agenciasp.sp.gov.br",
+     "url": "https://www.agenciasp.sp.gov.br/sem-categoria/governo-de-sp-amplia-ajuda-humanitaria-com-geladeiras-e-fogoes-para-mais-familias-afetadas-pelas-enchentes/",
+     "publicado_rss": "2026-12-18T23:17:53+00:00",
+     "visto_em": "2026-12-18T20:30:06-03:00",
+     "evidencia": "O governador de São Paulo, Tarcísio de Freitas, se reuniu nesta sexta-feira (18) com prefeitos do Alto Tietê e da capital para discutir auxílio às famílias impactadas pelas fortes chuvas desta semana."
+    },
+    {
+     "titulo": "Mogi das Cruzes decreta situação de emergência após chuvas; medida prevê isenções e saque do FGTS",
+     "veiculo": "Notícias de Mogi",
+     "url": "https://noticiasdemogi.com.br/mogi-das-cruzes-decreta-situacao-de-emergencia-apos-chuvas-medida-preve-isencoes-e-saque-do-fgts/",
+     "publicado_rss": "2026-12-18T19:19:00+00:00",
+     "visto_em": "2026-12-18T16:30:07-03:00",
+     "evidencia": "subiu para 35 o número de pessoas desabrigadas em Mogi das Cruzes, distribuídas em 11 famílias, sendo dez da Ponte Grande e uma do Mogilar."
+    },
+    {
+     "titulo": "Mogi decreta situação de emergência após chuvas e prevê benefícios a atingidos",
+     "veiculo": "Diário de Suzano",
+     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/18/mogi-decreta-situacao-de-emergencia-apos-chuvas-e-preve-beneficios-a-atingidos.html",
+     "publicado_rss": "2026-12-18T19:05:00+00:00",
+     "visto_em": "2026-12-18T16:30:07-03:00",
+     "evidencia": "A Prefeitura de Mogi das Cruzes decretou situação de emergência nas áreas atingidas pelas fortes chuvas registradas entre os dias 14 e 17 de dezembro."
+    },
+    {
+     "titulo": "A prefeita de Mogi das Cruzes, Mara Bertaiolli, decretou, nesta sexta-feira (18), situação de emergência nas áreas do município atingidas pelas fortes chuvas registradas entre os dias 14 e 17 de dezembro, que provocaram o transbordamento do Rio Tietê, al",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/p/DhGf-JCPrtL/",
+     "publicado_rss": "2026-12-18T19:29:31+00:00",
+     "visto_em": "2026-12-18T16:30:07-03:00",
+     "evidencia": "A prefeita de Mogi das Cruzes, Mara Bertaiolli, decretou, nesta sexta-feira (18), situação de emergência nas áreas do município atingidas pelas fortes chuvas registradas entre os dias 14 e 17 de dezembro, que provocaram o transbordamento do Rio Tietê"
+    },
+    {
+     "titulo": "Mogi das Cruzes decreta situação de emergências em áreas atingidas por fortes chuvas e alagamentos",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/18/mogi-das-cruzes-decreta-situacao-de-emergencias-em-areas-atingidas-por-fortes-chuvas-e-alagamentos.ghtml",
+     "publicado_rss": "2026-12-18T18:09:13+00:00",
+     "visto_em": "2026-12-18T15:30:06-03:00",
+     "evidencia": null
+    },
+    {
+     "titulo": "Chuvas em Mogi: 29 pessoas estão desabrigadas e Rio Tietê segue acima do nível de extravasamento",
+     "veiculo": "Portal Gazeta Regional",
+     "url": "https://portalgazetaregional.com.br/chuvas-em-mogi-29-pessoas-estao-desabrigadas-e-rio-tiete-segue-acima-do-nivel-de-extravasamento/",
+     "publicado_rss": "2026-12-18T13:30:37+00:00",
+     "visto_em": "2026-12-18T11:00:06-03:00",
+     "evidencia": "Mogi das Cruzes contabiliza dez famílias desabrigadas, totalizando 29 pessoas, em decorrência dos alagamentos provocados pelas fortes chuvas e pelo transbordamento do Rio Tietê."
+    },
+    {
+     "titulo": "Alagamentos atingem principalmente Ponte Grande e Mogilar, em Mogi das Cruzes",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/videos-bom-dia-diario/video/alagamentos-atingem-principalmente-ponte-grande-e-mogilar-em-mogi-das-cruzes-15344941.ghtml",
+     "publicado_rss": "2026-12-18T11:59:05+00:00",
+     "visto_em": "2026-12-18T09:30:04-03:00",
+     "evidencia": "Alagamentos atingem principalmente Ponte Grande e Mogilar, em Mogi das Cruzes"
+    },
+    {
+     "titulo": "Rio Tietê transborda no Alto Tietê apesar de investimento de R$ 177 milhões em obras de desassoreamento",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/18/rio-tiete-transborda-no-alto-tiete-apesar-de-investimento-de-r-177-milhoes-em-obras-de-desassoreamento.ghtml",
+     "publicado_rss": "2026-12-18T10:06:36+00:00",
+     "visto_em": "2026-12-18T07:30:05-03:00",
+     "evidencia": "O rio Tietê permanece acima da cota de extravasamento em Mogi das Cruzes e Itaquaquecetuba."
+    },
+    {
+     "titulo": "Mara Bertaiolli anuncia isenção do IPTU para imóveis atingidos pelas chuvas em Mogi das Cruzes",
+     "veiculo": "Vanguarda Alto Tietê",
+     "url": "https://vanguardaaltotiete.com.br/mara-bertaiolli-anuncia-isencao-do-iptu-para-imoveis-atingidos-pelas-chuvas-em-mogi-das-cruzes/",
+     "publicado_rss": "2026-12-17T20:02:21+00:00",
+     "visto_em": "2026-12-17T19:30:05-03:00",
+     "evidencia": "Na medição realizada pela manhã, o Rio Tietê atingiu 4,20 metros, dez centímetros acima do registrado na quarta-feira (16) e 60 centímetros acima do limite de extravasamento, que é de 3,60 metros."
+    },
+    {
+     "titulo": "Prefeita de Mogi das Cruzes Mara Bertaiolli deve isentar do IPTU famílias atingidas pelas enchentes; comporta da represa não será aberta, confira outras ações",
+     "veiculo": "Jornal Impresso Brasil",
+     "url": "https://jornalimpressobrasil.com.br/2026/12/17/prefeita-de-mogi-das-cruzes-mara-bertaiolli-deve-isentar-do-iptu-familias-atingidas-pelas-enchentes-comporta-da-represa-nao-sera-aberta-confira-outras-acoes/",
+     "publicado_rss": "2026-12-17T21:23:00+00:00",
+     "visto_em": "2026-12-17T19:30:05-03:00",
+     "evidencia": "Rio Tietê: 4,60 metros (medição do meio-dia desta quinta-feira)."
+    },
+    {
+     "titulo": "Mesmo não tendo chovido nesta quinta-feira (17), moradores do região da Ponte Grande, em Mogi das Cruzes, ainda enfrentam transtornos causados pelas chuvas dos últimos dias. Diversas ruas do bairro seguem alagadas - e com o nível da água bastante",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/reel/DhEJ46TP_Wv/",
+     "publicado_rss": "2026-12-17T21:39:42+00:00",
+     "visto_em": "2026-12-17T19:30:05-03:00",
+     "evidencia": "Diversas ruas do bairro seguem alagadas - e com o nível da água bastante"
+    },
+    {
+     "titulo": "Desabrigados após chuvas em Mogi das Cruzes são recebidos em abrigo emergencial; Jundiapeba terá ponto de atendimento",
+     "veiculo": "Hoje Diário",
+     "url": "https://hojediario.com/2026/12/17/desabrigados-apos-chuvas-em-mogi-das-cruzes-sao-recebidos-em-abrigo-emergencial-jundiapeba-tera-ponto-de-atendimento/",
+     "publicado_rss": "2026-12-17T18:58:36+00:00",
+     "visto_em": "2026-12-17T16:30:07-03:00",
+     "evidencia": "As chuvas em Mogi das Cruzes levaram 29 pessoas de 10 famílias a buscar abrigo emergencial no Ginásio Poliesportivo Professor José Carlos Miller da Silveira, o Tuta, no Mogilar."
+    },
+    {
+     "titulo": "Prefeitos da região acompanham ocorrências causadas pelas chuvas",
+     "veiculo": "Diário de Suzano",
+     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/17/prefeitos-da-regiao-acompanham-ocorrencias-causadas-pelas-chuvas.html",
+     "publicado_rss": "2026-12-17T15:56:00+00:00",
+     "visto_em": "2026-12-17T13:30:06-03:00",
+     "evidencia": "Mais de 10 mil pessoas foram impactadas com os alagamentos de Itaquaquecetuba."
+    },
+    {
+     "titulo": "Alto Tietê acolhe mais de 100 pessoas em abrigos por conta das chuvas",
+     "veiculo": "Diário de Suzano",
+     "url": "https://www.diariodesuzano.com.br/2026/12/17/alto-tiete-acolhe-100-pessoas-em-abrigos-por-conta-das-chuvas.html",
+     "publicado_rss": "2026-12-17T16:00:00+00:00",
+     "visto_em": "2026-12-17T13:30:06-03:00",
+     "evidencia": "O Rio Tietê transbordou, ficando 60 centímetros acima da cota, e deixou ruas alagadas em Suzano, Mogi e Itaquá."
+    },
+    {
+     "titulo": "Mogi das Cruzes divulga informações sobre chuvas e alagamentos em canal no WhatsApp",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/17/mogi-das-cruzes-divulga-informacoes-sobre-chuvas-e-alagamentos-em-canal-no-whatsapp.ghtml",
+     "publicado_rss": "2026-12-17T15:02:55+00:00",
+     "visto_em": "2026-12-17T12:30:05-03:00",
+     "evidencia": "O transbordamento do Rio Tietê mantém ruas alagadas em diferentes regiões, principalmente na Ponte Grande e no Mogilar."
+    },
+    {
+     "titulo": "As chuvas que atingem Mogi das Cruzes desde o início da semana levaram 29 pessoas de 10 famílias a buscar acolhimento no abrigo emergencial instalado pela Prefeitura no Ginásio Poliesportivo Professor José Carlos Miller da Silveira, o Tuta, no Mogilar,",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/p/DhDaEVkxmz5/",
+     "publicado_rss": "2026-12-17T14:37:07+00:00",
+     "visto_em": "2026-12-17T12:00:06-03:00",
+     "evidencia": "As chuvas que atingem Mogi das Cruzes desde o início da semana levaram 29 pessoas de 10 famílias a buscar acolhimento no abrigo emergencial instalado pela Prefeitura"
+    },
+    {
+     "titulo": "Chuva deixa famílias desabrigadas e provoca alagamentos no Alto Tietê",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/17/chuva-deixa-familias-desabrigadas-e-provoca-alagamentos-no-alto-tiete.ghtml",
+     "publicado_rss": "2026-12-17T14:17:31+00:00",
+     "visto_em": "2026-12-17T11:30:06-03:00",
+     "evidencia": "Em Mogi das Cruzes, 29 pessoas de 10 famílias, todas moradoras do bairro Ponte Grande, estão acolhidas no Ginásio Poliesportivo Professor José Carlos Miller da Silveira, o Tuta."
+    },
+    {
+     "titulo": "Chuvas atingem ao menos 48 famílias em Mogi das Cruzes; Rio Tietê transborda e ruas seguem alagadas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/17/chuvas-atingem-ao-menos-48-familias-em-mogi-das-cruzes-rio-tiete-transborda-e-ruas-seguem-alagadas.ghtml",
+     "publicado_rss": "2026-12-17T12:19:25+00:00",
+     "visto_em": "2026-12-17T09:30:06-03:00",
+     "evidencia": "O Rio Tietê atingiu 4,10 metros na régua de monitoramento da Ponte Grande nesta quarta-feira (16), ultrapassando em 50 centímetros o nível de transbordamento, que é de 3,60 metros."
+    },
+    {
+     "titulo": "Vídeos enviados por seguidores do @noticiasdemogi mostram as condições em que ficou o bairro do Mogilar, em Mogi das Cruzes, após a chuva desta quarta-feira (16) Confira mais vídeos em nossos stories #mogidascruzes",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/reel/DhBq4GOPOVj/",
+     "publicado_rss": "2026-12-17T04:04:31+00:00",
+     "visto_em": "2026-12-17T07:00:07-03:00",
+     "evidencia": "Vídeos enviados por seguidores do @noticiasdemogi mostram as condições em que ficou o bairro do Mogilar, em Mogi das Cruzes, após a chuva desta quarta-feira (16)"
+    },
+    {
+     "titulo": "Mogi das Cruzes prepara abrigo emergencial no Ginásio Tuta para famílias atingidas por alagamentos",
+     "veiculo": "Notícias de Mogi",
+     "url": "https://noticiasdemogi.com.br/mogi-das-cruzes-prepara-abrigo-emergencial-no-ginasio-tuta-para-familias-atingidas-por-alagamentos/",
+     "publicado_rss": "2026-12-16T23:13:00+00:00",
+     "visto_em": "2026-12-16T21:30:06-03:00",
+     "evidencia": "O transbordamento do Rio Tietê provocou alagamentos em bairros próximos ao manancial, como Mogilar, Nova Mogilar, Ponte Grande, Jardim Rodeio e Vila Estação."
+    },
+    {
+     "titulo": "Mogi realiza força-tarefa na Ponte Grande para atendimento às famílias atingidas pelas chuvas",
+     "veiculo": "Diário de Suzano",
+     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/16/mogi-realiza-forca-tarefa-na-ponte-grande-para-atendimento-as-familias-atingidas-pelas-chuvas.html",
+     "publicado_rss": "2026-12-16T23:35:00+00:00",
+     "visto_em": "2026-12-16T21:00:05-03:00",
+     "evidencia": "O nível do Rio Tietê atingiu 4,10 metros, acima da cota de extravasamento, que é de 3,60 metros na régua da Ponte Grande."
+    },
+    {
+     "titulo": "Um morador do Mogilar, em Mogi das Cruzes, enviou ao @noticiasdemogi imagens que mostram sua casa inundada devido aos alagamentos que vem ocorrendo no bairro. “Minha casa está inundada pela segunda vez. Já tínhamos limpado mas com as chu",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/reel/DhBWk6sRzcj/",
+     "publicado_rss": "2026-12-16T19:28:08+00:00",
+     "visto_em": "2026-12-16T17:00:06-03:00",
+     "evidencia": "Minha casa está inundada pela segunda vez."
+    },
+    {
+     "titulo": "Além do Mogilar e Ponte Grande, principais focos de alagamentos em Mogi das Cruzes nesta quarta-feira (16), a região do Jardim Rodeio também vem registrando transtornos por conta das chuvas, que persistem desde a noite de segunda (14) #mogidascru",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/reel/DhBKP_lRqTZ/",
+     "publicado_rss": "2026-12-16T17:41:25+00:00",
+     "visto_em": "2026-12-16T15:00:06-03:00",
+     "evidencia": "Além do Mogilar e Ponte Grande, principais focos de alagamentos em Mogi das Cruzes nesta quarta-feira (16), a região do Jardim Rodeio também vem registrando transtornos por conta das chuvas, que persistem desde a noite de segunda (14)"
+    },
+    {
+     "titulo": "🌧️ ALAGAMENTO NO MOGILAR Vídeo gravado pela leitora Fernanda mostra a situação na Avenida Teophilo Salustiano, no bairro Mogilar, em Mogi das Cruzes. As chuvas persistem desde a noite de segunda-feira. No vídeo, Fernanda cobra melhorias da",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/reel/DhBHvAexPDN/",
+     "publicado_rss": "2026-12-16T17:18:27+00:00",
+     "visto_em": "2026-12-16T14:30:06-03:00",
+     "evidencia": "ALAGAMENTO NO MOGILAR Vídeo gravado pela leitora Fernanda mostra a situação na Avenida Teophilo Salustiano, no bairro Mogilar, em Mogi das Cruzes."
+    },
+    {
+     "titulo": "Escola Chicão é evacuada após infiltração no piso causada pelas chuvas em Mogi das Cruzes",
+     "veiculo": "radioviramundo.com",
+     "url": "https://www.radioviramundo.com/news-escola-chicao-e-evacuada-apos-infiltracao-no-piso-causada-pelas-chuvas-em-mogi-das-cruzes",
+     "publicado_rss": "2026-12-16T15:19:04+00:00",
+     "visto_em": "2026-12-16T13:00:06-03:00",
+     "evidencia": "Na manhã desta quarta-feira (16), o rio estava com 3,95 metros, acima da cota de extravasamento, que é de 3,60 metros."
+    },
+    {
+     "titulo": "Mulher é carregada em canoa por rua alagada de Mogi das Cruzes",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/15/mulher-e-carregada-em-canoa-por-rua-alagada-de-mogi-das-cruzes.ghtml",
+     "publicado_rss": "2026-12-15T23:45:09+00:00",
+     "visto_em": "2026-12-15T21:00:04-03:00",
+     "evidencia": "Uma mulher foi carregada em canoa para atravessar a rua João José Costa Neves Filho, que ficou alagada na tarde desta terça-feira (15), em Mogi das Cruzes."
+    },
+    {
+     "titulo": "Temporal causa novos alagamentos, interdições e queda de muros em Mogi das Cruzes",
+     "veiculo": "Vanguarda Alto Tietê",
+     "url": "https://vanguardaaltotiete.com.br/temporal-causa-novos-alagamentos-interdicoes-e-queda-de-muros-em-mogi-das-cruzes/",
+     "publicado_rss": "2026-12-15T20:36:57+00:00",
+     "visto_em": "2026-12-15T19:30:04-03:00",
+     "evidencia": "O rio Tietê e córregos que cortam o município transbordaram, causando alagamentos em ruas e avenidas."
+    },
+    {
+     "titulo": "A forte chuva que atingiu Mogi das Cruzes entre a noite desta segunda-feira (14) e a madrugada desta terça-feira (15) provocou alagamentos em diversos bairros, transbordamento de córregos, quedas de árvores e muros, além da interdição de vias públicas",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/p/Dg-OJJnkT-r/",
+     "publicado_rss": "2026-12-15T14:15:48+00:00",
+     "visto_em": "2026-12-15T11:30:06-03:00",
+     "evidencia": "A forte chuva que atingiu Mogi das Cruzes entre a noite desta segunda-feira (14) e a madrugada desta terça-feira (15) provocou alagamentos em diversos bairros, transbordamento de córregos, quedas de árvores e muros, além da interdição de vias públicas"
+    },
+    {
+     "titulo": "Chuva provoca alagamentos, transbordamento de córregos e interdição de vias em Mogi das Cruzes",
+     "veiculo": "Notícias de Mogi",
+     "url": "https://noticiasdemogi.com.br/chuva-provoca-alagamentos-transbordamento-de-corregos-e-interdicao-de-vias-em-mogi-das-cruzes/",
+     "publicado_rss": "2026-12-15T13:56:00+00:00",
+     "visto_em": "2026-12-15T11:30:06-03:00",
+     "evidencia": "A forte chuva que atingiu Mogi das Cruzes entre a noite desta segunda-feira (14) e a madrugada desta terça-feira (15) provocou alagamentos em diversos bairros, transbordamento de córregos, quedas de árvores e muros, além da interdição de vias públicas."
+    },
+    {
+     "titulo": "Devido às fortes chuvas registradas entre a noite de segunda (14) e a madrugada desta terça-feira (15), a cidade de Mogi das Cruzes amanheceu com diversos pontos de alagamento. Siga o @noticiasdemogi para ficar por dentro de tudo o que acontece na",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/reel/Dg-EDCmReTv/",
+     "publicado_rss": "2026-12-15T12:49:02+00:00",
+     "visto_em": "2026-12-15T11:00:06-03:00",
+     "evidencia": "Devido às fortes chuvas registradas entre a noite de segunda (14) e a madrugada desta terça-feira (15), a cidade de Mogi das Cruzes amanheceu com diversos pontos de alagamento."
+    },
+    {
+     "titulo": "Temporal provoca transbordamentos, derruba muros e alaga ruas em cidades do Alto Tietê",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/15/temporal-provoca-transbordamentos-derruba-muros-e-alaga-ruas-em-cidades-do-alto-tiete.ghtml",
+     "publicado_rss": "2026-12-15T11:49:57+00:00",
+     "visto_em": "2026-12-15T09:00:07-03:00",
+     "evidencia": "Um temporal provocou o transbordamento do Rio Tietê e de córregos, derrubou muros de duas unidades de ensino e alagou ruas em Mogi das Cruzes entre a noite desta segunda-feira (14) e a madrugada desta terça-feira (15)."
     }
    ]
   },
@@ -20242,6 +20305,53 @@
    ]
   },
   {
+   "id": "b3ae110e2c10",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "energia",
+   "titulo": "Pontos do Rio e da Baixada seguem sem energia quatro dias após temporal",
+   "resumo": "Após o temporal de 19/12, pontos da capital e de municípios como Nova Iguaçu, Duque de Caxias e Queimados seguem sem energia. A Light diz ter restabelecido 99% dos clientes afetados até 21/12 e que os casos restantes exigem reparos mais complexos na rede; a Enel não deu prazo para concluir os reparos mais difíceis.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Rio de Janeiro",
+   "uf": "RJ",
+   "cod_ibge": "3304557",
+   "lat": -22.9255,
+   "lon": -43.458,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-19",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-23T17:30:07-03:00",
+   "atualizado_em": "2026-12-23T17:34:19-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Rio e região metropolitana têm pontos sem energia há quatro dias, em pleno calor de nível 4",
+     "veiculo": "PIRANOT",
+     "url": "https://www.piranot.com.br/2026/12/23/noticias/brasil/rio-regiao-metropolitana-pontos-sem-energia/",
+     "publicado_rss": "2026-12-23T20:26:00+00:00",
+     "visto_em": "2026-12-23T17:30:07-03:00",
+     "evidencia": "A rede foi danificada pelo temporal de sábado (19), que derrubou árvores e postes."
+    }
+   ]
+  },
+  {
    "id": "5a92f53e9439",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -25178,6 +25288,61 @@
    ]
   },
   {
+   "id": "da5d29963021",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Estiagem no oeste do Pará mata peixes e dificulta navegação entre Santarém e Alenquer",
+   "resumo": "A estiagem no oeste do Pará causa acúmulo de peixes mortos em lagos secos de Terra Santa e encalhe de embarcações no trecho entre Santarém e Alenquer. Em Santarém, o rio Tapajós chegou a 1,10 metro, um metro abaixo da cota de alerta de 2,10 metros.",
+   "gravidade": 3,
+   "urgencia": "acompanhamento",
+   "municipio": "Santarém",
+   "uf": "PA",
+   "cod_ibge": "1506807",
+   "lat": -2.6793,
+   "lon": -55.2385,
+   "localizacao": "município",
+   "corpo_hidrico": "rio Tapajós",
+   "data_evento": "2026-12-21",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-21T17:00:05-03:00",
+   "atualizado_em": "2026-12-23T17:34:27-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Estiagem e queimadas afetam turismo e renda de trabalhadores em Alter do Chão",
+     "veiculo": "Belém.com.br",
+     "url": "https://belem.com.br/noticia/21278/seca-queimadas-turismo-renda-alter-do-chao",
+     "publicado_rss": "2026-12-23T20:00:53+00:00",
+     "visto_em": "2026-12-23T17:30:07-03:00",
+     "evidencia": "A redução do nível dos rios já impede cerca de metade dos catraieiros associados da vila de exercer suas atividades, enquanto a fumaça dos incêndios florestais tem afetado o movimento turístico."
+    },
+    {
+     "titulo": "Seca extrema deixa peixes mortos, dificulta navegação e ameaça animais no oeste do Pará",
+     "veiculo": "Jornal Folha do Progresso",
+     "url": "https://news.folhadoprogresso.com.br/seca-extrema-deixa-peixes-mortos-dificulta-navegacao-e-ameaca-animais-no-oeste-do-para/",
+     "publicado_rss": "2026-12-21T19:50:06+00:00",
+     "visto_em": "2026-12-21T17:00:05-03:00",
+     "evidencia": "Em Santarém, onde o rio Tapajós ainda mantém o curso de água, o nível chegou a 1,10 metro."
+    }
+   ]
+  },
+  {
    "id": "741b1d90ee03",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -25533,53 +25698,6 @@
    ]
   },
   {
-   "id": "da5d29963021",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Estiagem no oeste do Pará mata peixes e dificulta navegação entre Santarém e Alenquer",
-   "resumo": "A estiagem no oeste do Pará causa acúmulo de peixes mortos em lagos secos de Terra Santa e encalhe de embarcações no trecho entre Santarém e Alenquer. Em Santarém, o rio Tapajós chegou a 1,10 metro, um metro abaixo da cota de alerta de 2,10 metros.",
-   "gravidade": 3,
-   "urgencia": "acompanhamento",
-   "municipio": "Santarém",
-   "uf": "PA",
-   "cod_ibge": "1506807",
-   "lat": -2.6793,
-   "lon": -55.2385,
-   "localizacao": "município",
-   "corpo_hidrico": "rio Tapajós",
-   "data_evento": "2026-12-21",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-21T17:00:05-03:00",
-   "atualizado_em": "2026-12-21T17:06:09-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Seca extrema deixa peixes mortos, dificulta navegação e ameaça animais no oeste do Pará",
-     "veiculo": "Jornal Folha do Progresso",
-     "url": "https://news.folhadoprogresso.com.br/seca-extrema-deixa-peixes-mortos-dificulta-navegacao-e-ameaca-animais-no-oeste-do-para/",
-     "publicado_rss": "2026-12-21T19:50:06+00:00",
-     "visto_em": "2026-12-21T17:00:05-03:00",
-     "evidencia": "Em Santarém, onde o rio Tapajós ainda mantém o curso de água, o nível chegou a 1,10 metro."
-    }
-   ]
-  },
-  {
    "id": "10f0659796ed",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -25655,6 +25773,32 @@
   "nome": "ANA na mídia",
   "dias": 7,
   "itens": [
+   {
+    "data": "2026-12-23T20:06:48+00:00",
+    "titulo": "Crédito suplementar prevê R$ 3,15 milhões para ações em bacias hidrográficas",
+    "resumo": "A Lei 15.590, de 2026, publicada no Diário Oficial da União, abre crédito suplementar de R$ 3,15 milhões para a ANA.",
+    "fontes": [
+     {
+      "titulo": "Crédito suplementar prevê R$ 3,15 milhões para ações em bacias hidrográficas",
+      "veiculo": "Senado Federal",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/23/credito-suplementar-preve-r-3-15-milhoes-para-acoes-em-bacias-hidrograficas",
+      "visto_em": "2026-12-23T17:30:07-03:00"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-23T20:06:00+00:00",
+    "titulo": "ANA receberá R$ 3,15 milhões para ações em sete bacias",
+    "resumo": "A Lei 15.590, de 2026, publicada no Diário Oficial da União, abre crédito suplementar de R$ 3,15 milhões para a ANA.",
+    "fontes": [
+     {
+      "titulo": "ANA receberá R$ 3,15 milhões para ações em sete bacias",
+      "veiculo": "Tribuna do Agreste",
+      "url": "https://www.tribunadoagreste.com.br/politica/2026/12/23/1052038-ana-recebera-r-315-milhoes-para-acoes-em-sete-bacias",
+      "visto_em": "2026-12-23T17:30:07-03:00"
+     }
+    ]
+   },
    {
     "data": "2026-12-23T20:01:09+00:00",
     "titulo": "Guahyba: encontro das águas que nos constituem",
@@ -26870,19 +27014,6 @@
       "veiculo": "Defesa em Foco",
       "url": "https://www.defesaemfoco.com.br/seca-na-amazonia-ocidental-estudo-da-escola-de-guerra-naval-analisa-impactos-sobre-a-seguranca-maritima-e-a-presenca-do-estado/",
       "visto_em": "2026-12-16T18:30:06-03:00"
-     }
-    ]
-   },
-   {
-    "data": "2026-12-16T20:26:00+00:00",
-    "titulo": "Fórum de ONGs e movimentos sociais cobra compromissos ambientais para próximo governo Lula e critica concessões florestais",
-    "resumo": "A nota do FBOMS pede o retorno da Agência Nacional de Águas e Saneamento Básico (ANA) ao Ministério do Meio Ambiente, como parte das cobranças ao próximo governo.",
-    "fontes": [
-     {
-      "titulo": "Fórum de ONGs e movimentos sociais cobra compromissos ambientais para próximo governo Lula e critica concessões florestais",
-      "veiculo": "Brasil de Fato",
-      "url": "https://www.brasildefato.com.br/2026/12/16/forum-de-ongs-e-movimentos-sociais-cobra-compromissos-ambientais-para-proximo-governo-lula-e-critica-concessoes-florestais/",
-      "visto_em": "2026-12-16T17:30:06-03:00"
      }
     ]
    }
@@ -28583,46 +28714,46 @@
   ]
  },
  "contagem": {
-  "publicados": 163,
-  "em_acompanhamento": 15,
-  "aguardando": 59
+  "publicados": 165,
+  "em_acompanhamento": 16,
+  "aguardando": 60
  },
  "rodada": {
-  "ultima_rodada": "2026-12-23T17:00:07-03:00",
+  "ultima_rodada": "2026-12-23T17:30:07-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 138,
-   "itens_unicos": 106,
+   "itens_brutos": 141,
+   "itens_unicos": 113,
    "completa": true,
-   "novos": 33,
-   "descartes_filtro": 4
+   "novos": 29,
+   "descartes_filtro": 6
   },
   "triagem": {
    "executada": true,
-   "na_fila": 33,
-   "passaram_passo1": 20,
-   "lidas_passo2": 20,
-   "eventos_extraidos": 18,
+   "na_fila": 29,
+   "passaram_passo1": 14,
+   "lidas_passo2": 14,
+   "eventos_extraidos": 11,
    "eventos_decididos": 5,
-   "fora_do_lote": 0,
-   "espera_lote_s": 65,
+   "fora_do_lote": 2,
+   "espera_lote_s": 0,
    "pendentes": 0,
    "ana_na_midia": 2,
    "caso": 0,
-   "custo_rodada_usd": 0.025394,
-   "chamadas": 27,
+   "custo_rodada_usd": 0.03197,
+   "chamadas": 19,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.011997,
-    "claude-sonnet-5-5": 0.013397
+    "claude-haiku-5-5": 0.009266,
+    "claude-sonnet-5-5": 0.022704
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.5334,
-  "mes_usd": 23.9578,
+  "hoje_usd": 0.5654,
+  "mes_usd": 23.9898,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
