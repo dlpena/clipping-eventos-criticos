@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T23:06:32-03:00",
+ "gerado_em": "2026-12-22T23:33:51-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,30 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
-   "atualizado_em": "2026-12-22T23:05:25-03:00",
+   "atualizado_em": "2026-12-22T23:33:35-03:00",
    "outros_locais": [],
-   "n_fontes": 495,
+   "n_fontes": 497,
    "n_veiculos": 163,
    "fonte_unica": false,
-   "com_evidencia": 491,
-   "com_texto": 452,
+   "com_evidencia": 493,
+   "com_texto": 454,
    "fontes": [
+    {
+     "titulo": "Chuva forte deixa mais de 90 mil imóveis sem luz e alaga São Paulo e Grande SP",
+     "veiculo": "Diário do Centro do Mundo",
+     "url": "https://www.diariodocentrodomundo.com.br/chuva-deixa-90-mil-sem-luz-alagamentos-sao-paulo-grande-sp/",
+     "publicado_rss": "2026-12-23T02:05:00+00:00",
+     "visto_em": "2026-12-22T23:30:05-03:00",
+     "evidencia": "Uma forte chuva deixou mais de 90 mil imóveis sem energia elétrica e provocou alagamentos na capital paulista e em cidades da Grande São Paulo nesta terça-feira (22)."
+    },
+    {
+     "titulo": "Calor recorde dá lugar a temporal devastador e apagão em São Paulo",
+     "veiculo": "Capital Política",
+     "url": "https://capitalpolitica.com.br/calor-recorde-e-chuva-causam-alagamentos-e-apagao-em-sao-paulo/",
+     "publicado_rss": "2026-12-23T02:02:26+00:00",
+     "visto_em": "2026-12-22T23:30:05-03:00",
+     "evidencia": "foram registrados 19 pontos de alagamento em toda a cidade"
+    },
     {
      "titulo": "Em meio a calor recorde, chuva causa alagamentos, queda de árvores e apagão",
      "veiculo": "Metrópoles",
@@ -5816,6 +5832,149 @@
    ]
   },
   {
+   "id": "10ee41b011c6",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Cheia do Rio Dourados invade captação da Sanesul e compromete abastecimento em Fátima do Sul (MS)",
+   "resumo": "A Sanesul desligou os equipamentos da estação de captação do Rio Dourados, invadida pela cheia, e um poço artesiano também foi atingido; a empresa pede economia total de água. A BR-376 está interditada e moradores da Vila dos Navegantes e do Jardim Brasilândia deixaram suas casas alagadas.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Fátima do Sul",
+   "uf": "MS",
+   "cod_ibge": "5003801",
+   "lat": -22.3373,
+   "lon": -54.4397,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Dourados",
+   "data_evento": "2026-12-20",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 2,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "alerta",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-20T12:30:06-03:00",
+   "atualizado_em": "2026-12-22T23:33:43-03:00",
+   "outros_locais": null,
+   "n_fontes": 13,
+   "n_veiculos": 12,
+   "fonte_unica": false,
+   "com_evidencia": 13,
+   "com_texto": 12,
+   "fontes": [
+    {
+     "titulo": "Sanesul normaliza distribuição de água em Fátima do Sul",
+     "veiculo": "mrnews.com.br",
+     "url": "https://mrnews.com.br/index.php/2026/12/22/sanesul-normaliza-distribuicao-de-agua-em-fatima-do-sul/",
+     "publicado_rss": "2026-12-23T02:05:20+00:00",
+     "visto_em": "2026-12-22T23:30:05-03:00",
+     "evidencia": "A medida foi necessária após os transtornos causados pelo transbordamento e elevação expressiva do nível do Rio Dourados na região."
+    },
+    {
+     "titulo": "Sanesul restabelece abastecimento de água em Fátima do Sul após cheia do Rio Dourados",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/noticias/sanesul-restabelece-abastecimento-de-agua-em-fatima-do-sul-apos-enchente/",
+     "publicado_rss": "2026-12-23T00:15:00+00:00",
+     "visto_em": "2026-12-22T21:30:06-03:00",
+     "evidencia": "A enchente atingiu 72 pessoas e provocou racionamento de água no município."
+    },
+    {
+     "titulo": "Sanesul restabelece abastecimento de água em Fátima do Sul",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/regiao/2026/12/22/sanesul-restabelece-abastecimento-de-agua-em-fatima-do-sul.html",
+     "publicado_rss": "2026-12-22T23:50:00+00:00",
+     "visto_em": "2026-12-22T21:30:06-03:00",
+     "evidencia": "Mesmo diante dos desafios provocados pela cheia do Rio Dourados, a Sanesul (Empresa de Saneamento de Mato Grosso do Sul), adotou uma solução emergencial para manter o abastecimento de água à população de Fátima do Sul."
+    },
+    {
+     "titulo": "Sanesul adapta poço após cheia do Rio Dourados em Fátima do Sul",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/22/sanesul-adapta-poco-apos-cheia-do-rio-dourados-em-fatima-do-sul/",
+     "publicado_rss": "2026-12-22T22:25:04+00:00",
+     "visto_em": "2026-12-22T20:00:07-03:00",
+     "evidencia": "Um poço usado no abastecimento de Fátima do Sul passou por adaptações emergenciais após a elevação do Rio Dourados."
+    },
+    {
+     "titulo": "Sanesul faz operação emergencial para manter abastecimento de água em Fátima do Sul",
+     "veiculo": "Pix News MS",
+     "url": "https://www.pixnewsms.com.br/cidades/2026/12/22/sanesul-faz-operacao-emergencial-para-manter-abastecimento-de-agua-em-fatima-do-sul.html",
+     "publicado_rss": "2026-12-22T21:38:00+00:00",
+     "visto_em": "2026-12-22T20:00:07-03:00",
+     "evidencia": "Com a elevação do nível do Rio Dourados, a Empresa de Saneamento de Mato Grosso do Sul (Sanesul) realizou intervenções em um dos poços responsáveis pelo abastecimento de Fátima do Sul para evitar que a cheia comprometa o fornecimento de água à população."
+    },
+    {
+     "titulo": "Gerador e adaptações emergenciais normalizam abastecimento de água em Fátima do Sul",
+     "veiculo": "Dourados Informa",
+     "url": "https://douradosinforma.com.br/noticias/regiao/gerador-e-adaptacoes-emergenciais-normalizam-abastecimento-de-agua-em-fatima-do-sul",
+     "publicado_rss": "2026-12-22T20:55:00+00:00",
+     "visto_em": "2026-12-22T19:30:06-03:00",
+     "evidencia": "O sistema havia sido desligado no domingo (20), depois que a cheia do Rio Dourados inundou a estrutura de captação e atingiu instalações elétricas."
+    },
+    {
+     "titulo": "Com gerador e adaptações, abastecimento de água é normalizado em Fátima do Sul",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/com-gerador-e-adaptacoes-abastecimento-de-agua-e-normalizado-em-fatima-do-sul",
+     "publicado_rss": "2026-12-22T21:27:00+00:00",
+     "visto_em": "2026-12-22T19:00:08-03:00",
+     "evidencia": "O sistema havia sido desligado no domingo (20), devido à cheia do Rio Dourados, que inundou a estrutura de captação e colocou em risco as instalações elétricas."
+    },
+    {
+     "titulo": "Fátima do Sul raciona água após alagamentos afetarem mais de 6 mil ligações",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/fatima-sul-raciona-agua-apos-alagamentos-afetarem-mais-6-mil-ligacoes/",
+     "publicado_rss": "2026-12-22T12:24:00+00:00",
+     "visto_em": "2026-12-22T10:30:07-03:00",
+     "evidencia": "Fátima do Sul raciona água após alagamentos afetarem mais de 6 mil ligações"
+    },
+    {
+     "titulo": "Sanesul suspende captação de água após cheia do Rio Dourados",
+     "veiculo": "Rádio Grande FM",
+     "url": "https://www.grandefm.com.br/sanesul-suspende-captacao-de-agua-apos-cheia-do-rio-dourados",
+     "publicado_rss": "2026-12-21T16:58:59+00:00",
+     "visto_em": "2026-12-21T15:30:07-03:00",
+     "evidencia": "A Sanesul suspendeu temporariamente a captação de água em Fátima do Sul na manhã de domingo (20), após o transbordamento do Rio Dourados provocar a inundação das instalações."
+    },
+    {
+     "titulo": "Sanesul interrompe captação após água invadir estrutura de abastecimento em Fátima",
+     "veiculo": "Fátima News",
+     "url": "https://www.fatimanews.com.br/cidades/fatima-do-sul/sanesul-interrompe-captacao-apos-agua-invadir-estrutura-de-abastecimento-em-fatima/1010247/",
+     "publicado_rss": "2026-12-20T23:17:00+00:00",
+     "visto_em": "2026-12-20T21:30:06-03:00",
+     "evidencia": "Com a estrutura de captação cercada pela inundação e instalações elétricas atingidas pela água, a Sanesul, concessionária de água e saneamento de Mato Grosso do Sul, precisou desligar o sistema na manhã deste domingo (20/12), diante do risco de danos aos equipamentos."
+    },
+    {
+     "titulo": "Cheia do Rio Dourados atinge captação e ameaça abastecimento em Fátima do Sul",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/cheia-do-rio-dourados-atinge-captacao-e-ameaca-abastecimento-em-fatima-do-sul/",
+     "publicado_rss": "2026-12-20T22:22:40+00:00",
+     "visto_em": "2026-12-20T19:30:06-03:00",
+     "evidencia": "A inundação provocada pela elevação do Rio Dourados obrigou a Sanesul a interromper temporariamente a captação de água em Fátima do Sul, neste domingo (20)."
+    },
+    {
+     "titulo": "Cheia do Rio Dourados paralisa captação de água em Fátima do Sul",
+     "veiculo": "Dourados Informa",
+     "url": "https://douradosinforma.com.br/noticias/regiao/cheia-do-rio-dourados-paralisa-captacao-de-agua-em-fatima-do-sul",
+     "publicado_rss": "2026-12-20T17:21:00+00:00",
+     "visto_em": "2026-12-20T15:30:06-03:00",
+     "evidencia": "Com a estrutura de captação cercada pela inundação e instalações elétricas atingidas pela água, a Sanesul, concessionária de água e saneamento de Mato Grosso do Sul, precisou desligar o sistema na manhã deste domingo (20/12), diante do risco de danos aos equipamentos."
+    },
+    {
+     "titulo": "Água invade estação e Sanesul desliga bombas de captação em Fátima do Sul",
+     "veiculo": "msnews.com.br",
+     "url": "https://www.msnews.com.br/noticia/175439/agua-invade-estacao-e-sanesul-desliga-bombas-de-captacao-em-fatima-do-sul",
+     "publicado_rss": "2026-12-20T13:56:00+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "O motivo é a cheia histórica do rio, que invadiu a estação e compromete o funcionamento dos equipamentos que fazem a sucção da água para tratamento e fornecimento à população local."
+    }
+   ]
+  },
+  {
    "id": "65c83ddb2784",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -5844,16 +6003,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-22T23:05:20-03:00",
+   "atualizado_em": "2026-12-22T23:33:21-03:00",
    "outros_locais": [
     "Caarapó"
    ],
-   "n_fontes": 174,
+   "n_fontes": 175,
    "n_veiculos": 65,
    "fonte_unica": false,
-   "com_evidencia": 174,
-   "com_texto": 116,
+   "com_evidencia": 175,
+   "com_texto": 117,
    "fontes": [
+    {
+     "titulo": "União libera mais R$ 5,2 milhões para socorrer cidades atingidas pelas chuvas",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/politica/uniao-libera-mais-r-5-2-milhoes-para-socorrer-cidades-atingidas-pelas-chuvas",
+     "publicado_rss": "2026-12-23T01:50:00+00:00",
+     "visto_em": "2026-12-22T23:30:05-03:00",
+     "evidencia": "Dos 79 municípios sul-mato-grossenses, 42 decretaram situação de emergência."
+    },
     {
      "titulo": "Sobe para dois o número de desaparecidos nas enchentes em Mato Grosso do Sul",
      "veiculo": "G1",
@@ -8768,141 +8935,6 @@
      "publicado_rss": "2026-12-15T21:48:01+00:00",
      "visto_em": "2026-12-15T19:00:04-03:00",
      "evidencia": "O produto químico tóxico e corrosivo atingiu o Córrego São Domingos, afluente do rio Manhuaçu, provocando uma emergência ambiental na bacia federal do Rio Doce."
-    }
-   ]
-  },
-  {
-   "id": "10ee41b011c6",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Cheia do Rio Dourados invade captação da Sanesul e compromete abastecimento em Fátima do Sul (MS)",
-   "resumo": "A Sanesul desligou os equipamentos da estação de captação do Rio Dourados, invadida pela cheia, e um poço artesiano também foi atingido; a empresa pede economia total de água. A BR-376 está interditada e moradores da Vila dos Navegantes e do Jardim Brasilândia deixaram suas casas alagadas.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Fátima do Sul",
-   "uf": "MS",
-   "cod_ibge": "5003801",
-   "lat": -22.3373,
-   "lon": -54.4397,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Dourados",
-   "data_evento": "2026-12-20",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 2,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "alerta",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-20T12:30:06-03:00",
-   "atualizado_em": "2026-12-22T21:33:58-03:00",
-   "outros_locais": null,
-   "n_fontes": 12,
-   "n_veiculos": 11,
-   "fonte_unica": false,
-   "com_evidencia": 12,
-   "com_texto": 11,
-   "fontes": [
-    {
-     "titulo": "Sanesul restabelece abastecimento de água em Fátima do Sul após cheia do Rio Dourados",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/noticias/sanesul-restabelece-abastecimento-de-agua-em-fatima-do-sul-apos-enchente/",
-     "publicado_rss": "2026-12-23T00:15:00+00:00",
-     "visto_em": "2026-12-22T21:30:06-03:00",
-     "evidencia": "A enchente atingiu 72 pessoas e provocou racionamento de água no município."
-    },
-    {
-     "titulo": "Sanesul restabelece abastecimento de água em Fátima do Sul",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/regiao/2026/12/22/sanesul-restabelece-abastecimento-de-agua-em-fatima-do-sul.html",
-     "publicado_rss": "2026-12-22T23:50:00+00:00",
-     "visto_em": "2026-12-22T21:30:06-03:00",
-     "evidencia": "Mesmo diante dos desafios provocados pela cheia do Rio Dourados, a Sanesul (Empresa de Saneamento de Mato Grosso do Sul), adotou uma solução emergencial para manter o abastecimento de água à população de Fátima do Sul."
-    },
-    {
-     "titulo": "Sanesul adapta poço após cheia do Rio Dourados em Fátima do Sul",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/22/sanesul-adapta-poco-apos-cheia-do-rio-dourados-em-fatima-do-sul/",
-     "publicado_rss": "2026-12-22T22:25:04+00:00",
-     "visto_em": "2026-12-22T20:00:07-03:00",
-     "evidencia": "Um poço usado no abastecimento de Fátima do Sul passou por adaptações emergenciais após a elevação do Rio Dourados."
-    },
-    {
-     "titulo": "Sanesul faz operação emergencial para manter abastecimento de água em Fátima do Sul",
-     "veiculo": "Pix News MS",
-     "url": "https://www.pixnewsms.com.br/cidades/2026/12/22/sanesul-faz-operacao-emergencial-para-manter-abastecimento-de-agua-em-fatima-do-sul.html",
-     "publicado_rss": "2026-12-22T21:38:00+00:00",
-     "visto_em": "2026-12-22T20:00:07-03:00",
-     "evidencia": "Com a elevação do nível do Rio Dourados, a Empresa de Saneamento de Mato Grosso do Sul (Sanesul) realizou intervenções em um dos poços responsáveis pelo abastecimento de Fátima do Sul para evitar que a cheia comprometa o fornecimento de água à população."
-    },
-    {
-     "titulo": "Gerador e adaptações emergenciais normalizam abastecimento de água em Fátima do Sul",
-     "veiculo": "Dourados Informa",
-     "url": "https://douradosinforma.com.br/noticias/regiao/gerador-e-adaptacoes-emergenciais-normalizam-abastecimento-de-agua-em-fatima-do-sul",
-     "publicado_rss": "2026-12-22T20:55:00+00:00",
-     "visto_em": "2026-12-22T19:30:06-03:00",
-     "evidencia": "O sistema havia sido desligado no domingo (20), depois que a cheia do Rio Dourados inundou a estrutura de captação e atingiu instalações elétricas."
-    },
-    {
-     "titulo": "Com gerador e adaptações, abastecimento de água é normalizado em Fátima do Sul",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/com-gerador-e-adaptacoes-abastecimento-de-agua-e-normalizado-em-fatima-do-sul",
-     "publicado_rss": "2026-12-22T21:27:00+00:00",
-     "visto_em": "2026-12-22T19:00:08-03:00",
-     "evidencia": "O sistema havia sido desligado no domingo (20), devido à cheia do Rio Dourados, que inundou a estrutura de captação e colocou em risco as instalações elétricas."
-    },
-    {
-     "titulo": "Fátima do Sul raciona água após alagamentos afetarem mais de 6 mil ligações",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/fatima-sul-raciona-agua-apos-alagamentos-afetarem-mais-6-mil-ligacoes/",
-     "publicado_rss": "2026-12-22T12:24:00+00:00",
-     "visto_em": "2026-12-22T10:30:07-03:00",
-     "evidencia": "Fátima do Sul raciona água após alagamentos afetarem mais de 6 mil ligações"
-    },
-    {
-     "titulo": "Sanesul suspende captação de água após cheia do Rio Dourados",
-     "veiculo": "Rádio Grande FM",
-     "url": "https://www.grandefm.com.br/sanesul-suspende-captacao-de-agua-apos-cheia-do-rio-dourados",
-     "publicado_rss": "2026-12-21T16:58:59+00:00",
-     "visto_em": "2026-12-21T15:30:07-03:00",
-     "evidencia": "A Sanesul suspendeu temporariamente a captação de água em Fátima do Sul na manhã de domingo (20), após o transbordamento do Rio Dourados provocar a inundação das instalações."
-    },
-    {
-     "titulo": "Sanesul interrompe captação após água invadir estrutura de abastecimento em Fátima",
-     "veiculo": "Fátima News",
-     "url": "https://www.fatimanews.com.br/cidades/fatima-do-sul/sanesul-interrompe-captacao-apos-agua-invadir-estrutura-de-abastecimento-em-fatima/1010247/",
-     "publicado_rss": "2026-12-20T23:17:00+00:00",
-     "visto_em": "2026-12-20T21:30:06-03:00",
-     "evidencia": "Com a estrutura de captação cercada pela inundação e instalações elétricas atingidas pela água, a Sanesul, concessionária de água e saneamento de Mato Grosso do Sul, precisou desligar o sistema na manhã deste domingo (20/12), diante do risco de danos aos equipamentos."
-    },
-    {
-     "titulo": "Cheia do Rio Dourados atinge captação e ameaça abastecimento em Fátima do Sul",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/cheia-do-rio-dourados-atinge-captacao-e-ameaca-abastecimento-em-fatima-do-sul/",
-     "publicado_rss": "2026-12-20T22:22:40+00:00",
-     "visto_em": "2026-12-20T19:30:06-03:00",
-     "evidencia": "A inundação provocada pela elevação do Rio Dourados obrigou a Sanesul a interromper temporariamente a captação de água em Fátima do Sul, neste domingo (20)."
-    },
-    {
-     "titulo": "Cheia do Rio Dourados paralisa captação de água em Fátima do Sul",
-     "veiculo": "Dourados Informa",
-     "url": "https://douradosinforma.com.br/noticias/regiao/cheia-do-rio-dourados-paralisa-captacao-de-agua-em-fatima-do-sul",
-     "publicado_rss": "2026-12-20T17:21:00+00:00",
-     "visto_em": "2026-12-20T15:30:06-03:00",
-     "evidencia": "Com a estrutura de captação cercada pela inundação e instalações elétricas atingidas pela água, a Sanesul, concessionária de água e saneamento de Mato Grosso do Sul, precisou desligar o sistema na manhã deste domingo (20/12), diante do risco de danos aos equipamentos."
-    },
-    {
-     "titulo": "Água invade estação e Sanesul desliga bombas de captação em Fátima do Sul",
-     "veiculo": "msnews.com.br",
-     "url": "https://www.msnews.com.br/noticia/175439/agua-invade-estacao-e-sanesul-desliga-bombas-de-captacao-em-fatima-do-sul",
-     "publicado_rss": "2026-12-20T13:56:00+00:00",
-     "visto_em": "2026-12-20T12:30:06-03:00",
-     "evidencia": "O motivo é a cheia histórica do rio, que invadiu a estação e compromete o funcionamento dos equipamentos que fazem a sucção da água para tratamento e fornecimento à população local."
     }
    ]
   },
@@ -14147,6 +14179,85 @@
    ]
   },
   {
+   "id": "dd3ce0e672a7",
+   "secao": "desastres",
+   "tipo_evento": "outro",
+   "titulo": "Ponta Porã (MS) fica ilhada após 266 mm de chuva em três dias",
+   "resumo": "Manchetes do Midiamax informam que a chuva em Ponta Porã chegou a 266 milímetros em três dias e que a cidade foi a mais chuvosa do Brasil pelo 2º dia seguido. O prefeito afirma que o município está ilhado e pede que motoristas evitem viagens.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Ponta Porã",
+   "uf": "MS",
+   "cod_ibge": "5006606",
+   "lat": -22.2023,
+   "lon": -55.5836,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": null,
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-20T23:30:06-03:00",
+   "atualizado_em": "2026-12-22T23:33:51-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 0,
+   "fontes": [
+    {
+     "titulo": "Viagem de Ponta Porã e Dourados agora é de oito horas em novas rotas por causa dos estragos das chuvas",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/policia/transito/2026/viagem-ponta-pora-dourados-agora-oito-horas-novas-rotas-causa-estragos-chuvas/",
+     "publicado_rss": "2026-12-23T00:46:00+00:00",
+     "visto_em": "2026-12-22T23:30:05-03:00",
+     "evidencia": "Viagem de Ponta Porã e Dourados agora é de oito horas em novas rotas por causa dos estragos das chuvas"
+    },
+    {
+     "titulo": "Jornal Midiamax. . O Governo de Mato Grosso do Sul pediu à União R$ 11 milhões em ajuda humanitária para as vítimas dos temporais que atingem o Estado desde setembro. \n\nO Estado também solicitou R$ 2 milhões para reconstruir a ponte sobre o Rio Dourados, na região do Assentamento Itamarati, em Ponta Porã.\n\nO Governo Federal ainda não liberou esses recursos emergenciais, segundo o governador Eduardo #Riedel (PP). O chefe do Executivo estadual explicou, nesta terça-feira (22), que equipes já protocolaram solicitações de recursos junto ao Governo Federal.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #chuvasms #noticias #matogrossodosul #ms",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/o-governo-de-mato-grosso-do-sul-pediu-%C3%A0-uni%C3%A3o-r-11-milh%C3%B5es-em-ajuda-humanit%C3%A1ria-/1826792845739735/",
+     "publicado_rss": "2026-12-22T16:57:36+00:00",
+     "visto_em": "2026-12-22T14:30:07-03:00",
+     "evidencia": "O Governo de Mato Grosso do Sul pediu à União R$ 11 milhões em ajuda humanitária para as vítimas dos temporais que atingem o Estado desde setembro."
+    },
+    {
+     "titulo": "‘Estamos ilhados’: Prefeito de Ponta Porã pede que motoristas evitem viagens",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/politica/2026/estamos-ilhados-prefeito-ponta-pora-pede-motoristas-evitem-viagens/",
+     "publicado_rss": "2026-12-22T10:28:00+00:00",
+     "visto_em": "2026-12-22T09:00:14-03:00",
+     "evidencia": "‘Estamos ilhados’: Prefeito de Ponta Porã pede que motoristas evitem viagens"
+    },
+    {
+     "titulo": "Pelo 2º dia seguido, Ponta Porã é a cidade mais chuvosa do Brasil",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/2o-dia-seguido-ponta-pora-cidade-mais-chuvosa-brasil/",
+     "publicado_rss": "2026-12-22T10:08:00+00:00",
+     "visto_em": "2026-12-22T08:30:08-03:00",
+     "evidencia": "Pelo 2º dia seguido, Ponta Porã é a cidade mais chuvosa do Brasil"
+    },
+    {
+     "titulo": "Chuva em Ponta Porã chega a 266 milímetros em três dias",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/chuva-ponta-pora-chega-266-milimetros-tres-dias/",
+     "publicado_rss": "2026-12-21T00:55:00+00:00",
+     "visto_em": "2026-12-20T23:30:06-03:00",
+     "evidencia": "Chuva em Ponta Porã chega a 266 milímetros em três dias"
+    }
+   ]
+  },
+  {
    "id": "81c4bbb0128c",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -15929,77 +16040,6 @@
      "publicado_rss": "2026-12-21T23:03:00+00:00",
      "visto_em": "2026-12-21T20:30:06-03:00",
      "evidencia": "Curto-circuito em motor afeta abastecimento de água em 37 bairros de Várzea Grande; veja a lista"
-    }
-   ]
-  },
-  {
-   "id": "dd3ce0e672a7",
-   "secao": "desastres",
-   "tipo_evento": "outro",
-   "titulo": "Ponta Porã (MS) fica ilhada após 266 mm de chuva em três dias",
-   "resumo": "Manchetes do Midiamax informam que a chuva em Ponta Porã chegou a 266 milímetros em três dias e que a cidade foi a mais chuvosa do Brasil pelo 2º dia seguido. O prefeito afirma que o município está ilhado e pede que motoristas evitem viagens.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Ponta Porã",
-   "uf": "MS",
-   "cod_ibge": "5006606",
-   "lat": -22.2023,
-   "lon": -55.5836,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-20T23:30:06-03:00",
-   "atualizado_em": "2026-12-22T14:34:27-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 0,
-   "fontes": [
-    {
-     "titulo": "Jornal Midiamax. . O Governo de Mato Grosso do Sul pediu à União R$ 11 milhões em ajuda humanitária para as vítimas dos temporais que atingem o Estado desde setembro. \n\nO Estado também solicitou R$ 2 milhões para reconstruir a ponte sobre o Rio Dourados, na região do Assentamento Itamarati, em Ponta Porã.\n\nO Governo Federal ainda não liberou esses recursos emergenciais, segundo o governador Eduardo #Riedel (PP). O chefe do Executivo estadual explicou, nesta terça-feira (22), que equipes já protocolaram solicitações de recursos junto ao Governo Federal.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #chuvasms #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/o-governo-de-mato-grosso-do-sul-pediu-%C3%A0-uni%C3%A3o-r-11-milh%C3%B5es-em-ajuda-humanit%C3%A1ria-/1826792845739735/",
-     "publicado_rss": "2026-12-22T16:57:36+00:00",
-     "visto_em": "2026-12-22T14:30:07-03:00",
-     "evidencia": "O Governo de Mato Grosso do Sul pediu à União R$ 11 milhões em ajuda humanitária para as vítimas dos temporais que atingem o Estado desde setembro."
-    },
-    {
-     "titulo": "‘Estamos ilhados’: Prefeito de Ponta Porã pede que motoristas evitem viagens",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/politica/2026/estamos-ilhados-prefeito-ponta-pora-pede-motoristas-evitem-viagens/",
-     "publicado_rss": "2026-12-22T10:28:00+00:00",
-     "visto_em": "2026-12-22T09:00:14-03:00",
-     "evidencia": "‘Estamos ilhados’: Prefeito de Ponta Porã pede que motoristas evitem viagens"
-    },
-    {
-     "titulo": "Pelo 2º dia seguido, Ponta Porã é a cidade mais chuvosa do Brasil",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/2o-dia-seguido-ponta-pora-cidade-mais-chuvosa-brasil/",
-     "publicado_rss": "2026-12-22T10:08:00+00:00",
-     "visto_em": "2026-12-22T08:30:08-03:00",
-     "evidencia": "Pelo 2º dia seguido, Ponta Porã é a cidade mais chuvosa do Brasil"
-    },
-    {
-     "titulo": "Chuva em Ponta Porã chega a 266 milímetros em três dias",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/chuva-ponta-pora-chega-266-milimetros-tres-dias/",
-     "publicado_rss": "2026-12-21T00:55:00+00:00",
-     "visto_em": "2026-12-20T23:30:06-03:00",
-     "evidencia": "Chuva em Ponta Porã chega a 266 milímetros em três dias"
     }
    ]
   },
@@ -26840,41 +26880,40 @@
   "aguardando": 52
  },
  "rodada": {
-  "ultima_rodada": "2026-12-22T23:00:07-03:00",
+  "ultima_rodada": "2026-12-22T23:30:05-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 86,
-   "itens_unicos": 63,
+   "itens_brutos": 78,
+   "itens_unicos": 58,
    "completa": true,
-   "novos": 20,
-   "descartes_filtro": 2
+   "novos": 18,
+   "descartes_filtro": 4
   },
   "triagem": {
    "executada": true,
-   "na_fila": 20,
-   "passaram_passo1": 8,
-   "lidas_passo2": 8,
-   "eventos_extraidos": 8,
-   "eventos_decididos": 3,
+   "na_fila": 18,
+   "passaram_passo1": 5,
+   "lidas_passo2": 5,
+   "eventos_extraidos": 5,
+   "eventos_decididos": 0,
    "fora_do_lote": 0,
-   "espera_lote_s": 33,
+   "espera_lote_s": 0,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.008352,
-   "chamadas": 10,
+   "custo_rodada_usd": 0.004353,
+   "chamadas": 6,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.004167,
-    "claude-sonnet-5-5": 0.004185
+    "claude-haiku-5-5": 0.004353
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.9591,
-  "mes_usd": 23.4201,
+  "hoje_usd": 0.9634,
+  "mes_usd": 23.4245,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
