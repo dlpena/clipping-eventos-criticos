@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T13:06:41-03:00",
+ "gerado_em": "2026-12-23T13:35:52-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,93 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "af1d3d8bdc63",
+   "secao": "agua_barragens",
+   "tipo_evento": "barragem",
+   "titulo": "Barragem da usina São João se rompe em Ponta Porã (MS) e agrava cheia do Rio Dourados",
+   "resumo": "O diretor de operações da Sanesul confirmou ao Dourados News o rompimento da barragem da unidade II da Usina Hidrelétrica São João, em Ponta Porã, que agravou a cheia do Rio Dourados. Em Dourados, a estação de captação da Sanesul, que abastece metade da população, foi inundada, e a empresa adotou procedimentos emergenciais.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Ponta Porã",
+   "uf": "MS",
+   "cod_ibge": "5006606",
+   "lat": -22.2023,
+   "lon": -55.5836,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Dourados",
+   "data_evento": "2026-12-22",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": true,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-22T13:00:05-03:00",
+   "atualizado_em": "2026-12-23T13:33:19-03:00",
+   "outros_locais": null,
+   "n_fontes": 6,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 6,
+   "com_texto": 6,
+   "fontes": [
+    {
+     "titulo": "Danos em duas barragens podem ter agravado enchentes no rio Dourados, em MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/23/chuva-extrema-provoca-rompimento-em-barragem-e-danos-em-outra-e-agrava-enchente-em-ms.ghtml",
+     "publicado_rss": "2026-12-23T14:44:27+00:00",
+     "visto_em": "2026-12-23T13:30:06-03:00",
+     "evidencia": "Os danos em duas barragens instaladas no Rio São João, em Ponta Porã (MS), podem ter contribuído para agravar temporariamente a enchente do Rio Dourados."
+    },
+    {
+     "titulo": "Chuva extrema provoca rompimento em barragem e danos em outra e agrava enchente em MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/23/chuva-extrema-provoca-rompimento-em-barragem-e-danos-em-outra-e-agrava-enchente-em-ms.ghtml",
+     "publicado_rss": "2026-12-23T14:44:27+00:00",
+     "visto_em": "2026-12-23T12:00:07-03:00",
+     "evidencia": "Segundo o secretário da pasta, Arthur Falcetti, os registros recebidos pelo governo, referentes aos dias 19 e 20 de dezembro, indicam indícios de ruptura parcial lateral nas estruturas."
+    },
+    {
+     "titulo": "Imagens aéreas mostram gravidade das enchentes no Mato Grosso do Sul",
+     "veiculo": "MetSul Meteorologia",
+     "url": "https://metsul.com/imagens-aereas-mostram-gravidade-das-enchentes-no-mato-grosso-do-sul/",
+     "publicado_rss": "2026-12-23T11:56:15+00:00",
+     "visto_em": "2026-12-23T09:00:06-03:00",
+     "evidencia": "O número de desaparecidos chegou a dois."
+    },
+    {
+     "titulo": "Rompimento de barragem agrava enchente do Rio Dourados e deixa moradores desalojados em MS",
+     "veiculo": "Hojemais.com.br",
+     "url": "https://www.hojemais.com.br/tres-lagoas/noticia/cotidiano/rompimento-de-barragem-agrava-enchente-do-rio-dourados-e-deixa-moradores-desalojados-em-ms",
+     "publicado_rss": "2026-12-23T10:57:04+00:00",
+     "visto_em": "2026-12-23T08:00:05-03:00",
+     "evidencia": "Uma mulher continua desaparecida depois que a correnteza atingiu a região onde ela estava."
+    },
+    {
+     "titulo": "Barragem de usina rompe em Ponta Porã, agrava cheia e Dourados raciona água às vésperas do Natal",
+     "veiculo": "Jornal O Sul-Mato-Grossense",
+     "url": "https://osulmatogrossense.com.br/noticia/41830/barragem-de-usina-rompe-em-ponta-pora-agrava-cheia-e-dourados-raciona-agua-as-vesperas-do-natal",
+     "publicado_rss": "2026-12-22T19:05:17+00:00",
+     "visto_em": "2026-12-22T17:00:05-03:00",
+     "evidencia": "A barragem da unidade II da Usina Hidrelétrica São João rompeu em Ponta Porã e agravou a cheia do Rio Dourados, segundo a Empresa de Saneamento de Mato Grosso do Sul (Sanesul)."
+    },
+    {
+     "titulo": "Rompimento de barragem agravou cheia do Rio Dourados",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/dourados/2026/12/22/rompimento-de-barragem-agravou-cheia-do-rio-dourados.html",
+     "publicado_rss": "2026-12-22T15:43:00+00:00",
+     "visto_em": "2026-12-22T13:00:05-03:00",
+     "evidencia": "A situação das cheias no sul de Mato Grosso do Sul se agravou com o rompimento da barragem da unidade II da Usina Hidrelétrica São João, localizada no município de Ponta Porã."
+    }
+   ]
+  },
   {
    "id": "cf4c7c08dfd8",
    "secao": "desastres",
@@ -391,85 +478,6 @@
      "publicado_rss": "2026-12-23T09:23:51+00:00",
      "visto_em": "2026-12-23T07:00:05-03:00",
      "evidencia": "Bombeiros procuram por vítimas após deslizamento de terra em Franco da Rocha, Grande SP"
-    }
-   ]
-  },
-  {
-   "id": "af1d3d8bdc63",
-   "secao": "agua_barragens",
-   "tipo_evento": "barragem",
-   "titulo": "Barragem da usina São João se rompe em Ponta Porã (MS) e agrava cheia do Rio Dourados",
-   "resumo": "O diretor de operações da Sanesul confirmou ao Dourados News o rompimento da barragem da unidade II da Usina Hidrelétrica São João, em Ponta Porã, que agravou a cheia do Rio Dourados. Em Dourados, a estação de captação da Sanesul, que abastece metade da população, foi inundada, e a empresa adotou procedimentos emergenciais.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Ponta Porã",
-   "uf": "MS",
-   "cod_ibge": "5006606",
-   "lat": -22.2023,
-   "lon": -55.5836,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Dourados",
-   "data_evento": "2026-12-22",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": true,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-22T13:00:05-03:00",
-   "atualizado_em": "2026-12-23T12:03:33-03:00",
-   "outros_locais": null,
-   "n_fontes": 5,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "Chuva extrema provoca rompimento em barragem e danos em outra e agrava enchente em MS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/23/chuva-extrema-provoca-rompimento-em-barragem-e-danos-em-outra-e-agrava-enchente-em-ms.ghtml",
-     "publicado_rss": "2026-12-23T14:44:27+00:00",
-     "visto_em": "2026-12-23T12:00:07-03:00",
-     "evidencia": "Segundo o secretário da pasta, Arthur Falcetti, os registros recebidos pelo governo, referentes aos dias 19 e 20 de dezembro, indicam indícios de ruptura parcial lateral nas estruturas."
-    },
-    {
-     "titulo": "Imagens aéreas mostram gravidade das enchentes no Mato Grosso do Sul",
-     "veiculo": "MetSul Meteorologia",
-     "url": "https://metsul.com/imagens-aereas-mostram-gravidade-das-enchentes-no-mato-grosso-do-sul/",
-     "publicado_rss": "2026-12-23T11:56:15+00:00",
-     "visto_em": "2026-12-23T09:00:06-03:00",
-     "evidencia": "O número de desaparecidos chegou a dois."
-    },
-    {
-     "titulo": "Rompimento de barragem agrava enchente do Rio Dourados e deixa moradores desalojados em MS",
-     "veiculo": "Hojemais.com.br",
-     "url": "https://www.hojemais.com.br/tres-lagoas/noticia/cotidiano/rompimento-de-barragem-agrava-enchente-do-rio-dourados-e-deixa-moradores-desalojados-em-ms",
-     "publicado_rss": "2026-12-23T10:57:04+00:00",
-     "visto_em": "2026-12-23T08:00:05-03:00",
-     "evidencia": "Uma mulher continua desaparecida depois que a correnteza atingiu a região onde ela estava."
-    },
-    {
-     "titulo": "Barragem de usina rompe em Ponta Porã, agrava cheia e Dourados raciona água às vésperas do Natal",
-     "veiculo": "Jornal O Sul-Mato-Grossense",
-     "url": "https://osulmatogrossense.com.br/noticia/41830/barragem-de-usina-rompe-em-ponta-pora-agrava-cheia-e-dourados-raciona-agua-as-vesperas-do-natal",
-     "publicado_rss": "2026-12-22T19:05:17+00:00",
-     "visto_em": "2026-12-22T17:00:05-03:00",
-     "evidencia": "A barragem da unidade II da Usina Hidrelétrica São João rompeu em Ponta Porã e agravou a cheia do Rio Dourados, segundo a Empresa de Saneamento de Mato Grosso do Sul (Sanesul)."
-    },
-    {
-     "titulo": "Rompimento de barragem agravou cheia do Rio Dourados",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/dourados/2026/12/22/rompimento-de-barragem-agravou-cheia-do-rio-dourados.html",
-     "publicado_rss": "2026-12-22T15:43:00+00:00",
-     "visto_em": "2026-12-22T13:00:05-03:00",
-     "evidencia": "A situação das cheias no sul de Mato Grosso do Sul se agravou com o rompimento da barragem da unidade II da Usina Hidrelétrica São João, localizada no município de Ponta Porã."
     }
    ]
   },
@@ -6194,53 +6202,6 @@
    ]
   },
   {
-   "id": "1c433e8709d9",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "contaminacao_de_agua",
-   "titulo": "Justiça manda Sabesp distribuir água potável em Itapeva (SP) após surto de gastroenterite",
-   "resumo": "A Justiça determinou em 22/12 que a Sabesp distribua água potável gratuita em Itapeva (SP), cidade de 93 mil habitantes com milhares de casos de gastroenterite e calamidade pública declarada no mês passado. A decisão exige caminhões-pipa, pontos fixos e água engarrafada, com prioridade para hospitais e escolas, e plano emergencial.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Itapeva",
-   "uf": "SP",
-   "cod_ibge": "3522406",
-   "lat": -23.9141,
-   "lon": -48.8717,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-22",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "calamidade_publica",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-23T13:00:07-03:00",
-   "atualizado_em": "2026-12-23T13:05:23-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Justiça manda Sabesp dar água potável de graça em Itapeva após surto de gastroenterite",
-     "veiculo": "Estadão",
-     "url": "https://www.estadao.com.br/politica/coluna-do-estadao/justica-manda-sabesp-dar-agua-potavel-de-graca-em-itapeva-apos-surto-de-gastroenterite/",
-     "publicado_rss": "2026-12-23T15:39:00+00:00",
-     "visto_em": "2026-12-23T13:00:07-03:00",
-     "evidencia": "A cidade declarou calamidade pública no mês passado."
-    }
-   ]
-  },
-  {
    "id": "65c83ddb2784",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -6269,16 +6230,40 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-23T12:34:35-03:00",
+   "atualizado_em": "2026-12-23T13:34:11-03:00",
    "outros_locais": [
     "Caarapó"
    ],
-   "n_fontes": 190,
-   "n_veiculos": 70,
+   "n_fontes": 193,
+   "n_veiculos": 71,
    "fonte_unica": false,
-   "com_evidencia": 190,
-   "com_texto": 124,
+   "com_evidencia": 193,
+   "com_texto": 125,
    "fontes": [
+    {
+     "titulo": "Atenção, motoristas: BR-163 tem novos bloqueios após cheia de rios e alagamentos em MS",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/atencao-motoristas-br-163-tem-novos-bloqueios-apos-cheia-rios-alagamentos-ms/",
+     "publicado_rss": "2026-12-23T15:19:00+00:00",
+     "visto_em": "2026-12-23T13:30:06-03:00",
+     "evidencia": "Atenção, motoristas: BR-163 tem novos bloqueios após cheia de rios e alagamentos em MS"
+    },
+    {
+     "titulo": "Ana Castela revela situação da família após enchentes no MS",
+     "veiculo": "MidiaNews",
+     "url": "http://www.midianews.com.br/conteudo.php?sid=6&cid=537421",
+     "publicado_rss": "2026-12-23T15:00:00+00:00",
+     "visto_em": "2026-12-23T13:30:06-03:00",
+     "evidencia": "Ana Castela revela situação da família após enchentes no MS"
+    },
+    {
+     "titulo": "MPE instala Gabinete de Gestão de Crise para ajudar vítimas de enchentes",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/23/mpe-instala-gabinete-de-gestao-de-crise-para-ajudar-vitimas-de-enchentes.html",
+     "publicado_rss": "2026-12-23T15:50:00+00:00",
+     "visto_em": "2026-12-23T13:30:06-03:00",
+     "evidencia": "com 75 municípios sul-mato-grossenses atingidos e com danos pelas chuvas intensas, enxurradas e inundações."
+    },
     {
      "titulo": "El Niño: MS entra em alerta vermelho para onda de calor além da emergência pelas chuvas",
      "veiculo": "Midiamax",
@@ -7798,6 +7783,53 @@
      "publicado_rss": "2026-12-09T11:25:00+00:00",
      "visto_em": "2026-12-09T11:00:07-03:00",
      "evidencia": "Mato Grosso do Sul chega a 19 municípios em emergência ou calamidade após temporais"
+    }
+   ]
+  },
+  {
+   "id": "1c433e8709d9",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "contaminacao_de_agua",
+   "titulo": "Justiça manda Sabesp distribuir água potável em Itapeva (SP) após surto de gastroenterite",
+   "resumo": "A Justiça determinou em 22/12 que a Sabesp distribua água potável gratuita em Itapeva (SP), cidade de 93 mil habitantes com milhares de casos de gastroenterite e calamidade pública declarada no mês passado. A decisão exige caminhões-pipa, pontos fixos e água engarrafada, com prioridade para hospitais e escolas, e plano emergencial.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Itapeva",
+   "uf": "SP",
+   "cod_ibge": "3522406",
+   "lat": -23.9141,
+   "lon": -48.8717,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-22",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "calamidade_publica",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-23T13:00:07-03:00",
+   "atualizado_em": "2026-12-23T13:05:23-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Justiça manda Sabesp dar água potável de graça em Itapeva após surto de gastroenterite",
+     "veiculo": "Estadão",
+     "url": "https://www.estadao.com.br/politica/coluna-do-estadao/justica-manda-sabesp-dar-agua-potavel-de-graca-em-itapeva-apos-surto-de-gastroenterite/",
+     "publicado_rss": "2026-12-23T15:39:00+00:00",
+     "visto_em": "2026-12-23T13:00:07-03:00",
+     "evidencia": "A cidade declarou calamidade pública no mês passado."
     }
    ]
   },
@@ -12399,6 +12431,85 @@
    ]
   },
   {
+   "id": "6e6bc006cfe1",
+   "secao": "desastres",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Chuvas em MS deixam 430 desalojados e uma desaparecida no rio Dourados",
+   "resumo": "Chuvas em Mato Grosso do Sul afetam 82% das cidades, com situação de emergência em mais da metade dos municípios e cerca de 430 pessoas desalojadas. Uma mulher está desaparecida após ser levada pela correnteza no rio Dourados, e há 34 interdições em rodovias estaduais e quatro em federais.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Campo Grande",
+   "uf": "MS",
+   "cod_ibge": "5002704",
+   "lat": -20.9136,
+   "lon": -54.2495,
+   "localizacao": "município",
+   "corpo_hidrico": "rio Dourados",
+   "data_evento": null,
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 1,
+    "desabrigados_ou_desalojados": 430,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-22T07:00:05-03:00",
+   "atualizado_em": "2026-12-23T13:33:33-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "TV NEWS - Casa destruída por enchente de rio",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/tv-news/casa-destruida-por-enchente-de-rio",
+     "publicado_rss": "2026-12-23T15:26:00+00:00",
+     "visto_em": "2026-12-23T13:30:06-03:00",
+     "evidencia": null
+    },
+    {
+     "titulo": "Temporais afetam 75 municípios e deixam comunidades isoladas em MS",
+     "veiculo": "Tribuna do Agreste",
+     "url": "https://www.tribunadoagreste.com.br/geral/2026/12/22/1051431-temporais-afetam-75-municipios-e-deixam-comunidades-isoladas-em-ms",
+     "publicado_rss": "2026-12-22T23:33:00+00:00",
+     "visto_em": "2026-12-22T21:30:06-03:00",
+     "evidencia": "Pelo menos 41 cidades, incluindo a capital, Campo Grande, decretaram situação de emergência ou calamidade pública."
+    },
+    {
+     "titulo": "Cheia do Rio Dourados, queda de pontes e bloqueios: chuva causa danos em 75 municípios do MS",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/cheia-do-rio-dourados-queda-de-pontes-e-bloqueios-chuva-causa-danos-em-75-municipios-do-ms-1.1775133",
+     "publicado_rss": "2026-12-22T23:49:02+00:00",
+     "visto_em": "2026-12-22T21:00:07-03:00",
+     "evidencia": "Ao menos 41 deles decretaram situação de emergência ou calamidade pública, incluindo a capital, Campo Grande."
+    },
+    {
+     "titulo": "Cheia severa do Rio Dourados, queda de pontes e bloqueios: chuva causa danos em 75 municípios do MS",
+     "veiculo": "Estadão",
+     "url": "https://www.estadao.com.br/brasil/cheia-severa-do-rio-dourados-queda-de-pontes-e-bloqueios-chuva-causa-danos-em-75-municipios-do-ms-npr/",
+     "publicado_rss": "2026-12-22T22:39:00+00:00",
+     "visto_em": "2026-12-22T20:00:07-03:00",
+     "evidencia": "Ao menos 41 deles decretaram situação de emergência ou calamidade pública, incluindo a capital, Campo Grande."
+    },
+    {
+     "titulo": "Chuvas em MS deixam 82% das cidades afetadas e 430 desalojados",
+     "veiculo": "Diário do Estado",
+     "url": "https://diariodoestadogo.com.br/chuvas-em-ms-deixam-82-das-cidades-afetadas-e-430-desalojados/",
+     "publicado_rss": "2026-12-22T09:50:24+00:00",
+     "visto_em": "2026-12-22T07:00:05-03:00",
+     "evidencia": "cerca de 430 pessoas estão desalojadas, e uma mulher está desaparecida após ter sido levada pela correnteza no rio Dourados."
+    }
+   ]
+  },
+  {
    "id": "c9adeafd0c4b",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -12710,77 +12821,6 @@
      "publicado_rss": "2026-12-17T19:01:00+00:00",
      "visto_em": "2026-12-17T16:30:07-03:00",
      "evidencia": "A prefeita Rosária Andrade decretou situação de emergência por 180 dias, e o rio continua subindo."
-    }
-   ]
-  },
-  {
-   "id": "6e6bc006cfe1",
-   "secao": "desastres",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Chuvas em MS deixam 430 desalojados e uma desaparecida no rio Dourados",
-   "resumo": "Chuvas em Mato Grosso do Sul afetam 82% das cidades, com situação de emergência em mais da metade dos municípios e cerca de 430 pessoas desalojadas. Uma mulher está desaparecida após ser levada pela correnteza no rio Dourados, e há 34 interdições em rodovias estaduais e quatro em federais.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Campo Grande",
-   "uf": "MS",
-   "cod_ibge": "5002704",
-   "lat": -20.9136,
-   "lon": -54.2495,
-   "localizacao": "município",
-   "corpo_hidrico": "rio Dourados",
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 1,
-    "desabrigados_ou_desalojados": 430,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-22T07:00:05-03:00",
-   "atualizado_em": "2026-12-22T21:33:28-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Temporais afetam 75 municípios e deixam comunidades isoladas em MS",
-     "veiculo": "Tribuna do Agreste",
-     "url": "https://www.tribunadoagreste.com.br/geral/2026/12/22/1051431-temporais-afetam-75-municipios-e-deixam-comunidades-isoladas-em-ms",
-     "publicado_rss": "2026-12-22T23:33:00+00:00",
-     "visto_em": "2026-12-22T21:30:06-03:00",
-     "evidencia": "Pelo menos 41 cidades, incluindo a capital, Campo Grande, decretaram situação de emergência ou calamidade pública."
-    },
-    {
-     "titulo": "Cheia do Rio Dourados, queda de pontes e bloqueios: chuva causa danos em 75 municípios do MS",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/cheia-do-rio-dourados-queda-de-pontes-e-bloqueios-chuva-causa-danos-em-75-municipios-do-ms-1.1775133",
-     "publicado_rss": "2026-12-22T23:49:02+00:00",
-     "visto_em": "2026-12-22T21:00:07-03:00",
-     "evidencia": "Ao menos 41 deles decretaram situação de emergência ou calamidade pública, incluindo a capital, Campo Grande."
-    },
-    {
-     "titulo": "Cheia severa do Rio Dourados, queda de pontes e bloqueios: chuva causa danos em 75 municípios do MS",
-     "veiculo": "Estadão",
-     "url": "https://www.estadao.com.br/brasil/cheia-severa-do-rio-dourados-queda-de-pontes-e-bloqueios-chuva-causa-danos-em-75-municipios-do-ms-npr/",
-     "publicado_rss": "2026-12-22T22:39:00+00:00",
-     "visto_em": "2026-12-22T20:00:07-03:00",
-     "evidencia": "Ao menos 41 deles decretaram situação de emergência ou calamidade pública, incluindo a capital, Campo Grande."
-    },
-    {
-     "titulo": "Chuvas em MS deixam 82% das cidades afetadas e 430 desalojados",
-     "veiculo": "Diário do Estado",
-     "url": "https://diariodoestadogo.com.br/chuvas-em-ms-deixam-82-das-cidades-afetadas-e-430-desalojados/",
-     "publicado_rss": "2026-12-22T09:50:24+00:00",
-     "visto_em": "2026-12-22T07:00:05-03:00",
-     "evidencia": "cerca de 430 pessoas estão desalojadas, e uma mulher está desaparecida após ter sido levada pela correnteza no rio Dourados."
     }
    ]
   },
@@ -14760,6 +14800,182 @@
    ]
   },
   {
+   "id": "4dfda71df5a1",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Rio Ivinhema cobre casas e ponte da MS-141 entre Angélica e Nova Andradina (MS)",
+   "resumo": "O Rio Ivinhema superou a marca da cheia de 2015/16 e continua subindo, segundo o site Iviagora com base no Vale do Ivinhema. Casas às margens estão praticamente cobertas, a ponte de madeira da MS-141 está submersa e animais ficaram ilhados nos telhados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Angélica",
+   "uf": "MS",
+   "cod_ibge": "5000856",
+   "lat": -22.0624,
+   "lon": -53.8658,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Ivinhema",
+   "data_evento": "2026-12-18",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-18T20:30:06-03:00",
+   "atualizado_em": "2026-12-23T13:34:20-03:00",
+   "outros_locais": [
+    "Nova Andradina"
+   ],
+   "n_fontes": 7,
+   "n_veiculos": 6,
+   "fonte_unica": false,
+   "com_evidencia": 7,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Animais são resgatados após ficarem ilhados durante cheia de rio",
+     "veiculo": "Maracaju Speed",
+     "url": "https://www.maracajuspeed.com.br/noticia/animais-sao-resgatados-apos-ficarem-ilhados-durante-cheia-de-rio",
+     "publicado_rss": "2026-12-23T15:20:13+00:00",
+     "visto_em": "2026-12-23T13:30:06-03:00",
+     "evidencia": "No local, as equipes resgataram três gatos e algumas galinhas que estavam ilhados no telhado de uma das residências tomadas pela água às margens do rio."
+    },
+    {
+     "titulo": "PM Ambiental e Bombeiros resgatam gatos e galinhas ilhados pela cheia do Rio Ivinhema",
+     "veiculo": "RCN 67",
+     "url": "https://www.rcn67.com.br/dourados/pm-ambiental-e-bombeiros-resgatam-gatos-e-galinhas-ilhados-pela-cheia-do-rio-ivinhema/",
+     "publicado_rss": "2026-12-23T15:09:25+00:00",
+     "visto_em": "2026-12-23T12:30:08-03:00",
+     "evidencia": "A cheia do Rio Ivinhema mobilizou a Polícia Militar Ambiental e o Corpo de Bombeiros de Nova Andradina, na segunda-feira (21), para resgatar animais ilhados em uma área tomada pela água."
+    },
+    {
+     "titulo": "PMA e Bombeiros resgatam animais ilhados em telhado de residência",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/23/pma-e-bombeiros-resgatam-animais-ilhados-em-telhado-de-residencia.html",
+     "publicado_rss": "2026-12-23T11:09:00+00:00",
+     "visto_em": "2026-12-23T08:30:06-03:00",
+     "evidencia": "Durante a navegação, a equipe constatou que o nível do Rio Ivinhema subiu em comparação à fiscalização anterior."
+    },
+    {
+     "titulo": "PMA e Bombeiros resgatam gatos e galinhas ilhados em telhado de casa alagada no Rio Ivinhema",
+     "veiculo": "MS em Foco",
+     "url": "https://msemfoco.com.br/noticia/7789/pma-e-bombeiros-resgatam-gatos-e-galinhas-ilhados-em-telhado-de-casa-alagada-no-rio-ivinhema",
+     "publicado_rss": "2026-12-22T22:10:00+00:00",
+     "visto_em": "2026-12-22T20:30:07-03:00",
+     "evidencia": "A Polícia Militar Ambiental (PMA) e o Corpo de Bombeiros resgataram três gatos e algumas galinhas que estavam ilhados no telhado de uma residência atingida pela cheia do Rio Ivinhema."
+    },
+    {
+     "titulo": "Rio Ivinhema registra maior enchente da história e supera recorde de 2015/2016",
+     "veiculo": "REDE JOTA FM",
+     "url": "https://www.radiojotafm.com.br/ivinhema/2026/12/21/rio-ivinhema-registra-maior-enchente-da-historia-e-supera-recorde-de-20152016.html",
+     "publicado_rss": "2026-12-21T14:52:54+00:00",
+     "visto_em": "2026-12-21T12:00:05-03:00",
+     "evidencia": "Rio Ivinhema atingiu um nível histórico e já superou a marca registrada na grande enchente de 2015/2016"
+    },
+    {
+     "titulo": "Rio Ivinhema registra a maior enchente da história e supera a marca de 2015/16",
+     "veiculo": "Iviagora",
+     "url": "https://iviagora.com.br/noticia/37423/rio-ivinhema-registra-a-maior-enchente-da-historia-e-supera-a-marca-de-201516",
+     "publicado_rss": "2026-12-21T00:26:28+00:00",
+     "visto_em": "2026-12-20T21:30:06-03:00",
+     "evidencia": "A água já encobriu completamente a ponte de madeira, impossibilitando a travessia de veículos e pedestres."
+    },
+    {
+     "titulo": "Enchente de 2026 no Rio Ivinhema pode superar a histórica cheia de 2016",
+     "veiculo": "Iviagora",
+     "url": "https://iviagora.com.br/noticia/37416/enchente-de-2026-no-rio-ivinhema-pode-superar-a-historica-cheia-de-2016",
+     "publicado_rss": "2026-12-18T23:25:52+00:00",
+     "visto_em": "2026-12-18T20:30:06-03:00",
+     "evidencia": "o nível do rio está a poucos centímetros de ultrapassar a marca registrada naquela época"
+    }
+   ]
+  },
+  {
+   "id": "982af36ec0da",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga vias e bloqueia avenida em Santo André (SP)",
+   "resumo": "Temporal na tarde de 22/12 causou alagamentos na Vila Luzita e na Vila Pires, em Santo André, e bloqueou vias como a Avenida Capitão Mário Toledo de Camargo. A Defesa Civil emitiu alerta severo para a região; o texto não relata vítimas nem desabrigados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Santo André",
+   "uf": "SP",
+   "cod_ibge": "3547809",
+   "lat": -23.728,
+   "lon": -46.4416,
+   "localizacao": "município",
+   "corpo_hidrico": "piscinão da Avenida Capitão Mário Toledo de Camargo",
+   "data_evento": "2026-12-22",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-22T21:00:07-03:00",
+   "atualizado_em": "2026-12-23T13:34:06-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Temporal no Grande ABC derruba 38 árvores, causa 11 pontos de inundação e fecha prédio histórico",
+     "veiculo": "ABCD Jornal",
+     "url": "https://abcdjornal.com.br/santo-andre/noticia/2026/12/23/temporal-no-grande-abc-derruba-38-arvores-causa-11-pontos-de-inundacao-e-fecha-predio-historico/",
+     "publicado_rss": "2026-12-23T14:49:10+00:00",
+     "visto_em": "2026-12-23T13:30:06-03:00",
+     "evidencia": "Até o momento, o balanço na cidade aponta 28 quedas de árvores, 11 pontos de inundação (nas regiões da Vila Pires, Cata Preta, Recreio da Borda do Campo, Vila América, Guarará e Vila Luzita), quatro ocorrências em edificações (Jardim Santo André, Vila Junqueira, Vila Suíça e Guarará), três deslizamentos de terra (Recreio da Borda do Campo, Jardim Santo André e Vila João Ramalho) e três quedas de muro (Vila Suíça e Parque Miami)."
+    },
+    {
+     "titulo": "CHUVA FORTE PROVOCA ALAGAMENTOS NA REGIÃO DO TERMINAL VILA LUZITA EM SANTO ANDRÉ",
+     "veiculo": "TV São Bernardo",
+     "url": "https://tvsaobernardo.com/chuva-forte-provoca-alagamentos-na-regiao-do-terminal-vila-luzita-em-santo-andre/",
+     "publicado_rss": "2026-12-23T01:09:18+00:00",
+     "visto_em": "2026-12-23T07:00:05-03:00",
+     "evidencia": "Imagens registradas durante a chuva mostram o acúmulo de água nas vias próximas ao terminal."
+    },
+    {
+     "titulo": "CHUVAS DEIXAM PONTOS DE ALAGAMENTO E DANOS NO ASFALTO EM CIDADES DO ABC PAULISTA",
+     "veiculo": "TV São Bernardo",
+     "url": "https://tvsaobernardo.com/chuvas-deixam-pontos-de-alagamento-e-danos-no-asfalto-em-cidades-do-abc-paulista/",
+     "publicado_rss": "2026-12-23T01:36:52+00:00",
+     "visto_em": "2026-12-22T23:00:07-03:00",
+     "evidencia": "Entre as cidades que mais chamaram a atenção durante a tarde está Santo André, com diversos registros de alagamentos."
+    },
+    {
+     "titulo": "Temporal causa alagamentos, quedas de árvores e falta de energia no ABC",
+     "veiculo": "Repórter Diário",
+     "url": "https://www.reporterdiario.com.br/noticia/3948668/temporal-causa-alagamentos-quedas-de-arvores-e-falta-de-energia-no-abc/",
+     "publicado_rss": "2026-12-23T00:39:06+00:00",
+     "visto_em": "2026-12-22T22:00:07-03:00",
+     "evidencia": "As fortes chuvas que atingiram o ABC na tarde desta terça-feira (22/12) provocaram alagamentos, quedas de árvores, falta de energia e problemas na circulação de trens."
+    },
+    {
+     "titulo": "Alagamento em Santo André bloqueia vias em diversos pontos",
+     "veiculo": "Portal ABC do ABC",
+     "url": "https://abcdoabc.com.br/alagamento-em-santo-andre-bloqueia-vias/",
+     "publicado_rss": "2026-12-22T23:50:20+00:00",
+     "visto_em": "2026-12-22T21:00:07-03:00",
+     "evidencia": "Um temporal de forte intensidade atingiu o município na tarde desta terça-feira (22/12) e provocou pontos de alagamento em Santo André, gerando transtornos imediatos na mobilidade urbana."
+    }
+   ]
+  },
+  {
    "id": "24b99386d308",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -14838,95 +15054,6 @@
      "publicado_rss": "2026-12-22T13:27:07+00:00",
      "visto_em": "2026-12-22T11:00:07-03:00",
      "evidencia": "Em algumas regiões, o problema já dura mais de uma semana."
-    }
-   ]
-  },
-  {
-   "id": "4dfda71df5a1",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do Rio Ivinhema cobre casas e ponte da MS-141 entre Angélica e Nova Andradina (MS)",
-   "resumo": "O Rio Ivinhema superou a marca da cheia de 2015/16 e continua subindo, segundo o site Iviagora com base no Vale do Ivinhema. Casas às margens estão praticamente cobertas, a ponte de madeira da MS-141 está submersa e animais ficaram ilhados nos telhados.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Angélica",
-   "uf": "MS",
-   "cod_ibge": "5000856",
-   "lat": -22.0624,
-   "lon": -53.8658,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Ivinhema",
-   "data_evento": "2026-12-18",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-18T20:30:06-03:00",
-   "atualizado_em": "2026-12-23T12:34:00-03:00",
-   "outros_locais": [
-    "Nova Andradina"
-   ],
-   "n_fontes": 6,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "PM Ambiental e Bombeiros resgatam gatos e galinhas ilhados pela cheia do Rio Ivinhema",
-     "veiculo": "RCN 67",
-     "url": "https://www.rcn67.com.br/dourados/pm-ambiental-e-bombeiros-resgatam-gatos-e-galinhas-ilhados-pela-cheia-do-rio-ivinhema/",
-     "publicado_rss": "2026-12-23T15:09:25+00:00",
-     "visto_em": "2026-12-23T12:30:08-03:00",
-     "evidencia": "A cheia do Rio Ivinhema mobilizou a Polícia Militar Ambiental e o Corpo de Bombeiros de Nova Andradina, na segunda-feira (21), para resgatar animais ilhados em uma área tomada pela água."
-    },
-    {
-     "titulo": "PMA e Bombeiros resgatam animais ilhados em telhado de residência",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/23/pma-e-bombeiros-resgatam-animais-ilhados-em-telhado-de-residencia.html",
-     "publicado_rss": "2026-12-23T11:09:00+00:00",
-     "visto_em": "2026-12-23T08:30:06-03:00",
-     "evidencia": "Durante a navegação, a equipe constatou que o nível do Rio Ivinhema subiu em comparação à fiscalização anterior."
-    },
-    {
-     "titulo": "PMA e Bombeiros resgatam gatos e galinhas ilhados em telhado de casa alagada no Rio Ivinhema",
-     "veiculo": "MS em Foco",
-     "url": "https://msemfoco.com.br/noticia/7789/pma-e-bombeiros-resgatam-gatos-e-galinhas-ilhados-em-telhado-de-casa-alagada-no-rio-ivinhema",
-     "publicado_rss": "2026-12-22T22:10:00+00:00",
-     "visto_em": "2026-12-22T20:30:07-03:00",
-     "evidencia": "A Polícia Militar Ambiental (PMA) e o Corpo de Bombeiros resgataram três gatos e algumas galinhas que estavam ilhados no telhado de uma residência atingida pela cheia do Rio Ivinhema."
-    },
-    {
-     "titulo": "Rio Ivinhema registra maior enchente da história e supera recorde de 2015/2016",
-     "veiculo": "REDE JOTA FM",
-     "url": "https://www.radiojotafm.com.br/ivinhema/2026/12/21/rio-ivinhema-registra-maior-enchente-da-historia-e-supera-recorde-de-20152016.html",
-     "publicado_rss": "2026-12-21T14:52:54+00:00",
-     "visto_em": "2026-12-21T12:00:05-03:00",
-     "evidencia": "Rio Ivinhema atingiu um nível histórico e já superou a marca registrada na grande enchente de 2015/2016"
-    },
-    {
-     "titulo": "Rio Ivinhema registra a maior enchente da história e supera a marca de 2015/16",
-     "veiculo": "Iviagora",
-     "url": "https://iviagora.com.br/noticia/37423/rio-ivinhema-registra-a-maior-enchente-da-historia-e-supera-a-marca-de-201516",
-     "publicado_rss": "2026-12-21T00:26:28+00:00",
-     "visto_em": "2026-12-20T21:30:06-03:00",
-     "evidencia": "A água já encobriu completamente a ponte de madeira, impossibilitando a travessia de veículos e pedestres."
-    },
-    {
-     "titulo": "Enchente de 2026 no Rio Ivinhema pode superar a histórica cheia de 2016",
-     "veiculo": "Iviagora",
-     "url": "https://iviagora.com.br/noticia/37416/enchente-de-2026-no-rio-ivinhema-pode-superar-a-historica-cheia-de-2016",
-     "publicado_rss": "2026-12-18T23:25:52+00:00",
-     "visto_em": "2026-12-18T20:30:06-03:00",
-     "evidencia": "o nível do rio está a poucos centímetros de ultrapassar a marca registrada naquela época"
     }
    ]
   },
@@ -15941,77 +16068,6 @@
      "publicado_rss": "2026-12-23T09:37:56+00:00",
      "visto_em": "2026-12-23T07:00:05-03:00",
      "evidencia": "O transbordamento foi provocado pelo alto volume de chuvas registrado na região."
-    }
-   ]
-  },
-  {
-   "id": "982af36ec0da",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga vias e bloqueia avenida em Santo André (SP)",
-   "resumo": "Temporal na tarde de 22/12 causou alagamentos na Vila Luzita e na Vila Pires, em Santo André, e bloqueou vias como a Avenida Capitão Mário Toledo de Camargo. A Defesa Civil emitiu alerta severo para a região; o texto não relata vítimas nem desabrigados.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Santo André",
-   "uf": "SP",
-   "cod_ibge": "3547809",
-   "lat": -23.728,
-   "lon": -46.4416,
-   "localizacao": "município",
-   "corpo_hidrico": "piscinão da Avenida Capitão Mário Toledo de Camargo",
-   "data_evento": "2026-12-22",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-22T21:00:07-03:00",
-   "atualizado_em": "2026-12-23T07:05:32-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "CHUVA FORTE PROVOCA ALAGAMENTOS NA REGIÃO DO TERMINAL VILA LUZITA EM SANTO ANDRÉ",
-     "veiculo": "TV São Bernardo",
-     "url": "https://tvsaobernardo.com/chuva-forte-provoca-alagamentos-na-regiao-do-terminal-vila-luzita-em-santo-andre/",
-     "publicado_rss": "2026-12-23T01:09:18+00:00",
-     "visto_em": "2026-12-23T07:00:05-03:00",
-     "evidencia": "Imagens registradas durante a chuva mostram o acúmulo de água nas vias próximas ao terminal."
-    },
-    {
-     "titulo": "CHUVAS DEIXAM PONTOS DE ALAGAMENTO E DANOS NO ASFALTO EM CIDADES DO ABC PAULISTA",
-     "veiculo": "TV São Bernardo",
-     "url": "https://tvsaobernardo.com/chuvas-deixam-pontos-de-alagamento-e-danos-no-asfalto-em-cidades-do-abc-paulista/",
-     "publicado_rss": "2026-12-23T01:36:52+00:00",
-     "visto_em": "2026-12-22T23:00:07-03:00",
-     "evidencia": "Entre as cidades que mais chamaram a atenção durante a tarde está Santo André, com diversos registros de alagamentos."
-    },
-    {
-     "titulo": "Temporal causa alagamentos, quedas de árvores e falta de energia no ABC",
-     "veiculo": "Repórter Diário",
-     "url": "https://www.reporterdiario.com.br/noticia/3948668/temporal-causa-alagamentos-quedas-de-arvores-e-falta-de-energia-no-abc/",
-     "publicado_rss": "2026-12-23T00:39:06+00:00",
-     "visto_em": "2026-12-22T22:00:07-03:00",
-     "evidencia": "As fortes chuvas que atingiram o ABC na tarde desta terça-feira (22/12) provocaram alagamentos, quedas de árvores, falta de energia e problemas na circulação de trens."
-    },
-    {
-     "titulo": "Alagamento em Santo André bloqueia vias em diversos pontos",
-     "veiculo": "Portal ABC do ABC",
-     "url": "https://abcdoabc.com.br/alagamento-em-santo-andre-bloqueia-vias/",
-     "publicado_rss": "2026-12-22T23:50:20+00:00",
-     "visto_em": "2026-12-22T21:00:07-03:00",
-     "evidencia": "Um temporal de forte intensidade atingiu o município na tarde desta terça-feira (22/12) e provocou pontos de alagamento em Santo André, gerando transtornos imediatos na mobilidade urbana."
     }
    ]
   },
@@ -19743,14 +19799,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-14T10:30:06-03:00",
-   "atualizado_em": "2026-12-23T13:05:13-03:00",
+   "atualizado_em": "2026-12-23T13:33:57-03:00",
    "outros_locais": null,
-   "n_fontes": 131,
-   "n_veiculos": 54,
+   "n_fontes": 132,
+   "n_veiculos": 55,
    "fonte_unica": false,
-   "com_evidencia": 130,
-   "com_texto": 121,
+   "com_evidencia": 131,
+   "com_texto": 122,
    "fontes": [
+    {
+     "titulo": "Saiu para salvar vidas e não voltou: voluntário que ajudava vítimas de enchente no MS é encontrado morto em rio; veja vídeo",
+     "veiculo": "Portal CM7",
+     "url": "https://www.cm7brasil.com/noticias/brasil/saiu-para-salvar-vidas-e-nao-voltou-voluntario-que-ajudava-vitimas-de-enchente-no-ms-e-encontrado-morto-em-rio-veja-video/",
+     "publicado_rss": "2026-12-23T16:01:03+00:00",
+     "visto_em": "2026-12-23T13:30:06-03:00",
+     "evidencia": "Anderson Costa Soares de Freitas, conhecido como “Totó”, foi encontrado morto nesta quarta-feira (23), após desaparecer nas águas do Rio Dourados, em Fátima do Sul."
+    },
     {
      "titulo": "Homem ilhado em telhado é resgatado após horas cercado por enchente em Fátima do Sul",
      "veiculo": "Midiamax",
@@ -27820,41 +27884,41 @@
   "aguardando": 54
  },
  "rodada": {
-  "ultima_rodada": "2026-12-23T13:00:07-03:00",
+  "ultima_rodada": "2026-12-23T13:30:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 145,
-   "itens_unicos": 104,
+   "itens_brutos": 144,
+   "itens_unicos": 102,
    "completa": true,
-   "novos": 33,
-   "descartes_filtro": 6
+   "novos": 28,
+   "descartes_filtro": 4
   },
   "triagem": {
    "executada": true,
-   "na_fila": 33,
-   "passaram_passo1": 25,
-   "lidas_passo2": 25,
-   "eventos_extraidos": 23,
-   "eventos_decididos": 5,
-   "fora_do_lote": 2,
-   "espera_lote_s": 64,
+   "na_fila": 28,
+   "passaram_passo1": 14,
+   "lidas_passo2": 14,
+   "eventos_extraidos": 14,
+   "eventos_decididos": 2,
+   "fora_do_lote": 0,
+   "espera_lote_s": 84,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.045487,
-   "chamadas": 31,
+   "custo_rodada_usd": 0.010083,
+   "chamadas": 17,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.011223,
-    "claude-sonnet-5-5": 0.034264
+    "claude-haiku-5-5": 0.007432,
+    "claude-sonnet-5-5": 0.002651
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.3626,
-  "mes_usd": 23.7871,
+  "hoje_usd": 0.3727,
+  "mes_usd": 23.7971,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
