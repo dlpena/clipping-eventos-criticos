@@ -12341,7 +12341,7 @@
   "data_evento": null,
   "indicadores": {
    "mortes": 0,
-   "desaparecidos": 0,
+   "desaparecidos": 2,
    "desabrigados_ou_desalojados": 0,
    "decreto": "nenhum",
    "rompimento_de_barragem": false,
@@ -12351,12 +12351,12 @@
    "abastecimento_interrompido": false,
    "alerta": "nenhum"
   },
-  "gravidade": 4,
+  "gravidade": 5,
   "urgencia": "imediata",
-  "resumo": "Título indica situação crítica no Mato Grosso do Sul, com municípios isolados e famílias desabrigadas, sem detalhes no texto.",
+  "resumo": "Bombeiros buscam dois desaparecidos após chuvas em Mato Grosso do Sul.",
   "titulo": "Governo mobiliza equipes, prepara reparos em rodovias e monitora áreas de risco após chuvas em MS",
   "primeiro_visto_em": "2026-12-12T20:00:05-03:00",
-  "atualizado_em": "2026-12-22T21:04:29-03:00",
+  "atualizado_em": "2026-12-23T07:06:17-03:00",
   "fontes": [
    {
     "id": "1d8073b5ffb4",
@@ -12533,14 +12533,25 @@
     "visto_em": "2026-12-22T21:00:07-03:00",
     "evidencia": "Conforme o último relatório da BPMRv (Batalhão de Polícia Militar Rodoviária), divulgado nesta terça-feira (22), 39 diferentes rodovias estaduais e federais encontram-se interditadas em Mato Grosso do Sul.",
     "tem_texto": false
+   },
+   {
+    "id": "dd54d1f7061b",
+    "titulo": "Bombeiros buscam dois desaparecidos após chuvas em Mato Grosso do Sul",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/jornal-da-globo/video/bombeiros-buscam-dois-desaparecidos-apos-chuvas-em-mato-grosso-do-sul-15357651.ghtml",
+    "publicado_rss": "2026-12-23T03:42:16+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "Bombeiros buscam dois desaparecidos após chuvas em Mato Grosso do Sul",
+    "tem_texto": false
    }
   ],
   "status": "barrado na confirmação",
   "confirmacao": {
-   "em": "2026-12-13T19:04:23-03:00",
+   "em": "2026-12-23T07:06:54-03:00",
    "publicar": false,
-   "motivo": "Os textos não sustentam um evento concreto. A primeira notícia é só um título com rodapé de portais, sem corpo; as outras duas têm apenas o título repetido (texto indisponível). Não há município, data do fato, número de desabrigados nem decreto. O título sobre 'municípios isolados e famílias desabrigadas' é genérico e provavelmente remete a eventos já publicados (calamidades em Porto Murtinho e Miranda). Na dúvida, descarta-se.",
-   "gravidade_primeiro_leitor": 4
+   "motivo": "Os textos não sustentam o fato da ficha. Nenhuma notícia menciona os dois desaparecidos nem bombeiros em buscas. Uma é um agregador sem conteúdo noticioso, outra trata de kit de medicamentos e a terceira está sem texto. Não há data do evento, município ou fato novo específico; o cenário geral das chuvas em MS já está coberto por eventos publicados.",
+   "gravidade_primeiro_leitor": 5
   }
  },
  {
@@ -13966,7 +13977,7 @@
   "resumo": "Chuva forte que começou por volta das 23h de segunda (14) causou duas mortes na capital paulista, entre elas uma mulher arrastada pela água perto de um córrego na Zona Oeste e outra vítima em Pirituba. Duas casas desabaram na Brasilândia e houve alagamentos, inclusive na Rodovia Raposo Tavares.",
   "titulo": "Chuva em São Paulo deixa duas mortes, alagamentos e casas desabadas na Brasilândia",
   "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
-  "atualizado_em": "2026-12-22T23:33:35-03:00",
+  "atualizado_em": "2026-12-23T07:05:25-03:00",
   "fontes": [
    {
     "id": "80aceed088dc",
@@ -19434,6 +19445,50 @@
     "visto_em": "2026-12-22T23:30:05-03:00",
     "evidencia": "foram registrados 19 pontos de alagamento em toda a cidade",
     "tem_texto": true
+   },
+   {
+    "id": "20691a8b7766",
+    "titulo": "São Paulo em Alerta: Calor Recorde de 34,9°C é Superado por Chuvas Intensas, Alagamentos e Apagões na Capital Paulista",
+    "veiculo": "Povo na Rua",
+    "site": "https://povonarua.com.br",
+    "url": "https://povonarua.com.br/sao-paulo-em-alerta-calor-recorde-de-349c-e-superado-por-chuvas-intensas-alagamentos-e-apagoes-na-capital-paulista/",
+    "publicado_rss": "2026-12-23T05:01:52+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "Felizmente, não houve registro de vítimas, desalojados ou desabrigados, e todos os pontos de alagamento já haviam sido normalizados na última atualização do CGE.",
+    "tem_texto": true
+   },
+   {
+    "id": "17399c3ab0a7",
+    "titulo": "Água volta a subir no Jardim Pantanal, bairro já afetado por alagamentos; veja previsão para São Paulo",
+    "veiculo": "CNN Brasil",
+    "site": "https://www.cnnbrasil.com.br",
+    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/agua-volta-a-subir-no-jardim-pantanal-bairro-ja-afetado-por-alagamentos-veja-previsao-para-sao-paulo/",
+    "publicado_rss": "2026-12-23T06:43:31+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "A chuva intensa que atingiu a Região Metropolitana de São Paulo na tarde desta terça-feira (22) provocou novos alagamentos no Jardim Pantanal, no distrito do Jardim Helena, na Zona Leste da capital.",
+    "tem_texto": true
+   },
+   {
+    "id": "17b9b6fe5da3",
+    "titulo": "Tarcísio se manda para os EUA após dizer que não sabe resolver enchentes em SP",
+    "veiculo": "Revista Fórum",
+    "site": "https://revistaforum.com.br",
+    "url": "https://revistaforum.com.br/politica/tarcisio-ferias-enchentes-em-sp/",
+    "publicado_rss": "2026-12-23T09:28:24+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "A Prefeitura de São Paulo cadastrou 1.741 famílias, ou 6.825 pessoas, até segunda-feira (21).",
+    "tem_texto": true
+   },
+   {
+    "id": "160261623666",
+    "titulo": "Toda a cidade de São Paulo entra em estado de atenção para alagamentos",
+    "veiculo": "Itamaraju Notícias",
+    "site": "https://itamarajunoticias.com.br",
+    "url": "https://itamarajunoticias.com.br/editorial/entretenimento/toda-a-cidade-de-sao-paulo-entra-em-estado-de-atencao-para-alagamentos/",
+    "publicado_rss": "2026-12-23T03:33:32+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "São Miguel Paulista, na zona leste de São Paulo, segue há pelo menos cinco dias em estado de alerta para alagamentos, por causa das cheias no Jardim Pantanal.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -19478,7 +19533,7 @@
   "resumo": "Temporal entre a noite de 14/12 e a madrugada de 15/12 fez o Rio Tietê chegar a 4,10 m e transbordar em Mogi das Cruzes, além de córregos, com alagamentos em bairros e queda de muros de duas escolas. Poá também registrou alagamentos, e a Prefeitura mobilizou força-tarefa e Assistência Social para atender famílias na Ponte Grande e na Vila Estação.",
   "titulo": "Rio Tietê transborda e alaga bairros em Mogi das Cruzes e Poá (SP)",
   "primeiro_visto_em": "2026-12-15T09:00:07-03:00",
-  "atualizado_em": "2026-12-22T20:04:45-03:00",
+  "atualizado_em": "2026-12-23T07:04:37-03:00",
   "fontes": [
    {
     "id": "f7a0070ab252",
@@ -20843,6 +20898,17 @@
     "visto_em": "2026-12-22T20:00:07-03:00",
     "evidencia": "A Prefeitura de Mogi das Cruzes iniciou, na manhã desta terça-feira (22), um mutirão de limpeza e recuperação das áreas atingidas pelo extravasamento do Rio Tietê.",
     "tem_texto": false
+   },
+   {
+    "id": "9fde7c045b4a",
+    "titulo": "São Paulo instala bombas para reduzir risco de enchentes no Rio Tietê",
+    "veiculo": "Brasil 61",
+    "site": "https://brasil61.com",
+    "url": "https://brasil61.com/n/sao-paulo-instala-bombas-para-reduzir-risco-de-enchentes-no-rio-tiete-bras2617674",
+    "publicado_rss": "2026-12-23T07:00:00+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "Em Mogi das Cruzes, o governo estadual iniciou a execução de um projeto para direcionar a água das áreas inundadas para cavas, que são grandes depressões no terreno.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -20887,7 +20953,7 @@
   "resumo": "Chuvas desde quarta (16) causaram alagamentos e deslizamentos em Guarulhos, onde cerca de 20 famílias (80 pessoas) ficaram desalojadas. A Defesa Civil estadual contabiliza 2.094 desalojados e 49 desabrigados no estado até a manhã de quinta (17).",
   "titulo": "Chuvas alagam bairros de Guarulhos e deixam desalojados em SP",
   "primeiro_visto_em": "2026-12-15T09:30:06-03:00",
-  "atualizado_em": "2026-12-22T13:04:32-03:00",
+  "atualizado_em": "2026-12-23T07:04:56-03:00",
   "fontes": [
    {
     "id": "c08cfd9e8ff5",
@@ -21140,6 +21206,17 @@
     "publicado_rss": "2026-12-22T15:29:00+00:00",
     "visto_em": "2026-12-22T13:00:05-03:00",
     "evidencia": "Sabesp mobilizou equipes, caminhões de sucção e bombas de drenagem para auxiliar municípios do Alto Tietê atingidos pelas fortes chuvas.",
+    "tem_texto": true
+   },
+   {
+    "id": "8606f320f89a",
+    "titulo": "Tarcísio diz ser humildade reconhecer dificuldades em São Paulo com as enchentes",
+    "veiculo": "Novo Momento",
+    "site": "https://novomomento.com.br",
+    "url": "https://novomomento.com.br/tarcisio-diz-humildade-reconhecer-dificuldades/",
+    "publicado_rss": "2026-12-23T09:40:15+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "Apesar dos investimentos milionários, famílias continuam perdendo móveis, deixando suas casas e contabilizando prejuízos a cada nova enchente.",
     "tem_texto": true
    }
   ],
@@ -24592,8 +24669,8 @@
   "data_evento": "2026-12-16",
   "indicadores": {
    "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
+   "desaparecidos": 4,
+   "desabrigados_ou_desalojados": 400,
    "decreto": "situacao_de_emergencia",
    "rompimento_de_barragem": false,
    "risco_de_rompimento": false,
@@ -24603,11 +24680,11 @@
    "alerta": "nenhum"
   },
   "gravidade": 4,
-  "urgencia": "imediata",
-  "resumo": "A cheia do Rio Iguatemi inundou tanques de piscicultura e lavouras de arroz em Mundo Novo, com prejuízo preliminar de R$ 34,4 milhões só com peixes, e o rio continua subindo. A prefeita decretou situação de emergência por 180 dias (decreto de 15/12).",
-  "titulo": "Cheia do Rio Iguatemi inunda tanques e lavouras e leva Mundo Novo (MS) à emergência",
+  "urgencia": "dias",
+  "resumo": "A prefeita de Mundo Novo decretou situação de emergência por 180 dias após a cheia do Rio Iguatemi, que continuava subindo em 17/12 e inundou tanques de piscicultura e lavouras. A prefeitura estima prejuízo preliminar de R$ 34,4 milhões em peixes, além de danos a estradas e pontes.",
+  "titulo": "Cheia do Rio Iguatemi leva Mundo Novo (MS) a decretar situação de emergência",
   "primeiro_visto_em": "2026-12-17T16:30:07-03:00",
-  "atualizado_em": "2026-12-22T15:05:04-03:00",
+  "atualizado_em": "2026-12-23T07:05:01-03:00",
   "fontes": [
    {
     "id": "31efba2eac0e",
@@ -24685,14 +24762,25 @@
     "visto_em": "2026-12-22T15:00:06-03:00",
     "evidencia": "A prefeita Rosária de Fátima Ivantes Lucca Andrade (PSDB) decretou situação de emergência por 180 dias nas áreas urbanas e rurais atingidas pelas chuvas, por meio do decreto nº 4.997/2026, publicado no Diário Oficial do Município na terça-feira (15).",
     "tem_texto": true
+   },
+   {
+    "id": "91cf23da03a2",
+    "titulo": "43 pontos de rodovias de MS estão interditados, 29 com bloqueio total",
+    "veiculo": "PIRANOT",
+    "site": "https://www.piranot.com.br",
+    "url": "https://www.piranot.com.br/2026/12/23/noticias/brasil/43-pontos-rodovias-ms-estao-interditados/",
+    "publicado_rss": "2026-12-23T06:59:22+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "A cheia do Rio Iguatemi levou mais de 4 mil toneladas de peixes de criação em Mundo Novo, no extremo sul de Mato Grosso do Sul, na divisa com o Paraná.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-17T16:36:01-03:00",
+   "em": "2026-12-23T07:06:37-03:00",
    "publicar": true,
-   "motivo": "O texto sustenta uma cheia real e em curso do Rio Iguatemi em Mundo Novo (MS), com o rio ainda subindo e decreto de situação de emergência de 15/12, dentro das últimas 72 horas. É um evento distinto dos já publicados: o item 10 trata da ponte da MS-180 em Iguatemi, em outro município.",
-   "gravidade_primeiro_leitor": 4
+   "motivo": "Os textos sustentam cheia real do Rio Iguatemi em Mundo Novo (MS), com decreto nº 4.997/2026 de emergência por 180 dias publicado em 15/12 e o rio ainda subindo em 17/12. O evento tem menos de 72 horas só de forma marginal, mas há desdobramentos em 18-20/12 e a cheia segue em curso. A ficha do primeiro leitor exagera: não há desaparecidos, mortes nem 400 desalojados nos textos. A gravidade correta é 4, pela situação de emergência decretada. Não é o mesmo evento de nenhum item da lista, pois o decreto de Mundo Novo e a cheia do Iguatemi são acontecimentos próprios.",
+   "gravidade_primeiro_leitor": 5
   }
  },
  {
@@ -26537,7 +26625,7 @@
   "resumo": "A Defesa Civil de MS informou em 21/12 que 41 municípios (51,9% do Estado) estão em emergência ou calamidade e que há 39 pontos de interdição em rodovias. Até o momento não há mortes ligadas diretamente ao desastre, e a população foi orientada a adiar viagens.",
   "titulo": "41 municípios de MS em emergência ou calamidade após chuvas históricas",
   "primeiro_visto_em": "2026-12-18T16:30:07-03:00",
-  "atualizado_em": "2026-12-22T16:36:55-03:00",
+  "atualizado_em": "2026-12-23T07:08:19-03:00",
   "fontes": [
    {
     "id": "aed95c2f2a14",
@@ -26626,6 +26714,61 @@
     "visto_em": "2026-12-22T16:30:07-03:00",
     "evidencia": "Conforme balanço divulgado pelo Governo do Estado em 21 de dezembro, 75 municípios registraram danos provocados pelas chuvas e 40 já tinham decretos de emergência ou calamidade pública.",
     "tem_texto": true
+   },
+   {
+    "id": "57bd91098336",
+    "titulo": "Com metade de MS em emergência, Riedel diz que trabalho seguirá no Natal",
+    "veiculo": "Campo Grande News",
+    "site": "https://www.campograndenews.com.br",
+    "url": "https://www.campograndenews.com.br/politica/com-metade-de-ms-em-emergencia-riedel-diz-que-trabalho-seguira-no-natal",
+    "publicado_rss": "2026-12-21T14:30:00+00:00",
+    "visto_em": "2026-12-21T11:30:06-03:00",
+    "evidencia": "Somente em Ponta Porã, conforme o governador, são 83 famílias desalojadas.",
+    "tem_texto": true
+   },
+   {
+    "id": "01d363a8cb4c",
+    "titulo": "Riedel garante continuidade dos trabalhos no Natal para socorrer municípios atingidos pelas chuvas",
+    "veiculo": "Folha MS",
+    "site": "https://folhams.com.br",
+    "url": "https://folhams.com.br/2026/12/21/riedel-mobilizacao-chuvas-ms-natal-2026/",
+    "publicado_rss": "2026-12-21T15:30:44+00:00",
+    "visto_em": "2026-12-21T13:00:05-03:00",
+    "evidencia": "Ponta Porã registrou aproximadamente 270 milímetros de chuva em dois dias e contabiliza 83 famílias desalojadas, conforme relatou Riedel.",
+    "tem_texto": true
+   },
+   {
+    "id": "b6c7de43b048",
+    "titulo": "Brasil: chuvas isolam 44 municípios de Mato Grosso do Sul e deixam 353 desabrigados",
+    "veiculo": "Prensa Mercosur",
+    "site": "https://prensamercosur.org",
+    "url": "https://prensamercosur.org/2026/12/21/brasil-chuvas-isolam-44-municipios-de-mato-grosso-do-sul-e-deixam-353-desabrigados/",
+    "publicado_rss": "2026-12-21T17:13:15+00:00",
+    "visto_em": "2026-12-21T14:30:05-03:00",
+    "evidencia": "O Governo de Mato Grosso do Sul decretou situação de emergência por 180 dias nas áreas atingidas.",
+    "tem_texto": true
+   },
+   {
+    "id": "acd3243fb10a",
+    "titulo": "Riedel cumpre agenda em Ponta Porã nesta quarta-feira para avaliar estragos das chuvas",
+    "veiculo": "MS em Foco",
+    "site": "https://msemfoco.com.br",
+    "url": "https://msemfoco.com.br/noticia/7796/riedel-cumpre-agenda-em-ponta-pora-nesta-quarta-feira-para-avaliar-estragos-das-chuvas",
+    "publicado_rss": "2026-12-23T08:57:00+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "tratar da situação de emergência e calamidade pública provocada pelas fortes chuvas dos últimos dias em municípios sul-mato-grossenses",
+    "tem_texto": true
+   },
+   {
+    "id": "0a51428c9692",
+    "titulo": "Ivinhema e mais oito cidades, trabalhadores podem solicitar o saque FGTS",
+    "veiculo": "Iviagora",
+    "site": "https://iviagora.com.br",
+    "url": "https://iviagora.com.br/noticia/37432/ivinhema-e-mais-oito-cidades-trabalhadores-podem-solicitar-o-saque-fgts",
+    "publicado_rss": "2026-12-23T02:42:44+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "Mato Grosso do Sul soma, nesta terça-feira (22), 42 municípios em situação de emergência ou estado de calamidade pública em decorrência dos desastres naturais provocados pelas chuvas dos últimos meses.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -26640,10 +26783,14 @@
    "decreto|MS|rio dourados; rio parana; rio apa",
    "decreto|MS|rio amambai",
    "cheia|MS|rio apa, rio dourados, rio paraguai",
-   "cheia|5007901"
+   "cheia|5007901",
+   "decreto|5006606",
+   "decreto|5004700"
   ],
   "outros_locais": [
-   "Sidrolândia"
+   "Sidrolândia",
+   "Ponta Porã",
+   "Ivinhema"
   ]
  },
  {
@@ -28604,58 +28751,6 @@
    "em": "2026-12-19T21:03:55-03:00",
    "publicar": true,
    "motivo": "O texto descreve fato real e atual (19/12/2026, no Paraná): chuvas fortes com transbordamento de rios e córregos e seis interdições de rodovias estaduais pelo DER/PR. É um evento de enxurrada/alagamento com impacto local. Já há eventos publicados sobre os mesmos transbordamentos (Borrazópolis, Kaloré, Grandes Rios), mas esta notícia consolida o balanço regional de interdições do dia.",
-   "gravidade_primeiro_leitor": 3
-  }
- },
- {
-  "id": "0ebc6541ac0a",
-  "chave": "cheia|PR|rio guaimbe; rio bom; corrego em sao joao do ivai",
-  "secao": "agua_barragens",
-  "tipo_evento": "cheia_inundacao",
-  "municipio": null,
-  "uf": "PR",
-  "cod_ibge": null,
-  "lat": -24.3857,
-  "lon": -51.8747,
-  "localizacao": "aproximada (UF)",
-  "corpo_hidrico": "Rio Guaimbê; Rio Bom; córrego em São João do Ivaí",
-  "data_evento": null,
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
-   "decreto": "nenhum",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": false,
-   "alerta": "aviso_meteorologico"
-  },
-  "gravidade": 3,
-  "urgencia": "imediata",
-  "resumo": "O DER/PR contabiliza 25 trechos bloqueados por alagamentos, quedas de pontes e erosões, 18 totalmente interditados e sete em meia pista, sobretudo no Noroeste. Três interdições recentes decorrem de cheias do Rio Guaimbê (PR-466, Porto Ubá), do Rio Bom (PR-466, entre Kaloré e Borrazópolis) e de um córrego em São João do Ivaí (PR-650).",
-  "titulo": "Chuvas e cheias bloqueiam 25 trechos de rodovias estaduais no Paraná",
-  "primeiro_visto_em": "2026-12-20T07:00:07-03:00",
-  "atualizado_em": "2026-12-20T07:04:01-03:00",
-  "fontes": [
-   {
-    "id": "e4073377d9ad",
-    "titulo": "Rodovias do Paraná têm bloqueios por chuvas e obras",
-    "veiculo": "Agora Litoral",
-    "site": "https://agoralitoral.com.br",
-    "url": "https://agoralitoral.com.br/2026/12/20/vai-pegar-a-estrada-confira-bloqueios-e-obras-nas-rodovias-do-parana/",
-    "publicado_rss": "2026-12-20T09:05:31+00:00",
-    "visto_em": "2026-12-20T07:00:07-03:00",
-    "evidencia": "As intensas precipitações que atingiram o território paranaense provocaram alagamentos, crateras, quedas de pontes e erosões, resultando em 25 trechos bloqueados sob responsabilidade estadual.",
-    "tem_texto": true
-   }
-  ],
-  "status": "publicado",
-  "confirmacao": {
-   "em": "2026-12-20T07:04:53-03:00",
-   "publicar": true,
-   "motivo": "O texto descreve como ocorridos alagamentos, quedas de pontes, erosões e transbordamentos (Rio Guaimbê, Rio Bom, córrego em São João do Ivaí) que bloqueiam 25 trechos de rodovias estaduais no Paraná, com interrupções recentes. É um fato real, atual e no Brasil. O impacto é local e viário, sem mortes nem desabrigados, então gravidade 3. O evento é distinto dos já publicados: o 5 é o boletim do BPRv de 18/12 com 15 trechos, e os 13 e 12 tratam de Guaimbê e Rio Bom isoladamente. Por isso é um balanço consolidado novo e não igual a nenhum deles.",
    "gravidade_primeiro_leitor": 3
   }
  },
@@ -33986,8 +34081,8 @@
   "indicadores": {
    "mortes": 0,
    "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 83,
-   "decreto": "situacao_de_emergencia",
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "calamidade_publica",
    "rompimento_de_barragem": false,
    "risco_de_rompimento": false,
    "evacuacao": false,
@@ -33995,12 +34090,12 @@
    "abastecimento_interrompido": false,
    "alerta": "nenhum"
   },
-  "gravidade": 4,
+  "gravidade": 5,
   "urgencia": "imediata",
-  "resumo": "O governador Eduardo Riedel diz que mais da metade dos municípios de MS (41 de 79) está em emergência ou calamidade por causa das chuvas, e 65 registraram danos. Em Ponta Porã, onde choveu cerca de 270 mm em dois dias, são 83 famílias desalojadas, e 39 pontos de rodovias seguem interditados.",
+  "resumo": "Chuvas intensas em Mato Grosso do Sul levaram dezenas de municípios a decretar situação de emergência ou calamidade pública, com bloqueios em rodovias; o governador visita Ponta Porã para vistoria aérea.",
   "titulo": "Chuvas levam 41 municípios de MS à emergência e deixam 83 famílias desalojadas em Ponta Porã",
   "primeiro_visto_em": "2026-12-21T11:30:06-03:00",
-  "atualizado_em": "2026-12-21T14:34:15-03:00",
+  "atualizado_em": "2026-12-23T07:06:13-03:00",
   "fontes": [
    {
     "id": "57bd91098336",
@@ -34034,14 +34129,25 @@
     "visto_em": "2026-12-21T14:30:05-03:00",
     "evidencia": "O Governo de Mato Grosso do Sul decretou situação de emergência por 180 dias nas áreas atingidas.",
     "tem_texto": true
+   },
+   {
+    "id": "acd3243fb10a",
+    "titulo": "Riedel cumpre agenda em Ponta Porã nesta quarta-feira para avaliar estragos das chuvas",
+    "veiculo": "MS em Foco",
+    "site": "https://msemfoco.com.br",
+    "url": "https://msemfoco.com.br/noticia/7796/riedel-cumpre-agenda-em-ponta-pora-nesta-quarta-feira-para-avaliar-estragos-das-chuvas",
+    "publicado_rss": "2026-12-23T08:57:00+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "tratar da situação de emergência e calamidade pública provocada pelas fortes chuvas dos últimos dias em municípios sul-mato-grossenses",
+    "tem_texto": true
    }
   ],
-  "status": "publicado",
+  "status": "fundido em cf4c7c08dfd8",
   "confirmacao": {
-   "em": "2026-12-21T11:36:23-03:00",
+   "em": "2026-12-23T07:06:50-03:00",
    "publicar": true,
-   "motivo": "O texto relata fato real e atual em MS: chuvas extremas, 41 municípios (51,9%) com emergência ou calamidade, 83 famílias desalojadas em Ponta Porã e 39 pontos de rodovias interditados, em 21/12/2026. Trata-se de um balanço estadual de evento em curso, não de uma retrospectiva. O corpo hídrico informado pelo primeiro leitor (Rio Paraguai) não se aplica a Ponta Porã, mas isso não invalida o evento. É um novo balanço, com chuvas do fim de semana de 19 e 20/12, e não repete nenhum dos eventos já publicados.",
-   "gravidade_primeiro_leitor": 4
+   "motivo": "Os textos sustentam evento real e atual (21/12/2026) no Brasil: chuvas em MS com 41 municípios em emergência ou calamidade, 39 pontos de rodovias interditados e 83 famílias desalojadas em Ponta Porã. A ficha traz decreto de calamidade em Ponta Porã e Rio Paraguai, mas os textos não dizem isso; o que há é o balanço estadual. O fato coincide com o evento 9 (balanço de 41 municípios em emergência ou calamidade), já publicado.",
+   "gravidade_primeiro_leitor": 5
   }
  },
  {
@@ -35461,12 +35567,12 @@
    "abastecimento_interrompido": false,
    "alerta": "nenhum"
   },
-  "gravidade": 3,
+  "gravidade": 5,
   "urgencia": "imediata",
-  "resumo": "Deslizamento de terra atinge trilhos na Grande São Paulo e interrompe a circulação de trens da Linha 7-Rubi.",
+  "resumo": "Deslizamento de terra deixou pessoas soterradas em São Paulo, sem detalhes de local ou vítimas no texto disponível.",
   "titulo": "Grande SP: deslizamento de terra atinge trilhos e interrompe trânsito de trens da Linha 7-Rubi",
   "primeiro_visto_em": "2026-12-21T16:30:06-03:00",
-  "atualizado_em": "2026-12-21T16:35:18-03:00",
+  "atualizado_em": "2026-12-23T07:05:56-03:00",
   "fontes": [
    {
     "id": "62346587bd4e",
@@ -35478,10 +35584,26 @@
     "visto_em": "2026-12-21T16:30:06-03:00",
     "evidencia": "Grande SP: deslizamento de terra atinge trilhos e interrompe trânsito de trens da Linha 7-Rubi",
     "tem_texto": false
+   },
+   {
+    "id": "7305336f4a19",
+    "titulo": "Deslizamento de terra deixa soterrados em SP",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/globonews/jornal-globonews/video/deslizamento-de-terra-deixa-soterrados-em-sp-15357697.ghtml",
+    "publicado_rss": "2026-12-23T09:17:06+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "Deslizamento de terra deixa soterrados em SP",
+    "tem_texto": false
    }
   ],
-  "status": "aguardando segunda fonte",
-  "confirmacao": null
+  "status": "barrado na confirmação",
+  "confirmacao": {
+   "em": "2026-12-23T07:06:41-03:00",
+   "publicar": false,
+   "motivo": "Os textos são insuficientes e podem tratar de eventos distintos: o BOL (21/12) relata só um deslizamento que interrompeu trens da Linha 7-Rubi, sem texto e sem vítimas. O G1 (23/12) cita soterrados e bombeiros em Franco da Rocha, sem confirmar número de vítimas, data do deslizamento ou ligação com o caso do BOL. A gravidade 5 da ficha (soterrados) não é sustentada pelos textos. Na dúvida, não publicar.",
+   "gravidade_primeiro_leitor": 5
+  }
  },
  {
   "id": "33fe4f11ebab",
@@ -43271,7 +43393,7 @@
   "resumo": "Temporal na tarde de 22/12 causou alagamentos na Vila Luzita e na Vila Pires, em Santo André, e bloqueou vias como a Avenida Capitão Mário Toledo de Camargo. A Defesa Civil emitiu alerta severo para a região; o texto não relata vítimas nem desabrigados.",
   "titulo": "Temporal alaga vias e bloqueia avenida em Santo André (SP)",
   "primeiro_visto_em": "2026-12-22T21:00:07-03:00",
-  "atualizado_em": "2026-12-22T23:05:49-03:00",
+  "atualizado_em": "2026-12-23T07:05:32-03:00",
   "fontes": [
    {
     "id": "729ee64a0e30",
@@ -43304,6 +43426,17 @@
     "publicado_rss": "2026-12-23T01:36:52+00:00",
     "visto_em": "2026-12-22T23:00:07-03:00",
     "evidencia": "Entre as cidades que mais chamaram a atenção durante a tarde está Santo André, com diversos registros de alagamentos.",
+    "tem_texto": true
+   },
+   {
+    "id": "9a45f59a2468",
+    "titulo": "CHUVA FORTE PROVOCA ALAGAMENTOS NA REGIÃO DO TERMINAL VILA LUZITA EM SANTO ANDRÉ",
+    "veiculo": "TV São Bernardo",
+    "site": "https://tvsaobernardo.com",
+    "url": "https://tvsaobernardo.com/chuva-forte-provoca-alagamentos-na-regiao-do-terminal-vila-luzita-em-santo-andre/",
+    "publicado_rss": "2026-12-23T01:09:18+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "Imagens registradas durante a chuva mostram o acúmulo de água nas vias próximas ao terminal.",
     "tem_texto": true
    }
   ],
@@ -43860,6 +43993,288 @@
    "publicar": true,
    "motivo": "O texto relata fato em curso: reservatórios de água tratada da Grande Vitória em nível crítico, com consumo dobrado, e a Cesan reconhece que a produção não dá conta. Há o risco de desabastecimento, mas sem interrupção generalizada comprovada ainda. É um evento distinto do nº 3, que trata de bairros específicos sem água há dias, e portanto não é o mesmo acontecimento. A data no RSS é 23/12, um dia depois de hoje, mas o fato (consumo dobrado desde o fim de semana) é recente.",
    "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "54ee3468d18b",
+  "chave": "cheia|sem-local|eabc69d68c07",
+  "secao": "agua_barragens",
+  "tipo_evento": "cheia_inundacao",
+  "municipio": "Guaçuí",
+  "uf": null,
+  "cod_ibge": null,
+  "lat": null,
+  "lon": null,
+  "localizacao": "sem localização",
+  "corpo_hidrico": "curso d'água próximo à rodovia",
+  "data_evento": null,
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "O transbordamento de um curso d'água após chuvas intensas danificou o aterro e fez o asfalto ceder no km 116 da BR-482, em Guaçuí. O Dnit interditou totalmente o trecho até Dores do Rio Preto e mantém equipes avaliando os danos.",
+  "titulo": "BR-482 é interditada em Guaçuí após transbordamento de curso d'água",
+  "primeiro_visto_em": "2026-12-23T07:00:05-03:00",
+  "atualizado_em": "2026-12-23T07:05:40-03:00",
+  "fontes": [
+   {
+    "id": "eabc69d68c07",
+    "titulo": "BR-482 é totalmente interditada após asfalto ceder em Guaçuí",
+    "veiculo": "diaadiaes.com.br",
+    "site": "https://diaadiaes.com.br",
+    "url": "https://diaadiaes.com.br/br-482-e-totalmente-interditada-apos-asfalto-ceder-em-guacui/",
+    "publicado_rss": "2026-12-23T09:37:56+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "O transbordamento foi provocado pelo alto volume de chuvas registrado na região.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-23T07:08:19-03:00",
+   "publicar": true,
+   "motivo": "O texto descreve fato real e atual (RSS de 23/12/2026): transbordamento de curso d'água por chuvas intensas danificou o aterro e o asfalto da BR-482 em Guaçuí (ES), com interdição total pelo Dnit. É cheia com impacto local concreto, sem vítimas, decreto ou desabrigados, o que sustenta gravidade 3.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "10dff75cb835",
+  "chave": "agua|RJ|",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": null,
+  "uf": "RJ",
+  "cod_ibge": null,
+  "lat": -22.2764,
+  "lon": -42.824,
+  "localizacao": "aproximada (UF)",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-23",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Diversas localidades fluminenses seguem sem abastecimento regularizado após os temporais de 19/12, por falhas de energia em estações de tratamento e bombeamento e reparos emergenciais. As concessionárias estimam normalização em até 24 a 72 horas após os serviços.",
+  "titulo": "Abastecimento de água segue irregular em cidades do RJ após temporais",
+  "primeiro_visto_em": "2026-12-23T07:00:05-03:00",
+  "atualizado_em": "2026-12-23T07:05:47-03:00",
+  "fontes": [
+   {
+    "id": "a4577a644060",
+    "titulo": "Abastecimento de água segue irregular em cidades fluminenses às vésperas do Natal",
+    "veiculo": "EcoSerrano",
+    "site": "https://ecoserrano.com.br",
+    "url": "https://ecoserrano.com.br/falta-de-agua-rio-de-janeiro-comunicados-23-dezembro/",
+    "publicado_rss": "2026-12-23T09:22:59+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "A falta de água no Rio de Janeiro ainda mantém comunicados vigentes nesta quarta-feira, 23 de dezembro de 2026, porque diversas localidades seguem sem abastecimento regularizado após os temporais do fim de semana e intervenções operacionais.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-23T07:08:19-03:00",
+   "publicar": true,
+   "motivo": "O texto descreve falta de água em curso em várias localidades do RJ, com paralisações de ETAs por falta de energia após os temporais de 19/12, e o fato está dentro das últimas 72 horas. Fonte única e impacto disperso (bairros e ruas), sem número de afetados: gravidade 3, não 4. O evento é distinto dos publicados, que tratam de alagamentos, deslizamentos e protestos por falta de luz.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "2734cab6e0c5",
+  "chave": "barragem|3530607",
+  "secao": "agua_barragens",
+  "tipo_evento": "barragem",
+  "municipio": "Mogi das Cruzes",
+  "uf": "SP",
+  "cod_ibge": "3530607",
+  "lat": -23.5696,
+  "lon": -46.1861,
+  "localizacao": "município",
+  "corpo_hidrico": "Barragem da Penha",
+  "data_evento": "2026-12-23",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Abertura de comportas da Barragem da Penha pela SP Águas em Mogi das Cruzes aumentou a vazão e o volume acumulado nas ruas da Ponte Grande.",
+  "titulo": "SP Águas abre comportas da Barragem da Penha",
+  "primeiro_visto_em": "2026-12-23T07:00:05-03:00",
+  "atualizado_em": "2026-12-23T07:05:52-03:00",
+  "fontes": [
+   {
+    "id": "ea12a04ac6f5",
+    "titulo": "SP Águas abre comportas da Barragem da Penha",
+    "veiculo": "avozdocampo",
+    "site": "https://avozdocampo.com",
+    "url": "https://avozdocampo.com/brasil/sp-aguas-abre-comportas-da-barragem-da-penha/",
+    "publicado_rss": "2026-12-23T03:00:24+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "Moradores da Ponte Grande, em Mogi das Cruzes, perceberam maior vazão do volume acumulado nas ruas.",
+    "tem_texto": true
+   }
+  ],
+  "status": "barrado na confirmação",
+  "confirmacao": {
+   "em": "2026-12-23T07:08:19-03:00",
+   "publicar": false,
+   "motivo": "O texto é muito curto e vago: diz só que moradores da Ponte Grande perceberam maior vazão do volume acumulado nas ruas após a abertura das comportas. Não informa alagamento com impacto, desabrigados, alerta, risco nem data do fato (matéria reproduzida de outro veículo, sem atualização garantida). O texto não sustenta com segurança um impacto a jusante nem um evento atual. Na dúvida, descarta-se.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "be79ca760822",
+  "chave": "deslizamento|3516408",
+  "secao": "desastres",
+  "tipo_evento": "deslizamento",
+  "municipio": "Franco da Rocha",
+  "uf": "SP",
+  "cod_ibge": "3516408",
+  "lat": -23.3142,
+  "lon": -46.7358,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-23",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 5,
+  "urgencia": "imediata",
+  "resumo": "Um prédio residencial de três pavimentos desabou após deslizamento de terra na Rua Hipólito Soares, em Franco da Rocha. Uma adolescente de 17 anos foi resgatada consciente e informou que outras três pessoas seguem soterradas; os Bombeiros continuam as buscas.",
+  "titulo": "Prédio desaba após deslizamento de terra em Franco da Rocha (SP); Bombeiros buscam soterrados",
+  "primeiro_visto_em": "2026-12-23T07:00:05-03:00",
+  "atualizado_em": "2026-12-23T07:06:08-03:00",
+  "fontes": [
+   {
+    "id": "40d1ef676f39",
+    "titulo": "Deslizamento de terra soterra pessoas em Franco da Rocha (SP)",
+    "veiculo": "UOL Notícias",
+    "site": "https://noticias.uol.com.br",
+    "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/deslizamento-de-terra-soterra-pessoas-em-franco-da-rocha-sp.ghtm",
+    "publicado_rss": "2026-12-23T09:38:28+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "Deslizamento de terra soterra pessoas em Franco da Rocha (SP) UOL Notícias",
+    "tem_texto": false
+   },
+   {
+    "id": "2d6bb13fcfbb",
+    "titulo": "Prédio residencial desaba em Franco da Rocha, na Grande SP, após deslizamento de terra; família de quatro pessoas dormia no imóvel",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/construcao-desaba-em-franco-da-rocha-na-grande-sp-e-bombeiros-buscam-vitimas-em-escombros.ghtml",
+    "publicado_rss": "2026-12-23T09:20:04+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "O Corpo de Bombeiros afirmou que a jovem de 17 anos resgatada informou que havia mais três pessoas soterradas.",
+    "tem_texto": true
+   },
+   {
+    "id": "87d8c24b8efc",
+    "titulo": "Bombeiros procuram por vítimas após deslizamento de terra em Franco da Rocha, Grande SP",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/sp/sao-paulo/bom-dia-sp/video/bombeiros-procuram-por-vitimas-apos-deslizamento-de-terra-em-franco-da-rocha-grande-sp-15357699.ghtml",
+    "publicado_rss": "2026-12-23T09:23:51+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "Bombeiros procuram por vítimas após deslizamento de terra em Franco da Rocha, Grande SP",
+    "tem_texto": false
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-23T07:06:44-03:00",
+   "publicar": true,
+   "motivo": "O G1 descreve fato real e em curso em 23/12/2026 em Franco da Rocha (SP): prédio desabou após deslizamento, com pessoas soterradas e buscas dos Bombeiros. Há risco de mortes, mas ainda sem confirmação; gravidade 5 pelos soterrados e possíveis desaparecidos. Nenhum evento publicado trata deste acontecimento.",
+   "gravidade_primeiro_leitor": 5
+  }
+ },
+ {
+  "id": "3471c895df61",
+  "chave": "decreto|5004700",
+  "secao": "desastres",
+  "tipo_evento": "decreto_emergencia_calamidade",
+  "municipio": "Ivinhema",
+  "uf": "MS",
+  "cod_ibge": "5004700",
+  "lat": -22.3715,
+  "lon": -53.7991,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-22",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "situacao_de_emergencia",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "dias",
+  "resumo": "Mato Grosso do Sul tem 42 municípios em situação de emergência ou calamidade por chuvas, e nove deles, incluindo Ivinhema, liberam saque do FGTS para atingidos.",
+  "titulo": "Ivinhema e mais oito cidades, trabalhadores podem solicitar o saque FGTS",
+  "primeiro_visto_em": "2026-12-23T07:00:05-03:00",
+  "atualizado_em": "2026-12-23T07:06:28-03:00",
+  "fontes": [
+   {
+    "id": "0a51428c9692",
+    "titulo": "Ivinhema e mais oito cidades, trabalhadores podem solicitar o saque FGTS",
+    "veiculo": "Iviagora",
+    "site": "https://iviagora.com.br",
+    "url": "https://iviagora.com.br/noticia/37432/ivinhema-e-mais-oito-cidades-trabalhadores-podem-solicitar-o-saque-fgts",
+    "publicado_rss": "2026-12-23T02:42:44+00:00",
+    "visto_em": "2026-12-23T07:00:05-03:00",
+    "evidencia": "Mato Grosso do Sul soma, nesta terça-feira (22), 42 municípios em situação de emergência ou estado de calamidade pública em decorrência dos desastres naturais provocados pelas chuvas dos últimos meses.",
+    "tem_texto": true
+   }
+  ],
+  "status": "fundido em cf4c7c08dfd8",
+  "confirmacao": {
+   "em": "2026-12-23T07:08:19-03:00",
+   "publicar": true,
+   "motivo": "O texto informa que em 22/12 MS soma 42 municípios em emergência ou calamidade por chuvas, com saque-calamidade do FGTS liberado em nove cidades, incluindo Ivinhema. O fato é atual, no Brasil e enquadra-se em desastres. É um balanço estadual que atualiza o evento já publicado (nº 9) e não um acontecimento novo.",
+   "gravidade_primeiro_leitor": 4
   }
  }
 ]
