@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T10:35:26-03:00",
+ "gerado_em": "2026-12-24T11:08:18-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -8,73 +8,472 @@
  },
  "eventos": [
   {
-   "id": "9805fd582569",
-   "secao": "agua_barragens",
-   "tipo_evento": "barragem",
-   "titulo": "Barragem da UHE São João rompe em Ponta Porã (MS) e agrava cheia do Rio Dourados",
-   "resumo": "A barragem da UHE São João, em Ponta Porã, rompeu e agravou a cheia do Rio Dourados, que invadiu casas no distrito de Itahum, em Dourados, e deixou moradores ilhados. A Sanesul perdeu a estação de bombeamento e pediu economia de água; há desaparecidos e mais de 430 pessoas fora de casa nas enchentes no estado.",
+   "id": "c845b1de0cd9",
+   "secao": "desastres",
+   "tipo_evento": "outro",
+   "titulo": "Desabamentos de casas em Juiz de Fora (MG) deixam mortos e desaparecidos",
+   "resumo": "Duas casas desabaram em Juiz de Fora no domingo (20), nos bairros Granbery e Borboleta. No Granbery os bombeiros confirmaram a morte de uma mulher e depois de uma segunda vítima, e no Borboleta quatro pessoas foram retiradas com vida e oito estavam desaparecidas; a Defesa Civil evacuou imóveis vizinhos.",
    "gravidade": 5,
    "urgencia": "imediata",
-   "municipio": "Dourados",
-   "uf": "MS",
-   "cod_ibge": "5003702",
-   "lat": -22.1449,
-   "lon": -54.8389,
+   "municipio": "Juiz de Fora",
+   "uf": "MG",
+   "cod_ibge": "3136702",
+   "lat": -21.7455,
+   "lon": -43.4647,
    "localizacao": "município",
-   "corpo_hidrico": "Rio Dourados",
-   "data_evento": "2026-12-21",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-20",
    "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 2,
-    "desabrigados_ou_desalojados": 430,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": true,
+    "mortes": 2,
+    "desaparecidos": 8,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "inundacao",
-    "abastecimento_interrompido": true,
+    "evacuacao": true,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-22T19:30:06-03:00",
-   "atualizado_em": "2026-12-24T10:34:42-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
+   "primeiro_visto_em": "2026-12-21T08:00:06-03:00",
+   "atualizado_em": "2026-12-24T11:05:55-03:00",
+   "outros_locais": [],
+   "n_fontes": 6,
+   "n_veiculos": 6,
    "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
+   "com_evidencia": 6,
+   "com_texto": 6,
    "fontes": [
     {
-     "titulo": "MPMS pede providências urgentes após rompimento de barragem",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/24/mpms-pede-providencias-urgentes-apos-rompimento-de-barragem.html",
-     "publicado_rss": "2026-12-24T13:15:00+00:00",
-     "visto_em": "2026-12-24T10:30:07-03:00",
-     "evidencia": "38 barragens em 19 municípios que decretaram emergência ou calamidade pública por causa das chuvas"
+     "titulo": "Juiz de Fora decreta calamidade pública pela terceira vez em 2026; veja o que muda",
+     "veiculo": "Folha JF",
+     "url": "https://folhajf.com.br/juiz-de-fora-calamidade-publica-dezembro-2026/",
+     "publicado_rss": "2026-12-24T13:44:52+00:00",
+     "visto_em": "2026-12-24T11:00:09-03:00",
+     "evidencia": "A prefeita de Juiz de Fora, Margarida Salomão (PT), decretou estado de calamidade pública no município pela terceira vez em 2026."
     },
     {
-     "titulo": "Alerta em MS: Rompimento em usina piora cheia do rio Dourados e deixa mais de 400 atingidos (veja o vídeo)",
-     "veiculo": "Jornal da Cidade Online",
-     "url": "https://www.jornaldacidadeonline.com.br/noticias/93355/alerta-em-ms-rompimento-em-usina-piora-cheia-do-rio-dourados-e-deixa-mais-de-400-atingidos",
-     "publicado_rss": "2026-12-23T19:17:00+00:00",
-     "visto_em": "2026-12-23T16:30:15-03:00",
-     "evidencia": "A Prefeitura de Ponta Porã informou que 415 pessoas foram atingidas pelas chuvas: 140 estão em alojamentos municipais, 130 buscaram abrigo com familiares e 145 recebem assistência sem deixar suas casas."
+     "titulo": "Quatro pessoas morrem após desabamentos de imóveis no interior de Minas",
+     "veiculo": "Tapiraímg TV",
+     "url": "https://www.tapiraimgtv.com.br/noticia/25112/quatro-pessoas-morrem-apos-desabamentos-de-imoveis-no-interior-de-minas",
+     "publicado_rss": "2026-12-22T04:11:00+00:00",
+     "visto_em": "2026-12-22T07:00:05-03:00",
+     "evidencia": "O desabamento de dois imóveis deixou quatro mortos em Juiz de Fora, na Zona da Mata de Minas Gerais, em meio às fortes chuvas que atingiram a cidade no domingo (20)."
     },
     {
-     "titulo": "Rompimento de barragem agrava enchentes e deixa desaparecida em MS",
+     "titulo": "Desabamentos em Juiz de Fora (MG) deixam 4 mortos, entre eles uma criança",
+     "veiculo": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/desabamentos-em-juiz-de-fora-mg-deixam-4-mortos-entre-eles-uma-crianca",
+     "publicado_rss": "2026-12-21T20:31:49+00:00",
+     "visto_em": "2026-12-21T18:00:09-03:00",
+     "evidencia": "O desabamento de dois imóveis deixou quatro mortos em Juiz de Fora, na Zona da Mata de Minas Gerais, em meio às fortes chuvas que atingiram a cidade no domingo (20)."
+    },
+    {
+     "titulo": "Após tragédia, Prefeitura de Juiz de Fora prepara novo decreto de calamidade pública",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/juizdefora/apos-tragedia-prefeitura-de-juiz-de-fora-prepara-novo-decreto-de-calamidade-publica/",
+     "publicado_rss": "2026-12-21T17:28:05+00:00",
+     "visto_em": "2026-12-21T15:00:05-03:00",
+     "evidencia": "A Prefeitura de Juiz de Fora anunciou que vai decretar situação de calamidade pública após as fortes chuvas e a tragédia que matou quatro pessoas e deixou sete feridos neste fim de semana."
+    },
+    {
+     "titulo": "Juiz de Fora decreta estado de calamidade pública e luto oficial de três dias após desabamento de dois ...",
+     "veiculo": "Acessa.com",
+     "url": "https://www.acessa.com/cidade/2026/12/346641-juiz-de-fora-decreta-estado-de-calamidade-publica-e-luto-oficial-de-tres-dias-apos-desabamento-de-dois-predios.html",
+     "publicado_rss": "2026-12-21T13:52:30+00:00",
+     "visto_em": "2026-12-21T11:30:06-03:00",
+     "evidencia": "A prefeita de Juiz de Fora, Margarida Salomão, decretou na manhã desta segunda-feira (21) estado de calamidade pública e luto oficial de três dias no município após o desabamento total de dois prédios particulares nos bairros Granbery e Borboleta."
+    },
+    {
+     "titulo": "Desabamentos deixam mortos e desaparecidos em Juiz de Fora",
+     "veiculo": "www.n3news.com.br",
+     "url": "https://www.n3news.com.br/2026/12/juiz-de-fora-registra-dois-desabamentos",
+     "publicado_rss": "2026-12-21T10:19:00+00:00",
+     "visto_em": "2026-12-21T08:00:06-03:00",
+     "evidencia": "Dois desabamentos em Juiz de Fora deixam mortos e desaparecidos; Defesa Civil evacua imóveis próximos"
+    }
+   ]
+  },
+  {
+   "id": "be79ca760822",
+   "secao": "desastres",
+   "tipo_evento": "deslizamento",
+   "titulo": "Prédio desaba após deslizamento de terra em Franco da Rocha (SP); Bombeiros buscam soterrados",
+   "resumo": "Um prédio residencial de três pavimentos desabou após deslizamento de terra na Rua Hipólito Soares, em Franco da Rocha. Uma adolescente de 17 anos foi resgatada consciente e informou que outras três pessoas seguem soterradas; os Bombeiros continuam as buscas.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Franco da Rocha",
+   "uf": "SP",
+   "cod_ibge": "3516408",
+   "lat": -23.3142,
+   "lon": -46.7358,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-23",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-23T07:00:05-03:00",
+   "atualizado_em": "2026-12-24T11:05:35-03:00",
+   "outros_locais": null,
+   "n_fontes": 43,
+   "n_veiculos": 33,
+   "fonte_unica": false,
+   "com_evidencia": 43,
+   "com_texto": 38,
+   "fontes": [
+    {
+     "titulo": "Grande SP: adolescente sobrevive a deslizamento; pai, mãe e avó morrem soterrados",
+     "veiculo": "InfoMoney",
+     "url": "https://www.infomoney.com.br/brasil/grande-sp-adolescente-sobrevive-a-deslizamento-pai-mae-e-avo-morrem-soterrados/",
+     "publicado_rss": "2026-12-24T13:16:53+00:00",
+     "visto_em": "2026-12-24T11:00:09-03:00",
+     "evidencia": "Ela perdeu a mãe, Renata, o pai, Régis, e a avó no acidente – o nome dela não foi divulgado."
+    },
+    {
+     "titulo": "Deslizamento em SP deixa três mortos da mesma família; obra vizinha havia sido embargada",
+     "veiculo": "Revista Fórum",
+     "url": "https://revistaforum.com.br/brasil/deslizamento-sp-tres-mortos/",
+     "publicado_rss": "2026-12-24T12:12:52+00:00",
+     "visto_em": "2026-12-24T09:30:08-03:00",
+     "evidencia": "O Corpo de Bombeiros localizou nesta quinta-feira (24), em Franco da Rocha, na Grande São Paulo, o corpo de Reginaldo de Oliveira Silva, de 45 anos, elevando para três o número de mortos no desabamento de um sobrado de três andares atingido por deslizamento de terra na quarta-feira (23), na Rua Lázaro Roque, no Jardim Cruzeiro."
+    },
+    {
+     "titulo": "Sobe para três o número de mortos em desabamento provocado por deslizamento em SP",
+     "veiculo": "portal24.com.br",
+     "url": "https://www.portal24.com.br/noticia/23494/cascavel/geral/sobe-para-tres-o-numero-de-mortos-em-desabamento-provocado-por-deslizamento-em-sp.html",
+     "publicado_rss": "2026-12-24T11:57:00+00:00",
+     "visto_em": "2026-12-24T09:30:08-03:00",
+     "evidencia": "Subiu para três o número de mortos após um deslizamento de terra provocar o desabamento de um sobrado de três andares em Franco da Rocha, na Grande São Paulo."
+    },
+    {
+     "titulo": "Deslizamento em Franco da Rocha deixa três mortos",
+     "veiculo": "Rádio 93 FM",
+     "url": "https://radio93.com.br/noticias/brasil/deslizamento-em-franco-da-rocha-deixa-tres-mortos/",
+     "publicado_rss": "2026-12-24T11:32:33+00:00",
+     "visto_em": "2026-12-24T09:00:10-03:00",
+     "evidencia": "Subiu para três o número de mortos após um deslizamento de terra que provocou o desabamento de um sobrado de três andares, em Franco da Rocha, na Grande São Paulo, na madrugada de quarta-feira (23)."
+    },
+    {
+     "titulo": "Sobe para três o número de mortos em deslizamento em Franco da Rocha",
+     "veiculo": "nn1.com.br",
+     "url": "https://nn1.com.br/2026/12/24/sobe-para-tres-o-numero-de-mortos-em-deslizamento-em-franco-da-rocha",
+     "publicado_rss": "2026-12-24T11:20:00+00:00",
+     "visto_em": "2026-12-24T08:30:06-03:00",
+     "evidencia": "Subiu para três o número de mortos no deslizamento de terra que derrubou um sobrado de três andares em Franco da Rocha, na Grande São Paulo."
+    },
+    {
+     "titulo": "Desabamento em Franco da Rocha deixa três mortos confirmados",
      "veiculo": "Diário do Estado",
-     "url": "https://diariodoestadogo.com.br/rompimento-de-barragem-agrava-enchentes-e-deixa-desaparecida-em-ms/",
-     "publicado_rss": "2026-12-22T23:50:26+00:00",
-     "visto_em": "2026-12-22T21:00:07-03:00",
-     "evidencia": "A barragem da Usina Hidrelétrica São João, situada em Ponta Porã, rompeu na madrugada de segunda-feira, 21, contribuindo para o agravamento das enchentes no Rio Dourados."
+     "url": "https://diariodoestadogo.com.br/desabamento-em-franco-da-rocha-deixa-tres-mortos-confirmados/",
+     "publicado_rss": "2026-12-24T10:48:21+00:00",
+     "visto_em": "2026-12-24T08:00:06-03:00",
+     "evidencia": "O número de mortos no desabamento de um sobrado em Franco da Rocha, na Grande São Paulo, subiu para três."
     },
     {
-     "titulo": "Barragem de hidrelétrica rompe e agrava enchente do rio Dourados em MS",
+     "titulo": "Corpo de Reginaldo é encontrado após 20 horas de buscas em Franco da Rocha",
+     "veiculo": "Conexão Juquery",
+     "url": "https://conexaojuquery.com.br/noticia/corpo-de-reginaldo-e-encontrado-apos-20-horas-de-buscas-em-franco-da-rocha",
+     "publicado_rss": "2026-12-24T10:15:00+00:00",
+     "visto_em": "2026-12-24T07:30:08-03:00",
+     "evidencia": "O desabamento deixou três pessoas da mesma família mortas."
+    },
+    {
+     "titulo": "Deslizamento em Franco da Rocha deixa três mortos da mesma família",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/24/deslizamento-franco-da-rocha-tres-mortos-familia/",
+     "publicado_rss": "2026-12-24T10:13:38+00:00",
+     "visto_em": "2026-12-24T07:30:08-03:00",
+     "evidencia": "O deslizamento de terra que destruiu um sobrado de três andares em Franco da Rocha, na Grande São Paulo, terminou com a morte de três pessoas da mesma família."
+    },
+    {
+     "titulo": "Sobe para 3 o número de mortos após deslizamento de terra em Franco da Rocha, na Grande SP",
      "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/22/barragem-de-hidreletrica-rompe-e-agrava-enchente-do-rio-dourados-em-ms.ghtml",
-     "publicado_rss": "2026-12-22T22:15:22+00:00",
-     "visto_em": "2026-12-22T19:30:06-03:00",
-     "evidencia": "A barragem da Usina Hidrelétrica São João, localizada em Ponta Porã, rompeu e agravou a situação de enchente do Rio Dourados."
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/sobe-para-3-o-numero-de-mortos-apos-deslizamento-de-terra-em-franco-da-rocha.ghtml",
+     "publicado_rss": "2026-12-24T05:46:39+00:00",
+     "visto_em": "2026-12-24T07:00:06-03:00",
+     "evidencia": "Subiu para três o número de mortos após um deslizamento de terra que provocou o desabamento de um sobrado de três andares em Franco da Rocha, na Grande São Paulo, na madrugada de quarta-feira (23)."
+    },
+    {
+     "titulo": "O que se sabe sobre deslizamento que derrubou sobrado e deixou mortos em Franco da Rocha, na Grande SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/o-que-se-sabe-sobre-deslizamento-que-derrubou-sobrado-e-deixou-mortos-em-franco-da-rocha-na-grande-sp.ghtml",
+     "publicado_rss": "2026-12-24T03:00:00+00:00",
+     "visto_em": "2026-12-24T07:00:06-03:00",
+     "evidencia": "Duas mulheres e um homem da mesma família morreram soterrados, uma adolescente de 17 anos foi resgatada com vida."
+    },
+    {
+     "titulo": "Sobe para três o número de mortos em desmoronamento de casa em Franco da Rocha (SP)",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sobe-para-tres-o-numero-de-mortos-em-desmoronamento-de-casa-em-franco-da-rocha-sp/",
+     "publicado_rss": "2026-12-24T07:14:45+00:00",
+     "visto_em": "2026-12-24T07:00:06-03:00",
+     "evidencia": "O número de mortos no desabamento de um sobrado de três andares em Franco da Rocha, na Grande São Paulo, chegou a três."
+    },
+    {
+     "titulo": "Desabamento em Franco da Rocha (SP) deixa três mortos",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/sp/franco-da-rocha-sp-tres-mortos-desabamento-sobrado-obra-irregular/",
+     "publicado_rss": "2026-12-24T08:58:29+00:00",
+     "visto_em": "2026-12-24T07:00:06-03:00",
+     "evidencia": "O número de mortos no desabamento de um sobrado de três andares em Franco da Rocha, na Grande São Paulo, chegou a três nesta quinta-feira (24)."
+    },
+    {
+     "titulo": "Imagens aéreas mostram destruição após deslizamento que deixou dois mortos em Franco da Rocha (SP)",
+     "veiculo": "UOL",
+     "url": "https://www.uol.com.br/flash/?c=6b2c7be13d1a978687ae8b50",
+     "publicado_rss": "2026-12-24T01:56:50+00:00",
+     "visto_em": "2026-12-23T23:30:12-03:00",
+     "evidencia": "Imagens aéreas mostram destruição após deslizamento que deixou dois mortos em Franco da Rocha (SP)"
+    },
+    {
+     "titulo": "Deslizamento destrói sobrado em Franco da Rocha e deixa três mortos",
+     "veiculo": "band.com.br",
+     "url": "https://www.band.com.br/nacional/brasil/deslizamento-destroi-sobrado-em-franco-da-rocha-e-deixa-tres-mortos",
+     "publicado_rss": "2026-12-23T22:31:08+00:00",
+     "visto_em": "2026-12-23T20:00:08-03:00",
+     "evidencia": "Deslizamento destrói sobrado em Franco da Rocha e deixa três mortos"
+    },
+    {
+     "titulo": "Temporais causam enchentes e deslizamentos em 13 Estados",
+     "veiculo": "Poder360",
+     "url": "https://www.poder360.com.br/poder-brasil/temporais-causam-enchentes-e-deslizamentos-em-13-estados/",
+     "publicado_rss": "2026-12-23T19:48:09+00:00",
+     "visto_em": "2026-12-23T17:00:07-03:00",
+     "evidencia": "Veja imagens do deslizamento em Franco da Rocha (SP) nesta 4ª feira (23.dez):"
+    },
+    {
+     "titulo": "Tarcísio se pronuncia após deslizamento de terra que deixou dois mortos na Grande SP",
+     "veiculo": "BNews SP",
+     "url": "https://www.bnewssaopaulo.com.br/noticias/politica/tarcisio-se-pronuncia-apos-deslizamento-de-terra-que-deixou-dois-mortos-na-grande-sp.html",
+     "publicado_rss": "2026-12-23T18:31:18+00:00",
+     "visto_em": "2026-12-23T16:30:15-03:00",
+     "evidencia": "O desabamento de uma casa de três andares ocorreu por volta das 5h e resultou na morte de mãe e filha, enquanto uma adolescente de 17 anos — neta e filha das vítimas — foi resgatada com vida pela manhã."
+    },
+    {
+     "titulo": "Deslizamento de terra na Grande SP deixa 1 morto e 2 soterrados; adolescente é resgatada viva",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/economia/deslizamento-de-terra-na-grande-sp-deixa-1-morto-e-2-soterrados-adolescente-e-resgatada-viva-1184727",
+     "publicado_rss": "2026-12-23T17:22:00+00:00",
+     "visto_em": "2026-12-23T16:00:06-03:00",
+     "evidencia": "Um deslizamento de terra derrubou um muro, atingiu um imóvel de três andares e deixou ao menos quatro pessoas soterradas em Franco da Rocha"
+    },
+    {
+     "titulo": "Deslizamento de terra deixa mortos em São Paulo",
+     "veiculo": "radio93.com.br",
+     "url": "https://radio93.com.br/noticias/brasil/deslizamento-de-terra-deixa-mortos-em-sao-paulo/",
+     "publicado_rss": "2026-12-23T18:18:08+00:00",
+     "visto_em": "2026-12-23T15:30:07-03:00",
+     "evidencia": "Duas mulheres morreram e uma adolescente de 17 anos foi resgatada com vida e encaminhada para atendimento médico."
+    },
+    {
+     "titulo": "SP: Deslizamento soterra família em casa e deixa dois mortos em Franco da Rocha",
+     "veiculo": "R7",
+     "url": "https://record.r7.com/balanco-geral/video/sp-deslizamento-soterra-familia-em-casa-e-deixa-dois-mortos-em-franco-da-rocha-23122026/",
+     "publicado_rss": "2026-12-23T17:25:33+00:00",
+     "visto_em": "2026-12-23T14:30:08-03:00",
+     "evidencia": "Até agora, dois corpos foram encontrados: o de Renata e o de Dona Maria."
+    },
+    {
+     "titulo": "Família fica soterrada após desabamento de imóvel; duas pessoas morrem",
+     "veiculo": "Folha Vitória",
+     "url": "https://www.folhavitoria.com.br/cotidiano/familia-fica-soterrada-apos-desabamento-de-imovel-duas-pessoas-morrem/",
+     "publicado_rss": "2026-12-23T16:05:32+00:00",
+     "visto_em": "2026-12-23T14:30:08-03:00",
+     "evidencia": "Duas mulheres, que seriam avó e mãe da menina socorrida, foram encontradas mortas, e um homem continua desaparecido sob os escombros."
+    },
+    {
+     "titulo": "Deslizamento derruba sobrado e deixa morto e dois desaparecidos",
+     "veiculo": "Correio Braziliense",
+     "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7558776-deslizamento-derruba-sobrado-e-deixa-morto-e-dois-desaparecidos.html",
+     "publicado_rss": "2026-12-23T14:17:00+00:00",
+     "visto_em": "2026-12-23T13:00:07-03:00",
+     "evidencia": "Até a última atualização, uma mulher ainda não identificada foi encontrada morta nos escombros e duas pessoas seguiam soterradas pelos escombros"
+    },
+    {
+     "titulo": "Bombeiros encontram segundo corpo e número de mortos sobe para dois em Franco da Rocha",
+     "veiculo": "Conexão Juquery",
+     "url": "https://conexaojuquery.com.br/noticia/bombeiros-encontram-segundo-corpo-e-numero-de-mortos-sobe-para-dois-em-franco-da-rocha",
+     "publicado_rss": "2026-12-23T15:00:00+00:00",
+     "visto_em": "2026-12-23T13:00:07-03:00",
+     "evidencia": "Com isso, sobe para dois o número de mortes confirmadas."
+    },
+    {
+     "titulo": "Desmoronamento em Franco da Rocha é o segundo fatal em menos de uma semana em SP",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/blogs/adriana-de-luca/nacional/sudeste/sp/desmoronamento-em-franco-da-rocha-e-o-segundo-em-menos-de-uma-semana-em-sp/",
+     "publicado_rss": "2026-12-23T15:03:34+00:00",
+     "visto_em": "2026-12-23T13:00:07-03:00",
+     "evidencia": "Uma adolescente de 17 anos foi resgatada com vida e duas mulheres foram encontrada mortas, segundo informações confirmadas à CNN Brasil pela Polícia Militar e pelo Corpo de Bombeiros."
+    },
+    {
+     "titulo": "Desabamento em Franco da Rocha deixa mulher morta e duas pessoas desaparecidas; adolescente foi resgatada",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/23/desabamento-franco-da-rocha-desaparecidos/",
+     "publicado_rss": "2026-12-23T14:21:12+00:00",
+     "visto_em": "2026-12-23T12:30:08-03:00",
+     "evidencia": "Duas mulheres foram encontradas mortas sob os escombros da residência."
+    },
+    {
+     "titulo": "Deslizamento de terra na Grande SP deixa 1 morto e 2 soterrados; adolescente é resgatada com vida",
+     "veiculo": "Estadão",
+     "url": "https://www.estadao.com.br/sao-paulo/deslizamento-de-terra-derruba-muro-atinge-sobrado-e-deixa-4-pessoas-soterradas-na-grande-sp-npr/",
+     "publicado_rss": "2026-12-23T14:31:15+00:00",
+     "visto_em": "2026-12-23T12:00:07-03:00",
+     "evidencia": "Um deslizamento de terra derrubou um muro, atingiu um imóvel de três andares e deixou ao menos quatro pessoas soterradas em Franco da Rocha, na Grande São Paulo, na manhã desta quarta-feira, 23."
+    },
+    {
+     "titulo": "Desabamento em Franco da Rocha deixa uma mulher morta",
+     "veiculo": "40graus.com.br",
+     "url": "https://40graus.com.br/adolescente-resgatada-desabamento-franco-da-rocha/",
+     "publicado_rss": "2026-12-23T13:56:04+00:00",
+     "visto_em": "2026-12-23T12:00:07-03:00",
+     "evidencia": "Uma mulher morreu, uma adolescente de 17 anos foi resgatada com vida e outras duas pessoas estão desaparecidas após o desabamento de uma casa de três andares na manhã desta quarta-feira (23), no Jardim Cruzeiro, em Franco da Rocha, na Grande São Paulo."
+    },
+    {
+     "titulo": "Deslizamento de terra na Grande São Paulo soterra família e deixa três desaparecidos",
+     "veiculo": "VEJA",
+     "url": "https://veja.abril.com.br/brasil/deslizamento-de-terra-na-grande-sao-paulo-soterra-familia-e-deixa-tres-desaparecidos/",
+     "publicado_rss": "2026-12-23T13:36:08+00:00",
+     "visto_em": "2026-12-23T11:00:07-03:00",
+     "evidencia": "Pelo menos quatro pessoas ficaram soterradas sob os escombros de uma residência que desabou na madrugada desta quarta-feira, 23, em Franco da Rocha, cidade da Grande São Paulo."
+    },
+    {
+     "titulo": "Deslizamento de terra derruba sobrado, deixa mulher morta e mobiliza buscas por desaparecidos em SP",
+     "veiculo": "noveen.com.br",
+     "url": "https://www.noveen.com.br/brasil/deslizamento-de-terra-derruba-sobrado-deixa-mulher-morta-e-mobiliza-buscas-por-desaparecidos-em-sp/50559",
+     "publicado_rss": "2026-12-23T13:44:00+00:00",
+     "visto_em": "2026-12-23T11:00:07-03:00",
+     "evidencia": "Uma mulher ainda não identificada morreu."
+    },
+    {
+     "titulo": "Desabamento de imóvel em Franco da Rocha deixa um resgatado e três desaparecidos",
+     "veiculo": "boca.com.br",
+     "url": "https://boca.com.br/seguranca/desabamento-imovel-franco-da-rocha",
+     "publicado_rss": "2026-12-23T12:55:07+00:00",
+     "visto_em": "2026-12-23T11:00:07-03:00",
+     "evidencia": "Uma adolescente de 17 anos foi resgatada com vida e está sendo atendida no Pronto-Socorro Municipal de Franco da Rocha."
+    },
+    {
+     "titulo": "Casa de três andares desaba após deslizamento de terra e deixa soterrados na Grande São Paulo",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/cotidiano/casa-de-tres-andares-desaba-apos-deslizamento-de-terra-e-deixa-soterrados-na-grande-sao-paulo-1184671",
+     "publicado_rss": "2026-12-23T12:58:37+00:00",
+     "visto_em": "2026-12-23T10:30:06-03:00",
+     "evidencia": "Uma casa de três pavimentos desabou após um deslizamento de terra na madrugada desta quarta-feira (23), em Franco da Rocha, na Região Metropolitana de São Paulo."
+    },
+    {
+     "titulo": "Casa de três andares desaba na Grande São Paulo",
+     "veiculo": "A Voz da Cidade",
+     "url": "https://avozdacidade.com/wp/casa-de-tres-andares-desaba-na-grande-sao-paulo/",
+     "publicado_rss": "2026-12-23T12:50:48+00:00",
+     "visto_em": "2026-12-23T10:00:06-03:00",
+     "evidencia": "Uma casa de três andares desabou na madrugada desta quarta-feira (23) no município de Franco da Rocha, na Grande São Paulo, devido a chuvas que atingiram a região."
+    },
+    {
+     "titulo": "Deslizamento derruba sobrado em Franco da Rocha e deixa moradores soterrados",
+     "veiculo": "UOL",
+     "url": "https://www.redetv.uol.com.br/deslizamento-derruba-sobrado-em-franco-da-rocha-e-deixa-moradores-soterrados/",
+     "publicado_rss": "2026-12-23T12:22:40+00:00",
+     "visto_em": "2026-12-23T09:30:05-03:00",
+     "evidencia": "Os bombeiros seguem buscando outros dois moradores soterrados na rua Lázaro Roque, no Jardim Cruzeiro."
+    },
+    {
+     "titulo": "Muro desaba após deslizamento de terra e atinge sobrado com quatro pessoas em SP; bombeiros buscam desaparecidos",
+     "veiculo": "Francês News",
+     "url": "https://francesnews.com.br/post/2026/12/23/50676-muro-desaba-apos-deslizamento-de-terra-e-atinge-sobrado-com-quatro-pessoas-em-sp-bombeiros-buscam-desaparecidos",
+     "publicado_rss": "2026-12-23T12:11:00+00:00",
+     "visto_em": "2026-12-23T09:30:05-03:00",
+     "evidencia": "Quatro pessoas estavam no sobrado no momento do acidente: um casal, a filha adolescente e a avó materna da jovem."
+    },
+    {
+     "titulo": "Deslizamento em Franco da Rocha deixa ao menos 4 soterrados",
+     "veiculo": "Ubiratã Online Notícias",
+     "url": "https://ubirataonline.com.br/deslizamento-em-franco-da-rocha-deixa-ao-menos-4-soterrados/",
+     "publicado_rss": "2026-12-23T12:02:14+00:00",
+     "visto_em": "2026-12-23T09:30:05-03:00",
+     "evidencia": "Foram registrados ao menos quatro soterrados em Franco da Rocha, de uma mesma família, após o desabamento de sobrado em Franco da Rocha, imóvel de três andares."
+    },
+    {
+     "titulo": "Deslizamento de terra derruba muro, atinge sobrado e deixa 4 pessoas soterradas na Grande SP",
+     "veiculo": "CGN",
+     "url": "https://cgn.inf.br/noticia/2261599/deslizamento-de-terra-derruba-muro-atinge-sobrado-e-deixa-4-pessoas-soterradas-na-grande-sp",
+     "publicado_rss": "2026-12-23T11:52:00+00:00",
+     "visto_em": "2026-12-23T09:30:05-03:00",
+     "evidencia": "Um deslizamento de terra derrubou um muro, atingiu um imóvel de três andares e deixou ao menos quatro pessoas soterradas em Franco da Rocha, na Grande São Paulo, na manhã desta quarta-feira, 23."
+    },
+    {
+     "titulo": "🚨 **Adolescente é resgatada com vida após sobrado desabar e três familiares ficarem soterrados em SP** Um sobrado de três andares desabou na madrugada desta quarta-feira (23), após um deslizamento de terra no Jardim Cruzeiro, em Franco da Rocha,",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/p/DhSgZOIStdU/",
+     "publicado_rss": "2026-12-23T11:20:32+00:00",
+     "visto_em": "2026-12-23T08:30:06-03:00",
+     "evidencia": "Um sobrado de três andares desabou na madrugada desta quarta-feira (23), após um deslizamento de terra no Jardim Cruzeiro, em Franco da Rocha,"
+    },
+    {
+     "titulo": "Bombeiros buscam três soterrados após prédio desabar na Grande São Paulo",
+     "veiculo": "Meio News",
+     "url": "https://www.meionews.com/noticias/bombeiros-buscam-tres-soterrados-apos-predio-desabar-na-grande-sao-paulo-584586",
+     "publicado_rss": "2026-12-23T11:12:11+00:00",
+     "visto_em": "2026-12-23T08:30:06-03:00",
+     "evidencia": "Uma adolescente de 17 anos foi resgatada com vida, enquanto equipes do Corpo de Bombeiros procuram outras três pessoas da mesma família que estariam sob os escombros."
+    },
+    {
+     "titulo": "Adolescente é resgatada com vida após deslizamento fazer casa desabar em SP; três seguem desaparecidos",
+     "veiculo": "CBN",
+     "url": "https://cbn.globo.com/sao-paulo/noticia/2026/12/23/adolescente-e-resgatada-com-vida-apos-deslizamento-fazer-casa-desabar-em-sp-tres-seguem-desaparecidos.ghtml",
+     "publicado_rss": "2026-12-23T10:27:46+00:00",
+     "visto_em": "2026-12-23T08:00:05-03:00",
+     "evidencia": "Uma adolescente de 17 anos foi resgatada com vida após a casa onde estava ser atingida por um deslizamento de terra e desabar na madrugada desta quarta-feira, em Franco da Rocha, na Grande São Paulo."
+    },
+    {
+     "titulo": "Desmoronamento de terra atinge residência com ao menos quatro pessoas em Franco da Rocha (SP); adolescente é resgatada com vida",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/adolescente-e-resgatada-com-vida-apos-desabamento-em-franco-da-rocha-sp-bombeiros-suspeitam-que-pais-estejam-soterrados/",
+     "publicado_rss": "2026-12-23T09:28:20+00:00",
+     "visto_em": "2026-12-23T07:30:06-03:00",
+     "evidencia": "Segundo o Corpo de Bombeiros, há informações de uma família com quatro pessoas atingidas."
+    },
+    {
+     "titulo": "Construção desaba em Franco da Rocha (SP) após deslizamento de terra",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/construcao-desaba-em-franco-da-rocha-sp-apos-deslizamento-de-terra",
+     "publicado_rss": "2026-12-23T10:03:09+00:00",
+     "visto_em": "2026-12-23T07:30:06-03:00",
+     "evidencia": "Uma residência de três pavimentos desabou na madrugada desta quarta-feira (23), no bairro Jardim Cruzeiro, em Franco da Rocha, em São Paulo."
+    },
+    {
+     "titulo": "Deslizamento de terra soterra pessoas em Franco da Rocha (SP)",
+     "veiculo": "UOL Notícias",
+     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/deslizamento-de-terra-soterra-pessoas-em-franco-da-rocha-sp.ghtm",
+     "publicado_rss": "2026-12-23T09:38:28+00:00",
+     "visto_em": "2026-12-23T07:00:05-03:00",
+     "evidencia": "Deslizamento de terra soterra pessoas em Franco da Rocha (SP) UOL Notícias"
+    },
+    {
+     "titulo": "Prédio residencial desaba em Franco da Rocha, na Grande SP, após deslizamento de terra; família de quatro pessoas dormia no imóvel",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/construcao-desaba-em-franco-da-rocha-na-grande-sp-e-bombeiros-buscam-vitimas-em-escombros.ghtml",
+     "publicado_rss": "2026-12-23T09:20:04+00:00",
+     "visto_em": "2026-12-23T07:00:05-03:00",
+     "evidencia": "O Corpo de Bombeiros afirmou que a jovem de 17 anos resgatada informou que havia mais três pessoas soterradas."
+    },
+    {
+     "titulo": "Bombeiros procuram por vítimas após deslizamento de terra em Franco da Rocha, Grande SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/sao-paulo/bom-dia-sp/video/bombeiros-procuram-por-vitimas-apos-deslizamento-de-terra-em-franco-da-rocha-grande-sp-15357699.ghtml",
+     "publicado_rss": "2026-12-23T09:23:51+00:00",
+     "visto_em": "2026-12-23T07:00:05-03:00",
+     "evidencia": "Bombeiros procuram por vítimas após deslizamento de terra em Franco da Rocha, Grande SP"
     }
    ]
   },
@@ -107,14 +506,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-22T13:00:05-03:00",
-   "atualizado_em": "2026-12-24T10:34:17-03:00",
+   "atualizado_em": "2026-12-24T11:05:07-03:00",
    "outros_locais": null,
-   "n_fontes": 18,
+   "n_fontes": 19,
    "n_veiculos": 15,
    "fonte_unica": false,
-   "com_evidencia": 18,
-   "com_texto": 16,
+   "com_evidencia": 19,
+   "com_texto": 17,
    "fontes": [
+    {
+     "titulo": "Prefeito de Ponta Porã associa rompimento de barragem ao agravamento das inundações em Itahum e Fátima do Sul",
+     "veiculo": "msnews.com.br",
+     "url": "https://www.msnews.com.br/noticia/175544/prefeito-de-ponta-pora-associa-rompimento-de-barragem-ao-agravamento-das-inundacoes-em-itahum-e-fatima-do-sul",
+     "publicado_rss": "2026-12-24T12:13:00+00:00",
+     "visto_em": "2026-12-24T11:00:09-03:00",
+     "evidencia": "Pelo menos 34 famílias precisaram deixar suas residências."
+    },
     {
      "titulo": "Prefeito de Ponta Porã associa rompimento de barragem ao agravamento das inundações",
      "veiculo": "msnews.com.br",
@@ -258,6 +665,77 @@
      "publicado_rss": "2026-12-22T15:43:00+00:00",
      "visto_em": "2026-12-22T13:00:05-03:00",
      "evidencia": "A situação das cheias no sul de Mato Grosso do Sul se agravou com o rompimento da barragem da unidade II da Usina Hidrelétrica São João, localizada no município de Ponta Porã."
+    }
+   ]
+  },
+  {
+   "id": "9805fd582569",
+   "secao": "agua_barragens",
+   "tipo_evento": "barragem",
+   "titulo": "Barragem da UHE São João rompe em Ponta Porã (MS) e agrava cheia do Rio Dourados",
+   "resumo": "A barragem da UHE São João, em Ponta Porã, rompeu e agravou a cheia do Rio Dourados, que invadiu casas no distrito de Itahum, em Dourados, e deixou moradores ilhados. A Sanesul perdeu a estação de bombeamento e pediu economia de água; há desaparecidos e mais de 430 pessoas fora de casa nas enchentes no estado.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Dourados",
+   "uf": "MS",
+   "cod_ibge": "5003702",
+   "lat": -22.1449,
+   "lon": -54.8389,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Dourados",
+   "data_evento": "2026-12-21",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 2,
+    "desabrigados_ou_desalojados": 430,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": true,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "inundacao",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-22T19:30:06-03:00",
+   "atualizado_em": "2026-12-24T10:34:42-03:00",
+   "outros_locais": null,
+   "n_fontes": 4,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "MPMS pede providências urgentes após rompimento de barragem",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/24/mpms-pede-providencias-urgentes-apos-rompimento-de-barragem.html",
+     "publicado_rss": "2026-12-24T13:15:00+00:00",
+     "visto_em": "2026-12-24T10:30:07-03:00",
+     "evidencia": "38 barragens em 19 municípios que decretaram emergência ou calamidade pública por causa das chuvas"
+    },
+    {
+     "titulo": "Alerta em MS: Rompimento em usina piora cheia do rio Dourados e deixa mais de 400 atingidos (veja o vídeo)",
+     "veiculo": "Jornal da Cidade Online",
+     "url": "https://www.jornaldacidadeonline.com.br/noticias/93355/alerta-em-ms-rompimento-em-usina-piora-cheia-do-rio-dourados-e-deixa-mais-de-400-atingidos",
+     "publicado_rss": "2026-12-23T19:17:00+00:00",
+     "visto_em": "2026-12-23T16:30:15-03:00",
+     "evidencia": "A Prefeitura de Ponta Porã informou que 415 pessoas foram atingidas pelas chuvas: 140 estão em alojamentos municipais, 130 buscaram abrigo com familiares e 145 recebem assistência sem deixar suas casas."
+    },
+    {
+     "titulo": "Rompimento de barragem agrava enchentes e deixa desaparecida em MS",
+     "veiculo": "Diário do Estado",
+     "url": "https://diariodoestadogo.com.br/rompimento-de-barragem-agrava-enchentes-e-deixa-desaparecida-em-ms/",
+     "publicado_rss": "2026-12-22T23:50:26+00:00",
+     "visto_em": "2026-12-22T21:00:07-03:00",
+     "evidencia": "A barragem da Usina Hidrelétrica São João, situada em Ponta Porã, rompeu na madrugada de segunda-feira, 21, contribuindo para o agravamento das enchentes no Rio Dourados."
+    },
+    {
+     "titulo": "Barragem de hidrelétrica rompe e agrava enchente do rio Dourados em MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/22/barragem-de-hidreletrica-rompe-e-agrava-enchente-do-rio-dourados-em-ms.ghtml",
+     "publicado_rss": "2026-12-22T22:15:22+00:00",
+     "visto_em": "2026-12-22T19:30:06-03:00",
+     "evidencia": "A barragem da Usina Hidrelétrica São João, localizada em Ponta Porã, rompeu e agravou a situação de enchente do Rio Dourados."
     }
    ]
   },
@@ -1017,381 +1495,6 @@
      "publicado_rss": "2026-12-03T11:18:00+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "Os temporais causaram alagamento em 40% da cidade, afetaram mais de 850 pessoas, com ao menos 90 famílias desalojadas e 21 pessoas acolhidas em abrigos municipais."
-    }
-   ]
-  },
-  {
-   "id": "be79ca760822",
-   "secao": "desastres",
-   "tipo_evento": "deslizamento",
-   "titulo": "Prédio desaba após deslizamento de terra em Franco da Rocha (SP); Bombeiros buscam soterrados",
-   "resumo": "Um prédio residencial de três pavimentos desabou após deslizamento de terra na Rua Hipólito Soares, em Franco da Rocha. Uma adolescente de 17 anos foi resgatada consciente e informou que outras três pessoas seguem soterradas; os Bombeiros continuam as buscas.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Franco da Rocha",
-   "uf": "SP",
-   "cod_ibge": "3516408",
-   "lat": -23.3142,
-   "lon": -46.7358,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-23",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-23T07:00:05-03:00",
-   "atualizado_em": "2026-12-24T09:34:32-03:00",
-   "outros_locais": null,
-   "n_fontes": 42,
-   "n_veiculos": 32,
-   "fonte_unica": false,
-   "com_evidencia": 42,
-   "com_texto": 37,
-   "fontes": [
-    {
-     "titulo": "Deslizamento em SP deixa três mortos da mesma família; obra vizinha havia sido embargada",
-     "veiculo": "Revista Fórum",
-     "url": "https://revistaforum.com.br/brasil/deslizamento-sp-tres-mortos/",
-     "publicado_rss": "2026-12-24T12:12:52+00:00",
-     "visto_em": "2026-12-24T09:30:08-03:00",
-     "evidencia": "O Corpo de Bombeiros localizou nesta quinta-feira (24), em Franco da Rocha, na Grande São Paulo, o corpo de Reginaldo de Oliveira Silva, de 45 anos, elevando para três o número de mortos no desabamento de um sobrado de três andares atingido por deslizamento de terra na quarta-feira (23), na Rua Lázaro Roque, no Jardim Cruzeiro."
-    },
-    {
-     "titulo": "Sobe para três o número de mortos em desabamento provocado por deslizamento em SP",
-     "veiculo": "portal24.com.br",
-     "url": "https://www.portal24.com.br/noticia/23494/cascavel/geral/sobe-para-tres-o-numero-de-mortos-em-desabamento-provocado-por-deslizamento-em-sp.html",
-     "publicado_rss": "2026-12-24T11:57:00+00:00",
-     "visto_em": "2026-12-24T09:30:08-03:00",
-     "evidencia": "Subiu para três o número de mortos após um deslizamento de terra provocar o desabamento de um sobrado de três andares em Franco da Rocha, na Grande São Paulo."
-    },
-    {
-     "titulo": "Deslizamento em Franco da Rocha deixa três mortos",
-     "veiculo": "Rádio 93 FM",
-     "url": "https://radio93.com.br/noticias/brasil/deslizamento-em-franco-da-rocha-deixa-tres-mortos/",
-     "publicado_rss": "2026-12-24T11:32:33+00:00",
-     "visto_em": "2026-12-24T09:00:10-03:00",
-     "evidencia": "Subiu para três o número de mortos após um deslizamento de terra que provocou o desabamento de um sobrado de três andares, em Franco da Rocha, na Grande São Paulo, na madrugada de quarta-feira (23)."
-    },
-    {
-     "titulo": "Sobe para três o número de mortos em deslizamento em Franco da Rocha",
-     "veiculo": "nn1.com.br",
-     "url": "https://nn1.com.br/2026/12/24/sobe-para-tres-o-numero-de-mortos-em-deslizamento-em-franco-da-rocha",
-     "publicado_rss": "2026-12-24T11:20:00+00:00",
-     "visto_em": "2026-12-24T08:30:06-03:00",
-     "evidencia": "Subiu para três o número de mortos no deslizamento de terra que derrubou um sobrado de três andares em Franco da Rocha, na Grande São Paulo."
-    },
-    {
-     "titulo": "Desabamento em Franco da Rocha deixa três mortos confirmados",
-     "veiculo": "Diário do Estado",
-     "url": "https://diariodoestadogo.com.br/desabamento-em-franco-da-rocha-deixa-tres-mortos-confirmados/",
-     "publicado_rss": "2026-12-24T10:48:21+00:00",
-     "visto_em": "2026-12-24T08:00:06-03:00",
-     "evidencia": "O número de mortos no desabamento de um sobrado em Franco da Rocha, na Grande São Paulo, subiu para três."
-    },
-    {
-     "titulo": "Corpo de Reginaldo é encontrado após 20 horas de buscas em Franco da Rocha",
-     "veiculo": "Conexão Juquery",
-     "url": "https://conexaojuquery.com.br/noticia/corpo-de-reginaldo-e-encontrado-apos-20-horas-de-buscas-em-franco-da-rocha",
-     "publicado_rss": "2026-12-24T10:15:00+00:00",
-     "visto_em": "2026-12-24T07:30:08-03:00",
-     "evidencia": "O desabamento deixou três pessoas da mesma família mortas."
-    },
-    {
-     "titulo": "Deslizamento em Franco da Rocha deixa três mortos da mesma família",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/24/deslizamento-franco-da-rocha-tres-mortos-familia/",
-     "publicado_rss": "2026-12-24T10:13:38+00:00",
-     "visto_em": "2026-12-24T07:30:08-03:00",
-     "evidencia": "O deslizamento de terra que destruiu um sobrado de três andares em Franco da Rocha, na Grande São Paulo, terminou com a morte de três pessoas da mesma família."
-    },
-    {
-     "titulo": "Sobe para 3 o número de mortos após deslizamento de terra em Franco da Rocha, na Grande SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/sobe-para-3-o-numero-de-mortos-apos-deslizamento-de-terra-em-franco-da-rocha.ghtml",
-     "publicado_rss": "2026-12-24T05:46:39+00:00",
-     "visto_em": "2026-12-24T07:00:06-03:00",
-     "evidencia": "Subiu para três o número de mortos após um deslizamento de terra que provocou o desabamento de um sobrado de três andares em Franco da Rocha, na Grande São Paulo, na madrugada de quarta-feira (23)."
-    },
-    {
-     "titulo": "O que se sabe sobre deslizamento que derrubou sobrado e deixou mortos em Franco da Rocha, na Grande SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/o-que-se-sabe-sobre-deslizamento-que-derrubou-sobrado-e-deixou-mortos-em-franco-da-rocha-na-grande-sp.ghtml",
-     "publicado_rss": "2026-12-24T03:00:00+00:00",
-     "visto_em": "2026-12-24T07:00:06-03:00",
-     "evidencia": "Duas mulheres e um homem da mesma família morreram soterrados, uma adolescente de 17 anos foi resgatada com vida."
-    },
-    {
-     "titulo": "Sobe para três o número de mortos em desmoronamento de casa em Franco da Rocha (SP)",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sobe-para-tres-o-numero-de-mortos-em-desmoronamento-de-casa-em-franco-da-rocha-sp/",
-     "publicado_rss": "2026-12-24T07:14:45+00:00",
-     "visto_em": "2026-12-24T07:00:06-03:00",
-     "evidencia": "O número de mortos no desabamento de um sobrado de três andares em Franco da Rocha, na Grande São Paulo, chegou a três."
-    },
-    {
-     "titulo": "Desabamento em Franco da Rocha (SP) deixa três mortos",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/sudeste/sp/franco-da-rocha-sp-tres-mortos-desabamento-sobrado-obra-irregular/",
-     "publicado_rss": "2026-12-24T08:58:29+00:00",
-     "visto_em": "2026-12-24T07:00:06-03:00",
-     "evidencia": "O número de mortos no desabamento de um sobrado de três andares em Franco da Rocha, na Grande São Paulo, chegou a três nesta quinta-feira (24)."
-    },
-    {
-     "titulo": "Imagens aéreas mostram destruição após deslizamento que deixou dois mortos em Franco da Rocha (SP)",
-     "veiculo": "UOL",
-     "url": "https://www.uol.com.br/flash/?c=6b2c7be13d1a978687ae8b50",
-     "publicado_rss": "2026-12-24T01:56:50+00:00",
-     "visto_em": "2026-12-23T23:30:12-03:00",
-     "evidencia": "Imagens aéreas mostram destruição após deslizamento que deixou dois mortos em Franco da Rocha (SP)"
-    },
-    {
-     "titulo": "Deslizamento destrói sobrado em Franco da Rocha e deixa três mortos",
-     "veiculo": "band.com.br",
-     "url": "https://www.band.com.br/nacional/brasil/deslizamento-destroi-sobrado-em-franco-da-rocha-e-deixa-tres-mortos",
-     "publicado_rss": "2026-12-23T22:31:08+00:00",
-     "visto_em": "2026-12-23T20:00:08-03:00",
-     "evidencia": "Deslizamento destrói sobrado em Franco da Rocha e deixa três mortos"
-    },
-    {
-     "titulo": "Temporais causam enchentes e deslizamentos em 13 Estados",
-     "veiculo": "Poder360",
-     "url": "https://www.poder360.com.br/poder-brasil/temporais-causam-enchentes-e-deslizamentos-em-13-estados/",
-     "publicado_rss": "2026-12-23T19:48:09+00:00",
-     "visto_em": "2026-12-23T17:00:07-03:00",
-     "evidencia": "Veja imagens do deslizamento em Franco da Rocha (SP) nesta 4ª feira (23.dez):"
-    },
-    {
-     "titulo": "Tarcísio se pronuncia após deslizamento de terra que deixou dois mortos na Grande SP",
-     "veiculo": "BNews SP",
-     "url": "https://www.bnewssaopaulo.com.br/noticias/politica/tarcisio-se-pronuncia-apos-deslizamento-de-terra-que-deixou-dois-mortos-na-grande-sp.html",
-     "publicado_rss": "2026-12-23T18:31:18+00:00",
-     "visto_em": "2026-12-23T16:30:15-03:00",
-     "evidencia": "O desabamento de uma casa de três andares ocorreu por volta das 5h e resultou na morte de mãe e filha, enquanto uma adolescente de 17 anos — neta e filha das vítimas — foi resgatada com vida pela manhã."
-    },
-    {
-     "titulo": "Deslizamento de terra na Grande SP deixa 1 morto e 2 soterrados; adolescente é resgatada viva",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/economia/deslizamento-de-terra-na-grande-sp-deixa-1-morto-e-2-soterrados-adolescente-e-resgatada-viva-1184727",
-     "publicado_rss": "2026-12-23T17:22:00+00:00",
-     "visto_em": "2026-12-23T16:00:06-03:00",
-     "evidencia": "Um deslizamento de terra derrubou um muro, atingiu um imóvel de três andares e deixou ao menos quatro pessoas soterradas em Franco da Rocha"
-    },
-    {
-     "titulo": "Deslizamento de terra deixa mortos em São Paulo",
-     "veiculo": "radio93.com.br",
-     "url": "https://radio93.com.br/noticias/brasil/deslizamento-de-terra-deixa-mortos-em-sao-paulo/",
-     "publicado_rss": "2026-12-23T18:18:08+00:00",
-     "visto_em": "2026-12-23T15:30:07-03:00",
-     "evidencia": "Duas mulheres morreram e uma adolescente de 17 anos foi resgatada com vida e encaminhada para atendimento médico."
-    },
-    {
-     "titulo": "SP: Deslizamento soterra família em casa e deixa dois mortos em Franco da Rocha",
-     "veiculo": "R7",
-     "url": "https://record.r7.com/balanco-geral/video/sp-deslizamento-soterra-familia-em-casa-e-deixa-dois-mortos-em-franco-da-rocha-23122026/",
-     "publicado_rss": "2026-12-23T17:25:33+00:00",
-     "visto_em": "2026-12-23T14:30:08-03:00",
-     "evidencia": "Até agora, dois corpos foram encontrados: o de Renata e o de Dona Maria."
-    },
-    {
-     "titulo": "Família fica soterrada após desabamento de imóvel; duas pessoas morrem",
-     "veiculo": "Folha Vitória",
-     "url": "https://www.folhavitoria.com.br/cotidiano/familia-fica-soterrada-apos-desabamento-de-imovel-duas-pessoas-morrem/",
-     "publicado_rss": "2026-12-23T16:05:32+00:00",
-     "visto_em": "2026-12-23T14:30:08-03:00",
-     "evidencia": "Duas mulheres, que seriam avó e mãe da menina socorrida, foram encontradas mortas, e um homem continua desaparecido sob os escombros."
-    },
-    {
-     "titulo": "Deslizamento derruba sobrado e deixa morto e dois desaparecidos",
-     "veiculo": "Correio Braziliense",
-     "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7558776-deslizamento-derruba-sobrado-e-deixa-morto-e-dois-desaparecidos.html",
-     "publicado_rss": "2026-12-23T14:17:00+00:00",
-     "visto_em": "2026-12-23T13:00:07-03:00",
-     "evidencia": "Até a última atualização, uma mulher ainda não identificada foi encontrada morta nos escombros e duas pessoas seguiam soterradas pelos escombros"
-    },
-    {
-     "titulo": "Bombeiros encontram segundo corpo e número de mortos sobe para dois em Franco da Rocha",
-     "veiculo": "Conexão Juquery",
-     "url": "https://conexaojuquery.com.br/noticia/bombeiros-encontram-segundo-corpo-e-numero-de-mortos-sobe-para-dois-em-franco-da-rocha",
-     "publicado_rss": "2026-12-23T15:00:00+00:00",
-     "visto_em": "2026-12-23T13:00:07-03:00",
-     "evidencia": "Com isso, sobe para dois o número de mortes confirmadas."
-    },
-    {
-     "titulo": "Desmoronamento em Franco da Rocha é o segundo fatal em menos de uma semana em SP",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/blogs/adriana-de-luca/nacional/sudeste/sp/desmoronamento-em-franco-da-rocha-e-o-segundo-em-menos-de-uma-semana-em-sp/",
-     "publicado_rss": "2026-12-23T15:03:34+00:00",
-     "visto_em": "2026-12-23T13:00:07-03:00",
-     "evidencia": "Uma adolescente de 17 anos foi resgatada com vida e duas mulheres foram encontrada mortas, segundo informações confirmadas à CNN Brasil pela Polícia Militar e pelo Corpo de Bombeiros."
-    },
-    {
-     "titulo": "Desabamento em Franco da Rocha deixa mulher morta e duas pessoas desaparecidas; adolescente foi resgatada",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/23/desabamento-franco-da-rocha-desaparecidos/",
-     "publicado_rss": "2026-12-23T14:21:12+00:00",
-     "visto_em": "2026-12-23T12:30:08-03:00",
-     "evidencia": "Duas mulheres foram encontradas mortas sob os escombros da residência."
-    },
-    {
-     "titulo": "Deslizamento de terra na Grande SP deixa 1 morto e 2 soterrados; adolescente é resgatada com vida",
-     "veiculo": "Estadão",
-     "url": "https://www.estadao.com.br/sao-paulo/deslizamento-de-terra-derruba-muro-atinge-sobrado-e-deixa-4-pessoas-soterradas-na-grande-sp-npr/",
-     "publicado_rss": "2026-12-23T14:31:15+00:00",
-     "visto_em": "2026-12-23T12:00:07-03:00",
-     "evidencia": "Um deslizamento de terra derrubou um muro, atingiu um imóvel de três andares e deixou ao menos quatro pessoas soterradas em Franco da Rocha, na Grande São Paulo, na manhã desta quarta-feira, 23."
-    },
-    {
-     "titulo": "Desabamento em Franco da Rocha deixa uma mulher morta",
-     "veiculo": "40graus.com.br",
-     "url": "https://40graus.com.br/adolescente-resgatada-desabamento-franco-da-rocha/",
-     "publicado_rss": "2026-12-23T13:56:04+00:00",
-     "visto_em": "2026-12-23T12:00:07-03:00",
-     "evidencia": "Uma mulher morreu, uma adolescente de 17 anos foi resgatada com vida e outras duas pessoas estão desaparecidas após o desabamento de uma casa de três andares na manhã desta quarta-feira (23), no Jardim Cruzeiro, em Franco da Rocha, na Grande São Paulo."
-    },
-    {
-     "titulo": "Deslizamento de terra na Grande São Paulo soterra família e deixa três desaparecidos",
-     "veiculo": "VEJA",
-     "url": "https://veja.abril.com.br/brasil/deslizamento-de-terra-na-grande-sao-paulo-soterra-familia-e-deixa-tres-desaparecidos/",
-     "publicado_rss": "2026-12-23T13:36:08+00:00",
-     "visto_em": "2026-12-23T11:00:07-03:00",
-     "evidencia": "Pelo menos quatro pessoas ficaram soterradas sob os escombros de uma residência que desabou na madrugada desta quarta-feira, 23, em Franco da Rocha, cidade da Grande São Paulo."
-    },
-    {
-     "titulo": "Deslizamento de terra derruba sobrado, deixa mulher morta e mobiliza buscas por desaparecidos em SP",
-     "veiculo": "noveen.com.br",
-     "url": "https://www.noveen.com.br/brasil/deslizamento-de-terra-derruba-sobrado-deixa-mulher-morta-e-mobiliza-buscas-por-desaparecidos-em-sp/50559",
-     "publicado_rss": "2026-12-23T13:44:00+00:00",
-     "visto_em": "2026-12-23T11:00:07-03:00",
-     "evidencia": "Uma mulher ainda não identificada morreu."
-    },
-    {
-     "titulo": "Desabamento de imóvel em Franco da Rocha deixa um resgatado e três desaparecidos",
-     "veiculo": "boca.com.br",
-     "url": "https://boca.com.br/seguranca/desabamento-imovel-franco-da-rocha",
-     "publicado_rss": "2026-12-23T12:55:07+00:00",
-     "visto_em": "2026-12-23T11:00:07-03:00",
-     "evidencia": "Uma adolescente de 17 anos foi resgatada com vida e está sendo atendida no Pronto-Socorro Municipal de Franco da Rocha."
-    },
-    {
-     "titulo": "Casa de três andares desaba após deslizamento de terra e deixa soterrados na Grande São Paulo",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/cotidiano/casa-de-tres-andares-desaba-apos-deslizamento-de-terra-e-deixa-soterrados-na-grande-sao-paulo-1184671",
-     "publicado_rss": "2026-12-23T12:58:37+00:00",
-     "visto_em": "2026-12-23T10:30:06-03:00",
-     "evidencia": "Uma casa de três pavimentos desabou após um deslizamento de terra na madrugada desta quarta-feira (23), em Franco da Rocha, na Região Metropolitana de São Paulo."
-    },
-    {
-     "titulo": "Casa de três andares desaba na Grande São Paulo",
-     "veiculo": "A Voz da Cidade",
-     "url": "https://avozdacidade.com/wp/casa-de-tres-andares-desaba-na-grande-sao-paulo/",
-     "publicado_rss": "2026-12-23T12:50:48+00:00",
-     "visto_em": "2026-12-23T10:00:06-03:00",
-     "evidencia": "Uma casa de três andares desabou na madrugada desta quarta-feira (23) no município de Franco da Rocha, na Grande São Paulo, devido a chuvas que atingiram a região."
-    },
-    {
-     "titulo": "Deslizamento derruba sobrado em Franco da Rocha e deixa moradores soterrados",
-     "veiculo": "UOL",
-     "url": "https://www.redetv.uol.com.br/deslizamento-derruba-sobrado-em-franco-da-rocha-e-deixa-moradores-soterrados/",
-     "publicado_rss": "2026-12-23T12:22:40+00:00",
-     "visto_em": "2026-12-23T09:30:05-03:00",
-     "evidencia": "Os bombeiros seguem buscando outros dois moradores soterrados na rua Lázaro Roque, no Jardim Cruzeiro."
-    },
-    {
-     "titulo": "Muro desaba após deslizamento de terra e atinge sobrado com quatro pessoas em SP; bombeiros buscam desaparecidos",
-     "veiculo": "Francês News",
-     "url": "https://francesnews.com.br/post/2026/12/23/50676-muro-desaba-apos-deslizamento-de-terra-e-atinge-sobrado-com-quatro-pessoas-em-sp-bombeiros-buscam-desaparecidos",
-     "publicado_rss": "2026-12-23T12:11:00+00:00",
-     "visto_em": "2026-12-23T09:30:05-03:00",
-     "evidencia": "Quatro pessoas estavam no sobrado no momento do acidente: um casal, a filha adolescente e a avó materna da jovem."
-    },
-    {
-     "titulo": "Deslizamento em Franco da Rocha deixa ao menos 4 soterrados",
-     "veiculo": "Ubiratã Online Notícias",
-     "url": "https://ubirataonline.com.br/deslizamento-em-franco-da-rocha-deixa-ao-menos-4-soterrados/",
-     "publicado_rss": "2026-12-23T12:02:14+00:00",
-     "visto_em": "2026-12-23T09:30:05-03:00",
-     "evidencia": "Foram registrados ao menos quatro soterrados em Franco da Rocha, de uma mesma família, após o desabamento de sobrado em Franco da Rocha, imóvel de três andares."
-    },
-    {
-     "titulo": "Deslizamento de terra derruba muro, atinge sobrado e deixa 4 pessoas soterradas na Grande SP",
-     "veiculo": "CGN",
-     "url": "https://cgn.inf.br/noticia/2261599/deslizamento-de-terra-derruba-muro-atinge-sobrado-e-deixa-4-pessoas-soterradas-na-grande-sp",
-     "publicado_rss": "2026-12-23T11:52:00+00:00",
-     "visto_em": "2026-12-23T09:30:05-03:00",
-     "evidencia": "Um deslizamento de terra derrubou um muro, atingiu um imóvel de três andares e deixou ao menos quatro pessoas soterradas em Franco da Rocha, na Grande São Paulo, na manhã desta quarta-feira, 23."
-    },
-    {
-     "titulo": "🚨 **Adolescente é resgatada com vida após sobrado desabar e três familiares ficarem soterrados em SP** Um sobrado de três andares desabou na madrugada desta quarta-feira (23), após um deslizamento de terra no Jardim Cruzeiro, em Franco da Rocha,",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/p/DhSgZOIStdU/",
-     "publicado_rss": "2026-12-23T11:20:32+00:00",
-     "visto_em": "2026-12-23T08:30:06-03:00",
-     "evidencia": "Um sobrado de três andares desabou na madrugada desta quarta-feira (23), após um deslizamento de terra no Jardim Cruzeiro, em Franco da Rocha,"
-    },
-    {
-     "titulo": "Bombeiros buscam três soterrados após prédio desabar na Grande São Paulo",
-     "veiculo": "Meio News",
-     "url": "https://www.meionews.com/noticias/bombeiros-buscam-tres-soterrados-apos-predio-desabar-na-grande-sao-paulo-584586",
-     "publicado_rss": "2026-12-23T11:12:11+00:00",
-     "visto_em": "2026-12-23T08:30:06-03:00",
-     "evidencia": "Uma adolescente de 17 anos foi resgatada com vida, enquanto equipes do Corpo de Bombeiros procuram outras três pessoas da mesma família que estariam sob os escombros."
-    },
-    {
-     "titulo": "Adolescente é resgatada com vida após deslizamento fazer casa desabar em SP; três seguem desaparecidos",
-     "veiculo": "CBN",
-     "url": "https://cbn.globo.com/sao-paulo/noticia/2026/12/23/adolescente-e-resgatada-com-vida-apos-deslizamento-fazer-casa-desabar-em-sp-tres-seguem-desaparecidos.ghtml",
-     "publicado_rss": "2026-12-23T10:27:46+00:00",
-     "visto_em": "2026-12-23T08:00:05-03:00",
-     "evidencia": "Uma adolescente de 17 anos foi resgatada com vida após a casa onde estava ser atingida por um deslizamento de terra e desabar na madrugada desta quarta-feira, em Franco da Rocha, na Grande São Paulo."
-    },
-    {
-     "titulo": "Desmoronamento de terra atinge residência com ao menos quatro pessoas em Franco da Rocha (SP); adolescente é resgatada com vida",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/adolescente-e-resgatada-com-vida-apos-desabamento-em-franco-da-rocha-sp-bombeiros-suspeitam-que-pais-estejam-soterrados/",
-     "publicado_rss": "2026-12-23T09:28:20+00:00",
-     "visto_em": "2026-12-23T07:30:06-03:00",
-     "evidencia": "Segundo o Corpo de Bombeiros, há informações de uma família com quatro pessoas atingidas."
-    },
-    {
-     "titulo": "Construção desaba em Franco da Rocha (SP) após deslizamento de terra",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/construcao-desaba-em-franco-da-rocha-sp-apos-deslizamento-de-terra",
-     "publicado_rss": "2026-12-23T10:03:09+00:00",
-     "visto_em": "2026-12-23T07:30:06-03:00",
-     "evidencia": "Uma residência de três pavimentos desabou na madrugada desta quarta-feira (23), no bairro Jardim Cruzeiro, em Franco da Rocha, em São Paulo."
-    },
-    {
-     "titulo": "Deslizamento de terra soterra pessoas em Franco da Rocha (SP)",
-     "veiculo": "UOL Notícias",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/deslizamento-de-terra-soterra-pessoas-em-franco-da-rocha-sp.ghtm",
-     "publicado_rss": "2026-12-23T09:38:28+00:00",
-     "visto_em": "2026-12-23T07:00:05-03:00",
-     "evidencia": "Deslizamento de terra soterra pessoas em Franco da Rocha (SP) UOL Notícias"
-    },
-    {
-     "titulo": "Prédio residencial desaba em Franco da Rocha, na Grande SP, após deslizamento de terra; família de quatro pessoas dormia no imóvel",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/construcao-desaba-em-franco-da-rocha-na-grande-sp-e-bombeiros-buscam-vitimas-em-escombros.ghtml",
-     "publicado_rss": "2026-12-23T09:20:04+00:00",
-     "visto_em": "2026-12-23T07:00:05-03:00",
-     "evidencia": "O Corpo de Bombeiros afirmou que a jovem de 17 anos resgatada informou que havia mais três pessoas soterradas."
-    },
-    {
-     "titulo": "Bombeiros procuram por vítimas após deslizamento de terra em Franco da Rocha, Grande SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sao-paulo/bom-dia-sp/video/bombeiros-procuram-por-vitimas-apos-deslizamento-de-terra-em-franco-da-rocha-grande-sp-15357699.ghtml",
-     "publicado_rss": "2026-12-23T09:23:51+00:00",
-     "visto_em": "2026-12-23T07:00:05-03:00",
-     "evidencia": "Bombeiros procuram por vítimas após deslizamento de terra em Franco da Rocha, Grande SP"
     }
    ]
   },
@@ -6051,85 +6154,6 @@
    ]
   },
   {
-   "id": "c845b1de0cd9",
-   "secao": "desastres",
-   "tipo_evento": "outro",
-   "titulo": "Desabamentos de casas em Juiz de Fora (MG) deixam mortos e desaparecidos",
-   "resumo": "Duas casas desabaram em Juiz de Fora no domingo (20), nos bairros Granbery e Borboleta. No Granbery os bombeiros confirmaram a morte de uma mulher e depois de uma segunda vítima, e no Borboleta quatro pessoas foram retiradas com vida e oito estavam desaparecidas; a Defesa Civil evacuou imóveis vizinhos.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Juiz de Fora",
-   "uf": "MG",
-   "cod_ibge": "3136702",
-   "lat": -21.7455,
-   "lon": -43.4647,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-20",
-   "indicadores": {
-    "mortes": 2,
-    "desaparecidos": 8,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-21T08:00:06-03:00",
-   "atualizado_em": "2026-12-22T07:35:11-03:00",
-   "outros_locais": [],
-   "n_fontes": 5,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "Quatro pessoas morrem após desabamentos de imóveis no interior de Minas",
-     "veiculo": "Tapiraímg TV",
-     "url": "https://www.tapiraimgtv.com.br/noticia/25112/quatro-pessoas-morrem-apos-desabamentos-de-imoveis-no-interior-de-minas",
-     "publicado_rss": "2026-12-22T04:11:00+00:00",
-     "visto_em": "2026-12-22T07:00:05-03:00",
-     "evidencia": "O desabamento de dois imóveis deixou quatro mortos em Juiz de Fora, na Zona da Mata de Minas Gerais, em meio às fortes chuvas que atingiram a cidade no domingo (20)."
-    },
-    {
-     "titulo": "Desabamentos em Juiz de Fora (MG) deixam 4 mortos, entre eles uma criança",
-     "veiculo": "SBT News",
-     "url": "https://sbtnews.sbt.com.br/noticia/brasil/desabamentos-em-juiz-de-fora-mg-deixam-4-mortos-entre-eles-uma-crianca",
-     "publicado_rss": "2026-12-21T20:31:49+00:00",
-     "visto_em": "2026-12-21T18:00:09-03:00",
-     "evidencia": "O desabamento de dois imóveis deixou quatro mortos em Juiz de Fora, na Zona da Mata de Minas Gerais, em meio às fortes chuvas que atingiram a cidade no domingo (20)."
-    },
-    {
-     "titulo": "Após tragédia, Prefeitura de Juiz de Fora prepara novo decreto de calamidade pública",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/juizdefora/apos-tragedia-prefeitura-de-juiz-de-fora-prepara-novo-decreto-de-calamidade-publica/",
-     "publicado_rss": "2026-12-21T17:28:05+00:00",
-     "visto_em": "2026-12-21T15:00:05-03:00",
-     "evidencia": "A Prefeitura de Juiz de Fora anunciou que vai decretar situação de calamidade pública após as fortes chuvas e a tragédia que matou quatro pessoas e deixou sete feridos neste fim de semana."
-    },
-    {
-     "titulo": "Juiz de Fora decreta estado de calamidade pública e luto oficial de três dias após desabamento de dois ...",
-     "veiculo": "Acessa.com",
-     "url": "https://www.acessa.com/cidade/2026/12/346641-juiz-de-fora-decreta-estado-de-calamidade-publica-e-luto-oficial-de-tres-dias-apos-desabamento-de-dois-predios.html",
-     "publicado_rss": "2026-12-21T13:52:30+00:00",
-     "visto_em": "2026-12-21T11:30:06-03:00",
-     "evidencia": "A prefeita de Juiz de Fora, Margarida Salomão, decretou na manhã desta segunda-feira (21) estado de calamidade pública e luto oficial de três dias no município após o desabamento total de dois prédios particulares nos bairros Granbery e Borboleta."
-    },
-    {
-     "titulo": "Desabamentos deixam mortos e desaparecidos em Juiz de Fora",
-     "veiculo": "www.n3news.com.br",
-     "url": "https://www.n3news.com.br/2026/12/juiz-de-fora-registra-dois-desabamentos",
-     "publicado_rss": "2026-12-21T10:19:00+00:00",
-     "visto_em": "2026-12-21T08:00:06-03:00",
-     "evidencia": "Dois desabamentos em Juiz de Fora deixam mortos e desaparecidos; Defesa Civil evacua imóveis próximos"
-    }
-   ]
-  },
-  {
    "id": "ff8d2837e126",
    "secao": "desastres",
    "tipo_evento": "outro",
@@ -6732,14 +6756,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-22T11:30:07-03:00",
-   "atualizado_em": "2026-12-24T10:33:34-03:00",
+   "atualizado_em": "2026-12-24T11:06:14-03:00",
    "outros_locais": null,
-   "n_fontes": 31,
-   "n_veiculos": 18,
+   "n_fontes": 32,
+   "n_veiculos": 19,
    "fonte_unica": false,
-   "com_evidencia": 29,
-   "com_texto": 28,
+   "com_evidencia": 30,
+   "com_texto": 29,
    "fontes": [
+    {
+     "titulo": "Falta de água atinge deiversos bairros em Dourados",
+     "veiculo": "Dourados Agora",
+     "url": "https://www.douradosagora.com.br/noticias/dourados/falta-de-agua-atinge-deiversos-bairros-em-dourados",
+     "publicado_rss": "2026-12-24T12:42:00+00:00",
+     "visto_em": "2026-12-24T11:00:09-03:00",
+     "evidencia": "Com a falta de água atingindo 65 bairros, moradores precisaram transferir a ceia para a casa de familiares e amigos ou até mesmo cancelar o encontro."
+    },
     {
      "titulo": "Torneiras secas em 65 bairros trazem transtorno a famílias de Dourados na véspera de Natal",
      "veiculo": "Dourados Informa",
@@ -14405,77 +14437,6 @@
    ]
   },
   {
-   "id": "013cd3904eba",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Brasilândia (MS) decreta emergência por chuvas e MS chega a 41 municípios",
-   "resumo": "Brasilândia decretou situação de emergência nível dois por 180 dias, após chuvas causarem erosões, rompimento de aterros e danos a pontes, e Mato Grosso do Sul chegou a 41 municípios em emergência. Vicentina trocou a calamidade pública por emergência no mesmo dia, e o estado soma 589 desabrigados e 1.028 desalojados desde setembro.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Brasilândia",
-   "uf": "MS",
-   "cod_ibge": "5002308",
-   "lat": -21.0759,
-   "lon": -52.434,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-21",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1028,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-21T08:30:06-03:00",
-   "atualizado_em": "2026-12-21T10:34:36-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Jornal Midiamax. . Brasilândia foi o 41º município de Mato Grosso do Sul a decretar situação de emergência, com publicação nesta segunda-feira (21). \n\nAssim, mais da metade do Estado está em emergência ou calamidade em decorrência das fortes chuvas, que destruíram estradas e pontes, alagaram cidades, deixaram 1.617 desabrigados e desalojados, com mais de 44 mil pessoas impactadas pelos temporais.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/brasil%C3%A2ndia-foi-o-41%C2%BA-munic%C3%ADpio-de-mato-grosso-do-sul-a-decretar-situa%C3%A7%C3%A3o-de-eme/1879272529862910/",
-     "publicado_rss": "2026-12-21T12:38:34+00:00",
-     "visto_em": "2026-12-21T10:30:07-03:00",
-     "evidencia": "Brasilândia foi o 41º município de Mato Grosso do Sul a decretar situação de emergência, com publicação nesta segunda-feira (21)."
-    },
-    {
-     "titulo": "Mais da metade de Mato Grosso do Sul está em situação de emergência ou calamidade após temporais",
-     "veiculo": "OCORREIONEWS",
-     "url": "https://www.ocorreionews.com.br/2026/12/21/mais-da-metade-de-mato-grosso-do-sul-esta-em-situacao-de-emergencia-ou-calamidade-apos-temporais/",
-     "publicado_rss": "2026-12-21T10:56:00+00:00",
-     "visto_em": "2026-12-21T09:00:07-03:00",
-     "evidencia": "Brasilândia foi o 41º município de Mato Grosso do Sul a decretar situação de emergência, com publicação nesta segunda-feira (21)."
-    },
-    {
-     "titulo": "Mais da metade dos municípios de Mato Grosso do Sul decreta emergência por causa das chuvas",
-     "veiculo": "RCN 67",
-     "url": "https://www.rcn67.com.br/campo-grande/mais-da-metade-dos-municipios-de-mato-grosso-do-sul-decreta-emergencia-por-causa-das-chuvas/",
-     "publicado_rss": "2026-12-21T11:11:53+00:00",
-     "visto_em": "2026-12-21T08:30:06-03:00",
-     "evidencia": "Brasilândia se tornou o 41º município de Mato Grosso do Sul a decretar situação de emergência em razão dos estragos provocados pelas fortes chuvas."
-    },
-    {
-     "titulo": "Chuvas levam 41 municípios de MS a decretar emergência",
-     "veiculo": "REDE JOTA FM",
-     "url": "https://www.radiojotafm.com.br/geral/2026/12/21/chuvas-levam-41-municipios-de-ms-a-decretar-emergencia.html",
-     "publicado_rss": "2026-12-21T11:27:52+00:00",
-     "visto_em": "2026-12-21T08:30:06-03:00",
-     "evidencia": "Com a publicação do decreto de Brasilândia nesta segunda-feira (21), o Estado chegou a 41 municípios em situação de emergência em decorrência das fortes chuvas, ultrapassando a metade das cidades sul-mato-grossenses."
-    }
-   ]
-  },
-  {
    "id": "0dd5c290e332",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -15883,6 +15844,69 @@
    ]
   },
   {
+   "id": "486b702b0f35",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Tubarão (SC) pede que 11 bairros fechem registros por baixo nível de reservatórios",
+   "resumo": "A Tubarão Saneamento orienta moradores de 11 bairros a manterem os registros fechados até a meia-noite de 23/12 devido ao baixo nível dos reservatórios, após aumento do consumo na onda de calor. Um caminhão-pipa auxilia o abastecimento e a empresa alerta para possíveis interrupções e alterações na pressão e na cor da água.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Tubarão",
+   "uf": "SC",
+   "cod_ibge": "4218707",
+   "lat": -28.4816,
+   "lon": -49.0372,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-23",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-23T22:00:08-03:00",
+   "atualizado_em": "2026-12-24T11:06:10-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Em pleno calorão: falta de água atinge bairros de Tubarão e Capivari de Baixo na véspera de Natal",
+     "veiculo": "Hora Hiper",
+     "url": "https://horahiper.com.br/geral/em-pleno-calorao-falta-de-agua-atinge-bairros-de-tubarao-e-capivari-de-baixo-na-vespera-de-natal-201907",
+     "publicado_rss": "2026-12-24T13:37:00+00:00",
+     "visto_em": "2026-12-24T11:00:09-03:00",
+     "evidencia": "Moradores de 16 bairros de Tubarão e Capivari de Baixo enfrentam problemas no abastecimento de água nesta véspera de Natal, quinta-feira (24)."
+    },
+    {
+     "titulo": "Falta de água pode atingir 11 bairros de Tubarão",
+     "veiculo": "Notisul",
+     "url": "https://www.notisul.com.br/falta-de-agua-pode-atingir-11-bairros-de-tubarao/",
+     "publicado_rss": "2026-12-24T12:18:33+00:00",
+     "visto_em": "2026-12-24T09:30:08-03:00",
+     "evidencia": "Moradores de 11 bairros de Tubarão podem enfrentar problemas no abastecimento de água devido ao nível crítico de um dos reservatórios do sistema."
+    },
+    {
+     "titulo": "Tubarão Saneamento orienta moradores de 11 bairros a fechar registros por risco de falta de água",
+     "veiculo": "Portal Infosul",
+     "url": "https://www.portalinfosul.com.br/tubarao-saneamento-orienta-moradores-de-11-bairros-a-fechar-registros-por-risco-de-falta-de-agua/",
+     "publicado_rss": "2026-12-24T00:28:52+00:00",
+     "visto_em": "2026-12-23T22:00:08-03:00",
+     "evidencia": "Como medida emergencial, um caminhão-pipa está sendo utilizado para auxiliar no abastecimento dos reservatórios mais comprometidos."
+    }
+   ]
+  },
+  {
    "id": "e55944d0bbee",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -16210,61 +16234,6 @@
      "publicado_rss": "2026-12-24T11:56:40+00:00",
      "visto_em": "2026-12-24T09:30:08-03:00",
      "evidencia": "Uma família de São José ficou desalojada após o destelhamento da casa; ninguém se feriu"
-    }
-   ]
-  },
-  {
-   "id": "486b702b0f35",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Tubarão (SC) pede que 11 bairros fechem registros por baixo nível de reservatórios",
-   "resumo": "A Tubarão Saneamento orienta moradores de 11 bairros a manterem os registros fechados até a meia-noite de 23/12 devido ao baixo nível dos reservatórios, após aumento do consumo na onda de calor. Um caminhão-pipa auxilia o abastecimento e a empresa alerta para possíveis interrupções e alterações na pressão e na cor da água.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Tubarão",
-   "uf": "SC",
-   "cod_ibge": "4218707",
-   "lat": -28.4816,
-   "lon": -49.0372,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-23",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-23T22:00:08-03:00",
-   "atualizado_em": "2026-12-24T09:34:52-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Falta de água pode atingir 11 bairros de Tubarão",
-     "veiculo": "Notisul",
-     "url": "https://www.notisul.com.br/falta-de-agua-pode-atingir-11-bairros-de-tubarao/",
-     "publicado_rss": "2026-12-24T12:18:33+00:00",
-     "visto_em": "2026-12-24T09:30:08-03:00",
-     "evidencia": "Moradores de 11 bairros de Tubarão podem enfrentar problemas no abastecimento de água devido ao nível crítico de um dos reservatórios do sistema."
-    },
-    {
-     "titulo": "Tubarão Saneamento orienta moradores de 11 bairros a fechar registros por risco de falta de água",
-     "veiculo": "Portal Infosul",
-     "url": "https://www.portalinfosul.com.br/tubarao-saneamento-orienta-moradores-de-11-bairros-a-fechar-registros-por-risco-de-falta-de-agua/",
-     "publicado_rss": "2026-12-24T00:28:52+00:00",
-     "visto_em": "2026-12-23T22:00:08-03:00",
-     "evidencia": "Como medida emergencial, um caminhão-pipa está sendo utilizado para auxiliar no abastecimento dos reservatórios mais comprometidos."
     }
    ]
   },
@@ -21374,109 +21343,6 @@
    ]
   },
   {
-   "id": "3c4e8994811e",
-   "secao": "desastres",
-   "tipo_evento": "deslizamento",
-   "titulo": "Deslizamento atinge muro de contenção no Morro da Carioca, em Angra dos Reis (RJ)",
-   "resumo": "Deslizamento atingiu um muro de contenção no Morro da Carioca na tarde de 18/12, com 11 residências e uma rua interditadas e área isolada pela Defesa Civil. Vistoria identificou alto risco de rompimento em um ponto do muro; não há registro de mortos ou feridos.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Angra dos Reis",
-   "uf": "RJ",
-   "cod_ibge": "3300100",
-   "lat": -22.9364,
-   "lon": -44.3856,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-18",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": true,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-18T19:00:07-03:00",
-   "atualizado_em": "2026-12-21T10:34:27-03:00",
-   "outros_locais": null,
-   "n_fontes": 8,
-   "n_veiculos": 6,
-   "fonte_unica": false,
-   "com_evidencia": 8,
-   "com_texto": 7,
-   "fontes": [
-    {
-     "titulo": "Novos deslizamentos no Morro da Carioca deixam 35 imóveis interditados e 86 moradores afetados em Angra dos Reis",
-     "veiculo": "A Cidade Costa Verde",
-     "url": "https://acidadecostaverde.com.br/noticia/novos-deslizamentos-no-morro-da-carioca-deixam-35-imoveis-interditados-e-86-moradores-afetados-em-angra-dos-reis",
-     "publicado_rss": "2026-12-21T13:11:00+00:00",
-     "visto_em": "2026-12-21T10:30:07-03:00",
-     "evidencia": "Ao todo, 35 imóveis foram interditados e 86 moradores afetados após sucessivos deslizamentos de terra e rochas na encosta."
-    },
-    {
-     "titulo": "Angra dos Reis tem 35 imóveis interditados e 86 moradores afetados após novos deslizamentos no Morro da Carioca",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/20/angra-dos-reis-tem-35-imoveis-interditados-e-86-moradores-afetados-apos-novos-deslizamentos-no-morro-da-carioca.ghtml",
-     "publicado_rss": "2026-12-20T21:36:05+00:00",
-     "visto_em": "2026-12-20T19:00:07-03:00",
-     "evidencia": "Uma avaliação técnica realizada por geólogas e engenheiros constatou alto risco de rompimento em um ponto específico da estrutura."
-    },
-    {
-     "titulo": "Angra dos Reis: após deslizamento, ponto de interdição no Morro da Carioca é ampliado; 22 imóveis são interditados",
-     "veiculo": "Costazul FM",
-     "url": "https://costazul.fm/angra-dos-reis-area-de-deslizamento-no-morro-da-carioca-comeca-a-ser-recuperada-pelo-governo-municipal/",
-     "publicado_rss": "2026-12-20T13:00:00+00:00",
-     "visto_em": "2026-12-20T10:30:06-03:00",
-     "evidencia": "O incidente não registrou feridos ou mortos."
-    },
-    {
-     "titulo": "Brasil: deslizamento de terra derruba duas casas em Angra dos Reis e prefeitura acusa estado de abandonar muro",
-     "veiculo": "Prensa Mercosur",
-     "url": "https://prensamercosur.org/2026/12/19/brasil-deslizamento-de-terra-derruba-duas-casas-em-angra-dos-reis-e-prefeitura-acusa-estado-de-abandonar-muro/",
-     "publicado_rss": "2026-12-19T17:56:09+00:00",
-     "visto_em": "2026-12-19T15:00:05-03:00",
-     "evidencia": "Uma das casas ruiu por completo, enquanto a outra desabou apenas parcialmente."
-    },
-    {
-     "titulo": "Deslizamento após chuvas atinge casas e deixa desalojados em Angra dos Reis",
-     "veiculo": "UOL Notícias",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/19/duas-casas-desabam-em-angra-e-24-pessoas-ficam-desalojadas.ghtm",
-     "publicado_rss": "2026-12-19T16:21:55+00:00",
-     "visto_em": "2026-12-19T13:30:05-03:00",
-     "evidencia": "A Prefeitura de Angra informou que 24 pessoas e cinco animais estão desalojados."
-    },
-    {
-     "titulo": "VÍDEO: Casas desabam após deslizamento de terra atingir muro de contenção em Angra dos Reis",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/19/video-casas-desabam-apos-deslizamento-de-terra-atingir-muro-de-contencao-em-angra-dos-reis.ghtml",
-     "publicado_rss": "2026-12-19T13:50:07+00:00",
-     "visto_em": "2026-12-19T11:00:07-03:00",
-     "evidencia": "Na manhã deste sábado (19), a Prefeitura de Angra dos Reis informou que 24 pessoas e cinco animais estão desalojados."
-    },
-    {
-     "titulo": "Deslizamento atinge muro de contenção no Morro da Carioca",
-     "veiculo": "O Dia",
-     "url": "https://odia.ig.com.br/angra-dos-reis/2026/12/7333144-deslizamento-atinge-muro-de-contencao-no-morro-da-carioca.html",
-     "publicado_rss": "2026-12-18T23:33:33+00:00",
-     "visto_em": "2026-12-18T21:00:05-03:00",
-     "evidencia": "Uma vistoria técnica, conduzida por geólogas e engenheiros, identificou alto risco de rompimento em um ponto específico do muro."
-    },
-    {
-     "titulo": "Deslizamento de terra atinge muro de contenção em Angra dos Reis",
-     "veiculo": "G1",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSzlMSGY2TXhhVktDWXpJMlkyQjBCd19ib19qeXUtWWhxUXdhcE5PeGE0MXRoTXBaRHpBVkdoMkE5ZmwwN3J5OUJiTHRKbUloc19kc0J3V29uZXhmTTBMMVY3bmFWbEExX1VFMUlrS2FiUC1mQVdzMVVUbHNadFFfT3Z4NmpBdjh2dWJhUnlZS3QwMFpTYW9RbEFvZlNNZFQ3OFg4SDd4LUhOSXc1cjlUS1hRMGVCMFJKZDQ2V2x0OUgtUE1SZHRnd3hTN2MwbVNTdUHSAeABQVVfeXFMUG92LVBHNU15Wm9GWWhfRnJaOWd6b2tvd0xjWDJNSjF3VkwzRG43M1NpaHpZTHFaRGh3OXNsQXg3bmM4YmpSbjhHYnRvazRQQmNrWWM2c2tITC0zTEpLdG9ac0tfZjVPMlk2N1VhWnpGeENpZjlGN09ITHRnTlJRWnhHMDZWbHN3MHdCR2xGTURfZVlrZVVuTzlfckUwS3Vnb2VqSXB1RC16ck9ZTXpuTjZjeVZCVlg3Y2NkYjlMZy1qYkRXLXlZandKUnpMSl9TSlB1SXZ3MHdvdk94WjZrV1Q?oc=5",
-     "publicado_rss": "2026-12-18T21:33:58+00:00",
-     "visto_em": "2026-12-18T19:00:07-03:00",
-     "evidencia": "Deslizamento de terra atinge muro de contenção em Angra dos Reis"
-    }
-   ]
-  },
-  {
    "id": "5a92f53e9439",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -21505,14 +21371,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-14T10:30:06-03:00",
-   "atualizado_em": "2026-12-24T10:33:48-03:00",
+   "atualizado_em": "2026-12-24T11:05:03-03:00",
    "outros_locais": null,
-   "n_fontes": 154,
+   "n_fontes": 155,
    "n_veiculos": 64,
    "fonte_unica": false,
-   "com_evidencia": 153,
-   "com_texto": 143,
+   "com_evidencia": 154,
+   "com_texto": 144,
    "fontes": [
+    {
+     "titulo": "Imagens térmicas da FAB mostram resgate de homem ilhado em telhado em Fátima do Sul",
+     "veiculo": "msnews.com.br",
+     "url": "https://www.msnews.com.br/noticia/175542/imagens-termicas-da-fab-mostram-resgate-de-homem-ilhado-em-telhado-em-fatima-do-sul",
+     "publicado_rss": "2026-12-24T12:13:00+00:00",
+     "visto_em": "2026-12-24T11:00:09-03:00",
+     "evidencia": "A prefeitura classificou a cheia como a maior da história do município."
+    },
     {
      "titulo": "Anderson Totó: Caminhão dos bombeiros conduz cortejo de voluntário morto em enchente no Rio Dourados, em Fátima do Sul",
      "veiculo": "msnews.com.br",
@@ -29841,45 +29715,46 @@
   ]
  },
  "contagem": {
-  "publicados": 176,
+  "publicados": 174,
   "em_acompanhamento": 15,
-  "aguardando": 58
+  "aguardando": 57
  },
  "rodada": {
-  "ultima_rodada": "2026-12-24T10:30:07-03:00",
+  "ultima_rodada": "2026-12-24T11:00:09-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 154,
-   "itens_unicos": 109,
+   "itens_brutos": 156,
+   "itens_unicos": 114,
    "completa": true,
-   "novos": 32,
-   "descartes_filtro": 7
+   "novos": 29,
+   "descartes_filtro": 9
   },
   "triagem": {
    "executada": true,
-   "na_fila": 32,
-   "passaram_passo1": 20,
-   "lidas_passo2": 20,
-   "eventos_extraidos": 19,
-   "eventos_decididos": 1,
+   "na_fila": 29,
+   "passaram_passo1": 18,
+   "lidas_passo2": 18,
+   "eventos_extraidos": 15,
+   "eventos_decididos": 4,
    "fora_do_lote": 0,
-   "espera_lote_s": 0,
+   "espera_lote_s": 115,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.011402,
-   "chamadas": 22,
+   "custo_rodada_usd": 0.030156,
+   "chamadas": 25,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.011402
+    "claude-haiku-5-5": 0.010715,
+    "claude-sonnet-5-5": 0.019441
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.1614,
-  "mes_usd": 24.3566,
+  "hoje_usd": 0.1916,
+  "mes_usd": 24.3868,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
