@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T13:05:45-03:00",
+ "gerado_em": "2026-12-24T13:35:41-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -8,417 +8,312 @@
  },
  "eventos": [
   {
-   "id": "be79ca760822",
-   "secao": "desastres",
-   "tipo_evento": "deslizamento",
-   "titulo": "Prédio desaba após deslizamento de terra em Franco da Rocha (SP); Bombeiros buscam soterrados",
-   "resumo": "Um prédio residencial de três pavimentos desabou após deslizamento de terra na Rua Hipólito Soares, em Franco da Rocha. Uma adolescente de 17 anos foi resgatada consciente e informou que outras três pessoas seguem soterradas; os Bombeiros continuam as buscas.",
+   "id": "af1d3d8bdc63",
+   "secao": "agua_barragens",
+   "tipo_evento": "barragem",
+   "titulo": "Barragem da usina São João se rompe em Ponta Porã (MS) e agrava cheia do Rio Dourados",
+   "resumo": "O diretor de operações da Sanesul confirmou ao Dourados News o rompimento da barragem da unidade II da Usina Hidrelétrica São João, em Ponta Porã, que agravou a cheia do Rio Dourados. Em Dourados, a estação de captação da Sanesul, que abastece metade da população, foi inundada, e a empresa adotou procedimentos emergenciais.",
    "gravidade": 5,
    "urgencia": "imediata",
-   "municipio": "Franco da Rocha",
-   "uf": "SP",
-   "cod_ibge": "3516408",
-   "lat": -23.3142,
-   "lon": -46.7358,
+   "municipio": "Ponta Porã",
+   "uf": "MS",
+   "cod_ibge": "5006606",
+   "lat": -22.2023,
+   "lon": -55.5836,
    "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-23",
+   "corpo_hidrico": "Rio Dourados",
+   "data_evento": "2026-12-22",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
     "desabrigados_ou_desalojados": 0,
     "decreto": "nenhum",
-    "rompimento_de_barragem": false,
+    "rompimento_de_barragem": true,
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
     "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-23T07:00:05-03:00",
-   "atualizado_em": "2026-12-24T12:34:32-03:00",
+   "primeiro_visto_em": "2026-12-22T13:00:05-03:00",
+   "atualizado_em": "2026-12-24T13:34:30-03:00",
    "outros_locais": null,
-   "n_fontes": 47,
-   "n_veiculos": 37,
+   "n_fontes": 20,
+   "n_veiculos": 15,
    "fonte_unica": false,
-   "com_evidencia": 47,
-   "com_texto": 42,
+   "com_evidencia": 20,
+   "com_texto": 18,
    "fontes": [
     {
-     "titulo": "SP: adolescente sobrevive a deslizamento de terra; pai, mãe e avó dela morrem soterrados",
-     "veiculo": "Notícias ao Minuto Brasil",
-     "url": "https://www.noticiasaominuto.com.br/brasil/2439230/sp-adolescente-sobrevive-a-deslizamento-de-terra-pai-mae-e-avo-dela-morrem-soterrados",
-     "publicado_rss": "2026-12-24T15:00:00+00:00",
-     "visto_em": "2026-12-24T12:30:06-03:00",
-     "evidencia": "Quatro pessoas haviam ficado soterradas na manhã de quarta, 23, após o desabamento derrubar um muro e destruir por completo um imóvel de três andares."
+     "titulo": "MP cobra fiscalização de 38 barragens após enchentes em MS",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/24/mp-fiscalizacao-38-barragens-enchentes-ms/",
+     "publicado_rss": "2026-12-24T14:50:00+00:00",
+     "visto_em": "2026-12-24T13:30:08-03:00",
+     "evidencia": "Em Ponta Porã, a empresa responsável pelas usinas São João I e II confirmou o rompimento das laterais das duas barragens durante as chuvas."
     },
     {
-     "titulo": "Bombeiros encontram terceiro corpo em desabamento na Grande SP",
-     "veiculo": "Folha PE",
-     "url": "https://www.folhape.com.br/noticias/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp/531505/",
-     "publicado_rss": "2026-12-24T14:01:00+00:00",
-     "visto_em": "2026-12-24T12:30:06-03:00",
-     "evidencia": "Os corpos de duas mulheres já tinham sido resgatados na própria quarta-feira (23), dia do incidente."
-    },
-    {
-     "titulo": "Polícia pede prisão de homem investigado por obra irregular ligada a desabamento que matou três pessoas em...",
-     "veiculo": "Diário de São Paulo",
-     "url": "https://spdiario.com.br/noticias/noticias-de-sp/policia-pede-prisao-de-homem-investigado-por-obra-irregular-ligada-a-desabamento-que-matou-tres-pessoas-em-franco-da-rocha.html",
-     "publicado_rss": "2026-12-24T15:05:10+00:00",
-     "visto_em": "2026-12-24T12:30:06-03:00",
-     "evidencia": "A tragédia aconteceu na madrugada de quarta-feira (23), após um deslizamento de terra atingir o imóvel."
-    },
-    {
-     "titulo": "Bombeiros encontram terceira vítima de desabamento na Grande SP",
-     "veiculo": "SRzd",
-     "url": "https://srzd.com/blog/brasil/sao-paulo-brasil/bombeiros-encontram-terceira-vitima-de-desabamento-na-grande-sp/",
-     "publicado_rss": "2026-12-24T15:17:35+00:00",
-     "visto_em": "2026-12-24T12:30:06-03:00",
-     "evidencia": "O Corpo de Bombeiros encontrou, na madrugada desta quinta-feira (24), o corpo da terceira vítima do desabamento de uma residência em Franco da Rocha, na Grande São Paulo."
-    },
-    {
-     "titulo": "Grande SP: adolescente sobrevive a deslizamento; pai, mãe e avó morrem soterrados",
-     "veiculo": "InfoMoney",
-     "url": "https://www.infomoney.com.br/brasil/grande-sp-adolescente-sobrevive-a-deslizamento-pai-mae-e-avo-morrem-soterrados/",
-     "publicado_rss": "2026-12-24T13:16:53+00:00",
+     "titulo": "Prefeito de Ponta Porã associa rompimento de barragem ao agravamento das inundações em Itahum e Fátima do Sul",
+     "veiculo": "msnews.com.br",
+     "url": "https://www.msnews.com.br/noticia/175544/prefeito-de-ponta-pora-associa-rompimento-de-barragem-ao-agravamento-das-inundacoes-em-itahum-e-fatima-do-sul",
+     "publicado_rss": "2026-12-24T12:13:00+00:00",
      "visto_em": "2026-12-24T11:00:09-03:00",
-     "evidencia": "Ela perdeu a mãe, Renata, o pai, Régis, e a avó no acidente – o nome dela não foi divulgado."
+     "evidencia": "Pelo menos 34 famílias precisaram deixar suas residências."
     },
     {
-     "titulo": "Deslizamento em SP deixa três mortos da mesma família; obra vizinha havia sido embargada",
-     "veiculo": "Revista Fórum",
-     "url": "https://revistaforum.com.br/brasil/deslizamento-sp-tres-mortos/",
-     "publicado_rss": "2026-12-24T12:12:52+00:00",
-     "visto_em": "2026-12-24T09:30:08-03:00",
-     "evidencia": "O Corpo de Bombeiros localizou nesta quinta-feira (24), em Franco da Rocha, na Grande São Paulo, o corpo de Reginaldo de Oliveira Silva, de 45 anos, elevando para três o número de mortos no desabamento de um sobrado de três andares atingido por deslizamento de terra na quarta-feira (23), na Rua Lázaro Roque, no Jardim Cruzeiro."
+     "titulo": "Prefeito de Ponta Porã associa rompimento de barragem ao agravamento das inundações",
+     "veiculo": "msnews.com.br",
+     "url": "https://www.msnews.com.br/noticia/175544/prefeito-de-ponta-pora-associa-rompimento-de-barragem-ao-agravamento-das-inunda-ccedil-otilde-es",
+     "publicado_rss": "2026-12-24T12:13:00+00:00",
+     "visto_em": "2026-12-24T10:30:07-03:00",
+     "evidencia": "O corpo do empresário e voluntário Anderson Costa Soares de Freitas, de 43 anos, conhecido como Totó, foi localizado na manhã desta quarta-feira."
     },
     {
-     "titulo": "Sobe para três o número de mortos em desabamento provocado por deslizamento em SP",
-     "veiculo": "portal24.com.br",
-     "url": "https://www.portal24.com.br/noticia/23494/cascavel/geral/sobe-para-tres-o-numero-de-mortos-em-desabamento-provocado-por-deslizamento-em-sp.html",
-     "publicado_rss": "2026-12-24T11:57:00+00:00",
-     "visto_em": "2026-12-24T09:30:08-03:00",
-     "evidencia": "Subiu para três o número de mortos após um deslizamento de terra provocar o desabamento de um sobrado de três andares em Franco da Rocha, na Grande São Paulo."
+     "titulo": "Governo apura danos em duas barragens entre Ponta Porã e Dourados e possível impacto nas enchentes em MS",
+     "veiculo": "MS em Foco",
+     "url": "https://msemfoco.com.br/noticia/7868/governo-apura-danos-em-duas-barragens-entre-ponta-pora-e-dourados-e-possivel-impacto-nas-enchentes-em-ms",
+     "publicado_rss": "2026-12-24T11:25:00+00:00",
+     "visto_em": "2026-12-24T10:00:09-03:00",
+     "evidencia": "Segundo o órgão, houve ruptura parcial lateral, provocando o esvaziamento gradual do reservatório."
     },
     {
-     "titulo": "Deslizamento em Franco da Rocha deixa três mortos",
-     "veiculo": "Rádio 93 FM",
-     "url": "https://radio93.com.br/noticias/brasil/deslizamento-em-franco-da-rocha-deixa-tres-mortos/",
-     "publicado_rss": "2026-12-24T11:32:33+00:00",
+     "titulo": "Jornal Midiamax. . Duas barragens de usina hidrelétrica em Ponta Porã, município a 351 km de Campo Grande, romperam parcialmente nesta semana após as fortes chuvas. \n\nDe acordo com o Governo de Mato Grosso do Sul, a gravidade dos danos está em avaliação, mas já foi descartado o rompimento total do barramento.\n\n📸: @treslagoasmilgrauu\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/duas-barragens-de-usina-hidrel%C3%A9trica-em-ponta-por%C3%A3-munic%C3%ADpio-a-351-km-de-campo-g/1738433364651461/",
+     "publicado_rss": "2026-12-24T11:06:35+00:00",
      "visto_em": "2026-12-24T09:00:10-03:00",
-     "evidencia": "Subiu para três o número de mortos após um deslizamento de terra que provocou o desabamento de um sobrado de três andares, em Franco da Rocha, na Grande São Paulo, na madrugada de quarta-feira (23)."
+     "evidencia": "Duas barragens de usina hidrelétrica em Ponta Porã, município a 351 km de Campo Grande, romperam parcialmente nesta semana após as fortes chuvas."
     },
     {
-     "titulo": "Sobe para três o número de mortos em deslizamento em Franco da Rocha",
-     "veiculo": "nn1.com.br",
-     "url": "https://nn1.com.br/2026/12/24/sobe-para-tres-o-numero-de-mortos-em-deslizamento-em-franco-da-rocha",
-     "publicado_rss": "2026-12-24T11:20:00+00:00",
-     "visto_em": "2026-12-24T08:30:06-03:00",
-     "evidencia": "Subiu para três o número de mortos no deslizamento de terra que derrubou um sobrado de três andares em Franco da Rocha, na Grande São Paulo."
-    },
-    {
-     "titulo": "Desabamento em Franco da Rocha deixa três mortos confirmados",
-     "veiculo": "Diário do Estado",
-     "url": "https://diariodoestadogo.com.br/desabamento-em-franco-da-rocha-deixa-tres-mortos-confirmados/",
-     "publicado_rss": "2026-12-24T10:48:21+00:00",
-     "visto_em": "2026-12-24T08:00:06-03:00",
-     "evidencia": "O número de mortos no desabamento de um sobrado em Franco da Rocha, na Grande São Paulo, subiu para três."
-    },
-    {
-     "titulo": "Corpo de Reginaldo é encontrado após 20 horas de buscas em Franco da Rocha",
-     "veiculo": "Conexão Juquery",
-     "url": "https://conexaojuquery.com.br/noticia/corpo-de-reginaldo-e-encontrado-apos-20-horas-de-buscas-em-franco-da-rocha",
-     "publicado_rss": "2026-12-24T10:15:00+00:00",
+     "titulo": "Enchentes históricas atingem 82% dos municípios de Mato Grosso do Sul",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/24/imagens-aereas-mostram-gravidade-das-enchentes-no-mato-grosso-do-sul/",
+     "publicado_rss": "2026-12-24T10:26:33+00:00",
      "visto_em": "2026-12-24T07:30:08-03:00",
-     "evidencia": "O desabamento deixou três pessoas da mesma família mortas."
+     "evidencia": "A situação atingiu níveis críticos no extremo Sul com o rompimento da barragem da Usina Hidrelétrica São João, em Ponta Porã."
     },
     {
-     "titulo": "Deslizamento em Franco da Rocha deixa três mortos da mesma família",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/24/deslizamento-franco-da-rocha-tres-mortos-familia/",
-     "publicado_rss": "2026-12-24T10:13:38+00:00",
-     "visto_em": "2026-12-24T07:30:08-03:00",
-     "evidencia": "O deslizamento de terra que destruiu um sobrado de três andares em Franco da Rocha, na Grande São Paulo, terminou com a morte de três pessoas da mesma família."
-    },
-    {
-     "titulo": "Sobe para 3 o número de mortos após deslizamento de terra em Franco da Rocha, na Grande SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/sobe-para-3-o-numero-de-mortos-apos-deslizamento-de-terra-em-franco-da-rocha.ghtml",
-     "publicado_rss": "2026-12-24T05:46:39+00:00",
-     "visto_em": "2026-12-24T07:00:06-03:00",
-     "evidencia": "Subiu para três o número de mortos após um deslizamento de terra que provocou o desabamento de um sobrado de três andares em Franco da Rocha, na Grande São Paulo, na madrugada de quarta-feira (23)."
-    },
-    {
-     "titulo": "O que se sabe sobre deslizamento que derrubou sobrado e deixou mortos em Franco da Rocha, na Grande SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/o-que-se-sabe-sobre-deslizamento-que-derrubou-sobrado-e-deixou-mortos-em-franco-da-rocha-na-grande-sp.ghtml",
-     "publicado_rss": "2026-12-24T03:00:00+00:00",
-     "visto_em": "2026-12-24T07:00:06-03:00",
-     "evidencia": "Duas mulheres e um homem da mesma família morreram soterrados, uma adolescente de 17 anos foi resgatada com vida."
-    },
-    {
-     "titulo": "Sobe para três o número de mortos em desmoronamento de casa em Franco da Rocha (SP)",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sobe-para-tres-o-numero-de-mortos-em-desmoronamento-de-casa-em-franco-da-rocha-sp/",
-     "publicado_rss": "2026-12-24T07:14:45+00:00",
-     "visto_em": "2026-12-24T07:00:06-03:00",
-     "evidencia": "O número de mortos no desabamento de um sobrado de três andares em Franco da Rocha, na Grande São Paulo, chegou a três."
-    },
-    {
-     "titulo": "Desabamento em Franco da Rocha (SP) deixa três mortos",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/sudeste/sp/franco-da-rocha-sp-tres-mortos-desabamento-sobrado-obra-irregular/",
-     "publicado_rss": "2026-12-24T08:58:29+00:00",
-     "visto_em": "2026-12-24T07:00:06-03:00",
-     "evidencia": "O número de mortos no desabamento de um sobrado de três andares em Franco da Rocha, na Grande São Paulo, chegou a três nesta quinta-feira (24)."
-    },
-    {
-     "titulo": "Imagens aéreas mostram destruição após deslizamento que deixou dois mortos em Franco da Rocha (SP)",
-     "veiculo": "UOL",
-     "url": "https://www.uol.com.br/flash/?c=6b2c7be13d1a978687ae8b50",
-     "publicado_rss": "2026-12-24T01:56:50+00:00",
-     "visto_em": "2026-12-23T23:30:12-03:00",
-     "evidencia": "Imagens aéreas mostram destruição após deslizamento que deixou dois mortos em Franco da Rocha (SP)"
-    },
-    {
-     "titulo": "Deslizamento destrói sobrado em Franco da Rocha e deixa três mortos",
-     "veiculo": "band.com.br",
-     "url": "https://www.band.com.br/nacional/brasil/deslizamento-destroi-sobrado-em-franco-da-rocha-e-deixa-tres-mortos",
-     "publicado_rss": "2026-12-23T22:31:08+00:00",
+     "titulo": "Usina confirma rompimento nas laterais de duas barragens em Ponta Porã",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/23/rompimento-laterais-barragens-ponta-pora-rio-dourados/",
+     "publicado_rss": "2026-12-23T22:30:00+00:00",
      "visto_em": "2026-12-23T20:00:08-03:00",
-     "evidencia": "Deslizamento destrói sobrado em Franco da Rocha e deixa três mortos"
+     "evidencia": "A São João Energia confirmou nesta quarta-feira (23) que as laterais das barragens das duas hidrelétricas que opera em Ponta Porã se romperam na madrugada de segunda-feira (21)."
     },
     {
-     "titulo": "Temporais causam enchentes e deslizamentos em 13 Estados",
-     "veiculo": "Poder360",
-     "url": "https://www.poder360.com.br/poder-brasil/temporais-causam-enchentes-e-deslizamentos-em-13-estados/",
-     "publicado_rss": "2026-12-23T19:48:09+00:00",
+     "titulo": "Rompimento de barragens em Ponta Porã agrava cheia do Rio Dourados e atinge 415 pessoas no Mato Grosso do Sul",
+     "veiculo": "www.radio96fmns.com.br",
+     "url": "https://www.radio96fmns.com.br/noticia/rompimento-de-barragens-em-ponta-pora-agrava-cheia-do-rio-dourados-e-atinge-415-kf55795",
+     "publicado_rss": "2026-12-23T22:05:59+00:00",
+     "visto_em": "2026-12-23T19:30:06-03:00",
+     "evidencia": "As barragens das unidades I e II da Usina Hidrelétrica São João, em Ponta Porã, no Mato Grosso do Sul, romperam parcialmente e agravaram a cheia do rio Dourados"
+    },
+    {
+     "titulo": "Usina admite que rompimento pode ter agravado cheia do Rio Dourados",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/23/usina-admite-que-rompimento-pode-ter-agravado-cheia-do-rio-dourados.html",
+     "publicado_rss": "2026-12-23T21:05:00+00:00",
+     "visto_em": "2026-12-23T18:30:07-03:00",
+     "evidencia": "Na madrugada de segunda-feira (21), houve o rompimento das ombreiras, estruturas laterais que conectam as barragens às margens do rio."
+    },
+    {
+     "titulo": "Barragens rompem parcialmente em Ponta Porã após fortes chuvas e Governo avalia danos",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/politica/transparencia/2026/barragens-rompem-parcialmente-ponta-pora-apos-fortes-chuvas-governo-avalia-danos/",
+     "publicado_rss": "2026-12-23T19:49:00+00:00",
+     "visto_em": "2026-12-23T18:00:07-03:00",
+     "evidencia": "Barragens rompem parcialmente em Ponta Porã após fortes chuvas e Governo avalia danos"
+    },
+    {
+     "titulo": "Prefeito associa rompimento de barragem ao agravamento das inundações",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/prefeito-associa-rompimento-de-barragem-ao-agravamento-das-inundacoes",
+     "publicado_rss": "2026-12-23T18:15:00+00:00",
      "visto_em": "2026-12-23T17:00:07-03:00",
-     "evidencia": "Veja imagens do deslizamento em Franco da Rocha (SP) nesta 4ª feira (23.dez):"
+     "evidencia": "O prefeito de Ponta Porã, Eduardo Esgaib Campos, confirmou o rompimento de uma barragem do complexo hidrelétrico São João, ocorrido na segunda-feira (21)."
     },
     {
-     "titulo": "Tarcísio se pronuncia após deslizamento de terra que deixou dois mortos na Grande SP",
-     "veiculo": "BNews SP",
-     "url": "https://www.bnewssaopaulo.com.br/noticias/politica/tarcisio-se-pronuncia-apos-deslizamento-de-terra-que-deixou-dois-mortos-na-grande-sp.html",
-     "publicado_rss": "2026-12-23T18:31:18+00:00",
+     "titulo": "Usina diz ser prematura conclusão sobre “culpa” na cheia do Rio Dourados",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/23/usina-diz-ser-prematura-conclusao-sobre-culpa-na-cheia-do-rio-dourados.html",
+     "publicado_rss": "2026-12-23T19:23:00+00:00",
      "visto_em": "2026-12-23T16:30:15-03:00",
-     "evidencia": "O desabamento de uma casa de três andares ocorreu por volta das 5h e resultou na morte de mãe e filha, enquanto uma adolescente de 17 anos — neta e filha das vítimas — foi resgatada com vida pela manhã."
+     "evidencia": "Segundo o relatado pela operadora, por volta das 19h30 de domingo (20/12), a água passou sobre as barragens e, na madrugada de segunda-feira (21/12), as ombreiras cederam, enquanto a estrutura principal de concreto teria permanecido íntegra, conforme avaliação inicial relatada pela própria São João."
     },
     {
-     "titulo": "Deslizamento de terra na Grande SP deixa 1 morto e 2 soterrados; adolescente é resgatada viva",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/economia/deslizamento-de-terra-na-grande-sp-deixa-1-morto-e-2-soterrados-adolescente-e-resgatada-viva-1184727",
-     "publicado_rss": "2026-12-23T17:22:00+00:00",
-     "visto_em": "2026-12-23T16:00:06-03:00",
-     "evidencia": "Um deslizamento de terra derrubou um muro, atingiu um imóvel de três andares e deixou ao menos quatro pessoas soterradas em Franco da Rocha"
-    },
-    {
-     "titulo": "Deslizamento de terra deixa mortos em São Paulo",
-     "veiculo": "radio93.com.br",
-     "url": "https://radio93.com.br/noticias/brasil/deslizamento-de-terra-deixa-mortos-em-sao-paulo/",
-     "publicado_rss": "2026-12-23T18:18:08+00:00",
+     "titulo": "Prefeito confirma ruptura de barragem que teria agravado cheia do Rio Dourados",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/prefeito-confirma-ruptura-de-barragem-que-teria-agravado-cheia-do-rio-dourados",
+     "publicado_rss": "2026-12-23T18:15:00+00:00",
      "visto_em": "2026-12-23T15:30:07-03:00",
-     "evidencia": "Duas mulheres morreram e uma adolescente de 17 anos foi resgatada com vida e encaminhada para atendimento médico."
+     "evidencia": "O prefeito de Ponta Porã, Eduardo Esgaib Campos, confirmou o rompimento de uma barragem do complexo hidrelétrico São João, ocorrido na segunda-feira (21)."
     },
     {
-     "titulo": "SP: Deslizamento soterra família em casa e deixa dois mortos em Franco da Rocha",
-     "veiculo": "R7",
-     "url": "https://record.r7.com/balanco-geral/video/sp-deslizamento-soterra-familia-em-casa-e-deixa-dois-mortos-em-franco-da-rocha-23122026/",
-     "publicado_rss": "2026-12-23T17:25:33+00:00",
-     "visto_em": "2026-12-23T14:30:08-03:00",
-     "evidencia": "Até agora, dois corpos foram encontrados: o de Renata e o de Dona Maria."
+     "titulo": "Rompimento de barragem agrava cheia do rio Dourados em MS",
+     "veiculo": "Poder360",
+     "url": "https://www.poder360.com.br/poder-brasil/rompimento-de-barragem-agrava-cheia-do-rio-dourados-em-ms/",
+     "publicado_rss": "2026-12-23T17:48:38+00:00",
+     "visto_em": "2026-12-23T15:00:06-03:00",
+     "evidencia": "O rompimento das barragens das unidades I e II da Usina Hidrelétrica São João, em Ponta Porã (MS), agravou a cheia do rio Dourados e provocou alagamentos em áreas rurais de Dourados nesta 4ª feira (23.dez.2026)."
     },
     {
-     "titulo": "Família fica soterrada após desabamento de imóvel; duas pessoas morrem",
-     "veiculo": "Folha Vitória",
-     "url": "https://www.folhavitoria.com.br/cotidiano/familia-fica-soterrada-apos-desabamento-de-imovel-duas-pessoas-morrem/",
-     "publicado_rss": "2026-12-23T16:05:32+00:00",
-     "visto_em": "2026-12-23T14:30:08-03:00",
-     "evidencia": "Duas mulheres, que seriam avó e mãe da menina socorrida, foram encontradas mortas, e um homem continua desaparecido sob os escombros."
+     "titulo": "Danos em duas barragens podem ter agravado enchentes no rio Dourados, em MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/23/chuva-extrema-provoca-rompimento-em-barragem-e-danos-em-outra-e-agrava-enchente-em-ms.ghtml",
+     "publicado_rss": "2026-12-23T14:44:27+00:00",
+     "visto_em": "2026-12-23T13:30:06-03:00",
+     "evidencia": "Os danos em duas barragens instaladas no Rio São João, em Ponta Porã (MS), podem ter contribuído para agravar temporariamente a enchente do Rio Dourados."
     },
     {
-     "titulo": "Deslizamento derruba sobrado e deixa morto e dois desaparecidos",
-     "veiculo": "Correio Braziliense",
-     "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7558776-deslizamento-derruba-sobrado-e-deixa-morto-e-dois-desaparecidos.html",
-     "publicado_rss": "2026-12-23T14:17:00+00:00",
-     "visto_em": "2026-12-23T13:00:07-03:00",
-     "evidencia": "Até a última atualização, uma mulher ainda não identificada foi encontrada morta nos escombros e duas pessoas seguiam soterradas pelos escombros"
-    },
-    {
-     "titulo": "Bombeiros encontram segundo corpo e número de mortos sobe para dois em Franco da Rocha",
-     "veiculo": "Conexão Juquery",
-     "url": "https://conexaojuquery.com.br/noticia/bombeiros-encontram-segundo-corpo-e-numero-de-mortos-sobe-para-dois-em-franco-da-rocha",
-     "publicado_rss": "2026-12-23T15:00:00+00:00",
-     "visto_em": "2026-12-23T13:00:07-03:00",
-     "evidencia": "Com isso, sobe para dois o número de mortes confirmadas."
-    },
-    {
-     "titulo": "Desmoronamento em Franco da Rocha é o segundo fatal em menos de uma semana em SP",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/blogs/adriana-de-luca/nacional/sudeste/sp/desmoronamento-em-franco-da-rocha-e-o-segundo-em-menos-de-uma-semana-em-sp/",
-     "publicado_rss": "2026-12-23T15:03:34+00:00",
-     "visto_em": "2026-12-23T13:00:07-03:00",
-     "evidencia": "Uma adolescente de 17 anos foi resgatada com vida e duas mulheres foram encontrada mortas, segundo informações confirmadas à CNN Brasil pela Polícia Militar e pelo Corpo de Bombeiros."
-    },
-    {
-     "titulo": "Desabamento em Franco da Rocha deixa mulher morta e duas pessoas desaparecidas; adolescente foi resgatada",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/23/desabamento-franco-da-rocha-desaparecidos/",
-     "publicado_rss": "2026-12-23T14:21:12+00:00",
-     "visto_em": "2026-12-23T12:30:08-03:00",
-     "evidencia": "Duas mulheres foram encontradas mortas sob os escombros da residência."
-    },
-    {
-     "titulo": "Deslizamento de terra na Grande SP deixa 1 morto e 2 soterrados; adolescente é resgatada com vida",
-     "veiculo": "Estadão",
-     "url": "https://www.estadao.com.br/sao-paulo/deslizamento-de-terra-derruba-muro-atinge-sobrado-e-deixa-4-pessoas-soterradas-na-grande-sp-npr/",
-     "publicado_rss": "2026-12-23T14:31:15+00:00",
+     "titulo": "Chuva extrema provoca rompimento em barragem e danos em outra e agrava enchente em MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/23/chuva-extrema-provoca-rompimento-em-barragem-e-danos-em-outra-e-agrava-enchente-em-ms.ghtml",
+     "publicado_rss": "2026-12-23T14:44:27+00:00",
      "visto_em": "2026-12-23T12:00:07-03:00",
-     "evidencia": "Um deslizamento de terra derrubou um muro, atingiu um imóvel de três andares e deixou ao menos quatro pessoas soterradas em Franco da Rocha, na Grande São Paulo, na manhã desta quarta-feira, 23."
+     "evidencia": "Segundo o secretário da pasta, Arthur Falcetti, os registros recebidos pelo governo, referentes aos dias 19 e 20 de dezembro, indicam indícios de ruptura parcial lateral nas estruturas."
     },
     {
-     "titulo": "Desabamento em Franco da Rocha deixa uma mulher morta",
-     "veiculo": "40graus.com.br",
-     "url": "https://40graus.com.br/adolescente-resgatada-desabamento-franco-da-rocha/",
-     "publicado_rss": "2026-12-23T13:56:04+00:00",
-     "visto_em": "2026-12-23T12:00:07-03:00",
-     "evidencia": "Uma mulher morreu, uma adolescente de 17 anos foi resgatada com vida e outras duas pessoas estão desaparecidas após o desabamento de uma casa de três andares na manhã desta quarta-feira (23), no Jardim Cruzeiro, em Franco da Rocha, na Grande São Paulo."
+     "titulo": "Imagens aéreas mostram gravidade das enchentes no Mato Grosso do Sul",
+     "veiculo": "MetSul Meteorologia",
+     "url": "https://metsul.com/imagens-aereas-mostram-gravidade-das-enchentes-no-mato-grosso-do-sul/",
+     "publicado_rss": "2026-12-23T11:56:15+00:00",
+     "visto_em": "2026-12-23T09:00:06-03:00",
+     "evidencia": "O número de desaparecidos chegou a dois."
     },
     {
-     "titulo": "Deslizamento de terra na Grande São Paulo soterra família e deixa três desaparecidos",
-     "veiculo": "VEJA",
-     "url": "https://veja.abril.com.br/brasil/deslizamento-de-terra-na-grande-sao-paulo-soterra-familia-e-deixa-tres-desaparecidos/",
-     "publicado_rss": "2026-12-23T13:36:08+00:00",
-     "visto_em": "2026-12-23T11:00:07-03:00",
-     "evidencia": "Pelo menos quatro pessoas ficaram soterradas sob os escombros de uma residência que desabou na madrugada desta quarta-feira, 23, em Franco da Rocha, cidade da Grande São Paulo."
-    },
-    {
-     "titulo": "Deslizamento de terra derruba sobrado, deixa mulher morta e mobiliza buscas por desaparecidos em SP",
-     "veiculo": "noveen.com.br",
-     "url": "https://www.noveen.com.br/brasil/deslizamento-de-terra-derruba-sobrado-deixa-mulher-morta-e-mobiliza-buscas-por-desaparecidos-em-sp/50559",
-     "publicado_rss": "2026-12-23T13:44:00+00:00",
-     "visto_em": "2026-12-23T11:00:07-03:00",
-     "evidencia": "Uma mulher ainda não identificada morreu."
-    },
-    {
-     "titulo": "Desabamento de imóvel em Franco da Rocha deixa um resgatado e três desaparecidos",
-     "veiculo": "boca.com.br",
-     "url": "https://boca.com.br/seguranca/desabamento-imovel-franco-da-rocha",
-     "publicado_rss": "2026-12-23T12:55:07+00:00",
-     "visto_em": "2026-12-23T11:00:07-03:00",
-     "evidencia": "Uma adolescente de 17 anos foi resgatada com vida e está sendo atendida no Pronto-Socorro Municipal de Franco da Rocha."
-    },
-    {
-     "titulo": "Casa de três andares desaba após deslizamento de terra e deixa soterrados na Grande São Paulo",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/cotidiano/casa-de-tres-andares-desaba-apos-deslizamento-de-terra-e-deixa-soterrados-na-grande-sao-paulo-1184671",
-     "publicado_rss": "2026-12-23T12:58:37+00:00",
-     "visto_em": "2026-12-23T10:30:06-03:00",
-     "evidencia": "Uma casa de três pavimentos desabou após um deslizamento de terra na madrugada desta quarta-feira (23), em Franco da Rocha, na Região Metropolitana de São Paulo."
-    },
-    {
-     "titulo": "Casa de três andares desaba na Grande São Paulo",
-     "veiculo": "A Voz da Cidade",
-     "url": "https://avozdacidade.com/wp/casa-de-tres-andares-desaba-na-grande-sao-paulo/",
-     "publicado_rss": "2026-12-23T12:50:48+00:00",
-     "visto_em": "2026-12-23T10:00:06-03:00",
-     "evidencia": "Uma casa de três andares desabou na madrugada desta quarta-feira (23) no município de Franco da Rocha, na Grande São Paulo, devido a chuvas que atingiram a região."
-    },
-    {
-     "titulo": "Deslizamento derruba sobrado em Franco da Rocha e deixa moradores soterrados",
-     "veiculo": "UOL",
-     "url": "https://www.redetv.uol.com.br/deslizamento-derruba-sobrado-em-franco-da-rocha-e-deixa-moradores-soterrados/",
-     "publicado_rss": "2026-12-23T12:22:40+00:00",
-     "visto_em": "2026-12-23T09:30:05-03:00",
-     "evidencia": "Os bombeiros seguem buscando outros dois moradores soterrados na rua Lázaro Roque, no Jardim Cruzeiro."
-    },
-    {
-     "titulo": "Muro desaba após deslizamento de terra e atinge sobrado com quatro pessoas em SP; bombeiros buscam desaparecidos",
-     "veiculo": "Francês News",
-     "url": "https://francesnews.com.br/post/2026/12/23/50676-muro-desaba-apos-deslizamento-de-terra-e-atinge-sobrado-com-quatro-pessoas-em-sp-bombeiros-buscam-desaparecidos",
-     "publicado_rss": "2026-12-23T12:11:00+00:00",
-     "visto_em": "2026-12-23T09:30:05-03:00",
-     "evidencia": "Quatro pessoas estavam no sobrado no momento do acidente: um casal, a filha adolescente e a avó materna da jovem."
-    },
-    {
-     "titulo": "Deslizamento em Franco da Rocha deixa ao menos 4 soterrados",
-     "veiculo": "Ubiratã Online Notícias",
-     "url": "https://ubirataonline.com.br/deslizamento-em-franco-da-rocha-deixa-ao-menos-4-soterrados/",
-     "publicado_rss": "2026-12-23T12:02:14+00:00",
-     "visto_em": "2026-12-23T09:30:05-03:00",
-     "evidencia": "Foram registrados ao menos quatro soterrados em Franco da Rocha, de uma mesma família, após o desabamento de sobrado em Franco da Rocha, imóvel de três andares."
-    },
-    {
-     "titulo": "Deslizamento de terra derruba muro, atinge sobrado e deixa 4 pessoas soterradas na Grande SP",
-     "veiculo": "CGN",
-     "url": "https://cgn.inf.br/noticia/2261599/deslizamento-de-terra-derruba-muro-atinge-sobrado-e-deixa-4-pessoas-soterradas-na-grande-sp",
-     "publicado_rss": "2026-12-23T11:52:00+00:00",
-     "visto_em": "2026-12-23T09:30:05-03:00",
-     "evidencia": "Um deslizamento de terra derrubou um muro, atingiu um imóvel de três andares e deixou ao menos quatro pessoas soterradas em Franco da Rocha, na Grande São Paulo, na manhã desta quarta-feira, 23."
-    },
-    {
-     "titulo": "🚨 **Adolescente é resgatada com vida após sobrado desabar e três familiares ficarem soterrados em SP** Um sobrado de três andares desabou na madrugada desta quarta-feira (23), após um deslizamento de terra no Jardim Cruzeiro, em Franco da Rocha,",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/p/DhSgZOIStdU/",
-     "publicado_rss": "2026-12-23T11:20:32+00:00",
-     "visto_em": "2026-12-23T08:30:06-03:00",
-     "evidencia": "Um sobrado de três andares desabou na madrugada desta quarta-feira (23), após um deslizamento de terra no Jardim Cruzeiro, em Franco da Rocha,"
-    },
-    {
-     "titulo": "Bombeiros buscam três soterrados após prédio desabar na Grande São Paulo",
-     "veiculo": "Meio News",
-     "url": "https://www.meionews.com/noticias/bombeiros-buscam-tres-soterrados-apos-predio-desabar-na-grande-sao-paulo-584586",
-     "publicado_rss": "2026-12-23T11:12:11+00:00",
-     "visto_em": "2026-12-23T08:30:06-03:00",
-     "evidencia": "Uma adolescente de 17 anos foi resgatada com vida, enquanto equipes do Corpo de Bombeiros procuram outras três pessoas da mesma família que estariam sob os escombros."
-    },
-    {
-     "titulo": "Adolescente é resgatada com vida após deslizamento fazer casa desabar em SP; três seguem desaparecidos",
-     "veiculo": "CBN",
-     "url": "https://cbn.globo.com/sao-paulo/noticia/2026/12/23/adolescente-e-resgatada-com-vida-apos-deslizamento-fazer-casa-desabar-em-sp-tres-seguem-desaparecidos.ghtml",
-     "publicado_rss": "2026-12-23T10:27:46+00:00",
+     "titulo": "Rompimento de barragem agrava enchente do Rio Dourados e deixa moradores desalojados em MS",
+     "veiculo": "Hojemais.com.br",
+     "url": "https://www.hojemais.com.br/tres-lagoas/noticia/cotidiano/rompimento-de-barragem-agrava-enchente-do-rio-dourados-e-deixa-moradores-desalojados-em-ms",
+     "publicado_rss": "2026-12-23T10:57:04+00:00",
      "visto_em": "2026-12-23T08:00:05-03:00",
-     "evidencia": "Uma adolescente de 17 anos foi resgatada com vida após a casa onde estava ser atingida por um deslizamento de terra e desabar na madrugada desta quarta-feira, em Franco da Rocha, na Grande São Paulo."
+     "evidencia": "Uma mulher continua desaparecida depois que a correnteza atingiu a região onde ela estava."
     },
     {
-     "titulo": "Desmoronamento de terra atinge residência com ao menos quatro pessoas em Franco da Rocha (SP); adolescente é resgatada com vida",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/adolescente-e-resgatada-com-vida-apos-desabamento-em-franco-da-rocha-sp-bombeiros-suspeitam-que-pais-estejam-soterrados/",
-     "publicado_rss": "2026-12-23T09:28:20+00:00",
-     "visto_em": "2026-12-23T07:30:06-03:00",
-     "evidencia": "Segundo o Corpo de Bombeiros, há informações de uma família com quatro pessoas atingidas."
+     "titulo": "Barragem de usina rompe em Ponta Porã, agrava cheia e Dourados raciona água às vésperas do Natal",
+     "veiculo": "Jornal O Sul-Mato-Grossense",
+     "url": "https://osulmatogrossense.com.br/noticia/41830/barragem-de-usina-rompe-em-ponta-pora-agrava-cheia-e-dourados-raciona-agua-as-vesperas-do-natal",
+     "publicado_rss": "2026-12-22T19:05:17+00:00",
+     "visto_em": "2026-12-22T17:00:05-03:00",
+     "evidencia": "A barragem da unidade II da Usina Hidrelétrica São João rompeu em Ponta Porã e agravou a cheia do Rio Dourados, segundo a Empresa de Saneamento de Mato Grosso do Sul (Sanesul)."
     },
     {
-     "titulo": "Construção desaba em Franco da Rocha (SP) após deslizamento de terra",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/construcao-desaba-em-franco-da-rocha-sp-apos-deslizamento-de-terra",
-     "publicado_rss": "2026-12-23T10:03:09+00:00",
-     "visto_em": "2026-12-23T07:30:06-03:00",
-     "evidencia": "Uma residência de três pavimentos desabou na madrugada desta quarta-feira (23), no bairro Jardim Cruzeiro, em Franco da Rocha, em São Paulo."
-    },
+     "titulo": "Rompimento de barragem agravou cheia do Rio Dourados",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/dourados/2026/12/22/rompimento-de-barragem-agravou-cheia-do-rio-dourados.html",
+     "publicado_rss": "2026-12-22T15:43:00+00:00",
+     "visto_em": "2026-12-22T13:00:05-03:00",
+     "evidencia": "A situação das cheias no sul de Mato Grosso do Sul se agravou com o rompimento da barragem da unidade II da Usina Hidrelétrica São João, localizada no município de Ponta Porã."
+    }
+   ]
+  },
+  {
+   "id": "c845b1de0cd9",
+   "secao": "desastres",
+   "tipo_evento": "outro",
+   "titulo": "Desabamentos de casas em Juiz de Fora (MG) deixam mortos e desaparecidos",
+   "resumo": "Duas casas desabaram em Juiz de Fora no domingo (20), nos bairros Granbery e Borboleta. No Granbery os bombeiros confirmaram a morte de uma mulher e depois de uma segunda vítima, e no Borboleta quatro pessoas foram retiradas com vida e oito estavam desaparecidas; a Defesa Civil evacuou imóveis vizinhos.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Juiz de Fora",
+   "uf": "MG",
+   "cod_ibge": "3136702",
+   "lat": -21.7455,
+   "lon": -43.4647,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-20",
+   "indicadores": {
+    "mortes": 2,
+    "desaparecidos": 8,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-21T08:00:06-03:00",
+   "atualizado_em": "2026-12-24T13:34:21-03:00",
+   "outros_locais": [],
+   "n_fontes": 9,
+   "n_veiculos": 8,
+   "fonte_unica": false,
+   "com_evidencia": 9,
+   "com_texto": 9,
+   "fontes": [
     {
-     "titulo": "Deslizamento de terra soterra pessoas em Franco da Rocha (SP)",
-     "veiculo": "UOL Notícias",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/deslizamento-de-terra-soterra-pessoas-em-franco-da-rocha-sp.ghtm",
-     "publicado_rss": "2026-12-23T09:38:28+00:00",
-     "visto_em": "2026-12-23T07:00:05-03:00",
-     "evidencia": "Deslizamento de terra soterra pessoas em Franco da Rocha (SP) UOL Notícias"
-    },
-    {
-     "titulo": "Prédio residencial desaba em Franco da Rocha, na Grande SP, após deslizamento de terra; família de quatro pessoas dormia no imóvel",
+     "titulo": "Juiz de Fora recebe 98% da chuva de um ano em apenas cinco meses e decreta calamidade pela 3ª vez em 2026",
      "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/construcao-desaba-em-franco-da-rocha-na-grande-sp-e-bombeiros-buscam-vitimas-em-escombros.ghtml",
-     "publicado_rss": "2026-12-23T09:20:04+00:00",
-     "visto_em": "2026-12-23T07:00:05-03:00",
-     "evidencia": "O Corpo de Bombeiros afirmou que a jovem de 17 anos resgatada informou que havia mais três pessoas soterradas."
+     "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/24/juiz-de-fora-recebe-98percent-da-chuva-de-um-ano-em-apenas-cinco-meses-e-decreta-calamidade-pela-3a-vez-em-2026.ghtml",
+     "publicado_rss": "2026-12-24T15:59:12+00:00",
+     "visto_em": "2026-12-24T13:30:08-03:00",
+     "evidencia": "A Prefeitura de Juiz de Fora decretou, nesta quinta-feira (24), estado de calamidade pública pela terceira vez este ano"
     },
     {
-     "titulo": "Bombeiros procuram por vítimas após deslizamento de terra em Franco da Rocha, Grande SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sao-paulo/bom-dia-sp/video/bombeiros-procuram-por-vitimas-apos-deslizamento-de-terra-em-franco-da-rocha-grande-sp-15357699.ghtml",
-     "publicado_rss": "2026-12-23T09:23:51+00:00",
-     "visto_em": "2026-12-23T07:00:05-03:00",
-     "evidencia": "Bombeiros procuram por vítimas após deslizamento de terra em Franco da Rocha, Grande SP"
+     "titulo": "Prefeitura de Juiz de Fora decreta novo estado de calamidade pública devido às chuvas",
+     "veiculo": "RCWTV",
+     "url": "https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-decreta-novo-estado-de-calamidade-publica-devido-as-chuvas",
+     "publicado_rss": "2026-12-24T14:03:00+00:00",
+     "visto_em": "2026-12-24T11:30:07-03:00",
+     "evidencia": "A Prefeitura de Juiz de Fora decretou nesta quinta-feira (24) um novo estado de calamidade pública, válido por 180 dias, em razão dos impactos provocados pelas chuvas registradas desde o mês de agosto."
+    },
+    {
+     "titulo": "Prefeitura decreta estado de calamidade pública por 180 dias devido às chuvas",
+     "veiculo": "RCWTV",
+     "url": "https://www.rcwtv.com.br/noticia/prefeitura-decreta-estado-de-calamidade-publica-por-180-dias-devido-as-chuvas",
+     "publicado_rss": "2026-12-24T14:11:00+00:00",
+     "visto_em": "2026-12-24T11:30:07-03:00",
+     "evidencia": "Prefeitura de Juiz de Fora decreta novo estado de calamidade pública nesta quinta-feira (24) pelo prazo de 180 dias."
+    },
+    {
+     "titulo": "Juiz de Fora decreta calamidade pública pela terceira vez em 2026; veja o que muda",
+     "veiculo": "Folha JF",
+     "url": "https://folhajf.com.br/juiz-de-fora-calamidade-publica-dezembro-2026/",
+     "publicado_rss": "2026-12-24T13:44:52+00:00",
+     "visto_em": "2026-12-24T11:00:09-03:00",
+     "evidencia": "A prefeita de Juiz de Fora, Margarida Salomão (PT), decretou estado de calamidade pública no município pela terceira vez em 2026."
+    },
+    {
+     "titulo": "Quatro pessoas morrem após desabamentos de imóveis no interior de Minas",
+     "veiculo": "Tapiraímg TV",
+     "url": "https://www.tapiraimgtv.com.br/noticia/25112/quatro-pessoas-morrem-apos-desabamentos-de-imoveis-no-interior-de-minas",
+     "publicado_rss": "2026-12-22T04:11:00+00:00",
+     "visto_em": "2026-12-22T07:00:05-03:00",
+     "evidencia": "O desabamento de dois imóveis deixou quatro mortos em Juiz de Fora, na Zona da Mata de Minas Gerais, em meio às fortes chuvas que atingiram a cidade no domingo (20)."
+    },
+    {
+     "titulo": "Desabamentos em Juiz de Fora (MG) deixam 4 mortos, entre eles uma criança",
+     "veiculo": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/desabamentos-em-juiz-de-fora-mg-deixam-4-mortos-entre-eles-uma-crianca",
+     "publicado_rss": "2026-12-21T20:31:49+00:00",
+     "visto_em": "2026-12-21T18:00:09-03:00",
+     "evidencia": "O desabamento de dois imóveis deixou quatro mortos em Juiz de Fora, na Zona da Mata de Minas Gerais, em meio às fortes chuvas que atingiram a cidade no domingo (20)."
+    },
+    {
+     "titulo": "Após tragédia, Prefeitura de Juiz de Fora prepara novo decreto de calamidade pública",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/juizdefora/apos-tragedia-prefeitura-de-juiz-de-fora-prepara-novo-decreto-de-calamidade-publica/",
+     "publicado_rss": "2026-12-21T17:28:05+00:00",
+     "visto_em": "2026-12-21T15:00:05-03:00",
+     "evidencia": "A Prefeitura de Juiz de Fora anunciou que vai decretar situação de calamidade pública após as fortes chuvas e a tragédia que matou quatro pessoas e deixou sete feridos neste fim de semana."
+    },
+    {
+     "titulo": "Juiz de Fora decreta estado de calamidade pública e luto oficial de três dias após desabamento de dois ...",
+     "veiculo": "Acessa.com",
+     "url": "https://www.acessa.com/cidade/2026/12/346641-juiz-de-fora-decreta-estado-de-calamidade-publica-e-luto-oficial-de-tres-dias-apos-desabamento-de-dois-predios.html",
+     "publicado_rss": "2026-12-21T13:52:30+00:00",
+     "visto_em": "2026-12-21T11:30:06-03:00",
+     "evidencia": "A prefeita de Juiz de Fora, Margarida Salomão, decretou na manhã desta segunda-feira (21) estado de calamidade pública e luto oficial de três dias no município após o desabamento total de dois prédios particulares nos bairros Granbery e Borboleta."
+    },
+    {
+     "titulo": "Desabamentos deixam mortos e desaparecidos em Juiz de Fora",
+     "veiculo": "www.n3news.com.br",
+     "url": "https://www.n3news.com.br/2026/12/juiz-de-fora-registra-dois-desabamentos",
+     "publicado_rss": "2026-12-21T10:19:00+00:00",
+     "visto_em": "2026-12-21T08:00:06-03:00",
+     "evidencia": "Dois desabamentos em Juiz de Fora deixam mortos e desaparecidos; Defesa Civil evacua imóveis próximos"
     }
    ]
   },
@@ -451,14 +346,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-24T11:35:35-03:00",
+   "atualizado_em": "2026-12-24T13:34:12-03:00",
    "outros_locais": [],
-   "n_fontes": 92,
-   "n_veiculos": 27,
+   "n_fontes": 93,
+   "n_veiculos": 28,
    "fonte_unica": false,
-   "com_evidencia": 92,
-   "com_texto": 78,
+   "com_evidencia": 93,
+   "com_texto": 79,
    "fontes": [
+    {
+     "titulo": "Rio Paraguai deve baixar 23 centímetros, mas continuará em cota de emergência",
+     "veiculo": "Ponta Porã Informa",
+     "url": "https://www.pontaporainforma.com.br/rio-paraguai-deve-baixar/",
+     "publicado_rss": "2026-12-24T14:40:00+00:00",
+     "visto_em": "2026-12-24T13:30:08-03:00",
+     "evidencia": "Em estado de calamidade pública desde 21 de novembro, Porto Murtinho, a 439 quilômetros de Campo Grande, é um dos municípios mais afetados pelas chuvas em Mato Grosso do Sul."
+    },
     {
      "titulo": "Rio Paraguai deve recuar 23 cm, mas seguirá em cota de emergência em janeiro",
      "veiculo": "Campo Grande News",
@@ -1198,105 +1101,417 @@
    ]
   },
   {
-   "id": "c845b1de0cd9",
+   "id": "be79ca760822",
    "secao": "desastres",
-   "tipo_evento": "outro",
-   "titulo": "Desabamentos de casas em Juiz de Fora (MG) deixam mortos e desaparecidos",
-   "resumo": "Duas casas desabaram em Juiz de Fora no domingo (20), nos bairros Granbery e Borboleta. No Granbery os bombeiros confirmaram a morte de uma mulher e depois de uma segunda vítima, e no Borboleta quatro pessoas foram retiradas com vida e oito estavam desaparecidas; a Defesa Civil evacuou imóveis vizinhos.",
+   "tipo_evento": "deslizamento",
+   "titulo": "Prédio desaba após deslizamento de terra em Franco da Rocha (SP); Bombeiros buscam soterrados",
+   "resumo": "Um prédio residencial de três pavimentos desabou após deslizamento de terra na Rua Hipólito Soares, em Franco da Rocha. Uma adolescente de 17 anos foi resgatada consciente e informou que outras três pessoas seguem soterradas; os Bombeiros continuam as buscas.",
    "gravidade": 5,
    "urgencia": "imediata",
-   "municipio": "Juiz de Fora",
-   "uf": "MG",
-   "cod_ibge": "3136702",
-   "lat": -21.7455,
-   "lon": -43.4647,
+   "municipio": "Franco da Rocha",
+   "uf": "SP",
+   "cod_ibge": "3516408",
+   "lat": -23.3142,
+   "lon": -46.7358,
    "localizacao": "município",
    "corpo_hidrico": null,
-   "data_evento": "2026-12-20",
+   "data_evento": "2026-12-23",
    "indicadores": {
-    "mortes": 2,
-    "desaparecidos": 8,
+    "mortes": 0,
+    "desaparecidos": 0,
     "desabrigados_ou_desalojados": 0,
     "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
-    "evacuacao": true,
+    "evacuacao": false,
     "cota": "nao_informada",
     "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-21T08:00:06-03:00",
-   "atualizado_em": "2026-12-24T11:34:54-03:00",
-   "outros_locais": [],
-   "n_fontes": 8,
-   "n_veiculos": 7,
+   "primeiro_visto_em": "2026-12-23T07:00:05-03:00",
+   "atualizado_em": "2026-12-24T12:34:32-03:00",
+   "outros_locais": null,
+   "n_fontes": 47,
+   "n_veiculos": 37,
    "fonte_unica": false,
-   "com_evidencia": 8,
-   "com_texto": 8,
+   "com_evidencia": 47,
+   "com_texto": 42,
    "fontes": [
     {
-     "titulo": "Prefeitura de Juiz de Fora decreta novo estado de calamidade pública devido às chuvas",
-     "veiculo": "RCWTV",
-     "url": "https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-decreta-novo-estado-de-calamidade-publica-devido-as-chuvas",
-     "publicado_rss": "2026-12-24T14:03:00+00:00",
-     "visto_em": "2026-12-24T11:30:07-03:00",
-     "evidencia": "A Prefeitura de Juiz de Fora decretou nesta quinta-feira (24) um novo estado de calamidade pública, válido por 180 dias, em razão dos impactos provocados pelas chuvas registradas desde o mês de agosto."
+     "titulo": "SP: adolescente sobrevive a deslizamento de terra; pai, mãe e avó dela morrem soterrados",
+     "veiculo": "Notícias ao Minuto Brasil",
+     "url": "https://www.noticiasaominuto.com.br/brasil/2439230/sp-adolescente-sobrevive-a-deslizamento-de-terra-pai-mae-e-avo-dela-morrem-soterrados",
+     "publicado_rss": "2026-12-24T15:00:00+00:00",
+     "visto_em": "2026-12-24T12:30:06-03:00",
+     "evidencia": "Quatro pessoas haviam ficado soterradas na manhã de quarta, 23, após o desabamento derrubar um muro e destruir por completo um imóvel de três andares."
     },
     {
-     "titulo": "Prefeitura decreta estado de calamidade pública por 180 dias devido às chuvas",
-     "veiculo": "RCWTV",
-     "url": "https://www.rcwtv.com.br/noticia/prefeitura-decreta-estado-de-calamidade-publica-por-180-dias-devido-as-chuvas",
-     "publicado_rss": "2026-12-24T14:11:00+00:00",
-     "visto_em": "2026-12-24T11:30:07-03:00",
-     "evidencia": "Prefeitura de Juiz de Fora decreta novo estado de calamidade pública nesta quinta-feira (24) pelo prazo de 180 dias."
+     "titulo": "Bombeiros encontram terceiro corpo em desabamento na Grande SP",
+     "veiculo": "Folha PE",
+     "url": "https://www.folhape.com.br/noticias/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp/531505/",
+     "publicado_rss": "2026-12-24T14:01:00+00:00",
+     "visto_em": "2026-12-24T12:30:06-03:00",
+     "evidencia": "Os corpos de duas mulheres já tinham sido resgatados na própria quarta-feira (23), dia do incidente."
     },
     {
-     "titulo": "Juiz de Fora decreta calamidade pública pela terceira vez em 2026; veja o que muda",
-     "veiculo": "Folha JF",
-     "url": "https://folhajf.com.br/juiz-de-fora-calamidade-publica-dezembro-2026/",
-     "publicado_rss": "2026-12-24T13:44:52+00:00",
+     "titulo": "Polícia pede prisão de homem investigado por obra irregular ligada a desabamento que matou três pessoas em...",
+     "veiculo": "Diário de São Paulo",
+     "url": "https://spdiario.com.br/noticias/noticias-de-sp/policia-pede-prisao-de-homem-investigado-por-obra-irregular-ligada-a-desabamento-que-matou-tres-pessoas-em-franco-da-rocha.html",
+     "publicado_rss": "2026-12-24T15:05:10+00:00",
+     "visto_em": "2026-12-24T12:30:06-03:00",
+     "evidencia": "A tragédia aconteceu na madrugada de quarta-feira (23), após um deslizamento de terra atingir o imóvel."
+    },
+    {
+     "titulo": "Bombeiros encontram terceira vítima de desabamento na Grande SP",
+     "veiculo": "SRzd",
+     "url": "https://srzd.com/blog/brasil/sao-paulo-brasil/bombeiros-encontram-terceira-vitima-de-desabamento-na-grande-sp/",
+     "publicado_rss": "2026-12-24T15:17:35+00:00",
+     "visto_em": "2026-12-24T12:30:06-03:00",
+     "evidencia": "O Corpo de Bombeiros encontrou, na madrugada desta quinta-feira (24), o corpo da terceira vítima do desabamento de uma residência em Franco da Rocha, na Grande São Paulo."
+    },
+    {
+     "titulo": "Grande SP: adolescente sobrevive a deslizamento; pai, mãe e avó morrem soterrados",
+     "veiculo": "InfoMoney",
+     "url": "https://www.infomoney.com.br/brasil/grande-sp-adolescente-sobrevive-a-deslizamento-pai-mae-e-avo-morrem-soterrados/",
+     "publicado_rss": "2026-12-24T13:16:53+00:00",
      "visto_em": "2026-12-24T11:00:09-03:00",
-     "evidencia": "A prefeita de Juiz de Fora, Margarida Salomão (PT), decretou estado de calamidade pública no município pela terceira vez em 2026."
+     "evidencia": "Ela perdeu a mãe, Renata, o pai, Régis, e a avó no acidente – o nome dela não foi divulgado."
     },
     {
-     "titulo": "Quatro pessoas morrem após desabamentos de imóveis no interior de Minas",
-     "veiculo": "Tapiraímg TV",
-     "url": "https://www.tapiraimgtv.com.br/noticia/25112/quatro-pessoas-morrem-apos-desabamentos-de-imoveis-no-interior-de-minas",
-     "publicado_rss": "2026-12-22T04:11:00+00:00",
-     "visto_em": "2026-12-22T07:00:05-03:00",
-     "evidencia": "O desabamento de dois imóveis deixou quatro mortos em Juiz de Fora, na Zona da Mata de Minas Gerais, em meio às fortes chuvas que atingiram a cidade no domingo (20)."
+     "titulo": "Deslizamento em SP deixa três mortos da mesma família; obra vizinha havia sido embargada",
+     "veiculo": "Revista Fórum",
+     "url": "https://revistaforum.com.br/brasil/deslizamento-sp-tres-mortos/",
+     "publicado_rss": "2026-12-24T12:12:52+00:00",
+     "visto_em": "2026-12-24T09:30:08-03:00",
+     "evidencia": "O Corpo de Bombeiros localizou nesta quinta-feira (24), em Franco da Rocha, na Grande São Paulo, o corpo de Reginaldo de Oliveira Silva, de 45 anos, elevando para três o número de mortos no desabamento de um sobrado de três andares atingido por deslizamento de terra na quarta-feira (23), na Rua Lázaro Roque, no Jardim Cruzeiro."
     },
     {
-     "titulo": "Desabamentos em Juiz de Fora (MG) deixam 4 mortos, entre eles uma criança",
-     "veiculo": "SBT News",
-     "url": "https://sbtnews.sbt.com.br/noticia/brasil/desabamentos-em-juiz-de-fora-mg-deixam-4-mortos-entre-eles-uma-crianca",
-     "publicado_rss": "2026-12-21T20:31:49+00:00",
-     "visto_em": "2026-12-21T18:00:09-03:00",
-     "evidencia": "O desabamento de dois imóveis deixou quatro mortos em Juiz de Fora, na Zona da Mata de Minas Gerais, em meio às fortes chuvas que atingiram a cidade no domingo (20)."
+     "titulo": "Sobe para três o número de mortos em desabamento provocado por deslizamento em SP",
+     "veiculo": "portal24.com.br",
+     "url": "https://www.portal24.com.br/noticia/23494/cascavel/geral/sobe-para-tres-o-numero-de-mortos-em-desabamento-provocado-por-deslizamento-em-sp.html",
+     "publicado_rss": "2026-12-24T11:57:00+00:00",
+     "visto_em": "2026-12-24T09:30:08-03:00",
+     "evidencia": "Subiu para três o número de mortos após um deslizamento de terra provocar o desabamento de um sobrado de três andares em Franco da Rocha, na Grande São Paulo."
     },
     {
-     "titulo": "Após tragédia, Prefeitura de Juiz de Fora prepara novo decreto de calamidade pública",
+     "titulo": "Deslizamento em Franco da Rocha deixa três mortos",
+     "veiculo": "Rádio 93 FM",
+     "url": "https://radio93.com.br/noticias/brasil/deslizamento-em-franco-da-rocha-deixa-tres-mortos/",
+     "publicado_rss": "2026-12-24T11:32:33+00:00",
+     "visto_em": "2026-12-24T09:00:10-03:00",
+     "evidencia": "Subiu para três o número de mortos após um deslizamento de terra que provocou o desabamento de um sobrado de três andares, em Franco da Rocha, na Grande São Paulo, na madrugada de quarta-feira (23)."
+    },
+    {
+     "titulo": "Sobe para três o número de mortos em deslizamento em Franco da Rocha",
+     "veiculo": "nn1.com.br",
+     "url": "https://nn1.com.br/2026/12/24/sobe-para-tres-o-numero-de-mortos-em-deslizamento-em-franco-da-rocha",
+     "publicado_rss": "2026-12-24T11:20:00+00:00",
+     "visto_em": "2026-12-24T08:30:06-03:00",
+     "evidencia": "Subiu para três o número de mortos no deslizamento de terra que derrubou um sobrado de três andares em Franco da Rocha, na Grande São Paulo."
+    },
+    {
+     "titulo": "Desabamento em Franco da Rocha deixa três mortos confirmados",
+     "veiculo": "Diário do Estado",
+     "url": "https://diariodoestadogo.com.br/desabamento-em-franco-da-rocha-deixa-tres-mortos-confirmados/",
+     "publicado_rss": "2026-12-24T10:48:21+00:00",
+     "visto_em": "2026-12-24T08:00:06-03:00",
+     "evidencia": "O número de mortos no desabamento de um sobrado em Franco da Rocha, na Grande São Paulo, subiu para três."
+    },
+    {
+     "titulo": "Corpo de Reginaldo é encontrado após 20 horas de buscas em Franco da Rocha",
+     "veiculo": "Conexão Juquery",
+     "url": "https://conexaojuquery.com.br/noticia/corpo-de-reginaldo-e-encontrado-apos-20-horas-de-buscas-em-franco-da-rocha",
+     "publicado_rss": "2026-12-24T10:15:00+00:00",
+     "visto_em": "2026-12-24T07:30:08-03:00",
+     "evidencia": "O desabamento deixou três pessoas da mesma família mortas."
+    },
+    {
+     "titulo": "Deslizamento em Franco da Rocha deixa três mortos da mesma família",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/24/deslizamento-franco-da-rocha-tres-mortos-familia/",
+     "publicado_rss": "2026-12-24T10:13:38+00:00",
+     "visto_em": "2026-12-24T07:30:08-03:00",
+     "evidencia": "O deslizamento de terra que destruiu um sobrado de três andares em Franco da Rocha, na Grande São Paulo, terminou com a morte de três pessoas da mesma família."
+    },
+    {
+     "titulo": "Sobe para 3 o número de mortos após deslizamento de terra em Franco da Rocha, na Grande SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/sobe-para-3-o-numero-de-mortos-apos-deslizamento-de-terra-em-franco-da-rocha.ghtml",
+     "publicado_rss": "2026-12-24T05:46:39+00:00",
+     "visto_em": "2026-12-24T07:00:06-03:00",
+     "evidencia": "Subiu para três o número de mortos após um deslizamento de terra que provocou o desabamento de um sobrado de três andares em Franco da Rocha, na Grande São Paulo, na madrugada de quarta-feira (23)."
+    },
+    {
+     "titulo": "O que se sabe sobre deslizamento que derrubou sobrado e deixou mortos em Franco da Rocha, na Grande SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/o-que-se-sabe-sobre-deslizamento-que-derrubou-sobrado-e-deixou-mortos-em-franco-da-rocha-na-grande-sp.ghtml",
+     "publicado_rss": "2026-12-24T03:00:00+00:00",
+     "visto_em": "2026-12-24T07:00:06-03:00",
+     "evidencia": "Duas mulheres e um homem da mesma família morreram soterrados, uma adolescente de 17 anos foi resgatada com vida."
+    },
+    {
+     "titulo": "Sobe para três o número de mortos em desmoronamento de casa em Franco da Rocha (SP)",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sobe-para-tres-o-numero-de-mortos-em-desmoronamento-de-casa-em-franco-da-rocha-sp/",
+     "publicado_rss": "2026-12-24T07:14:45+00:00",
+     "visto_em": "2026-12-24T07:00:06-03:00",
+     "evidencia": "O número de mortos no desabamento de um sobrado de três andares em Franco da Rocha, na Grande São Paulo, chegou a três."
+    },
+    {
+     "titulo": "Desabamento em Franco da Rocha (SP) deixa três mortos",
      "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/juizdefora/apos-tragedia-prefeitura-de-juiz-de-fora-prepara-novo-decreto-de-calamidade-publica/",
-     "publicado_rss": "2026-12-21T17:28:05+00:00",
-     "visto_em": "2026-12-21T15:00:05-03:00",
-     "evidencia": "A Prefeitura de Juiz de Fora anunciou que vai decretar situação de calamidade pública após as fortes chuvas e a tragédia que matou quatro pessoas e deixou sete feridos neste fim de semana."
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/sp/franco-da-rocha-sp-tres-mortos-desabamento-sobrado-obra-irregular/",
+     "publicado_rss": "2026-12-24T08:58:29+00:00",
+     "visto_em": "2026-12-24T07:00:06-03:00",
+     "evidencia": "O número de mortos no desabamento de um sobrado de três andares em Franco da Rocha, na Grande São Paulo, chegou a três nesta quinta-feira (24)."
     },
     {
-     "titulo": "Juiz de Fora decreta estado de calamidade pública e luto oficial de três dias após desabamento de dois ...",
-     "veiculo": "Acessa.com",
-     "url": "https://www.acessa.com/cidade/2026/12/346641-juiz-de-fora-decreta-estado-de-calamidade-publica-e-luto-oficial-de-tres-dias-apos-desabamento-de-dois-predios.html",
-     "publicado_rss": "2026-12-21T13:52:30+00:00",
-     "visto_em": "2026-12-21T11:30:06-03:00",
-     "evidencia": "A prefeita de Juiz de Fora, Margarida Salomão, decretou na manhã desta segunda-feira (21) estado de calamidade pública e luto oficial de três dias no município após o desabamento total de dois prédios particulares nos bairros Granbery e Borboleta."
+     "titulo": "Imagens aéreas mostram destruição após deslizamento que deixou dois mortos em Franco da Rocha (SP)",
+     "veiculo": "UOL",
+     "url": "https://www.uol.com.br/flash/?c=6b2c7be13d1a978687ae8b50",
+     "publicado_rss": "2026-12-24T01:56:50+00:00",
+     "visto_em": "2026-12-23T23:30:12-03:00",
+     "evidencia": "Imagens aéreas mostram destruição após deslizamento que deixou dois mortos em Franco da Rocha (SP)"
     },
     {
-     "titulo": "Desabamentos deixam mortos e desaparecidos em Juiz de Fora",
-     "veiculo": "www.n3news.com.br",
-     "url": "https://www.n3news.com.br/2026/12/juiz-de-fora-registra-dois-desabamentos",
-     "publicado_rss": "2026-12-21T10:19:00+00:00",
-     "visto_em": "2026-12-21T08:00:06-03:00",
-     "evidencia": "Dois desabamentos em Juiz de Fora deixam mortos e desaparecidos; Defesa Civil evacua imóveis próximos"
+     "titulo": "Deslizamento destrói sobrado em Franco da Rocha e deixa três mortos",
+     "veiculo": "band.com.br",
+     "url": "https://www.band.com.br/nacional/brasil/deslizamento-destroi-sobrado-em-franco-da-rocha-e-deixa-tres-mortos",
+     "publicado_rss": "2026-12-23T22:31:08+00:00",
+     "visto_em": "2026-12-23T20:00:08-03:00",
+     "evidencia": "Deslizamento destrói sobrado em Franco da Rocha e deixa três mortos"
+    },
+    {
+     "titulo": "Temporais causam enchentes e deslizamentos em 13 Estados",
+     "veiculo": "Poder360",
+     "url": "https://www.poder360.com.br/poder-brasil/temporais-causam-enchentes-e-deslizamentos-em-13-estados/",
+     "publicado_rss": "2026-12-23T19:48:09+00:00",
+     "visto_em": "2026-12-23T17:00:07-03:00",
+     "evidencia": "Veja imagens do deslizamento em Franco da Rocha (SP) nesta 4ª feira (23.dez):"
+    },
+    {
+     "titulo": "Tarcísio se pronuncia após deslizamento de terra que deixou dois mortos na Grande SP",
+     "veiculo": "BNews SP",
+     "url": "https://www.bnewssaopaulo.com.br/noticias/politica/tarcisio-se-pronuncia-apos-deslizamento-de-terra-que-deixou-dois-mortos-na-grande-sp.html",
+     "publicado_rss": "2026-12-23T18:31:18+00:00",
+     "visto_em": "2026-12-23T16:30:15-03:00",
+     "evidencia": "O desabamento de uma casa de três andares ocorreu por volta das 5h e resultou na morte de mãe e filha, enquanto uma adolescente de 17 anos — neta e filha das vítimas — foi resgatada com vida pela manhã."
+    },
+    {
+     "titulo": "Deslizamento de terra na Grande SP deixa 1 morto e 2 soterrados; adolescente é resgatada viva",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/economia/deslizamento-de-terra-na-grande-sp-deixa-1-morto-e-2-soterrados-adolescente-e-resgatada-viva-1184727",
+     "publicado_rss": "2026-12-23T17:22:00+00:00",
+     "visto_em": "2026-12-23T16:00:06-03:00",
+     "evidencia": "Um deslizamento de terra derrubou um muro, atingiu um imóvel de três andares e deixou ao menos quatro pessoas soterradas em Franco da Rocha"
+    },
+    {
+     "titulo": "Deslizamento de terra deixa mortos em São Paulo",
+     "veiculo": "radio93.com.br",
+     "url": "https://radio93.com.br/noticias/brasil/deslizamento-de-terra-deixa-mortos-em-sao-paulo/",
+     "publicado_rss": "2026-12-23T18:18:08+00:00",
+     "visto_em": "2026-12-23T15:30:07-03:00",
+     "evidencia": "Duas mulheres morreram e uma adolescente de 17 anos foi resgatada com vida e encaminhada para atendimento médico."
+    },
+    {
+     "titulo": "SP: Deslizamento soterra família em casa e deixa dois mortos em Franco da Rocha",
+     "veiculo": "R7",
+     "url": "https://record.r7.com/balanco-geral/video/sp-deslizamento-soterra-familia-em-casa-e-deixa-dois-mortos-em-franco-da-rocha-23122026/",
+     "publicado_rss": "2026-12-23T17:25:33+00:00",
+     "visto_em": "2026-12-23T14:30:08-03:00",
+     "evidencia": "Até agora, dois corpos foram encontrados: o de Renata e o de Dona Maria."
+    },
+    {
+     "titulo": "Família fica soterrada após desabamento de imóvel; duas pessoas morrem",
+     "veiculo": "Folha Vitória",
+     "url": "https://www.folhavitoria.com.br/cotidiano/familia-fica-soterrada-apos-desabamento-de-imovel-duas-pessoas-morrem/",
+     "publicado_rss": "2026-12-23T16:05:32+00:00",
+     "visto_em": "2026-12-23T14:30:08-03:00",
+     "evidencia": "Duas mulheres, que seriam avó e mãe da menina socorrida, foram encontradas mortas, e um homem continua desaparecido sob os escombros."
+    },
+    {
+     "titulo": "Deslizamento derruba sobrado e deixa morto e dois desaparecidos",
+     "veiculo": "Correio Braziliense",
+     "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7558776-deslizamento-derruba-sobrado-e-deixa-morto-e-dois-desaparecidos.html",
+     "publicado_rss": "2026-12-23T14:17:00+00:00",
+     "visto_em": "2026-12-23T13:00:07-03:00",
+     "evidencia": "Até a última atualização, uma mulher ainda não identificada foi encontrada morta nos escombros e duas pessoas seguiam soterradas pelos escombros"
+    },
+    {
+     "titulo": "Bombeiros encontram segundo corpo e número de mortos sobe para dois em Franco da Rocha",
+     "veiculo": "Conexão Juquery",
+     "url": "https://conexaojuquery.com.br/noticia/bombeiros-encontram-segundo-corpo-e-numero-de-mortos-sobe-para-dois-em-franco-da-rocha",
+     "publicado_rss": "2026-12-23T15:00:00+00:00",
+     "visto_em": "2026-12-23T13:00:07-03:00",
+     "evidencia": "Com isso, sobe para dois o número de mortes confirmadas."
+    },
+    {
+     "titulo": "Desmoronamento em Franco da Rocha é o segundo fatal em menos de uma semana em SP",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/blogs/adriana-de-luca/nacional/sudeste/sp/desmoronamento-em-franco-da-rocha-e-o-segundo-em-menos-de-uma-semana-em-sp/",
+     "publicado_rss": "2026-12-23T15:03:34+00:00",
+     "visto_em": "2026-12-23T13:00:07-03:00",
+     "evidencia": "Uma adolescente de 17 anos foi resgatada com vida e duas mulheres foram encontrada mortas, segundo informações confirmadas à CNN Brasil pela Polícia Militar e pelo Corpo de Bombeiros."
+    },
+    {
+     "titulo": "Desabamento em Franco da Rocha deixa mulher morta e duas pessoas desaparecidas; adolescente foi resgatada",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/23/desabamento-franco-da-rocha-desaparecidos/",
+     "publicado_rss": "2026-12-23T14:21:12+00:00",
+     "visto_em": "2026-12-23T12:30:08-03:00",
+     "evidencia": "Duas mulheres foram encontradas mortas sob os escombros da residência."
+    },
+    {
+     "titulo": "Deslizamento de terra na Grande SP deixa 1 morto e 2 soterrados; adolescente é resgatada com vida",
+     "veiculo": "Estadão",
+     "url": "https://www.estadao.com.br/sao-paulo/deslizamento-de-terra-derruba-muro-atinge-sobrado-e-deixa-4-pessoas-soterradas-na-grande-sp-npr/",
+     "publicado_rss": "2026-12-23T14:31:15+00:00",
+     "visto_em": "2026-12-23T12:00:07-03:00",
+     "evidencia": "Um deslizamento de terra derrubou um muro, atingiu um imóvel de três andares e deixou ao menos quatro pessoas soterradas em Franco da Rocha, na Grande São Paulo, na manhã desta quarta-feira, 23."
+    },
+    {
+     "titulo": "Desabamento em Franco da Rocha deixa uma mulher morta",
+     "veiculo": "40graus.com.br",
+     "url": "https://40graus.com.br/adolescente-resgatada-desabamento-franco-da-rocha/",
+     "publicado_rss": "2026-12-23T13:56:04+00:00",
+     "visto_em": "2026-12-23T12:00:07-03:00",
+     "evidencia": "Uma mulher morreu, uma adolescente de 17 anos foi resgatada com vida e outras duas pessoas estão desaparecidas após o desabamento de uma casa de três andares na manhã desta quarta-feira (23), no Jardim Cruzeiro, em Franco da Rocha, na Grande São Paulo."
+    },
+    {
+     "titulo": "Deslizamento de terra na Grande São Paulo soterra família e deixa três desaparecidos",
+     "veiculo": "VEJA",
+     "url": "https://veja.abril.com.br/brasil/deslizamento-de-terra-na-grande-sao-paulo-soterra-familia-e-deixa-tres-desaparecidos/",
+     "publicado_rss": "2026-12-23T13:36:08+00:00",
+     "visto_em": "2026-12-23T11:00:07-03:00",
+     "evidencia": "Pelo menos quatro pessoas ficaram soterradas sob os escombros de uma residência que desabou na madrugada desta quarta-feira, 23, em Franco da Rocha, cidade da Grande São Paulo."
+    },
+    {
+     "titulo": "Deslizamento de terra derruba sobrado, deixa mulher morta e mobiliza buscas por desaparecidos em SP",
+     "veiculo": "noveen.com.br",
+     "url": "https://www.noveen.com.br/brasil/deslizamento-de-terra-derruba-sobrado-deixa-mulher-morta-e-mobiliza-buscas-por-desaparecidos-em-sp/50559",
+     "publicado_rss": "2026-12-23T13:44:00+00:00",
+     "visto_em": "2026-12-23T11:00:07-03:00",
+     "evidencia": "Uma mulher ainda não identificada morreu."
+    },
+    {
+     "titulo": "Desabamento de imóvel em Franco da Rocha deixa um resgatado e três desaparecidos",
+     "veiculo": "boca.com.br",
+     "url": "https://boca.com.br/seguranca/desabamento-imovel-franco-da-rocha",
+     "publicado_rss": "2026-12-23T12:55:07+00:00",
+     "visto_em": "2026-12-23T11:00:07-03:00",
+     "evidencia": "Uma adolescente de 17 anos foi resgatada com vida e está sendo atendida no Pronto-Socorro Municipal de Franco da Rocha."
+    },
+    {
+     "titulo": "Casa de três andares desaba após deslizamento de terra e deixa soterrados na Grande São Paulo",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/cotidiano/casa-de-tres-andares-desaba-apos-deslizamento-de-terra-e-deixa-soterrados-na-grande-sao-paulo-1184671",
+     "publicado_rss": "2026-12-23T12:58:37+00:00",
+     "visto_em": "2026-12-23T10:30:06-03:00",
+     "evidencia": "Uma casa de três pavimentos desabou após um deslizamento de terra na madrugada desta quarta-feira (23), em Franco da Rocha, na Região Metropolitana de São Paulo."
+    },
+    {
+     "titulo": "Casa de três andares desaba na Grande São Paulo",
+     "veiculo": "A Voz da Cidade",
+     "url": "https://avozdacidade.com/wp/casa-de-tres-andares-desaba-na-grande-sao-paulo/",
+     "publicado_rss": "2026-12-23T12:50:48+00:00",
+     "visto_em": "2026-12-23T10:00:06-03:00",
+     "evidencia": "Uma casa de três andares desabou na madrugada desta quarta-feira (23) no município de Franco da Rocha, na Grande São Paulo, devido a chuvas que atingiram a região."
+    },
+    {
+     "titulo": "Deslizamento derruba sobrado em Franco da Rocha e deixa moradores soterrados",
+     "veiculo": "UOL",
+     "url": "https://www.redetv.uol.com.br/deslizamento-derruba-sobrado-em-franco-da-rocha-e-deixa-moradores-soterrados/",
+     "publicado_rss": "2026-12-23T12:22:40+00:00",
+     "visto_em": "2026-12-23T09:30:05-03:00",
+     "evidencia": "Os bombeiros seguem buscando outros dois moradores soterrados na rua Lázaro Roque, no Jardim Cruzeiro."
+    },
+    {
+     "titulo": "Muro desaba após deslizamento de terra e atinge sobrado com quatro pessoas em SP; bombeiros buscam desaparecidos",
+     "veiculo": "Francês News",
+     "url": "https://francesnews.com.br/post/2026/12/23/50676-muro-desaba-apos-deslizamento-de-terra-e-atinge-sobrado-com-quatro-pessoas-em-sp-bombeiros-buscam-desaparecidos",
+     "publicado_rss": "2026-12-23T12:11:00+00:00",
+     "visto_em": "2026-12-23T09:30:05-03:00",
+     "evidencia": "Quatro pessoas estavam no sobrado no momento do acidente: um casal, a filha adolescente e a avó materna da jovem."
+    },
+    {
+     "titulo": "Deslizamento em Franco da Rocha deixa ao menos 4 soterrados",
+     "veiculo": "Ubiratã Online Notícias",
+     "url": "https://ubirataonline.com.br/deslizamento-em-franco-da-rocha-deixa-ao-menos-4-soterrados/",
+     "publicado_rss": "2026-12-23T12:02:14+00:00",
+     "visto_em": "2026-12-23T09:30:05-03:00",
+     "evidencia": "Foram registrados ao menos quatro soterrados em Franco da Rocha, de uma mesma família, após o desabamento de sobrado em Franco da Rocha, imóvel de três andares."
+    },
+    {
+     "titulo": "Deslizamento de terra derruba muro, atinge sobrado e deixa 4 pessoas soterradas na Grande SP",
+     "veiculo": "CGN",
+     "url": "https://cgn.inf.br/noticia/2261599/deslizamento-de-terra-derruba-muro-atinge-sobrado-e-deixa-4-pessoas-soterradas-na-grande-sp",
+     "publicado_rss": "2026-12-23T11:52:00+00:00",
+     "visto_em": "2026-12-23T09:30:05-03:00",
+     "evidencia": "Um deslizamento de terra derrubou um muro, atingiu um imóvel de três andares e deixou ao menos quatro pessoas soterradas em Franco da Rocha, na Grande São Paulo, na manhã desta quarta-feira, 23."
+    },
+    {
+     "titulo": "🚨 **Adolescente é resgatada com vida após sobrado desabar e três familiares ficarem soterrados em SP** Um sobrado de três andares desabou na madrugada desta quarta-feira (23), após um deslizamento de terra no Jardim Cruzeiro, em Franco da Rocha,",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/p/DhSgZOIStdU/",
+     "publicado_rss": "2026-12-23T11:20:32+00:00",
+     "visto_em": "2026-12-23T08:30:06-03:00",
+     "evidencia": "Um sobrado de três andares desabou na madrugada desta quarta-feira (23), após um deslizamento de terra no Jardim Cruzeiro, em Franco da Rocha,"
+    },
+    {
+     "titulo": "Bombeiros buscam três soterrados após prédio desabar na Grande São Paulo",
+     "veiculo": "Meio News",
+     "url": "https://www.meionews.com/noticias/bombeiros-buscam-tres-soterrados-apos-predio-desabar-na-grande-sao-paulo-584586",
+     "publicado_rss": "2026-12-23T11:12:11+00:00",
+     "visto_em": "2026-12-23T08:30:06-03:00",
+     "evidencia": "Uma adolescente de 17 anos foi resgatada com vida, enquanto equipes do Corpo de Bombeiros procuram outras três pessoas da mesma família que estariam sob os escombros."
+    },
+    {
+     "titulo": "Adolescente é resgatada com vida após deslizamento fazer casa desabar em SP; três seguem desaparecidos",
+     "veiculo": "CBN",
+     "url": "https://cbn.globo.com/sao-paulo/noticia/2026/12/23/adolescente-e-resgatada-com-vida-apos-deslizamento-fazer-casa-desabar-em-sp-tres-seguem-desaparecidos.ghtml",
+     "publicado_rss": "2026-12-23T10:27:46+00:00",
+     "visto_em": "2026-12-23T08:00:05-03:00",
+     "evidencia": "Uma adolescente de 17 anos foi resgatada com vida após a casa onde estava ser atingida por um deslizamento de terra e desabar na madrugada desta quarta-feira, em Franco da Rocha, na Grande São Paulo."
+    },
+    {
+     "titulo": "Desmoronamento de terra atinge residência com ao menos quatro pessoas em Franco da Rocha (SP); adolescente é resgatada com vida",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/adolescente-e-resgatada-com-vida-apos-desabamento-em-franco-da-rocha-sp-bombeiros-suspeitam-que-pais-estejam-soterrados/",
+     "publicado_rss": "2026-12-23T09:28:20+00:00",
+     "visto_em": "2026-12-23T07:30:06-03:00",
+     "evidencia": "Segundo o Corpo de Bombeiros, há informações de uma família com quatro pessoas atingidas."
+    },
+    {
+     "titulo": "Construção desaba em Franco da Rocha (SP) após deslizamento de terra",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/construcao-desaba-em-franco-da-rocha-sp-apos-deslizamento-de-terra",
+     "publicado_rss": "2026-12-23T10:03:09+00:00",
+     "visto_em": "2026-12-23T07:30:06-03:00",
+     "evidencia": "Uma residência de três pavimentos desabou na madrugada desta quarta-feira (23), no bairro Jardim Cruzeiro, em Franco da Rocha, em São Paulo."
+    },
+    {
+     "titulo": "Deslizamento de terra soterra pessoas em Franco da Rocha (SP)",
+     "veiculo": "UOL Notícias",
+     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/deslizamento-de-terra-soterra-pessoas-em-franco-da-rocha-sp.ghtm",
+     "publicado_rss": "2026-12-23T09:38:28+00:00",
+     "visto_em": "2026-12-23T07:00:05-03:00",
+     "evidencia": "Deslizamento de terra soterra pessoas em Franco da Rocha (SP) UOL Notícias"
+    },
+    {
+     "titulo": "Prédio residencial desaba em Franco da Rocha, na Grande SP, após deslizamento de terra; família de quatro pessoas dormia no imóvel",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/construcao-desaba-em-franco-da-rocha-na-grande-sp-e-bombeiros-buscam-vitimas-em-escombros.ghtml",
+     "publicado_rss": "2026-12-23T09:20:04+00:00",
+     "visto_em": "2026-12-23T07:00:05-03:00",
+     "evidencia": "O Corpo de Bombeiros afirmou que a jovem de 17 anos resgatada informou que havia mais três pessoas soterradas."
+    },
+    {
+     "titulo": "Bombeiros procuram por vítimas após deslizamento de terra em Franco da Rocha, Grande SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/sao-paulo/bom-dia-sp/video/bombeiros-procuram-por-vitimas-apos-deslizamento-de-terra-em-franco-da-rocha-grande-sp-15357699.ghtml",
+     "publicado_rss": "2026-12-23T09:23:51+00:00",
+     "visto_em": "2026-12-23T07:00:05-03:00",
+     "evidencia": "Bombeiros procuram por vítimas após deslizamento de terra em Franco da Rocha, Grande SP"
     }
    ]
   },
@@ -1494,197 +1709,6 @@
      "publicado_rss": "2026-12-18T19:09:00+00:00",
      "visto_em": "2026-12-18T16:30:07-03:00",
      "evidencia": "36 municípios decretaram emergência"
-    }
-   ]
-  },
-  {
-   "id": "af1d3d8bdc63",
-   "secao": "agua_barragens",
-   "tipo_evento": "barragem",
-   "titulo": "Barragem da usina São João se rompe em Ponta Porã (MS) e agrava cheia do Rio Dourados",
-   "resumo": "O diretor de operações da Sanesul confirmou ao Dourados News o rompimento da barragem da unidade II da Usina Hidrelétrica São João, em Ponta Porã, que agravou a cheia do Rio Dourados. Em Dourados, a estação de captação da Sanesul, que abastece metade da população, foi inundada, e a empresa adotou procedimentos emergenciais.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Ponta Porã",
-   "uf": "MS",
-   "cod_ibge": "5006606",
-   "lat": -22.2023,
-   "lon": -55.5836,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Dourados",
-   "data_evento": "2026-12-22",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": true,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-22T13:00:05-03:00",
-   "atualizado_em": "2026-12-24T11:05:07-03:00",
-   "outros_locais": null,
-   "n_fontes": 19,
-   "n_veiculos": 15,
-   "fonte_unica": false,
-   "com_evidencia": 19,
-   "com_texto": 17,
-   "fontes": [
-    {
-     "titulo": "Prefeito de Ponta Porã associa rompimento de barragem ao agravamento das inundações em Itahum e Fátima do Sul",
-     "veiculo": "msnews.com.br",
-     "url": "https://www.msnews.com.br/noticia/175544/prefeito-de-ponta-pora-associa-rompimento-de-barragem-ao-agravamento-das-inundacoes-em-itahum-e-fatima-do-sul",
-     "publicado_rss": "2026-12-24T12:13:00+00:00",
-     "visto_em": "2026-12-24T11:00:09-03:00",
-     "evidencia": "Pelo menos 34 famílias precisaram deixar suas residências."
-    },
-    {
-     "titulo": "Prefeito de Ponta Porã associa rompimento de barragem ao agravamento das inundações",
-     "veiculo": "msnews.com.br",
-     "url": "https://www.msnews.com.br/noticia/175544/prefeito-de-ponta-pora-associa-rompimento-de-barragem-ao-agravamento-das-inunda-ccedil-otilde-es",
-     "publicado_rss": "2026-12-24T12:13:00+00:00",
-     "visto_em": "2026-12-24T10:30:07-03:00",
-     "evidencia": "O corpo do empresário e voluntário Anderson Costa Soares de Freitas, de 43 anos, conhecido como Totó, foi localizado na manhã desta quarta-feira."
-    },
-    {
-     "titulo": "Governo apura danos em duas barragens entre Ponta Porã e Dourados e possível impacto nas enchentes em MS",
-     "veiculo": "MS em Foco",
-     "url": "https://msemfoco.com.br/noticia/7868/governo-apura-danos-em-duas-barragens-entre-ponta-pora-e-dourados-e-possivel-impacto-nas-enchentes-em-ms",
-     "publicado_rss": "2026-12-24T11:25:00+00:00",
-     "visto_em": "2026-12-24T10:00:09-03:00",
-     "evidencia": "Segundo o órgão, houve ruptura parcial lateral, provocando o esvaziamento gradual do reservatório."
-    },
-    {
-     "titulo": "Jornal Midiamax. . Duas barragens de usina hidrelétrica em Ponta Porã, município a 351 km de Campo Grande, romperam parcialmente nesta semana após as fortes chuvas. \n\nDe acordo com o Governo de Mato Grosso do Sul, a gravidade dos danos está em avaliação, mas já foi descartado o rompimento total do barramento.\n\n📸: @treslagoasmilgrauu\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/duas-barragens-de-usina-hidrel%C3%A9trica-em-ponta-por%C3%A3-munic%C3%ADpio-a-351-km-de-campo-g/1738433364651461/",
-     "publicado_rss": "2026-12-24T11:06:35+00:00",
-     "visto_em": "2026-12-24T09:00:10-03:00",
-     "evidencia": "Duas barragens de usina hidrelétrica em Ponta Porã, município a 351 km de Campo Grande, romperam parcialmente nesta semana após as fortes chuvas."
-    },
-    {
-     "titulo": "Enchentes históricas atingem 82% dos municípios de Mato Grosso do Sul",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/24/imagens-aereas-mostram-gravidade-das-enchentes-no-mato-grosso-do-sul/",
-     "publicado_rss": "2026-12-24T10:26:33+00:00",
-     "visto_em": "2026-12-24T07:30:08-03:00",
-     "evidencia": "A situação atingiu níveis críticos no extremo Sul com o rompimento da barragem da Usina Hidrelétrica São João, em Ponta Porã."
-    },
-    {
-     "titulo": "Usina confirma rompimento nas laterais de duas barragens em Ponta Porã",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/23/rompimento-laterais-barragens-ponta-pora-rio-dourados/",
-     "publicado_rss": "2026-12-23T22:30:00+00:00",
-     "visto_em": "2026-12-23T20:00:08-03:00",
-     "evidencia": "A São João Energia confirmou nesta quarta-feira (23) que as laterais das barragens das duas hidrelétricas que opera em Ponta Porã se romperam na madrugada de segunda-feira (21)."
-    },
-    {
-     "titulo": "Rompimento de barragens em Ponta Porã agrava cheia do Rio Dourados e atinge 415 pessoas no Mato Grosso do Sul",
-     "veiculo": "www.radio96fmns.com.br",
-     "url": "https://www.radio96fmns.com.br/noticia/rompimento-de-barragens-em-ponta-pora-agrava-cheia-do-rio-dourados-e-atinge-415-kf55795",
-     "publicado_rss": "2026-12-23T22:05:59+00:00",
-     "visto_em": "2026-12-23T19:30:06-03:00",
-     "evidencia": "As barragens das unidades I e II da Usina Hidrelétrica São João, em Ponta Porã, no Mato Grosso do Sul, romperam parcialmente e agravaram a cheia do rio Dourados"
-    },
-    {
-     "titulo": "Usina admite que rompimento pode ter agravado cheia do Rio Dourados",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/23/usina-admite-que-rompimento-pode-ter-agravado-cheia-do-rio-dourados.html",
-     "publicado_rss": "2026-12-23T21:05:00+00:00",
-     "visto_em": "2026-12-23T18:30:07-03:00",
-     "evidencia": "Na madrugada de segunda-feira (21), houve o rompimento das ombreiras, estruturas laterais que conectam as barragens às margens do rio."
-    },
-    {
-     "titulo": "Barragens rompem parcialmente em Ponta Porã após fortes chuvas e Governo avalia danos",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/politica/transparencia/2026/barragens-rompem-parcialmente-ponta-pora-apos-fortes-chuvas-governo-avalia-danos/",
-     "publicado_rss": "2026-12-23T19:49:00+00:00",
-     "visto_em": "2026-12-23T18:00:07-03:00",
-     "evidencia": "Barragens rompem parcialmente em Ponta Porã após fortes chuvas e Governo avalia danos"
-    },
-    {
-     "titulo": "Prefeito associa rompimento de barragem ao agravamento das inundações",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/prefeito-associa-rompimento-de-barragem-ao-agravamento-das-inundacoes",
-     "publicado_rss": "2026-12-23T18:15:00+00:00",
-     "visto_em": "2026-12-23T17:00:07-03:00",
-     "evidencia": "O prefeito de Ponta Porã, Eduardo Esgaib Campos, confirmou o rompimento de uma barragem do complexo hidrelétrico São João, ocorrido na segunda-feira (21)."
-    },
-    {
-     "titulo": "Usina diz ser prematura conclusão sobre “culpa” na cheia do Rio Dourados",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/23/usina-diz-ser-prematura-conclusao-sobre-culpa-na-cheia-do-rio-dourados.html",
-     "publicado_rss": "2026-12-23T19:23:00+00:00",
-     "visto_em": "2026-12-23T16:30:15-03:00",
-     "evidencia": "Segundo o relatado pela operadora, por volta das 19h30 de domingo (20/12), a água passou sobre as barragens e, na madrugada de segunda-feira (21/12), as ombreiras cederam, enquanto a estrutura principal de concreto teria permanecido íntegra, conforme avaliação inicial relatada pela própria São João."
-    },
-    {
-     "titulo": "Prefeito confirma ruptura de barragem que teria agravado cheia do Rio Dourados",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/prefeito-confirma-ruptura-de-barragem-que-teria-agravado-cheia-do-rio-dourados",
-     "publicado_rss": "2026-12-23T18:15:00+00:00",
-     "visto_em": "2026-12-23T15:30:07-03:00",
-     "evidencia": "O prefeito de Ponta Porã, Eduardo Esgaib Campos, confirmou o rompimento de uma barragem do complexo hidrelétrico São João, ocorrido na segunda-feira (21)."
-    },
-    {
-     "titulo": "Rompimento de barragem agrava cheia do rio Dourados em MS",
-     "veiculo": "Poder360",
-     "url": "https://www.poder360.com.br/poder-brasil/rompimento-de-barragem-agrava-cheia-do-rio-dourados-em-ms/",
-     "publicado_rss": "2026-12-23T17:48:38+00:00",
-     "visto_em": "2026-12-23T15:00:06-03:00",
-     "evidencia": "O rompimento das barragens das unidades I e II da Usina Hidrelétrica São João, em Ponta Porã (MS), agravou a cheia do rio Dourados e provocou alagamentos em áreas rurais de Dourados nesta 4ª feira (23.dez.2026)."
-    },
-    {
-     "titulo": "Danos em duas barragens podem ter agravado enchentes no rio Dourados, em MS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/23/chuva-extrema-provoca-rompimento-em-barragem-e-danos-em-outra-e-agrava-enchente-em-ms.ghtml",
-     "publicado_rss": "2026-12-23T14:44:27+00:00",
-     "visto_em": "2026-12-23T13:30:06-03:00",
-     "evidencia": "Os danos em duas barragens instaladas no Rio São João, em Ponta Porã (MS), podem ter contribuído para agravar temporariamente a enchente do Rio Dourados."
-    },
-    {
-     "titulo": "Chuva extrema provoca rompimento em barragem e danos em outra e agrava enchente em MS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/23/chuva-extrema-provoca-rompimento-em-barragem-e-danos-em-outra-e-agrava-enchente-em-ms.ghtml",
-     "publicado_rss": "2026-12-23T14:44:27+00:00",
-     "visto_em": "2026-12-23T12:00:07-03:00",
-     "evidencia": "Segundo o secretário da pasta, Arthur Falcetti, os registros recebidos pelo governo, referentes aos dias 19 e 20 de dezembro, indicam indícios de ruptura parcial lateral nas estruturas."
-    },
-    {
-     "titulo": "Imagens aéreas mostram gravidade das enchentes no Mato Grosso do Sul",
-     "veiculo": "MetSul Meteorologia",
-     "url": "https://metsul.com/imagens-aereas-mostram-gravidade-das-enchentes-no-mato-grosso-do-sul/",
-     "publicado_rss": "2026-12-23T11:56:15+00:00",
-     "visto_em": "2026-12-23T09:00:06-03:00",
-     "evidencia": "O número de desaparecidos chegou a dois."
-    },
-    {
-     "titulo": "Rompimento de barragem agrava enchente do Rio Dourados e deixa moradores desalojados em MS",
-     "veiculo": "Hojemais.com.br",
-     "url": "https://www.hojemais.com.br/tres-lagoas/noticia/cotidiano/rompimento-de-barragem-agrava-enchente-do-rio-dourados-e-deixa-moradores-desalojados-em-ms",
-     "publicado_rss": "2026-12-23T10:57:04+00:00",
-     "visto_em": "2026-12-23T08:00:05-03:00",
-     "evidencia": "Uma mulher continua desaparecida depois que a correnteza atingiu a região onde ela estava."
-    },
-    {
-     "titulo": "Barragem de usina rompe em Ponta Porã, agrava cheia e Dourados raciona água às vésperas do Natal",
-     "veiculo": "Jornal O Sul-Mato-Grossense",
-     "url": "https://osulmatogrossense.com.br/noticia/41830/barragem-de-usina-rompe-em-ponta-pora-agrava-cheia-e-dourados-raciona-agua-as-vesperas-do-natal",
-     "publicado_rss": "2026-12-22T19:05:17+00:00",
-     "visto_em": "2026-12-22T17:00:05-03:00",
-     "evidencia": "A barragem da unidade II da Usina Hidrelétrica São João rompeu em Ponta Porã e agravou a cheia do Rio Dourados, segundo a Empresa de Saneamento de Mato Grosso do Sul (Sanesul)."
-    },
-    {
-     "titulo": "Rompimento de barragem agravou cheia do Rio Dourados",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/dourados/2026/12/22/rompimento-de-barragem-agravou-cheia-do-rio-dourados.html",
-     "publicado_rss": "2026-12-22T15:43:00+00:00",
-     "visto_em": "2026-12-22T13:00:05-03:00",
-     "evidencia": "A situação das cheias no sul de Mato Grosso do Sul se agravou com o rompimento da barragem da unidade II da Usina Hidrelétrica São João, localizada no município de Ponta Porã."
     }
    ]
   },
@@ -6883,14 +6907,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-22T11:30:07-03:00",
-   "atualizado_em": "2026-12-24T13:04:26-03:00",
+   "atualizado_em": "2026-12-24T13:34:48-03:00",
    "outros_locais": null,
-   "n_fontes": 33,
+   "n_fontes": 34,
    "n_veiculos": 19,
    "fonte_unica": false,
-   "com_evidencia": 31,
-   "com_texto": 30,
+   "com_evidencia": 32,
+   "com_texto": 31,
    "fontes": [
+    {
+     "titulo": "Com quase metade da cidade sem água, Dourados ainda enfrenta apagão",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/com-quase-metade-da-cidade-sem-agua-dourados-ainda-enfrenta-apagao",
+     "publicado_rss": "2026-12-24T16:09:00+00:00",
+     "visto_em": "2026-12-24T13:30:08-03:00",
+     "evidencia": "Desde terça-feira (22), dezenas de bairros sofrem com a falta de água provocada pela cheia do Rio Dourados, que inundou a estação de captação da Sanesul."
+    },
     {
      "titulo": "Dourados tem 65 bairros sem água e Sanesul prevê religar bomba até o fim da tarde",
      "veiculo": "Folha MS",
@@ -7186,14 +7218,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-14T10:30:06-03:00",
-   "atualizado_em": "2026-12-24T13:04:17-03:00",
+   "atualizado_em": "2026-12-24T13:33:48-03:00",
    "outros_locais": [],
-   "n_fontes": 160,
+   "n_fontes": 161,
    "n_veiculos": 65,
    "fonte_unica": false,
-   "com_evidencia": 159,
-   "com_texto": 149,
+   "com_evidencia": 160,
+   "com_texto": 150,
    "fontes": [
+    {
+     "titulo": "Homem é resgatado de telhado após enchente em MS",
+     "veiculo": "Diário do Estado",
+     "url": "https://diariodoestadogo.com.br/homem-e-resgatado-de-telhado-apos-enchente-em-ms/",
+     "publicado_rss": "2026-12-24T15:50:28+00:00",
+     "visto_em": "2026-12-24T13:30:08-03:00",
+     "evidencia": "Um homem de 34 anos, identificado como Fabrício, foi resgatado em Fátima do Sul após ficar ilhado no telhado de sua casa devido a uma enchente."
+    },
     {
      "titulo": "Câmera térmica ajudou FAB a resgatar morador em telhado durante enchente em Mato Grosso do Sul; VÍDEO",
      "veiculo": "G1",
@@ -14776,14 +14816,30 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-24T10:00:09-03:00",
-   "atualizado_em": "2026-12-24T12:33:46-03:00",
+   "atualizado_em": "2026-12-24T13:34:07-03:00",
    "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
+   "n_fontes": 4,
+   "n_veiculos": 4,
    "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
+   "com_evidencia": 4,
+   "com_texto": 4,
    "fontes": [
+    {
+     "titulo": "Suzano decreta emergência após temporais deixarem desabrigados",
+     "veiculo": "Brasil 247",
+     "url": "https://www.brasil247.com/brasil/suzano-decreta-emergencia-apos-temporais-deixarem-desabrigados/",
+     "publicado_rss": "2026-12-24T16:17:53+00:00",
+     "visto_em": "2026-12-24T13:30:08-03:00",
+     "evidencia": "A Prefeitura de Suzano decretou estado de emergência nas localidades do município atingidas por fortes precipitações registradas em 16 de dezembro."
+    },
+    {
+     "titulo": "Suzano decreta emergência após chuvas atingirem 1.600 imóveis",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/24/suzano-decreta-emergencia-chuvas/",
+     "publicado_rss": "2026-12-24T16:10:20+00:00",
+     "visto_em": "2026-12-24T13:30:08-03:00",
+     "evidencia": "A Prefeitura de Suzano decretou situação de emergência nas áreas atingidas pelo forte temporal de 16 de dezembro, que provocou alagamentos, transbordamento do Rio Tietê e prejuízos para centenas de famílias."
+    },
     {
      "titulo": "Suzano decreta estado de emergência em áreas afetadas por chuvas intensas",
      "veiculo": "Metrópoles",
@@ -17330,6 +17386,211 @@
    ]
   },
   {
+   "id": "86fe52657d99",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Queda de energia no complexo Ponta do Ismael afeta abastecimento de água em Manaus",
+   "resumo": "Queda de energia na noite de 23/12 afetou o Complexo de Produção de Água Ponta do Ismael, e bairros de várias zonas de Manaus podem ter oscilações ou interrupções no abastecimento. A Águas de Manaus concluiu a manutenção na manhã de 24/12 e prevê normalização total até a manhã de 25/12.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Manaus",
+   "uf": "AM",
+   "cod_ibge": "1302603",
+   "lat": -2.6259,
+   "lon": -60.2596,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-23",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-24T09:00:10-03:00",
+   "atualizado_em": "2026-12-24T13:34:53-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Falha elétrica no abastecimento de água afeta bairros de Manaus nesta quinta; veja a lista",
+     "veiculo": "Rede Onda Digital",
+     "url": "https://redeondadigital.com.br/servicos/falha-eletrica-no-abastecimento-de-agua-afeta-bairros-de-manaus-nesta-quinta-veja-a-lista",
+     "publicado_rss": "2026-12-24T15:13:00+00:00",
+     "visto_em": "2026-12-24T13:30:08-03:00",
+     "evidencia": "Uma falha no sistema elétrico do Complexo de Produção de Água Ponta do Ismael (PDI), localizado no bairro Compensa, deixou bairros das seis zonas de Manaus com falta de água nesta quinta-feira (24/12)."
+    },
+    {
+     "titulo": "Falta de água dificulta preparação da ceia de Natal em bairros de Manaus; VÍDEO",
+     "veiculo": "Portal Tucumã",
+     "url": "https://portaltucuma.com.br/falta-de-agua-dificulta-preparacao-da-ceia-de-natal-em-bairros-de-manaus-video/",
+     "publicado_rss": "2026-12-24T15:16:52+00:00",
+     "visto_em": "2026-12-24T12:30:06-03:00",
+     "evidencia": "Em nota, a Águas de Manaus informou que o problema afetou bairros das zonas Norte, Sul, Centro-Sul, Oeste, Centro-Oeste e parte da zona Leste da capital."
+    },
+    {
+     "titulo": "Falta de água pode atingir bairros de Manaus durante o Natal",
+     "veiculo": "Portal do Marcos Santos",
+     "url": "https://www.portalmarcossantos.com.br/2026/12/24/falta-agua-bairros-manaus-natal-2026/",
+     "publicado_rss": "2026-12-24T14:25:21+00:00",
+     "visto_em": "2026-12-24T12:00:06-03:00",
+     "evidencia": "A situação foi provocada por uma interrupção no fornecimento de energia elétrica que afetou o Complexo de Produção de Água Ponta do Ismael (PDI), localizado no bairro Compensa, zona oeste da capital."
+    },
+    {
+     "titulo": "Falta de água em Manaus na véspera de Natal gera indignação entre moradores",
+     "veiculo": "diaadianoticia.com.br",
+     "url": "https://diaadianoticia.com.br/falta-de-agua-em-manaus-na-vespera-de-natal-gera-indignacao-entre-moradores/",
+     "publicado_rss": "2026-12-24T12:43:53+00:00",
+     "visto_em": "2026-12-24T10:00:09-03:00",
+     "evidencia": "Os moradores de diferentes zonas de Manaus enfrentam oscilações ou interrupções no abastecimento de água nesta quinta-feira, 24, véspera de Natal, após uma nova queda de energia afetar o Complexo de Produção de Água Ponta do Ismael (PDI), no bairro Compensa."
+    },
+    {
+     "titulo": "Queda de energia afeta abastecimento de água em Manaus",
+     "veiculo": "Diário Manauara",
+     "url": "https://diariomanauara.com.br/cidades/queda-de-energia-afeta-abastecimento-de-agua-em-manaus/",
+     "publicado_rss": "2026-12-24T11:57:55+00:00",
+     "visto_em": "2026-12-24T09:00:10-03:00",
+     "evidencia": "Com a ocorrência, o abastecimento pode apresentar oscilações ou interrupções em bairros das zonas Norte, Sul, Centro-Sul, Oeste, Centro-Oeste e em parte da zona Leste da capital."
+    }
+   ]
+  },
+  {
+   "id": "af3c6fb4302f",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Rio Paraná alaga margens e interrompe balsa em Batayporã (MS)",
+   "resumo": "A cheia do Rio Paraná, agravada pela abertura das comportas de Porto Primavera, deixa dezenas de imóveis parcialmente submersos em Batayporã, submerge trechos da MS-134 e suspende a balsa para o Paraná. Duas famílias e um carro foram resgatados, e a vazão da usina chegou a 14,1 mil m³/s com tendência de permanecer alta por dias.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Batayporã",
+   "uf": "MS",
+   "cod_ibge": "5002001",
+   "lat": -22.3908,
+   "lon": -53.1776,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Paraná",
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 2,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-16T14:00:05-03:00",
+   "atualizado_em": "2026-12-24T13:33:58-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Força-tarefa realiza resgate de família atingida por cheia do Rio Paraná em Batayporã",
+     "veiculo": "Jornal da Nova",
+     "url": "https://jornaldanova.com.br/noticia/477664/forcatarefa-realiza-resgate-de-familia-atingida-por-cheia-do-rio-parana-em-bataypora",
+     "publicado_rss": "2026-12-24T16:20:00+00:00",
+     "visto_em": "2026-12-24T13:30:08-03:00",
+     "evidencia": "Entre as ações, foram realizados o resgate de uma família em situação de vulnerabilidade e o monitoramento das condições dos ribeirinhos, na divisa entre Mato Grosso do Sul e Paraná."
+    },
+    {
+     "titulo": "Cheia do Rio Paraná mobiliza retirada de milhares de bovinos em MS; caminhões fazem fila para resgatar animais",
+     "veiculo": "CompreRural",
+     "url": "https://www.comprerural.com/cheia-do-rio-parana-mobiliza-retirada-de-milhares-de-bovinos-em-ms-caminhoes-fazem-fila-para-resgatar-animais/",
+     "publicado_rss": "2026-12-21T17:01:51+00:00",
+     "visto_em": "2026-12-21T15:30:07-03:00",
+     "evidencia": "Famílias precisaram deixar suas residências e buscar abrigo em locais mais seguros, incluindo áreas do lado paranaense."
+    },
+    {
+     "titulo": "Cheia do Rio Paraná mobiliza produtores para resgatar gado ilhado na divisa entre estados",
+     "veiculo": "diariodigital.com.br",
+     "url": "https://www.diariodigital.com.br/geral/cheia-do-rio-parana-mobiliza-produtores-para-resgatar-gado-ilhado-na-divisa-entre-estados",
+     "publicado_rss": "2026-12-21T12:53:00+00:00",
+     "visto_em": "2026-12-21T10:30:07-03:00",
+     "evidencia": "Entre sábado (19) e domingo (20), caminhões cruzaram o rio em balsas para buscar animais que ficaram ilhados na região de várzea por conta do avanço da cheia do Rio Paraná sobre as áreas alagadas de Batayporã e Taquarussu, cidades do Estado de Mato Grosso do Sul."
+    },
+    {
+     "titulo": "Mutirão improvisa balsa e resgata carro na cheia do Rio Paraná",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/19/mutirao-improvisa-balsa-e-resgata-carro-na-cheia-do-rio-parana.html",
+     "publicado_rss": "2026-12-19T14:00:00+00:00",
+     "visto_em": "2026-12-19T12:30:06-03:00",
+     "evidencia": "Surpreendidos com a cheia maior que o estimado por conta da abertura das comportas da hidrelétrica Porto Primavera, moradores das margens do Rio Paraná, em Batayporã, fizeram nesta sexta-feira uma espécie de operação de guerra para retirar um carro e duas famílias em meio aos alagamentos"
+    },
+    {
+     "titulo": "Cheia do Rio Paraná interdita trecho da MS-134 em Batayporã e suspende travessia por balsa",
+     "veiculo": "AconteceuMS",
+     "url": "https://aconteceums.com.br/noticia/78687/cheia-do-rio-parana-interdita-trecho-da-ms134-em-bataypora-e-suspende-travessia-por-balsa",
+     "publicado_rss": "2026-12-16T16:44:04+00:00",
+     "visto_em": "2026-12-16T14:00:05-03:00",
+     "evidencia": "A cheia do Rio Paraná deixou intransitável um trecho não pavimentado da MS-134 próximo ao Porto São João, em Batayporã (MS), e interrompeu a travessia por balsa para o Paraná."
+    }
+   ]
+  },
+  {
+   "id": "2c8661172ae6",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva forte alaga ruas e derruba árvores em Rio Grande (RS)",
+   "resumo": "A chuva forte por volta das 9h de quinta-feira (24) alagou ruas do Centro e do Cassino, derrubou árvores e causou destelhamentos em Rio Grande. A água escoou cerca de uma hora depois, e a Defesa Civil segue atendendo ocorrências, com risco de novos temporais até o fim da tarde.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Rio Grande",
+   "uf": "RS",
+   "cod_ibge": "4315602",
+   "lat": -32.2175,
+   "lon": -52.4035,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-24",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-24T13:30:08-03:00",
+   "atualizado_em": "2026-12-24T13:33:23-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Chuva forte provoca queda de árvores, destelhamentos e alagamentos em Rio Grande",
+     "veiculo": "GZH",
+     "url": "https://gauchazh.clicrbs.com.br/zona-sul/geral/noticia/2026/12/chuva-forte-provoca-queda-de-arvores-destelhamentos-e-alagamentos-em-rio-grande-cmy1q2i7m0175017mhyyvcico.html",
+     "publicado_rss": "2026-12-24T15:37:19+00:00",
+     "visto_em": "2026-12-24T13:30:08-03:00",
+     "evidencia": "A chuva forte que atingiu Rio Grande por volta das 9h desta quinta-feira (24), véspera de Natal, provocou queda de árvores, destelhamentos e alagamentos em diferentes pontos do município."
+    }
+   ]
+  },
+  {
    "id": "14ce439c8e9f",
    "secao": "desastres",
    "tipo_evento": "deslizamento",
@@ -17392,77 +17653,6 @@
      "publicado_rss": "2026-12-20T15:35:49+00:00",
      "visto_em": "2026-12-20T13:00:05-03:00",
      "evidencia": "Balanço divulgado pelo governo estadual e pela Prefeitura aponta que o Corpo de Bombeiros atendeu 206 ocorrências relacionadas ao mau tempo em 24 horas — sendo 156 pedidos de corte de árvores e seis registros de deslizamento ou desabamento."
-    }
-   ]
-  },
-  {
-   "id": "86fe52657d99",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Queda de energia no complexo Ponta do Ismael afeta abastecimento de água em Manaus",
-   "resumo": "Queda de energia na noite de 23/12 afetou o Complexo de Produção de Água Ponta do Ismael, e bairros de várias zonas de Manaus podem ter oscilações ou interrupções no abastecimento. A Águas de Manaus concluiu a manutenção na manhã de 24/12 e prevê normalização total até a manhã de 25/12.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Manaus",
-   "uf": "AM",
-   "cod_ibge": "1302603",
-   "lat": -2.6259,
-   "lon": -60.2596,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-23",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-24T09:00:10-03:00",
-   "atualizado_em": "2026-12-24T12:35:06-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Falta de água dificulta preparação da ceia de Natal em bairros de Manaus; VÍDEO",
-     "veiculo": "Portal Tucumã",
-     "url": "https://portaltucuma.com.br/falta-de-agua-dificulta-preparacao-da-ceia-de-natal-em-bairros-de-manaus-video/",
-     "publicado_rss": "2026-12-24T15:16:52+00:00",
-     "visto_em": "2026-12-24T12:30:06-03:00",
-     "evidencia": "Em nota, a Águas de Manaus informou que o problema afetou bairros das zonas Norte, Sul, Centro-Sul, Oeste, Centro-Oeste e parte da zona Leste da capital."
-    },
-    {
-     "titulo": "Falta de água pode atingir bairros de Manaus durante o Natal",
-     "veiculo": "Portal do Marcos Santos",
-     "url": "https://www.portalmarcossantos.com.br/2026/12/24/falta-agua-bairros-manaus-natal-2026/",
-     "publicado_rss": "2026-12-24T14:25:21+00:00",
-     "visto_em": "2026-12-24T12:00:06-03:00",
-     "evidencia": "A situação foi provocada por uma interrupção no fornecimento de energia elétrica que afetou o Complexo de Produção de Água Ponta do Ismael (PDI), localizado no bairro Compensa, zona oeste da capital."
-    },
-    {
-     "titulo": "Falta de água em Manaus na véspera de Natal gera indignação entre moradores",
-     "veiculo": "diaadianoticia.com.br",
-     "url": "https://diaadianoticia.com.br/falta-de-agua-em-manaus-na-vespera-de-natal-gera-indignacao-entre-moradores/",
-     "publicado_rss": "2026-12-24T12:43:53+00:00",
-     "visto_em": "2026-12-24T10:00:09-03:00",
-     "evidencia": "Os moradores de diferentes zonas de Manaus enfrentam oscilações ou interrupções no abastecimento de água nesta quinta-feira, 24, véspera de Natal, após uma nova queda de energia afetar o Complexo de Produção de Água Ponta do Ismael (PDI), no bairro Compensa."
-    },
-    {
-     "titulo": "Queda de energia afeta abastecimento de água em Manaus",
-     "veiculo": "Diário Manauara",
-     "url": "https://diariomanauara.com.br/cidades/queda-de-energia-afeta-abastecimento-de-agua-em-manaus/",
-     "publicado_rss": "2026-12-24T11:57:55+00:00",
-     "visto_em": "2026-12-24T09:00:10-03:00",
-     "evidencia": "Com a ocorrência, o abastecimento pode apresentar oscilações ou interrupções em bairros das zonas Norte, Sul, Centro-Sul, Oeste, Centro-Oeste e em parte da zona Leste da capital."
     }
    ]
   },
@@ -22599,77 +22789,6 @@
    ]
   },
   {
-   "id": "af3c6fb4302f",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do Rio Paraná alaga margens e interrompe balsa em Batayporã (MS)",
-   "resumo": "A cheia do Rio Paraná, agravada pela abertura das comportas de Porto Primavera, deixa dezenas de imóveis parcialmente submersos em Batayporã, submerge trechos da MS-134 e suspende a balsa para o Paraná. Duas famílias e um carro foram resgatados, e a vazão da usina chegou a 14,1 mil m³/s com tendência de permanecer alta por dias.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Batayporã",
-   "uf": "MS",
-   "cod_ibge": "5002001",
-   "lat": -22.3908,
-   "lon": -53.1776,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Paraná",
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 2,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-16T14:00:05-03:00",
-   "atualizado_em": "2026-12-21T15:33:35-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Cheia do Rio Paraná mobiliza retirada de milhares de bovinos em MS; caminhões fazem fila para resgatar animais",
-     "veiculo": "CompreRural",
-     "url": "https://www.comprerural.com/cheia-do-rio-parana-mobiliza-retirada-de-milhares-de-bovinos-em-ms-caminhoes-fazem-fila-para-resgatar-animais/",
-     "publicado_rss": "2026-12-21T17:01:51+00:00",
-     "visto_em": "2026-12-21T15:30:07-03:00",
-     "evidencia": "Famílias precisaram deixar suas residências e buscar abrigo em locais mais seguros, incluindo áreas do lado paranaense."
-    },
-    {
-     "titulo": "Cheia do Rio Paraná mobiliza produtores para resgatar gado ilhado na divisa entre estados",
-     "veiculo": "diariodigital.com.br",
-     "url": "https://www.diariodigital.com.br/geral/cheia-do-rio-parana-mobiliza-produtores-para-resgatar-gado-ilhado-na-divisa-entre-estados",
-     "publicado_rss": "2026-12-21T12:53:00+00:00",
-     "visto_em": "2026-12-21T10:30:07-03:00",
-     "evidencia": "Entre sábado (19) e domingo (20), caminhões cruzaram o rio em balsas para buscar animais que ficaram ilhados na região de várzea por conta do avanço da cheia do Rio Paraná sobre as áreas alagadas de Batayporã e Taquarussu, cidades do Estado de Mato Grosso do Sul."
-    },
-    {
-     "titulo": "Mutirão improvisa balsa e resgata carro na cheia do Rio Paraná",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/19/mutirao-improvisa-balsa-e-resgata-carro-na-cheia-do-rio-parana.html",
-     "publicado_rss": "2026-12-19T14:00:00+00:00",
-     "visto_em": "2026-12-19T12:30:06-03:00",
-     "evidencia": "Surpreendidos com a cheia maior que o estimado por conta da abertura das comportas da hidrelétrica Porto Primavera, moradores das margens do Rio Paraná, em Batayporã, fizeram nesta sexta-feira uma espécie de operação de guerra para retirar um carro e duas famílias em meio aos alagamentos"
-    },
-    {
-     "titulo": "Cheia do Rio Paraná interdita trecho da MS-134 em Batayporã e suspende travessia por balsa",
-     "veiculo": "AconteceuMS",
-     "url": "https://aconteceums.com.br/noticia/78687/cheia-do-rio-parana-interdita-trecho-da-ms134-em-bataypora-e-suspende-travessia-por-balsa",
-     "publicado_rss": "2026-12-16T16:44:04+00:00",
-     "visto_em": "2026-12-16T14:00:05-03:00",
-     "evidencia": "A cheia do Rio Paraná deixou intransitável um trecho não pavimentado da MS-134 próximo ao Porto São João, em Batayporã (MS), e interrompeu a travessia por balsa para o Paraná."
-    }
-   ]
-  },
-  {
    "id": "b4762a5a6394",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -22717,6 +22836,85 @@
    ]
   },
   {
+   "id": "76f0fee634b1",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga ruas e casas em Amambai (MS) e danifica ponte de acesso à aldeia",
+   "resumo": "Novo temporal em 20/12 alagou ruas e residências em Amambai, inclusive às margens do Córrego Areião, e uma família precisou ser removida pelos bombeiros. A chuva também derrubou parte das cabeceiras de uma ponte de acesso à Aldeia Amambai, interditada pela comunidade, e danificou a MS-156.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Amambai",
+   "uf": "MS",
+   "cod_ibge": "5000609",
+   "lat": -23.1578,
+   "lon": -54.9682,
+   "localizacao": "município",
+   "corpo_hidrico": "Córrego Areião",
+   "data_evento": "2026-12-20",
+   "indicadores": {
+    "mortes": 2,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 976,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-20T14:00:06-03:00",
+   "atualizado_em": "2026-12-24T13:33:53-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Com 75 cidades atingidas por enchentes, dono da Havan se une a Ana Castela para ajudar famílias; vídeo",
+     "veiculo": "GMC Online",
+     "url": "https://gmconline.com.br/noticias/geral/com-75-cidades-atingidas-por-enchentes-dono-da-havan-se-une-a-ana-castela-para-ajudar-familias-video/",
+     "publicado_rss": "2026-12-24T15:46:00+00:00",
+     "visto_em": "2026-12-24T13:30:08-03:00",
+     "evidencia": "Um levantamento divulgado na quarta-feira (23) apontou que pelo menos 976 pessoas estavam desabrigadas ou desalojadas no estado."
+    },
+    {
+     "titulo": "Com 75 cidades atingidas por enchentes, Luciano Hang se une a Ana Castela para ajudar famílias no MS às vésperas do Natal",
+     "veiculo": "NSC Total",
+     "url": "https://www.nsctotal.com.br/cotidiano/com-75-cidades-atingidas-por-enchentes-luciano-hang-se-une-a-ana-castela-para-ajudar-familias-no-ms-as-vesperas-do-natal",
+     "publicado_rss": "2026-12-24T14:45:21+00:00",
+     "visto_em": "2026-12-24T12:00:06-03:00",
+     "evidencia": "Um levantamento divulgado na quarta-feira (23) apontou que pelo menos 976 pessoas estavam desabrigadas ou desalojadas em Mato Grosso do Sul."
+    },
+    {
+     "titulo": "Riedel diz que MS revê altura de pontes após as cheias",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/meio-ambiente/riedel-diz-que-ms-reve-altura-de-pontes-apos-cheias/",
+     "publicado_rss": "2026-12-22T14:24:00+00:00",
+     "visto_em": "2026-12-22T11:30:07-03:00",
+     "evidencia": "o aterro afundou nas duas cabeceiras da ponte sobre o Rio Panduí"
+    },
+    {
+     "titulo": "Danos provocados pela chuva interdita tráfego em ponte de acesso a Aldeia Amambai",
+     "veiculo": "A Gazeta News",
+     "url": "https://www.agazetanews.com.br/2026/12/20/danos-provocados-pela-chuva-interdita-trafego-em-ponte-de-acesso-a-aldeia-amambai/",
+     "publicado_rss": "2026-12-21T00:30:08+00:00",
+     "visto_em": "2026-12-20T22:00:06-03:00",
+     "evidencia": "O grande volume de água acumulado em um riacho que passa pela localidade provocou o desmoronamento de parte das duas cabeceiras de uma ponte que dá acesso a comunidade indígena na chamada “Estrada do Frigorífico”, que liga a Aldeia Amambai a Rodovia MS-156 entre Amambai e Caarapó, na região do Parque de Exposições."
+    },
+    {
+     "titulo": "Temporal volta a atingir Amambai causando alagamentos e transtornos na manhã desse domingo",
+     "veiculo": "A Gazeta News",
+     "url": "https://www.agazetanews.com.br/2026/12/20/temporal-volta-a-atingir-amambai-causando-alagamentos-e-transtornos-na-manha-desse-domingo/",
+     "publicado_rss": "2026-12-20T16:32:11+00:00",
+     "visto_em": "2026-12-20T14:00:06-03:00",
+     "evidencia": "Ainda sem se recuperar dos danos provocados pela intempérie registrada entre a madrugada e a manhã do sábado, dia 12, um novo temporal com chuva intensa voltou a atingir Amambai na manhã desse domingo, 20 de dezembro, provocando alagamento de ruas, de residências e grandes prejuízos a moradores e ao Poder Público local."
+    }
+   ]
+  },
+  {
    "id": "1c2e56cae79d",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -22760,77 +22958,6 @@
      "publicado_rss": "2026-12-24T15:54:05+00:00",
      "visto_em": "2026-12-24T13:00:06-03:00",
      "evidencia": "O Ministério da Integração e do Desenvolvimento Regional e a Defesa Civil Nacional reconheceram a situação de emergência em mais 11 cidades afetadas pelas chuvas e pela estiagem."
-    }
-   ]
-  },
-  {
-   "id": "76f0fee634b1",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga ruas e casas em Amambai (MS) e danifica ponte de acesso à aldeia",
-   "resumo": "Novo temporal em 20/12 alagou ruas e residências em Amambai, inclusive às margens do Córrego Areião, e uma família precisou ser removida pelos bombeiros. A chuva também derrubou parte das cabeceiras de uma ponte de acesso à Aldeia Amambai, interditada pela comunidade, e danificou a MS-156.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Amambai",
-   "uf": "MS",
-   "cod_ibge": "5000609",
-   "lat": -23.1578,
-   "lon": -54.9682,
-   "localizacao": "município",
-   "corpo_hidrico": "Córrego Areião",
-   "data_evento": "2026-12-20",
-   "indicadores": {
-    "mortes": 2,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 976,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-20T14:00:06-03:00",
-   "atualizado_em": "2026-12-24T12:04:51-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Com 75 cidades atingidas por enchentes, Luciano Hang se une a Ana Castela para ajudar famílias no MS às vésperas do Natal",
-     "veiculo": "NSC Total",
-     "url": "https://www.nsctotal.com.br/cotidiano/com-75-cidades-atingidas-por-enchentes-luciano-hang-se-une-a-ana-castela-para-ajudar-familias-no-ms-as-vesperas-do-natal",
-     "publicado_rss": "2026-12-24T14:45:21+00:00",
-     "visto_em": "2026-12-24T12:00:06-03:00",
-     "evidencia": "Um levantamento divulgado na quarta-feira (23) apontou que pelo menos 976 pessoas estavam desabrigadas ou desalojadas em Mato Grosso do Sul."
-    },
-    {
-     "titulo": "Riedel diz que MS revê altura de pontes após as cheias",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/meio-ambiente/riedel-diz-que-ms-reve-altura-de-pontes-apos-cheias/",
-     "publicado_rss": "2026-12-22T14:24:00+00:00",
-     "visto_em": "2026-12-22T11:30:07-03:00",
-     "evidencia": "o aterro afundou nas duas cabeceiras da ponte sobre o Rio Panduí"
-    },
-    {
-     "titulo": "Danos provocados pela chuva interdita tráfego em ponte de acesso a Aldeia Amambai",
-     "veiculo": "A Gazeta News",
-     "url": "https://www.agazetanews.com.br/2026/12/20/danos-provocados-pela-chuva-interdita-trafego-em-ponte-de-acesso-a-aldeia-amambai/",
-     "publicado_rss": "2026-12-21T00:30:08+00:00",
-     "visto_em": "2026-12-20T22:00:06-03:00",
-     "evidencia": "O grande volume de água acumulado em um riacho que passa pela localidade provocou o desmoronamento de parte das duas cabeceiras de uma ponte que dá acesso a comunidade indígena na chamada “Estrada do Frigorífico”, que liga a Aldeia Amambai a Rodovia MS-156 entre Amambai e Caarapó, na região do Parque de Exposições."
-    },
-    {
-     "titulo": "Temporal volta a atingir Amambai causando alagamentos e transtornos na manhã desse domingo",
-     "veiculo": "A Gazeta News",
-     "url": "https://www.agazetanews.com.br/2026/12/20/temporal-volta-a-atingir-amambai-causando-alagamentos-e-transtornos-na-manha-desse-domingo/",
-     "publicado_rss": "2026-12-20T16:32:11+00:00",
-     "visto_em": "2026-12-20T14:00:06-03:00",
-     "evidencia": "Ainda sem se recuperar dos danos provocados pela intempérie registrada entre a madrugada e a manhã do sábado, dia 12, um novo temporal com chuva intensa voltou a atingir Amambai na manhã desse domingo, 20 de dezembro, provocando alagamento de ruas, de residências e grandes prejuízos a moradores e ao Poder Público local."
     }
    ]
   },
@@ -28107,19 +28234,6 @@
       "visto_em": "2026-12-17T19:30:05-03:00"
      }
     ]
-   },
-   {
-    "data": "2026-12-17T16:08:46+00:00",
-    "titulo": "ANA define projetos e critérios para emendas parlamentares RP 6, RP 7 e RP 8 em 2027",
-    "resumo": "A ANA publicou a Portaria Normativa nº 587, que lista projetos e ações de recursos hídricos e saneamento elegíveis a emendas parlamentares em 2027 e fixa critérios para sua execução.",
-    "fontes": [
-     {
-      "titulo": "ANA define projetos e critérios para emendas parlamentares RP 6, RP 7 e RP 8 em 2027",
-      "veiculo": "atlaspublico.com.br",
-      "url": "https://atlaspublico.com.br/noticias/ana-define-projetos-e-criterios-para-emendas-parlamentares-112274",
-      "visto_em": "2026-12-17T14:30:06-03:00"
-     }
-    ]
    }
   ]
  },
@@ -29874,46 +29988,46 @@
   ]
  },
  "contagem": {
-  "publicados": 175,
-  "em_acompanhamento": 15,
-  "aguardando": 56
+  "publicados": 176,
+  "em_acompanhamento": 14,
+  "aguardando": 58
  },
  "rodada": {
-  "ultima_rodada": "2026-12-24T13:00:06-03:00",
+  "ultima_rodada": "2026-12-24T13:30:08-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 124,
-   "itens_unicos": 101,
+   "itens_brutos": 115,
+   "itens_unicos": 87,
    "completa": true,
-   "novos": 13,
-   "descartes_filtro": 3
+   "novos": 22,
+   "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 13,
-   "passaram_passo1": 6,
-   "lidas_passo2": 6,
-   "eventos_extraidos": 4,
-   "eventos_decididos": 2,
+   "na_fila": 22,
+   "passaram_passo1": 17,
+   "lidas_passo2": 17,
+   "eventos_extraidos": 17,
+   "eventos_decididos": 4,
    "fora_do_lote": 0,
-   "espera_lote_s": 63,
+   "espera_lote_s": 43,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.006493,
-   "chamadas": 8,
+   "custo_rodada_usd": 0.014416,
+   "chamadas": 21,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.002889,
-    "claude-sonnet-5-5": 0.003604
+    "claude-haiku-5-5": 0.009945,
+    "claude-sonnet-5-5": 0.004471
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.3284,
-  "mes_usd": 24.5236,
+  "hoje_usd": 0.3428,
+  "mes_usd": 24.538,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
