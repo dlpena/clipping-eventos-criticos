@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T18:35:31-03:00",
+ "gerado_em": "2026-12-24T19:05:35-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,876 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "9805fd582569",
+   "secao": "agua_barragens",
+   "tipo_evento": "barragem",
+   "titulo": "Barragem da UHE São João rompe em Ponta Porã (MS) e agrava cheia do Rio Dourados",
+   "resumo": "A barragem da UHE São João, em Ponta Porã, rompeu e agravou a cheia do Rio Dourados, que invadiu casas no distrito de Itahum, em Dourados, e deixou moradores ilhados. A Sanesul perdeu a estação de bombeamento e pediu economia de água; há desaparecidos e mais de 430 pessoas fora de casa nas enchentes no estado.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Dourados",
+   "uf": "MS",
+   "cod_ibge": "5003702",
+   "lat": -22.1449,
+   "lon": -54.8389,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Dourados",
+   "data_evento": "2026-12-21",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 2,
+    "desabrigados_ou_desalojados": 430,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": true,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "inundacao",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-22T19:30:06-03:00",
+   "atualizado_em": "2026-12-24T19:04:01-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "MP pede providências sobre 38 barragens em cidades atingidas pelas chuvas",
+     "veiculo": "diariodigital.com.br",
+     "url": "https://www.diariodigital.com.br/geral/mp-pede-providencias-sobre-38-barragens-em-cidades-atingidas-pelas-chuvas",
+     "publicado_rss": "2026-12-24T21:29:00+00:00",
+     "visto_em": "2026-12-24T19:00:08-03:00",
+     "evidencia": "expediu ofício ao Instituto de Meio Ambiente de MS (Imasul) pedindo providências urgentes sobre 38 barragens localizadas em 19 municípios que decretaram emergência ou calamidade pública por causa das chuvas."
+    },
+    {
+     "titulo": "MPMS pede providências urgentes após rompimento de barragem",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/24/mpms-pede-providencias-urgentes-apos-rompimento-de-barragem.html",
+     "publicado_rss": "2026-12-24T13:15:00+00:00",
+     "visto_em": "2026-12-24T10:30:07-03:00",
+     "evidencia": "38 barragens em 19 municípios que decretaram emergência ou calamidade pública por causa das chuvas"
+    },
+    {
+     "titulo": "Alerta em MS: Rompimento em usina piora cheia do rio Dourados e deixa mais de 400 atingidos (veja o vídeo)",
+     "veiculo": "Jornal da Cidade Online",
+     "url": "https://www.jornaldacidadeonline.com.br/noticias/93355/alerta-em-ms-rompimento-em-usina-piora-cheia-do-rio-dourados-e-deixa-mais-de-400-atingidos",
+     "publicado_rss": "2026-12-23T19:17:00+00:00",
+     "visto_em": "2026-12-23T16:30:15-03:00",
+     "evidencia": "A Prefeitura de Ponta Porã informou que 415 pessoas foram atingidas pelas chuvas: 140 estão em alojamentos municipais, 130 buscaram abrigo com familiares e 145 recebem assistência sem deixar suas casas."
+    },
+    {
+     "titulo": "Rompimento de barragem agrava enchentes e deixa desaparecida em MS",
+     "veiculo": "Diário do Estado",
+     "url": "https://diariodoestadogo.com.br/rompimento-de-barragem-agrava-enchentes-e-deixa-desaparecida-em-ms/",
+     "publicado_rss": "2026-12-22T23:50:26+00:00",
+     "visto_em": "2026-12-22T21:00:07-03:00",
+     "evidencia": "A barragem da Usina Hidrelétrica São João, situada em Ponta Porã, rompeu na madrugada de segunda-feira, 21, contribuindo para o agravamento das enchentes no Rio Dourados."
+    },
+    {
+     "titulo": "Barragem de hidrelétrica rompe e agrava enchente do rio Dourados em MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/22/barragem-de-hidreletrica-rompe-e-agrava-enchente-do-rio-dourados-em-ms.ghtml",
+     "publicado_rss": "2026-12-22T22:15:22+00:00",
+     "visto_em": "2026-12-22T19:30:06-03:00",
+     "evidencia": "A barragem da Usina Hidrelétrica São João, localizada em Ponta Porã, rompeu e agravou a situação de enchente do Rio Dourados."
+    }
+   ]
+  },
+  {
+   "id": "b8fad4b9da14",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada destrói desvio da BR-267 e isola Porto Murtinho (MS) em calamidade",
+   "resumo": "Nova enxurrada em 2 de dezembro destruiu o desvio emergencial e a passarela na BR-267, e Porto Murtinho voltou a ficar praticamente isolada por terra. O município está em calamidade pública desde 21 de novembro, com alagamento de cerca de 40% da área urbana, 21 desabrigados e 90 famílias desalojadas.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Porto Murtinho",
+   "uf": "MS",
+   "cod_ibge": "5006903",
+   "lat": -21.226,
+   "lon": -57.3841,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-02",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "calamidade_publica",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
+   "atualizado_em": "2026-12-24T19:03:27-03:00",
+   "outros_locais": [],
+   "n_fontes": 94,
+   "n_veiculos": 29,
+   "fonte_unica": false,
+   "com_evidencia": 94,
+   "com_texto": 80,
+   "fontes": [
+    {
+     "titulo": "Paraguai decreta catástrofe climática, e enchente chega a MS",
+     "veiculo": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/ms/mato-grosso-do-sul/infra/noticia/2026/12/24/paraguai-catastrofe-climatica-enchente-mato-grosso-sul",
+     "publicado_rss": "2026-12-24T21:32:10+00:00",
+     "visto_em": "2026-12-24T19:00:08-03:00",
+     "evidencia": "Duas mortes foram confirmadas no estado: Elza Maria Vieira, de 54 anos, em Dourados, e uma vítima de afogamento em Fátima do Sul."
+    },
+    {
+     "titulo": "Rio Paraguai deve baixar 23 centímetros, mas continuará em cota de emergência",
+     "veiculo": "Ponta Porã Informa",
+     "url": "https://www.pontaporainforma.com.br/rio-paraguai-deve-baixar/",
+     "publicado_rss": "2026-12-24T14:40:00+00:00",
+     "visto_em": "2026-12-24T13:30:08-03:00",
+     "evidencia": "Em estado de calamidade pública desde 21 de novembro, Porto Murtinho, a 439 quilômetros de Campo Grande, é um dos municípios mais afetados pelas chuvas em Mato Grosso do Sul."
+    },
+    {
+     "titulo": "Rio Paraguai deve recuar 23 cm, mas seguirá em cota de emergência em janeiro",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/meio-ambiente/rio-paraguai-deve-recuar-23-cm-mas-seguira-em-cota-de-emergencia-em-janeiro",
+     "publicado_rss": "2026-12-24T14:08:00+00:00",
+     "visto_em": "2026-12-24T11:30:07-03:00",
+     "evidencia": "Em estado de calamidade pública desde 21 de novembro, Porto Murtinho, a 439 quilômetros de Campo Grande, é um dos municípios mais afetados pelas chuvas em Mato Grosso do Sul."
+    },
+    {
+     "titulo": "Rios Paraguai e Miranda superam máximas históricas em MS; Ladário segue na normalidade",
+     "veiculo": "Capital do Pantanal",
+     "url": "https://www.capitaldopantanal.com.br/meio-ambiente/2026/12/24/rios-paraguai-e-miranda-superam-maximas-historicas-em-ms-ladario-segue-na-normalidade",
+     "publicado_rss": "2026-12-24T13:10:00+00:00",
+     "visto_em": "2026-12-24T11:30:07-03:00",
+     "evidencia": "os níveis dos rios já ultrapassaram as máximas históricas para esta época do ano nas estações de Porto Murtinho, no rio Paraguai, e de Miranda, no rio Miranda"
+    },
+    {
+     "titulo": "Isolados pelas cheias, ribeirinhos de Porto Murtinho recebem atendimento médico e água potável",
+     "veiculo": "Capital do Pantanal",
+     "url": "https://www.capitaldopantanal.com.br/geral/2026/12/24/isolados-pelas-cheias-ribeirinhos-de-porto-murtinho-recebem-atendimento-medico-e-agua-potavel",
+     "publicado_rss": "2026-12-24T11:51:00+00:00",
+     "visto_em": "2026-12-24T10:00:09-03:00",
+     "evidencia": "O avanço das águas dos rios Apa e Paraguai isolou por terra famílias ribeirinhas da Colônia Ingazeira, na zona rural de Porto Murtinho, exigindo uma operação fluvial para garantir assistência básica à comunidade."
+    },
+    {
+     "titulo": "Cheias colocam rios Paraguai e Miranda acima de máximas históricas em MS",
+     "veiculo": "JD1 Notícias",
+     "url": "https://www.jd1noticias.com/cidade/2026/12/24/cheias-colocam-rios-paraguai-e-miranda-acima-de-maximas-historicas-em-ms.html",
+     "publicado_rss": "2026-12-24T12:23:00+00:00",
+     "visto_em": "2026-12-24T09:30:08-03:00",
+     "evidencia": "Os rios Paraguai e Miranda estão com níveis acima das máximas históricas para esta época do ano em Porto Murtinho e Miranda, respectivamente."
+    },
+    {
+     "titulo": "PMA socorre mulher que passava mal em região alagada de Porto Murtinho",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/policia/2026/pma-socorre-mulher-passava-mal-regiao-alagada-porto-murtinho/",
+     "publicado_rss": "2026-12-23T23:15:00+00:00",
+     "visto_em": "2026-12-23T21:30:16-03:00",
+     "evidencia": "PMA socorre mulher que passava mal em região alagada de Porto Murtinho"
+    },
+    {
+     "titulo": "Cruz Vermelha reforça assistência a Porto Murtinho e propõe instalar núcleo permanente no município",
+     "veiculo": "A Gazeta News",
+     "url": "https://www.agazetanews.com.br/2026/12/23/cruz-vermelha-reforca-assistencia-a-porto-murtinho-e-propoe-instalar-nucleo-permanente-no-municipio/",
+     "publicado_rss": "2026-12-23T17:43:50+00:00",
+     "visto_em": "2026-12-23T15:00:06-03:00",
+     "evidencia": "Com aproximadamente 12 mil habitantes, Porto Murtinho permanece em situação de emergência, reconhecida pelos governos estadual e federal."
+    },
+    {
+     "titulo": "Pecuaristas estimam prejuízo de R$ 200 milhões com enchentes em Porto Murtinho",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/23/pecuaria-prejuizo-200-milhoes-enchentes-porto-murtinho/",
+     "publicado_rss": "2026-12-23T12:40:00+00:00",
+     "visto_em": "2026-12-23T10:00:06-03:00",
+     "evidencia": "Em Porto Murtinho, que enfrenta a maior cheia do Rio Paraguai em 31 anos, os efeitos da inundação sobre a pecuária devem continuar mesmo depois que o nível do rio baixar."
+    },
+    {
+     "titulo": "Enchentes em MS atingem 82% das cidades e isolam rodovias",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/23/enchentes-ms-atingem-82-cidades-isolam-rodovias/",
+     "publicado_rss": "2026-12-23T10:51:26+00:00",
+     "visto_em": "2026-12-23T08:30:06-03:00",
+     "evidencia": "As enchentes que castigam Mato Grosso do Sul desde setembro já afetaram 82% dos municípios, deixaram 433 pessoas desalojadas, duas desaparecidas e danificaram estradas e pontes a ponto de isolar cidades inteiras"
+    },
+    {
+     "titulo": "Show de Mariana Fagundes de R$ 450 mil é cancelado após enchentes em MS",
+     "veiculo": "UOL",
+     "url": "https://www.uol.com.br/splash/noticias/2026/12/22/prefeitura-cancela-show-de-r-450-mil-de-mariana-fagundes-em-ms.ghtm",
+     "publicado_rss": "2026-12-23T00:35:49+00:00",
+     "visto_em": "2026-12-22T22:00:07-03:00",
+     "evidencia": "O Rio Paraguai atingiu 7,36 metros na segunda-feira (21), 36 centímetros acima da cota de emergência."
+    },
+    {
+     "titulo": "Prefeitura cancela show de Mariana Fagundes contratado por R$ 450 mil após enchentes em MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/22/prefeitura-cancela-show-de-mariana-fagundes-contratado-por-r-450-mil-apos-enchentes-em-ms.ghtml",
+     "publicado_rss": "2026-12-22T23:49:00+00:00",
+     "visto_em": "2026-12-22T21:00:07-03:00",
+     "evidencia": "Porto Murtinho decretou estado de calamidade pública em 21 de novembro, depois que cerca de 40% da área urbana ficou alagada."
+    },
+    {
+     "titulo": "Em emergência, Porto Murtinho cancela show de R$ 450 mil de Mariana Fagundes",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/em-emergencia-porto-murtinho-cancela-show-de-r-450-mil-de-mariana-fagundes",
+     "publicado_rss": "2026-12-22T18:11:00+00:00",
+     "visto_em": "2026-12-22T15:30:07-03:00",
+     "evidencia": "Na segunda-feira (21), o rio atingiu 7,36 metros, ficando 36 centímetros acima da cota de emergência."
+    },
+    {
+     "titulo": "Dnit estima 6 meses para reconstruir acesso a Porto Murtinho",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/22/dnit-deve-levar-6-meses-para-reconstruir-acesso-a-porto-murtinho.html",
+     "publicado_rss": "2026-12-22T16:42:00+00:00",
+     "visto_em": "2026-12-22T14:30:07-03:00",
+     "evidencia": "Nesta terça-feira (22) Ponta Porã amanheceu totalmente isolada por via terrestre."
+    },
+    {
+     "titulo": "Rio Paraguai começa a baixar e traz alívio a Porto Murtinho",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/22/rio-paraguai-comeca-a-baixar-e-traz-alivio-a-porto-murtinho.html",
+     "publicado_rss": "2026-12-22T14:33:00+00:00",
+     "visto_em": "2026-12-22T13:00:05-03:00",
+     "evidencia": "Depois de atingir 7,36 metros na régua de Porto Murtinho nesta segunda-feira (21)"
+    },
+    {
+     "titulo": "Em meio à enchente, fazenda resgata 2,7 mil bovinos no Pantanal de MS",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/21/em-meio-a-enchente-fazenda-resgata-27-mil-bovinos-no-pantanal-de-ms.html",
+     "publicado_rss": "2026-12-21T20:19:00+00:00",
+     "visto_em": "2026-12-21T17:30:06-03:00",
+     "evidencia": "Na manhã de domingo (20), conforme noticiado pelo Correio do Estado, o Rio Paraguai atingiu 7,32 metros no município, ultrapassando a cota de emergência de 7,27 metros."
+    },
+    {
+     "titulo": "Rio Paraguai atinge maior nível em 31 anos em Porto Murtinho",
+     "veiculo": "Capital do Pantanal",
+     "url": "https://www.capitaldopantanal.com.br/meio-ambiente/2026/12/21/rio-paraguai-atinge-maior-nivel-em-31-anos-em-porto-murtinho",
+     "publicado_rss": "2026-12-21T14:18:00+00:00",
+     "visto_em": "2026-12-21T12:30:06-03:00",
+     "evidencia": "marca 36 centímetros acima da cota de emergência (7 metros) e a maior registrada nos últimos 31 anos"
+    },
+    {
+     "titulo": "Rio Paraguai atinge maior nível em 31 anos e produtores enfrentam dificuldades para retirar gado em Porto Murtinho",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/21/rio-paraguai-maior-cheia-31-anos-porto-murtinho/",
+     "publicado_rss": "2026-12-21T15:00:00+00:00",
+     "visto_em": "2026-12-21T12:30:06-03:00",
+     "evidencia": "Com o rio 36 centímetros acima da cota de emergência, estabelecida em sete metros, a preocupação dos pecuaristas passou a se concentrar na recuperação dos acessos às fazendas e nas condições das pastagens que permaneceram submersas."
+    },
+    {
+     "titulo": "Gado na água, pontes destruídas e famílias desabrigadas: imagens revelam dimensão das enchentes em MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/20/gado-na-agua-pontes-destruidas-e-familias-desabrigadas-imagens-revelam-dimensao-das-enchentes-em-ms.ghtml",
+     "publicado_rss": "2026-12-20T19:35:16+00:00",
+     "visto_em": "2026-12-20T17:00:06-03:00",
+     "evidencia": "Mais da metade dos municípios decretou emergência ou calamidade"
+    },
+    {
+     "titulo": "Rio Paraguai sobe 12cm em Porto Murtinho e entra na cota de emergência",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/20/rio-paraguai-sobe-12cm-em-porto-murtinho-e-entra-na-cota-de-emergencia.html",
+     "publicado_rss": "2026-12-20T15:00:00+00:00",
+     "visto_em": "2026-12-20T12:30:06-03:00",
+     "evidencia": "Na comunidade de Ilha Margarida, as cerca de 70 casas estão praticamente todas alagadas."
+    },
+    {
+     "titulo": "Governo anuncia medidas de infraestrutura e apoio humanitário em Porto Murtinho",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/2026/12/20/governo-anuncia-medidas-de-infraestrutura-e-apoio-humanitario-em-porto-murtinho.html",
+     "publicado_rss": "2026-12-20T14:00:00+00:00",
+     "visto_em": "2026-12-20T12:00:05-03:00",
+     "evidencia": "a cidade vive uma situação de emergência"
+    },
+    {
+     "titulo": "Riedel visita Porto Murtinho e diz que Estado começa a reconstrução com recursos próprios",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/meio-ambiente/riedel-porto-murtinho-reconstrucao-recursos-proprios-chuvas/",
+     "publicado_rss": "2026-12-20T11:22:12+00:00",
+     "visto_em": "2026-12-20T08:30:07-03:00",
+     "evidencia": "A cidade vive situação de emergência."
+    },
+    {
+     "titulo": "Jornal Midiamax. . O governador de Mato Grosso do Sul, Eduardo Riedel (PP) foi conferir de perto os estragos causados pelas chuvas na região sul do Estado neste sábado (19). Além do sobrevoo, ele desceu em Porto Murtinho para encontrar os prefeitos.\n\nConforme adiantado pelo próprio governador, ele se reunirá com os prefeitos de Porto Murtinho, Ponta Porã, Naviraí e outras cidades do entorno.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/o-governador-de-mato-grosso-do-sul-eduardo-riedel-pp-foi-conferir-de-perto-os-es/1486978906752292/",
+     "publicado_rss": "2026-12-19T14:46:47+00:00",
+     "visto_em": "2026-12-19T12:30:06-03:00",
+     "evidencia": "foi conferir de perto os estragos causados pelas chuvas na região sul do Estado neste sábado (19)"
+    },
+    {
+     "titulo": "Rio Paraguai bate recorde para dezembro e atinge cota de emergência em Murtinho",
+     "veiculo": "Capital do Pantanal",
+     "url": "https://www.capitaldopantanal.com.br/meio-ambiente/2026/12/19/rio-paraguai-bate-recorde-para-dezembro-e-atinge-cota-de-emergencia-em-murtinho",
+     "publicado_rss": "2026-12-19T12:48:00+00:00",
+     "visto_em": "2026-12-19T11:00:07-03:00",
+     "evidencia": "A situação é grave nas comunidades rurais, castigadas pelo avanço simultâneo dos rios Paraguai e Apa."
+    },
+    {
+     "titulo": "Vídeo mostra Colônia Ingazeira, em Porto Murtinho, totalmente cercada pelas águas dos rios Apa e Paraguai",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/video-mostra-colonia-ingazeira-em-porto-murtinho-totalmente-cercada-pelas-aguas-dos-rios-apa-e-paraguai/",
+     "publicado_rss": "2026-12-19T14:00:00+00:00",
+     "visto_em": "2026-12-19T11:00:07-03:00",
+     "evidencia": "A Prefeitura de Porto Murtinho já teve o decreto de Situação de Emergência reconhecido pelo Governo do Estado e União."
+    },
+    {
+     "titulo": "Chuvas levam 45 cidades de MS a buscar emergência: Governo quer R$ 11 milhões da União",
+     "veiculo": "Blog do Nélio",
+     "url": "https://blogdonelio.com.br/chuvas-levam-45-cidades-de-ms-a-buscar-emergencia-governo-quer-r-11-milhoes-da-uniao/",
+     "publicado_rss": "2026-12-19T12:26:14+00:00",
+     "visto_em": "2026-12-19T09:30:06-03:00",
+     "evidencia": "Após 12 anos, o nível do rio voltou a superar a marca de sete metros, considerada a cota de alerta no município."
+    },
+    {
+     "titulo": "Jornal Midiamax. . A situação de calamidade em Porto Murtinho, cidade de Mato Grosso do Sul que enfrenta uma crise por conta das chuvas, tem preocupado os moradores.\n\nApós cheias que desalojaram famílias e chegaram a romper um pedaço do asfalto da rodovia que da acesso ao município, deixando toda a população isolada, um movimento feminino foi criado para pedir intercessão divina pela emergência vivida na região.\n\nA iniciativa “Intercessão por Porto Murtinho” convoca as mulheres da cidade a orarem coletivamente, na hora marcada, para solicitar uma providência dos céus que possa estancar a chuva e permitir os reparos necessários.\n\n📸 Imagem Ilustrativa\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/a-situa%C3%A7%C3%A3o-de-calamidade-em-porto-murtinho-cidade-de-mato-grosso-do-sul-que-enfr/1510653154198622/",
+     "publicado_rss": "2026-12-18T22:45:14+00:00",
+     "visto_em": "2026-12-18T21:00:05-03:00",
+     "evidencia": "Após cheias que desalojaram famílias e chegaram a romper um pedaço do asfalto da rodovia que da acesso ao município, deixando toda a população isolada"
+    },
+    {
+     "titulo": "Rio Paraguai supera cota de emergência em Porto Murtinho",
+     "veiculo": "Diário Corumbaense",
+     "url": "https://diarionline.com.br/index.php?s=noticia&id=160669",
+     "publicado_rss": "2026-12-18T20:17:30+00:00",
+     "visto_em": "2026-12-18T18:00:08-03:00",
+     "evidencia": "A medição divulgada pela Marinha do Brasil nesta sexta-feira aponta um nível ainda maior, de 7,07 metros."
+    },
+    {
+     "titulo": "Rio Paraguai chega a 7,07 metros e supera cota de emergência em Porto Murtinho",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/rio-paraguai-chega-a-7-07-metros-e-supera-cota-de-emergencia-em-porto-murtinho",
+     "publicado_rss": "2026-12-18T17:33:00+00:00",
+     "visto_em": "2026-12-18T15:00:07-03:00",
+     "evidencia": "O Rio Paraguai ultrapassou nesta sexta-feira (18) a cota de emergência em Porto Murtinho, a 439 quilômetros de Campo Grande."
+    },
+    {
+     "titulo": "Rio Paraguai caminha para a maior cheia em 28 anos em Porto Murtinho",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/18/rio-paraguai-caminha-para-a-maior-cheia-em-28-anos-em-porto-murtinho.html",
+     "publicado_rss": "2026-12-18T16:50:00+00:00",
+     "visto_em": "2026-12-18T14:00:06-03:00",
+     "evidencia": "Na comunidade de Ilha Margarida, as cerca de 70 casas estão praticamente todas alagadas."
+    },
+    {
+     "titulo": "Cheia do Rio Apa invade casas e deixa famílias desabrigadas em Porto Murtinho (vídeo)",
+     "veiculo": "Top Mídia News",
+     "url": "https://www.topmidianews.com.br/interior/2026/12/18/cheia-do-rio-apa-invade-casas-e-deixa-familias-desabrigadas-em-porto-murtinho-video.html",
+     "publicado_rss": "2026-12-18T14:52:00+00:00",
+     "visto_em": "2026-12-18T13:00:06-03:00",
+     "evidencia": "A cheia do Rio Apa invadiu casas, alagou veículos e deixou famílias em situação de vulnerabilidade na Colônia Cachoeira do Apa, em Porto Murtinho."
+    },
+    {
+     "titulo": "PMA-MS realizou Assistência Humanitária na Colônia Cachoeira do Apa em Porto Murtinho-MS",
+     "veiculo": "Jornaldiadia",
+     "url": "https://jornaldiadia.com.br/pma-ms-realizou-assistencia-humanitaria-na-colonia-cachoeira-do-apa-em-porto-murtinho-ms/",
+     "publicado_rss": "2026-12-18T14:47:47+00:00",
+     "visto_em": "2026-12-18T12:30:06-03:00",
+     "evidencia": "A cheia do rio Apa invadiu moradias, alagou veículos e atingiu, inclusive, o quartel da Polícia Militar Ambiental na localidade."
+    },
+    {
+     "titulo": "Cheia do rio Apa alaga casas e quartel da PMA em Porto Murtinho",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/18/cheia-do-rio-apa-alaga-casas-e-quartel-da-pma-em-porto-murtinho.html",
+     "publicado_rss": "2026-12-18T12:45:00+00:00",
+     "visto_em": "2026-12-18T10:00:08-03:00",
+     "evidencia": "diversas famílias precisaram abandonar suas residências e perderam todos os pertences."
+    },
+    {
+     "titulo": "Ministro vem a MS nesta sexta-feira para acompanhar estragos das chuvas",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/ministro-vem-a-ms-nesta-sexta-feira-para-acompanhar-estragos-das-chuvas",
+     "publicado_rss": "2026-12-17T20:10:00+00:00",
+     "visto_em": "2026-12-17T17:30:07-03:00",
+     "evidencia": "Na terça-feira, Riedel decretou situação de emergência por 180 dias nas áreas urbanas e rurais atingidas pelos eventos climáticos extremos."
+    },
+    {
+     "titulo": "Jornal Midiamax. . A Colônia Cachoeira, na zona rural, é o ponto mais crítico de alagamentos em Porto Murtinho nesta quinta-feira (17). Imagens registradas na quarta (16) mostram casas com água até o teto e, segundo a prefeitura, o nível do Rio Apa subiu ainda mais nesta manhã, agravando a situação.\n\nAlém disso, o município está sem sinal de internet desde às 23h de quarta-feira (16). A prefeitura suspeita que houve rompimento em fiações, apesar de ainda não ter identificado o problema exato, que atinge todas as distribuidoras do serviço.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/a-col%C3%B4nia-cachoeira-na-zona-rural-%C3%A9-o-ponto-mais-cr%C3%ADtico-de-alagamentos-em-porto/2947503328939204/",
+     "publicado_rss": "2026-12-17T15:12:08+00:00",
+     "visto_em": "2026-12-17T12:30:05-03:00",
+     "evidencia": "Imagens registradas na quarta (16) mostram casas com água até o teto e, segundo a prefeitura, o nível do Rio Apa subiu ainda mais nesta manhã, agravando a situação."
+    },
+    {
+     "titulo": "Rio Apa inunda casas até o teto e falta de internet agrava isolamento em Porto Murtinho",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/rio-apa-inunda-casas-ate-teto-falta-internet-agrava-isolamento-porto-murtinho/",
+     "publicado_rss": "2026-12-17T13:09:00+00:00",
+     "visto_em": "2026-12-17T11:30:06-03:00",
+     "evidencia": "Rio Apa inunda casas até o teto e falta de internet agrava isolamento em Porto Murtinho"
+    },
+    {
+     "titulo": "Sobe para 44 número de municípios atingidos pelas fortes chuvas em MS",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/17/sobe-para-44-numero-de-municipios-atingidos-pelas-fortes-chuvas-em-ms.html",
+     "publicado_rss": "2026-12-17T11:30:00+00:00",
+     "visto_em": "2026-12-17T09:00:06-03:00",
+     "evidencia": "Aumentou para 44 o número de municípios em Mato Grosso do Sul atingidos por intensas chuvas, dos quais mais da metade oficializou situação de emergência em razão dos estragos"
+    },
+    {
+     "titulo": "Forças do Estado levam comida e água a famílias isoladas em Porto Murtinho",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/meio-ambiente/porto-murtinho-ingazeira-familias-isoladas-alimentos-resgate/",
+     "publicado_rss": "2026-12-17T09:12:00+00:00",
+     "visto_em": "2026-12-17T07:00:07-03:00",
+     "evidencia": "O Rio Paraguai segue subindo e nesta quarta-feira (16) passou dos 6,80 metros em Porto Murtinho, segundo a Agência Nacional de Águas e Saneamento Básico (ANA)."
+    },
+    {
+     "titulo": "Rio Paraguai chega a 6,82 m em Porto Murtinho, recorde para 16 de dezembro",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/meio-ambiente/rio-paraguai-6-82-metros-porto-murtinho-recorde-16-dezembro/",
+     "publicado_rss": "2026-12-17T01:20:00+00:00",
+     "visto_em": "2026-12-16T22:30:06-03:00",
+     "evidencia": "É a maior marca para um 16 de dezembro desde o começo da série histórica, em 1939."
+    },
+    {
+     "titulo": "Forças estaduais fazem resgate e entregam alimentos a famílias isoladas em Porto Murtinho",
+     "veiculo": "Bonito Informa",
+     "url": "https://www.bonitoinforma.com.br/policial/forcas-estaduais-fazem-resgate-e-entregam-alimentos-a-familias-isoladas-em-porto-murtinho/1009171/",
+     "publicado_rss": "2026-12-16T22:29:01+00:00",
+     "visto_em": "2026-12-16T20:00:06-03:00",
+     "evidencia": "Para viabilizar recursos e dar mais agilidade as ações, o governador Eduardo Riedel assinou decreto declarando situação de emergência em todo Mato Grosso do Sul em decorrência das fortes chuvas."
+    },
+    {
+     "titulo": "Equipes resgatam idoso e levam alimentos a famílias em Porto Murtinho",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/16/resgate-idoso-familias-isoladas-porto-murtinho/",
+     "publicado_rss": "2026-12-16T22:30:32+00:00",
+     "visto_em": "2026-12-16T20:00:06-03:00",
+     "evidencia": "O governador Eduardo Riedel assinou decreto de situação de emergência em todo o Mato Grosso do Sul em decorrência das chuvas."
+    },
+    {
+     "titulo": "Porto Murtinho está em alerta com o nível do Rio Paraguai e recebe ajuda da Marinha do Brasil",
+     "veiculo": "diariodigital.com.br",
+     "url": "https://www.diariodigital.com.br/porto-murtinho-esta-em-alerta-com-o-nivel-do-rio-paraguai-e-recebe-ajuda-da-marinha-do-brasil",
+     "publicado_rss": "2026-12-16T20:54:00+00:00",
+     "visto_em": "2026-12-16T19:30:07-03:00",
+     "evidencia": "Porto Murtinho está em alerta com o nível do Rio Paraguai e recebe ajuda da Marinha do Brasil"
+    },
+    {
+     "titulo": "Temporal com rajadas de 80 km/h derruba árvores em Porto Murtinho",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/temporal-com-rajadas-de-80-km-h-derruba-arvores-em-porto-murtinho",
+     "publicado_rss": "2026-12-15T16:05:00+00:00",
+     "visto_em": "2026-12-15T13:30:06-03:00",
+     "evidencia": "Em meio aos estragos provocados pelas chuvas, o Rio Paraguai atingiu 6,63 metros nesta terça-feira em Porto Murtinho, o maior nível em 12 anos."
+    },
+    {
+     "titulo": "Rio Paraguai atinge maior nível em 7 anos em Porto Murtinho",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/rio-paraguai-atinge-maior-nivel-em-7-anos-em-porto-murtinho",
+     "publicado_rss": "2026-12-14T17:45:00+00:00",
+     "visto_em": "2026-12-14T15:30:06-03:00",
+     "evidencia": "Porto Murtinho enfrenta alagamentos e dificuldades de acesso por terra, em razão dos danos à BR-267, principal ligação rodoviária do município com o restante de Mato Grosso do Sul."
+    },
+    {
+     "titulo": "Rio Paraguai chega a 6,45 metros e supera cota de alerta em Porto Murtinho",
+     "veiculo": "Capital do Pantanal",
+     "url": "https://www.capitaldopantanal.com.br/geral/2026/12/14/rio-paraguai-chega-a-6-45-metros-e-supera-cota-de-alerta-em-porto-murtinho",
+     "publicado_rss": "2026-12-14T17:24:00+00:00",
+     "visto_em": "2026-12-14T15:30:06-03:00",
+     "evidencia": "O Rio Paraguai chegou a 6,45 metros nesta segunda-feira (14), em Porto Murtinho, e ultrapassou a cota de alerta estabelecida para o município."
+    },
+    {
+     "titulo": "Rio Paraguai chega a 6,40 metros e coloca Porto Murtinho em alerta",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/14/rio-paraguai-maior-nivel-2026-porto-murtinho-alerta/",
+     "publicado_rss": "2026-12-14T12:00:00+00:00",
+     "visto_em": "2026-12-14T09:30:06-03:00",
+     "evidencia": "Porto Murtinho está em alerta após o Rio Paraguai atingir 6,40 metros neste domingo (13), maior nível registrado desde o início de 2026 pela Agência Fluvial da Marinha do Brasil."
+    },
+    {
+     "titulo": "Rio Paraguai atinge maior nível do ano e deixa Porto Murtinho em alerta",
+     "veiculo": "Capital News",
+     "url": "https://www.capitalnews.com.br/cotidiano/meio-ambiente/rio-paraguai-atinge-maior-nivel-do-ano-e-deixa-porto-murtinho-em-alerta/451571",
+     "publicado_rss": "2026-12-14T11:00:00+00:00",
+     "visto_em": "2026-12-14T08:30:06-03:00",
+     "evidencia": "Rio Paraguai atinge maior nível do ano e deixa Porto Murtinho em alerta"
+    },
+    {
+     "titulo": "Rio Paraguai atinge o maior nível do ano e coloca Porto Murtinho em alerta",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/rio-paraguai-atinge-o-maior-nivel-do-ano-e-coloca-porto-murtinho-em-alerta",
+     "publicado_rss": "2026-12-13T22:57:00+00:00",
+     "visto_em": "2026-12-13T20:30:06-03:00",
+     "evidencia": "O Rio Paraguai atingiu a marca de 6,40 metros neste domingo (13) em Porto Murtinho, a 439 km de Campo Grande, alcançando o maior nível registrado em 2026."
+    },
+    {
+     "titulo": "Chuva quase dobra média histórica e Rio Paraguai chega a 6,31 metros em Porto Murtinho",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/13/chuva-quase-dobra-media-historica-e-rio-paraguai-chega-a-631-metros-em-porto-murtinho.html",
+     "publicado_rss": "2026-12-13T20:20:00+00:00",
+     "visto_em": "2026-12-13T18:00:06-03:00",
+     "evidencia": "No entanto, como o rio atingiu 6,31 metros, as comportas do dique de proteção foram fechadas."
+    },
+    {
+     "titulo": "Rio Paraguai atinge maior nível do ano com 6,4 metros e deixa Porto Murtinho isolada após chuvas",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/rio-paraguai-chega-maior-nivel-ano-64-metros-porto-murtinho/",
+     "publicado_rss": "2026-12-13T18:06:00+00:00",
+     "visto_em": "2026-12-13T16:30:06-03:00",
+     "evidencia": "Rio Paraguai atinge maior nível do ano com 6,4 metros e deixa Porto Murtinho isolada após chuvas"
+    },
+    {
+     "titulo": "Chuvas deixam 22 municípios de MS em situação de emergência",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/regiao/2026/12/12/chuvas-deixam-22-municipios-de-ms-em-situacao-de-emergencia.html",
+     "publicado_rss": "2026-12-12T22:40:00+00:00",
+     "visto_em": "2026-12-12T20:00:05-03:00",
+     "evidencia": "As cidades que possuem decretos de situação de emergência em razão dos estragos provocados pelas chuvas são Coronel Sapucaia, Glória de Dourados, Naviraí, Paranhos, Ponta Porã, Porto Murtinho, Santa Rita do Pardo, Amambai, Antônio João, Aral Moreira, Batayporã, Bodoquena, Caracol, Costa Rica, Jateí, Miranda, Tacuru, Vicentina, Deodápolis, Bela Vista, Nova Alvorada do Sul e Sete Quedas."
+    },
+    {
+     "titulo": "Chuvas das últimas semanas inundam acessos à Ponte Bioceânica e paralisam obras",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/chuvas-das-ultimas-semanas-inundam-acessos-a-ponte-bioceanica-e-paralisam-obras",
+     "publicado_rss": "2026-12-12T20:16:00+00:00",
+     "visto_em": "2026-12-12T18:00:05-03:00",
+     "evidencia": "As chuvas acumuladas nas últimas semanas em Porto Murtinho, no sudoeste de Mato Grosso do Sul, inundaram os acessos à Ponte Bioceânica e provocaram a paralisação temporária das obras."
+    },
+    {
+     "titulo": "Sem acesso pela BR-267, moradores fazem corrente humana para levar cerveja até Porto Murtinho (vídeo)",
+     "veiculo": "Top Mídia News",
+     "url": "https://www.topmidianews.com.br/cidades/2026/12/12/sem-acesso-pela-br-267-moradores-fazem-corrente-humana-para-levar-cerveja-ate-porto-murtinho-video.html",
+     "publicado_rss": "2026-12-12T16:12:00+00:00",
+     "visto_em": "2026-12-12T14:30:06-03:00",
+     "evidencia": "Com a destruição das duas estruturas, Porto Murtinho voltou a ficar praticamente isolado por terra."
+    },
+    {
+     "titulo": "Solo saturado e El Niño explicam o estrago da chuva em estradas e cidades de MS",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/entenda-por-que-chuva-destroi-estradas-cidades-ms-el-nino-emergencia-previsao/",
+     "publicado_rss": "2026-12-12T14:50:00+00:00",
+     "visto_em": "2026-12-12T13:00:06-03:00",
+     "evidencia": "Porto Murtinho, em calamidade desde que mais de 400 milímetros caíram em seis dias de novembro e alagaram até metade da área urbana."
+    },
+    {
+     "titulo": "Isolada de novo: únicas rotas a Porto Murtinho-MS são interditadas pela Agesul",
+     "veiculo": "Portal Água Clara MS",
+     "url": "https://www.aguaclarams.com.br/artigo/isolada-de-novo-unicas-rotas-a-porto-murtinho-ms-sao-interditadas-pela-agesul",
+     "publicado_rss": "2026-12-11T12:53:45+00:00",
+     "visto_em": "2026-12-11T10:30:07-03:00",
+     "evidencia": "A região registrou chuvas superiores a 150 milímetros entre a noite de quinta-feira (10) e a manhã desta sexta (11)."
+    },
+    {
+     "titulo": "Após novas chuvas, Agesul interdita duas rodovias na região de Porto Murtinho",
+     "veiculo": "JD1 Notícias",
+     "url": "https://www.jd1noticias.com/cidade/2026/12/11/apos-novas-chuvas-agesul-interdita-duas-rodovias-na-regiao-de-porto-murtinho.html",
+     "publicado_rss": "2026-12-11T12:10:00+00:00",
+     "visto_em": "2026-12-11T09:30:07-03:00",
+     "evidencia": "As fortes chuvas que atingem a região de Porto Murtinho provocaram a interdição temporária das rodovias MS-185 e MS-267 nesta sexta-feira (11)."
+    },
+    {
+     "titulo": "- Saúde teme aumento de casos de dengue e leptospirose em áreas alagadas",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/saude-teme-aumento-de-casos-de-dengue-e-leptospirose-em-areas-alagadas",
+     "publicado_rss": "2026-12-11T11:55:00+00:00",
+     "visto_em": "2026-12-11T09:00:07-03:00",
+     "evidencia": "A Secretaria de Estado de Saúde de Mato Grosso do Sul reuniu, nesta quinta-feira (10), gestores dos 18 municípios com decretos de emergência ou calamidade pública por causa das chuvas."
+    },
+    {
+     "titulo": "Saúde mobiliza atendimento a municípios atingidos pelas chuvas e reforça vigilância contra doenças em MS",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/10/ses-saude-municipios-atingidos-chuvas-calamidade-ms/",
+     "publicado_rss": "2026-12-10T21:40:00+00:00",
+     "visto_em": "2026-12-10T19:00:06-03:00",
+     "evidencia": "que convidou representantes das 18 cidades com decretos de situação de emergência ou calamidade pública"
+    },
+    {
+     "titulo": "Por que Porto Murtinho ainda alaga mesmo cercada por um dique?",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/por-que-porto-murtinho-ainda-alaga-mesmo-cercada-por-um-dique",
+     "publicado_rss": "2026-12-10T18:24:00+00:00",
+     "visto_em": "2026-12-10T17:00:06-03:00",
+     "evidencia": "Porto Murtinho, no Pantanal de Mato Grosso do Sul, está em estado de calamidade pública desde 21 de novembro, quando a chuva forte agravou os alagamentos na cidade."
+    },
+    {
+     "titulo": "Por que Porto Murtinho alaga mesmo cercada por um dique?",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/por-que-porto-murtinho-alaga-mesmo-cercada-por-um-dique",
+     "publicado_rss": "2026-12-10T18:24:00+00:00",
+     "visto_em": "2026-12-10T16:00:05-03:00",
+     "evidencia": "Em 7 de dezembro, novos alagamentos voltaram a tirar famílias de casa."
+    },
+    {
+     "titulo": "Chuva de até 250 mm no Paraguai coloca Porto Murtinho em novo alerta",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/10/chuva-de-ate-250-mm-no-paraguai-coloca-porto-murtinho-em-novo-alerta.html",
+     "publicado_rss": "2026-12-10T16:55:00+00:00",
+     "visto_em": "2026-12-10T14:00:05-03:00",
+     "evidencia": "o nível do rio chegou a 5,89 metros nesta quinta-feira (10), elevação de 13 centímetros em relação a quarta-feira (9)"
+    },
+    {
+     "titulo": "Chuvas em MS deixam pacientes longe de casa e cidades em emergência sob alerta de dengue",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/saude/chuvas-ms-saude-pacientes-porto-murtinho-dengue-18-cidades/",
+     "publicado_rss": "2026-12-10T10:12:00+00:00",
+     "visto_em": "2026-12-10T07:30:05-03:00",
+     "evidencia": "Com a chuva, esse caminho ficou intransitável na quarta-feira (9), e Porto Murtinho ficou de novo sem acesso por terra."
+    },
+    {
+     "titulo": "Defesa Civil ensina a receber alerta por SMS e diz que Porto Murtinho está sob controle",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/videos/entrevista-teofilo-rafael-defesa-civil-ms-chuva-porto-murtinho-alerta-sms-40199/",
+     "publicado_rss": "2026-12-09T14:39:00+00:00",
+     "visto_em": "2026-12-09T12:00:08-03:00",
+     "evidencia": "Pela última atualização, são 16 municípios em situação de emergência, e acompanhamos cada um deles."
+    },
+    {
+     "titulo": "Governo Federal libera mais de R$ 256 mil para recuperar Porto Murtinho após estragos causados pelas chuvas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/google/amp/ms/mato-grosso-do-sul/noticia/2026/12/08/governo-federal-libera-mais-de-r-256-mil-para-recuperar-porto-murtinho-apos-estragos-causados-pelas-chuvas.ghtml",
+     "publicado_rss": "2026-12-08T19:15:19+00:00",
+     "visto_em": "2026-12-08T18:00:06-03:00",
+     "evidencia": "Porto Murtinho decretou estado de calamidade pública em 21 de novembro, depois que cerca de 40% da área urbana ficou alagada."
+    },
+    {
+     "titulo": "Governo Federal libera R$ 256 mil a Porto Murtinho em meio a caos após temporais",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/governo-federal-libera-r-256-mil-a-porto-murtinho-em-meio-a-caos-apos-temporais",
+     "publicado_rss": "2026-12-08T16:56:00+00:00",
+     "visto_em": "2026-12-08T15:00:07-03:00",
+     "evidencia": "As chuvas, que passaram de 200 milímetros em dois dias, alagaram cerca de 70% da área urbana, atingiram oito bairros e romperam trecho da BR-267 e danificaram o dique da cidade."
+    },
+    {
+     "titulo": "Governo Federal libera R$ 256 mil para ações emergenciais após temporais em Porto Murtinho",
+     "veiculo": "O Estado Online",
+     "url": "https://oestadoonline.com.br/cidades/governo-federal-libera-r-256-mil-para-acoes-emergenciais-apos-temporais-em-porto-murtinho/",
+     "publicado_rss": "2026-12-08T14:15:00+00:00",
+     "visto_em": "2026-12-08T12:30:06-03:00",
+     "evidencia": "Chuvas com acumulado de 150 milímetros provocaram novos pontos de inundação e deixaram famílias desalojadas."
+    },
+    {
+     "titulo": "Governo Federal libera R$ 256,7 mil para ações emergenciais em Porto Murtinho após temporal",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/governo-federal-libera-r-2567-mil-acoes-emergenciais-porto-murtinho-apos-temporal/",
+     "publicado_rss": "2026-12-08T09:31:00+00:00",
+     "visto_em": "2026-12-08T08:00:04-03:00",
+     "evidencia": "Governo Federal libera R$ 256,7 mil para ações emergenciais em Porto Murtinho após temporal"
+    },
+    {
+     "titulo": "Novos alagamentos deixam famílias desabrigadas em Porto Murtinho após chuva de 112 milímetros",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/07/porto-murtinho-novos-alagamentos-familias-desabrigadas/",
+     "publicado_rss": "2026-12-07T18:30:00+00:00",
+     "visto_em": "2026-12-07T16:00:06-03:00",
+     "evidencia": "Famílias já foram retiradas. Tem desabrigados, desalojados."
+    },
+    {
+     "titulo": "Com desvios alagados, Porto Murtinho pode permanecer sem acesso por até dois dias",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/desvios-alagados-porto-murtinho-pode-permanecer-sem-acesso-ate-dois-dias/",
+     "publicado_rss": "2026-12-07T17:30:00+00:00",
+     "visto_em": "2026-12-07T16:00:06-03:00",
+     "evidencia": "Com desvios alagados, Porto Murtinho pode permanecer sem acesso por até dois dias"
+    },
+    {
+     "titulo": "Chuvas ultrapassam 100 milímetros em sete cidades de MS e novos temporais estão previstos",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/07/ms-sete-municipios-chuva-acima-100-milimetros/",
+     "publicado_rss": "2026-12-07T18:00:00+00:00",
+     "visto_em": "2026-12-07T15:30:07-03:00",
+     "evidencia": "Novos alagamentos deixaram famílias desabrigadas e desalojadas durante a madrugada."
+    },
+    {
+     "titulo": "Porto Murtinho volta a ficar isolada e famílias desalojadas após 150 mm de chuva",
+     "veiculo": "Jornaldiadia",
+     "url": "https://jornaldiadia.com.br/porto-murtinho-volta-a-ficar-isolada-e-familias-desalojadas-apos-150-mm-de-chuva/",
+     "publicado_rss": "2026-12-07T18:24:12+00:00",
+     "visto_em": "2026-12-07T15:30:07-03:00",
+     "evidencia": "Chuvas com 150 mm (milímetros) acumulados alagaram vias na cidade e deixaram famílias desalojadas."
+    },
+    {
+     "titulo": "Jornal Midiamax. . Única rota de acesso a Porto Murtinho, as rodovias estaduais não pavimentadas MS-267 e MS-185 voltaram a ficar alagadas, isolando a cidade enquanto a BR-267 segue partida ao meio, na manhã desta segunda-feira (7). \n\nChuvas com 150 mm (milímetros) acumulados alagaram vias na cidade e deixaram famílias desalojadas.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #portomurtinho #noticias #matogrossodosul #ms",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/%C3%BAnica-rota-de-acesso-a-porto-murtinho-as-rodovias-estaduais-n%C3%A3o-pavimentadas-ms-/29628472920117643/",
+     "publicado_rss": "2026-12-07T17:25:48+00:00",
+     "visto_em": "2026-12-07T15:00:07-03:00",
+     "evidencia": "Chuvas com 150 mm (milímetros) acumulados alagaram vias na cidade e deixaram famílias desalojadas."
+    },
+    {
+     "titulo": "Porto Murtinho tem novo episódio de chuva com mais de 120 mm em 72 horas",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/porto-murtinho-tem-novo-episodio-de-chuva-com-mais-de-120-mm-em-72-horas/",
+     "publicado_rss": "2026-12-07T15:47:59+00:00",
+     "visto_em": "2026-12-07T13:00:08-03:00",
+     "evidencia": "Segundo a estimativa meteorológica, foram pelo menos 120,6 milímetros nas últimas 72 horas."
+    },
+    {
+     "titulo": "Porto Murtinho volta a ter alagamentos após chuva de 120 mm; cidade segue em calamidade pública",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/07/porto-murtinho-volta-a-ter-alagamentos-apos-chuva-de-120-mm-cidade-segue-em-calamidade-publica.ghtml",
+     "publicado_rss": "2026-12-07T15:10:26+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "Durante a madrugada, algumas famílias precisaram ser retiradas desses locais."
+    },
+    {
+     "titulo": "Sete cidades de MS acumulam mais de 100 mm de chuva em 72 horas",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/sete-cidades-de-ms-acumulam-mais-de-100-mm-de-chuva-em-72-horas",
+     "publicado_rss": "2026-12-07T15:13:00+00:00",
+     "visto_em": "2026-12-07T12:30:05-03:00",
+     "evidencia": "Na madrugada desta segunda-feira, famílias voltaram a ficar desabrigadas e desalojadas, principalmente em razão dos alagamentos no bairro Salim Cafure e na Rua Carandá."
+    },
+    {
+     "titulo": "VÍDEO: Com 100 mm em uma noite, Porto Murtinho volta a alagar e tira famílias de casa",
+     "veiculo": "Jornal O Sul-Mato-Grossense",
+     "url": "https://osulmatogrossense.com.br/noticia/41037/video-com-100-mm-em-uma-noite-porto-murtinho-volta-a-alagar-e-tira-familias-de-casa",
+     "publicado_rss": "2026-12-07T14:01:53+00:00",
+     "visto_em": "2026-12-07T12:00:05-03:00",
+     "evidencia": "Tem desabrigados, desalojados"
+    },
+    {
+     "titulo": "Porto Murtinho volta a ficar isolada e famílias desalojadas após temporal",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/chuva-150-mm-volta-isolar-porto-murtinho-alaga-casas-deixa-familias-desalojadas/",
+     "publicado_rss": "2026-12-07T11:46:00+00:00",
+     "visto_em": "2026-12-07T10:30:05-03:00",
+     "evidencia": "Porto Murtinho volta a ficar isolada e famílias desalojadas após temporal"
+    },
+    {
+     "titulo": "Chuva forte volta a alagar Porto Murtinho e deixa novos desabrigados",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/07/chuva-forte-volta-a-alagar-porto-murtinho-e-deixa-novos-desabrigados.html",
+     "publicado_rss": "2026-12-07T12:25:00+00:00",
+     "visto_em": "2026-12-07T10:00:05-03:00",
+     "evidencia": "deixando novos desabrigados"
+    },
+    {
+     "titulo": "Chuva volta a castigar Porto Murtinho, que já está em calamidade e isolada",
+     "veiculo": "Campo Grande News",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGh0S1pZQWQtb3BaS3pqbzVHVkhPcnZFWFQwZkdTTTR2c3p2WE9PcjFYREJqdnhFVHBlZ001aFZJQ3YxN2IxRVMyeUZHNW94UWo1ODBDNVhzdVJxV0FiYXFONjNQcmVtS0pwa3BwXzJBNC1EeE4tU09uWnNhbHNlWGh0Z2t6WEpBMjBtYXEwWnM5ZUc0YlBzUmYyWXNkOTg3TW1aM3pNNTBCQmxEX1VwOEx2bEhXa0Z1RG5KVmpDQQ?oc=5",
+     "publicado_rss": "2026-12-07T11:41:00+00:00",
+     "visto_em": "2026-12-07T09:00:04-03:00",
+     "evidencia": "Chuva volta a castigar Porto Murtinho, que já está em calamidade e isolada"
+    },
+    {
+     "titulo": "Porto Murtinho busca R$ 30 milhões para ampliar drenagem após alagamentos em 40% da cidade",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/05/porto-murtinho-30-milhoes-obras-macrodrenagem/",
+     "publicado_rss": "2026-12-05T15:05:28+00:00",
+     "visto_em": "2026-12-05T12:30:06-03:00",
+     "evidencia": "A insuficiência dessa rede ficou evidente durante os temporais de novembro, quando o transbordamento do canal conhecido como Valetão atingiu oito bairros e comprometeu cerca de 40% da área urbana."
+    },
+    {
+     "titulo": "Comerciantes fazem baldeação de cargas para manter abastecimento de Murtinho",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/comerciantes-fazem-baldeacao-de-cargas-para-manter-abastecimento-de-murtinho",
+     "publicado_rss": "2026-12-05T13:57:00+00:00",
+     "visto_em": "2026-12-05T11:30:06-03:00",
+     "evidencia": "Com a principal ligação rodoviária de Porto Murtinho interditada, comerciantes do município estão recorrendo à baldeação de cargas, transferindo mercadorias entre veículos, para manter o abastecimento dos estabelecimentos."
+    },
+    {
+     "titulo": "Força-tarefa leva 400 cestas básicas e medicamentos a Porto Murtinho",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/forca-tarefa-leva-400-cestas-basicas-e-medicamentos-a-porto-murtinho",
+     "publicado_rss": "2026-12-04T21:35:00+00:00",
+     "visto_em": "2026-12-04T19:00:05-03:00",
+     "evidencia": "A mobilização ocorre após os temporais registrados no fim de novembro elevarem o nível do Rio Paraguai, alagarem bairros e destruírem vias de acesso."
+    },
+    {
+     "titulo": "Vídeo: Porto Murtinho recebe 400 cestas básicas para famílias afetadas pelas enchentes",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/video-porto-murtinho-recebe-400-cestas-basicas-para-familias-afetadas-pelas-enchentes/",
+     "publicado_rss": "2026-12-04T21:30:00+00:00",
+     "visto_em": "2026-12-04T19:00:05-03:00",
+     "evidencia": "A cidade teve 40% de sua área alagada e dezenas de familias desabrigadas, além disso, a rodovia federal BR-267, principal rota de acesso, teve um trecho desmoronado, deixando a cidade isolada."
+    },
+    {
+     "titulo": "Conab envia 400 cestas de alimentos para famílias atingidas pela enchente em Porto Murtinho",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/conab-400-cestas-alimentos-familias-enchente-porto-murtinho/",
+     "publicado_rss": "2026-12-04T17:25:19+00:00",
+     "visto_em": "2026-12-04T14:30:06-03:00",
+     "evidencia": "Porto Murtinho, na fronteira com o Paraguai, decretou calamidade depois que o acumulado de chuva passou de 400 milímetros entre 18 e 23 de novembro e alagou de 40% a 50% da área urbana."
+    },
+    {
+     "titulo": "Jornal Midiamax. . A prefeitura de Porto Murtinho, cidade isolada após o rompimento da BR-267 e o alagamento de 40% do município, pediu socorro de R$ 30 milhões ao Governo Federal. O recurso, solicitado por meio do PAC (Programa de Aceleração do Crescimento), custearia duas obras para evitar novas enchentes.\n\nA informação foi confirmada ao Jornal Midiamax pelo prefeito Nelson Cintra (PSDB). As obras ampliariam os canais de macrodrenagem da cidade. “Esses canais foram feitos há 30 anos, quando a cidade tinha 6 mil habitantes. Agora já tem 17 mil. Antes não tinha asfalto, agora tem”, justifica o mandatário.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/a-prefeitura-de-porto-murtinho-cidade-isolada-ap%C3%B3s-o-rompimento-da-br-267-e-o-al/2656247024864921/",
+     "publicado_rss": "2026-12-04T15:42:19+00:00",
+     "visto_em": "2026-12-04T13:00:05-03:00",
+     "evidencia": "A prefeitura de Porto Murtinho, cidade isolada após o rompimento da BR-267 e o alagamento de 40% do município, pediu socorro de R$ 30 milhões ao Governo Federal."
+    },
+    {
+     "titulo": "Porto Murtinho deve ficar sem decoração natalina devido à calamidade pública",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/porto-murtinho-deve-ficar-sem-decoracao-natalina-devido-a-calamidade-publica/",
+     "publicado_rss": "2026-12-04T13:38:23+00:00",
+     "visto_em": "2026-12-04T11:00:06-03:00",
+     "evidencia": "Famílias foram desalojadas e precisaram ser acolhidas pela Assistência Social."
+    },
+    {
+     "titulo": "Porto Murtinho pede socorro de R$ 30 milhões à União para impedir novos alagamentos",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/porto-murtinho-pede-socorro-r-30-milhoes-uniao-impedir-novos-alagamentos/",
+     "publicado_rss": "2026-12-04T12:14:00+00:00",
+     "visto_em": "2026-12-04T10:30:06-03:00",
+     "evidencia": "A prefeitura de Porto Murtinho, cidade isolada após o rompimento da BR-267 e o alagamento de 40% do município, pediu socorro de R$ 30 milhões ao Governo Federal."
+    },
+    {
+     "titulo": "Devastada pela chuva, Porto Murtinho pode ter decoração de Natal de R$ 433 mil suspensa",
+     "veiculo": "Primeira Página",
+     "url": "https://primeirapagina.com.br/politica/devastada-pela-chuva-porto-murtinho-pode-ter-decoracao-de-natal-de-r-433-mil-suspensa/",
+     "publicado_rss": "2026-12-04T10:44:18+00:00",
+     "visto_em": "2026-12-04T08:00:05-03:00",
+     "evidencia": "A cidade decretou situação de calamidade pública em razão dos estragos provocados pelo temporal."
+    },
+    {
+     "titulo": "Cidade isolada pelas chuvas em MS suspende licitação de R$ 433 mil para decoração de Natal",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/03/cidade-isolada-pelas-chuvas-em-ms-suspende-licitacao-de-r-433-mil-para-decoracao-de-natal.ghtml",
+     "publicado_rss": "2026-12-03T22:38:50+00:00",
+     "visto_em": "2026-12-03T20:30:04-03:00",
+     "evidencia": "situação de calamidade pública decretada no município após fortes chuvas provocarem alagamentos e obrigarem famílias a deixar suas casas"
+    },
+    {
+     "titulo": "Zeca articula envio de 400 cestas para famílias atingidas pelas enchentes em Murtinho",
+     "veiculo": "MS em Foco",
+     "url": "https://msemfoco.com.br/noticia/6514/zeca-articula-envio-de-400-cestas-para-familias-atingidas-pelas-enchentes-em-murtinho",
+     "publicado_rss": "2026-12-03T21:08:00+00:00",
+     "visto_em": "2026-12-03T19:30:04-03:00",
+     "evidencia": "A iniciativa foi resultado de uma articulação do deputado Zeca junto ao governo federal diante da situação de emergência em Porto Murtinho."
+    },
+    {
+     "titulo": "Enxurrada rompe desvio da BR-267 e adia reabertura em Porto Murtinho",
+     "veiculo": "Hoje Cidades",
+     "url": "https://hojecidades.com.br/br-267-porto-murtinho-enxurrada-rompe-desvio/",
+     "publicado_rss": "2026-12-03T12:32:25+00:00",
+     "visto_em": "2026-12-03T11:56:49-03:00",
+     "evidencia": "Uma enxurrada rompeu, na quarta-feira (2), o desvio provisório da BR-267 em Porto Murtinho, nas proximidades do km 624,3."
+    },
+    {
+     "titulo": "Chuva não dá trégua e destrói desvio recém-construído na BR-267 que daria acesso a cidade isolada em MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/google/amp/ms/mato-grosso-do-sul/noticia/2026/12/02/chuva-nao-da-tregua-e-destroi-desvio-recem-construido-na-br-267-que-daria-acesso-a-cidade-isolada-em-ms.ghtml",
+     "publicado_rss": "2026-12-02T18:25:57+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Em Porto Murtinho, mais de 20 pessoas continuam desabrigadas, sem condições de retornar às próprias casas."
+    },
+    {
+     "titulo": "Porto Murtinho volta a ficar isolado após enxurrada destruir acesso emergencial pela BR-267",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/02/porto-murtinho-isolamento-enxurrada-destroi-acesso-br-267/",
+     "publicado_rss": "2026-12-03T00:22:37+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "A estrutura foi levada pelas águas por volta das 11h, justamente no dia em que seria liberada para o trânsito de caminhões e carretas."
+    },
+    {
+     "titulo": "DNIT e Exército estudam instalar ponte em Porto Murtinho após chuva romper desvio",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/dnit-exercito-estudam-instalar-ponte-porto-murtinho-apos-chuva-romper-desvio/",
+     "publicado_rss": "2026-12-03T11:18:00+00:00",
+     "visto_em": "2026-12-03T11:09:08-03:00",
+     "evidencia": "Os temporais causaram alagamento em 40% da cidade, afetaram mais de 850 pessoas, com ao menos 90 famílias desalojadas e 21 pessoas acolhidas em abrigos municipais."
+    }
+   ]
+  },
   {
    "id": "c845b1de0cd9",
    "secao": "desastres",
@@ -852,789 +1722,6 @@
    ]
   },
   {
-   "id": "b8fad4b9da14",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada destrói desvio da BR-267 e isola Porto Murtinho (MS) em calamidade",
-   "resumo": "Nova enxurrada em 2 de dezembro destruiu o desvio emergencial e a passarela na BR-267, e Porto Murtinho voltou a ficar praticamente isolada por terra. O município está em calamidade pública desde 21 de novembro, com alagamento de cerca de 40% da área urbana, 21 desabrigados e 90 famílias desalojadas.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Porto Murtinho",
-   "uf": "MS",
-   "cod_ibge": "5006903",
-   "lat": -21.226,
-   "lon": -57.3841,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-02",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "calamidade_publica",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-24T13:34:12-03:00",
-   "outros_locais": [],
-   "n_fontes": 93,
-   "n_veiculos": 28,
-   "fonte_unica": false,
-   "com_evidencia": 93,
-   "com_texto": 79,
-   "fontes": [
-    {
-     "titulo": "Rio Paraguai deve baixar 23 centímetros, mas continuará em cota de emergência",
-     "veiculo": "Ponta Porã Informa",
-     "url": "https://www.pontaporainforma.com.br/rio-paraguai-deve-baixar/",
-     "publicado_rss": "2026-12-24T14:40:00+00:00",
-     "visto_em": "2026-12-24T13:30:08-03:00",
-     "evidencia": "Em estado de calamidade pública desde 21 de novembro, Porto Murtinho, a 439 quilômetros de Campo Grande, é um dos municípios mais afetados pelas chuvas em Mato Grosso do Sul."
-    },
-    {
-     "titulo": "Rio Paraguai deve recuar 23 cm, mas seguirá em cota de emergência em janeiro",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/meio-ambiente/rio-paraguai-deve-recuar-23-cm-mas-seguira-em-cota-de-emergencia-em-janeiro",
-     "publicado_rss": "2026-12-24T14:08:00+00:00",
-     "visto_em": "2026-12-24T11:30:07-03:00",
-     "evidencia": "Em estado de calamidade pública desde 21 de novembro, Porto Murtinho, a 439 quilômetros de Campo Grande, é um dos municípios mais afetados pelas chuvas em Mato Grosso do Sul."
-    },
-    {
-     "titulo": "Rios Paraguai e Miranda superam máximas históricas em MS; Ladário segue na normalidade",
-     "veiculo": "Capital do Pantanal",
-     "url": "https://www.capitaldopantanal.com.br/meio-ambiente/2026/12/24/rios-paraguai-e-miranda-superam-maximas-historicas-em-ms-ladario-segue-na-normalidade",
-     "publicado_rss": "2026-12-24T13:10:00+00:00",
-     "visto_em": "2026-12-24T11:30:07-03:00",
-     "evidencia": "os níveis dos rios já ultrapassaram as máximas históricas para esta época do ano nas estações de Porto Murtinho, no rio Paraguai, e de Miranda, no rio Miranda"
-    },
-    {
-     "titulo": "Isolados pelas cheias, ribeirinhos de Porto Murtinho recebem atendimento médico e água potável",
-     "veiculo": "Capital do Pantanal",
-     "url": "https://www.capitaldopantanal.com.br/geral/2026/12/24/isolados-pelas-cheias-ribeirinhos-de-porto-murtinho-recebem-atendimento-medico-e-agua-potavel",
-     "publicado_rss": "2026-12-24T11:51:00+00:00",
-     "visto_em": "2026-12-24T10:00:09-03:00",
-     "evidencia": "O avanço das águas dos rios Apa e Paraguai isolou por terra famílias ribeirinhas da Colônia Ingazeira, na zona rural de Porto Murtinho, exigindo uma operação fluvial para garantir assistência básica à comunidade."
-    },
-    {
-     "titulo": "Cheias colocam rios Paraguai e Miranda acima de máximas históricas em MS",
-     "veiculo": "JD1 Notícias",
-     "url": "https://www.jd1noticias.com/cidade/2026/12/24/cheias-colocam-rios-paraguai-e-miranda-acima-de-maximas-historicas-em-ms.html",
-     "publicado_rss": "2026-12-24T12:23:00+00:00",
-     "visto_em": "2026-12-24T09:30:08-03:00",
-     "evidencia": "Os rios Paraguai e Miranda estão com níveis acima das máximas históricas para esta época do ano em Porto Murtinho e Miranda, respectivamente."
-    },
-    {
-     "titulo": "PMA socorre mulher que passava mal em região alagada de Porto Murtinho",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/policia/2026/pma-socorre-mulher-passava-mal-regiao-alagada-porto-murtinho/",
-     "publicado_rss": "2026-12-23T23:15:00+00:00",
-     "visto_em": "2026-12-23T21:30:16-03:00",
-     "evidencia": "PMA socorre mulher que passava mal em região alagada de Porto Murtinho"
-    },
-    {
-     "titulo": "Cruz Vermelha reforça assistência a Porto Murtinho e propõe instalar núcleo permanente no município",
-     "veiculo": "A Gazeta News",
-     "url": "https://www.agazetanews.com.br/2026/12/23/cruz-vermelha-reforca-assistencia-a-porto-murtinho-e-propoe-instalar-nucleo-permanente-no-municipio/",
-     "publicado_rss": "2026-12-23T17:43:50+00:00",
-     "visto_em": "2026-12-23T15:00:06-03:00",
-     "evidencia": "Com aproximadamente 12 mil habitantes, Porto Murtinho permanece em situação de emergência, reconhecida pelos governos estadual e federal."
-    },
-    {
-     "titulo": "Pecuaristas estimam prejuízo de R$ 200 milhões com enchentes em Porto Murtinho",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/23/pecuaria-prejuizo-200-milhoes-enchentes-porto-murtinho/",
-     "publicado_rss": "2026-12-23T12:40:00+00:00",
-     "visto_em": "2026-12-23T10:00:06-03:00",
-     "evidencia": "Em Porto Murtinho, que enfrenta a maior cheia do Rio Paraguai em 31 anos, os efeitos da inundação sobre a pecuária devem continuar mesmo depois que o nível do rio baixar."
-    },
-    {
-     "titulo": "Enchentes em MS atingem 82% das cidades e isolam rodovias",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/23/enchentes-ms-atingem-82-cidades-isolam-rodovias/",
-     "publicado_rss": "2026-12-23T10:51:26+00:00",
-     "visto_em": "2026-12-23T08:30:06-03:00",
-     "evidencia": "As enchentes que castigam Mato Grosso do Sul desde setembro já afetaram 82% dos municípios, deixaram 433 pessoas desalojadas, duas desaparecidas e danificaram estradas e pontes a ponto de isolar cidades inteiras"
-    },
-    {
-     "titulo": "Show de Mariana Fagundes de R$ 450 mil é cancelado após enchentes em MS",
-     "veiculo": "UOL",
-     "url": "https://www.uol.com.br/splash/noticias/2026/12/22/prefeitura-cancela-show-de-r-450-mil-de-mariana-fagundes-em-ms.ghtm",
-     "publicado_rss": "2026-12-23T00:35:49+00:00",
-     "visto_em": "2026-12-22T22:00:07-03:00",
-     "evidencia": "O Rio Paraguai atingiu 7,36 metros na segunda-feira (21), 36 centímetros acima da cota de emergência."
-    },
-    {
-     "titulo": "Prefeitura cancela show de Mariana Fagundes contratado por R$ 450 mil após enchentes em MS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/22/prefeitura-cancela-show-de-mariana-fagundes-contratado-por-r-450-mil-apos-enchentes-em-ms.ghtml",
-     "publicado_rss": "2026-12-22T23:49:00+00:00",
-     "visto_em": "2026-12-22T21:00:07-03:00",
-     "evidencia": "Porto Murtinho decretou estado de calamidade pública em 21 de novembro, depois que cerca de 40% da área urbana ficou alagada."
-    },
-    {
-     "titulo": "Em emergência, Porto Murtinho cancela show de R$ 450 mil de Mariana Fagundes",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/em-emergencia-porto-murtinho-cancela-show-de-r-450-mil-de-mariana-fagundes",
-     "publicado_rss": "2026-12-22T18:11:00+00:00",
-     "visto_em": "2026-12-22T15:30:07-03:00",
-     "evidencia": "Na segunda-feira (21), o rio atingiu 7,36 metros, ficando 36 centímetros acima da cota de emergência."
-    },
-    {
-     "titulo": "Dnit estima 6 meses para reconstruir acesso a Porto Murtinho",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/22/dnit-deve-levar-6-meses-para-reconstruir-acesso-a-porto-murtinho.html",
-     "publicado_rss": "2026-12-22T16:42:00+00:00",
-     "visto_em": "2026-12-22T14:30:07-03:00",
-     "evidencia": "Nesta terça-feira (22) Ponta Porã amanheceu totalmente isolada por via terrestre."
-    },
-    {
-     "titulo": "Rio Paraguai começa a baixar e traz alívio a Porto Murtinho",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/22/rio-paraguai-comeca-a-baixar-e-traz-alivio-a-porto-murtinho.html",
-     "publicado_rss": "2026-12-22T14:33:00+00:00",
-     "visto_em": "2026-12-22T13:00:05-03:00",
-     "evidencia": "Depois de atingir 7,36 metros na régua de Porto Murtinho nesta segunda-feira (21)"
-    },
-    {
-     "titulo": "Em meio à enchente, fazenda resgata 2,7 mil bovinos no Pantanal de MS",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/21/em-meio-a-enchente-fazenda-resgata-27-mil-bovinos-no-pantanal-de-ms.html",
-     "publicado_rss": "2026-12-21T20:19:00+00:00",
-     "visto_em": "2026-12-21T17:30:06-03:00",
-     "evidencia": "Na manhã de domingo (20), conforme noticiado pelo Correio do Estado, o Rio Paraguai atingiu 7,32 metros no município, ultrapassando a cota de emergência de 7,27 metros."
-    },
-    {
-     "titulo": "Rio Paraguai atinge maior nível em 31 anos em Porto Murtinho",
-     "veiculo": "Capital do Pantanal",
-     "url": "https://www.capitaldopantanal.com.br/meio-ambiente/2026/12/21/rio-paraguai-atinge-maior-nivel-em-31-anos-em-porto-murtinho",
-     "publicado_rss": "2026-12-21T14:18:00+00:00",
-     "visto_em": "2026-12-21T12:30:06-03:00",
-     "evidencia": "marca 36 centímetros acima da cota de emergência (7 metros) e a maior registrada nos últimos 31 anos"
-    },
-    {
-     "titulo": "Rio Paraguai atinge maior nível em 31 anos e produtores enfrentam dificuldades para retirar gado em Porto Murtinho",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/21/rio-paraguai-maior-cheia-31-anos-porto-murtinho/",
-     "publicado_rss": "2026-12-21T15:00:00+00:00",
-     "visto_em": "2026-12-21T12:30:06-03:00",
-     "evidencia": "Com o rio 36 centímetros acima da cota de emergência, estabelecida em sete metros, a preocupação dos pecuaristas passou a se concentrar na recuperação dos acessos às fazendas e nas condições das pastagens que permaneceram submersas."
-    },
-    {
-     "titulo": "Gado na água, pontes destruídas e famílias desabrigadas: imagens revelam dimensão das enchentes em MS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/20/gado-na-agua-pontes-destruidas-e-familias-desabrigadas-imagens-revelam-dimensao-das-enchentes-em-ms.ghtml",
-     "publicado_rss": "2026-12-20T19:35:16+00:00",
-     "visto_em": "2026-12-20T17:00:06-03:00",
-     "evidencia": "Mais da metade dos municípios decretou emergência ou calamidade"
-    },
-    {
-     "titulo": "Rio Paraguai sobe 12cm em Porto Murtinho e entra na cota de emergência",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/20/rio-paraguai-sobe-12cm-em-porto-murtinho-e-entra-na-cota-de-emergencia.html",
-     "publicado_rss": "2026-12-20T15:00:00+00:00",
-     "visto_em": "2026-12-20T12:30:06-03:00",
-     "evidencia": "Na comunidade de Ilha Margarida, as cerca de 70 casas estão praticamente todas alagadas."
-    },
-    {
-     "titulo": "Governo anuncia medidas de infraestrutura e apoio humanitário em Porto Murtinho",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/2026/12/20/governo-anuncia-medidas-de-infraestrutura-e-apoio-humanitario-em-porto-murtinho.html",
-     "publicado_rss": "2026-12-20T14:00:00+00:00",
-     "visto_em": "2026-12-20T12:00:05-03:00",
-     "evidencia": "a cidade vive uma situação de emergência"
-    },
-    {
-     "titulo": "Riedel visita Porto Murtinho e diz que Estado começa a reconstrução com recursos próprios",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/meio-ambiente/riedel-porto-murtinho-reconstrucao-recursos-proprios-chuvas/",
-     "publicado_rss": "2026-12-20T11:22:12+00:00",
-     "visto_em": "2026-12-20T08:30:07-03:00",
-     "evidencia": "A cidade vive situação de emergência."
-    },
-    {
-     "titulo": "Jornal Midiamax. . O governador de Mato Grosso do Sul, Eduardo Riedel (PP) foi conferir de perto os estragos causados pelas chuvas na região sul do Estado neste sábado (19). Além do sobrevoo, ele desceu em Porto Murtinho para encontrar os prefeitos.\n\nConforme adiantado pelo próprio governador, ele se reunirá com os prefeitos de Porto Murtinho, Ponta Porã, Naviraí e outras cidades do entorno.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/o-governador-de-mato-grosso-do-sul-eduardo-riedel-pp-foi-conferir-de-perto-os-es/1486978906752292/",
-     "publicado_rss": "2026-12-19T14:46:47+00:00",
-     "visto_em": "2026-12-19T12:30:06-03:00",
-     "evidencia": "foi conferir de perto os estragos causados pelas chuvas na região sul do Estado neste sábado (19)"
-    },
-    {
-     "titulo": "Rio Paraguai bate recorde para dezembro e atinge cota de emergência em Murtinho",
-     "veiculo": "Capital do Pantanal",
-     "url": "https://www.capitaldopantanal.com.br/meio-ambiente/2026/12/19/rio-paraguai-bate-recorde-para-dezembro-e-atinge-cota-de-emergencia-em-murtinho",
-     "publicado_rss": "2026-12-19T12:48:00+00:00",
-     "visto_em": "2026-12-19T11:00:07-03:00",
-     "evidencia": "A situação é grave nas comunidades rurais, castigadas pelo avanço simultâneo dos rios Paraguai e Apa."
-    },
-    {
-     "titulo": "Vídeo mostra Colônia Ingazeira, em Porto Murtinho, totalmente cercada pelas águas dos rios Apa e Paraguai",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/video-mostra-colonia-ingazeira-em-porto-murtinho-totalmente-cercada-pelas-aguas-dos-rios-apa-e-paraguai/",
-     "publicado_rss": "2026-12-19T14:00:00+00:00",
-     "visto_em": "2026-12-19T11:00:07-03:00",
-     "evidencia": "A Prefeitura de Porto Murtinho já teve o decreto de Situação de Emergência reconhecido pelo Governo do Estado e União."
-    },
-    {
-     "titulo": "Chuvas levam 45 cidades de MS a buscar emergência: Governo quer R$ 11 milhões da União",
-     "veiculo": "Blog do Nélio",
-     "url": "https://blogdonelio.com.br/chuvas-levam-45-cidades-de-ms-a-buscar-emergencia-governo-quer-r-11-milhoes-da-uniao/",
-     "publicado_rss": "2026-12-19T12:26:14+00:00",
-     "visto_em": "2026-12-19T09:30:06-03:00",
-     "evidencia": "Após 12 anos, o nível do rio voltou a superar a marca de sete metros, considerada a cota de alerta no município."
-    },
-    {
-     "titulo": "Jornal Midiamax. . A situação de calamidade em Porto Murtinho, cidade de Mato Grosso do Sul que enfrenta uma crise por conta das chuvas, tem preocupado os moradores.\n\nApós cheias que desalojaram famílias e chegaram a romper um pedaço do asfalto da rodovia que da acesso ao município, deixando toda a população isolada, um movimento feminino foi criado para pedir intercessão divina pela emergência vivida na região.\n\nA iniciativa “Intercessão por Porto Murtinho” convoca as mulheres da cidade a orarem coletivamente, na hora marcada, para solicitar uma providência dos céus que possa estancar a chuva e permitir os reparos necessários.\n\n📸 Imagem Ilustrativa\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/a-situa%C3%A7%C3%A3o-de-calamidade-em-porto-murtinho-cidade-de-mato-grosso-do-sul-que-enfr/1510653154198622/",
-     "publicado_rss": "2026-12-18T22:45:14+00:00",
-     "visto_em": "2026-12-18T21:00:05-03:00",
-     "evidencia": "Após cheias que desalojaram famílias e chegaram a romper um pedaço do asfalto da rodovia que da acesso ao município, deixando toda a população isolada"
-    },
-    {
-     "titulo": "Rio Paraguai supera cota de emergência em Porto Murtinho",
-     "veiculo": "Diário Corumbaense",
-     "url": "https://diarionline.com.br/index.php?s=noticia&id=160669",
-     "publicado_rss": "2026-12-18T20:17:30+00:00",
-     "visto_em": "2026-12-18T18:00:08-03:00",
-     "evidencia": "A medição divulgada pela Marinha do Brasil nesta sexta-feira aponta um nível ainda maior, de 7,07 metros."
-    },
-    {
-     "titulo": "Rio Paraguai chega a 7,07 metros e supera cota de emergência em Porto Murtinho",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/rio-paraguai-chega-a-7-07-metros-e-supera-cota-de-emergencia-em-porto-murtinho",
-     "publicado_rss": "2026-12-18T17:33:00+00:00",
-     "visto_em": "2026-12-18T15:00:07-03:00",
-     "evidencia": "O Rio Paraguai ultrapassou nesta sexta-feira (18) a cota de emergência em Porto Murtinho, a 439 quilômetros de Campo Grande."
-    },
-    {
-     "titulo": "Rio Paraguai caminha para a maior cheia em 28 anos em Porto Murtinho",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/18/rio-paraguai-caminha-para-a-maior-cheia-em-28-anos-em-porto-murtinho.html",
-     "publicado_rss": "2026-12-18T16:50:00+00:00",
-     "visto_em": "2026-12-18T14:00:06-03:00",
-     "evidencia": "Na comunidade de Ilha Margarida, as cerca de 70 casas estão praticamente todas alagadas."
-    },
-    {
-     "titulo": "Cheia do Rio Apa invade casas e deixa famílias desabrigadas em Porto Murtinho (vídeo)",
-     "veiculo": "Top Mídia News",
-     "url": "https://www.topmidianews.com.br/interior/2026/12/18/cheia-do-rio-apa-invade-casas-e-deixa-familias-desabrigadas-em-porto-murtinho-video.html",
-     "publicado_rss": "2026-12-18T14:52:00+00:00",
-     "visto_em": "2026-12-18T13:00:06-03:00",
-     "evidencia": "A cheia do Rio Apa invadiu casas, alagou veículos e deixou famílias em situação de vulnerabilidade na Colônia Cachoeira do Apa, em Porto Murtinho."
-    },
-    {
-     "titulo": "PMA-MS realizou Assistência Humanitária na Colônia Cachoeira do Apa em Porto Murtinho-MS",
-     "veiculo": "Jornaldiadia",
-     "url": "https://jornaldiadia.com.br/pma-ms-realizou-assistencia-humanitaria-na-colonia-cachoeira-do-apa-em-porto-murtinho-ms/",
-     "publicado_rss": "2026-12-18T14:47:47+00:00",
-     "visto_em": "2026-12-18T12:30:06-03:00",
-     "evidencia": "A cheia do rio Apa invadiu moradias, alagou veículos e atingiu, inclusive, o quartel da Polícia Militar Ambiental na localidade."
-    },
-    {
-     "titulo": "Cheia do rio Apa alaga casas e quartel da PMA em Porto Murtinho",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/18/cheia-do-rio-apa-alaga-casas-e-quartel-da-pma-em-porto-murtinho.html",
-     "publicado_rss": "2026-12-18T12:45:00+00:00",
-     "visto_em": "2026-12-18T10:00:08-03:00",
-     "evidencia": "diversas famílias precisaram abandonar suas residências e perderam todos os pertences."
-    },
-    {
-     "titulo": "Ministro vem a MS nesta sexta-feira para acompanhar estragos das chuvas",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/ministro-vem-a-ms-nesta-sexta-feira-para-acompanhar-estragos-das-chuvas",
-     "publicado_rss": "2026-12-17T20:10:00+00:00",
-     "visto_em": "2026-12-17T17:30:07-03:00",
-     "evidencia": "Na terça-feira, Riedel decretou situação de emergência por 180 dias nas áreas urbanas e rurais atingidas pelos eventos climáticos extremos."
-    },
-    {
-     "titulo": "Jornal Midiamax. . A Colônia Cachoeira, na zona rural, é o ponto mais crítico de alagamentos em Porto Murtinho nesta quinta-feira (17). Imagens registradas na quarta (16) mostram casas com água até o teto e, segundo a prefeitura, o nível do Rio Apa subiu ainda mais nesta manhã, agravando a situação.\n\nAlém disso, o município está sem sinal de internet desde às 23h de quarta-feira (16). A prefeitura suspeita que houve rompimento em fiações, apesar de ainda não ter identificado o problema exato, que atinge todas as distribuidoras do serviço.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/a-col%C3%B4nia-cachoeira-na-zona-rural-%C3%A9-o-ponto-mais-cr%C3%ADtico-de-alagamentos-em-porto/2947503328939204/",
-     "publicado_rss": "2026-12-17T15:12:08+00:00",
-     "visto_em": "2026-12-17T12:30:05-03:00",
-     "evidencia": "Imagens registradas na quarta (16) mostram casas com água até o teto e, segundo a prefeitura, o nível do Rio Apa subiu ainda mais nesta manhã, agravando a situação."
-    },
-    {
-     "titulo": "Rio Apa inunda casas até o teto e falta de internet agrava isolamento em Porto Murtinho",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/rio-apa-inunda-casas-ate-teto-falta-internet-agrava-isolamento-porto-murtinho/",
-     "publicado_rss": "2026-12-17T13:09:00+00:00",
-     "visto_em": "2026-12-17T11:30:06-03:00",
-     "evidencia": "Rio Apa inunda casas até o teto e falta de internet agrava isolamento em Porto Murtinho"
-    },
-    {
-     "titulo": "Sobe para 44 número de municípios atingidos pelas fortes chuvas em MS",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/17/sobe-para-44-numero-de-municipios-atingidos-pelas-fortes-chuvas-em-ms.html",
-     "publicado_rss": "2026-12-17T11:30:00+00:00",
-     "visto_em": "2026-12-17T09:00:06-03:00",
-     "evidencia": "Aumentou para 44 o número de municípios em Mato Grosso do Sul atingidos por intensas chuvas, dos quais mais da metade oficializou situação de emergência em razão dos estragos"
-    },
-    {
-     "titulo": "Forças do Estado levam comida e água a famílias isoladas em Porto Murtinho",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/meio-ambiente/porto-murtinho-ingazeira-familias-isoladas-alimentos-resgate/",
-     "publicado_rss": "2026-12-17T09:12:00+00:00",
-     "visto_em": "2026-12-17T07:00:07-03:00",
-     "evidencia": "O Rio Paraguai segue subindo e nesta quarta-feira (16) passou dos 6,80 metros em Porto Murtinho, segundo a Agência Nacional de Águas e Saneamento Básico (ANA)."
-    },
-    {
-     "titulo": "Rio Paraguai chega a 6,82 m em Porto Murtinho, recorde para 16 de dezembro",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/meio-ambiente/rio-paraguai-6-82-metros-porto-murtinho-recorde-16-dezembro/",
-     "publicado_rss": "2026-12-17T01:20:00+00:00",
-     "visto_em": "2026-12-16T22:30:06-03:00",
-     "evidencia": "É a maior marca para um 16 de dezembro desde o começo da série histórica, em 1939."
-    },
-    {
-     "titulo": "Forças estaduais fazem resgate e entregam alimentos a famílias isoladas em Porto Murtinho",
-     "veiculo": "Bonito Informa",
-     "url": "https://www.bonitoinforma.com.br/policial/forcas-estaduais-fazem-resgate-e-entregam-alimentos-a-familias-isoladas-em-porto-murtinho/1009171/",
-     "publicado_rss": "2026-12-16T22:29:01+00:00",
-     "visto_em": "2026-12-16T20:00:06-03:00",
-     "evidencia": "Para viabilizar recursos e dar mais agilidade as ações, o governador Eduardo Riedel assinou decreto declarando situação de emergência em todo Mato Grosso do Sul em decorrência das fortes chuvas."
-    },
-    {
-     "titulo": "Equipes resgatam idoso e levam alimentos a famílias em Porto Murtinho",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/16/resgate-idoso-familias-isoladas-porto-murtinho/",
-     "publicado_rss": "2026-12-16T22:30:32+00:00",
-     "visto_em": "2026-12-16T20:00:06-03:00",
-     "evidencia": "O governador Eduardo Riedel assinou decreto de situação de emergência em todo o Mato Grosso do Sul em decorrência das chuvas."
-    },
-    {
-     "titulo": "Porto Murtinho está em alerta com o nível do Rio Paraguai e recebe ajuda da Marinha do Brasil",
-     "veiculo": "diariodigital.com.br",
-     "url": "https://www.diariodigital.com.br/porto-murtinho-esta-em-alerta-com-o-nivel-do-rio-paraguai-e-recebe-ajuda-da-marinha-do-brasil",
-     "publicado_rss": "2026-12-16T20:54:00+00:00",
-     "visto_em": "2026-12-16T19:30:07-03:00",
-     "evidencia": "Porto Murtinho está em alerta com o nível do Rio Paraguai e recebe ajuda da Marinha do Brasil"
-    },
-    {
-     "titulo": "Temporal com rajadas de 80 km/h derruba árvores em Porto Murtinho",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/temporal-com-rajadas-de-80-km-h-derruba-arvores-em-porto-murtinho",
-     "publicado_rss": "2026-12-15T16:05:00+00:00",
-     "visto_em": "2026-12-15T13:30:06-03:00",
-     "evidencia": "Em meio aos estragos provocados pelas chuvas, o Rio Paraguai atingiu 6,63 metros nesta terça-feira em Porto Murtinho, o maior nível em 12 anos."
-    },
-    {
-     "titulo": "Rio Paraguai atinge maior nível em 7 anos em Porto Murtinho",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/rio-paraguai-atinge-maior-nivel-em-7-anos-em-porto-murtinho",
-     "publicado_rss": "2026-12-14T17:45:00+00:00",
-     "visto_em": "2026-12-14T15:30:06-03:00",
-     "evidencia": "Porto Murtinho enfrenta alagamentos e dificuldades de acesso por terra, em razão dos danos à BR-267, principal ligação rodoviária do município com o restante de Mato Grosso do Sul."
-    },
-    {
-     "titulo": "Rio Paraguai chega a 6,45 metros e supera cota de alerta em Porto Murtinho",
-     "veiculo": "Capital do Pantanal",
-     "url": "https://www.capitaldopantanal.com.br/geral/2026/12/14/rio-paraguai-chega-a-6-45-metros-e-supera-cota-de-alerta-em-porto-murtinho",
-     "publicado_rss": "2026-12-14T17:24:00+00:00",
-     "visto_em": "2026-12-14T15:30:06-03:00",
-     "evidencia": "O Rio Paraguai chegou a 6,45 metros nesta segunda-feira (14), em Porto Murtinho, e ultrapassou a cota de alerta estabelecida para o município."
-    },
-    {
-     "titulo": "Rio Paraguai chega a 6,40 metros e coloca Porto Murtinho em alerta",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/14/rio-paraguai-maior-nivel-2026-porto-murtinho-alerta/",
-     "publicado_rss": "2026-12-14T12:00:00+00:00",
-     "visto_em": "2026-12-14T09:30:06-03:00",
-     "evidencia": "Porto Murtinho está em alerta após o Rio Paraguai atingir 6,40 metros neste domingo (13), maior nível registrado desde o início de 2026 pela Agência Fluvial da Marinha do Brasil."
-    },
-    {
-     "titulo": "Rio Paraguai atinge maior nível do ano e deixa Porto Murtinho em alerta",
-     "veiculo": "Capital News",
-     "url": "https://www.capitalnews.com.br/cotidiano/meio-ambiente/rio-paraguai-atinge-maior-nivel-do-ano-e-deixa-porto-murtinho-em-alerta/451571",
-     "publicado_rss": "2026-12-14T11:00:00+00:00",
-     "visto_em": "2026-12-14T08:30:06-03:00",
-     "evidencia": "Rio Paraguai atinge maior nível do ano e deixa Porto Murtinho em alerta"
-    },
-    {
-     "titulo": "Rio Paraguai atinge o maior nível do ano e coloca Porto Murtinho em alerta",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/rio-paraguai-atinge-o-maior-nivel-do-ano-e-coloca-porto-murtinho-em-alerta",
-     "publicado_rss": "2026-12-13T22:57:00+00:00",
-     "visto_em": "2026-12-13T20:30:06-03:00",
-     "evidencia": "O Rio Paraguai atingiu a marca de 6,40 metros neste domingo (13) em Porto Murtinho, a 439 km de Campo Grande, alcançando o maior nível registrado em 2026."
-    },
-    {
-     "titulo": "Chuva quase dobra média histórica e Rio Paraguai chega a 6,31 metros em Porto Murtinho",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/13/chuva-quase-dobra-media-historica-e-rio-paraguai-chega-a-631-metros-em-porto-murtinho.html",
-     "publicado_rss": "2026-12-13T20:20:00+00:00",
-     "visto_em": "2026-12-13T18:00:06-03:00",
-     "evidencia": "No entanto, como o rio atingiu 6,31 metros, as comportas do dique de proteção foram fechadas."
-    },
-    {
-     "titulo": "Rio Paraguai atinge maior nível do ano com 6,4 metros e deixa Porto Murtinho isolada após chuvas",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/rio-paraguai-chega-maior-nivel-ano-64-metros-porto-murtinho/",
-     "publicado_rss": "2026-12-13T18:06:00+00:00",
-     "visto_em": "2026-12-13T16:30:06-03:00",
-     "evidencia": "Rio Paraguai atinge maior nível do ano com 6,4 metros e deixa Porto Murtinho isolada após chuvas"
-    },
-    {
-     "titulo": "Chuvas deixam 22 municípios de MS em situação de emergência",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/regiao/2026/12/12/chuvas-deixam-22-municipios-de-ms-em-situacao-de-emergencia.html",
-     "publicado_rss": "2026-12-12T22:40:00+00:00",
-     "visto_em": "2026-12-12T20:00:05-03:00",
-     "evidencia": "As cidades que possuem decretos de situação de emergência em razão dos estragos provocados pelas chuvas são Coronel Sapucaia, Glória de Dourados, Naviraí, Paranhos, Ponta Porã, Porto Murtinho, Santa Rita do Pardo, Amambai, Antônio João, Aral Moreira, Batayporã, Bodoquena, Caracol, Costa Rica, Jateí, Miranda, Tacuru, Vicentina, Deodápolis, Bela Vista, Nova Alvorada do Sul e Sete Quedas."
-    },
-    {
-     "titulo": "Chuvas das últimas semanas inundam acessos à Ponte Bioceânica e paralisam obras",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/chuvas-das-ultimas-semanas-inundam-acessos-a-ponte-bioceanica-e-paralisam-obras",
-     "publicado_rss": "2026-12-12T20:16:00+00:00",
-     "visto_em": "2026-12-12T18:00:05-03:00",
-     "evidencia": "As chuvas acumuladas nas últimas semanas em Porto Murtinho, no sudoeste de Mato Grosso do Sul, inundaram os acessos à Ponte Bioceânica e provocaram a paralisação temporária das obras."
-    },
-    {
-     "titulo": "Sem acesso pela BR-267, moradores fazem corrente humana para levar cerveja até Porto Murtinho (vídeo)",
-     "veiculo": "Top Mídia News",
-     "url": "https://www.topmidianews.com.br/cidades/2026/12/12/sem-acesso-pela-br-267-moradores-fazem-corrente-humana-para-levar-cerveja-ate-porto-murtinho-video.html",
-     "publicado_rss": "2026-12-12T16:12:00+00:00",
-     "visto_em": "2026-12-12T14:30:06-03:00",
-     "evidencia": "Com a destruição das duas estruturas, Porto Murtinho voltou a ficar praticamente isolado por terra."
-    },
-    {
-     "titulo": "Solo saturado e El Niño explicam o estrago da chuva em estradas e cidades de MS",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/entenda-por-que-chuva-destroi-estradas-cidades-ms-el-nino-emergencia-previsao/",
-     "publicado_rss": "2026-12-12T14:50:00+00:00",
-     "visto_em": "2026-12-12T13:00:06-03:00",
-     "evidencia": "Porto Murtinho, em calamidade desde que mais de 400 milímetros caíram em seis dias de novembro e alagaram até metade da área urbana."
-    },
-    {
-     "titulo": "Isolada de novo: únicas rotas a Porto Murtinho-MS são interditadas pela Agesul",
-     "veiculo": "Portal Água Clara MS",
-     "url": "https://www.aguaclarams.com.br/artigo/isolada-de-novo-unicas-rotas-a-porto-murtinho-ms-sao-interditadas-pela-agesul",
-     "publicado_rss": "2026-12-11T12:53:45+00:00",
-     "visto_em": "2026-12-11T10:30:07-03:00",
-     "evidencia": "A região registrou chuvas superiores a 150 milímetros entre a noite de quinta-feira (10) e a manhã desta sexta (11)."
-    },
-    {
-     "titulo": "Após novas chuvas, Agesul interdita duas rodovias na região de Porto Murtinho",
-     "veiculo": "JD1 Notícias",
-     "url": "https://www.jd1noticias.com/cidade/2026/12/11/apos-novas-chuvas-agesul-interdita-duas-rodovias-na-regiao-de-porto-murtinho.html",
-     "publicado_rss": "2026-12-11T12:10:00+00:00",
-     "visto_em": "2026-12-11T09:30:07-03:00",
-     "evidencia": "As fortes chuvas que atingem a região de Porto Murtinho provocaram a interdição temporária das rodovias MS-185 e MS-267 nesta sexta-feira (11)."
-    },
-    {
-     "titulo": "- Saúde teme aumento de casos de dengue e leptospirose em áreas alagadas",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/saude-teme-aumento-de-casos-de-dengue-e-leptospirose-em-areas-alagadas",
-     "publicado_rss": "2026-12-11T11:55:00+00:00",
-     "visto_em": "2026-12-11T09:00:07-03:00",
-     "evidencia": "A Secretaria de Estado de Saúde de Mato Grosso do Sul reuniu, nesta quinta-feira (10), gestores dos 18 municípios com decretos de emergência ou calamidade pública por causa das chuvas."
-    },
-    {
-     "titulo": "Saúde mobiliza atendimento a municípios atingidos pelas chuvas e reforça vigilância contra doenças em MS",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/10/ses-saude-municipios-atingidos-chuvas-calamidade-ms/",
-     "publicado_rss": "2026-12-10T21:40:00+00:00",
-     "visto_em": "2026-12-10T19:00:06-03:00",
-     "evidencia": "que convidou representantes das 18 cidades com decretos de situação de emergência ou calamidade pública"
-    },
-    {
-     "titulo": "Por que Porto Murtinho ainda alaga mesmo cercada por um dique?",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/por-que-porto-murtinho-ainda-alaga-mesmo-cercada-por-um-dique",
-     "publicado_rss": "2026-12-10T18:24:00+00:00",
-     "visto_em": "2026-12-10T17:00:06-03:00",
-     "evidencia": "Porto Murtinho, no Pantanal de Mato Grosso do Sul, está em estado de calamidade pública desde 21 de novembro, quando a chuva forte agravou os alagamentos na cidade."
-    },
-    {
-     "titulo": "Por que Porto Murtinho alaga mesmo cercada por um dique?",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/por-que-porto-murtinho-alaga-mesmo-cercada-por-um-dique",
-     "publicado_rss": "2026-12-10T18:24:00+00:00",
-     "visto_em": "2026-12-10T16:00:05-03:00",
-     "evidencia": "Em 7 de dezembro, novos alagamentos voltaram a tirar famílias de casa."
-    },
-    {
-     "titulo": "Chuva de até 250 mm no Paraguai coloca Porto Murtinho em novo alerta",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/10/chuva-de-ate-250-mm-no-paraguai-coloca-porto-murtinho-em-novo-alerta.html",
-     "publicado_rss": "2026-12-10T16:55:00+00:00",
-     "visto_em": "2026-12-10T14:00:05-03:00",
-     "evidencia": "o nível do rio chegou a 5,89 metros nesta quinta-feira (10), elevação de 13 centímetros em relação a quarta-feira (9)"
-    },
-    {
-     "titulo": "Chuvas em MS deixam pacientes longe de casa e cidades em emergência sob alerta de dengue",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/saude/chuvas-ms-saude-pacientes-porto-murtinho-dengue-18-cidades/",
-     "publicado_rss": "2026-12-10T10:12:00+00:00",
-     "visto_em": "2026-12-10T07:30:05-03:00",
-     "evidencia": "Com a chuva, esse caminho ficou intransitável na quarta-feira (9), e Porto Murtinho ficou de novo sem acesso por terra."
-    },
-    {
-     "titulo": "Defesa Civil ensina a receber alerta por SMS e diz que Porto Murtinho está sob controle",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/videos/entrevista-teofilo-rafael-defesa-civil-ms-chuva-porto-murtinho-alerta-sms-40199/",
-     "publicado_rss": "2026-12-09T14:39:00+00:00",
-     "visto_em": "2026-12-09T12:00:08-03:00",
-     "evidencia": "Pela última atualização, são 16 municípios em situação de emergência, e acompanhamos cada um deles."
-    },
-    {
-     "titulo": "Governo Federal libera mais de R$ 256 mil para recuperar Porto Murtinho após estragos causados pelas chuvas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/google/amp/ms/mato-grosso-do-sul/noticia/2026/12/08/governo-federal-libera-mais-de-r-256-mil-para-recuperar-porto-murtinho-apos-estragos-causados-pelas-chuvas.ghtml",
-     "publicado_rss": "2026-12-08T19:15:19+00:00",
-     "visto_em": "2026-12-08T18:00:06-03:00",
-     "evidencia": "Porto Murtinho decretou estado de calamidade pública em 21 de novembro, depois que cerca de 40% da área urbana ficou alagada."
-    },
-    {
-     "titulo": "Governo Federal libera R$ 256 mil a Porto Murtinho em meio a caos após temporais",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/governo-federal-libera-r-256-mil-a-porto-murtinho-em-meio-a-caos-apos-temporais",
-     "publicado_rss": "2026-12-08T16:56:00+00:00",
-     "visto_em": "2026-12-08T15:00:07-03:00",
-     "evidencia": "As chuvas, que passaram de 200 milímetros em dois dias, alagaram cerca de 70% da área urbana, atingiram oito bairros e romperam trecho da BR-267 e danificaram o dique da cidade."
-    },
-    {
-     "titulo": "Governo Federal libera R$ 256 mil para ações emergenciais após temporais em Porto Murtinho",
-     "veiculo": "O Estado Online",
-     "url": "https://oestadoonline.com.br/cidades/governo-federal-libera-r-256-mil-para-acoes-emergenciais-apos-temporais-em-porto-murtinho/",
-     "publicado_rss": "2026-12-08T14:15:00+00:00",
-     "visto_em": "2026-12-08T12:30:06-03:00",
-     "evidencia": "Chuvas com acumulado de 150 milímetros provocaram novos pontos de inundação e deixaram famílias desalojadas."
-    },
-    {
-     "titulo": "Governo Federal libera R$ 256,7 mil para ações emergenciais em Porto Murtinho após temporal",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/governo-federal-libera-r-2567-mil-acoes-emergenciais-porto-murtinho-apos-temporal/",
-     "publicado_rss": "2026-12-08T09:31:00+00:00",
-     "visto_em": "2026-12-08T08:00:04-03:00",
-     "evidencia": "Governo Federal libera R$ 256,7 mil para ações emergenciais em Porto Murtinho após temporal"
-    },
-    {
-     "titulo": "Novos alagamentos deixam famílias desabrigadas em Porto Murtinho após chuva de 112 milímetros",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/07/porto-murtinho-novos-alagamentos-familias-desabrigadas/",
-     "publicado_rss": "2026-12-07T18:30:00+00:00",
-     "visto_em": "2026-12-07T16:00:06-03:00",
-     "evidencia": "Famílias já foram retiradas. Tem desabrigados, desalojados."
-    },
-    {
-     "titulo": "Com desvios alagados, Porto Murtinho pode permanecer sem acesso por até dois dias",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/desvios-alagados-porto-murtinho-pode-permanecer-sem-acesso-ate-dois-dias/",
-     "publicado_rss": "2026-12-07T17:30:00+00:00",
-     "visto_em": "2026-12-07T16:00:06-03:00",
-     "evidencia": "Com desvios alagados, Porto Murtinho pode permanecer sem acesso por até dois dias"
-    },
-    {
-     "titulo": "Chuvas ultrapassam 100 milímetros em sete cidades de MS e novos temporais estão previstos",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/07/ms-sete-municipios-chuva-acima-100-milimetros/",
-     "publicado_rss": "2026-12-07T18:00:00+00:00",
-     "visto_em": "2026-12-07T15:30:07-03:00",
-     "evidencia": "Novos alagamentos deixaram famílias desabrigadas e desalojadas durante a madrugada."
-    },
-    {
-     "titulo": "Porto Murtinho volta a ficar isolada e famílias desalojadas após 150 mm de chuva",
-     "veiculo": "Jornaldiadia",
-     "url": "https://jornaldiadia.com.br/porto-murtinho-volta-a-ficar-isolada-e-familias-desalojadas-apos-150-mm-de-chuva/",
-     "publicado_rss": "2026-12-07T18:24:12+00:00",
-     "visto_em": "2026-12-07T15:30:07-03:00",
-     "evidencia": "Chuvas com 150 mm (milímetros) acumulados alagaram vias na cidade e deixaram famílias desalojadas."
-    },
-    {
-     "titulo": "Jornal Midiamax. . Única rota de acesso a Porto Murtinho, as rodovias estaduais não pavimentadas MS-267 e MS-185 voltaram a ficar alagadas, isolando a cidade enquanto a BR-267 segue partida ao meio, na manhã desta segunda-feira (7). \n\nChuvas com 150 mm (milímetros) acumulados alagaram vias na cidade e deixaram famílias desalojadas.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #portomurtinho #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/%C3%BAnica-rota-de-acesso-a-porto-murtinho-as-rodovias-estaduais-n%C3%A3o-pavimentadas-ms-/29628472920117643/",
-     "publicado_rss": "2026-12-07T17:25:48+00:00",
-     "visto_em": "2026-12-07T15:00:07-03:00",
-     "evidencia": "Chuvas com 150 mm (milímetros) acumulados alagaram vias na cidade e deixaram famílias desalojadas."
-    },
-    {
-     "titulo": "Porto Murtinho tem novo episódio de chuva com mais de 120 mm em 72 horas",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/porto-murtinho-tem-novo-episodio-de-chuva-com-mais-de-120-mm-em-72-horas/",
-     "publicado_rss": "2026-12-07T15:47:59+00:00",
-     "visto_em": "2026-12-07T13:00:08-03:00",
-     "evidencia": "Segundo a estimativa meteorológica, foram pelo menos 120,6 milímetros nas últimas 72 horas."
-    },
-    {
-     "titulo": "Porto Murtinho volta a ter alagamentos após chuva de 120 mm; cidade segue em calamidade pública",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/07/porto-murtinho-volta-a-ter-alagamentos-apos-chuva-de-120-mm-cidade-segue-em-calamidade-publica.ghtml",
-     "publicado_rss": "2026-12-07T15:10:26+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "Durante a madrugada, algumas famílias precisaram ser retiradas desses locais."
-    },
-    {
-     "titulo": "Sete cidades de MS acumulam mais de 100 mm de chuva em 72 horas",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/sete-cidades-de-ms-acumulam-mais-de-100-mm-de-chuva-em-72-horas",
-     "publicado_rss": "2026-12-07T15:13:00+00:00",
-     "visto_em": "2026-12-07T12:30:05-03:00",
-     "evidencia": "Na madrugada desta segunda-feira, famílias voltaram a ficar desabrigadas e desalojadas, principalmente em razão dos alagamentos no bairro Salim Cafure e na Rua Carandá."
-    },
-    {
-     "titulo": "VÍDEO: Com 100 mm em uma noite, Porto Murtinho volta a alagar e tira famílias de casa",
-     "veiculo": "Jornal O Sul-Mato-Grossense",
-     "url": "https://osulmatogrossense.com.br/noticia/41037/video-com-100-mm-em-uma-noite-porto-murtinho-volta-a-alagar-e-tira-familias-de-casa",
-     "publicado_rss": "2026-12-07T14:01:53+00:00",
-     "visto_em": "2026-12-07T12:00:05-03:00",
-     "evidencia": "Tem desabrigados, desalojados"
-    },
-    {
-     "titulo": "Porto Murtinho volta a ficar isolada e famílias desalojadas após temporal",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/chuva-150-mm-volta-isolar-porto-murtinho-alaga-casas-deixa-familias-desalojadas/",
-     "publicado_rss": "2026-12-07T11:46:00+00:00",
-     "visto_em": "2026-12-07T10:30:05-03:00",
-     "evidencia": "Porto Murtinho volta a ficar isolada e famílias desalojadas após temporal"
-    },
-    {
-     "titulo": "Chuva forte volta a alagar Porto Murtinho e deixa novos desabrigados",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/07/chuva-forte-volta-a-alagar-porto-murtinho-e-deixa-novos-desabrigados.html",
-     "publicado_rss": "2026-12-07T12:25:00+00:00",
-     "visto_em": "2026-12-07T10:00:05-03:00",
-     "evidencia": "deixando novos desabrigados"
-    },
-    {
-     "titulo": "Chuva volta a castigar Porto Murtinho, que já está em calamidade e isolada",
-     "veiculo": "Campo Grande News",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGh0S1pZQWQtb3BaS3pqbzVHVkhPcnZFWFQwZkdTTTR2c3p2WE9PcjFYREJqdnhFVHBlZ001aFZJQ3YxN2IxRVMyeUZHNW94UWo1ODBDNVhzdVJxV0FiYXFONjNQcmVtS0pwa3BwXzJBNC1EeE4tU09uWnNhbHNlWGh0Z2t6WEpBMjBtYXEwWnM5ZUc0YlBzUmYyWXNkOTg3TW1aM3pNNTBCQmxEX1VwOEx2bEhXa0Z1RG5KVmpDQQ?oc=5",
-     "publicado_rss": "2026-12-07T11:41:00+00:00",
-     "visto_em": "2026-12-07T09:00:04-03:00",
-     "evidencia": "Chuva volta a castigar Porto Murtinho, que já está em calamidade e isolada"
-    },
-    {
-     "titulo": "Porto Murtinho busca R$ 30 milhões para ampliar drenagem após alagamentos em 40% da cidade",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/05/porto-murtinho-30-milhoes-obras-macrodrenagem/",
-     "publicado_rss": "2026-12-05T15:05:28+00:00",
-     "visto_em": "2026-12-05T12:30:06-03:00",
-     "evidencia": "A insuficiência dessa rede ficou evidente durante os temporais de novembro, quando o transbordamento do canal conhecido como Valetão atingiu oito bairros e comprometeu cerca de 40% da área urbana."
-    },
-    {
-     "titulo": "Comerciantes fazem baldeação de cargas para manter abastecimento de Murtinho",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/brasil/cidades/comerciantes-fazem-baldeacao-de-cargas-para-manter-abastecimento-de-murtinho",
-     "publicado_rss": "2026-12-05T13:57:00+00:00",
-     "visto_em": "2026-12-05T11:30:06-03:00",
-     "evidencia": "Com a principal ligação rodoviária de Porto Murtinho interditada, comerciantes do município estão recorrendo à baldeação de cargas, transferindo mercadorias entre veículos, para manter o abastecimento dos estabelecimentos."
-    },
-    {
-     "titulo": "Força-tarefa leva 400 cestas básicas e medicamentos a Porto Murtinho",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/forca-tarefa-leva-400-cestas-basicas-e-medicamentos-a-porto-murtinho",
-     "publicado_rss": "2026-12-04T21:35:00+00:00",
-     "visto_em": "2026-12-04T19:00:05-03:00",
-     "evidencia": "A mobilização ocorre após os temporais registrados no fim de novembro elevarem o nível do Rio Paraguai, alagarem bairros e destruírem vias de acesso."
-    },
-    {
-     "titulo": "Vídeo: Porto Murtinho recebe 400 cestas básicas para famílias afetadas pelas enchentes",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/video-porto-murtinho-recebe-400-cestas-basicas-para-familias-afetadas-pelas-enchentes/",
-     "publicado_rss": "2026-12-04T21:30:00+00:00",
-     "visto_em": "2026-12-04T19:00:05-03:00",
-     "evidencia": "A cidade teve 40% de sua área alagada e dezenas de familias desabrigadas, além disso, a rodovia federal BR-267, principal rota de acesso, teve um trecho desmoronado, deixando a cidade isolada."
-    },
-    {
-     "titulo": "Conab envia 400 cestas de alimentos para famílias atingidas pela enchente em Porto Murtinho",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/conab-400-cestas-alimentos-familias-enchente-porto-murtinho/",
-     "publicado_rss": "2026-12-04T17:25:19+00:00",
-     "visto_em": "2026-12-04T14:30:06-03:00",
-     "evidencia": "Porto Murtinho, na fronteira com o Paraguai, decretou calamidade depois que o acumulado de chuva passou de 400 milímetros entre 18 e 23 de novembro e alagou de 40% a 50% da área urbana."
-    },
-    {
-     "titulo": "Jornal Midiamax. . A prefeitura de Porto Murtinho, cidade isolada após o rompimento da BR-267 e o alagamento de 40% do município, pediu socorro de R$ 30 milhões ao Governo Federal. O recurso, solicitado por meio do PAC (Programa de Aceleração do Crescimento), custearia duas obras para evitar novas enchentes.\n\nA informação foi confirmada ao Jornal Midiamax pelo prefeito Nelson Cintra (PSDB). As obras ampliariam os canais de macrodrenagem da cidade. “Esses canais foram feitos há 30 anos, quando a cidade tinha 6 mil habitantes. Agora já tem 17 mil. Antes não tinha asfalto, agora tem”, justifica o mandatário.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/a-prefeitura-de-porto-murtinho-cidade-isolada-ap%C3%B3s-o-rompimento-da-br-267-e-o-al/2656247024864921/",
-     "publicado_rss": "2026-12-04T15:42:19+00:00",
-     "visto_em": "2026-12-04T13:00:05-03:00",
-     "evidencia": "A prefeitura de Porto Murtinho, cidade isolada após o rompimento da BR-267 e o alagamento de 40% do município, pediu socorro de R$ 30 milhões ao Governo Federal."
-    },
-    {
-     "titulo": "Porto Murtinho deve ficar sem decoração natalina devido à calamidade pública",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/porto-murtinho-deve-ficar-sem-decoracao-natalina-devido-a-calamidade-publica/",
-     "publicado_rss": "2026-12-04T13:38:23+00:00",
-     "visto_em": "2026-12-04T11:00:06-03:00",
-     "evidencia": "Famílias foram desalojadas e precisaram ser acolhidas pela Assistência Social."
-    },
-    {
-     "titulo": "Porto Murtinho pede socorro de R$ 30 milhões à União para impedir novos alagamentos",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/porto-murtinho-pede-socorro-r-30-milhoes-uniao-impedir-novos-alagamentos/",
-     "publicado_rss": "2026-12-04T12:14:00+00:00",
-     "visto_em": "2026-12-04T10:30:06-03:00",
-     "evidencia": "A prefeitura de Porto Murtinho, cidade isolada após o rompimento da BR-267 e o alagamento de 40% do município, pediu socorro de R$ 30 milhões ao Governo Federal."
-    },
-    {
-     "titulo": "Devastada pela chuva, Porto Murtinho pode ter decoração de Natal de R$ 433 mil suspensa",
-     "veiculo": "Primeira Página",
-     "url": "https://primeirapagina.com.br/politica/devastada-pela-chuva-porto-murtinho-pode-ter-decoracao-de-natal-de-r-433-mil-suspensa/",
-     "publicado_rss": "2026-12-04T10:44:18+00:00",
-     "visto_em": "2026-12-04T08:00:05-03:00",
-     "evidencia": "A cidade decretou situação de calamidade pública em razão dos estragos provocados pelo temporal."
-    },
-    {
-     "titulo": "Cidade isolada pelas chuvas em MS suspende licitação de R$ 433 mil para decoração de Natal",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/03/cidade-isolada-pelas-chuvas-em-ms-suspende-licitacao-de-r-433-mil-para-decoracao-de-natal.ghtml",
-     "publicado_rss": "2026-12-03T22:38:50+00:00",
-     "visto_em": "2026-12-03T20:30:04-03:00",
-     "evidencia": "situação de calamidade pública decretada no município após fortes chuvas provocarem alagamentos e obrigarem famílias a deixar suas casas"
-    },
-    {
-     "titulo": "Zeca articula envio de 400 cestas para famílias atingidas pelas enchentes em Murtinho",
-     "veiculo": "MS em Foco",
-     "url": "https://msemfoco.com.br/noticia/6514/zeca-articula-envio-de-400-cestas-para-familias-atingidas-pelas-enchentes-em-murtinho",
-     "publicado_rss": "2026-12-03T21:08:00+00:00",
-     "visto_em": "2026-12-03T19:30:04-03:00",
-     "evidencia": "A iniciativa foi resultado de uma articulação do deputado Zeca junto ao governo federal diante da situação de emergência em Porto Murtinho."
-    },
-    {
-     "titulo": "Enxurrada rompe desvio da BR-267 e adia reabertura em Porto Murtinho",
-     "veiculo": "Hoje Cidades",
-     "url": "https://hojecidades.com.br/br-267-porto-murtinho-enxurrada-rompe-desvio/",
-     "publicado_rss": "2026-12-03T12:32:25+00:00",
-     "visto_em": "2026-12-03T11:56:49-03:00",
-     "evidencia": "Uma enxurrada rompeu, na quarta-feira (2), o desvio provisório da BR-267 em Porto Murtinho, nas proximidades do km 624,3."
-    },
-    {
-     "titulo": "Chuva não dá trégua e destrói desvio recém-construído na BR-267 que daria acesso a cidade isolada em MS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/google/amp/ms/mato-grosso-do-sul/noticia/2026/12/02/chuva-nao-da-tregua-e-destroi-desvio-recem-construido-na-br-267-que-daria-acesso-a-cidade-isolada-em-ms.ghtml",
-     "publicado_rss": "2026-12-02T18:25:57+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Em Porto Murtinho, mais de 20 pessoas continuam desabrigadas, sem condições de retornar às próprias casas."
-    },
-    {
-     "titulo": "Porto Murtinho volta a ficar isolado após enxurrada destruir acesso emergencial pela BR-267",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/02/porto-murtinho-isolamento-enxurrada-destroi-acesso-br-267/",
-     "publicado_rss": "2026-12-03T00:22:37+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "A estrutura foi levada pelas águas por volta das 11h, justamente no dia em que seria liberada para o trânsito de caminhões e carretas."
-    },
-    {
-     "titulo": "DNIT e Exército estudam instalar ponte em Porto Murtinho após chuva romper desvio",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/dnit-exercito-estudam-instalar-ponte-porto-murtinho-apos-chuva-romper-desvio/",
-     "publicado_rss": "2026-12-03T11:18:00+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "Os temporais causaram alagamento em 40% da cidade, afetaram mais de 850 pessoas, com ao menos 90 famílias desalojadas e 21 pessoas acolhidas em abrigos municipais."
-    }
-   ]
-  },
-  {
    "id": "cf4c7c08dfd8",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -1828,77 +1915,6 @@
      "publicado_rss": "2026-12-18T19:09:00+00:00",
      "visto_em": "2026-12-18T16:30:07-03:00",
      "evidencia": "36 municípios decretaram emergência"
-    }
-   ]
-  },
-  {
-   "id": "9805fd582569",
-   "secao": "agua_barragens",
-   "tipo_evento": "barragem",
-   "titulo": "Barragem da UHE São João rompe em Ponta Porã (MS) e agrava cheia do Rio Dourados",
-   "resumo": "A barragem da UHE São João, em Ponta Porã, rompeu e agravou a cheia do Rio Dourados, que invadiu casas no distrito de Itahum, em Dourados, e deixou moradores ilhados. A Sanesul perdeu a estação de bombeamento e pediu economia de água; há desaparecidos e mais de 430 pessoas fora de casa nas enchentes no estado.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Dourados",
-   "uf": "MS",
-   "cod_ibge": "5003702",
-   "lat": -22.1449,
-   "lon": -54.8389,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Dourados",
-   "data_evento": "2026-12-21",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 2,
-    "desabrigados_ou_desalojados": 430,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": true,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "inundacao",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-22T19:30:06-03:00",
-   "atualizado_em": "2026-12-24T10:34:42-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "MPMS pede providências urgentes após rompimento de barragem",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/24/mpms-pede-providencias-urgentes-apos-rompimento-de-barragem.html",
-     "publicado_rss": "2026-12-24T13:15:00+00:00",
-     "visto_em": "2026-12-24T10:30:07-03:00",
-     "evidencia": "38 barragens em 19 municípios que decretaram emergência ou calamidade pública por causa das chuvas"
-    },
-    {
-     "titulo": "Alerta em MS: Rompimento em usina piora cheia do rio Dourados e deixa mais de 400 atingidos (veja o vídeo)",
-     "veiculo": "Jornal da Cidade Online",
-     "url": "https://www.jornaldacidadeonline.com.br/noticias/93355/alerta-em-ms-rompimento-em-usina-piora-cheia-do-rio-dourados-e-deixa-mais-de-400-atingidos",
-     "publicado_rss": "2026-12-23T19:17:00+00:00",
-     "visto_em": "2026-12-23T16:30:15-03:00",
-     "evidencia": "A Prefeitura de Ponta Porã informou que 415 pessoas foram atingidas pelas chuvas: 140 estão em alojamentos municipais, 130 buscaram abrigo com familiares e 145 recebem assistência sem deixar suas casas."
-    },
-    {
-     "titulo": "Rompimento de barragem agrava enchentes e deixa desaparecida em MS",
-     "veiculo": "Diário do Estado",
-     "url": "https://diariodoestadogo.com.br/rompimento-de-barragem-agrava-enchentes-e-deixa-desaparecida-em-ms/",
-     "publicado_rss": "2026-12-22T23:50:26+00:00",
-     "visto_em": "2026-12-22T21:00:07-03:00",
-     "evidencia": "A barragem da Usina Hidrelétrica São João, situada em Ponta Porã, rompeu na madrugada de segunda-feira, 21, contribuindo para o agravamento das enchentes no Rio Dourados."
-    },
-    {
-     "titulo": "Barragem de hidrelétrica rompe e agrava enchente do rio Dourados em MS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/22/barragem-de-hidreletrica-rompe-e-agrava-enchente-do-rio-dourados-em-ms.ghtml",
-     "publicado_rss": "2026-12-22T22:15:22+00:00",
-     "visto_em": "2026-12-22T19:30:06-03:00",
-     "evidencia": "A barragem da Usina Hidrelétrica São João, localizada em Ponta Porã, rompeu e agravou a situação de enchente do Rio Dourados."
     }
    ]
   },
@@ -6971,14 +6987,22 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-24T16:00:08-03:00",
-   "atualizado_em": "2026-12-24T18:33:42-03:00",
+   "atualizado_em": "2026-12-24T19:04:15-03:00",
    "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
+   "n_fontes": 5,
+   "n_veiculos": 5,
    "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
+   "com_evidencia": 5,
+   "com_texto": 5,
    "fontes": [
+    {
+     "titulo": "Sem água, moradores podem tomar banho em escola de SC no Natal",
+     "veiculo": "UOL Notícias",
+     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/sem-agua-moradores-podem-tomar-banho-em-escola-de-sc-no-natal.ghtm",
+     "publicado_rss": "2026-12-24T21:36:26+00:00",
+     "visto_em": "2026-12-24T19:00:08-03:00",
+     "evidencia": "O prefeito decretou situação de emergência no abastecimento nesta quinta."
+    },
     {
      "titulo": "Timbó decreta emergência por falta de água e abre escola para moradores tomarem banho no Natal",
      "veiculo": "TopElegance",
@@ -7042,16 +7066,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-24T18:33:33-03:00",
+   "atualizado_em": "2026-12-24T19:03:56-03:00",
    "outros_locais": [
     "Caarapó"
    ],
-   "n_fontes": 222,
+   "n_fontes": 223,
    "n_veiculos": 82,
    "fonte_unica": false,
-   "com_evidencia": 222,
-   "com_texto": 144,
+   "com_evidencia": 223,
+   "com_texto": 145,
    "fontes": [
+    {
+     "titulo": "Com 43 cidades em emergência, 24 ainda não têm reconhecimento federal em MS",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/com-43-cidades-em-emergencia-24-ainda-nao-tem-reconhecimento-federal-em-ms",
+     "publicado_rss": "2026-12-24T21:45:00+00:00",
+     "visto_em": "2026-12-24T19:00:08-03:00",
+     "evidencia": "Mato Grosso do Sul tem 43 municípios com decretos de situação de emergência ou calamidade pública em razão dos desastres provocados pelas chuvas"
+    },
     {
      "titulo": "MP cobra medidas urgentes para 38 barragens em áreas afetadas pelas chuvas em MS",
      "veiculo": "G1",
@@ -17486,6 +17518,116 @@
    ]
   },
   {
+   "id": "d03d8447849d",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água atinge inúmeros bairros de Botucatu (SP) e Prefeitura aciona Sabesp na Justiça",
+   "resumo": "Moradores de vários bairros de Botucatu ficaram sem água em 24/12, com relatos de água escura nas torneiras. A Sabesp cita ocorrência no sistema e prevê normalização à tarde, e a Prefeitura ingressa com ação judicial contra a concessionária.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Botucatu",
+   "uf": "SP",
+   "cod_ibge": "3507506",
+   "lat": -22.8634,
+   "lon": -48.4683,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-24",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-24T12:30:06-03:00",
+   "atualizado_em": "2026-12-24T19:04:19-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Calor sufocante e Natal sem água: Prefeitura de Botucatu aciona Sabesp na Justiça",
+     "veiculo": "Acontece Botucatu",
+     "url": "https://acontecebotucatu.com.br/geral/calor-sufocante-e-natal-sem-agua-prefeitura-de-botucatu-aciona-sabesp-na-justica/",
+     "publicado_rss": "2026-12-24T21:21:00+00:00",
+     "visto_em": "2026-12-24T19:00:08-03:00",
+     "evidencia": "Com inúmeros bairros da cidade sem abastecimento na véspera de Natal, prefeito Fábio Leite cobra providências urgentes e critica a concessionária"
+    },
+    {
+     "titulo": "debotuca: Moradores relatam falta de água em Botucatu na véspera de Natal",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/botucatu/noticias/3027502/botucatu/2026/12/moradores-relatam-falta-de-agua-em-botucatu-na-vespera-de-natal",
+     "publicado_rss": "2026-12-24T17:25:39+00:00",
+     "visto_em": "2026-12-24T14:30:07-03:00",
+     "evidencia": "Moradores de Botucatu relatam falta de água nesta quinta-feira (24), véspera de Natal."
+    },
+    {
+     "titulo": "Falta de água atinge diferentes bairros de Botucatu e gera reclamações em meio ao forte calor na véspera de Natal",
+     "veiculo": "Acontece Botucatu",
+     "url": "https://acontecebotucatu.com.br/cidade/falta-de-agua-atinge-diferentes-bairros-de-botucatu-e-gera-reclamacoes-em-meio-ao-forte-calor-na-vespera-de-natal/",
+     "publicado_rss": "2026-12-24T15:10:53+00:00",
+     "visto_em": "2026-12-24T12:30:06-03:00",
+     "evidencia": "Segundo leitores do Acontece Botucatu, imóveis da região estão sem abastecimento desde as 8 horas da manhã."
+    }
+   ]
+  },
+  {
+   "id": "a205e4c24414",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água atinge bairros de Paranaguá (PR) há três dias",
+   "resumo": "Moradores dos bairros Alexandra, Santos Dumont, São Vicente e Emboguaçu relatam falta de água nos últimos três dias, com baixa pressão recorrente na rede. A prefeitura notificou a Paranaguá Saneamento em 24/12 e deu 24 horas para apresentar relatório com as causas e a previsão de normalização.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Paranaguá",
+   "uf": "PR",
+   "cod_ibge": "4118204",
+   "lat": -25.5272,
+   "lon": -48.5177,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-24",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-24T19:00:08-03:00",
+   "atualizado_em": "2026-12-24T19:04:11-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Prefeitura cobra solução para falta de água e avança na extinção do contrato com a Paranaguá Saneamento",
+     "veiculo": "Prefeitura de Paranaguá",
+     "url": "https://www.paranagua.pr.gov.br/noticias/noticia6534.html",
+     "publicado_rss": "2026-12-24T21:33:22+00:00",
+     "visto_em": "2026-12-24T19:00:08-03:00",
+     "evidencia": "Nos últimos três dias, foram registradas reclamações de falta de água nos bairros Alexandra, Santos Dumont, São Vicente e Emboguaçu."
+    }
+   ]
+  },
+  {
    "id": "bef67b20d319",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -22728,212 +22870,6 @@
    ]
   },
   {
-   "id": "432f341a7f48",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva torrencial alaga ruas e rios transbordam em Borrazópolis (PR)",
-   "resumo": "A chuva torrencial de 19/12 provocou alagamentos na região do Lago Municipal e em outros pontos de Borrazópolis, além do transbordamento do Rio Cambutinha. A enxurrada deixou barro e pedras sobre a pista perto da ponte do Rio Bom, e o trecho do Bairro Lajeadão chegou a ser interditado.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Borrazópolis",
-   "uf": "PR",
-   "cod_ibge": "4103305",
-   "lat": -23.9392,
-   "lon": -51.592,
-   "localizacao": "município",
-   "corpo_hidrico": "Lago Municipal",
-   "data_evento": "2026-12-19",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "calamidade_publica",
-    "rompimento_de_barragem": true,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-19T08:00:05-03:00",
-   "atualizado_em": "2026-12-21T18:35:40-03:00",
-   "outros_locais": null,
-   "n_fontes": 13,
-   "n_veiculos": 7,
-   "fonte_unica": false,
-   "com_evidencia": 13,
-   "com_texto": 12,
-   "fontes": [
-    {
-     "titulo": "Chuvas destroem pontes, condenam estradas e deixam famílias ilhadas em Borrazópolis; veja vídeos",
-     "veiculo": "Banda B",
-     "url": "https://www.bandab.com.br/noticias-parana/chuvas-destroem-pontes-condenam-estradas-deixam-familias-ilhadas-borrazopolis/",
-     "publicado_rss": "2026-12-21T20:48:00+00:00",
-     "visto_em": "2026-12-21T18:30:07-03:00",
-     "evidencia": "A força da água também provocou o rompimento da represa Galvão, que espalhou água e lama pela região."
-    },
-    {
-     "titulo": "DER/PR libera tráfego em cinco trechos de rodovias no Norte do Paraná: PR-466, PR-650 e PR-082 voltam a ter fluxo nos dois sentidos",
-     "veiculo": "Folha de Curitiba",
-     "url": "https://folhadecuritiba.com.br/der-pr-libera-trafego-cinco-trechos-rodovias-norte/",
-     "publicado_rss": "2026-12-20T21:47:00+00:00",
-     "visto_em": "2026-12-20T19:00:07-03:00",
-     "evidencia": "Os trechos haviam sido interditados no sábado (19), após o transbordamento dos rios Guaimbê, Bom e Lajeado e de córregos da região"
-    },
-    {
-     "titulo": "Ponte entre Borrazópolis e Kaloré aguarda vistoria após cheia de rio",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/vale-do-ivai/ponte-entre-borrazopolis-e-kalore-aguarda-vistoria-apos-cheia-de-rio-1183938",
-     "publicado_rss": "2026-12-20T12:36:59+00:00",
-     "visto_em": "2026-12-20T10:00:08-03:00",
-     "evidencia": "Ponte entre Borrazópolis e Kaloré aguarda vistoria após cheia de rio"
-    },
-    {
-     "titulo": "PRE confirma interdição da ponte entre Borrazópolis e Kaloré",
-     "veiculo": "Nova Era News",
-     "url": "https://novaeranews.com.br/pre-confirma-interdicao-da-ponte-entre-borrazopolis-e-kalore/",
-     "publicado_rss": "2026-12-19T21:59:00+00:00",
-     "visto_em": "2026-12-19T19:30:06-03:00",
-     "evidencia": "em decorrência do transbordamento do Rio Bom, a ponte que interliga os municípios de Borrazópolis e Kaloré foi temporariamente interditada neste sábado (19)."
-    },
-    {
-     "titulo": "Polícia Rodoviária confirmou interdição da ponte entre Borrazópolis e Rio Bom",
-     "veiculo": "blog do berimbau",
-     "url": "https://blogdoberimbau.com/policia-rodoviaria-confirmou-interdicao-da-ponte-entre-borrazopolis-e-rio-bom/",
-     "publicado_rss": "2026-12-19T21:53:30+00:00",
-     "visto_em": "2026-12-19T19:00:06-03:00",
-     "evidencia": "A Polícia Rodoviária Estadual (PRE) informou que, em decorrência do transbordamento do Rio Bom, a ponte que interliga os municípios de Borrazópolis e Kaloré foi temporariamente interditada neste sábado, dia 19 de dezembro de 2026."
-    },
-    {
-     "titulo": "Chuva torrencial bloqueia passagem na ponte do Rio Bom entre Borrazópolis e Kaloré",
-     "veiculo": "Jornal Repórter do Vale",
-     "url": "https://jornalreporterdovale.com/chuva-torrencial-bloqueia-passagem-na-ponte-do-rio-bom-entre-borrazopolis-e-kalore/",
-     "publicado_rss": "2026-12-19T16:36:58+00:00",
-     "visto_em": "2026-12-19T14:00:06-03:00",
-     "evidencia": "A enxurrada arrastou uma grande quantidade de água, barro e pedras, que se acumularam na cabeceira e sobre a ponte, comprometendo as condições de tráfego no trecho."
-    },
-    {
-     "titulo": "Ruas ficam alagadas e estrada é bloqueada após chuva forte atingir Borrazópolis; vídeo mostra estragos",
-     "veiculo": "Banda B",
-     "url": "https://www.bandab.com.br/noticias-parana/ruas-ficam-alagadas-estrada-bloqueada-apos-chuva-forte-atingir-borrazopolis-video-mostra-estragos/",
-     "publicado_rss": "2026-12-19T15:28:00+00:00",
-     "visto_em": "2026-12-19T13:00:06-03:00",
-     "evidencia": "Uma chuva forte provocou alagamentos e diversos transtornos em Borrazópolis, no Norte do Paraná, durante a madrugada deste sábado (19)."
-    },
-    {
-     "titulo": "Ponte entre Borrazópolis e Kaloré segue bloqueada pelo Rio Bom",
-     "veiculo": "Nova Era News",
-     "url": "https://novaeranews.com.br/ponte-entre-borrazopolis-e-kalore-segue-bloqueada-pelo-rio-bom/",
-     "publicado_rss": "2026-12-19T15:07:00+00:00",
-     "visto_em": "2026-12-19T12:30:06-03:00",
-     "evidencia": "Chuvas torrenciais registradas desde a madrugada deste sábado (19) provocaram o transbordamento do Rio Bom, impedindo o tráfego de veículos na ponte que liga Borrazópolis e Kaloré."
-    },
-    {
-     "titulo": "Força da água impressiona e provoca transbordamento do Rio Cambutinha entre Borrazópolis e Novo Itacolomi",
-     "veiculo": "Nova Era News",
-     "url": "https://novaeranews.com.br/forca-da-agua-impressiona-e-provoca-transbordamento-do-rio-cambutinha-entre-borrazopolis-e-novo-itacolomi/",
-     "publicado_rss": "2026-12-19T14:16:00+00:00",
-     "visto_em": "2026-12-19T11:30:07-03:00",
-     "evidencia": "As fortes chuvas registradas neste sábado (19) provocaram o transbordamento do Rio Cambutinha, na região do Bairro Ponte Preta, entre Borrazópolis e Novo Itacolomi, próximo à entrada do sítio do Graneiro, às margens da PR-170."
-    },
-    {
-     "titulo": "Entre Borrazópolis e Novo Itacolomi veja o que a força da água provocou no “Rio Cambutinha”",
-     "veiculo": "blog do berimbau",
-     "url": "https://blogdoberimbau.com/entre-borrazopolis-e-novo-itacolomi-veja-o-que-a-forca-da-agua-provocou-no-rio-cambutinha/",
-     "publicado_rss": "2026-12-19T13:33:39+00:00",
-     "visto_em": "2026-12-19T11:00:07-03:00",
-     "evidencia": "Embora o transbordamento não tenha provocado a interdição da PR-170, houve acúmulo de barro sobre a pista."
-    },
-    {
-     "titulo": "Chuva transborda rio e causa deslizamentos entre Borrazópolis e Novo Itacolomi",
-     "veiculo": "Nova Era News",
-     "url": "https://novaeranews.com.br/chuva-transborda-rio-e-causa-deslizamentos-entre-borrazopolis-e-novo-itacolomi/",
-     "publicado_rss": "2026-12-19T13:58:00+00:00",
-     "visto_em": "2026-12-19T11:00:07-03:00",
-     "evidencia": "Chuvas torrenciais provocaram o transbordamento do Rio Cambutinha, na divisa entre Borrazópolis e Novo Itacolomi, neste sábado (19 de dezembro de 2026)."
-    },
-    {
-     "titulo": "Chuva torrencial volta a comprometer passagem pela ponte entre Borrazópolis e Kaloré",
-     "veiculo": "Cambira Notícias",
-     "url": "https://cambiranoticias.com.br/chuva-torrencial-volta-a-comprometer-passagem-pela-ponte-entre-borrazopolis-e-kalore/",
-     "publicado_rss": "2026-12-19T12:37:56+00:00",
-     "visto_em": "2026-12-19T10:30:06-03:00",
-     "evidencia": "Com a força da enxurrada, um grande volume de água, barro e pedras foi arrastado para a cabeceira e sobre a ponte, impossibilitando a passagem de veículos naquele momento."
-    },
-    {
-     "titulo": "BORRAZÓPOLIS – Chuva torrencial provoca alagamentos na região do Lago Municipal e Bairro Lajeadão",
-     "veiculo": "blog do berimbau",
-     "url": "https://blogdoberimbau.com/borrazopolis-chuva-torrencial-provoca-alagamentos-na-regiao-do-lago-municipal-e-bairro-lajeadao/",
-     "publicado_rss": "2026-12-19T10:48:02+00:00",
-     "visto_em": "2026-12-19T08:00:05-03:00",
-     "evidencia": "A chuva torrencial que atingiu Borrazópolis na madrugada deste sábado, dia 19 de dezembro de 2026, provocou alagamentos em diversos pontos da cidade, principalmente na região do Lago Municipal."
-    }
-   ]
-  },
-  {
-   "id": "b3f36b06b7f2",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga ruas e derruba árvores em Uberlândia (MG)",
-   "resumo": "Chuva forte alagou ruas e avenidas de Uberlândia e derrubou árvores, com Pampulha, Santa Mônica e Tibery entre os bairros mais atingidos. A Defesa Civil emitiu alerta amarelo e o Inmet, aviso de tempestade para o Triângulo Mineiro.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Uberlândia",
-   "uf": "MG",
-   "cod_ibge": "3170206",
-   "lat": -19.0278,
-   "lon": -48.3317,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-21",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-21T10:30:07-03:00",
-   "atualizado_em": "2026-12-21T18:34:35-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Chuva forte provoca alagamentos e queda de árvores em Uberlândia",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/triangulo-mineiro/mg1-uberlandia/video/chuva-forte-provoca-alagamentos-e-queda-de-arvores-em-uberlandia-15353740.ghtml",
-     "publicado_rss": "2026-12-21T18:47:51+00:00",
-     "visto_em": "2026-12-21T18:30:07-03:00",
-     "evidencia": "Chuva forte provoca alagamentos e queda de árvores em Uberlândia G1"
-    },
-    {
-     "titulo": "VÍDEO: Temporal provoca alagamentos e quedas de árvores em Uberlândia",
-     "veiculo": "Diário de Uberlândia",
-     "url": "https://diariodeuberlandia.com.br/noticia/42168/video-temporal-provoca-alagamentos-e-quedas-de-arvores-em-uberlandia",
-     "publicado_rss": "2026-12-21T13:00:00+00:00",
-     "visto_em": "2026-12-21T11:30:06-03:00",
-     "evidencia": "A chuva que atingiu Uberlândia na tarde deste domingo (20) provocou pontos de alagamento na cidade."
-    },
-    {
-     "titulo": "Temporal e alagamentos: chuva forte alaga ruas e derruba árvores em Uberlândia",
-     "veiculo": "V9 Vitoriosa",
-     "url": "https://v9vitoriosa.com.br/temporal-e-alagamentos-chuva-forte-alaga-ruas-e-derruba-arvores-em-uberlandia",
-     "publicado_rss": "2026-12-21T13:12:03+00:00",
-     "visto_em": "2026-12-21T10:30:07-03:00",
-     "evidencia": "Ruas e avenidas de Uberlândia ficaram tomadas pela água durante um temporal."
-    }
-   ]
-  },
-  {
    "id": "bf3b2aa8ecfb",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -25527,6 +25463,19 @@
   "nome": "ANA na mídia",
   "dias": 7,
   "itens": [
+   {
+    "data": "2026-12-24T21:35:38+00:00",
+    "titulo": "AGUIARNÓPOLIS: Barcos encalham e bancos de areia aparecem no Rio Tocantins após redução do nível da água",
+    "resumo": "A ANA divulgou dados do Monitor de Secas indicando seca fraca no norte do Tocantins desde janeiro de 2026 e explicou o alcance do monitoramento.",
+    "fontes": [
+     {
+      "titulo": "AGUIARNÓPOLIS: Barcos encalham e bancos de areia aparecem no Rio Tocantins após redução do nível da água",
+      "veiculo": "Bico 24 Horas",
+      "url": "https://bico24horas.com.br/bico-do-papagaio/aguiarnopolis-barcos-encalham-e-bancos-de-areia-aparecem-no-rio-tocantins-apos-reducao-do-nivel-da-agua/",
+      "visto_em": "2026-12-24T19:00:08-03:00"
+     }
+    ]
+   },
    {
     "data": "2026-12-24T16:51:00+00:00",
     "titulo": "Moradores denunciam falta de água em Ponta de Pedras, no Marajó",
@@ -28572,44 +28521,44 @@
  "contagem": {
   "publicados": 178,
   "em_acompanhamento": 13,
-  "aguardando": 51
+  "aguardando": 50
  },
  "rodada": {
-  "ultima_rodada": "2026-12-24T18:30:10-03:00",
+  "ultima_rodada": "2026-12-24T19:00:08-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 103,
-   "itens_unicos": 75,
+   "itens_brutos": 98,
+   "itens_unicos": 77,
    "completa": true,
-   "novos": 18,
-   "descartes_filtro": 0
+   "novos": 25,
+   "descartes_filtro": 4
   },
   "triagem": {
    "executada": true,
-   "na_fila": 18,
-   "passaram_passo1": 15,
-   "lidas_passo2": 15,
-   "eventos_extraidos": 9,
-   "eventos_decididos": 4,
-   "fora_do_lote": 0,
-   "espera_lote_s": 109,
+   "na_fila": 25,
+   "passaram_passo1": 13,
+   "lidas_passo2": 13,
+   "eventos_extraidos": 12,
+   "eventos_decididos": 5,
+   "fora_do_lote": 1,
+   "espera_lote_s": 54,
    "pendentes": 0,
-   "ana_na_midia": 0,
+   "ana_na_midia": 1,
    "caso": 0,
-   "custo_rodada_usd": 0.030488,
-   "chamadas": 20,
+   "custo_rodada_usd": 0.062855,
+   "chamadas": 21,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.008065,
-    "claude-sonnet-5-5": 0.022423
+    "claude-haiku-5-5": 0.008732,
+    "claude-sonnet-5-5": 0.054123
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.5487,
-  "mes_usd": 24.7439,
+  "hoje_usd": 0.6115,
+  "mes_usd": 24.8067,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
