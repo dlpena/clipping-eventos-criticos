@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T08:05:52-03:00",
+ "gerado_em": "2026-12-24T08:34:12-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-23T07:00:05-03:00",
-   "atualizado_em": "2026-12-24T08:04:13-03:00",
+   "atualizado_em": "2026-12-24T08:33:54-03:00",
    "outros_locais": null,
-   "n_fontes": 38,
-   "n_veiculos": 29,
+   "n_fontes": 39,
+   "n_veiculos": 30,
    "fonte_unica": false,
-   "com_evidencia": 38,
-   "com_texto": 33,
+   "com_evidencia": 39,
+   "com_texto": 34,
    "fontes": [
+    {
+     "titulo": "Sobe para três o número de mortos em deslizamento em Franco da Rocha",
+     "veiculo": "nn1.com.br",
+     "url": "https://nn1.com.br/2026/12/24/sobe-para-tres-o-numero-de-mortos-em-deslizamento-em-franco-da-rocha",
+     "publicado_rss": "2026-12-24T11:20:00+00:00",
+     "visto_em": "2026-12-24T08:30:06-03:00",
+     "evidencia": "Subiu para três o número de mortos no deslizamento de terra que derrubou um sobrado de três andares em Franco da Rocha, na Grande São Paulo."
+    },
     {
      "titulo": "Desabamento em Franco da Rocha deixa três mortos confirmados",
      "veiculo": "Diário do Estado",
@@ -347,6 +355,53 @@
      "publicado_rss": "2026-12-23T09:23:51+00:00",
      "visto_em": "2026-12-23T07:00:05-03:00",
      "evidencia": "Bombeiros procuram por vítimas após deslizamento de terra em Franco da Rocha, Grande SP"
+    }
+   ]
+  },
+  {
+   "id": "83a3f6a8ba6c",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Enchentes atingem 65 municípios de MS e deixam dois mortos e 976 desalojados",
+   "resumo": "As enchentes atingiram 65 dos 79 municípios de Mato Grosso do Sul, com duas mortes confirmadas em 23/12, mais de 976 desalojados e 44 bloqueios em rodovias. O governo apura se danos parciais em duas barragens de Ponta Porã, no Rio São João, agravaram a cheia do Rio Dourados.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Mato Grosso do Sul (65 municípios)",
+   "uf": "MS",
+   "cod_ibge": null,
+   "lat": -21.1878,
+   "lon": -54.4729,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Rio Dourados",
+   "data_evento": "2026-12-23",
+   "indicadores": {
+    "mortes": 2,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 976,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-24T08:30:06-03:00",
+   "atualizado_em": "2026-12-24T08:33:50-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Enchentes atingem 65 cidades de Mato Grosso do Sul, deixam dois mortos e quase mil desalojados",
+     "veiculo": "Folha de Curitiba",
+     "url": "https://folhadecuritiba.com.br/enchentes-mato-grosso-do-sul-65-cidades-dois-mortos/",
+     "publicado_rss": "2026-12-24T11:15:33+00:00",
+     "visto_em": "2026-12-24T08:30:06-03:00",
+     "evidencia": "As duas mortes foram confirmadas na quarta-feira (23)."
     }
    ]
   },
@@ -6577,61 +6632,6 @@
    ]
   },
   {
-   "id": "85d805bd3726",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Rompimento de adutora deixa Macacos (Nova Lima) e bairros de BH sem água",
-   "resumo": "Desde 20/12, o rompimento de uma adutora deixa moradores de Macacos, em Nova Lima, sem água, e a Copasa diz que mais de 50 bairros de Nova Lima e Belo Horizonte podem ser afetados. O prazo de reparo foi prorrogado e a normalização gradativa está prevista para a tarde de 24/12.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Nova Lima",
-   "uf": "MG",
-   "cod_ibge": "3144805",
-   "lat": -20.0741,
-   "lon": -43.904,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-20",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-23T19:30:06-03:00",
-   "atualizado_em": "2026-12-24T07:34:11-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Moradores de Macacos enfrentam falta de água a três dias do Natal",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/com-falta-de-agua-ha-tres-dias-moradores-de-macacos-temem-passar-natal-sem-abastecimento/",
-     "publicado_rss": "2026-12-24T05:17:57+00:00",
-     "visto_em": "2026-12-24T07:00:06-03:00",
-     "evidencia": "A Copasa informou que a normalização do serviço deve ocorrer gradativamente ao longo da tarde de quinta-feira (24/12), afetando mais de 50 bairros na cidade e na capital mineira."
-    },
-    {
-     "titulo": "Com falta de água há três dias, moradores de Macacos temem passar Natal sem abastecimento",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/23/com-falta-de-agua-ha-tres-dias-moradores-de-macacos-temem-passar-natal-sem-abastecimento",
-     "publicado_rss": "2026-12-23T22:16:39+00:00",
-     "visto_em": "2026-12-23T19:30:06-03:00",
-     "evidencia": "Eles sofrem com torneiras vazias desde o último domingo (20/12), após o rompimento de uma adutora responsável pelo abastecimento da região."
-    }
-   ]
-  },
-  {
    "id": "ee79728274ca",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -6660,14 +6660,22 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-15T17:30:05-03:00",
-   "atualizado_em": "2026-12-24T07:33:48-03:00",
+   "atualizado_em": "2026-12-24T08:33:59-03:00",
    "outros_locais": [],
-   "n_fontes": 25,
-   "n_veiculos": 20,
+   "n_fontes": 26,
+   "n_veiculos": 21,
    "fonte_unica": false,
-   "com_evidencia": 25,
-   "com_texto": 24,
+   "com_evidencia": 26,
+   "com_texto": 25,
    "fontes": [
+    {
+     "titulo": "Chuvas deixam duas pessoas mortas, 976 fora de casa e colocam 43 municípios de MS em emergência",
+     "veiculo": "Aquidauana Notícias",
+     "url": "https://aquidauananoticias.com.br/?p=28888",
+     "publicado_rss": "2026-12-24T11:07:42+00:00",
+     "visto_em": "2026-12-24T08:30:06-03:00",
+     "evidencia": "As vítimas fatais são Elza Maria Vieira e Anderson Soares de Freitas, conhecido como Totó."
+    },
     {
      "titulo": "Chuvas atingem 65 municípios de MS, deixam dois mortos e quase mil pessoas fora de casa",
      "veiculo": "O Jacaré",
@@ -6867,6 +6875,302 @@
      "publicado_rss": "2026-12-15T19:36:00+00:00",
      "visto_em": "2026-12-15T17:30:05-03:00",
      "evidencia": "Nesta terça-feira, o governador Eduardo Riedel (PP) decretou situação de emergência nas áreas urbanas e rurais do Estado atingidas pelas chuvas extremas registradas nos últimos meses."
+    }
+   ]
+  },
+  {
+   "id": "5c6da85d5369",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuvas alagam bairros de Guarulhos e deixam desalojados em SP",
+   "resumo": "Chuvas desde quarta (16) causaram alagamentos e deslizamentos em Guarulhos, onde cerca de 20 famílias (80 pessoas) ficaram desalojadas. A Defesa Civil estadual contabiliza 2.094 desalojados e 49 desabrigados no estado até a manhã de quinta (17).",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Guarulhos",
+   "uf": "SP",
+   "cod_ibge": "3518800",
+   "lat": -23.4027,
+   "lon": -46.4549,
+   "localizacao": "município",
+   "corpo_hidrico": "rio",
+   "data_evento": "2026-12-14",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 2094,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-15T09:30:06-03:00",
+   "atualizado_em": "2026-12-24T08:33:31-03:00",
+   "outros_locais": [
+    "Suzano"
+   ],
+   "n_fontes": 25,
+   "n_veiculos": 16,
+   "fonte_unica": false,
+   "com_evidencia": 25,
+   "com_texto": 21,
+   "fontes": [
+    {
+     "titulo": "Sabesp distribui 10 mil cestas a vítimas das enchentes",
+     "veiculo": "Portal ABC do ABC",
+     "url": "https://www.abcdoabc.com.br/sabesp-distribui-cestas-vitimas-enchentes/",
+     "publicado_rss": "2026-12-24T11:18:55+00:00",
+     "visto_em": "2026-12-24T08:30:06-03:00",
+     "evidencia": "a companhia realizou a distribuição de cerca de 10 mil cestas de Natal às famílias atingidas pelas enchentes em Suzano, Itaquaquecetuba e no Jardim Pantanal, na zona leste da capital."
+    },
+    {
+     "titulo": "Tarcísio diz ser humildade reconhecer dificuldades em São Paulo com as enchentes",
+     "veiculo": "Novo Momento",
+     "url": "https://novomomento.com.br/tarcisio-diz-humildade-reconhecer-dificuldades/",
+     "publicado_rss": "2026-12-23T09:40:15+00:00",
+     "visto_em": "2026-12-23T07:00:05-03:00",
+     "evidencia": "Apesar dos investimentos milionários, famílias continuam perdendo móveis, deixando suas casas e contabilizando prejuízos a cada nova enchente."
+    },
+    {
+     "titulo": "Sabesp mobiliza caminhões e bombas para ajudar municípios do Alto Tietê afetados pelas chuvas",
+     "veiculo": "Click Guarulhos",
+     "url": "https://www.clickguarulhos.com.br/2026/12/22/sabesp-mobiliza-caminhoes-e-bombas-para-ajudar-municipios-do-alto-tiete-afetados-pelas-chuvas/",
+     "publicado_rss": "2026-12-22T15:29:00+00:00",
+     "visto_em": "2026-12-22T13:00:05-03:00",
+     "evidencia": "Sabesp mobilizou equipes, caminhões de sucção e bombas de drenagem para auxiliar municípios do Alto Tietê atingidos pelas fortes chuvas."
+    },
+    {
+     "titulo": "Governo de SP explica por que Barragem da Penha não causa alagamentos no Alto Tietê",
+     "veiculo": "MT HOJE",
+     "url": "https://www.mthoje.com.br/geral/id-754048/governo_de_sp_explica_por_que_barragem_da_penha_nao_causa_alagamentos_no_alto_tiete",
+     "publicado_rss": "2026-12-20T00:10:11+00:00",
+     "visto_em": "2026-12-19T22:00:07-03:00",
+     "evidencia": "visitar abrigos que recebem famílias desalojadas"
+    },
+    {
+     "titulo": "O desafio de combater as enchentes",
+     "veiculo": "Diário de Suzano",
+     "url": "https://www.diariodesuzano.com.br/destaque/2026/12/19/o-desafio-de-combater-as-enchentes.html",
+     "publicado_rss": "2026-12-19T08:00:00+00:00",
+     "visto_em": "2026-12-19T07:00:07-03:00",
+     "evidencia": "Em Suzano, Vila Maluf e Parque Maria Helena são os bairros mais prejudicados."
+    },
+    {
+     "titulo": "Governo de SP amplia ajuda humanitária com geladeiras e fogões para mais famílias afetadas no Alto Tietê",
+     "veiculo": "Diário de Suzano",
+     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/18/governo-de-sp-amplia-ajuda-humanitaria-com-geladeiras-e-fogoes-para-mais-familias-afetadas-no-alto-tiete.html",
+     "publicado_rss": "2026-12-18T23:36:00+00:00",
+     "visto_em": "2026-12-18T21:00:05-03:00",
+     "evidencia": "O governador anunciou ainda a extensão da ajuda financeira de R$ 1 mil para cada família desabrigada."
+    },
+    {
+     "titulo": "Imóveis atingidos por alagamentos em Suzano terão isenção de IPTU em 2027",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/18/imoveis-atingidos-por-alagamentos-em-suzano-terao-isencao-de-iptu-em-2027.ghtml",
+     "publicado_rss": "2026-12-18T22:58:04+00:00",
+     "visto_em": "2026-12-18T20:30:06-03:00",
+     "evidencia": "A Prefeitura de Suzano anunciou nesta sexta-feira (18) que vai isentar do pagamento do Imposto Predial e Territorial Urbano (IPTU) de 2027 as famílias de três bairros que tiveram prejuízos em seus imóveis por causa das chuvas dos últimos dias."
+    },
+    {
+     "titulo": "Pedro Ishi cobra medidas do Estado contra cheias em Suzano",
+     "veiculo": "Guarulhos Online",
+     "url": "https://www.guarulhosonline.com.br/pedro-ishi-cobra-medidas-contra-cheias-em-suzano/",
+     "publicado_rss": "2026-12-18T01:06:57+00:00",
+     "visto_em": "2026-12-18T07:00:05-03:00",
+     "evidencia": "Apesar de Suzano não registrar precipitações fortes nesta quinta-feira, o volume de água permanece estagnado nas áreas da várzea do rio Tietê."
+    },
+    {
+     "titulo": "Ishi participa de reunião com Estado para minimizar impactos das cheias do Rio Tietê em Suzano",
+     "veiculo": "Vanguarda Alto Tietê",
+     "url": "https://vanguardaaltotiete.com.br/ishi-participa-de-reuniao-com-estado-para-minimizar-impactos-das-cheias-do-rio-tiete-em-suzano/",
+     "publicado_rss": "2026-12-17T23:53:11+00:00",
+     "visto_em": "2026-12-17T22:30:03-03:00",
+     "evidencia": "Apesar de Suzano não ter registrado chuvas de grande intensidade nesta quinta-feira, o nível da água permanece o mesmo em áreas situadas na várzea do rio Tietê."
+    },
+    {
+     "titulo": "Alagamentos na Vila Any: moradores cobram soluções",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/17/alagamentos-vila-any-guarulhos-enchentes/",
+     "publicado_rss": "2026-12-17T23:30:29+00:00",
+     "visto_em": "2026-12-17T21:00:04-03:00",
+     "evidencia": "Em dezembro de 2026, um balanço divulgado sobre as chuvas em Guarulhos apontou 80 pessoas desalojadas em quatro regiões: Vila Any, Jardim Santo Afonso, Vila Aimoré e Vila das Palmeiras."
+    },
+    {
+     "titulo": "Depois do temporal, Guarulhos tira lixo de córregos e cadastra famílias atingidas",
+     "veiculo": "Guarulhos Todo Dia",
+     "url": "https://guarulhostododia.com.br/noticia/depois-do-temporal-guarulhos-tira-lixo-de-corregos-e-cadastra-familias-atingidas",
+     "publicado_rss": "2026-12-17T23:29:48+00:00",
+     "visto_em": "2026-12-17T21:00:04-03:00",
+     "evidencia": "Uma das maiores chuvas já registradas em Guarulhos deixou 80 pessoas desalojadas, segundo balanço da Defesa Civil do estado divulgado nesta quinta-feira (17)."
+    },
+    {
+     "titulo": "Suzano registra 200 mm de chuva e enfrenta ruas alagadas",
+     "veiculo": "Guarulhos Online",
+     "url": "https://www.guarulhosonline.com.br/suzano-registra-chuva-e-enfrenta-alagamentos/",
+     "publicado_rss": "2026-12-17T22:52:06+00:00",
+     "visto_em": "2026-12-17T20:30:03-03:00",
+     "evidencia": "Os vídeos revelam ruas completamente tomadas pela água, enquanto veículos e pedestres enfrentam grandes dificuldades para transitar."
+    },
+    {
+     "titulo": "Pedro Ishi busca providências do Estado para minimizar impactos das cheias do rio Tietê em Suzano",
+     "veiculo": "Diário de Suzano",
+     "url": "https://www.diariodesuzano.com.br/cidades/2026/12/17/pedro-ishi-busca-providencias-do-estado-para-minimizar-impactos-das-cheias-do-rio-tiete-em-suzano.html",
+     "publicado_rss": "2026-12-17T23:01:00+00:00",
+     "visto_em": "2026-12-17T20:30:03-03:00",
+     "evidencia": "Apesar de Suzano não ter registrado chuvas de grande intensidade nesta quinta-feira, o nível da água permanece o mesmo em áreas situadas na várzea do rio Tietê."
+    },
+    {
+     "titulo": "Alto Tietê abriga mais de 100 pessoas após transbordamento do rio",
+     "veiculo": "Guarulhos Online",
+     "url": "https://www.guarulhosonline.com.br/alto-tiete-abriga-mais-de-100-pessoas-apos-chuvas/",
+     "publicado_rss": "2026-12-17T19:06:24+00:00",
+     "visto_em": "2026-12-17T18:00:06-03:00",
+     "evidencia": "As cidades da região do Alto Tietê somaram 106 pessoas acolhidas em abrigos municipais nesta quinta-feira (17), em dezembro de 2026."
+    },
+    {
+     "titulo": "Chuvas deixam 80 desalojados em Guarulhos; obras do Baquirivu seguem sem conclusão",
+     "veiculo": "Gazeta News Guarulhos",
+     "url": "https://gazetanewsguarulhos.com.br/chuvas-deixam-80-desalojados-em-guarulhos-obras-do-baquirivu-seguem-sem-conclusa/",
+     "publicado_rss": "2026-12-17T18:03:56+00:00",
+     "visto_em": "2026-12-17T15:30:07-03:00",
+     "evidencia": "As chuvas que atingiram Guarulhos resultaram em 80 pessoas desalojadas, conforme balanço da Defesa Civil Estadual."
+    },
+    {
+     "titulo": "Mais de 2 mil pessoas estão desalojadas após as chuvas em SP",
+     "veiculo": "tmc.com.br",
+     "url": "https://tmc.com.br/brasil/tarcisio-decreto-emergencia-chuvas-sp-desalojados/",
+     "publicado_rss": "2026-12-17T17:47:25+00:00",
+     "visto_em": "2026-12-17T15:00:07-03:00",
+     "evidencia": "As chuvas que afetam São Paulo desde quarta-feira (16/12) resultaram, até a manhã de quinta-feira (17/12), em 2.094 pessoas desalojadas e 49 desabrigadas, de acordo com a Defesa Civil do Estado."
+    },
+    {
+     "titulo": "Guarulhos tem 80 desalojados após chuvas; obras do Baquirivu seguem sem conclusão",
+     "veiculo": "GuarulhosWeb",
+     "url": "https://guarulhosweb.com.br/guarulhos-tem-80-desalojados-apos-chuvas-obras-do-baquirivu-seguem-sem-conclusao/",
+     "publicado_rss": "2026-12-17T16:54:08+00:00",
+     "visto_em": "2026-12-17T14:00:06-03:00",
+     "evidencia": "Segundo balanço da Defesa Civil Estadual, 80 pessoas ficaram desalojadas no município."
+    },
+    {
+     "titulo": "Guarulhos registrou ontem 146 mm de chuva, um dos maiores volumes da história da cidade",
+     "veiculo": "Click Guarulhos",
+     "url": "https://www.clickguarulhos.com.br/2026/12/17/guarulhos-registrou-ontem-146-mm-de-chuva-um-dos-maiores-volumes-da-historia-da-cidade/",
+     "publicado_rss": "2026-12-17T14:38:15+00:00",
+     "visto_em": "2026-12-17T12:00:06-03:00",
+     "evidencia": "Guarulhos registrou 80 e Cajamar, 44."
+    },
+    {
+     "titulo": "Governo de SP mobiliza ajuda para municípíos afetados pelas chuvas",
+     "veiculo": "Folha Metropolitana",
+     "url": "https://www.fmetropolitana.com.br/governo-de-sp-mobiliza-ajuda-para-municipios-afetados-pelas-chuvas/",
+     "publicado_rss": "2026-12-17T12:38:28+00:00",
+     "visto_em": "2026-12-17T10:00:06-03:00",
+     "evidencia": "De acordo com a Defesa Civil do Estado, até a manhã desta quinta-feira (17), havia 2.094 pessoas desalojadas e 49 desabrigadas."
+    },
+    {
+     "titulo": "Alagamentos da Estrada Duchen preocupam e esperam solução em suzano",
+     "veiculo": "Diário de Suzano",
+     "url": "https://www.diariodesuzano.com.br/cidades/2026/12/17/alagamentos-da-estrada-duchen-preocupam-e-esperam-solucao-em-suzano.html",
+     "publicado_rss": "2026-12-17T09:00:00+00:00",
+     "visto_em": "2026-12-17T07:00:07-03:00",
+     "evidencia": "Os alagamentos causados na Estrada Duchen, em Palmeiras, têm se tornado um problema crônico para os moradores e motoristas que utilizam a via."
+    },
+    {
+     "titulo": "Em vídeo divulgado nesta quarta-feira (16), o prefeito de Guarulhos, Lucas Sanches, fez um alerta sobre os impactos das fortes chuvas em diferentes regiões da cidade, entre elas Vila Any, Jardim Rana e Santo Afonso.\n\nSegundo o prefeito, algumas localidades registraram acumulados de até 75 milímetros de chuva em seis horas. Equipes da Defesa Civil, Fundo Social e Assistência Social estão nas ruas prestando atendimento às famílias que precisam de água e alimentos.\n\nLucas Sanches orientou a população a não tentar atravessar áreas alagadas ou enfrentar a correnteza, especialmente a pé ou de motocicleta.\n\n⚠️ Em caso de pessoas ilhadas ou situações de emergência, o telefone da Defesa Civil é **199**.\n\nLucas Sanches | Prefeito\n\n#Guarulhos #LucasSanches #DefesaCivil",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/G7Newsgru/videos/em-v%C3%ADdeo-divulgado-nesta-quarta-feira-16-o-prefeito-de-guarulhos-lucas-sanches-f/2265733647346789/",
+     "publicado_rss": "2026-12-17T00:42:16+00:00",
+     "visto_em": "2026-12-16T22:00:06-03:00",
+     "evidencia": "algumas localidades registraram acumulados de até 75 milímetros de chuva em seis horas"
+    },
+    {
+     "titulo": "A forte chuva desta quarta-feira (16) provocou alagamento na pista marginal da Rodovia Presidente Dutra, no acesso a Guarulhos.\n\nO vídeo mostra motoristas retornando pela contramão para escapar do trecho inundado, em meio ao congestionamento.\n\nA situação exige atenção redobrada de quem segue em direção à cidade.\n\n#G7News #Guarulhos #Dutra #Enchente #Trânsito Alagamento",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/G7Newsgru/videos/a-forte-chuva-desta-quarta-feira-16-provocou-alagamento-na-pista-marginal-da-rod/2266327890955406/",
+     "publicado_rss": "2026-12-16T21:25:51+00:00",
+     "visto_em": "2026-12-16T19:30:07-03:00",
+     "evidencia": "A forte chuva desta quarta-feira (16) provocou alagamento na pista marginal da Rodovia Presidente Dutra, no acesso a Guarulhos."
+    },
+    {
+     "titulo": "FORTES CHUVAS | Imagens gravadas nesta quarta-feira (16) mostram a rua atrás do Fioravante, em Guarulhos, completamente alagada após a chuva forte que atingiu a cidade. A água tomou toda a via e um caminhão aparece avançando com dificuldade pelo trecho, enquanto a enxurrada cobre o asfalto e dificulta a passagem de veículos.\n\nO alagamento reforça o alerta para motoristas evitarem a região até a água baixar, já que atravessar áreas alagadas pode causar pane no veículo e colocar os ocupantes em risco.\n\n#Guarulhos #Chuva #Alagamento #Fioravante #Temporal G7News",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/G7Newsgru/videos/fortes-chuvas-imagens-gravadas-nesta-quarta-feira-16-mostram-a-rua-atr%C3%A1s-do-fior/1472731494977317/",
+     "publicado_rss": "2026-12-16T21:41:58+00:00",
+     "visto_em": "2026-12-16T19:00:06-03:00",
+     "evidencia": "A água tomou toda a via e um caminhão aparece avançando com dificuldade pelo trecho, enquanto a enxurrada cobre o asfalto e dificulta a passagem de veículos."
+    },
+    {
+     "titulo": "Moradores registram inundação na Vila Amorim, em Suzano",
+     "veiculo": "Diário de Suzano",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSDc4T1JPM3Y0U1AwOEt1NWo4RjN6QjhjeEJrZW5LVTZiUUsyaWN6MnNCQ3ZWSHFNdk1KRzY3OEgwRkVjQWszUHplNXAwdFlzcUlJTHktZmoyem14TDRhWU5KTE5WRm5WYzhkejJTTDlsNW5fejh3NWR2NEwyQmE1eU84dUNpMk5xVWZJbzc2M0RpVldWRm1fX1pCbW9uZzNaQzNJXzVodnRsVEFNNEc2X2xR?oc=5",
+     "publicado_rss": "2026-12-16T13:14:00+00:00",
+     "visto_em": "2026-12-16T10:30:06-03:00",
+     "evidencia": "Moradores registram inundação na Vila Amorim, em Suzano"
+    },
+    {
+     "titulo": "Travessia para o Aeroporto de Guarulhos e ponto de ônibus caem depois de chuva -",
+     "veiculo": "Diário dos Trilhos",
+     "url": "https://diariodostrilhos.com/2026/12/15/travessia-para-o-aeroporto-de-guarulhos-e-ponto-de-onibus-caem-depois-de-chuva/",
+     "publicado_rss": "2026-12-15T12:10:07+00:00",
+     "visto_em": "2026-12-15T09:30:06-03:00",
+     "evidencia": "No local houve uma enchente durante a noite, e o problema que é antigo, reforça a necessidade de intervenções de engenharia no rio, na travessia e na avenida."
+    }
+   ]
+  },
+  {
+   "id": "85d805bd3726",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Rompimento de adutora deixa Macacos (Nova Lima) e bairros de BH sem água",
+   "resumo": "Desde 20/12, o rompimento de uma adutora deixa moradores de Macacos, em Nova Lima, sem água, e a Copasa diz que mais de 50 bairros de Nova Lima e Belo Horizonte podem ser afetados. O prazo de reparo foi prorrogado e a normalização gradativa está prevista para a tarde de 24/12.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Nova Lima",
+   "uf": "MG",
+   "cod_ibge": "3144805",
+   "lat": -20.0741,
+   "lon": -43.904,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-20",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-23T19:30:06-03:00",
+   "atualizado_em": "2026-12-24T07:34:11-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Moradores de Macacos enfrentam falta de água a três dias do Natal",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/com-falta-de-agua-ha-tres-dias-moradores-de-macacos-temem-passar-natal-sem-abastecimento/",
+     "publicado_rss": "2026-12-24T05:17:57+00:00",
+     "visto_em": "2026-12-24T07:00:06-03:00",
+     "evidencia": "A Copasa informou que a normalização do serviço deve ocorrer gradativamente ao longo da tarde de quinta-feira (24/12), afetando mais de 50 bairros na cidade e na capital mineira."
+    },
+    {
+     "titulo": "Com falta de água há três dias, moradores de Macacos temem passar Natal sem abastecimento",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/23/com-falta-de-agua-ha-tres-dias-moradores-de-macacos-temem-passar-natal-sem-abastecimento",
+     "publicado_rss": "2026-12-23T22:16:39+00:00",
+     "visto_em": "2026-12-23T19:30:06-03:00",
+     "evidencia": "Eles sofrem com torneiras vazias desde o último domingo (20/12), após o rompimento de uma adutora responsável pelo abastecimento da região."
     }
    ]
   },
@@ -11869,239 +12173,6 @@
    ]
   },
   {
-   "id": "5c6da85d5369",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuvas alagam bairros de Guarulhos e deixam desalojados em SP",
-   "resumo": "Chuvas desde quarta (16) causaram alagamentos e deslizamentos em Guarulhos, onde cerca de 20 famílias (80 pessoas) ficaram desalojadas. A Defesa Civil estadual contabiliza 2.094 desalojados e 49 desabrigados no estado até a manhã de quinta (17).",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Guarulhos",
-   "uf": "SP",
-   "cod_ibge": "3518800",
-   "lat": -23.4027,
-   "lon": -46.4549,
-   "localizacao": "município",
-   "corpo_hidrico": "rio",
-   "data_evento": "2026-12-14",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 2094,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-15T09:30:06-03:00",
-   "atualizado_em": "2026-12-23T07:04:56-03:00",
-   "outros_locais": [
-    "Suzano"
-   ],
-   "n_fontes": 24,
-   "n_veiculos": 15,
-   "fonte_unica": false,
-   "com_evidencia": 24,
-   "com_texto": 20,
-   "fontes": [
-    {
-     "titulo": "Tarcísio diz ser humildade reconhecer dificuldades em São Paulo com as enchentes",
-     "veiculo": "Novo Momento",
-     "url": "https://novomomento.com.br/tarcisio-diz-humildade-reconhecer-dificuldades/",
-     "publicado_rss": "2026-12-23T09:40:15+00:00",
-     "visto_em": "2026-12-23T07:00:05-03:00",
-     "evidencia": "Apesar dos investimentos milionários, famílias continuam perdendo móveis, deixando suas casas e contabilizando prejuízos a cada nova enchente."
-    },
-    {
-     "titulo": "Sabesp mobiliza caminhões e bombas para ajudar municípios do Alto Tietê afetados pelas chuvas",
-     "veiculo": "Click Guarulhos",
-     "url": "https://www.clickguarulhos.com.br/2026/12/22/sabesp-mobiliza-caminhoes-e-bombas-para-ajudar-municipios-do-alto-tiete-afetados-pelas-chuvas/",
-     "publicado_rss": "2026-12-22T15:29:00+00:00",
-     "visto_em": "2026-12-22T13:00:05-03:00",
-     "evidencia": "Sabesp mobilizou equipes, caminhões de sucção e bombas de drenagem para auxiliar municípios do Alto Tietê atingidos pelas fortes chuvas."
-    },
-    {
-     "titulo": "Governo de SP explica por que Barragem da Penha não causa alagamentos no Alto Tietê",
-     "veiculo": "MT HOJE",
-     "url": "https://www.mthoje.com.br/geral/id-754048/governo_de_sp_explica_por_que_barragem_da_penha_nao_causa_alagamentos_no_alto_tiete",
-     "publicado_rss": "2026-12-20T00:10:11+00:00",
-     "visto_em": "2026-12-19T22:00:07-03:00",
-     "evidencia": "visitar abrigos que recebem famílias desalojadas"
-    },
-    {
-     "titulo": "O desafio de combater as enchentes",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/destaque/2026/12/19/o-desafio-de-combater-as-enchentes.html",
-     "publicado_rss": "2026-12-19T08:00:00+00:00",
-     "visto_em": "2026-12-19T07:00:07-03:00",
-     "evidencia": "Em Suzano, Vila Maluf e Parque Maria Helena são os bairros mais prejudicados."
-    },
-    {
-     "titulo": "Governo de SP amplia ajuda humanitária com geladeiras e fogões para mais famílias afetadas no Alto Tietê",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/18/governo-de-sp-amplia-ajuda-humanitaria-com-geladeiras-e-fogoes-para-mais-familias-afetadas-no-alto-tiete.html",
-     "publicado_rss": "2026-12-18T23:36:00+00:00",
-     "visto_em": "2026-12-18T21:00:05-03:00",
-     "evidencia": "O governador anunciou ainda a extensão da ajuda financeira de R$ 1 mil para cada família desabrigada."
-    },
-    {
-     "titulo": "Imóveis atingidos por alagamentos em Suzano terão isenção de IPTU em 2027",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/18/imoveis-atingidos-por-alagamentos-em-suzano-terao-isencao-de-iptu-em-2027.ghtml",
-     "publicado_rss": "2026-12-18T22:58:04+00:00",
-     "visto_em": "2026-12-18T20:30:06-03:00",
-     "evidencia": "A Prefeitura de Suzano anunciou nesta sexta-feira (18) que vai isentar do pagamento do Imposto Predial e Territorial Urbano (IPTU) de 2027 as famílias de três bairros que tiveram prejuízos em seus imóveis por causa das chuvas dos últimos dias."
-    },
-    {
-     "titulo": "Pedro Ishi cobra medidas do Estado contra cheias em Suzano",
-     "veiculo": "Guarulhos Online",
-     "url": "https://www.guarulhosonline.com.br/pedro-ishi-cobra-medidas-contra-cheias-em-suzano/",
-     "publicado_rss": "2026-12-18T01:06:57+00:00",
-     "visto_em": "2026-12-18T07:00:05-03:00",
-     "evidencia": "Apesar de Suzano não registrar precipitações fortes nesta quinta-feira, o volume de água permanece estagnado nas áreas da várzea do rio Tietê."
-    },
-    {
-     "titulo": "Ishi participa de reunião com Estado para minimizar impactos das cheias do Rio Tietê em Suzano",
-     "veiculo": "Vanguarda Alto Tietê",
-     "url": "https://vanguardaaltotiete.com.br/ishi-participa-de-reuniao-com-estado-para-minimizar-impactos-das-cheias-do-rio-tiete-em-suzano/",
-     "publicado_rss": "2026-12-17T23:53:11+00:00",
-     "visto_em": "2026-12-17T22:30:03-03:00",
-     "evidencia": "Apesar de Suzano não ter registrado chuvas de grande intensidade nesta quinta-feira, o nível da água permanece o mesmo em áreas situadas na várzea do rio Tietê."
-    },
-    {
-     "titulo": "Alagamentos na Vila Any: moradores cobram soluções",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/17/alagamentos-vila-any-guarulhos-enchentes/",
-     "publicado_rss": "2026-12-17T23:30:29+00:00",
-     "visto_em": "2026-12-17T21:00:04-03:00",
-     "evidencia": "Em dezembro de 2026, um balanço divulgado sobre as chuvas em Guarulhos apontou 80 pessoas desalojadas em quatro regiões: Vila Any, Jardim Santo Afonso, Vila Aimoré e Vila das Palmeiras."
-    },
-    {
-     "titulo": "Depois do temporal, Guarulhos tira lixo de córregos e cadastra famílias atingidas",
-     "veiculo": "Guarulhos Todo Dia",
-     "url": "https://guarulhostododia.com.br/noticia/depois-do-temporal-guarulhos-tira-lixo-de-corregos-e-cadastra-familias-atingidas",
-     "publicado_rss": "2026-12-17T23:29:48+00:00",
-     "visto_em": "2026-12-17T21:00:04-03:00",
-     "evidencia": "Uma das maiores chuvas já registradas em Guarulhos deixou 80 pessoas desalojadas, segundo balanço da Defesa Civil do estado divulgado nesta quinta-feira (17)."
-    },
-    {
-     "titulo": "Suzano registra 200 mm de chuva e enfrenta ruas alagadas",
-     "veiculo": "Guarulhos Online",
-     "url": "https://www.guarulhosonline.com.br/suzano-registra-chuva-e-enfrenta-alagamentos/",
-     "publicado_rss": "2026-12-17T22:52:06+00:00",
-     "visto_em": "2026-12-17T20:30:03-03:00",
-     "evidencia": "Os vídeos revelam ruas completamente tomadas pela água, enquanto veículos e pedestres enfrentam grandes dificuldades para transitar."
-    },
-    {
-     "titulo": "Pedro Ishi busca providências do Estado para minimizar impactos das cheias do rio Tietê em Suzano",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/cidades/2026/12/17/pedro-ishi-busca-providencias-do-estado-para-minimizar-impactos-das-cheias-do-rio-tiete-em-suzano.html",
-     "publicado_rss": "2026-12-17T23:01:00+00:00",
-     "visto_em": "2026-12-17T20:30:03-03:00",
-     "evidencia": "Apesar de Suzano não ter registrado chuvas de grande intensidade nesta quinta-feira, o nível da água permanece o mesmo em áreas situadas na várzea do rio Tietê."
-    },
-    {
-     "titulo": "Alto Tietê abriga mais de 100 pessoas após transbordamento do rio",
-     "veiculo": "Guarulhos Online",
-     "url": "https://www.guarulhosonline.com.br/alto-tiete-abriga-mais-de-100-pessoas-apos-chuvas/",
-     "publicado_rss": "2026-12-17T19:06:24+00:00",
-     "visto_em": "2026-12-17T18:00:06-03:00",
-     "evidencia": "As cidades da região do Alto Tietê somaram 106 pessoas acolhidas em abrigos municipais nesta quinta-feira (17), em dezembro de 2026."
-    },
-    {
-     "titulo": "Chuvas deixam 80 desalojados em Guarulhos; obras do Baquirivu seguem sem conclusão",
-     "veiculo": "Gazeta News Guarulhos",
-     "url": "https://gazetanewsguarulhos.com.br/chuvas-deixam-80-desalojados-em-guarulhos-obras-do-baquirivu-seguem-sem-conclusa/",
-     "publicado_rss": "2026-12-17T18:03:56+00:00",
-     "visto_em": "2026-12-17T15:30:07-03:00",
-     "evidencia": "As chuvas que atingiram Guarulhos resultaram em 80 pessoas desalojadas, conforme balanço da Defesa Civil Estadual."
-    },
-    {
-     "titulo": "Mais de 2 mil pessoas estão desalojadas após as chuvas em SP",
-     "veiculo": "tmc.com.br",
-     "url": "https://tmc.com.br/brasil/tarcisio-decreto-emergencia-chuvas-sp-desalojados/",
-     "publicado_rss": "2026-12-17T17:47:25+00:00",
-     "visto_em": "2026-12-17T15:00:07-03:00",
-     "evidencia": "As chuvas que afetam São Paulo desde quarta-feira (16/12) resultaram, até a manhã de quinta-feira (17/12), em 2.094 pessoas desalojadas e 49 desabrigadas, de acordo com a Defesa Civil do Estado."
-    },
-    {
-     "titulo": "Guarulhos tem 80 desalojados após chuvas; obras do Baquirivu seguem sem conclusão",
-     "veiculo": "GuarulhosWeb",
-     "url": "https://guarulhosweb.com.br/guarulhos-tem-80-desalojados-apos-chuvas-obras-do-baquirivu-seguem-sem-conclusao/",
-     "publicado_rss": "2026-12-17T16:54:08+00:00",
-     "visto_em": "2026-12-17T14:00:06-03:00",
-     "evidencia": "Segundo balanço da Defesa Civil Estadual, 80 pessoas ficaram desalojadas no município."
-    },
-    {
-     "titulo": "Guarulhos registrou ontem 146 mm de chuva, um dos maiores volumes da história da cidade",
-     "veiculo": "Click Guarulhos",
-     "url": "https://www.clickguarulhos.com.br/2026/12/17/guarulhos-registrou-ontem-146-mm-de-chuva-um-dos-maiores-volumes-da-historia-da-cidade/",
-     "publicado_rss": "2026-12-17T14:38:15+00:00",
-     "visto_em": "2026-12-17T12:00:06-03:00",
-     "evidencia": "Guarulhos registrou 80 e Cajamar, 44."
-    },
-    {
-     "titulo": "Governo de SP mobiliza ajuda para municípíos afetados pelas chuvas",
-     "veiculo": "Folha Metropolitana",
-     "url": "https://www.fmetropolitana.com.br/governo-de-sp-mobiliza-ajuda-para-municipios-afetados-pelas-chuvas/",
-     "publicado_rss": "2026-12-17T12:38:28+00:00",
-     "visto_em": "2026-12-17T10:00:06-03:00",
-     "evidencia": "De acordo com a Defesa Civil do Estado, até a manhã desta quinta-feira (17), havia 2.094 pessoas desalojadas e 49 desabrigadas."
-    },
-    {
-     "titulo": "Alagamentos da Estrada Duchen preocupam e esperam solução em suzano",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/cidades/2026/12/17/alagamentos-da-estrada-duchen-preocupam-e-esperam-solucao-em-suzano.html",
-     "publicado_rss": "2026-12-17T09:00:00+00:00",
-     "visto_em": "2026-12-17T07:00:07-03:00",
-     "evidencia": "Os alagamentos causados na Estrada Duchen, em Palmeiras, têm se tornado um problema crônico para os moradores e motoristas que utilizam a via."
-    },
-    {
-     "titulo": "Em vídeo divulgado nesta quarta-feira (16), o prefeito de Guarulhos, Lucas Sanches, fez um alerta sobre os impactos das fortes chuvas em diferentes regiões da cidade, entre elas Vila Any, Jardim Rana e Santo Afonso.\n\nSegundo o prefeito, algumas localidades registraram acumulados de até 75 milímetros de chuva em seis horas. Equipes da Defesa Civil, Fundo Social e Assistência Social estão nas ruas prestando atendimento às famílias que precisam de água e alimentos.\n\nLucas Sanches orientou a população a não tentar atravessar áreas alagadas ou enfrentar a correnteza, especialmente a pé ou de motocicleta.\n\n⚠️ Em caso de pessoas ilhadas ou situações de emergência, o telefone da Defesa Civil é **199**.\n\nLucas Sanches | Prefeito\n\n#Guarulhos #LucasSanches #DefesaCivil",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/G7Newsgru/videos/em-v%C3%ADdeo-divulgado-nesta-quarta-feira-16-o-prefeito-de-guarulhos-lucas-sanches-f/2265733647346789/",
-     "publicado_rss": "2026-12-17T00:42:16+00:00",
-     "visto_em": "2026-12-16T22:00:06-03:00",
-     "evidencia": "algumas localidades registraram acumulados de até 75 milímetros de chuva em seis horas"
-    },
-    {
-     "titulo": "A forte chuva desta quarta-feira (16) provocou alagamento na pista marginal da Rodovia Presidente Dutra, no acesso a Guarulhos.\n\nO vídeo mostra motoristas retornando pela contramão para escapar do trecho inundado, em meio ao congestionamento.\n\nA situação exige atenção redobrada de quem segue em direção à cidade.\n\n#G7News #Guarulhos #Dutra #Enchente #Trânsito Alagamento",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/G7Newsgru/videos/a-forte-chuva-desta-quarta-feira-16-provocou-alagamento-na-pista-marginal-da-rod/2266327890955406/",
-     "publicado_rss": "2026-12-16T21:25:51+00:00",
-     "visto_em": "2026-12-16T19:30:07-03:00",
-     "evidencia": "A forte chuva desta quarta-feira (16) provocou alagamento na pista marginal da Rodovia Presidente Dutra, no acesso a Guarulhos."
-    },
-    {
-     "titulo": "FORTES CHUVAS | Imagens gravadas nesta quarta-feira (16) mostram a rua atrás do Fioravante, em Guarulhos, completamente alagada após a chuva forte que atingiu a cidade. A água tomou toda a via e um caminhão aparece avançando com dificuldade pelo trecho, enquanto a enxurrada cobre o asfalto e dificulta a passagem de veículos.\n\nO alagamento reforça o alerta para motoristas evitarem a região até a água baixar, já que atravessar áreas alagadas pode causar pane no veículo e colocar os ocupantes em risco.\n\n#Guarulhos #Chuva #Alagamento #Fioravante #Temporal G7News",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/G7Newsgru/videos/fortes-chuvas-imagens-gravadas-nesta-quarta-feira-16-mostram-a-rua-atr%C3%A1s-do-fior/1472731494977317/",
-     "publicado_rss": "2026-12-16T21:41:58+00:00",
-     "visto_em": "2026-12-16T19:00:06-03:00",
-     "evidencia": "A água tomou toda a via e um caminhão aparece avançando com dificuldade pelo trecho, enquanto a enxurrada cobre o asfalto e dificulta a passagem de veículos."
-    },
-    {
-     "titulo": "Moradores registram inundação na Vila Amorim, em Suzano",
-     "veiculo": "Diário de Suzano",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSDc4T1JPM3Y0U1AwOEt1NWo4RjN6QjhjeEJrZW5LVTZiUUsyaWN6MnNCQ3ZWSHFNdk1KRzY3OEgwRkVjQWszUHplNXAwdFlzcUlJTHktZmoyem14TDRhWU5KTE5WRm5WYzhkejJTTDlsNW5fejh3NWR2NEwyQmE1eU84dUNpMk5xVWZJbzc2M0RpVldWRm1fX1pCbW9uZzNaQzNJXzVodnRsVEFNNEc2X2xR?oc=5",
-     "publicado_rss": "2026-12-16T13:14:00+00:00",
-     "visto_em": "2026-12-16T10:30:06-03:00",
-     "evidencia": "Moradores registram inundação na Vila Amorim, em Suzano"
-    },
-    {
-     "titulo": "Travessia para o Aeroporto de Guarulhos e ponto de ônibus caem depois de chuva -",
-     "veiculo": "Diário dos Trilhos",
-     "url": "https://diariodostrilhos.com/2026/12/15/travessia-para-o-aeroporto-de-guarulhos-e-ponto-de-onibus-caem-depois-de-chuva/",
-     "publicado_rss": "2026-12-15T12:10:07+00:00",
-     "visto_em": "2026-12-15T09:30:06-03:00",
-     "evidencia": "No local houve uma enchente durante a noite, e o problema que é antigo, reforça a necessidade de intervenções de engenharia no rio, na travessia e na avenida."
-    }
-   ]
-  },
-  {
    "id": "6a289a51d5da",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -13157,69 +13228,6 @@
    ]
   },
   {
-   "id": "a224c4a8f496",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Ivaiporã (PR) decreta situação de emergência após temporal de 15/12",
-   "resumo": "A prefeita em exercício de Ivaiporã assinou em 23/12 o Decreto nº 15.540, que declara situação de emergência por 180 dias nas áreas atingidas por enxurradas. O temporal de 15/12 causou alagamentos, estragos em casas, prédios públicos e infraestrutura, e interrompeu o abastecimento de água.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Ivaiporã",
-   "uf": "PR",
-   "cod_ibge": "4111506",
-   "lat": -24.2835,
-   "lon": -51.6293,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-23T19:00:07-03:00",
-   "atualizado_em": "2026-12-24T07:33:35-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Ivaiporã decreta emergência após temporais causarem estragos",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/24/cidade-do-parana-decreta-situacao-de-emergencia-apos-enxurradas-causarem-estragos-na-cidade/",
-     "publicado_rss": "2026-12-24T09:14:13+00:00",
-     "visto_em": "2026-12-24T07:00:06-03:00",
-     "evidencia": "O volume de água também gerou transtornos no fornecimento de água potável à população."
-    },
-    {
-     "titulo": "Cidade do Paraná decreta situação de emergência após enxurradas causarem estragos na cidade",
-     "veiculo": "Banda B",
-     "url": "https://www.bandab.com.br/noticias-parana/cidade-do-parana-decreta-situacao-de-emergencia-apos-enxurradas-causarem-estragos-na-cidade/",
-     "publicado_rss": "2026-12-24T00:16:00+00:00",
-     "visto_em": "2026-12-23T22:00:08-03:00",
-     "evidencia": "O temporal provocou alagamentos em diferentes pontos do município e deixou danos em residências, prédios públicos e estruturas das áreas urbana e rural."
-    },
-    {
-     "titulo": "Ivaiporã declara situação de emergência após temporal deixar grandes estragos",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/vale-do-ivai/ivaipora-declara-situacao-de-emergencia-apos-temporal-deixar-grandes-estragos-1184791",
-     "publicado_rss": "2026-12-23T21:49:48+00:00",
-     "visto_em": "2026-12-23T19:00:07-03:00",
-     "evidencia": "A medida foi adotada em razão das fortes chuvas que atingiram a cidade em 15 de dezembro."
-    }
-   ]
-  },
-  {
    "id": "6368b3bc42e7",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -13248,14 +13256,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-17T16:30:07-03:00",
-   "atualizado_em": "2026-12-24T07:06:04-03:00",
+   "atualizado_em": "2026-12-24T08:33:41-03:00",
    "outros_locais": null,
-   "n_fontes": 10,
-   "n_veiculos": 9,
+   "n_fontes": 11,
+   "n_veiculos": 10,
    "fonte_unica": false,
-   "com_evidencia": 10,
-   "com_texto": 10,
+   "com_evidencia": 11,
+   "com_texto": 11,
    "fontes": [
+    {
+     "titulo": "Enchentes causam prejuízo de R$ 34 milhões ao agro de MS e ameaçam próxima safra",
+     "veiculo": "Blog do Nélio",
+     "url": "https://blogdonelio.com.br/enchentes-causam-prejuizo-de-r-34-milhoes-ao-agro-de-ms-e-ameacam-proxima-safra/",
+     "publicado_rss": "2026-12-24T11:22:49+00:00",
+     "visto_em": "2026-12-24T08:30:06-03:00",
+     "evidencia": "As enchentes que atingem Mato Grosso do Sul provocaram perdas milionárias no agronegócio, comprometendo a produção de peixes, leite e arroz, além de ameaçarem o abastecimento de granjas e o escoamento da próxima safra de soja."
+    },
     {
      "titulo": "Enchentes causam R$ 34,4 milhões em perdas na piscicultura MS",
      "veiculo": "Diário do Estado",
@@ -13335,6 +13351,69 @@
      "publicado_rss": "2026-12-17T19:01:00+00:00",
      "visto_em": "2026-12-17T16:30:07-03:00",
      "evidencia": "A prefeita Rosária Andrade decretou situação de emergência por 180 dias, e o rio continua subindo."
+    }
+   ]
+  },
+  {
+   "id": "a224c4a8f496",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Ivaiporã (PR) decreta situação de emergência após temporal de 15/12",
+   "resumo": "A prefeita em exercício de Ivaiporã assinou em 23/12 o Decreto nº 15.540, que declara situação de emergência por 180 dias nas áreas atingidas por enxurradas. O temporal de 15/12 causou alagamentos, estragos em casas, prédios públicos e infraestrutura, e interrompeu o abastecimento de água.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Ivaiporã",
+   "uf": "PR",
+   "cod_ibge": "4111506",
+   "lat": -24.2835,
+   "lon": -51.6293,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-23T19:00:07-03:00",
+   "atualizado_em": "2026-12-24T07:33:35-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Ivaiporã decreta emergência após temporais causarem estragos",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/24/cidade-do-parana-decreta-situacao-de-emergencia-apos-enxurradas-causarem-estragos-na-cidade/",
+     "publicado_rss": "2026-12-24T09:14:13+00:00",
+     "visto_em": "2026-12-24T07:00:06-03:00",
+     "evidencia": "O volume de água também gerou transtornos no fornecimento de água potável à população."
+    },
+    {
+     "titulo": "Cidade do Paraná decreta situação de emergência após enxurradas causarem estragos na cidade",
+     "veiculo": "Banda B",
+     "url": "https://www.bandab.com.br/noticias-parana/cidade-do-parana-decreta-situacao-de-emergencia-apos-enxurradas-causarem-estragos-na-cidade/",
+     "publicado_rss": "2026-12-24T00:16:00+00:00",
+     "visto_em": "2026-12-23T22:00:08-03:00",
+     "evidencia": "O temporal provocou alagamentos em diferentes pontos do município e deixou danos em residências, prédios públicos e estruturas das áreas urbana e rural."
+    },
+    {
+     "titulo": "Ivaiporã declara situação de emergência após temporal deixar grandes estragos",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/vale-do-ivai/ivaipora-declara-situacao-de-emergencia-apos-temporal-deixar-grandes-estragos-1184791",
+     "publicado_rss": "2026-12-23T21:49:48+00:00",
+     "visto_em": "2026-12-23T19:00:07-03:00",
+     "evidencia": "A medida foi adotada em razão das fortes chuvas que atingiram a cidade em 15 de dezembro."
     }
    ]
   },
@@ -21234,14 +21313,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-14T10:30:06-03:00",
-   "atualizado_em": "2026-12-24T07:05:59-03:00",
+   "atualizado_em": "2026-12-24T08:33:35-03:00",
    "outros_locais": null,
-   "n_fontes": 151,
+   "n_fontes": 152,
    "n_veiculos": 63,
    "fonte_unica": false,
-   "com_evidencia": 150,
-   "com_texto": 140,
+   "com_evidencia": 151,
+   "com_texto": 141,
    "fontes": [
+    {
+     "titulo": "Enchentes deixam quase mil desalojados e provocam mortes",
+     "veiculo": "REDE JOTA FM",
+     "url": "https://www.radiojotafm.com.br/geral/2026/12/24/enchentes-deixam-quase-mil-desalojados-e-provocam-mortes.html",
+     "publicado_rss": "2026-12-24T11:27:43+00:00",
+     "visto_em": "2026-12-24T08:30:06-03:00",
+     "evidencia": "Até quarta-feira (23), pelo menos 65 dos 79 municípios sul-mato-grossenses haviam registrado ocorrências relacionadas às enchentes, enquanto mais de 976 pessoas estavam desalojadas."
+    },
     {
      "titulo": "Corpo de voluntário desaparecido durante entrega de doações é encontrado em rio de MS",
      "veiculo": "Fatos de Nobres",
@@ -28095,19 +28182,6 @@
       "visto_em": "2026-12-17T10:30:07-03:00"
      }
     ]
-   },
-   {
-    "data": "2026-12-17T11:26:18+00:00",
-    "titulo": "CASAN recebe prêmio e busca recursos para obras de saneamento",
-    "resumo": "A ANA teve representantes em painel sobre regulação para a universalização do saneamento, mediado pelo diretor Comercial da CASAN.",
-    "fontes": [
-     {
-      "titulo": "CASAN recebe prêmio e busca recursos para obras de saneamento",
-      "veiculo": "Real News",
-      "url": "https://realnews.com.br/casan-reforca-articulacao-por-investimentos-e-conquista-premio-nacional-no-congresso-universalizar/",
-      "visto_em": "2026-12-17T09:00:06-03:00"
-     }
-    ]
    }
   ]
  },
@@ -29820,46 +29894,46 @@
   ]
  },
  "contagem": {
-  "publicados": 178,
-  "em_acompanhamento": 13,
+  "publicados": 179,
+  "em_acompanhamento": 12,
   "aguardando": 62
  },
  "rodada": {
-  "ultima_rodada": "2026-12-24T08:00:06-03:00",
+  "ultima_rodada": "2026-12-24T08:30:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 77,
-   "itens_unicos": 54,
+   "itens_brutos": 102,
+   "itens_unicos": 73,
    "completa": true,
-   "novos": 23,
-   "descartes_filtro": 1
+   "novos": 31,
+   "descartes_filtro": 0
   },
   "triagem": {
    "executada": true,
-   "na_fila": 29,
+   "na_fila": 31,
    "passaram_passo1": 9,
    "lidas_passo2": 9,
    "eventos_extraidos": 7,
    "eventos_decididos": 2,
-   "fora_do_lote": 0,
-   "espera_lote_s": 94,
+   "fora_do_lote": 1,
+   "espera_lote_s": 0,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.013004,
-   "chamadas": 13,
+   "custo_rodada_usd": 0.030856,
+   "chamadas": 14,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.006225,
-    "claude-sonnet-5-5": 0.006779
+    "claude-haiku-5-5": 0.00579,
+    "claude-sonnet-5-5": 0.025066
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.0511,
-  "mes_usd": 24.2463,
+  "hoje_usd": 0.0819,
+  "mes_usd": 24.2771,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
