@@ -1054,7 +1054,7 @@
    "mortes": 0,
    "desaparecidos": 0,
    "desabrigados_ou_desalojados": 0,
-   "decreto": "nenhum",
+   "decreto": "situacao_de_emergencia",
    "rompimento_de_barragem": false,
    "risco_de_rompimento": false,
    "evacuacao": false,
@@ -1064,10 +1064,10 @@
   },
   "gravidade": 3,
   "urgencia": "acompanhamento",
-  "resumo": "A estiagem secou por completo, pela primeira vez, a lagoa berçário em Bragança (PA), e caranguejos, siris e filhotes de peixes foram achados mortos. Pesquisadores citam o El Niño e possíveis perdas econômicas para comunidades pesqueiras, e os rios da região também estão com nível baixo.",
-  "titulo": "Estiagem seca lagoa berçário em Bragança (PA) e mata caranguejos e peixes jovens",
+  "resumo": "A estiagem secou completamente a Lagoa Salina, em Bragança, no Pará, com peixes, caranguejos e siris mortos e risco à pesca e à alimentação da população local. O Estado declarou emergência climática e ambiental por 120 dias em novembro, e as chuvas ainda não recuperaram o nível da água.",
+  "titulo": "Lagoa Salina seca por completo em Bragança (PA) e mata animais",
   "primeiro_visto_em": "2026-12-24T15:00:06-03:00",
-  "atualizado_em": "2026-12-24T15:04:49-03:00",
+  "atualizado_em": "2026-12-24T17:34:09-03:00",
   "fontes": [
    {
     "id": "e681753c5f77",
@@ -1079,14 +1079,25 @@
     "visto_em": "2026-12-24T15:00:06-03:00",
     "evidencia": "A estiagem secou por completo, e pela primeira vez, a lagoa que funciona como berçário natural da fauna amazônica em Bragança, no nordeste do Pará.",
     "tem_texto": true
+   },
+   {
+    "id": "2681e8187d29",
+    "titulo": "Super El Niño agrava seca na Amazônia e faz lagos encolherem até 70%, aponta estudo",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/24/super-el-nino-agrava-seca-na-amazonia-e-faz-lagos-encolherem-ate-70percent-aponta-estudo.ghtml",
+    "publicado_rss": "2026-12-24T20:01:02+00:00",
+    "visto_em": "2026-12-24T17:30:11-03:00",
+    "evidencia": "a Lagoa Salina, em Bragança, no Pará, secou completamente.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-24T15:06:50-03:00",
+   "em": "2026-12-24T17:36:09-03:00",
    "publicar": true,
-   "motivo": "O texto descreve estiagem em curso em Bragança (PA): a lagoa secou por completo, com mortandade de caranguejos, siris e peixes jovens, rios com nível baixo e pescadores afetados. É seca com impacto no Brasil, publicada em 24/12/2026. Não há decreto, interrupção de abastecimento nem navegação interrompida, então a gravidade é baixa a moderada. É um evento distinto dos quatro já publicados, que tratam de Santarém, Anapu, aldeias do oeste do Pará e o balanço de municípios em emergência.",
-   "gravidade_primeiro_leitor": 3
+   "motivo": "Os dois textos descrevem como fato em curso a Lagoa Salina, em Bragança (PA), seca por completo, com animais mortos e emergência climática e ambiental declarada pelo Estado por 120 dias. Atende ao critério de seca com impacto. A emergência foi declarada em novembro, mas a seca continua e as fotos e relatos são de 24/12/2026. Não há decreto municipal nem interrupção de abastecimento, então a gravidade fica em 3, abaixo dos 4 da ficha. O evento é distinto dos publicados (oeste do Pará), embora relacionado à mesma estiagem regional.",
+   "gravidade_primeiro_leitor": 4
   }
  },
  {
@@ -1368,6 +1379,110 @@
    "em": "2026-12-24T16:35:52-03:00",
    "publicar": true,
    "motivo": "O texto relata falta de água em curso em diversos bairros de Ibaté (SP), com declaração do prefeito de 24/12 de que o problema vai continuar. Não há decreto, e os relatos de moradores não são medição oficial; a extensão é de vários bairros, não de uma rua. Gravidade 3 (racionamento/interrupção com impacto em vários bairros numa cidade pequena), não 4. Nenhum dos eventos publicados é o mesmo.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "bf3b2aa8ecfb",
+  "chave": "cheia|sem-local|528ee109517c",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Faxinal",
+  "uf": null,
+  "cod_ibge": null,
+  "lat": null,
+  "lon": null,
+  "localizacao": "sem localização",
+  "corpo_hidrico": "Córrego São Pedro",
+  "data_evento": "2026-12-22",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "A chuva de terça-feira (22) provocou pontos de alagamento, destelhamentos de residências e queda de árvore sobre uma casa em Faxinal. O Córrego São Pedro transbordou e a água passou sobre a ponte da Rua Visconde de Mauá; a prefeitura faz limpeza das vias.",
+  "titulo": "Chuva forte causa alagamentos e transbordamento de córrego em Faxinal",
+  "primeiro_visto_em": "2026-12-24T17:30:11-03:00",
+  "atualizado_em": "2026-12-24T17:33:42-03:00",
+  "fontes": [
+   {
+    "id": "528ee109517c",
+    "titulo": "Chuva e ventos fortes provocam alagamentos e destelhamentos de residências em Faxinal",
+    "veiculo": "Jornal Repórter do Vale",
+    "site": "https://jornalreporterdovale.com",
+    "url": "https://jornalreporterdovale.com/chuva-e-ventos-fortes-provocam-alagamentos-e-destelhamentos-de-residencias-em-faxinal/",
+    "publicado_rss": "2026-12-24T20:19:14+00:00",
+    "visto_em": "2026-12-24T17:30:11-03:00",
+    "evidencia": "O grande volume de água também provocou o transbordamento do Córrego São Pedro.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-24T17:36:09-03:00",
+   "publicar": true,
+   "motivo": "O texto descreve fato ocorrido em 22/12 (dentro de 72 h): enxurrada, pontos de alagamento, transbordamento do Córrego São Pedro, destelhamentos e queda de árvore em Faxinal, com atendimento da Defesa Civil. É impacto local sem vítimas, desabrigados ou decreto, o que corresponde à gravidade 3. Não há evento igual já publicado.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "e0e8f806f82a",
+  "chave": "agua|RJ|santo antonio de padua; miracema",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Santo Antônio de Pádua; Miracema",
+  "uf": "RJ",
+  "cod_ibge": null,
+  "lat": -22.2764,
+  "lon": -42.824,
+  "localizacao": "aproximada (UF)",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-24",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Moradores de bairros de Santo Antônio de Pádua e do distrito de Paraíso do Tobias, em Miracema, estão sem água em 24/12, e há filas em minas e caminhões-pipa em Ibitinema e Meia Laranja. A Águas do Rio prevê recuperação gradual em até 36 horas, e a Águas de Pádua cita alta demanda com o calor e suspeita de vazamento.",
+  "titulo": "Falta de água atinge bairros de Santo Antônio de Pádua e Miracema (RJ)",
+  "primeiro_visto_em": "2026-12-24T17:30:11-03:00",
+  "atualizado_em": "2026-12-24T17:34:27-03:00",
+  "fontes": [
+   {
+    "id": "37860668518b",
+    "titulo": "Falta de água atinge cidades do Noroeste Fluminense no Natal",
+    "veiculo": "portalfluminense.com.br",
+    "site": "https://portalfluminense.com.br",
+    "url": "https://portalfluminense.com.br/2026/12/24/na-vespera-de-natal-moradores-enfrentam-falta-dagua-em-miracema-e-santo-antonio-de-padua/",
+    "publicado_rss": "2026-12-24T20:08:06+00:00",
+    "visto_em": "2026-12-24T17:30:11-03:00",
+    "evidencia": "O desabastecimento atinge diversas famílias de Santo Antônio de Pádua e Miracema, no Noroeste Fluminense, nesta quinta-feira (24).",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-24T17:36:09-03:00",
+   "publicar": true,
+   "motivo": "O texto relata falta de água em curso em 24/12/2026 em bairros de Santo Antônio de Pádua e em um distrito de Miracema (RJ), com filas em minas e caminhões-pipa. É impacto em vários bairros, mas não colapso de cidade inteira, então gravidade 3. É um acontecimento distinto dos já publicados, que tratam dos temporais de 19/12, de Itaperuna e da Baixada.",
    "gravidade_primeiro_leitor": 4
   }
  }
