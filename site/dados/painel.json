@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T08:05:37-03:00",
+ "gerado_em": "2026-12-25T08:44:47-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,38 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-21T08:00:06-03:00",
-   "atualizado_em": "2026-12-25T07:05:43-03:00",
+   "atualizado_em": "2026-12-25T08:33:49-03:00",
    "outros_locais": [],
-   "n_fontes": 14,
-   "n_veiculos": 12,
+   "n_fontes": 17,
+   "n_veiculos": 15,
    "fonte_unica": false,
-   "com_evidencia": 14,
-   "com_texto": 13,
+   "com_evidencia": 17,
+   "com_texto": 16,
    "fontes": [
+    {
+     "titulo": "Chuvas recordes fazem Juiz de Fora decretar calamidade pública pela 3ª vez em 2026",
+     "veiculo": "MT HOJE",
+     "url": "https://www.mthoje.com.br/cidades/id-759115/chuvas_recordes_fazem_juiz_de_fora_decretar_calamidade_publica_pela_3_vez_em_2026",
+     "publicado_rss": "2026-12-25T11:20:26+00:00",
+     "visto_em": "2026-12-25T08:30:11-03:00",
+     "evidencia": "Houve alagamentos, deslizamentos e desabamentos, com quatro mortes."
+    },
+    {
+     "titulo": "Juiz de Foradecreta calamidade pública por 180 dias após registrar recordes de chuva",
+     "veiculo": "Rádio Metrópole",
+     "url": "https://www.metro1.com.br/noticias/brasil/193376,juiz-de-foradecreta-calamidade-publica-por-180-dias-apos-registrar-recordes-de-chuva",
+     "publicado_rss": "2026-12-25T11:20:00+00:00",
+     "visto_em": "2026-12-25T08:30:11-03:00",
+     "evidencia": "A Prefeitura de Juiz de Fora, na Zona da Mata de Minas Gerais, decretou estado de calamidade pública pela terceira vez em 2026, após uma sequência de temporais provocar alagamentos, deslizamentos de terra e desabamentos na cidade."
+    },
+    {
+     "titulo": "Juiz de Fora (MG) decreta calamidade pública pela 3ª vez em 2026 após sequência de chuvas intensas",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/juiz-de-fora-mg-decreta-calamidade-publica-pela-3a-vez-em-2026-apos-sequencia-de-chuvas-intensas/",
+     "publicado_rss": "2026-12-25T11:07:18+00:00",
+     "visto_em": "2026-12-25T08:30:11-03:00",
+     "evidencia": "No domingo (20), dois imóveis desabaram após fortes chuvas, e quatro pessoas morreram, segundo o Corpo de Bombeiros."
+    },
     {
      "titulo": "Juiz de Fora decreta calamidade pública após chuvas intensas",
      "veiculo": "Conexão 424",
@@ -7043,16 +7067,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-25T08:05:37-03:00",
+   "atualizado_em": "2026-12-25T08:33:44-03:00",
    "outros_locais": [
     "Caarapó"
    ],
-   "n_fontes": 227,
+   "n_fontes": 228,
    "n_veiculos": 84,
    "fonte_unica": false,
-   "com_evidencia": 227,
+   "com_evidencia": 228,
    "com_texto": 148,
    "fontes": [
+    {
+     "titulo": "Na véspera de Natal, Riedel pede orações por famílias vítimas dos temporais no MS",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/politica/2026/riedel-deseja-feliz-natal-pede-oracoes-familias-vitimas-temporais-ms/",
+     "publicado_rss": "2026-12-25T09:55:00+00:00",
+     "visto_em": "2026-12-25T08:30:11-03:00",
+     "evidencia": "Na véspera de Natal, Riedel pede orações por famílias vítimas dos temporais no MS"
+    },
     {
      "titulo": "Em Mato Grosso do Sul, comunidades indígenas afetadas por enchentes vão receber um crédito extraordinário de R$ 24 milhões",
      "veiculo": "TV Prefeito",
@@ -17490,6 +17522,77 @@
    ]
   },
   {
+   "id": "d03d8447849d",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água atinge inúmeros bairros de Botucatu (SP) e Prefeitura aciona Sabesp na Justiça",
+   "resumo": "Moradores de vários bairros de Botucatu ficaram sem água em 24/12, com relatos de água escura nas torneiras. A Sabesp cita ocorrência no sistema e prevê normalização à tarde, e a Prefeitura ingressa com ação judicial contra a concessionária.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Botucatu",
+   "uf": "SP",
+   "cod_ibge": "3507506",
+   "lat": -22.8634,
+   "lon": -48.4683,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-24",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-24T12:30:06-03:00",
+   "atualizado_em": "2026-12-25T08:33:58-03:00",
+   "outros_locais": null,
+   "n_fontes": 4,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Natal de caos: falta de água e incompetência da Sabesp marcam as celebrações em Botucatu",
+     "veiculo": "Acontece Botucatu",
+     "url": "https://acontecebotucatu.com.br/geral/natal-de-caos-falta-de-agua-e-incompetencia-da-sabesp-marcam-as-celebracoes-em-botucatu/",
+     "publicado_rss": "2026-12-25T11:11:00+00:00",
+     "visto_em": "2026-12-25T08:30:11-03:00",
+     "evidencia": "Em diversos locais onde ainda havia abastecimento, moradores registraram água suja, turva e com aspecto barrento saindo das torneiras."
+    },
+    {
+     "titulo": "Calor sufocante e Natal sem água: Prefeitura de Botucatu aciona Sabesp na Justiça",
+     "veiculo": "Acontece Botucatu",
+     "url": "https://acontecebotucatu.com.br/geral/calor-sufocante-e-natal-sem-agua-prefeitura-de-botucatu-aciona-sabesp-na-justica/",
+     "publicado_rss": "2026-12-24T21:21:00+00:00",
+     "visto_em": "2026-12-24T19:00:08-03:00",
+     "evidencia": "Com inúmeros bairros da cidade sem abastecimento na véspera de Natal, prefeito Fábio Leite cobra providências urgentes e critica a concessionária"
+    },
+    {
+     "titulo": "debotuca: Moradores relatam falta de água em Botucatu na véspera de Natal",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/botucatu/noticias/3027502/botucatu/2026/12/moradores-relatam-falta-de-agua-em-botucatu-na-vespera-de-natal",
+     "publicado_rss": "2026-12-24T17:25:39+00:00",
+     "visto_em": "2026-12-24T14:30:07-03:00",
+     "evidencia": "Moradores de Botucatu relatam falta de água nesta quinta-feira (24), véspera de Natal."
+    },
+    {
+     "titulo": "Falta de água atinge diferentes bairros de Botucatu e gera reclamações em meio ao forte calor na véspera de Natal",
+     "veiculo": "Acontece Botucatu",
+     "url": "https://acontecebotucatu.com.br/cidade/falta-de-agua-atinge-diferentes-bairros-de-botucatu-e-gera-reclamacoes-em-meio-ao-forte-calor-na-vespera-de-natal/",
+     "publicado_rss": "2026-12-24T15:10:53+00:00",
+     "visto_em": "2026-12-24T12:30:06-03:00",
+     "evidencia": "Segundo leitores do Acontece Botucatu, imóveis da região estão sem abastecimento desde as 8 horas da manhã."
+    }
+   ]
+  },
+  {
    "id": "c2b615086734",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -18325,69 +18428,6 @@
      "publicado_rss": "2026-12-21T23:03:00+00:00",
      "visto_em": "2026-12-21T20:30:06-03:00",
      "evidencia": "Curto-circuito em motor afeta abastecimento de água em 37 bairros de Várzea Grande; veja a lista"
-    }
-   ]
-  },
-  {
-   "id": "d03d8447849d",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água atinge inúmeros bairros de Botucatu (SP) e Prefeitura aciona Sabesp na Justiça",
-   "resumo": "Moradores de vários bairros de Botucatu ficaram sem água em 24/12, com relatos de água escura nas torneiras. A Sabesp cita ocorrência no sistema e prevê normalização à tarde, e a Prefeitura ingressa com ação judicial contra a concessionária.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Botucatu",
-   "uf": "SP",
-   "cod_ibge": "3507506",
-   "lat": -22.8634,
-   "lon": -48.4683,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-24",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-24T12:30:06-03:00",
-   "atualizado_em": "2026-12-24T19:04:19-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Calor sufocante e Natal sem água: Prefeitura de Botucatu aciona Sabesp na Justiça",
-     "veiculo": "Acontece Botucatu",
-     "url": "https://acontecebotucatu.com.br/geral/calor-sufocante-e-natal-sem-agua-prefeitura-de-botucatu-aciona-sabesp-na-justica/",
-     "publicado_rss": "2026-12-24T21:21:00+00:00",
-     "visto_em": "2026-12-24T19:00:08-03:00",
-     "evidencia": "Com inúmeros bairros da cidade sem abastecimento na véspera de Natal, prefeito Fábio Leite cobra providências urgentes e critica a concessionária"
-    },
-    {
-     "titulo": "debotuca: Moradores relatam falta de água em Botucatu na véspera de Natal",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/botucatu/noticias/3027502/botucatu/2026/12/moradores-relatam-falta-de-agua-em-botucatu-na-vespera-de-natal",
-     "publicado_rss": "2026-12-24T17:25:39+00:00",
-     "visto_em": "2026-12-24T14:30:07-03:00",
-     "evidencia": "Moradores de Botucatu relatam falta de água nesta quinta-feira (24), véspera de Natal."
-    },
-    {
-     "titulo": "Falta de água atinge diferentes bairros de Botucatu e gera reclamações em meio ao forte calor na véspera de Natal",
-     "veiculo": "Acontece Botucatu",
-     "url": "https://acontecebotucatu.com.br/cidade/falta-de-agua-atinge-diferentes-bairros-de-botucatu-e-gera-reclamacoes-em-meio-ao-forte-calor-na-vespera-de-natal/",
-     "publicado_rss": "2026-12-24T15:10:53+00:00",
-     "visto_em": "2026-12-24T12:30:06-03:00",
-     "evidencia": "Segundo leitores do Acontece Botucatu, imóveis da região estão sem abastecimento desde as 8 horas da manhã."
     }
    ]
   },
@@ -27659,40 +27699,41 @@
   "aguardando": 46
  },
  "rodada": {
-  "ultima_rodada": "2026-12-25T08:00:08-03:00",
+  "ultima_rodada": "2026-12-25T08:30:11-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 27,
-   "itens_unicos": 19,
+   "itens_brutos": 46,
+   "itens_unicos": 31,
    "completa": true,
-   "novos": 4,
-   "descartes_filtro": 1
+   "novos": 17,
+   "descartes_filtro": 0
   },
   "triagem": {
    "executada": true,
-   "na_fila": 4,
-   "passaram_passo1": 3,
-   "lidas_passo2": 3,
-   "eventos_extraidos": 3,
-   "eventos_decididos": 0,
-   "fora_do_lote": 0,
-   "espera_lote_s": 0,
+   "na_fila": 17,
+   "passaram_passo1": 9,
+   "lidas_passo2": 9,
+   "eventos_extraidos": 8,
+   "eventos_decididos": 1,
+   "fora_do_lote": 1,
+   "espera_lote_s": 640,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.00212,
-   "chamadas": 4,
+   "custo_rodada_usd": 0.031274,
+   "chamadas": 11,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.00212
+    "claude-haiku-5-5": 0.005144,
+    "claude-sonnet-5-5": 0.02613
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.0614,
-  "mes_usd": 24.9801,
+  "hoje_usd": 0.0927,
+  "mes_usd": 25.0114,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
