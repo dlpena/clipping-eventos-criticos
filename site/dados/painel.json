@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T09:05:05-03:00",
+ "gerado_em": "2026-12-25T09:34:57-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -17460,35 +17460,35 @@
    ]
   },
   {
-   "id": "af135d8064fe",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Belém (PB) decreta situação de emergência por estiagem",
-   "resumo": "A Prefeitura de Belém, no Agreste da Paraíba, decretou situação de emergência por 90 dias (Decreto nº 24/2026, assinado em 21/12) por causa da estiagem. O decreto cita o esvaziamento de reservatórios na zona rural e a falta de poços em muitas localidades.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Belém",
-   "uf": "PB",
-   "cod_ibge": "2501906",
-   "lat": -6.7053,
-   "lon": -35.4982,
+   "id": "ea2f57a5b67b",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água atinge bairro Monjolinho, em Mairinque (SP), desde 22/12",
+   "resumo": "Moradores do bairro Monjolinho, em Mairinque, relatam falta de água desde 22/12, com torneiras secas em 24/12 e compra de galões. O g1 recebeu reclamações de pelo menos dez cidades das regiões de Sorocaba e Itapetininga, e a Sabesp atribuiu a crise ao alto consumo e ao calor.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Mairinque",
+   "uf": "SP",
+   "cod_ibge": "3528403",
+   "lat": -23.508,
+   "lon": -47.2293,
    "localizacao": "município",
-   "corpo_hidrico": "reservatórios de água da zona rural",
-   "data_evento": "2026-12-21",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-22",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
     "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
+    "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
-    "abastecimento_interrompido": false,
+    "abastecimento_interrompido": true,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-22T09:00:14-03:00",
-   "atualizado_em": "2026-12-22T09:07:26-03:00",
+   "primeiro_visto_em": "2026-12-25T09:30:11-03:00",
+   "atualizado_em": "2026-12-25T09:33:43-03:00",
    "outros_locais": null,
    "n_fontes": 1,
    "n_veiculos": 1,
@@ -17497,12 +17497,83 @@
    "com_texto": 1,
    "fontes": [
     {
-     "titulo": "Prefeitura de Belém, na PB, decreta situação de emergência por estiagem por 90 dias",
-     "veiculo": "Portal do Brejo",
-     "url": "https://portaldobrejo.com.br/prefeitura-de-belem-na-pb-decreta-situacao-de-emergencia-por-estiagem-por-90-dias/",
-     "publicado_rss": "2026-12-22T11:37:00+00:00",
-     "visto_em": "2026-12-22T09:00:14-03:00",
-     "evidencia": "A medida foi oficializada por meio do Decreto nº 24/2026, assinado pela prefeita Aline Barbosa de Lima na segunda-feira (21), e tem validade de 90 dias."
+     "titulo": "Falta de água na véspera de Natal: moradores do Monjolinho, em Mairinque, compram galões",
+     "veiculo": "Correio do Interior",
+     "url": "https://correiodointerior.com.br/falta-agua-mairinque-monjolinho/?",
+     "publicado_rss": "2026-12-25T12:00:00+00:00",
+     "visto_em": "2026-12-25T09:30:11-03:00",
+     "evidencia": "Moradores de Mairinque relataram falta de água na véspera de Natal, em meio ao calor de cerca de 36 °C."
+    }
+   ]
+  },
+  {
+   "id": "0734e4830418",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal derruba 25 árvores e causa alagamentos em Jacareí (SP)",
+   "resumo": "Após cerca de 2h30 de chuva forte em 23/12, Jacareí registrou 25 árvores caídas, dois postes derrubados, galpão destelhado e pontos de alagamento, com cerca de 30 ocorrências em andamento segundo a Defesa Civil. Não há feridos nem desabrigados ou desalojados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Jacareí",
+   "uf": "SP",
+   "cod_ibge": "3524402",
+   "lat": -23.2989,
+   "lon": -45.9905,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-23",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-23T21:00:07-03:00",
+   "atualizado_em": "2026-12-25T09:33:34-03:00",
+   "outros_locais": null,
+   "n_fontes": 4,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Chuva forte derruba 21 árvores em Jacareí e destelha casa em São José dos Campos",
+     "veiculo": "AgoraVale",
+     "url": "https://agoravale.com.br/noticias/informativo/chuva-forte-derruba-21-arvores-em-jacarei-e-destelha-casa-em-sao-jose-dos-campos",
+     "publicado_rss": "2026-12-25T12:22:07+00:00",
+     "visto_em": "2026-12-25T09:30:11-03:00",
+     "evidencia": "A chuva forte acompanhada de ventos intensos no fim da tarde de quarta-feira (23) causou estragos em Jacareí e em São José dos Campos."
+    },
+    {
+     "titulo": "Diário | Temporal provoca queda de árvores, postes e destelhamento de galpão em Jacareí",
+     "veiculo": "T7news",
+     "url": "https://t7news.com.br/noticia/temporal-provoca-queda-de-arvores-postes-e-destelhamento-de-galpao-em-jacarei",
+     "publicado_rss": "2026-12-24T01:30:00+00:00",
+     "visto_em": "2026-12-23T23:00:09-03:00",
+     "evidencia": "Defesa Civil contabiliza 25 árvores caídas e cerca de 30 ocorrências após chuva forte e rajadas de vento."
+    },
+    {
+     "titulo": "Temporal em São José dos Campos e Jacareí derruba árvores e postes",
+     "veiculo": "Metrovale Notícias",
+     "url": "https://metrovalenoticias.com.br/noticias/temporal-arvores-caidas-sao-jose-dos-campos-jacarei-postes-2312/",
+     "publicado_rss": "2026-12-24T01:22:44+00:00",
+     "visto_em": "2026-12-23T22:30:07-03:00",
+     "evidencia": "Em Jacareí, depois de cerca de 2h30 de chuva forte, foram registradas 25 árvores caídas, dois postes derrubados e parte do telhado de um galpão arrancada."
+    },
+    {
+     "titulo": "Temporal em Jacareí derruba 25 árvores, dois postes e destelha galpão após 2h30 de chuva forte",
+     "veiculo": "Vale 360 News",
+     "url": "https://www.vale360news.com.br/temporal-em-jacarei-derruba-25-arvores-dois-postes-e-destelha-galpao-apos-2h30-de-chuva-forte/",
+     "publicado_rss": "2026-12-23T23:37:44+00:00",
+     "visto_em": "2026-12-23T21:00:07-03:00",
+     "evidencia": "Após cerca de 2h30 de chuva forte, Jacareí contabiliza 25 árvores caídas, dois postes de energia e destelhou parte de um galpão"
     }
    ]
   },
@@ -19913,69 +19984,6 @@
      "publicado_rss": "2026-12-24T10:33:37+00:00",
      "visto_em": "2026-12-24T08:00:06-03:00",
      "evidencia": "As fortes chuvas em Mato Grosso do Sul deixaram 42 pontos de rodovias estaduais e federais com bloqueio total ou parcial."
-    }
-   ]
-  },
-  {
-   "id": "0734e4830418",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal derruba 25 árvores e causa alagamentos em Jacareí (SP)",
-   "resumo": "Após cerca de 2h30 de chuva forte em 23/12, Jacareí registrou 25 árvores caídas, dois postes derrubados, galpão destelhado e pontos de alagamento, com cerca de 30 ocorrências em andamento segundo a Defesa Civil. Não há feridos nem desabrigados ou desalojados.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Jacareí",
-   "uf": "SP",
-   "cod_ibge": "3524402",
-   "lat": -23.2989,
-   "lon": -45.9905,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-23",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-23T21:00:07-03:00",
-   "atualizado_em": "2026-12-23T23:03:42-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Diário | Temporal provoca queda de árvores, postes e destelhamento de galpão em Jacareí",
-     "veiculo": "T7news",
-     "url": "https://t7news.com.br/noticia/temporal-provoca-queda-de-arvores-postes-e-destelhamento-de-galpao-em-jacarei",
-     "publicado_rss": "2026-12-24T01:30:00+00:00",
-     "visto_em": "2026-12-23T23:00:09-03:00",
-     "evidencia": "Defesa Civil contabiliza 25 árvores caídas e cerca de 30 ocorrências após chuva forte e rajadas de vento."
-    },
-    {
-     "titulo": "Temporal em São José dos Campos e Jacareí derruba árvores e postes",
-     "veiculo": "Metrovale Notícias",
-     "url": "https://metrovalenoticias.com.br/noticias/temporal-arvores-caidas-sao-jose-dos-campos-jacarei-postes-2312/",
-     "publicado_rss": "2026-12-24T01:22:44+00:00",
-     "visto_em": "2026-12-23T22:30:07-03:00",
-     "evidencia": "Em Jacareí, depois de cerca de 2h30 de chuva forte, foram registradas 25 árvores caídas, dois postes derrubados e parte do telhado de um galpão arrancada."
-    },
-    {
-     "titulo": "Temporal em Jacareí derruba 25 árvores, dois postes e destelha galpão após 2h30 de chuva forte",
-     "veiculo": "Vale 360 News",
-     "url": "https://www.vale360news.com.br/temporal-em-jacarei-derruba-25-arvores-dois-postes-e-destelha-galpao-apos-2h30-de-chuva-forte/",
-     "publicado_rss": "2026-12-23T23:37:44+00:00",
-     "visto_em": "2026-12-23T21:00:07-03:00",
-     "evidencia": "Após cerca de 2h30 de chuva forte, Jacareí contabiliza 25 árvores caídas, dois postes de energia e destelhou parte de um galpão"
     }
    ]
   },
@@ -22541,53 +22549,6 @@
    ]
   },
   {
-   "id": "f3a30d439ac7",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva de 200 mm causa alagamentos e deslizamento em Bocaina de Minas (MG)",
-   "resumo": "A Defesa Civil estima cerca de 200 mm de chuva em duas horas na noite de 21/12 em Bocaina de Minas, com alagamentos, queda de postes e árvores e deslizamento em trecho da pista. Não houve vítimas nem desalojados, e o trânsito foi liberado.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Bocaina de Minas",
-   "uf": "MG",
-   "cod_ibge": "3107208",
-   "lat": -22.2157,
-   "lon": -44.4828,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-21",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-22T09:00:14-03:00",
-   "atualizado_em": "2026-12-22T09:06:58-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Chuva causa alagamentos, queda de postes e árvores em Bocaina de Minas, MG",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/22/chuva-causa-alagamentos-queda-de-postes-e-arvores-em-bocaina-de-minas-mg.ghtml",
-     "publicado_rss": "2026-12-22T11:34:23+00:00",
-     "visto_em": "2026-12-22T09:00:14-03:00",
-     "evidencia": "Não houve registro de vítimas."
-    }
-   ]
-  },
-  {
    "id": "9c93cd521647",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -24080,53 +24041,6 @@
      "publicado_rss": "2026-12-21T12:53:55+00:00",
      "visto_em": "2026-12-21T10:00:07-03:00",
      "evidencia": "Desta vez, o problema ocorre no Alto do Cancão, onde a situação tem gerado reclamação por parte dos moradores."
-    }
-   ]
-  },
-  {
-   "id": "74bedaf6f52f",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal causa alagamentos e queda de árvores em Rondonópolis (MT)",
-   "resumo": "Tempestade com ventos de até 72 km/h atingiu Rondonópolis na noite de 21/12, derrubou árvores, causou alagamentos em diferentes pontos e danificou a Praça Brasil. A Prefeitura não registrou feridos e a dimensão total dos danos ainda não foi informada.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Rondonópolis",
-   "uf": "MT",
-   "cod_ibge": "5107602",
-   "lat": -16.5675,
-   "lon": -54.6848,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-21",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-22T09:00:14-03:00",
-   "atualizado_em": "2026-12-22T09:07:06-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Ventos de 72 km/h derrubam árvores e provocam estragos em Rondonópolis",
-     "veiculo": "24 horas mt",
-     "url": "https://24horasmt.com.br/cidades/ventos-de-72-km-h-derrubam-arvores-e-provocam-estragos-em-rondonopolis/",
-     "publicado_rss": "2026-12-22T10:30:00+00:00",
-     "visto_em": "2026-12-22T09:00:14-03:00",
-     "evidencia": "A força do temporal derrubou árvores, causou alagamentos em diferentes pontos da cidade e atingiu a estrutura da Praça Brasil, onde ocorre a programação do Natal do Amor."
     }
    ]
   },
@@ -27679,45 +27593,48 @@
   ]
  },
  "contagem": {
-  "publicados": 168,
+  "publicados": 166,
   "em_acompanhamento": 12,
-  "aguardando": 46
+  "aguardando": 45
  },
  "rodada": {
-  "ultima_rodada": "2026-12-25T09:00:21-03:00",
+  "ultima_rodada": "2026-12-25T09:30:11-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
-   "buscas": 39,
-   "itens_brutos": 53,
-   "itens_unicos": 33,
-   "completa": true,
-   "novos": 13,
-   "descartes_filtro": 1
+   "buscas": 38,
+   "itens_brutos": 70,
+   "itens_unicos": 49,
+   "completa": false,
+   "novos": 17,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
-   "na_fila": 13,
-   "passaram_passo1": 6,
-   "lidas_passo2": 6,
+   "na_fila": 17,
+   "passaram_passo1": 8,
+   "lidas_passo2": 8,
    "eventos_extraidos": 5,
-   "eventos_decididos": 0,
+   "eventos_decididos": 2,
    "fora_do_lote": 0,
-   "espera_lote_s": 0,
+   "espera_lote_s": 64,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.002556,
-   "chamadas": 7,
+   "custo_rodada_usd": 0.014575,
+   "chamadas": 10,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.002556
+    "claude-haiku-5-5": 0.003721,
+    "claude-sonnet-5-5": 0.010854
    }
   },
-  "avisos": []
+  "avisos": [
+   "busca '\"abertura de comportas\" OR \"abre comportas\" OR \"comportas abertas\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+  ]
  },
  "custo": {
-  "hoje_usd": 0.0953,
-  "mes_usd": 25.014,
+  "hoje_usd": 0.1098,
+  "mes_usd": 25.0285,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
