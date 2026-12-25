@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T23:03:56-03:00",
+ "gerado_em": "2026-12-24T23:34:14-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -25000,53 +25000,6 @@
      "evidencia": "Os impactos da estiagem já levaram o governo federal a reconhecer situação de emergência, entre setembro e novembro, em municípios das duas bacias no estado, incluindo Tapauá, Lábrea, Pauini, Beruri, Eirunepé, Envira, Carauari e Ipixuna."
     }
    ]
-  },
-  {
-   "id": "a007a03228b8",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "contaminacao_de_agua",
-   "titulo": "Ibama e Sesai coletam amostras no rio Bacajá (PA) após floração de cianobactérias",
-   "resumo": "Ibama e Sesai coletaram água no rio Bacajá em 17/12 para investigar floração de cianobactérias que se estendeu por cerca de 70 km. Em novembro, centenas de famílias ribeirinhas e indígenas em Anapu e Senador José Porfírio enfrentavam falta de água.",
-   "gravidade": 3,
-   "urgencia": "acompanhamento",
-   "municipio": "Anapu",
-   "uf": "PA",
-   "cod_ibge": "1500859",
-   "lat": -3.9972,
-   "lon": -51.3013,
-   "localizacao": "município",
-   "corpo_hidrico": "rio Bacajá",
-   "data_evento": "2026-12-17",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-21T23:00:07-03:00",
-   "atualizado_em": "2026-12-21T23:04:08-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Suspeita de cianotoxinas leva Ibama e Sesai a testar água do Bacajá",
-     "veiculo": "O Cafezinho",
-     "url": "https://www.ocafezinho.com/2026-12-21/suspeita-de-cianotoxinas-leva-ibama-e-sesai-a-testar-agua-do-bacaja/",
-     "publicado_rss": "2026-12-22T01:20:00+00:00",
-     "visto_em": "2026-12-21T23:00:07-03:00",
-     "evidencia": "Em novembro, centenas de famílias ribeirinhas e dos povos indígenas Xikrin e Arara enfrentavam falta de água e problemas sanitários."
-    }
-   ]
   }
  ],
  "ana": {
@@ -28150,46 +28103,45 @@
   ]
  },
  "contagem": {
-  "publicados": 172,
+  "publicados": 171,
   "em_acompanhamento": 12,
   "aguardando": 47
  },
  "rodada": {
-  "ultima_rodada": "2026-12-24T23:00:15-03:00",
+  "ultima_rodada": "2026-12-24T23:30:08-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 41,
-   "itens_unicos": 30,
+   "itens_brutos": 28,
+   "itens_unicos": 21,
    "completa": true,
-   "novos": 7,
-   "descartes_filtro": 0
+   "novos": 2,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
-   "na_fila": 7,
-   "passaram_passo1": 5,
-   "lidas_passo2": 5,
-   "eventos_extraidos": 4,
-   "eventos_decididos": 1,
-   "fora_do_lote": 1,
+   "na_fila": 2,
+   "passaram_passo1": 0,
+   "lidas_passo2": 0,
+   "eventos_extraidos": 0,
+   "eventos_decididos": 0,
+   "fora_do_lote": 0,
    "espera_lote_s": 0,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.02618,
-   "chamadas": 7,
+   "custo_rodada_usd": 0.000104,
+   "chamadas": 1,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.002992,
-    "claude-sonnet-5-5": 0.023188
+    "claude-haiku-5-5": 0.000104
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.7234,
-  "mes_usd": 24.9186,
+  "hoje_usd": 0.7235,
+  "mes_usd": 24.9187,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
