@@ -1,35 +1,37 @@
 {
- "ultima_rodada": "2026-12-24T20:30:06-03:00",
+ "ultima_rodada": "2026-12-24T21:00:07-03:00",
  "janela_horas": 2,
  "ultima_coleta_completa": "2026-12-24T20:30:06-03:00",
- "duracao_s": 222,
+ "duracao_s": 838,
  "coleta": {
   "janela_horas": 2,
-  "buscas": 39,
-  "itens_brutos": 69,
-  "itens_unicos": 51,
-  "completa": true,
-  "novos": 14,
+  "buscas": 38,
+  "itens_brutos": 47,
+  "itens_unicos": 38,
+  "completa": false,
+  "novos": 8,
   "descartes_filtro": 0
  },
  "triagem": {
   "executada": true,
-  "na_fila": 14,
+  "na_fila": 8,
   "passaram_passo1": 5,
   "lidas_passo2": 5,
   "eventos_extraidos": 5,
   "eventos_decididos": 2,
   "fora_do_lote": 1,
-  "espera_lote_s": 0,
+  "espera_lote_s": 622,
   "pendentes": 0,
   "ana_na_midia": 0,
   "caso": 0,
-  "custo_rodada_usd": 0.008428,
-  "chamadas": 7,
+  "custo_rodada_usd": 0.022766,
+  "chamadas": 8,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.002411,
-   "claude-sonnet-5-5": 0.006017
+   "claude-haiku-5-5": 0.002461,
+   "claude-sonnet-5-5": 0.020305
   }
  },
- "avisos": []
+ "avisos": [
+  "busca '\"situação de emergência\" decreta chuva OR enchente': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+ ]
 }
