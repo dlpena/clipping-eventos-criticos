@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T17:34:07-03:00",
+ "gerado_em": "2026-12-25T18:05:07-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,93 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "9805fd582569",
+   "secao": "agua_barragens",
+   "tipo_evento": "barragem",
+   "titulo": "Barragem da UHE São João rompe em Ponta Porã (MS) e agrava cheia do Rio Dourados",
+   "resumo": "A barragem da UHE São João, em Ponta Porã, rompeu e agravou a cheia do Rio Dourados, que invadiu casas no distrito de Itahum, em Dourados, e deixou moradores ilhados. A Sanesul perdeu a estação de bombeamento e pediu economia de água; há desaparecidos e mais de 430 pessoas fora de casa nas enchentes no estado.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Dourados",
+   "uf": "MS",
+   "cod_ibge": "5003702",
+   "lat": -22.1449,
+   "lon": -54.8389,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Dourados",
+   "data_evento": "2026-12-21",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 2,
+    "desabrigados_ou_desalojados": 430,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": true,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "inundacao",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-22T19:30:06-03:00",
+   "atualizado_em": "2026-12-25T18:03:38-03:00",
+   "outros_locais": null,
+   "n_fontes": 6,
+   "n_veiculos": 6,
+   "fonte_unica": false,
+   "com_evidencia": 6,
+   "com_texto": 6,
+   "fontes": [
+    {
+     "titulo": "MP cobra fiscalização de 38 barragens em cidades atingidas pelas chuvas em MS",
+     "veiculo": "JD1 Notícias",
+     "url": "https://www.jd1noticias.com/cidade/2026/12/25/mp-cobra-fiscalizacao-de-38-barragens-em-cidades-atingidas-pelas-chuvas-em-ms.html",
+     "publicado_rss": "2026-12-25T20:49:00+00:00",
+     "visto_em": "2026-12-25T18:00:06-03:00",
+     "evidencia": "Duas estruturas receberam classificação de risco muito alto: uma em Amambai, que depende de verificação em campo, e outra em Dourados, que não teve licença ambiental localizada e também aguarda vistoria."
+    },
+    {
+     "titulo": "MP pede providências sobre 38 barragens em cidades atingidas pelas chuvas",
+     "veiculo": "diariodigital.com.br",
+     "url": "https://www.diariodigital.com.br/geral/mp-pede-providencias-sobre-38-barragens-em-cidades-atingidas-pelas-chuvas",
+     "publicado_rss": "2026-12-24T21:29:00+00:00",
+     "visto_em": "2026-12-24T19:00:08-03:00",
+     "evidencia": "expediu ofício ao Instituto de Meio Ambiente de MS (Imasul) pedindo providências urgentes sobre 38 barragens localizadas em 19 municípios que decretaram emergência ou calamidade pública por causa das chuvas."
+    },
+    {
+     "titulo": "MPMS pede providências urgentes após rompimento de barragem",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/24/mpms-pede-providencias-urgentes-apos-rompimento-de-barragem.html",
+     "publicado_rss": "2026-12-24T13:15:00+00:00",
+     "visto_em": "2026-12-24T10:30:07-03:00",
+     "evidencia": "38 barragens em 19 municípios que decretaram emergência ou calamidade pública por causa das chuvas"
+    },
+    {
+     "titulo": "Alerta em MS: Rompimento em usina piora cheia do rio Dourados e deixa mais de 400 atingidos (veja o vídeo)",
+     "veiculo": "Jornal da Cidade Online",
+     "url": "https://www.jornaldacidadeonline.com.br/noticias/93355/alerta-em-ms-rompimento-em-usina-piora-cheia-do-rio-dourados-e-deixa-mais-de-400-atingidos",
+     "publicado_rss": "2026-12-23T19:17:00+00:00",
+     "visto_em": "2026-12-23T16:30:15-03:00",
+     "evidencia": "A Prefeitura de Ponta Porã informou que 415 pessoas foram atingidas pelas chuvas: 140 estão em alojamentos municipais, 130 buscaram abrigo com familiares e 145 recebem assistência sem deixar suas casas."
+    },
+    {
+     "titulo": "Rompimento de barragem agrava enchentes e deixa desaparecida em MS",
+     "veiculo": "Diário do Estado",
+     "url": "https://diariodoestadogo.com.br/rompimento-de-barragem-agrava-enchentes-e-deixa-desaparecida-em-ms/",
+     "publicado_rss": "2026-12-22T23:50:26+00:00",
+     "visto_em": "2026-12-22T21:00:07-03:00",
+     "evidencia": "A barragem da Usina Hidrelétrica São João, situada em Ponta Porã, rompeu na madrugada de segunda-feira, 21, contribuindo para o agravamento das enchentes no Rio Dourados."
+    },
+    {
+     "titulo": "Barragem de hidrelétrica rompe e agrava enchente do rio Dourados em MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/22/barragem-de-hidreletrica-rompe-e-agrava-enchente-do-rio-dourados-em-ms.ghtml",
+     "publicado_rss": "2026-12-22T22:15:22+00:00",
+     "visto_em": "2026-12-22T19:30:06-03:00",
+     "evidencia": "A barragem da Usina Hidrelétrica São João, localizada em Ponta Porã, rompeu e agravou a situação de enchente do Rio Dourados."
+    }
+   ]
+  },
   {
    "id": "cf4c7c08dfd8",
    "secao": "desastres",
@@ -2171,85 +2258,6 @@
      "publicado_rss": "2026-12-23T22:44:47+00:00",
      "visto_em": "2026-12-23T20:00:08-03:00",
      "evidencia": "Nesta quarta-feira (23), há duas pessoas desaparecidas por causa de alagamentos e enxurradas, uma em Dourados e outra em Fátima do Sul."
-    }
-   ]
-  },
-  {
-   "id": "9805fd582569",
-   "secao": "agua_barragens",
-   "tipo_evento": "barragem",
-   "titulo": "Barragem da UHE São João rompe em Ponta Porã (MS) e agrava cheia do Rio Dourados",
-   "resumo": "A barragem da UHE São João, em Ponta Porã, rompeu e agravou a cheia do Rio Dourados, que invadiu casas no distrito de Itahum, em Dourados, e deixou moradores ilhados. A Sanesul perdeu a estação de bombeamento e pediu economia de água; há desaparecidos e mais de 430 pessoas fora de casa nas enchentes no estado.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Dourados",
-   "uf": "MS",
-   "cod_ibge": "5003702",
-   "lat": -22.1449,
-   "lon": -54.8389,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Dourados",
-   "data_evento": "2026-12-21",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 2,
-    "desabrigados_ou_desalojados": 430,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": true,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "inundacao",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-22T19:30:06-03:00",
-   "atualizado_em": "2026-12-24T19:04:01-03:00",
-   "outros_locais": null,
-   "n_fontes": 5,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "MP pede providências sobre 38 barragens em cidades atingidas pelas chuvas",
-     "veiculo": "diariodigital.com.br",
-     "url": "https://www.diariodigital.com.br/geral/mp-pede-providencias-sobre-38-barragens-em-cidades-atingidas-pelas-chuvas",
-     "publicado_rss": "2026-12-24T21:29:00+00:00",
-     "visto_em": "2026-12-24T19:00:08-03:00",
-     "evidencia": "expediu ofício ao Instituto de Meio Ambiente de MS (Imasul) pedindo providências urgentes sobre 38 barragens localizadas em 19 municípios que decretaram emergência ou calamidade pública por causa das chuvas."
-    },
-    {
-     "titulo": "MPMS pede providências urgentes após rompimento de barragem",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/24/mpms-pede-providencias-urgentes-apos-rompimento-de-barragem.html",
-     "publicado_rss": "2026-12-24T13:15:00+00:00",
-     "visto_em": "2026-12-24T10:30:07-03:00",
-     "evidencia": "38 barragens em 19 municípios que decretaram emergência ou calamidade pública por causa das chuvas"
-    },
-    {
-     "titulo": "Alerta em MS: Rompimento em usina piora cheia do rio Dourados e deixa mais de 400 atingidos (veja o vídeo)",
-     "veiculo": "Jornal da Cidade Online",
-     "url": "https://www.jornaldacidadeonline.com.br/noticias/93355/alerta-em-ms-rompimento-em-usina-piora-cheia-do-rio-dourados-e-deixa-mais-de-400-atingidos",
-     "publicado_rss": "2026-12-23T19:17:00+00:00",
-     "visto_em": "2026-12-23T16:30:15-03:00",
-     "evidencia": "A Prefeitura de Ponta Porã informou que 415 pessoas foram atingidas pelas chuvas: 140 estão em alojamentos municipais, 130 buscaram abrigo com familiares e 145 recebem assistência sem deixar suas casas."
-    },
-    {
-     "titulo": "Rompimento de barragem agrava enchentes e deixa desaparecida em MS",
-     "veiculo": "Diário do Estado",
-     "url": "https://diariodoestadogo.com.br/rompimento-de-barragem-agrava-enchentes-e-deixa-desaparecida-em-ms/",
-     "publicado_rss": "2026-12-22T23:50:26+00:00",
-     "visto_em": "2026-12-22T21:00:07-03:00",
-     "evidencia": "A barragem da Usina Hidrelétrica São João, situada em Ponta Porã, rompeu na madrugada de segunda-feira, 21, contribuindo para o agravamento das enchentes no Rio Dourados."
-    },
-    {
-     "titulo": "Barragem de hidrelétrica rompe e agrava enchente do rio Dourados em MS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/22/barragem-de-hidreletrica-rompe-e-agrava-enchente-do-rio-dourados-em-ms.ghtml",
-     "publicado_rss": "2026-12-22T22:15:22+00:00",
-     "visto_em": "2026-12-22T19:30:06-03:00",
-     "evidencia": "A barragem da Usina Hidrelétrica São João, localizada em Ponta Porã, rompeu e agravou a situação de enchente do Rio Dourados."
     }
    ]
   },
@@ -6728,948 +6736,6 @@
    ]
   },
   {
-   "id": "b67bc4c19b1d",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Criança arrastada por enxurrada é achada morta em Guararapes (SP)",
-   "resumo": "Criança de cinco anos, arrastada por enxurrada para uma galeria pluvial em 28/11, teve o corpo encontrado pelos Bombeiros em 2/12 no córrego em Guararapes. Duas crianças de 13 anos que foram arrastadas junto se agarraram à margem do rio Barra Grande e foram resgatadas com ferimentos leves.",
-   "gravidade": 5,
-   "urgencia": "dias",
-   "municipio": "Guararapes",
-   "uf": "SP",
-   "cod_ibge": "3518206",
-   "lat": -21.2852,
-   "lon": -50.6951,
-   "localizacao": "município",
-   "corpo_hidrico": "rio Barra Grande",
-   "data_evento": "2026-11-28",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-03T11:09:08-03:00",
-   "atualizado_em": "2026-12-22T17:33:34-03:00",
-   "outros_locais": [],
-   "n_fontes": 60,
-   "n_veiculos": 32,
-   "fonte_unica": false,
-   "com_evidencia": 58,
-   "com_texto": 20,
-   "fontes": [
-    {
-     "titulo": "Atenção à chuva: temporal atinge diferentes regiões de SP",
-     "veiculo": "band.com.br",
-     "url": "https://www.band.com.br/nacional/brasil/atencao-a-chuva-temporal-atinge-diferentes-regioes-de-sp",
-     "publicado_rss": "2026-12-22T19:50:12+00:00",
-     "visto_em": "2026-12-22T17:30:07-03:00",
-     "evidencia": "Atenção à chuva: temporal atinge diferentes regiões de SP"
-    },
-    {
-     "titulo": "O governador de São Paulo, Tarcísio de Freitas, publicou um vídeo nesta segunda-feira (21) para explicar sua declaração de que não sabia como resolver imediatamente os problemas causados pelas enchentes no estado. Na gravação, Tarcísio afirmou que",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/reel/DhNo_2tyv2O/",
-     "publicado_rss": "2026-12-21T14:00:15+00:00",
-     "visto_em": "2026-12-21T11:30:06-03:00",
-     "evidencia": "O governador de São Paulo, Tarcísio de Freitas, publicou um vídeo nesta segunda-feira (21) para explicar sua declaração de que não sabia como resolver imediatamente os problemas causados pelas enchentes no estado."
-    },
-    {
-     "titulo": "Chuva e granizo provocam alagamentos e arrastam carros no interior de São Paulo e em Minas Gerais",
-     "veiculo": "BandNews",
-     "url": "https://bandnewstv.uol.com.br/geral/chuva-e-granizo-provocam-alagamentos-e-arrastam-carros-no-interior-de-sao-paulo-e-em-minas-gerais",
-     "publicado_rss": "2026-12-21T11:10:11+00:00",
-     "visto_em": "2026-12-21T08:30:06-03:00",
-     "evidencia": "Chuva e granizo provocam alagamentos e arrastam carros no interior de São Paulo e em Minas Gerais"
-    },
-    {
-     "titulo": "SP tem manhã de caos com chuva, alagamentos e congestionamento",
-     "veiculo": "Estadão",
-     "url": "https://www.estadao.com.br/em-alta/sao-paulo/sao-paulo-entra-em-estado-de-atencao-para-alagamentos-npr/",
-     "publicado_rss": "2026-12-20T23:11:50+00:00",
-     "visto_em": "2026-12-20T22:00:06-03:00",
-     "evidencia": "SP tem manhã de caos com chuva, alagamentos e congestionamento"
-    },
-    {
-     "titulo": "Tarcísio de Freitas, governador de São Paulo, afirmou não saber qual é a solução imediata para o problema das enchentes no estado. Durante um pronunciamento sobre os temporais, ele declarou que o problema é histórico, demanda altos investimentos e",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/reel/DhLV229i40P/",
-     "publicado_rss": "2026-12-20T16:33:57+00:00",
-     "visto_em": "2026-12-20T15:30:06-03:00",
-     "evidencia": "Tarcísio de Freitas, governador de São Paulo, afirmou não saber qual é a solução imediata para o problema das enchentes no estado."
-    },
-    {
-     "titulo": "Tarcísio admite dificuldades para solucionar enchentes em cidades de São Paulo",
-     "veiculo": "Vero Notícias",
-     "url": "https://veronoticias.com/politica/tarcisio-admite-dificuldades-para-solucionar-enchentes-em-cidades-de-sao-paulo/",
-     "publicado_rss": "2026-12-20T15:15:00+00:00",
-     "visto_em": "2026-12-20T12:30:06-03:00",
-     "evidencia": "Durante visita a municípios atingidos pelas chuvas, ele defendeu a elaboração de um plano de longo prazo para enfrentar o problema."
-    },
-    {
-     "titulo": "Enxurrada arrasta carros durante forte chuva em SP; veja vídeo",
-     "veiculo": "FOLHAMAX",
-     "url": "https://www.folhamax.com/mundo/enxurrada-arrasta-carros-durante-forte-chuva-em-sp-veja-video/587790",
-     "publicado_rss": "2026-12-20T14:00:00+00:00",
-     "visto_em": "2026-12-20T11:30:06-03:00",
-     "evidencia": "Enxurrada arrasta carros durante forte chuva em SP; veja vídeo"
-    },
-    {
-     "titulo": "Moradores de SP ficam presos em trânsito causado por alagamento: ‘Desesperador’",
-     "veiculo": "Estadão",
-     "url": "https://www.estadao.com.br/em-alta/sao-paulo/moradores-de-sp-ficam-presos-em-transito-causado-por-alagamento-desesperador/",
-     "publicado_rss": "2026-12-20T01:31:51+00:00",
-     "visto_em": "2026-12-19T23:30:06-03:00",
-     "evidencia": "Moradores de SP ficam presos em trânsito causado por alagamento: ‘Desesperador’"
-    },
-    {
-     "titulo": "Tarcísio visita cidades alagadas e diz não saber como resolver o problema",
-     "veiculo": "UOL Notícias",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/19/tarcisio-visita-cidades-alagadas-e-diz-nao-saber-como-resolver-o-problema.htm",
-     "publicado_rss": "2026-12-19T20:07:36+00:00",
-     "visto_em": "2026-12-19T17:30:07-03:00",
-     "evidencia": "Tarcísio visita cidades alagadas e diz não saber como resolver o problema"
-    },
-    {
-     "titulo": "Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas",
-     "veiculo": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-temporais-em-mogi-piracicaba-e-campinas",
-     "publicado_rss": "2026-12-19T15:45:00+00:00",
-     "visto_em": "2026-12-19T13:00:06-03:00",
-     "evidencia": "No dia 10, Tarcísio de Freitas assinou um decreto que declara situação de emergência em dez municípios que foram afetados por fortes chuvas nos dias 6 e 7 de dezembro."
-    },
-    {
-     "titulo": "Enxurrada arrasta carros em cidade do interior de SP durante temporal",
-     "veiculo": "UOL Notícias",
-     "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/19/enxurrada-arrasta-carros-em-cidade-do-interior-de-sp-durante-temporal.htm",
-     "publicado_rss": "2026-12-19T13:45:00+00:00",
-     "visto_em": "2026-12-19T12:00:07-03:00",
-     "evidencia": "Enxurrada arrasta carros em cidade do interior de SP durante temporal"
-    },
-    {
-     "titulo": "VÍDEO: Enxurrada arrasta carros em cidade do interior de SP durante temporal",
-     "veiculo": "Estadão",
-     "url": "https://www.estadao.com.br/em-alta/sao-paulo/video-enxurrada-arrasta-carros-em-cidade-do-interior-de-sp-durante-temporal-npr/",
-     "publicado_rss": "2026-12-19T13:04:57+00:00",
-     "visto_em": "2026-12-19T10:30:06-03:00",
-     "evidencia": "Enxurrada arrasta carros em cidade do interior de SP durante temporal"
-    },
-    {
-     "titulo": "Enxurrada arrasta carros no interior de São Paulo",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/bom-dia-sabado/video/enxurrada-arrasta-carros-no-interior-de-sao-paulo-15348215.ghtml",
-     "publicado_rss": "2026-12-19T10:40:42+00:00",
-     "visto_em": "2026-12-19T08:30:05-03:00",
-     "evidencia": "Enxurrada arrasta carros no interior de São Paulo G1"
-    },
-    {
-     "titulo": "VÍDEO: moradores se reúnem para fazer churrasco em meio a alagamento na Grande SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/video/video-moradores-se-reunem-para-fazer-churrasco-em-meio-a-alagamento-na-grande-sp-15347677.ghtml",
-     "publicado_rss": "2026-12-19T00:31:02+00:00",
-     "visto_em": "2026-12-18T23:30:05-03:00",
-     "evidencia": "VÍDEO: moradores se reúnem para fazer churrasco em meio a alagamento na Grande SP"
-    },
-    {
-     "titulo": "Temporal em São Paulo registrou 80 pontos de alagamento na quarta-feira (16). Estado soma 2.094 desalojados e prevê novo ciclo de chuvas no fim de semana.",
-     "veiculo": "www.portalviu.com.br",
-     "url": "https://www.portalviu.com.br/tviu/temporal-sao-paulo-80-pontos-alagamento-balanco/attachment/foto-destacada-700x350-79",
-     "publicado_rss": "2026-12-18T22:04:12+00:00",
-     "visto_em": "2026-12-18T19:30:06-03:00",
-     "evidencia": "Estado soma 2.094 desalojados e prevê novo ciclo de chuvas no fim de semana."
-    },
-    {
-     "titulo": "Chuva forte São Paulo já deixou mais de 2.000 desalojados e continua até sábado",
-     "veiculo": "LUSA",
-     "url": "https://www.lusa.pt/lusofonia/article/2026-12-18/48318979/chuva-forte-s%C3%A3o-paulo-j%C3%A1-deixou-mais-de-2-000-desalojados-e-continua-at%C3%A9-s%C3%A1bado",
-     "publicado_rss": "2026-12-18T15:59:00+00:00",
-     "visto_em": "2026-12-18T13:00:06-03:00",
-     "evidencia": "Chuva forte São Paulo já deixou mais de 2.000 desalojados e continua até sábado"
-    },
-    {
-     "titulo": "SP enfrenta limpeza após temporal, com 2 mil desabrigados e previsão de mais chuvas no verão",
-     "veiculo": "R7",
-     "url": "https://www.r7.com/jr-na-tv/video/sp-enfrenta-limpeza-apos-temporal-com-2-mil-desabrigados-e-previsao-de-mais-chuvas-no-verao-17122026/",
-     "publicado_rss": "2026-12-17T23:58:12+00:00",
-     "visto_em": "2026-12-17T21:30:04-03:00",
-     "evidencia": null
-    },
-    {
-     "titulo": "Chuva em SP deixa mais de 2 mil desalojados e causa alagamentos",
-     "veiculo": "ISTOÉ Independente",
-     "url": "https://istoe.com.br/chuva-sp-desalojados-alagamentos-transbordamentos-dezembro-2026",
-     "publicado_rss": "2026-12-17T23:04:36+00:00",
-     "visto_em": "2026-12-17T20:30:03-03:00",
-     "evidencia": "Chuva em SP deixa mais de 2 mil desalojados e causa alagamentos"
-    },
-    {
-     "titulo": "Cerca de 2,1 mil pessoas estão desalojadas após chuvas em São Paulo",
-     "veiculo": "R7",
-     "url": "https://www.r7.com/record-news/link-record-news/video/cerca-de-21-mil-pessoas-estao-desalojadas-apos-chuvas-em-sao-paulo-17122026/",
-     "publicado_rss": "2026-12-17T23:00:44+00:00",
-     "visto_em": "2026-12-17T20:30:03-03:00",
-     "evidencia": "Cerca de 2,1 mil pessoas estão desalojadas após chuvas em São Paulo R7"
-    },
-    {
-     "titulo": "Idosa sem enxergar fica ilhada no andar de cima após enchente em SP",
-     "veiculo": "band.com.br",
-     "url": "https://www.band.com.br/nacional/brasil/idosa-sem-enxergar-fica-ilhada-no-andar-de-cima-apos-enchente-em-sp",
-     "publicado_rss": "2026-12-17T21:11:12+00:00",
-     "visto_em": "2026-12-17T20:00:03-03:00",
-     "evidencia": "Idosa sem enxergar fica ilhada no andar de cima após enchente em SP"
-    },
-    {
-     "titulo": "Moradores fazem churrasco em meio a alagamento no Jardim Pantanal, em SP | #CidadeAlerta #Shorts",
-     "veiculo": "R7",
-     "url": "https://record.r7.com/cidade-alerta/moradores-fazem-churrasco-em-meio-a-alagamento-no-jardim-pantanal-em-sp-cidadealerta-shorts-17122026/",
-     "publicado_rss": "2026-12-17T20:59:54+00:00",
-     "visto_em": "2026-12-17T19:30:05-03:00",
-     "evidencia": "Moradores fazem churrasco em meio a alagamento no Jardim Pantanal, em SP"
-    },
-    {
-     "titulo": "Sem ir ao banheiro nem comer: o drama de quem ficou 12 h ilhado em SP",
-     "veiculo": "BOL",
-     "url": "https://www.bol.uol.com.br/noticias/2026/12/17/chuva-alaga-dutra-e-marginal-e-deixa-motoristas-12h-no-transito.ghtm",
-     "publicado_rss": "2026-12-17T17:15:53+00:00",
-     "visto_em": "2026-12-17T15:30:07-03:00",
-     "evidencia": "Sem ir ao banheiro nem comer: o drama de quem ficou 12 h ilhado em SP"
-    },
-    {
-     "titulo": "Moradores utilizam embarcações improvisadas para resgatar ilhados pela enchente em São Paulo",
-     "veiculo": "Terra",
-     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOeXNqMUxlYjloNDNkN3RmdFpBdmlVZUNMekNyWUZlU3l1cnRRVm96aXIwajlKYjNVOVk2czJLQURNaEFfSWZON2tIZGROMG9OYkQtUW1ncEhVVm8ya19qN2RPdkRNUUc4S3pmSTZZTmpVWDRfeC1HMVZxMmJ2eVJzSW1nYXEtUkltUnZpWURxS1ZxTHRQaU5ScWpCcDBIOFZjeS1CMzZGczktVWlVYzdTZnlaSm5DSHgzSVdfWllvRHRHYUQya0pXbXZKNlhnQTVnVDBwckNEZlVSdzlGV2FaQm9UV3hrR2tPVExYWG1TWUN4bE5CVmdLU2tad0NpcGp0WDh2OE85ZmdPSTBvbmRzTkt1WDQyT3EzYmdKeUVjdw?oc=5",
-     "publicado_rss": "2026-12-17T11:03:52+00:00",
-     "visto_em": "2026-12-17T08:30:06-03:00",
-     "evidencia": "Moradores utilizam embarcações improvisadas para resgatar ilhados pela enchente em São Paulo"
-    },
-    {
-     "titulo": "Chuvas em SP deixam mais de 2 mil desalojados e afetam 17 cidades",
-     "veiculo": "UOL Notícias",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/chuvas-em-sp-deixam-mais-de-2-mil-desalojados-e-afetam-17-cidades.ghtm",
-     "publicado_rss": "2026-12-17T10:03:13+00:00",
-     "visto_em": "2026-12-17T07:30:06-03:00",
-     "evidencia": "Chuvas em SP deixam mais de 2 mil desalojados e afetam 17 cidades"
-    },
-    {
-     "titulo": "Fortes chuvas causam pontos de alagamento nas cidades da região",
-     "veiculo": "Santa Portal",
-     "url": "https://santaportal.com.br/baixada/fortes-chuvas-causam-pontos-de-alagamento-nas-cidades-da-regiao/",
-     "publicado_rss": "2026-12-16T23:00:00+00:00",
-     "visto_em": "2026-12-16T20:30:06-03:00",
-     "evidencia": "Foram registrados pontos de alagamento na Avenida Nossa Senhora de Fátima."
-    },
-    {
-     "titulo": "Estado prevê mais de R$ 7,7 milhões para 11 cidades atingidas por chuvas em SP",
-     "veiculo": "Jornal Diário do Povo",
-     "url": "https://diario.dopovo.com.br/2026/12/16/estado-preve-mais-de-r-77-milhoes-para-11-cidades-atingidas-por-chuvas-em-sp/",
-     "publicado_rss": "2026-12-16T21:17:00+00:00",
-     "visto_em": "2026-12-16T18:30:06-03:00",
-     "evidencia": "As cidades registraram, juntas, 16,7 mil pessoas desabrigadas ou desalojadas, segundo a Agência SP."
-    },
-    {
-     "titulo": "Governo de SP envia fogões, geladeiras e mais de R$ 7 milhões para cidades afetadas por enchentes na região de Campinas",
-     "veiculo": "Fato Paulista",
-     "url": "https://fatopaulista.com.br/governo-sp-geladeira-fogoes-enchentes-campinas/",
-     "publicado_rss": "2026-12-15T22:45:24+00:00",
-     "visto_em": "2026-12-15T20:30:04-03:00",
-     "evidencia": "Balanço consolidado pela Defesa Civil aponta que mais de 400 pessoas ficaram desabrigadas e outras 1.290 desalojadas em toda a extensão territorial atingida pelas fortes chuvas que castigaram as regiões de Campinas e Piracicaba."
-    },
-    {
-     "titulo": "Médico entra na enchente com prancha de surfe e marreta, quebra vidro de carro submerso e resgata idoso sem ferimentos em SP",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/trends/2026/12/15/medico-entra-na-enchente-com-prancha-de-surfe-e-marreta-quebra-vidro-de-carro-submerso-e-resgata-idoso-sem-ferimentos-em-sp/",
-     "publicado_rss": "2026-12-15T14:45:00+00:00",
-     "visto_em": "2026-12-15T12:00:05-03:00",
-     "evidencia": "Médico entra na enchente com prancha de surfe e marreta, quebra vidro de carro submerso e resgata idoso sem ferimentos em SP"
-    },
-    {
-     "titulo": "Temporal mata duas mulheres em SP e provoca desabamentos e alagamentos",
-     "veiculo": "ISTOÉ Independente",
-     "url": "https://istoe.com.br/temporal-sao-paulo-duas-mulheres-mortas-enxurradas",
-     "publicado_rss": "2026-12-15T14:12:42+00:00",
-     "visto_em": "2026-12-15T11:30:06-03:00",
-     "evidencia": "Temporal mata duas mulheres em SP e provoca desabamentos e alagamentos"
-    },
-    {
-     "titulo": "Duas mulheres morrem arrastadas por enxurradas durante temporal em SP",
-     "veiculo": "band.com.br",
-     "url": "https://www.band.com.br/nacional/brasil/duas-mulheres-morrem-arrastadas-por-enxurradas-durante-temporal-em-sp",
-     "publicado_rss": "2026-12-15T13:48:12+00:00",
-     "visto_em": "2026-12-15T11:30:06-03:00",
-     "evidencia": "Duas mulheres morrem arrastadas por enxurradas durante temporal em SP"
-    },
-    {
-     "titulo": "Chuva colocou cidade de SP em estado de atenção para alagamentos",
-     "veiculo": "BOL",
-     "url": "https://www.bol.uol.com.br/noticias/2026/12/15/chuva-colocou-cidade-de-sp-em-estado-de-atencao-para-alagamentos.htm",
-     "publicado_rss": "2026-12-15T10:40:00+00:00",
-     "visto_em": "2026-12-15T08:00:06-03:00",
-     "evidencia": "Chuva colocou cidade de SP em estado de atenção para alagamentos"
-    },
-    {
-     "titulo": "Duas mulheres morrem arrastadas por enxurradas após chuvas em SP",
-     "veiculo": "UOL Notícias",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/15/morte-mulher-chuvas-sao-paulo.ghtm",
-     "publicado_rss": "2026-12-15T09:43:03+00:00",
-     "visto_em": "2026-12-15T07:30:06-03:00",
-     "evidencia": "Duas mulheres morrem arrastadas por enxurradas após chuvas em SP"
-    },
-    {
-     "titulo": "Chuva forte em SP deixa passageiros ilhados em ônibus e derruba muro",
-     "veiculo": "UOL Notícias",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/15/chuva-forte-em-sp-deixa-passageiros-ilhados-em-onibus-e-derruba-muro.ghtm",
-     "publicado_rss": "2026-12-15T06:20:37+00:00",
-     "visto_em": "2026-12-15T07:00:07-03:00",
-     "evidencia": "Chuva forte em SP deixa passageiros ilhados em ônibus e derruba muro"
-    },
-    {
-     "titulo": "Carro de motorista resgatado de enchente é retirado de mata em rodovia de SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sao-carlos-regiao/video/carro-de-motorista-resgatado-de-enchente-e-retirado-de-mata-em-rodovia-de-sp-15332479.ghtml",
-     "publicado_rss": "2026-12-14T13:23:06+00:00",
-     "visto_em": "2026-12-14T12:00:05-03:00",
-     "evidencia": "Carro de motorista resgatado de enchente é retirado de mata em rodovia de SP"
-    },
-    {
-     "titulo": "Governo de SP envia quase 17 mil itens de ajuda humanitária a 16 cidades atingidas por chuvas",
-     "veiculo": "bra1.com.br",
-     "url": "https://www.bra1.com.br/geral/id-744585/governo_de_sp_envia_quase_17_mil_itens_de_ajuda_humanitaria_a_16_cidades_atingidas_por_chuvas",
-     "publicado_rss": "2026-12-13T02:39:05+00:00",
-     "visto_em": "2026-12-13T07:00:07-03:00",
-     "evidencia": "levou o Governo de São Paulo a decretar situação de emergência em dez municípios"
-    },
-    {
-     "titulo": "Governo de São Paulo envia quase 17 mil itens de ajuda humanitária a 16 municípios atingidos pelas chuvas",
-     "veiculo": "edestaquebrasilia.com.br",
-     "url": "https://edestaquebrasilia.com.br/noticia/122928/governo-de-sao-paulo-envia-quase-17-mil-itens-de-ajuda-humanitaria-a-16-municipios-atingidos-pelas-chuvas",
-     "publicado_rss": "2026-12-12T22:44:05+00:00",
-     "visto_em": "2026-12-12T20:00:05-03:00",
-     "evidencia": "o Governo de São Paulo a decretar situação de emergência em dez municípios"
-    },
-    {
-     "titulo": "Temporal em São Paulo causa alagamentos e deixa moradores desalojados",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/10/chuvas-deixam-moradores-desalojados-em-municipios-paulistas/",
-     "publicado_rss": "2026-12-10T23:09:06+00:00",
-     "visto_em": "2026-12-10T20:30:05-03:00",
-     "evidencia": "Em Itapetininga, situada na região metropolitana de Sorocaba, cinco residências sofreram com inundações, obrigando seis pessoas a buscarem abrigo com parentes."
-    },
-    {
-     "titulo": "Fundo Social de SP recebe doações para vítimas das chuvas",
-     "veiculo": "Portal ABC do ABC",
-     "url": "https://www.abcdoabc.com.br/fundo-social-de-sp-recebe-doacoes-vitimas-chuva/",
-     "publicado_rss": "2026-12-10T19:43:25+00:00",
-     "visto_em": "2026-12-10T17:00:06-03:00",
-     "evidencia": "O Fundo Social de SP recebe doações de água mineral, itens de higiene pessoal e materiais de limpeza para socorrer famílias prejudicadas por enchentes"
-    },
-    {
-     "titulo": "O estrago das chuvas em SP - Silvio Navarro",
-     "veiculo": "Howl.Link",
-     "url": "https://t.co/RFtrC1RKsC",
-     "publicado_rss": "2026-12-10T13:12:09+00:00",
-     "visto_em": "2026-12-10T11:30:06-03:00",
-     "evidencia": "As chuvas ininterruptas que atingem o Estado de São Paulo produziram estragos e deixaram centenas de pessoas desalojadas nesta semana."
-    },
-    {
-     "titulo": "Chuvas fortes causam alagamentos e prejuízos no interior paulista",
-     "veiculo": "band.com.br",
-     "url": "https://www.band.com.br/nacional/brasil/chuvas-fortes-causam-alagamentos-e-prejuizos-no-interior-paulista-202612101004",
-     "publicado_rss": "2026-12-10T13:04:13+00:00",
-     "visto_em": "2026-12-10T10:30:04-03:00",
-     "evidencia": "Chuvas fortes causam alagamentos e prejuízos no interior paulista"
-    },
-    {
-     "titulo": "Chuvas em SP: oito rios em emergência, 51 alertas da Defesa Civil",
-     "veiculo": "band.com.br",
-     "url": "https://www.band.com.br/nacional/brasil/chuvas-em-sp-oito-rios-em-emergencia-51-alertas-da-defesa-civil-202612100633",
-     "publicado_rss": "2026-12-10T09:33:12+00:00",
-     "visto_em": "2026-12-10T07:00:04-03:00",
-     "evidencia": "Chuvas em SP: oito rios em emergência, 51 alertas da Defesa Civil"
-    },
-    {
-     "titulo": "Temporal provoca alagamentos e deixa moradores ilhados em SP | #CidadeAlerta #Shorts",
-     "veiculo": "R7",
-     "url": "https://record.r7.com/cidade-alerta/temporal-provoca-alagamentos-e-deixa-moradores-ilhados-em-sp-cidadealerta-shorts-09122026/",
-     "publicado_rss": "2026-12-09T20:19:06+00:00",
-     "visto_em": "2026-12-09T18:00:05-03:00",
-     "evidencia": "Temporal provoca alagamentos e deixa moradores ilhados em SP"
-    },
-    {
-     "titulo": "Rios começam a baixar, mas enchentes ainda causam transtornos no interior de SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/jornal-nacional/video/rios-comecam-a-baixar-mas-enchentes-ainda-causam-transtornos-no-interior-de-sp-15319196.ghtml",
-     "publicado_rss": "2026-12-09T00:36:09+00:00",
-     "visto_em": "2026-12-08T22:00:05-03:00",
-     "evidencia": "Rios começam a baixar, mas enchentes ainda causam transtornos no interior de SP"
-    },
-    {
-     "titulo": "A forte chuva registrada em diversos municípios do estado de São Paulo causaram transbordamento de rios, vias alagadas e casas inundadas. No total, são 402 pessoas desabrigadas (que tiveram que deixar suas casas e precisam de abrigos públicos) e 1.",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/p/DgsurX7F2-Y/",
-     "publicado_rss": "2026-12-08T19:14:16+00:00",
-     "visto_em": "2026-12-08T16:30:06-03:00",
-     "evidencia": "No total, são 402 pessoas desabrigadas (que tiveram que deixar suas casas e precisam de abrigos públicos)"
-    },
-    {
-     "titulo": "Estragos e desalojados: veja o balanço das chuvas nas regiões de Campinas e Piracicaba",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/videos-jornal-da-eptv-1-edicao-campinas-e-piracicaba/video/estragos-e-desalojados-veja-o-balanco-das-chuvas-nas-regioes-de-campinas-e-piracicaba-15317891.ghtml",
-     "publicado_rss": "2026-12-08T17:24:45+00:00",
-     "visto_em": "2026-12-08T15:00:07-03:00",
-     "evidencia": "Estragos e desalojados: veja o balanço das chuvas nas regiões de Campinas e Piracicaba"
-    },
-    {
-     "titulo": "Chuva deixa rastro de destruição e mais de 1.500 pessoas fora de casa em SP",
-     "veiculo": "UOL Notícias",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/08/chuvas-deixam-rastro-de-destruicao-e-desabrigados-no-interior-de-sao-paulo.ghtm",
-     "publicado_rss": "2026-12-08T10:21:18+00:00",
-     "visto_em": "2026-12-08T07:30:04-03:00",
-     "evidencia": "Chuva deixa rastro de destruição e mais de 1.500 pessoas fora de casa em SP"
-    },
-    {
-     "titulo": "Enchente atinge 250 casas e correnteza arrasta cavalo no interior de SP",
-     "veiculo": "R7",
-     "url": "https://www.r7.com/jr-na-tv/video/enchente-atinge-250-casas-e-correnteza-arrasta-cavalo-no-interior-de-sp-08122026/",
-     "publicado_rss": "2026-12-08T00:32:42+00:00",
-     "visto_em": "2026-12-07T22:30:06-03:00",
-     "evidencia": null
-    },
-    {
-     "titulo": "Temporal provoca alagamentos no interior de São Paulo | #CidadeAlerta #Shorts",
-     "veiculo": "R7",
-     "url": "https://record.r7.com/cidade-alerta/temporal-provoca-alagamentos-no-interior-de-sao-paulo-cidadealerta-shorts-07122026/",
-     "publicado_rss": "2026-12-07T20:23:17+00:00",
-     "visto_em": "2026-12-07T18:00:06-03:00",
-     "evidencia": "Temporal provoca alagamentos no interior de São Paulo"
-    },
-    {
-     "titulo": "Chuva provoca alagamentos no interior de SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/jornal-hoje/video/chuva-provoca-alagamentos-no-interior-de-sp-15314894.ghtml",
-     "publicado_rss": "2026-12-07T17:33:46+00:00",
-     "visto_em": "2026-12-07T15:30:07-03:00",
-     "evidencia": "Chuva provoca alagamentos no interior de SP"
-    },
-    {
-     "titulo": "Temporais provocam bloqueios, alagamentos e danos em cidades do Oeste Paulista",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/videos-tem-noticias-1-edicao/video/temporais-provocam-bloqueios-alagamentos-e-danos-em-cidades-do-oeste-paulista-15314678.ghtml",
-     "publicado_rss": "2026-12-07T17:00:37+00:00",
-     "visto_em": "2026-12-07T15:30:07-03:00",
-     "evidencia": "Temporais provocam bloqueios, alagamentos e danos em cidades do Oeste Paulista"
-    },
-    {
-     "titulo": "Enxurrada arrasta carro e mata mulher de 43 anos no interior de SP",
-     "veiculo": "UOL Notícias",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/07/enxurrada-arrasta-carro-e-mata-mulher-no-interior-de-sp.ghtm",
-     "publicado_rss": "2026-12-07T18:26:14+00:00",
-     "visto_em": "2026-12-07T15:30:07-03:00",
-     "evidencia": "Enxurrada arrasta carro e mata mulher de 43 anos no interior de SP"
-    },
-    {
-     "titulo": "Chuva persistente mantém estado em alerta neste fim de semana",
-     "veiculo": "Grupo Rio Claro, São Paulo",
-     "url": "https://www.gruporioclarosp.com.br/geral/chuva-persistente-mantem-estado-em-alerta-neste-fim-de-semana/",
-     "publicado_rss": "2026-12-05T15:19:05+00:00",
-     "visto_em": "2026-12-05T12:30:06-03:00",
-     "evidencia": "Nos últimos dias, temporais provocaram alagamentos, enxurradas, transbordamentos de rios e córregos, quedas de árvores, deslizamentos de terra e danos em imóveis em diferentes municípios."
-    },
-    {
-     "titulo": "Bombeiros encontram corpo de menino levado por enxurrada em Guararapes",
-     "veiculo": "Portal Gurupí",
-     "url": "https://portalgurupi.com.br/web-stories/bombeiros-encontram-corpo-de-menino-levado-por-enxurrada-em-guararapes/",
-     "publicado_rss": "2026-12-04T10:24:54+00:00",
-     "visto_em": "2026-12-04T07:30:05-03:00",
-     "evidencia": "Bombeiros encontram corpo de menino levado por enxurrada em Guararapes"
-    },
-    {
-     "titulo": "Corpo de menino de 5 anos arrastado por enxurrada é encontrado no interior de SP; prefeitura decreta luto de 3 dias",
-     "veiculo": "Passando a Régua",
-     "url": "https://www.passandoaregua.com.br/noticia/corpo-de-menino-de-5-anos-arrastado-por-enxurrada-e-encontrado-no-interior-de-sp-prefeitura-decreta-luto-de-3-dias-32494",
-     "publicado_rss": "2026-12-04T03:19:00+00:00",
-     "visto_em": "2026-12-04T07:00:05-03:00",
-     "evidencia": "O corpo foi localizado no quinto dia de buscas, no Córrego Barra Grande."
-    },
-    {
-     "titulo": "Defesa Civil mantém alerta para chuvas intensas até domingo e contabiliza ocorrências",
-     "veiculo": "Região Noroeste",
-     "url": "https://regiaonoroeste.com/defesa-civil-mantem-alerta-para-chuvas-intensas-ate-domingo-e-contabiliza-ocorrencias/",
-     "publicado_rss": "2026-12-03T18:20:00+00:00",
-     "visto_em": "2026-12-03T15:30:05-03:00",
-     "evidencia": "em Guararapes foi encontrado sem vida na quarta-feira (2) o corpo de uma criança de 5 anos"
-    },
-    {
-     "titulo": "Corpo de menino de 5 anos arrastado por enxurrada é encontrado em SP",
-     "veiculo": "Página 1 MT",
-     "url": "https://www.pagina1.com.br/noticia/corpo-de-menino-de-5-anos-arrastado-por-enxurrada-e-encontrado-em-sp",
-     "publicado_rss": "2026-12-03T15:00:00+00:00",
-     "visto_em": "2026-12-03T12:42:34-03:00",
-     "evidencia": "O corpo do menino de 5 anos que desapareceu após ser arrastado por uma enxurrada no último sábado, dia 28 de novembro, em Guararapes, no interior de São Paulo, foi encontrado nesta quarta-feira, 2, em um córrego a aproximadamente 1,7 km da Rodovia Marechal Rondon."
-    },
-    {
-     "titulo": "Guararapes decreta luto de três dias após morte de menino de 5 anos levado por enxurrada",
-     "veiculo": "Giro Marília Notícias",
-     "url": "https://www.giromarilia.com.br/cidades/guararapes-tera-luto-de-tres-dias-por-menino-vitima-de-enxurrada/",
-     "publicado_rss": "2026-12-03T13:53:10+00:00",
-     "visto_em": "2026-12-03T12:42:34-03:00",
-     "evidencia": "Prefeitura de Guararapes decretou luto oficial de três dias pela morte do menino Kemuel Henrique Furlanetto Moreira, de cinco anos, vítima de afogamento que desapareceu com enxurrada"
-    },
-    {
-     "titulo": "Bombeiros Encontram Corpo De Menino Levado Por Enxurrada Em Guararapes (SP)",
-     "veiculo": "portalgurupi.com.br",
-     "url": "https://portalgurupi.com.br/bombeiros-encontram-corpo-de-menino-levado-por-enxurrada-em-guararapes-sp/",
-     "publicado_rss": "2026-12-03T12:18:00+00:00",
-     "visto_em": "2026-12-03T11:56:49-03:00",
-     "evidencia": "O Corpo de Bombeiros localizou no início da tarde desta quarta-feira (2) o corpo do menino Kemuel, que havia sido levado por uma enxurrada em Guararapes, no interior de São Paulo."
-    },
-    {
-     "titulo": "Corpo de menino de 5 anos arrastado por enxurrada é encontrado no interior de SP",
-     "veiculo": "BOL",
-     "url": "https://www.bol.uol.com.br/noticias/2026/12/03/corpo-de-menino-de-5-anos-arrastado-por-enxurrada-e-encontrado-no-interior-de-sp.amp.htm",
-     "publicado_rss": "2026-12-03T11:00:00+00:00",
-     "visto_em": "2026-12-03T11:56:49-03:00",
-     "evidencia": "Corpo de menino de 5 anos arrastado por enxurrada é encontrado no interior de SP"
-    },
-    {
-     "titulo": "Corpo de criança levada por enxurrada é achado em SP após cinco dias",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/corpo-de-crianca-levada-por-enxurrada-e-achado-em-sp-apos-cinco-dias/",
-     "publicado_rss": "2026-12-02T17:23:06+00:00",
-     "visto_em": "2026-12-03T11:09:08-03:00",
-     "evidencia": "O corpo da criança de cinco anos que estava desaparecida desde o último sábado (28), após ser arrastada por uma enxurrada para dentro de uma galeria de águas pluviais em Guararapes, no interior de São Paulo, foi encontrado pelo Corpo de Bombeiros nesta quarta-feira (2)."
-    }
-   ]
-  },
-  {
-   "id": "9f74d666e3be",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Cheia inunda captação da Sanesul e Dourados (MS) entra em racionamento de água",
-   "resumo": "A cheia do Rio Dourados submergiu os motores do sistema de captação da Sanesul, que desligou o bombeamento convencional. A cidade será abastecida por poços, com racionamento e redução de pressão, e não havia previsão de normalização.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Dourados",
-   "uf": "MS",
-   "cod_ibge": "5003702",
-   "lat": -22.1449,
-   "lon": -54.8389,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-22",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 1,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": true,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-22T11:30:07-03:00",
-   "atualizado_em": "2026-12-25T17:34:07-03:00",
-   "outros_locais": null,
-   "n_fontes": 48,
-   "n_veiculos": 21,
-   "fonte_unica": false,
-   "com_evidencia": 46,
-   "com_texto": 45,
-   "fontes": [
-    {
-     "titulo": "Sanesul anuncia recuperação do abastecimento de água em Dourados",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/sanesul-anuncia-recuperacao-do-abastecimento-de-agua-em-dourados",
-     "publicado_rss": "2026-12-25T20:09:00+00:00",
-     "visto_em": "2026-12-25T17:30:06-03:00",
-     "evidencia": "após a cheia do Rio Dourados inundar a estação de captação e provocar desabastecimento em 65 bairros, o equivalente a cerca de 40% da cidade"
-    },
-    {
-     "titulo": "Sanesul anuncia volta de abastecimento d'água em Dourados",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/sanesul-anuncia-volta-de-abastecimento-dagua-em-dourados",
-     "publicado_rss": "2026-12-25T20:09:00+00:00",
-     "visto_em": "2026-12-25T17:30:06-03:00",
-     "evidencia": "provocar desabastecimento em 65 bairros, o equivalente a cerca de 40% da cidade"
-    },
-    {
-     "titulo": "Sanesul retoma captação de água em Dourados no Natal e prevê normalização em até 24 horas",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/sanesul-retoma-agua-dourados-natal/",
-     "publicado_rss": "2026-12-25T16:40:00+00:00",
-     "visto_em": "2026-12-25T14:30:06-03:00",
-     "evidencia": "Operação foi restabelecida após manutenção do motor de captação e troca de cabos de alta tensão."
-    },
-    {
-     "titulo": "Dourados: Sanesul diz que abastecimento de água normaliza no sábado",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/25/bombas-sanesul-rio-dourados-agua-abastecimento.html",
-     "publicado_rss": "2026-12-25T15:40:00+00:00",
-     "visto_em": "2026-12-25T14:30:06-03:00",
-     "evidencia": "A falta de água em Dourados atingiu 65 bairros de Dourados, equivalente a aproximadamente 40% da cidade."
-    },
-    {
-     "titulo": "Após enchente, sistema de captação do Rio Dourados é restabelecido e funciona desde às 6h desta sexta-feira",
-     "veiculo": "viamorena",
-     "url": "https://www.viamorena.com/mato-grosso-do-sul/apos-enchente-sistema-de-captacao-do-rio-dourados-e-restabelecido-e-funciona-desde-as-6h-desta-sexta-feira/",
-     "publicado_rss": "2026-12-25T16:02:55+00:00",
-     "visto_em": "2026-12-25T13:30:08-03:00",
-     "evidencia": "Após a enchente que atingiu as instalações e danificou o motor principal e outros dois equipamentos de reserva, uma força-tarefa formada por 45 profissionais da Sanesul trabalhou intensamente para recuperar o sistema."
-    },
-    {
-     "titulo": "Após 2 dias de desabastecimento, água começa a voltar gradualmente em Dourados",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/apos-2-dias-de-desabastecimento-agua-comeca-a-voltar-gradualmente-em-dourados",
-     "publicado_rss": "2026-12-25T15:29:00+00:00",
-     "visto_em": "2026-12-25T13:30:08-03:00",
-     "evidencia": "Desde terça-feira (22), 65 bairros de Dourados, o equivalente a 40% da cidade, sofrem com a falta de água provocada pela cheia do Rio Dourados, que inundou a estação de captação da Sanesul."
-    },
-    {
-     "titulo": "Captação de água é restabelecida e abastecimento será normalizado em 24 horas",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/captacao-de-agua-e-restabelecida-e-abastecimento-sera-normalizado-em-24-horas",
-     "publicado_rss": "2026-12-25T15:29:00+00:00",
-     "visto_em": "2026-12-25T13:00:07-03:00",
-     "evidencia": "Desde terça-feira (22), 65 bairros de Dourados, o equivalente a 40% da cidade, sofrem com a falta de água provocada pela cheia do Rio Dourados, que inundou a estação de captação da Sanesul."
-    },
-    {
-     "titulo": "Enchentes deixam Dourados sem água; sistema é restabelecido",
-     "veiculo": "Diário do Estado",
-     "url": "https://diariodoestadogo.com.br/enchentes-deixam-dourados-sem-agua-sistema-e-restabelecido/",
-     "publicado_rss": "2026-12-25T15:50:26+00:00",
-     "visto_em": "2026-12-25T13:00:07-03:00",
-     "evidencia": "A cheia do Rio Dourados comprometeu a capacidade de bombeamento, levando a Sanesul a implementar um plano de contingência para o abastecimento de água."
-    },
-    {
-     "titulo": "Famílias passam natal sem água após impacto de enchentes no abastecimento em MS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/25/familias-passam-natal-sem-agua-apos-impacto-de-enchentes-no-abastecimento-em-ms.ghtml",
-     "publicado_rss": "2026-12-25T15:09:43+00:00",
-     "visto_em": "2026-12-25T12:30:07-03:00",
-     "evidencia": "Moradores de Dourados (MS) seguem sem abastecimento de água nesta sexta-feira (25), feriado de Natal, após enchente alagar bomba d'água."
-    },
-    {
-     "titulo": "Sanesul retoma captação de água no Rio Dourados, mas normalização deve levar 24 horas",
-     "veiculo": "Dourados Informa",
-     "url": "https://douradosinforma.com.br/noticias/dourados/sanesul-retoma-captacao-de-agua-no-rio-dourados-mas-normalizacao-deve-levar-24-horas",
-     "publicado_rss": "2026-12-25T14:20:00+00:00",
-     "visto_em": "2026-12-25T12:30:07-03:00",
-     "evidencia": "A Sanesul retomou nesta quinta-feira (25), dia de Natal, o bombeamento de água do Rio Dourados para a estação de tratamento, após a interrupção provocada pelo alagamento da estrutura em decorrência da cheia do rio."
-    },
-    {
-     "titulo": "Após força-tarefa, Sanesul volta a captar água do rio Dourados",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/apos-forca-tarefa-sanesul-volta-a-captar-agua-do-rio-dourados/",
-     "publicado_rss": "2026-12-25T12:53:37+00:00",
-     "visto_em": "2026-12-25T10:00:18-03:00",
-     "evidencia": "A Sanesul retomou, na manhã desta sexta-feira (25), o bombeamento de água do rio Dourados após concluir os reparos nos equipamentos danificados pela enchente."
-    },
-    {
-     "titulo": "Sanesul retoma captação no Rio Dourados e abastecimento deve ser normalizado em 24 horas",
-     "veiculo": "MS em Foco",
-     "url": "https://msemfoco.com.br/noticia/7901/sanesul-retoma-captacao-no-rio-dourados-e-abastecimento-deve-ser-normalizado-em-24-horas",
-     "publicado_rss": "2026-12-25T11:08:00+00:00",
-     "visto_em": "2026-12-25T10:00:18-03:00",
-     "evidencia": "A captação havia sido atingida pela cheia do Rio Dourados, e o bombeamento estava suspenso desde a manhã de terça-feira (22)."
-    },
-    {
-     "titulo": "Sanesul volta a bombear água do rio Dourados e abastecimento será gradativo",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/noticias/economia/2026/12/25/sanesul-volta-a-bombear-agua-do-rio-dourados-e-abastecimento-sera-gradativo.html",
-     "publicado_rss": "2026-12-25T11:43:00+00:00",
-     "visto_em": "2026-12-25T09:00:21-03:00",
-     "evidencia": "A força-tarefa realizada pela Sanesul (Empresa de Saneamento de Mato Grosso do Sul), para recuperar os equipamentos que permitem a captação de água do rio Dourados, para abastecimento em Dourados, foi coroada de êxito,"
-    },
-    {
-     "titulo": "Sanesul recupera primeiro motor e prevê retomada do bombeamento em Dourados nesta quinta",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/sanesul-retomada-agua-dourados/",
-     "publicado_rss": "2026-12-24T18:15:00+00:00",
-     "visto_em": "2026-12-24T15:30:07-03:00",
-     "evidencia": "A crise no abastecimento começou na manhã de terça-feira, quando o avanço do Rio Dourados inundou as instalações da Sanesul, comprometendo motores e bombas responsáveis pela captação."
-    },
-    {
-     "titulo": "Com quase metade da cidade sem água, Dourados ainda enfrenta apagão",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/com-quase-metade-da-cidade-sem-agua-dourados-ainda-enfrenta-apagao",
-     "publicado_rss": "2026-12-24T16:09:00+00:00",
-     "visto_em": "2026-12-24T13:30:08-03:00",
-     "evidencia": "Desde terça-feira (22), dezenas de bairros sofrem com a falta de água provocada pela cheia do Rio Dourados, que inundou a estação de captação da Sanesul."
-    },
-    {
-     "titulo": "Dourados tem 65 bairros sem água e Sanesul prevê religar bomba até o fim da tarde",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/24/dourados-65-bairros-sem-agua-retomada-captacao/",
-     "publicado_rss": "2026-12-24T15:30:00+00:00",
-     "visto_em": "2026-12-24T13:00:06-03:00",
-     "evidencia": "A falta de água atinge 65 bairros, o equivalente a aproximadamente 40% da cidade, segundo levantamento do Campo Grande News."
-    },
-    {
-     "titulo": "Falta de água atinge deiversos bairros em Dourados",
-     "veiculo": "Dourados Agora",
-     "url": "https://www.douradosagora.com.br/noticias/dourados/falta-de-agua-atinge-deiversos-bairros-em-dourados",
-     "publicado_rss": "2026-12-24T12:42:00+00:00",
-     "visto_em": "2026-12-24T11:00:09-03:00",
-     "evidencia": "Com a falta de água atingindo 65 bairros, moradores precisaram transferir a ceia para a casa de familiares e amigos ou até mesmo cancelar o encontro."
-    },
-    {
-     "titulo": "Torneiras secas em 65 bairros trazem transtorno a famílias de Dourados na véspera de Natal",
-     "veiculo": "Dourados Informa",
-     "url": "https://douradosinforma.com.br/noticias/geral/torneiras-secas-em-65-bairros-trazem-transtorno-a-familias-de-dourados-na-vespera-de-natal",
-     "publicado_rss": "2026-12-24T12:14:00+00:00",
-     "visto_em": "2026-12-24T10:30:07-03:00",
-     "evidencia": "A falta de água em 65 bairros de Dourados, equivalente a aproximadamente 40% da cidade, obrigou famílias a mudar os planos para a ceia de Natal nesta quinta-feira (24)."
-    },
-    {
-     "titulo": "Torneiras secas em 65 bairros marcam a véspera de Natal em Dourados",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/torneiras-secas-em-65-bairros-marcam-a-vespera-de-natal-em-dourados",
-     "publicado_rss": "2026-12-24T12:26:00+00:00",
-     "visto_em": "2026-12-24T10:00:09-03:00",
-     "evidencia": "A falta de água em 65 bairros de Dourados, o equivalente a 40% da cidade, obrigou famílias a mudar os planos para a ceia de Natal nesta quinta-feira (24)."
-    },
-    {
-     "titulo": "Cheia do Rio Dourados inunda motores de captação e obriga Dourados a adotar racionamento de água",
-     "veiculo": "Hoje Cidades",
-     "url": "https://hojecidades.com.br/cheia-rio-dourados-inunda-motores-racionamento-agua-dourados/",
-     "publicado_rss": "2026-12-24T11:57:15+00:00",
-     "visto_em": "2026-12-24T09:00:10-03:00",
-     "evidencia": "A cheia do Rio Dourados inundou os motores de captação de água, obrigando Dourados a adotar racionamento no fornecimento à população."
-    },
-    {
-     "titulo": "Sanesul mobiliza 45 profissionais para religar captação em Dourados",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/sanesul-forca-tarefa-45-profissionais-captacao-dourados-cheia/",
-     "publicado_rss": "2026-12-24T00:51:00+00:00",
-     "visto_em": "2026-12-23T22:00:08-03:00",
-     "evidencia": "A água alagou a estação de captação e atingiu motores e bombas."
-    },
-    {
-     "titulo": "Sanesul mobiliza força-tarefa após enchente afetar água em Dourados",
-     "veiculo": "MRNews",
-     "url": "https://mrnews.com.br/index.php/2026/12/23/sanesul-mobiliza-forca-tarefa-apos-enchente-afetar-agua-em-dourados/",
-     "publicado_rss": "2026-12-23T22:06:12+00:00",
-     "visto_em": "2026-12-23T19:30:06-03:00",
-     "evidencia": "O fenômeno natural resultou no alagamento da estação de captação operada pela Sanesul, o que acabou por submergir motores e equipamentos fundamentais para o funcionamento do sistema, paralisando o bombeamento na manhã da última terça-feira (22)."
-    },
-    {
-     "titulo": "Cheia do Rio Dourados interrompe captação de água da Sanesul",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/23/cheia-do-rio-dourados-interrompe-captacao-de-agua-da-sanesul/",
-     "publicado_rss": "2026-12-23T22:25:26+00:00",
-     "visto_em": "2026-12-23T19:30:06-03:00",
-     "evidencia": "O bombeamento de água na estação de captação da Sanesul em Dourados está desligado desde a manhã de terça-feira (22), depois que a cheia do Rio Dourados alagou as instalações e atingiu motores e bombas."
-    },
-    {
-     "titulo": "Metade de Dourados pode passar o Natal sem água",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/23/metade-de-dourados-pode-passar-o-natal-sem-agua.html",
-     "publicado_rss": "2026-12-23T20:50:00+00:00",
-     "visto_em": "2026-12-23T18:00:07-03:00",
-     "evidencia": "A estação de captação responsável por atender essa parcela da cidade permanece desativada desde terça-feira (22), após ser inundada pela cheia do Rio Dourados."
-    },
-    {
-     "titulo": "Equipes retiram motores de bombas da Sanesul para tentar normalizar captação no Rio Dourados",
-     "veiculo": "RCN 67",
-     "url": "https://www.rcn67.com.br/dourados/equipes-retiram-motores-de-bombas-da-sanesul-para-tentar-normalizar-captacao-no-rio-dourados/",
-     "publicado_rss": "2026-12-23T19:58:21+00:00",
-     "visto_em": "2026-12-23T17:30:07-03:00",
-     "evidencia": null
-    },
-    {
-     "titulo": "Sanesul trabalha para restabelecer sistema de água em Dourados",
-     "veiculo": "Douranews",
-     "url": "https://www.douranews.com.br/cidades/2026/12/23/sanesul-trabalha-para-restabelecer-sistema-de-agua.html",
-     "publicado_rss": "2026-12-23T16:39:00+00:00",
-     "visto_em": "2026-12-23T15:30:07-03:00",
-     "evidencia": "as bombas que naufragaram com a elevação dos níveis do rio Dourados impediram o funcionamento do sistema"
-    },
-    {
-     "titulo": "Após nível do rio diminuir, Sanesul retira bombas de captação de água para manutenção",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/dourados/2026/12/23/apos-nivel-do-rio-diminuir-sanesul-retira-bombas-de-captacao-de-agua-para-manutencao.html",
-     "publicado_rss": "2026-12-23T16:27:00+00:00",
-     "visto_em": "2026-12-23T14:00:07-03:00",
-     "evidencia": "Após a cheia do Rio Dourados, que resultou no desligamento das bombas de captação de água na estação da Sanesul, às margens da BR-163, em Dourados, os equipamentos já foram retirados e encaminhados para manutenção."
-    },
-    {
-     "titulo": "Enchente histórica compromete 50% do abastecimento de Dourados e Sanesul prevê ao menos 36 horas para normalização",
-     "veiculo": "RCN 67",
-     "url": "https://www.rcn67.com.br/dourados/enchente-historica-compromete-50-do-abastecimento-de-dourados-e-sanesul-preve-ao-menos-36-horas-para-normalizacao/",
-     "publicado_rss": "2026-12-23T14:52:09+00:00",
-     "visto_em": "2026-12-23T12:00:07-03:00",
-     "evidencia": "A cheia histórica do rio Dourados — agravada pelo rompimento da barragem da usina São João e pelo volume intenso de chuvas — inundou a estação de captação da Sanesul e comprometeu cerca de 50% do abastecimento de água em Dourados."
-    },
-    {
-     "titulo": "Sanesul começa a retirar bombas de estação alagada em meio à falta de água",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/sanesul-comeca-a-retirar-bombas-de-estacao-alagada-em-meio-a-falta-de-agua",
-     "publicado_rss": "2026-12-23T13:59:00+00:00",
-     "visto_em": "2026-12-23T11:30:08-03:00",
-     "evidencia": "A Sanesul desligou o sistema de captação na terça-feira (22), depois que a cheia do rio atingiu os motores."
-    },
-    {
-     "titulo": "Cheia compromete captação no Rio Dourados, e Sanesul prepara retirada de motores",
-     "veiculo": "MS em Foco",
-     "url": "https://msemfoco.com.br/noticia/7813/cheia-compromete-captacao-no-rio-dourados-e-sanesul-prepara-retirada-de-motores",
-     "publicado_rss": "2026-12-23T13:21:00+00:00",
-     "visto_em": "2026-12-23T11:30:08-03:00",
-     "evidencia": "A cheia do Rio Dourados impede o bombeamento de água na estação de captação da Sanesul."
-    },
-    {
-     "titulo": "‘Operação de guerra’ pode encerrar racionamento de água em até 24h em Dourados",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/operacao-guerra-pode-encerrar-racionamento-agua-ate-24h-dourados/",
-     "publicado_rss": "2026-12-23T12:10:00+00:00",
-     "visto_em": "2026-12-23T10:30:06-03:00",
-     "evidencia": "‘Operação de guerra’ pode encerrar racionamento de água em até 24h em Dourados"
-    },
-    {
-     "titulo": "Dourados enfrenta racionamento de água e aguarda reparos",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/22/dourados-enfrenta-racionamento-de-agua-e-aguarda-reparos.html",
-     "publicado_rss": "2026-12-22T22:14:00+00:00",
-     "visto_em": "2026-12-22T19:30:06-03:00",
-     "evidencia": "A dois dias da véspera de Natal, Dourados enfrenta racionamento de água após a cheia do Rio Dourados inundar os motores da estação de captação que abastece o município."
-    },
-    {
-     "titulo": "Água diminui em estação, e Sanesul pode realizar manutenção de bombas durante a noite",
-     "veiculo": "Enfoque MS",
-     "url": "https://www.enfoquems.com.br/agua-diminui-em-estacao-e-sanesul-pode-realizar-manutencao-de-bombas-durante-a-noite/",
-     "publicado_rss": "2026-12-22T21:28:26+00:00",
-     "visto_em": "2026-12-22T19:00:08-03:00",
-     "evidencia": "Desde então, a cidade passou a ser abastecida exclusivamente por meio de poços, com plano de contingência, racionamento e redução da pressão na rede de distribuição."
-    },
-    {
-     "titulo": "'Sanesul aguarda nível da água continuar baixando para retirada das bombas', afirma diretor de operações",
-     "veiculo": "RCN 67",
-     "url": "https://www.rcn67.com.br/dourados/sanesul-aguarda-nivel-da-agua-continuar-baixando-para-retirada-das-bombas-afirma/",
-     "publicado_rss": "2026-12-22T21:28:25+00:00",
-     "visto_em": "2026-12-22T19:00:08-03:00",
-     "evidencia": "Dourados está com racionamento de água após a inundação da estação de captação da Sanesul no Rio Dourados."
-    },
-    {
-     "titulo": "Jornal Midiamax. . As fortes chuvas já provocam racionamento de água em duas cidades de Mato Grosso do Sul. Dourados e Fátima do Sul tiveram os sistemas de abastecimento afetados pelas enchentes, que inundaram bombas responsáveis pelo fornecimento de água.\n\nEm Fátima do Sul, mais de 6 mil ligações foram afetadas. Já em Dourados, a Sanesul também anunciou redução da pressão na rede e pediu a colaboração dos moradores para economizar água.\n\nA orientação é evitar desperdícios e utilizar a água de forma consciente enquanto os sistemas de abastecimento são normalizados.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/as-fortes-chuvas-j%C3%A1-provocam-racionamento-de-%C3%A1gua-em-duas-cidades-de-mato-grosso/28798521029823410/",
-     "publicado_rss": "2026-12-22T20:32:59+00:00",
-     "visto_em": "2026-12-22T18:00:07-03:00",
-     "evidencia": "As fortes chuvas já provocam racionamento de água em duas cidades de Mato Grosso do Sul."
-    },
-    {
-     "titulo": "Enchentes submergem motores de captação e fazem Dourados racionar água",
-     "veiculo": "A Gazeta News",
-     "url": "https://www.agazetanews.com.br/2026/12/22/enchentes-submergem-motores-de-captacao-e-fazem-dourados-racionar-agua/",
-     "publicado_rss": "2026-12-22T20:47:59+00:00",
-     "visto_em": "2026-12-22T18:00:07-03:00",
-     "evidencia": "Infelizmente perdemos a estação de bombeamento do Rio Dourados, nem posso falar o nível do rio porque ele cobriu, passou a régua de medição, algo jamais imaginado"
-    },
-    {
-     "titulo": "Imagens mostram Rio Dourados inundando estação de captação de água; veja vídeo",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/dourados/2026/12/22/imagens-mostram-rio-dourados-inundando-estacao-de-captacao-de-agua-veja-video.html",
-     "publicado_rss": "2026-12-22T20:46:00+00:00",
-     "visto_em": "2026-12-22T18:00:07-03:00",
-     "evidencia": "Em razão dos impactos climáticos, infelizmente a nossa estação de tratamento foi atingida."
-    },
-    {
-     "titulo": "Cheia do Rio Dourados inunda motores da Sanesul e compromete abastecimento de água",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/falta-de-agua-dourados-cheia-sanesul/",
-     "publicado_rss": "2026-12-22T19:15:00+00:00",
-     "visto_em": "2026-12-22T16:30:07-03:00",
-     "evidencia": "A água atingiu os motores da unidade, e o bombeamento foi desligado por segurança diante das condições das instalações."
-    },
-    {
-     "titulo": "Enchente compromete abastecimento de água em Dourados, e Sanesul pede economia",
-     "veiculo": "Hojemais.com.br",
-     "url": "https://www.hojemais.com.br/tres-lagoas/noticia/cotidiano/enchente-compromete-abastecimento-de-agua-em-dourados-e-sanesul-pede-economia",
-     "publicado_rss": "2026-12-22T17:47:00+00:00",
-     "visto_em": "2026-12-22T16:00:06-03:00",
-     "evidencia": "a cheia do Rio Dourados atingir a estação de bombeamento responsável pela captação"
-    },
-    {
-     "titulo": "Enchentes submergem motores de captação e fazem 2ª maior cidade de MS racionar água",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/22/enchentes-submergem-motores-de-captacao-e-fazem-2a-maior-cidade-de-ms-racionar-agua.ghtml",
-     "publicado_rss": "2026-12-22T18:16:38+00:00",
-     "visto_em": "2026-12-22T15:30:07-03:00",
-     "evidencia": "Infelizmente perdemos a estação de bombeamento do Rio Dourados, nem posso falar o nível do rio porque ele cobriu, passou a régua de medição, algo jamais imaginado"
-    },
-    {
-     "titulo": "Sanesul alerta população de Dourados para falta de água provocada pelas chuvas",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/dourados/2026/12/22/sanesul-alerta-populacao-de-dourados-para-falta-de-agua-provocada-pelas-chuvas.html",
-     "publicado_rss": "2026-12-22T17:32:00+00:00",
-     "visto_em": "2026-12-22T15:00:06-03:00",
-     "evidencia": "As enchentes do Rio Dourados provocaram a inundação dos motores do sistema de captação de água do município, comprometendo o abastecimento em toda a cidade."
-    },
-    {
-     "titulo": "Cheia inunda motores e força desligamento do sistema de abastecimento de água em Dourados",
-     "veiculo": "Dourados News",
-     "url": "https://www.douradosnews.com.br/dourados/2026/12/22/cheia-inunda-motores-e-forca-desligamento-do-sistema-de-abastecimento-em-dourados.html",
-     "publicado_rss": "2026-12-22T14:29:00+00:00",
-     "visto_em": "2026-12-22T13:00:05-03:00",
-     "evidencia": "Um volume de água sobrenatural afogou os nossos motores."
-    },
-    {
-     "titulo": "Dourados é a segunda cidade de MS a ter racionamento de água após chuvas",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/dourados-segunda-cidade-ms-ter-racionamento-agua-apos-chuvas/",
-     "publicado_rss": "2026-12-22T14:55:00+00:00",
-     "visto_em": "2026-12-22T13:00:05-03:00",
-     "evidencia": "Dourados é a segunda cidade de MS a ter racionamento de água após chuvas"
-    },
-    {
-     "titulo": "Cheia afoga motores de captação e Dourados adota racionamento de água",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/cidades/interior/cheia-afoga-motores-de-captacao-e-dourados-adota-racionamento-de-agua",
-     "publicado_rss": "2026-12-22T15:05:00+00:00",
-     "visto_em": "2026-12-22T12:30:06-03:00",
-     "evidencia": null
-    },
-    {
-     "titulo": "Dourados terá racionamento de água após inundação da estação de captação da Sanesul",
-     "veiculo": "RCN 67",
-     "url": "https://www.rcn67.com.br/dourados/dourados-tera-racionamento-de-agua-apos-inundacao-da-estacao-de-captacao-da-sanesul/",
-     "publicado_rss": "2026-12-22T14:39:03+00:00",
-     "visto_em": "2026-12-22T12:00:07-03:00",
-     "evidencia": "A elevação do nível do rio deixou submersos os motores do sistema de captação, impossibilitando o bombeamento."
-    },
-    {
-     "titulo": "Sanesul desliga sistema após inundação e prevê água com baixa pressão em Dourados",
-     "veiculo": "Dourados Informa",
-     "url": "https://douradosinforma.com.br/noticias/dourados/sanesul-desliga-sistema-apos-inundacao-e-preve-agua-com-baixa-pressao-em-dourados",
-     "publicado_rss": "2026-12-22T13:39:00+00:00",
-     "visto_em": "2026-12-22T12:00:07-03:00",
-     "evidencia": "Um volume de água sobrenatural afogou os nossos motores."
-    },
-    {
-     "titulo": "Cheia inunda motores da Sanesul e compromete abastecimento de água em Dourados",
-     "veiculo": "Bonito Informa",
-     "url": "https://www.bonitoinforma.com.br/cidades/cheia-inunda-motores-da-sanesul-e-compromete-abastecimento-de-agua-em-dourados/1010283/",
-     "publicado_rss": "2026-12-22T14:56:37+00:00",
-     "visto_em": "2026-12-22T12:00:07-03:00",
-     "evidencia": "Um volume de água sobrenatural afogou os nossos motores."
-    },
-    {
-     "titulo": "Sanesul ativa plano de contingência com poços e prevê racionamento após enchente atingir motores",
-     "veiculo": "msemfoco.com.br",
-     "url": "https://msemfoco.com.br/noticia/7749/sanesul-ativa-plano-de-contingencia-com-pocos-e-preve-racionamento-apos-enchente-atingir-motores",
-     "publicado_rss": "2026-12-22T13:19:00+00:00",
-     "visto_em": "2026-12-22T11:30:07-03:00",
-     "evidencia": "O abastecimento de água em Dourados enfrenta um cenário crítico em razão das enchentes que atingiram o município, agravadas pelo rompimento de uma hidrelétrica"
-    }
-   ]
-  },
-  {
    "id": "f34eb7eb3169",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -7698,14 +6764,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-25T15:30:08-03:00",
-   "atualizado_em": "2026-12-25T17:34:03-03:00",
+   "atualizado_em": "2026-12-25T18:03:57-03:00",
    "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
+   "n_fontes": 4,
+   "n_veiculos": 4,
    "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
+   "com_evidencia": 4,
+   "com_texto": 4,
    "fontes": [
+    {
+     "titulo": "Sabesp pede economia de água e usa caminhões-pipa com calor recorde em SP",
+     "veiculo": "Portal Tela",
+     "url": "https://www.portaltela.com/brasil/2026/12/25/sabesp-pede-economia-de-agua-e-usa-caminhoes-pipa-com-calor-recorde-em-sp/",
+     "publicado_rss": "2026-12-25T20:44:19+00:00",
+     "visto_em": "2026-12-25T18:00:06-03:00",
+     "evidencia": "O caso mais grave é em Guarulhos, na Grande São Paulo, onde o rompimento de uma adutora cortou o abastecimento de cerca de 80 mil imóveis."
+    },
     {
      "titulo": "Calor de quase 37°C leva Sabesp a usar caminhões-pipa e pedir economia em SP",
      "veiculo": "Diário do Centro do Mundo",
@@ -7729,173 +6803,6 @@
      "publicado_rss": "2026-12-25T18:07:51+00:00",
      "visto_em": "2026-12-25T15:30:08-03:00",
      "evidencia": "Em Guarulhos, outra situação crítica. A queda de um muro sobre uma adutora da Sabesp comprometeu o abastecimento de aproximadamente 80 mil imóveis."
-    }
-   ]
-  },
-  {
-   "id": "1a65dca06518",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Timbó (SC) decreta situação de emergência hídrica por falta de água em bairros",
-   "resumo": "O prefeito de Timbó anunciou decreto de situação de emergência hídrica após a falta de água, iniciada em 21/12 com interrupção de energia e agravada pelo calor, atingir diferentes bairros. O município recebeu 30 mil litros de reforço para a Estação de Tratamento da Quintino e não há prazo para normalizar o abastecimento.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Timbó",
-   "uf": "SC",
-   "cod_ibge": "4218202",
-   "lat": -26.8082,
-   "lon": -49.2688,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-24",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-24T16:00:08-03:00",
-   "atualizado_em": "2026-12-25T17:33:38-03:00",
-   "outros_locais": null,
-   "n_fontes": 16,
-   "n_veiculos": 13,
-   "fonte_unica": false,
-   "com_evidencia": 16,
-   "com_texto": 16,
-   "fontes": [
-    {
-     "titulo": "Timbó decreta emergência por falta de água e abre escola para banho no Natal",
-     "veiculo": "Espaço do Povo",
-     "url": "https://espacodopovo.com.br/timbo-falta-de-agua-emergencia-escola/",
-     "publicado_rss": "2026-12-25T20:12:48+00:00",
-     "visto_em": "2026-12-25T17:30:06-03:00",
-     "evidencia": "A falta de água em Timbó, no Vale do Itajaí (SC), levou a prefeitura a decretar situação de emergência no abastecimento na quinta-feira (24), véspera de Natal, em meio a uma onda de calor."
-    },
-    {
-     "titulo": "Após decretar emergência por falta de água e abrir escola para banhos no Natal, cidade de SC leva 342 mil litros à rede, mas reservatórios voltam a baixar",
-     "veiculo": "ND Mais",
-     "url": "https://ndmais.com.br/infraestrutura/apos-decretar-emergencia-por-falta-de-agua-e-abrir-escola-para-banhos-no-natal-cidade-de-sc-leva-342-mil-litros-a-rede-mas-reservatorios-voltam-a-baixar/",
-     "publicado_rss": "2026-12-25T19:38:16+00:00",
-     "visto_em": "2026-12-25T17:00:06-03:00",
-     "evidencia": "O municipio decretou situacao de emergencia por 180 dias na vespera de Natal devido a escassez provocada por calor intenso, poucas chuvas e historica falta de investimentos estruturais."
-    },
-    {
-     "titulo": "Timbó decreta emergência por calor extremo e falta de água",
-     "veiculo": "Diário do Estado",
-     "url": "https://diariodoestadogo.com.br/timbo-decreta-emergencia-por-calor-extremo-e-falta-de-agua/",
-     "publicado_rss": "2026-12-25T19:40:21+00:00",
-     "visto_em": "2026-12-25T17:00:06-03:00",
-     "evidencia": "A cidade de Timbó, localizada na região do Vale do Itajaí, em Santa Catarina, decretou situação de emergência em razão da falta de água."
-    },
-    {
-     "titulo": "Cidade de SC decreta emergência por falta de água e abre escola para moradores tomarem banho",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/25/timbo-emergencia-falta-de-agua-abre-escola-moradores-tomarem-banho.ghtml",
-     "publicado_rss": "2026-12-25T18:26:00+00:00",
-     "visto_em": "2026-12-25T16:00:09-03:00",
-     "evidencia": "Timbó, no Vale do Itajaí (SC), decretou situação de emergência no abastecimento de água em meio a uma forte onda de calor"
-    },
-    {
-     "titulo": "Prefeito vai para a rua na véspera de Natal e tira reservatórios de água do zero em SC",
-     "veiculo": "Jornal Razão",
-     "url": "https://jornalrazao.com/politica/prefeito-timbo-falta-de-agua-reservatorios-vespera-natal",
-     "publicado_rss": "2026-12-25T16:59:33+00:00",
-     "visto_em": "2026-12-25T14:00:06-03:00",
-     "evidencia": "Buzzi assinou o Decreto 8.387 no dia 24 e declarou situação de emergência no abastecimento."
-    },
-    {
-     "titulo": "Timbó recebe 342 mil litros de água em operação emergencial de Natal e recupera níveis dos reservatórios",
-     "veiculo": "Misturebas News",
-     "url": "https://misturebas.com.br/2026/12/25/timbo-342-litros-agua-emergencial/",
-     "publicado_rss": "2026-12-25T13:56:00+00:00",
-     "visto_em": "2026-12-25T11:00:08-03:00",
-     "evidencia": "Na quarta-feira (24), às 17h13, o cenário era preocupante, com alguns reservatórios completamente vazios."
-    },
-    {
-     "titulo": "Timbó mobiliza carretas e ponto de apoio para amenizar impactos da crise hídrica",
-     "veiculo": "Jornal de Pomerode",
-     "url": "https://www.jornaldepomerode.com.br/timbo-mobiliza-carretas-e-ponto-de-apoio-para-amenizar-impactos-da-crise-hidrica/",
-     "publicado_rss": "2026-12-25T11:37:40+00:00",
-     "visto_em": "2026-12-25T09:00:21-03:00",
-     "evidencia": "Entre as medidas emergenciais adotadas estão o reforço no abastecimento por meio de duas carretas, a disponibilização de um ponto de apoio para a população e a distribuição de água às famílias que mais precisam."
-    },
-    {
-     "titulo": "Carretas reforçam abastecimento de água em Timbó e farão viagens pelo tempo que for necessário",
-     "veiculo": "Misturebas News",
-     "url": "https://misturebas.com.br/2026/12/24/carretas-reforcam-abastecimento-timbo/",
-     "publicado_rss": "2026-12-24T23:34:30+00:00",
-     "visto_em": "2026-12-24T21:00:07-03:00",
-     "evidencia": "Duas carretas estão mobilizadas para transportar água até Timbó e ajudar a reduzir os impactos da crise no abastecimento."
-    },
-    {
-     "titulo": "Sem água em Timbó, prefeitura abre escola para moradores tomarem banho no Natal",
-     "veiculo": "Diário do Centro do Mundo",
-     "url": "https://www.diariodocentrodomundo.com.br/sem-agua-no-natal-cidade-governada-pelo-pl-em-sc-oferece-banho-em-escola/",
-     "publicado_rss": "2026-12-24T23:13:00+00:00",
-     "visto_em": "2026-12-24T20:30:06-03:00",
-     "evidencia": "O prefeito Flávio Buzzi (PL) decretou situação de emergência no abastecimento de água nesta quinta."
-    },
-    {
-     "titulo": "Timbó decreta emergência por falta de água no Natal em meio à onda de calor",
-     "veiculo": "ND Mais",
-     "url": "https://ndmais.com.br/infraestrutura/timbo-decreta-emergencia-por-falta-de-agua-no-natal-em-meio-a-onda-de-calor/",
-     "publicado_rss": "2026-12-24T23:29:07+00:00",
-     "visto_em": "2026-12-24T20:30:06-03:00",
-     "evidencia": "O decreto declara situação de emergência no sistema de abastecimento diante do calor intenso, da queda no volume de chuvas e do nível baixo dos reservatórios, cenário que já começou a ser aliviado com o depósito inicial na Estação de Tratamento da Quintino."
-    },
-    {
-     "titulo": "Calor intenso agrava falta de água no Vale Europeu e Timbó decreta emergência hídrica",
-     "veiculo": "Mesorregional",
-     "url": "https://www.mesorregional.com.br/calor-intenso-agrava-falta-de-agua-no-vale-europeu-e-timbo-decreta-emergencia-hidrica/",
-     "publicado_rss": "2026-12-24T21:15:09+00:00",
-     "visto_em": "2026-12-24T19:30:07-03:00",
-     "evidencia": "Timbó decreta situação de emergência hídrica"
-    },
-    {
-     "titulo": "Sem água, moradores podem tomar banho em escola de SC no Natal",
-     "veiculo": "UOL Notícias",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/sem-agua-moradores-podem-tomar-banho-em-escola-de-sc-no-natal.ghtm",
-     "publicado_rss": "2026-12-24T21:36:26+00:00",
-     "visto_em": "2026-12-24T19:00:08-03:00",
-     "evidencia": "O prefeito decretou situação de emergência no abastecimento nesta quinta."
-    },
-    {
-     "titulo": "Timbó decreta emergência por falta de água e abre escola para moradores tomarem banho no Natal",
-     "veiculo": "TopElegance",
-     "url": "https://www.topelegance.com.br/geral/timbo-decreta-emergencia-por-falta-de-agua-e-abre-escola-para-moradores-tomarem-banho-no-natal",
-     "publicado_rss": "2026-12-24T21:11:00+00:00",
-     "visto_em": "2026-12-24T18:30:10-03:00",
-     "evidencia": "O prefeito de Timbó, no Vale do Itajaí, Flávio Buzzi, decretou situação de emergência no abastecimento de água nesta quinta-feira (24), véspera de Natal."
-    },
-    {
-     "titulo": "Escola Maurício Germer oferece banho e distribuirá água para famílias durante crise em Timbó",
-     "veiculo": "Misturebas News",
-     "url": "https://misturebas.com.br/2026/12/24/escola-banho-agua-crise-timbo/",
-     "publicado_rss": "2026-12-24T19:53:17+00:00",
-     "visto_em": "2026-12-24T17:00:07-03:00",
-     "evidencia": "Moradores de Timbó que estão enfrentando dificuldades com a falta de água podem contar com mais um ponto de apoio no município."
-    },
-    {
-     "titulo": "Falta de água no Natal: prefeito de Timbó decreta emergência e anuncia distribuição de água à população",
-     "veiculo": "AJ Notícias",
-     "url": "https://ajnoticias.com.br/noticia/60731/falta-de-agua-no-natal-prefeito-de-timbo-decreta-emergencia-e-anuncia-distribuicao-de-agua-a-populacao",
-     "publicado_rss": "2026-12-24T19:46:05+00:00",
-     "visto_em": "2026-12-24T17:00:07-03:00",
-     "evidencia": "O prefeito de Timbó, Flávio Buzzi (PL), anunciou nesta quinta-feira (24) situação de emergência no município devido aos problemas no abastecimento de água, agravados pelo calor intenso e pelo aumento do consumo."
-    },
-    {
-     "titulo": "Timbó anuncia decreto de emergência hídrica em meio à falta de água",
-     "veiculo": "Timbó Net",
-     "url": "https://timbonet.com.br/noticia/timbo-anuncia-decreto-de-emergencia-hidrica-em-meio-a-falta-de-agua",
-     "publicado_rss": "2026-12-24T18:28:32+00:00",
-     "visto_em": "2026-12-24T16:00:08-03:00",
-     "evidencia": "Prefeito anuncia situação de emergência hídrica em Timbó"
     }
    ]
   },
@@ -7928,16 +6835,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-25T17:33:34-03:00",
+   "atualizado_em": "2026-12-25T18:03:34-03:00",
    "outros_locais": [
     "Caarapó"
    ],
-   "n_fontes": 234,
+   "n_fontes": 235,
    "n_veiculos": 84,
    "fonte_unica": false,
-   "com_evidencia": 234,
-   "com_texto": 149,
+   "com_evidencia": 235,
+   "com_texto": 150,
    "fontes": [
+    {
+     "titulo": "Natal debaixo d’água: enchentes atingem 63 municípios e deixam dois mortos em Mato Grosso do Sul",
+     "veiculo": "ClicRDC",
+     "url": "https://clicrdc.com.br/tempo/natal-debaixo-dagua-enchentes-atingem-63-municipios-e-deixam-dois-mortos-em-mato-grosso-do-sul/",
+     "publicado_rss": "2026-12-25T20:38:05+00:00",
+     "visto_em": "2026-12-25T18:00:06-03:00",
+     "evidencia": "As enchentes atingiram pelo menos 63 dos 79 municípios do estado e provocaram duas mortes."
+    },
     {
      "titulo": "Força Nacional inicia missão em MS após chuva deixar mortos e desabrigados",
      "veiculo": "UOL Notícias",
@@ -9841,14 +8756,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-14T10:30:06-03:00",
-   "atualizado_em": "2026-12-25T17:33:25-03:00",
+   "atualizado_em": "2026-12-25T18:03:30-03:00",
    "outros_locais": [],
-   "n_fontes": 188,
-   "n_veiculos": 79,
+   "n_fontes": 189,
+   "n_veiculos": 80,
    "fonte_unica": false,
-   "com_evidencia": 187,
-   "com_texto": 176,
+   "com_evidencia": 188,
+   "com_texto": 177,
    "fontes": [
+    {
+     "titulo": "Chuvas em MS deixam 2 mortos; 63 das 79 cidades foram afetadas",
+     "veiculo": "Poder360",
+     "url": "https://www.poder360.com.br/poder-brasil/chuvas-em-ms-deixam-2-mortos-63-das-79-cidades-foram-afetadas/",
+     "publicado_rss": "2026-12-25T20:37:14+00:00",
+     "visto_em": "2026-12-25T18:00:06-03:00",
+     "evidencia": "Duas mortes foram confirmadas, ambas na cidade de Fátima do Sul."
+    },
     {
      "titulo": "Mato Grosso do Sul registra inundações em pelo menos 63 de seus 79 municípios",
      "veiculo": "Valor Econômico",
@@ -11352,6 +10275,596 @@
      "publicado_rss": "2026-12-14T13:16:43+00:00",
      "visto_em": "2026-12-14T10:30:06-03:00",
      "evidencia": "Segundo o boletim da Sala de Situação do Instituto de Meio Ambiente de Mato Grosso do Sul (Imasul), divulgado na sexta-feira (11), o Rio Dourados atingiu 4,19 metros, ultrapassando a cota de emergência, estabelecida em 4 metros."
+    }
+   ]
+  },
+  {
+   "id": "9f74d666e3be",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Cheia inunda captação da Sanesul e Dourados (MS) entra em racionamento de água",
+   "resumo": "A cheia do Rio Dourados submergiu os motores do sistema de captação da Sanesul, que desligou o bombeamento convencional. A cidade será abastecida por poços, com racionamento e redução de pressão, e não havia previsão de normalização.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Dourados",
+   "uf": "MS",
+   "cod_ibge": "5003702",
+   "lat": -22.1449,
+   "lon": -54.8389,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-22",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 1,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": true,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-22T11:30:07-03:00",
+   "atualizado_em": "2026-12-25T17:34:07-03:00",
+   "outros_locais": null,
+   "n_fontes": 48,
+   "n_veiculos": 21,
+   "fonte_unica": false,
+   "com_evidencia": 46,
+   "com_texto": 45,
+   "fontes": [
+    {
+     "titulo": "Sanesul anuncia recuperação do abastecimento de água em Dourados",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/sanesul-anuncia-recuperacao-do-abastecimento-de-agua-em-dourados",
+     "publicado_rss": "2026-12-25T20:09:00+00:00",
+     "visto_em": "2026-12-25T17:30:06-03:00",
+     "evidencia": "após a cheia do Rio Dourados inundar a estação de captação e provocar desabastecimento em 65 bairros, o equivalente a cerca de 40% da cidade"
+    },
+    {
+     "titulo": "Sanesul anuncia volta de abastecimento d'água em Dourados",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/sanesul-anuncia-volta-de-abastecimento-dagua-em-dourados",
+     "publicado_rss": "2026-12-25T20:09:00+00:00",
+     "visto_em": "2026-12-25T17:30:06-03:00",
+     "evidencia": "provocar desabastecimento em 65 bairros, o equivalente a cerca de 40% da cidade"
+    },
+    {
+     "titulo": "Sanesul retoma captação de água em Dourados no Natal e prevê normalização em até 24 horas",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/sanesul-retoma-agua-dourados-natal/",
+     "publicado_rss": "2026-12-25T16:40:00+00:00",
+     "visto_em": "2026-12-25T14:30:06-03:00",
+     "evidencia": "Operação foi restabelecida após manutenção do motor de captação e troca de cabos de alta tensão."
+    },
+    {
+     "titulo": "Dourados: Sanesul diz que abastecimento de água normaliza no sábado",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/25/bombas-sanesul-rio-dourados-agua-abastecimento.html",
+     "publicado_rss": "2026-12-25T15:40:00+00:00",
+     "visto_em": "2026-12-25T14:30:06-03:00",
+     "evidencia": "A falta de água em Dourados atingiu 65 bairros de Dourados, equivalente a aproximadamente 40% da cidade."
+    },
+    {
+     "titulo": "Após enchente, sistema de captação do Rio Dourados é restabelecido e funciona desde às 6h desta sexta-feira",
+     "veiculo": "viamorena",
+     "url": "https://www.viamorena.com/mato-grosso-do-sul/apos-enchente-sistema-de-captacao-do-rio-dourados-e-restabelecido-e-funciona-desde-as-6h-desta-sexta-feira/",
+     "publicado_rss": "2026-12-25T16:02:55+00:00",
+     "visto_em": "2026-12-25T13:30:08-03:00",
+     "evidencia": "Após a enchente que atingiu as instalações e danificou o motor principal e outros dois equipamentos de reserva, uma força-tarefa formada por 45 profissionais da Sanesul trabalhou intensamente para recuperar o sistema."
+    },
+    {
+     "titulo": "Após 2 dias de desabastecimento, água começa a voltar gradualmente em Dourados",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/apos-2-dias-de-desabastecimento-agua-comeca-a-voltar-gradualmente-em-dourados",
+     "publicado_rss": "2026-12-25T15:29:00+00:00",
+     "visto_em": "2026-12-25T13:30:08-03:00",
+     "evidencia": "Desde terça-feira (22), 65 bairros de Dourados, o equivalente a 40% da cidade, sofrem com a falta de água provocada pela cheia do Rio Dourados, que inundou a estação de captação da Sanesul."
+    },
+    {
+     "titulo": "Captação de água é restabelecida e abastecimento será normalizado em 24 horas",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/captacao-de-agua-e-restabelecida-e-abastecimento-sera-normalizado-em-24-horas",
+     "publicado_rss": "2026-12-25T15:29:00+00:00",
+     "visto_em": "2026-12-25T13:00:07-03:00",
+     "evidencia": "Desde terça-feira (22), 65 bairros de Dourados, o equivalente a 40% da cidade, sofrem com a falta de água provocada pela cheia do Rio Dourados, que inundou a estação de captação da Sanesul."
+    },
+    {
+     "titulo": "Enchentes deixam Dourados sem água; sistema é restabelecido",
+     "veiculo": "Diário do Estado",
+     "url": "https://diariodoestadogo.com.br/enchentes-deixam-dourados-sem-agua-sistema-e-restabelecido/",
+     "publicado_rss": "2026-12-25T15:50:26+00:00",
+     "visto_em": "2026-12-25T13:00:07-03:00",
+     "evidencia": "A cheia do Rio Dourados comprometeu a capacidade de bombeamento, levando a Sanesul a implementar um plano de contingência para o abastecimento de água."
+    },
+    {
+     "titulo": "Famílias passam natal sem água após impacto de enchentes no abastecimento em MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/25/familias-passam-natal-sem-agua-apos-impacto-de-enchentes-no-abastecimento-em-ms.ghtml",
+     "publicado_rss": "2026-12-25T15:09:43+00:00",
+     "visto_em": "2026-12-25T12:30:07-03:00",
+     "evidencia": "Moradores de Dourados (MS) seguem sem abastecimento de água nesta sexta-feira (25), feriado de Natal, após enchente alagar bomba d'água."
+    },
+    {
+     "titulo": "Sanesul retoma captação de água no Rio Dourados, mas normalização deve levar 24 horas",
+     "veiculo": "Dourados Informa",
+     "url": "https://douradosinforma.com.br/noticias/dourados/sanesul-retoma-captacao-de-agua-no-rio-dourados-mas-normalizacao-deve-levar-24-horas",
+     "publicado_rss": "2026-12-25T14:20:00+00:00",
+     "visto_em": "2026-12-25T12:30:07-03:00",
+     "evidencia": "A Sanesul retomou nesta quinta-feira (25), dia de Natal, o bombeamento de água do Rio Dourados para a estação de tratamento, após a interrupção provocada pelo alagamento da estrutura em decorrência da cheia do rio."
+    },
+    {
+     "titulo": "Após força-tarefa, Sanesul volta a captar água do rio Dourados",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/apos-forca-tarefa-sanesul-volta-a-captar-agua-do-rio-dourados/",
+     "publicado_rss": "2026-12-25T12:53:37+00:00",
+     "visto_em": "2026-12-25T10:00:18-03:00",
+     "evidencia": "A Sanesul retomou, na manhã desta sexta-feira (25), o bombeamento de água do rio Dourados após concluir os reparos nos equipamentos danificados pela enchente."
+    },
+    {
+     "titulo": "Sanesul retoma captação no Rio Dourados e abastecimento deve ser normalizado em 24 horas",
+     "veiculo": "MS em Foco",
+     "url": "https://msemfoco.com.br/noticia/7901/sanesul-retoma-captacao-no-rio-dourados-e-abastecimento-deve-ser-normalizado-em-24-horas",
+     "publicado_rss": "2026-12-25T11:08:00+00:00",
+     "visto_em": "2026-12-25T10:00:18-03:00",
+     "evidencia": "A captação havia sido atingida pela cheia do Rio Dourados, e o bombeamento estava suspenso desde a manhã de terça-feira (22)."
+    },
+    {
+     "titulo": "Sanesul volta a bombear água do rio Dourados e abastecimento será gradativo",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/noticias/economia/2026/12/25/sanesul-volta-a-bombear-agua-do-rio-dourados-e-abastecimento-sera-gradativo.html",
+     "publicado_rss": "2026-12-25T11:43:00+00:00",
+     "visto_em": "2026-12-25T09:00:21-03:00",
+     "evidencia": "A força-tarefa realizada pela Sanesul (Empresa de Saneamento de Mato Grosso do Sul), para recuperar os equipamentos que permitem a captação de água do rio Dourados, para abastecimento em Dourados, foi coroada de êxito,"
+    },
+    {
+     "titulo": "Sanesul recupera primeiro motor e prevê retomada do bombeamento em Dourados nesta quinta",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/sanesul-retomada-agua-dourados/",
+     "publicado_rss": "2026-12-24T18:15:00+00:00",
+     "visto_em": "2026-12-24T15:30:07-03:00",
+     "evidencia": "A crise no abastecimento começou na manhã de terça-feira, quando o avanço do Rio Dourados inundou as instalações da Sanesul, comprometendo motores e bombas responsáveis pela captação."
+    },
+    {
+     "titulo": "Com quase metade da cidade sem água, Dourados ainda enfrenta apagão",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/com-quase-metade-da-cidade-sem-agua-dourados-ainda-enfrenta-apagao",
+     "publicado_rss": "2026-12-24T16:09:00+00:00",
+     "visto_em": "2026-12-24T13:30:08-03:00",
+     "evidencia": "Desde terça-feira (22), dezenas de bairros sofrem com a falta de água provocada pela cheia do Rio Dourados, que inundou a estação de captação da Sanesul."
+    },
+    {
+     "titulo": "Dourados tem 65 bairros sem água e Sanesul prevê religar bomba até o fim da tarde",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/24/dourados-65-bairros-sem-agua-retomada-captacao/",
+     "publicado_rss": "2026-12-24T15:30:00+00:00",
+     "visto_em": "2026-12-24T13:00:06-03:00",
+     "evidencia": "A falta de água atinge 65 bairros, o equivalente a aproximadamente 40% da cidade, segundo levantamento do Campo Grande News."
+    },
+    {
+     "titulo": "Falta de água atinge deiversos bairros em Dourados",
+     "veiculo": "Dourados Agora",
+     "url": "https://www.douradosagora.com.br/noticias/dourados/falta-de-agua-atinge-deiversos-bairros-em-dourados",
+     "publicado_rss": "2026-12-24T12:42:00+00:00",
+     "visto_em": "2026-12-24T11:00:09-03:00",
+     "evidencia": "Com a falta de água atingindo 65 bairros, moradores precisaram transferir a ceia para a casa de familiares e amigos ou até mesmo cancelar o encontro."
+    },
+    {
+     "titulo": "Torneiras secas em 65 bairros trazem transtorno a famílias de Dourados na véspera de Natal",
+     "veiculo": "Dourados Informa",
+     "url": "https://douradosinforma.com.br/noticias/geral/torneiras-secas-em-65-bairros-trazem-transtorno-a-familias-de-dourados-na-vespera-de-natal",
+     "publicado_rss": "2026-12-24T12:14:00+00:00",
+     "visto_em": "2026-12-24T10:30:07-03:00",
+     "evidencia": "A falta de água em 65 bairros de Dourados, equivalente a aproximadamente 40% da cidade, obrigou famílias a mudar os planos para a ceia de Natal nesta quinta-feira (24)."
+    },
+    {
+     "titulo": "Torneiras secas em 65 bairros marcam a véspera de Natal em Dourados",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/torneiras-secas-em-65-bairros-marcam-a-vespera-de-natal-em-dourados",
+     "publicado_rss": "2026-12-24T12:26:00+00:00",
+     "visto_em": "2026-12-24T10:00:09-03:00",
+     "evidencia": "A falta de água em 65 bairros de Dourados, o equivalente a 40% da cidade, obrigou famílias a mudar os planos para a ceia de Natal nesta quinta-feira (24)."
+    },
+    {
+     "titulo": "Cheia do Rio Dourados inunda motores de captação e obriga Dourados a adotar racionamento de água",
+     "veiculo": "Hoje Cidades",
+     "url": "https://hojecidades.com.br/cheia-rio-dourados-inunda-motores-racionamento-agua-dourados/",
+     "publicado_rss": "2026-12-24T11:57:15+00:00",
+     "visto_em": "2026-12-24T09:00:10-03:00",
+     "evidencia": "A cheia do Rio Dourados inundou os motores de captação de água, obrigando Dourados a adotar racionamento no fornecimento à população."
+    },
+    {
+     "titulo": "Sanesul mobiliza 45 profissionais para religar captação em Dourados",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/sanesul-forca-tarefa-45-profissionais-captacao-dourados-cheia/",
+     "publicado_rss": "2026-12-24T00:51:00+00:00",
+     "visto_em": "2026-12-23T22:00:08-03:00",
+     "evidencia": "A água alagou a estação de captação e atingiu motores e bombas."
+    },
+    {
+     "titulo": "Sanesul mobiliza força-tarefa após enchente afetar água em Dourados",
+     "veiculo": "MRNews",
+     "url": "https://mrnews.com.br/index.php/2026/12/23/sanesul-mobiliza-forca-tarefa-apos-enchente-afetar-agua-em-dourados/",
+     "publicado_rss": "2026-12-23T22:06:12+00:00",
+     "visto_em": "2026-12-23T19:30:06-03:00",
+     "evidencia": "O fenômeno natural resultou no alagamento da estação de captação operada pela Sanesul, o que acabou por submergir motores e equipamentos fundamentais para o funcionamento do sistema, paralisando o bombeamento na manhã da última terça-feira (22)."
+    },
+    {
+     "titulo": "Cheia do Rio Dourados interrompe captação de água da Sanesul",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/23/cheia-do-rio-dourados-interrompe-captacao-de-agua-da-sanesul/",
+     "publicado_rss": "2026-12-23T22:25:26+00:00",
+     "visto_em": "2026-12-23T19:30:06-03:00",
+     "evidencia": "O bombeamento de água na estação de captação da Sanesul em Dourados está desligado desde a manhã de terça-feira (22), depois que a cheia do Rio Dourados alagou as instalações e atingiu motores e bombas."
+    },
+    {
+     "titulo": "Metade de Dourados pode passar o Natal sem água",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/23/metade-de-dourados-pode-passar-o-natal-sem-agua.html",
+     "publicado_rss": "2026-12-23T20:50:00+00:00",
+     "visto_em": "2026-12-23T18:00:07-03:00",
+     "evidencia": "A estação de captação responsável por atender essa parcela da cidade permanece desativada desde terça-feira (22), após ser inundada pela cheia do Rio Dourados."
+    },
+    {
+     "titulo": "Equipes retiram motores de bombas da Sanesul para tentar normalizar captação no Rio Dourados",
+     "veiculo": "RCN 67",
+     "url": "https://www.rcn67.com.br/dourados/equipes-retiram-motores-de-bombas-da-sanesul-para-tentar-normalizar-captacao-no-rio-dourados/",
+     "publicado_rss": "2026-12-23T19:58:21+00:00",
+     "visto_em": "2026-12-23T17:30:07-03:00",
+     "evidencia": null
+    },
+    {
+     "titulo": "Sanesul trabalha para restabelecer sistema de água em Dourados",
+     "veiculo": "Douranews",
+     "url": "https://www.douranews.com.br/cidades/2026/12/23/sanesul-trabalha-para-restabelecer-sistema-de-agua.html",
+     "publicado_rss": "2026-12-23T16:39:00+00:00",
+     "visto_em": "2026-12-23T15:30:07-03:00",
+     "evidencia": "as bombas que naufragaram com a elevação dos níveis do rio Dourados impediram o funcionamento do sistema"
+    },
+    {
+     "titulo": "Após nível do rio diminuir, Sanesul retira bombas de captação de água para manutenção",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/dourados/2026/12/23/apos-nivel-do-rio-diminuir-sanesul-retira-bombas-de-captacao-de-agua-para-manutencao.html",
+     "publicado_rss": "2026-12-23T16:27:00+00:00",
+     "visto_em": "2026-12-23T14:00:07-03:00",
+     "evidencia": "Após a cheia do Rio Dourados, que resultou no desligamento das bombas de captação de água na estação da Sanesul, às margens da BR-163, em Dourados, os equipamentos já foram retirados e encaminhados para manutenção."
+    },
+    {
+     "titulo": "Enchente histórica compromete 50% do abastecimento de Dourados e Sanesul prevê ao menos 36 horas para normalização",
+     "veiculo": "RCN 67",
+     "url": "https://www.rcn67.com.br/dourados/enchente-historica-compromete-50-do-abastecimento-de-dourados-e-sanesul-preve-ao-menos-36-horas-para-normalizacao/",
+     "publicado_rss": "2026-12-23T14:52:09+00:00",
+     "visto_em": "2026-12-23T12:00:07-03:00",
+     "evidencia": "A cheia histórica do rio Dourados — agravada pelo rompimento da barragem da usina São João e pelo volume intenso de chuvas — inundou a estação de captação da Sanesul e comprometeu cerca de 50% do abastecimento de água em Dourados."
+    },
+    {
+     "titulo": "Sanesul começa a retirar bombas de estação alagada em meio à falta de água",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/sanesul-comeca-a-retirar-bombas-de-estacao-alagada-em-meio-a-falta-de-agua",
+     "publicado_rss": "2026-12-23T13:59:00+00:00",
+     "visto_em": "2026-12-23T11:30:08-03:00",
+     "evidencia": "A Sanesul desligou o sistema de captação na terça-feira (22), depois que a cheia do rio atingiu os motores."
+    },
+    {
+     "titulo": "Cheia compromete captação no Rio Dourados, e Sanesul prepara retirada de motores",
+     "veiculo": "MS em Foco",
+     "url": "https://msemfoco.com.br/noticia/7813/cheia-compromete-captacao-no-rio-dourados-e-sanesul-prepara-retirada-de-motores",
+     "publicado_rss": "2026-12-23T13:21:00+00:00",
+     "visto_em": "2026-12-23T11:30:08-03:00",
+     "evidencia": "A cheia do Rio Dourados impede o bombeamento de água na estação de captação da Sanesul."
+    },
+    {
+     "titulo": "‘Operação de guerra’ pode encerrar racionamento de água em até 24h em Dourados",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/operacao-guerra-pode-encerrar-racionamento-agua-ate-24h-dourados/",
+     "publicado_rss": "2026-12-23T12:10:00+00:00",
+     "visto_em": "2026-12-23T10:30:06-03:00",
+     "evidencia": "‘Operação de guerra’ pode encerrar racionamento de água em até 24h em Dourados"
+    },
+    {
+     "titulo": "Dourados enfrenta racionamento de água e aguarda reparos",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/22/dourados-enfrenta-racionamento-de-agua-e-aguarda-reparos.html",
+     "publicado_rss": "2026-12-22T22:14:00+00:00",
+     "visto_em": "2026-12-22T19:30:06-03:00",
+     "evidencia": "A dois dias da véspera de Natal, Dourados enfrenta racionamento de água após a cheia do Rio Dourados inundar os motores da estação de captação que abastece o município."
+    },
+    {
+     "titulo": "Água diminui em estação, e Sanesul pode realizar manutenção de bombas durante a noite",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/agua-diminui-em-estacao-e-sanesul-pode-realizar-manutencao-de-bombas-durante-a-noite/",
+     "publicado_rss": "2026-12-22T21:28:26+00:00",
+     "visto_em": "2026-12-22T19:00:08-03:00",
+     "evidencia": "Desde então, a cidade passou a ser abastecida exclusivamente por meio de poços, com plano de contingência, racionamento e redução da pressão na rede de distribuição."
+    },
+    {
+     "titulo": "'Sanesul aguarda nível da água continuar baixando para retirada das bombas', afirma diretor de operações",
+     "veiculo": "RCN 67",
+     "url": "https://www.rcn67.com.br/dourados/sanesul-aguarda-nivel-da-agua-continuar-baixando-para-retirada-das-bombas-afirma/",
+     "publicado_rss": "2026-12-22T21:28:25+00:00",
+     "visto_em": "2026-12-22T19:00:08-03:00",
+     "evidencia": "Dourados está com racionamento de água após a inundação da estação de captação da Sanesul no Rio Dourados."
+    },
+    {
+     "titulo": "Jornal Midiamax. . As fortes chuvas já provocam racionamento de água em duas cidades de Mato Grosso do Sul. Dourados e Fátima do Sul tiveram os sistemas de abastecimento afetados pelas enchentes, que inundaram bombas responsáveis pelo fornecimento de água.\n\nEm Fátima do Sul, mais de 6 mil ligações foram afetadas. Já em Dourados, a Sanesul também anunciou redução da pressão na rede e pediu a colaboração dos moradores para economizar água.\n\nA orientação é evitar desperdícios e utilizar a água de forma consciente enquanto os sistemas de abastecimento são normalizados.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms",
+     "veiculo": "Facebook",
+     "url": "https://www.facebook.com/midiamax/videos/as-fortes-chuvas-j%C3%A1-provocam-racionamento-de-%C3%A1gua-em-duas-cidades-de-mato-grosso/28798521029823410/",
+     "publicado_rss": "2026-12-22T20:32:59+00:00",
+     "visto_em": "2026-12-22T18:00:07-03:00",
+     "evidencia": "As fortes chuvas já provocam racionamento de água em duas cidades de Mato Grosso do Sul."
+    },
+    {
+     "titulo": "Enchentes submergem motores de captação e fazem Dourados racionar água",
+     "veiculo": "A Gazeta News",
+     "url": "https://www.agazetanews.com.br/2026/12/22/enchentes-submergem-motores-de-captacao-e-fazem-dourados-racionar-agua/",
+     "publicado_rss": "2026-12-22T20:47:59+00:00",
+     "visto_em": "2026-12-22T18:00:07-03:00",
+     "evidencia": "Infelizmente perdemos a estação de bombeamento do Rio Dourados, nem posso falar o nível do rio porque ele cobriu, passou a régua de medição, algo jamais imaginado"
+    },
+    {
+     "titulo": "Imagens mostram Rio Dourados inundando estação de captação de água; veja vídeo",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/dourados/2026/12/22/imagens-mostram-rio-dourados-inundando-estacao-de-captacao-de-agua-veja-video.html",
+     "publicado_rss": "2026-12-22T20:46:00+00:00",
+     "visto_em": "2026-12-22T18:00:07-03:00",
+     "evidencia": "Em razão dos impactos climáticos, infelizmente a nossa estação de tratamento foi atingida."
+    },
+    {
+     "titulo": "Cheia do Rio Dourados inunda motores da Sanesul e compromete abastecimento de água",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/falta-de-agua-dourados-cheia-sanesul/",
+     "publicado_rss": "2026-12-22T19:15:00+00:00",
+     "visto_em": "2026-12-22T16:30:07-03:00",
+     "evidencia": "A água atingiu os motores da unidade, e o bombeamento foi desligado por segurança diante das condições das instalações."
+    },
+    {
+     "titulo": "Enchente compromete abastecimento de água em Dourados, e Sanesul pede economia",
+     "veiculo": "Hojemais.com.br",
+     "url": "https://www.hojemais.com.br/tres-lagoas/noticia/cotidiano/enchente-compromete-abastecimento-de-agua-em-dourados-e-sanesul-pede-economia",
+     "publicado_rss": "2026-12-22T17:47:00+00:00",
+     "visto_em": "2026-12-22T16:00:06-03:00",
+     "evidencia": "a cheia do Rio Dourados atingir a estação de bombeamento responsável pela captação"
+    },
+    {
+     "titulo": "Enchentes submergem motores de captação e fazem 2ª maior cidade de MS racionar água",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/22/enchentes-submergem-motores-de-captacao-e-fazem-2a-maior-cidade-de-ms-racionar-agua.ghtml",
+     "publicado_rss": "2026-12-22T18:16:38+00:00",
+     "visto_em": "2026-12-22T15:30:07-03:00",
+     "evidencia": "Infelizmente perdemos a estação de bombeamento do Rio Dourados, nem posso falar o nível do rio porque ele cobriu, passou a régua de medição, algo jamais imaginado"
+    },
+    {
+     "titulo": "Sanesul alerta população de Dourados para falta de água provocada pelas chuvas",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/dourados/2026/12/22/sanesul-alerta-populacao-de-dourados-para-falta-de-agua-provocada-pelas-chuvas.html",
+     "publicado_rss": "2026-12-22T17:32:00+00:00",
+     "visto_em": "2026-12-22T15:00:06-03:00",
+     "evidencia": "As enchentes do Rio Dourados provocaram a inundação dos motores do sistema de captação de água do município, comprometendo o abastecimento em toda a cidade."
+    },
+    {
+     "titulo": "Cheia inunda motores e força desligamento do sistema de abastecimento de água em Dourados",
+     "veiculo": "Dourados News",
+     "url": "https://www.douradosnews.com.br/dourados/2026/12/22/cheia-inunda-motores-e-forca-desligamento-do-sistema-de-abastecimento-em-dourados.html",
+     "publicado_rss": "2026-12-22T14:29:00+00:00",
+     "visto_em": "2026-12-22T13:00:05-03:00",
+     "evidencia": "Um volume de água sobrenatural afogou os nossos motores."
+    },
+    {
+     "titulo": "Dourados é a segunda cidade de MS a ter racionamento de água após chuvas",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/dourados-segunda-cidade-ms-ter-racionamento-agua-apos-chuvas/",
+     "publicado_rss": "2026-12-22T14:55:00+00:00",
+     "visto_em": "2026-12-22T13:00:05-03:00",
+     "evidencia": "Dourados é a segunda cidade de MS a ter racionamento de água após chuvas"
+    },
+    {
+     "titulo": "Cheia afoga motores de captação e Dourados adota racionamento de água",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/cheia-afoga-motores-de-captacao-e-dourados-adota-racionamento-de-agua",
+     "publicado_rss": "2026-12-22T15:05:00+00:00",
+     "visto_em": "2026-12-22T12:30:06-03:00",
+     "evidencia": null
+    },
+    {
+     "titulo": "Dourados terá racionamento de água após inundação da estação de captação da Sanesul",
+     "veiculo": "RCN 67",
+     "url": "https://www.rcn67.com.br/dourados/dourados-tera-racionamento-de-agua-apos-inundacao-da-estacao-de-captacao-da-sanesul/",
+     "publicado_rss": "2026-12-22T14:39:03+00:00",
+     "visto_em": "2026-12-22T12:00:07-03:00",
+     "evidencia": "A elevação do nível do rio deixou submersos os motores do sistema de captação, impossibilitando o bombeamento."
+    },
+    {
+     "titulo": "Sanesul desliga sistema após inundação e prevê água com baixa pressão em Dourados",
+     "veiculo": "Dourados Informa",
+     "url": "https://douradosinforma.com.br/noticias/dourados/sanesul-desliga-sistema-apos-inundacao-e-preve-agua-com-baixa-pressao-em-dourados",
+     "publicado_rss": "2026-12-22T13:39:00+00:00",
+     "visto_em": "2026-12-22T12:00:07-03:00",
+     "evidencia": "Um volume de água sobrenatural afogou os nossos motores."
+    },
+    {
+     "titulo": "Cheia inunda motores da Sanesul e compromete abastecimento de água em Dourados",
+     "veiculo": "Bonito Informa",
+     "url": "https://www.bonitoinforma.com.br/cidades/cheia-inunda-motores-da-sanesul-e-compromete-abastecimento-de-agua-em-dourados/1010283/",
+     "publicado_rss": "2026-12-22T14:56:37+00:00",
+     "visto_em": "2026-12-22T12:00:07-03:00",
+     "evidencia": "Um volume de água sobrenatural afogou os nossos motores."
+    },
+    {
+     "titulo": "Sanesul ativa plano de contingência com poços e prevê racionamento após enchente atingir motores",
+     "veiculo": "msemfoco.com.br",
+     "url": "https://msemfoco.com.br/noticia/7749/sanesul-ativa-plano-de-contingencia-com-pocos-e-preve-racionamento-apos-enchente-atingir-motores",
+     "publicado_rss": "2026-12-22T13:19:00+00:00",
+     "visto_em": "2026-12-22T11:30:07-03:00",
+     "evidencia": "O abastecimento de água em Dourados enfrenta um cenário crítico em razão das enchentes que atingiram o município, agravadas pelo rompimento de uma hidrelétrica"
+    }
+   ]
+  },
+  {
+   "id": "1a65dca06518",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Timbó (SC) decreta situação de emergência hídrica por falta de água em bairros",
+   "resumo": "O prefeito de Timbó anunciou decreto de situação de emergência hídrica após a falta de água, iniciada em 21/12 com interrupção de energia e agravada pelo calor, atingir diferentes bairros. O município recebeu 30 mil litros de reforço para a Estação de Tratamento da Quintino e não há prazo para normalizar o abastecimento.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Timbó",
+   "uf": "SC",
+   "cod_ibge": "4218202",
+   "lat": -26.8082,
+   "lon": -49.2688,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-24",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-24T16:00:08-03:00",
+   "atualizado_em": "2026-12-25T17:33:38-03:00",
+   "outros_locais": null,
+   "n_fontes": 16,
+   "n_veiculos": 13,
+   "fonte_unica": false,
+   "com_evidencia": 16,
+   "com_texto": 16,
+   "fontes": [
+    {
+     "titulo": "Timbó decreta emergência por falta de água e abre escola para banho no Natal",
+     "veiculo": "Espaço do Povo",
+     "url": "https://espacodopovo.com.br/timbo-falta-de-agua-emergencia-escola/",
+     "publicado_rss": "2026-12-25T20:12:48+00:00",
+     "visto_em": "2026-12-25T17:30:06-03:00",
+     "evidencia": "A falta de água em Timbó, no Vale do Itajaí (SC), levou a prefeitura a decretar situação de emergência no abastecimento na quinta-feira (24), véspera de Natal, em meio a uma onda de calor."
+    },
+    {
+     "titulo": "Após decretar emergência por falta de água e abrir escola para banhos no Natal, cidade de SC leva 342 mil litros à rede, mas reservatórios voltam a baixar",
+     "veiculo": "ND Mais",
+     "url": "https://ndmais.com.br/infraestrutura/apos-decretar-emergencia-por-falta-de-agua-e-abrir-escola-para-banhos-no-natal-cidade-de-sc-leva-342-mil-litros-a-rede-mas-reservatorios-voltam-a-baixar/",
+     "publicado_rss": "2026-12-25T19:38:16+00:00",
+     "visto_em": "2026-12-25T17:00:06-03:00",
+     "evidencia": "O municipio decretou situacao de emergencia por 180 dias na vespera de Natal devido a escassez provocada por calor intenso, poucas chuvas e historica falta de investimentos estruturais."
+    },
+    {
+     "titulo": "Timbó decreta emergência por calor extremo e falta de água",
+     "veiculo": "Diário do Estado",
+     "url": "https://diariodoestadogo.com.br/timbo-decreta-emergencia-por-calor-extremo-e-falta-de-agua/",
+     "publicado_rss": "2026-12-25T19:40:21+00:00",
+     "visto_em": "2026-12-25T17:00:06-03:00",
+     "evidencia": "A cidade de Timbó, localizada na região do Vale do Itajaí, em Santa Catarina, decretou situação de emergência em razão da falta de água."
+    },
+    {
+     "titulo": "Cidade de SC decreta emergência por falta de água e abre escola para moradores tomarem banho",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/25/timbo-emergencia-falta-de-agua-abre-escola-moradores-tomarem-banho.ghtml",
+     "publicado_rss": "2026-12-25T18:26:00+00:00",
+     "visto_em": "2026-12-25T16:00:09-03:00",
+     "evidencia": "Timbó, no Vale do Itajaí (SC), decretou situação de emergência no abastecimento de água em meio a uma forte onda de calor"
+    },
+    {
+     "titulo": "Prefeito vai para a rua na véspera de Natal e tira reservatórios de água do zero em SC",
+     "veiculo": "Jornal Razão",
+     "url": "https://jornalrazao.com/politica/prefeito-timbo-falta-de-agua-reservatorios-vespera-natal",
+     "publicado_rss": "2026-12-25T16:59:33+00:00",
+     "visto_em": "2026-12-25T14:00:06-03:00",
+     "evidencia": "Buzzi assinou o Decreto 8.387 no dia 24 e declarou situação de emergência no abastecimento."
+    },
+    {
+     "titulo": "Timbó recebe 342 mil litros de água em operação emergencial de Natal e recupera níveis dos reservatórios",
+     "veiculo": "Misturebas News",
+     "url": "https://misturebas.com.br/2026/12/25/timbo-342-litros-agua-emergencial/",
+     "publicado_rss": "2026-12-25T13:56:00+00:00",
+     "visto_em": "2026-12-25T11:00:08-03:00",
+     "evidencia": "Na quarta-feira (24), às 17h13, o cenário era preocupante, com alguns reservatórios completamente vazios."
+    },
+    {
+     "titulo": "Timbó mobiliza carretas e ponto de apoio para amenizar impactos da crise hídrica",
+     "veiculo": "Jornal de Pomerode",
+     "url": "https://www.jornaldepomerode.com.br/timbo-mobiliza-carretas-e-ponto-de-apoio-para-amenizar-impactos-da-crise-hidrica/",
+     "publicado_rss": "2026-12-25T11:37:40+00:00",
+     "visto_em": "2026-12-25T09:00:21-03:00",
+     "evidencia": "Entre as medidas emergenciais adotadas estão o reforço no abastecimento por meio de duas carretas, a disponibilização de um ponto de apoio para a população e a distribuição de água às famílias que mais precisam."
+    },
+    {
+     "titulo": "Carretas reforçam abastecimento de água em Timbó e farão viagens pelo tempo que for necessário",
+     "veiculo": "Misturebas News",
+     "url": "https://misturebas.com.br/2026/12/24/carretas-reforcam-abastecimento-timbo/",
+     "publicado_rss": "2026-12-24T23:34:30+00:00",
+     "visto_em": "2026-12-24T21:00:07-03:00",
+     "evidencia": "Duas carretas estão mobilizadas para transportar água até Timbó e ajudar a reduzir os impactos da crise no abastecimento."
+    },
+    {
+     "titulo": "Sem água em Timbó, prefeitura abre escola para moradores tomarem banho no Natal",
+     "veiculo": "Diário do Centro do Mundo",
+     "url": "https://www.diariodocentrodomundo.com.br/sem-agua-no-natal-cidade-governada-pelo-pl-em-sc-oferece-banho-em-escola/",
+     "publicado_rss": "2026-12-24T23:13:00+00:00",
+     "visto_em": "2026-12-24T20:30:06-03:00",
+     "evidencia": "O prefeito Flávio Buzzi (PL) decretou situação de emergência no abastecimento de água nesta quinta."
+    },
+    {
+     "titulo": "Timbó decreta emergência por falta de água no Natal em meio à onda de calor",
+     "veiculo": "ND Mais",
+     "url": "https://ndmais.com.br/infraestrutura/timbo-decreta-emergencia-por-falta-de-agua-no-natal-em-meio-a-onda-de-calor/",
+     "publicado_rss": "2026-12-24T23:29:07+00:00",
+     "visto_em": "2026-12-24T20:30:06-03:00",
+     "evidencia": "O decreto declara situação de emergência no sistema de abastecimento diante do calor intenso, da queda no volume de chuvas e do nível baixo dos reservatórios, cenário que já começou a ser aliviado com o depósito inicial na Estação de Tratamento da Quintino."
+    },
+    {
+     "titulo": "Calor intenso agrava falta de água no Vale Europeu e Timbó decreta emergência hídrica",
+     "veiculo": "Mesorregional",
+     "url": "https://www.mesorregional.com.br/calor-intenso-agrava-falta-de-agua-no-vale-europeu-e-timbo-decreta-emergencia-hidrica/",
+     "publicado_rss": "2026-12-24T21:15:09+00:00",
+     "visto_em": "2026-12-24T19:30:07-03:00",
+     "evidencia": "Timbó decreta situação de emergência hídrica"
+    },
+    {
+     "titulo": "Sem água, moradores podem tomar banho em escola de SC no Natal",
+     "veiculo": "UOL Notícias",
+     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/sem-agua-moradores-podem-tomar-banho-em-escola-de-sc-no-natal.ghtm",
+     "publicado_rss": "2026-12-24T21:36:26+00:00",
+     "visto_em": "2026-12-24T19:00:08-03:00",
+     "evidencia": "O prefeito decretou situação de emergência no abastecimento nesta quinta."
+    },
+    {
+     "titulo": "Timbó decreta emergência por falta de água e abre escola para moradores tomarem banho no Natal",
+     "veiculo": "TopElegance",
+     "url": "https://www.topelegance.com.br/geral/timbo-decreta-emergencia-por-falta-de-agua-e-abre-escola-para-moradores-tomarem-banho-no-natal",
+     "publicado_rss": "2026-12-24T21:11:00+00:00",
+     "visto_em": "2026-12-24T18:30:10-03:00",
+     "evidencia": "O prefeito de Timbó, no Vale do Itajaí, Flávio Buzzi, decretou situação de emergência no abastecimento de água nesta quinta-feira (24), véspera de Natal."
+    },
+    {
+     "titulo": "Escola Maurício Germer oferece banho e distribuirá água para famílias durante crise em Timbó",
+     "veiculo": "Misturebas News",
+     "url": "https://misturebas.com.br/2026/12/24/escola-banho-agua-crise-timbo/",
+     "publicado_rss": "2026-12-24T19:53:17+00:00",
+     "visto_em": "2026-12-24T17:00:07-03:00",
+     "evidencia": "Moradores de Timbó que estão enfrentando dificuldades com a falta de água podem contar com mais um ponto de apoio no município."
+    },
+    {
+     "titulo": "Falta de água no Natal: prefeito de Timbó decreta emergência e anuncia distribuição de água à população",
+     "veiculo": "AJ Notícias",
+     "url": "https://ajnoticias.com.br/noticia/60731/falta-de-agua-no-natal-prefeito-de-timbo-decreta-emergencia-e-anuncia-distribuicao-de-agua-a-populacao",
+     "publicado_rss": "2026-12-24T19:46:05+00:00",
+     "visto_em": "2026-12-24T17:00:07-03:00",
+     "evidencia": "O prefeito de Timbó, Flávio Buzzi (PL), anunciou nesta quinta-feira (24) situação de emergência no município devido aos problemas no abastecimento de água, agravados pelo calor intenso e pelo aumento do consumo."
+    },
+    {
+     "titulo": "Timbó anuncia decreto de emergência hídrica em meio à falta de água",
+     "veiculo": "Timbó Net",
+     "url": "https://timbonet.com.br/noticia/timbo-anuncia-decreto-de-emergencia-hidrica-em-meio-a-falta-de-agua",
+     "publicado_rss": "2026-12-24T18:28:32+00:00",
+     "visto_em": "2026-12-24T16:00:08-03:00",
+     "evidencia": "Prefeito anuncia situação de emergência hídrica em Timbó"
     }
    ]
   },
@@ -15717,69 +15230,6 @@
    ]
   },
   {
-   "id": "3f347f656168",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Ponta Porã (MS) fica sem energia e sem água após temporais",
-   "resumo": "Ponta Porã, com quase 100 mil habitantes, está sem energia, telefone, internet e água encanada desde o temporal de domingo (20), sem previsão de retorno, segundo Energisa e Sanesul. Em Fátima do Sul, a cheia do rio Dourado se aproxima da rede elétrica e comprometeu o fornecimento de água.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Ponta Porã",
-   "uf": "MS",
-   "cod_ibge": "5006606",
-   "lat": -22.2023,
-   "lon": -55.5836,
-   "localizacao": "município",
-   "corpo_hidrico": "rio Dourado",
-   "data_evento": "2026-12-20",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-21T12:00:05-03:00",
-   "atualizado_em": "2026-12-22T17:35:13-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Falta de água em Ponta Porã: gerente da Sanesul esclarece situação e prevê normalização do abastecimento",
-     "veiculo": "Ponta Porã Informa",
-     "url": "https://www.pontaporainforma.com.br/falta-de-agua-em-ponta-pora-gerente-da-sanesul-esclarece-situacao-e-preve-normalizacao-do-abastecimento/",
-     "publicado_rss": "2026-12-22T20:15:00+00:00",
-     "visto_em": "2026-12-22T17:30:07-03:00",
-     "evidencia": "Segundo o gerente, além da região da Copafronteira, bairros como São João, Residencial I e II e Planalto também foram afetados por problemas na rede de distribuição após o apagão registrado no município."
-    },
-    {
-     "titulo": "Além do apagão, Ponta Porã enfrenta falta de água e inicia racionamento",
-     "veiculo": "Midiamax",
-     "url": "https://midiamax.com.br/cotidiano/2026/alem-apagao-ponta-pora-enfrenta-falta-agua-inicia-racionamento/",
-     "publicado_rss": "2026-12-21T15:01:00+00:00",
-     "visto_em": "2026-12-21T13:30:05-03:00",
-     "evidencia": "Além do apagão, Ponta Porã enfrenta falta de água e inicia racionamento"
-    },
-    {
-     "titulo": "Enchentes afetam rede de energia e água e mais de 120 mil pessoas estão sem serviços essenciais",
-     "veiculo": "O Jacaré",
-     "url": "https://www.ojacare.com.br/2026/12/21/enchentes-afetam-rede-de-energia-e-agua-e-mais-de-120-mil-pessoas-estao-sem-servicos-essenciais/",
-     "publicado_rss": "2026-12-21T14:48:22+00:00",
-     "visto_em": "2026-12-21T12:00:05-03:00",
-     "evidencia": "Nesta segunda-feira (21), Ponta Porã está totalmente sem energia elétrica, rede de telefone ou internet, e água encanada."
-    }
-   ]
-  },
-  {
    "id": "62bf4319a829",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -17776,6 +17226,172 @@
      "publicado_rss": "2026-12-22T20:03:13+00:00",
      "visto_em": "2026-12-22T18:30:06-03:00",
      "evidencia": "O município de Caridade do Piauí teve renovado o reconhecimento federal da situação de emergência em razão da seca severa que atinge a região."
+    }
+   ]
+  },
+  {
+   "id": "86fe52657d99",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Queda de energia afeta abastecimento de água em bairros de Manaus",
+   "resumo": "Queda de energia no Complexo de Produção de Água Ponta do Ismael, na noite de 23/12, causou oscilações ou interrupções no abastecimento em bairros das zonas Norte, Sul, Centro-Sul, Oeste, Centro-Oeste e parte da Leste. A Águas de Manaus concluiu a manutenção na manhã de 24/12 e prevê normalização total até a manhã de 25/12.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Manaus",
+   "uf": "AM",
+   "cod_ibge": "1302603",
+   "lat": -2.6259,
+   "lon": -60.2596,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-23",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-24T09:00:10-03:00",
+   "atualizado_em": "2026-12-25T18:03:53-03:00",
+   "outros_locais": null,
+   "n_fontes": 10,
+   "n_veiculos": 10,
+   "fonte_unica": false,
+   "com_evidencia": 10,
+   "com_texto": 9,
+   "fontes": [
+    {
+     "titulo": "Falta de água complica Natal em Manaus; 31 bairros entraram no cronograma de normalização",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/25/falta-dagua-afeta-31-bairros-manaus-estado-complica-natal/",
+     "publicado_rss": "2026-12-25T19:35:14+00:00",
+     "visto_em": "2026-12-25T18:00:06-03:00",
+     "evidencia": "A falta de água prejudicou as comemorações de Natal em Manaus após uma falha elétrica comprometer o funcionamento do Complexo de Produção de Água Ponta do Ismael (PDI), localizado no bairro Compensa, na Zona Oeste da capital amazonense."
+    },
+    {
+     "titulo": "Falta de água atinge várias Zonas de Manaus e ameaça ceia de Natal de milhares de famílias. VEJA VÍDEO",
+     "veiculo": "Portal do Zacarias",
+     "url": "https://portaldozacarias.com.br/site/noticia/falta-de-agua-atinge-varias-zonas-de-manaus-e-ameaca-ceia-de-natal-de-milhares-de-familias--veja-video/",
+     "publicado_rss": "2026-12-24T19:38:00+00:00",
+     "visto_em": "2026-12-24T17:00:07-03:00",
+     "evidencia": "A interrupção no fornecimento, provocada por uma paralisação operacional no Complexo de Produção de Água Ponta do Ismael (PDI), localizado no bairro Compensa, afetou centenas de bairros, comunidades e conjuntos habitacionais da capital."
+    },
+    {
+     "titulo": "Falta de água no Natal: queda de energia afeta abastecimento em áreas de Manaus",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/am/amazonas/videos-jam-1-edicao/video/falta-de-agua-no-natal-queda-de-energia-afeta-abastecimento-em-areas-de-manaus-15361732.ghtml",
+     "publicado_rss": "2026-12-24T17:28:28+00:00",
+     "visto_em": "2026-12-24T15:00:06-03:00",
+     "evidencia": "Falta de água no Natal: queda de energia afeta abastecimento em áreas de Manaus"
+    },
+    {
+     "titulo": "Falta de água atinge bairros das seis zonas de Manaus na véspera de Natal",
+     "veiculo": "Radar Amazônico",
+     "url": "https://radaramazonico.com.br/falta-de-agua-atinge-bairros-das-seis-zonas-de-manaus-na-vespera-de-natal/",
+     "publicado_rss": "2026-12-24T16:41:46+00:00",
+     "visto_em": "2026-12-24T14:00:07-03:00",
+     "evidencia": "Moradores de diversos bairros de Manaus enfrentam falta de água nesta quinta-feira (24), véspera de Natal, em meio aos preparativos para a ceia natalina."
+    },
+    {
+     "titulo": "Véspera de Natal é marcada por falta de água em diversas zonas de Manaus",
+     "veiculo": "Segundo a Segundo",
+     "url": "https://segundoasegundo.com.br/2026/12/vespera-de-natal-sem-agua/",
+     "publicado_rss": "2026-12-24T16:41:30+00:00",
+     "visto_em": "2026-12-24T14:00:07-03:00",
+     "evidencia": "A véspera de Natal, nesta quinta-feira (24), é marcada pela interrupção no abastecimento de água em centenas de localidades de Manaus."
+    },
+    {
+     "titulo": "Falha elétrica no abastecimento de água afeta bairros de Manaus nesta quinta; veja a lista",
+     "veiculo": "Rede Onda Digital",
+     "url": "https://redeondadigital.com.br/servicos/falha-eletrica-no-abastecimento-de-agua-afeta-bairros-de-manaus-nesta-quinta-veja-a-lista",
+     "publicado_rss": "2026-12-24T15:13:00+00:00",
+     "visto_em": "2026-12-24T13:30:08-03:00",
+     "evidencia": "Uma falha no sistema elétrico do Complexo de Produção de Água Ponta do Ismael (PDI), localizado no bairro Compensa, deixou bairros das seis zonas de Manaus com falta de água nesta quinta-feira (24/12)."
+    },
+    {
+     "titulo": "Falta de água dificulta preparação da ceia de Natal em bairros de Manaus; VÍDEO",
+     "veiculo": "Portal Tucumã",
+     "url": "https://portaltucuma.com.br/falta-de-agua-dificulta-preparacao-da-ceia-de-natal-em-bairros-de-manaus-video/",
+     "publicado_rss": "2026-12-24T15:16:52+00:00",
+     "visto_em": "2026-12-24T12:30:06-03:00",
+     "evidencia": "Em nota, a Águas de Manaus informou que o problema afetou bairros das zonas Norte, Sul, Centro-Sul, Oeste, Centro-Oeste e parte da zona Leste da capital."
+    },
+    {
+     "titulo": "Falta de água pode atingir bairros de Manaus durante o Natal",
+     "veiculo": "Portal do Marcos Santos",
+     "url": "https://www.portalmarcossantos.com.br/2026/12/24/falta-agua-bairros-manaus-natal-2026/",
+     "publicado_rss": "2026-12-24T14:25:21+00:00",
+     "visto_em": "2026-12-24T12:00:06-03:00",
+     "evidencia": "A situação foi provocada por uma interrupção no fornecimento de energia elétrica que afetou o Complexo de Produção de Água Ponta do Ismael (PDI), localizado no bairro Compensa, zona oeste da capital."
+    },
+    {
+     "titulo": "Falta de água em Manaus na véspera de Natal gera indignação entre moradores",
+     "veiculo": "diaadianoticia.com.br",
+     "url": "https://diaadianoticia.com.br/falta-de-agua-em-manaus-na-vespera-de-natal-gera-indignacao-entre-moradores/",
+     "publicado_rss": "2026-12-24T12:43:53+00:00",
+     "visto_em": "2026-12-24T10:00:09-03:00",
+     "evidencia": "Os moradores de diferentes zonas de Manaus enfrentam oscilações ou interrupções no abastecimento de água nesta quinta-feira, 24, véspera de Natal, após uma nova queda de energia afetar o Complexo de Produção de Água Ponta do Ismael (PDI), no bairro Compensa."
+    },
+    {
+     "titulo": "Queda de energia afeta abastecimento de água em Manaus",
+     "veiculo": "Diário Manauara",
+     "url": "https://diariomanauara.com.br/cidades/queda-de-energia-afeta-abastecimento-de-agua-em-manaus/",
+     "publicado_rss": "2026-12-24T11:57:55+00:00",
+     "visto_em": "2026-12-24T09:00:10-03:00",
+     "evidencia": "Com a ocorrência, o abastecimento pode apresentar oscilações ou interrupções em bairros das zonas Norte, Sul, Centro-Sul, Oeste, Centro-Oeste e em parte da zona Leste da capital."
+    }
+   ]
+  },
+  {
+   "id": "1783caed07f1",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Camboriú (SC) tem falta de água em Cedros, Tabuleiro e Rio Pequeno",
+   "resumo": "A Secretaria de Saneamento Básico informou que Cedros, Tabuleiro e partes altas do Rio Pequeno são os pontos mais críticos de falta de água nesta sexta-feira (25). O principal reservatório estava com 31,7% da capacidade e caminhões-pipa reforçam o atendimento.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Camboriú",
+   "uf": "SC",
+   "cod_ibge": "4203204",
+   "lat": -27.0709,
+   "lon": -48.709,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-25",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-25T18:00:06-03:00",
+   "atualizado_em": "2026-12-25T18:03:43-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Camboriú tem falta de água nos Cedros, no Rio Pequeno e no Tabuleiro; caminhões-pipa reforçam atendimento",
+     "veiculo": "CLICSC",
+     "url": "https://clicsc.com.br/camboriu-pontos-criticos-falta-agua-cedros-rio-pequeno-tabuleiro-caminhao-pipa/",
+     "publicado_rss": "2026-12-25T20:45:54+00:00",
+     "visto_em": "2026-12-25T18:00:06-03:00",
+     "evidencia": "Os bairros Cedros, Tabuleiro e as partes altas do Rio Pequeno, na região do Iracema, são os pontos mais críticos de falta de água em Camboriú nesta sexta-feira (25), dia de Natal."
     }
    ]
   },
@@ -20114,117 +19730,6 @@
      "publicado_rss": "2026-12-24T20:08:06+00:00",
      "visto_em": "2026-12-24T17:30:11-03:00",
      "evidencia": "O desabastecimento atinge diversas famílias de Santo Antônio de Pádua e Miracema, no Noroeste Fluminense, nesta quinta-feira (24)."
-    }
-   ]
-  },
-  {
-   "id": "86fe52657d99",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Queda de energia afeta abastecimento de água em bairros de Manaus",
-   "resumo": "Queda de energia no Complexo de Produção de Água Ponta do Ismael, na noite de 23/12, causou oscilações ou interrupções no abastecimento em bairros das zonas Norte, Sul, Centro-Sul, Oeste, Centro-Oeste e parte da Leste. A Águas de Manaus concluiu a manutenção na manhã de 24/12 e prevê normalização total até a manhã de 25/12.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Manaus",
-   "uf": "AM",
-   "cod_ibge": "1302603",
-   "lat": -2.6259,
-   "lon": -60.2596,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-23",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-24T09:00:10-03:00",
-   "atualizado_em": "2026-12-24T17:04:38-03:00",
-   "outros_locais": null,
-   "n_fontes": 9,
-   "n_veiculos": 9,
-   "fonte_unica": false,
-   "com_evidencia": 9,
-   "com_texto": 8,
-   "fontes": [
-    {
-     "titulo": "Falta de água atinge várias Zonas de Manaus e ameaça ceia de Natal de milhares de famílias. VEJA VÍDEO",
-     "veiculo": "Portal do Zacarias",
-     "url": "https://portaldozacarias.com.br/site/noticia/falta-de-agua-atinge-varias-zonas-de-manaus-e-ameaca-ceia-de-natal-de-milhares-de-familias--veja-video/",
-     "publicado_rss": "2026-12-24T19:38:00+00:00",
-     "visto_em": "2026-12-24T17:00:07-03:00",
-     "evidencia": "A interrupção no fornecimento, provocada por uma paralisação operacional no Complexo de Produção de Água Ponta do Ismael (PDI), localizado no bairro Compensa, afetou centenas de bairros, comunidades e conjuntos habitacionais da capital."
-    },
-    {
-     "titulo": "Falta de água no Natal: queda de energia afeta abastecimento em áreas de Manaus",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/am/amazonas/videos-jam-1-edicao/video/falta-de-agua-no-natal-queda-de-energia-afeta-abastecimento-em-areas-de-manaus-15361732.ghtml",
-     "publicado_rss": "2026-12-24T17:28:28+00:00",
-     "visto_em": "2026-12-24T15:00:06-03:00",
-     "evidencia": "Falta de água no Natal: queda de energia afeta abastecimento em áreas de Manaus"
-    },
-    {
-     "titulo": "Falta de água atinge bairros das seis zonas de Manaus na véspera de Natal",
-     "veiculo": "Radar Amazônico",
-     "url": "https://radaramazonico.com.br/falta-de-agua-atinge-bairros-das-seis-zonas-de-manaus-na-vespera-de-natal/",
-     "publicado_rss": "2026-12-24T16:41:46+00:00",
-     "visto_em": "2026-12-24T14:00:07-03:00",
-     "evidencia": "Moradores de diversos bairros de Manaus enfrentam falta de água nesta quinta-feira (24), véspera de Natal, em meio aos preparativos para a ceia natalina."
-    },
-    {
-     "titulo": "Véspera de Natal é marcada por falta de água em diversas zonas de Manaus",
-     "veiculo": "Segundo a Segundo",
-     "url": "https://segundoasegundo.com.br/2026/12/vespera-de-natal-sem-agua/",
-     "publicado_rss": "2026-12-24T16:41:30+00:00",
-     "visto_em": "2026-12-24T14:00:07-03:00",
-     "evidencia": "A véspera de Natal, nesta quinta-feira (24), é marcada pela interrupção no abastecimento de água em centenas de localidades de Manaus."
-    },
-    {
-     "titulo": "Falha elétrica no abastecimento de água afeta bairros de Manaus nesta quinta; veja a lista",
-     "veiculo": "Rede Onda Digital",
-     "url": "https://redeondadigital.com.br/servicos/falha-eletrica-no-abastecimento-de-agua-afeta-bairros-de-manaus-nesta-quinta-veja-a-lista",
-     "publicado_rss": "2026-12-24T15:13:00+00:00",
-     "visto_em": "2026-12-24T13:30:08-03:00",
-     "evidencia": "Uma falha no sistema elétrico do Complexo de Produção de Água Ponta do Ismael (PDI), localizado no bairro Compensa, deixou bairros das seis zonas de Manaus com falta de água nesta quinta-feira (24/12)."
-    },
-    {
-     "titulo": "Falta de água dificulta preparação da ceia de Natal em bairros de Manaus; VÍDEO",
-     "veiculo": "Portal Tucumã",
-     "url": "https://portaltucuma.com.br/falta-de-agua-dificulta-preparacao-da-ceia-de-natal-em-bairros-de-manaus-video/",
-     "publicado_rss": "2026-12-24T15:16:52+00:00",
-     "visto_em": "2026-12-24T12:30:06-03:00",
-     "evidencia": "Em nota, a Águas de Manaus informou que o problema afetou bairros das zonas Norte, Sul, Centro-Sul, Oeste, Centro-Oeste e parte da zona Leste da capital."
-    },
-    {
-     "titulo": "Falta de água pode atingir bairros de Manaus durante o Natal",
-     "veiculo": "Portal do Marcos Santos",
-     "url": "https://www.portalmarcossantos.com.br/2026/12/24/falta-agua-bairros-manaus-natal-2026/",
-     "publicado_rss": "2026-12-24T14:25:21+00:00",
-     "visto_em": "2026-12-24T12:00:06-03:00",
-     "evidencia": "A situação foi provocada por uma interrupção no fornecimento de energia elétrica que afetou o Complexo de Produção de Água Ponta do Ismael (PDI), localizado no bairro Compensa, zona oeste da capital."
-    },
-    {
-     "titulo": "Falta de água em Manaus na véspera de Natal gera indignação entre moradores",
-     "veiculo": "diaadianoticia.com.br",
-     "url": "https://diaadianoticia.com.br/falta-de-agua-em-manaus-na-vespera-de-natal-gera-indignacao-entre-moradores/",
-     "publicado_rss": "2026-12-24T12:43:53+00:00",
-     "visto_em": "2026-12-24T10:00:09-03:00",
-     "evidencia": "Os moradores de diferentes zonas de Manaus enfrentam oscilações ou interrupções no abastecimento de água nesta quinta-feira, 24, véspera de Natal, após uma nova queda de energia afetar o Complexo de Produção de Água Ponta do Ismael (PDI), no bairro Compensa."
-    },
-    {
-     "titulo": "Queda de energia afeta abastecimento de água em Manaus",
-     "veiculo": "Diário Manauara",
-     "url": "https://diariomanauara.com.br/cidades/queda-de-energia-afeta-abastecimento-de-agua-em-manaus/",
-     "publicado_rss": "2026-12-24T11:57:55+00:00",
-     "visto_em": "2026-12-24T09:00:10-03:00",
-     "evidencia": "Com a ocorrência, o abastecimento pode apresentar oscilações ou interrupções em bairros das zonas Norte, Sul, Centro-Sul, Oeste, Centro-Oeste e em parte da zona Leste da capital."
     }
    ]
   },
@@ -23343,6 +22848,61 @@
    ]
   },
   {
+   "id": "41c0cad41484",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água atinge diversos bairros de Ibaté (SP)",
+   "resumo": "Prefeito de Ibaté admitiu em 24/12 que o município não produz água suficiente nos dias de maior consumo e que a falta de água vai continuar. Moradores de diversos bairros relatam torneiras secas e baixa pressão; os poços produzem cerca de 600 m³/h, abaixo dos 790 a 800 m³/h esperados.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Ibaté",
+   "uf": "SP",
+   "cod_ibge": "3519303",
+   "lat": -21.9509,
+   "lon": -48.0273,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-24",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-24T16:30:07-03:00",
+   "atualizado_em": "2026-12-25T18:03:47-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Falta de água em Ibaté revolta moradores no Natal",
+     "veiculo": "Araraquara News",
+     "url": "https://www.araraquaranews.com.br/noticia/falta-de-agua-em-ibate-revolta-moradores-no-natal",
+     "publicado_rss": "2026-12-25T20:51:00+00:00",
+     "visto_em": "2026-12-25T18:00:06-03:00",
+     "evidencia": "A falta de água na cidade de Ibaté está causando revolta entre os moradores."
+    },
+    {
+     "titulo": "Falta de água em Ibaté: Venturi admite que problema vai continuar",
+     "veiculo": "Região em Destake",
+     "url": "https://regiaoemdestake.com.br/falta-de-agua-ibate-ronaldo-venturi-explicacao-natal-2026/",
+     "publicado_rss": "2026-12-24T19:16:36+00:00",
+     "visto_em": "2026-12-24T16:30:07-03:00",
+     "evidencia": "Vai continuar faltando água. Nos dias mais quentes, nos dias de alto consumo”, afirmou o prefeito."
+    }
+   ]
+  },
+  {
    "id": "b3ae110e2c10",
    "secao": "abastecimento_energia",
    "tipo_evento": "energia",
@@ -23528,53 +23088,6 @@
      "publicado_rss": "2026-12-24T20:19:14+00:00",
      "visto_em": "2026-12-24T17:30:11-03:00",
      "evidencia": "O grande volume de água também provocou o transbordamento do Córrego São Pedro."
-    }
-   ]
-  },
-  {
-   "id": "41c0cad41484",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água atinge diversos bairros de Ibaté (SP)",
-   "resumo": "Prefeito de Ibaté admitiu em 24/12 que o município não produz água suficiente nos dias de maior consumo e que a falta de água vai continuar. Moradores de diversos bairros relatam torneiras secas e baixa pressão; os poços produzem cerca de 600 m³/h, abaixo dos 790 a 800 m³/h esperados.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Ibaté",
-   "uf": "SP",
-   "cod_ibge": "3519303",
-   "lat": -21.9509,
-   "lon": -48.0273,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-24",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-24T16:30:07-03:00",
-   "atualizado_em": "2026-12-24T16:34:22-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Falta de água em Ibaté: Venturi admite que problema vai continuar",
-     "veiculo": "Região em Destake",
-     "url": "https://regiaoemdestake.com.br/falta-de-agua-ibate-ronaldo-venturi-explicacao-natal-2026/",
-     "publicado_rss": "2026-12-24T19:16:36+00:00",
-     "visto_em": "2026-12-24T16:30:07-03:00",
-     "evidencia": "Vai continuar faltando água. Nos dias mais quentes, nos dias de alto consumo”, afirmou o prefeito."
     }
    ]
   },
@@ -28053,45 +27566,46 @@
   ]
  },
  "contagem": {
-  "publicados": 166,
+  "publicados": 165,
   "em_acompanhamento": 12,
-  "aguardando": 39
+  "aguardando": 38
  },
  "rodada": {
-  "ultima_rodada": "2026-12-25T17:30:06-03:00",
+  "ultima_rodada": "2026-12-25T18:00:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 95,
-   "itens_unicos": 70,
+   "itens_brutos": 96,
+   "itens_unicos": 71,
    "completa": true,
-   "novos": 20,
-   "descartes_filtro": 6
+   "novos": 18,
+   "descartes_filtro": 3
   },
   "triagem": {
    "executada": true,
-   "na_fila": 20,
-   "passaram_passo1": 10,
-   "lidas_passo2": 10,
-   "eventos_extraidos": 10,
+   "na_fila": 18,
+   "passaram_passo1": 9,
+   "lidas_passo2": 9,
+   "eventos_extraidos": 8,
    "eventos_decididos": 1,
    "fora_do_lote": 0,
-   "espera_lote_s": 0,
+   "espera_lote_s": 63,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.005939,
-   "chamadas": 11,
+   "custo_rodada_usd": 0.01436,
+   "chamadas": 12,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.005939
+    "claude-haiku-5-5": 0.004836,
+    "claude-sonnet-5-5": 0.009524
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.4224,
-  "mes_usd": 25.3411,
+  "hoje_usd": 0.4367,
+  "mes_usd": 25.3554,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
