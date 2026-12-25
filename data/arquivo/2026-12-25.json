@@ -50,5 +50,57 @@
    "motivo": "O texto relata fato ocorrido em 24/12/2026 no Brasil: temporal causou falta de energia, paralisou estações de tratamento da Corsan e deixou moradores de Gravataí e Cachoeirinha sem água. A operação foi retomada por volta das 20h, com normalização gradual durante a madrugada. Impacto em dois municípios, mas sem número de afetados. Não é o mesmo evento de nenhum publicado: o de Osório (5) é outra cidade e outra interrupção de energia, e o de Alvorada e Viamão (6) é falta de água por reparos.",
    "gravidade_primeiro_leitor": 3
   }
+ },
+ {
+  "id": "9c93cd521647",
+  "chave": "decreto|5007901",
+  "secao": "desastres",
+  "tipo_evento": "decreto_emergencia_calamidade",
+  "municipio": "Sidrolândia",
+  "uf": "MS",
+  "cod_ibge": "5007901",
+  "lat": -21.0939,
+  "lon": -54.9421,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-20",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 83,
+   "decreto": "situacao_de_emergencia",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "A prefeitura de Sidrolândia declarou situação de emergência por 180 dias (Decreto 522, de 16/12, publicado em 24/12) após chuvas intensas que causaram alagamentos, erosões e danos a estradas e pontes rurais. O decreto cita prejuízo ao transporte de pacientes e ao atendimento de saúde, e duas frentes de trabalho recuperavam estradas até 22/12.",
+  "titulo": "Sidrolândia (MS) decreta situação de emergência por 180 dias após chuvas",
+  "primeiro_visto_em": "2026-12-25T07:30:07-03:00",
+  "atualizado_em": "2026-12-25T07:33:32-03:00",
+  "fontes": [
+   {
+    "id": "6bdc468e4259",
+    "titulo": "Sidrolândia decreta emergência por 180 dias por causa das chuvas",
+    "veiculo": "A Crítica de Campo Grande",
+    "site": "https://acritica.net",
+    "url": "https://acritica.net/meio-ambiente/sidrolandia-decreta-emergencia-180-dias-chuvas-jardim-ponta-pora-guia-lopes/",
+    "publicado_rss": "2026-12-25T10:00:00+00:00",
+    "visto_em": "2026-12-25T07:30:07-03:00",
+    "evidencia": "Segundo estimativa de levantamento de campo citada no decreto, os alagamentos de 20 de dezembro na sede do município atingiram cerca de 83 famílias, e 28 delas estão em alojamentos provisórios.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-25T07:43:59-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta decreto de situação de emergência em Sidrolândia (MS) por chuvas, com alagamentos, erosões e danos a estradas e pontes, publicado em 24/12 e com trabalhos em curso. A ficha atribui 83 desabrigados a Sidrolândia, mas as 83 famílias do texto são de Ponta Porã, então o indicador está errado. Sem desabrigados informados em Sidrolândia, a gravidade é 3. O evento de chuvas de 16/12 não coincide com nenhum publicado para o município.",
+   "gravidade_primeiro_leitor": 4
+  }
  }
 ]
