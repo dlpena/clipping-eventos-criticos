@@ -1,37 +1,34 @@
 {
- "ultima_rodada": "2026-12-25T22:30:06-03:00",
- "janela_horas": 2,
- "ultima_coleta_completa": "2026-12-25T22:00:05-03:00",
- "duracao_s": 314,
+ "ultima_rodada": "2026-12-25T23:00:06-03:00",
+ "janela_horas": 3,
+ "ultima_coleta_completa": "2026-12-25T23:00:06-03:00",
+ "duracao_s": 203,
  "coleta": {
-  "janela_horas": 2,
-  "buscas": 38,
-  "itens_brutos": 75,
-  "itens_unicos": 57,
-  "completa": false,
-  "novos": 14,
-  "descartes_filtro": 4
+  "janela_horas": 3,
+  "buscas": 39,
+  "itens_brutos": 106,
+  "itens_unicos": 79,
+  "completa": true,
+  "novos": 7,
+  "descartes_filtro": 2
  },
  "triagem": {
   "executada": true,
-  "na_fila": 14,
-  "passaram_passo1": 7,
-  "lidas_passo2": 7,
-  "eventos_extraidos": 7,
-  "eventos_decididos": 2,
+  "na_fila": 7,
+  "passaram_passo1": 4,
+  "lidas_passo2": 4,
+  "eventos_extraidos": 4,
+  "eventos_decididos": 0,
   "fora_do_lote": 0,
-  "espera_lote_s": 84,
+  "espera_lote_s": 0,
   "pendentes": 0,
   "ana_na_midia": 0,
   "caso": 0,
-  "custo_rodada_usd": 0.016902,
-  "chamadas": 10,
+  "custo_rodada_usd": 0.002078,
+  "chamadas": 5,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.004377,
-   "claude-sonnet-5-5": 0.012525
+   "claude-haiku-5-5": 0.002078
   }
  },
- "avisos": [
-  "busca 'acidente \"usina hidrelétrica\" OR PCH': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
- ]
+ "avisos": []
 }
