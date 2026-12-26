@@ -1,34 +1,37 @@
 {
- "ultima_rodada": "2026-12-26T14:00:06-03:00",
+ "ultima_rodada": "2026-12-26T14:30:08-03:00",
  "janela_horas": 2,
  "ultima_coleta_completa": "2026-12-26T14:00:06-03:00",
- "duracao_s": 255,
+ "duracao_s": 314,
  "coleta": {
   "janela_horas": 2,
-  "buscas": 39,
-  "itens_brutos": 98,
-  "itens_unicos": 71,
-  "completa": true,
-  "novos": 18,
+  "buscas": 38,
+  "itens_brutos": 100,
+  "itens_unicos": 75,
+  "completa": false,
+  "novos": 20,
   "descartes_filtro": 4
  },
  "triagem": {
   "executada": true,
-  "na_fila": 18,
-  "passaram_passo1": 13,
-  "lidas_passo2": 13,
-  "eventos_extraidos": 6,
-  "eventos_decididos": 0,
+  "na_fila": 20,
+  "passaram_passo1": 8,
+  "lidas_passo2": 8,
+  "eventos_extraidos": 8,
+  "eventos_decididos": 2,
   "fora_do_lote": 0,
-  "espera_lote_s": 0,
+  "espera_lote_s": 74,
   "pendentes": 0,
   "ana_na_midia": 0,
   "caso": 0,
-  "custo_rodada_usd": 0.006502,
-  "chamadas": 15,
+  "custo_rodada_usd": 0.013392,
+  "chamadas": 11,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.006502
+   "claude-haiku-5-5": 0.005818,
+   "claude-sonnet-5-5": 0.007574
   }
  },
- "avisos": []
+ "avisos": [
+  "busca 'barragem \"risco de rompimento\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+ ]
 }
