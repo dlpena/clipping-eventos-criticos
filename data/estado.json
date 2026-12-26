@@ -1,35 +1,36 @@
 {
- "ultima_rodada": "2026-12-25T21:00:07-03:00",
+ "ultima_rodada": "2026-12-25T21:30:06-03:00",
  "janela_horas": 2,
  "ultima_coleta_completa": "2026-12-25T21:00:07-03:00",
- "duracao_s": 267,
+ "duracao_s": 220,
  "coleta": {
   "janela_horas": 2,
-  "buscas": 39,
-  "itens_brutos": 78,
-  "itens_unicos": 54,
-  "completa": true,
-  "novos": 13,
-  "descartes_filtro": 3
+  "buscas": 38,
+  "itens_brutos": 88,
+  "itens_unicos": 61,
+  "completa": false,
+  "novos": 14,
+  "descartes_filtro": 5
  },
  "triagem": {
   "executada": true,
-  "na_fila": 13,
-  "passaram_passo1": 9,
-  "lidas_passo2": 9,
-  "eventos_extraidos": 8,
-  "eventos_decididos": 2,
-  "fora_do_lote": 1,
+  "na_fila": 14,
+  "passaram_passo1": 6,
+  "lidas_passo2": 6,
+  "eventos_extraidos": 6,
+  "eventos_decididos": 3,
+  "fora_do_lote": 0,
   "espera_lote_s": 0,
   "pendentes": 0,
   "ana_na_midia": 0,
   "caso": 0,
-  "custo_rodada_usd": 0.026672,
-  "chamadas": 11,
+  "custo_rodada_usd": 0.003262,
+  "chamadas": 7,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.00525,
-   "claude-sonnet-5-5": 0.021422
+   "claude-haiku-5-5": 0.003262
   }
  },
- "avisos": []
+ "avisos": [
+  "busca '\"plano de ação de emergência\" barragem': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+ ]
 }
