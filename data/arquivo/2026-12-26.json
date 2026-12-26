@@ -397,6 +397,69 @@
   }
  },
  {
+  "id": "bfb4ffde0eaf",
+  "chave": "agua|4112009",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Jaguariaíva",
+  "uf": "PR",
+  "cod_ibge": "4112009",
+  "lat": -24.3308,
+  "lon": -49.7052,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-26",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "O Samae de Jaguariaíva informou que o consumo praticamente triplicou com o calor e adotou rodízio noturno, das 0h às 6h, sem previsão de normalização. Moradores relatam até 5 dias seguidos sem abastecimento na semana do Natal.",
+  "titulo": "Jaguariaíva (PR) adota rodízio de água após consumo triplicar",
+  "primeiro_visto_em": "2026-12-26T09:00:07-03:00",
+  "atualizado_em": "2026-12-26T13:04:11-03:00",
+  "fontes": [
+   {
+    "id": "2618050cb002",
+    "titulo": "Jaguariaíva adota rodízio de água após consumo triplicar",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/pr/parana/videos-bom-dia-sabado-parana/video/jaguariaiva-adota-rodizio-de-agua-apos-consumo-triplicar-15364383.ghtml",
+    "publicado_rss": "2026-12-26T11:31:30+00:00",
+    "visto_em": "2026-12-26T09:00:07-03:00",
+    "evidencia": "Jaguariaíva adota rodízio de água após consumo triplicar",
+    "tem_texto": false
+   },
+   {
+    "id": "af6148a2aab3",
+    "titulo": "Em meio a recordes de calor e festas de fim de ano, milhares de paranaenses ficam sem água por dias",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/26/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias.ghtml",
+    "publicado_rss": "2026-12-26T15:35:39+00:00",
+    "visto_em": "2026-12-26T13:00:05-03:00",
+    "evidencia": "Em Jaguariaíva, nos Campos Gerais, moradores contam passar 5 dias seguidos sem abastecimento na semana do Natal.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-26T13:06:13-03:00",
+   "publicar": true,
+   "motivo": "Os textos sustentam fato real e atual em Jaguariaíva (PR): moradores relatam 5 dias seguidos sem água na semana do Natal, e o Samae adotou rodízio noturno das 0h às 6h, sem previsão de normalização. Rodízio anunciado e falta de água em cidade se enquadram na rubrica; não há colapso total nem decreto, então a gravidade é 3, não 4. O evento é distinto dos publicados, que cobrem outras cidades.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
   "id": "13df3b9b0e8b",
   "chave": "energia|5006606",
   "secao": "abastecimento_energia",
@@ -665,6 +728,162 @@
    "publicar": true,
    "motivo": "O texto sustenta fato real e atual no Brasil: cerca de 48 horas sem energia em Balneário Atlântico (Arroio do Sal, RS) após o temporal de 24/12, com falta de água relatada por moradora, perdas no comércio e manifestação em 26/12. O impacto é local, sem estimativa de número de afetados nem previsão de normalização, o que cabe na gravidade 3. Não é o mesmo evento do nº 8 (Gravataí e Cachoeirinha) nem do nº 4 (Osório), pois são localidades e interrupções diferentes.",
    "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "1493125752c5",
+  "chave": "cheia|4306601",
+  "secao": "agua_barragens",
+  "tipo_evento": "cheia_inundacao",
+  "municipio": "Dom Pedrito",
+  "uf": "RS",
+  "cod_ibge": "4306601",
+  "lat": -31.0571,
+  "lon": -54.6651,
+  "localizacao": "município",
+  "corpo_hidrico": "rio Santa Maria",
+  "data_evento": "2026-12-26",
+  "indicadores": {
+   "mortes": 1,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 497,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "inundacao",
+   "abastecimento_interrompido": false,
+   "alerta": "risco_localizado"
+  },
+  "gravidade": 4,
+  "urgencia": "imediata",
+  "resumo": "Balanço da Defesa Civil estadual aponta 21.385 pessoas afetadas em 51 municípios, 48 desabrigadas e 449 desalojadas, além de uma morte em Rosário do Sul. Os rios Quaraí e Santa Maria transbordaram, e Dom Pedrito e Quaraí estão sob alerta vermelho de inundação.",
+  "titulo": "Enchente no RS afeta 51 municípios; rios Quaraí e Santa Maria transbordam",
+  "primeiro_visto_em": "2026-12-26T13:00:05-03:00",
+  "atualizado_em": "2026-12-26T13:03:29-03:00",
+  "fontes": [
+   {
+    "id": "8e981b1ad973",
+    "titulo": "Enchente no Rio Grande do Sul: rios Quaraí e Santa Maria transbordam, Dom Pedrito entra em alerta vermelho e temporais afetam 21,3 mil pessoas",
+    "veiculo": "Folha de Curitiba",
+    "site": "https://folhadecuritiba.com.br",
+    "url": "https://folhadecuritiba.com.br/enchente-rio-grande-do-sul-quarai-dom-pedrito/",
+    "publicado_rss": "2026-12-26T15:45:46+00:00",
+    "visto_em": "2026-12-26T13:00:05-03:00",
+    "evidencia": "O balanço estadual registra ainda uma morte: uma professora de 66 anos foi arrastada pela correnteza em Rosário do Sul.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-26T13:04:28-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta cheia real e atual no RS (26/12/2026): rios Quaraí e Santa Maria transbordados, balanço da Defesa Civil com 21.385 afetados, 497 fora de casa e uma morte em Rosário do Sul. Há mais de um evento já publicado (Quaraí, Rosário do Sul, alerta de Dom Pedrito), mas esta notícia consolida a enchente estadual em vários municípios, então não é duplicata exata de nenhum. Gravidade 5 pela morte, mas a morte decorre de enxurrada em Rosário do Sul, já publicada; mantenho 4 para o evento consolidado, com desabrigados e cheia em áreas urbanas.",
+   "gravidade_primeiro_leitor": 5
+  }
+ },
+ {
+  "id": "7cb16c3786c7",
+  "chave": "agua|5005681",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Mundo Novo",
+  "uf": "MS",
+  "cod_ibge": "5005681",
+  "lat": -23.9427,
+  "lon": -54.2742,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-25",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "aviso_meteorologico"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Moradores dos bairros São Jorge e Fleck, em Mundo Novo (MS), estão sem água ou com abastecimento deficiente. A prefeita atribui o problema ao aumento do consumo com o calor intenso e diz que acionou a Sanesul.",
+  "titulo": "Falta de água em bairros de Mundo Novo (MS) durante onda de calor",
+  "primeiro_visto_em": "2026-12-26T13:00:05-03:00",
+  "atualizado_em": "2026-12-26T13:03:54-03:00",
+  "fontes": [
+   {
+    "id": "c743775fc11e",
+    "titulo": "Calor de quase 40°C provoca falta de água em bairros de Mundo Novo",
+    "veiculo": "RCN 67",
+    "site": "https://www.rcn67.com.br",
+    "url": "https://www.rcn67.com.br/campo-grande/calor-de-quase-40c-provoca-falta-de-agua-em-bairros-de-mundo-novo/",
+    "publicado_rss": "2026-12-26T15:56:48+00:00",
+    "visto_em": "2026-12-26T13:00:05-03:00",
+    "evidencia": "Moradores dos bairros São Jorge e Fleck, em Mundo Novo, a 488 quilômetros de Campo Grande, enfrentam problemas no abastecimento de água.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-26T13:06:13-03:00",
+   "publicar": true,
+   "motivo": "O texto relata falta de água já ocorrida em dois bairros de Mundo Novo (MS), com declaração da prefeita em 25/12 e Sanesul acionada. É fato real, atual e no Brasil. O alcance é de bairros inteiros, não de uma rua, mas sem número de afetados nem indicação de colapso, então gravidade moderada. O alerta de onda de calor é só contexto. Não é o mesmo evento da emergência por cheia do Rio Iguatemi (nº 6).",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "511a693b535c",
+  "chave": "agua|3550605",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "São Roque",
+  "uf": "SP",
+  "cod_ibge": "3550605",
+  "lat": -23.549,
+  "lon": -47.1096,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-24",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "A Arsesp cobrou da Sabesp medidas emergenciais, como caminhões-pipa e reforço de equipes, após falta de água desde a véspera de Natal em cidades da região, entre elas São Roque. A normalização pode demorar mais em São Roque, Osasco, Araçariguama, Taubaté, Guarulhos e Guararema.",
+  "titulo": "Falta de água desde a véspera de Natal atinge São Roque e outras cidades de SP",
+  "primeiro_visto_em": "2026-12-26T13:00:05-03:00",
+  "atualizado_em": "2026-12-26T13:04:16-03:00",
+  "fontes": [
+   {
+    "id": "933db5e2d77e",
+    "titulo": "Falta de água em São Roque: Arsesp cobra da Sabesp medidas emergenciais para normalizar abastecimento",
+    "veiculo": "Correio do Interior",
+    "site": "https://correiodointerior.com.br",
+    "url": "https://correiodointerior.com.br/falta-agua-sao-roque-arsesp-sabesp/?",
+    "publicado_rss": "2026-12-26T15:51:00+00:00",
+    "visto_em": "2026-12-26T13:00:05-03:00",
+    "evidencia": "A Arsesp informou que, em Osasco, Araçariguama, Taubaté, São Roque, Guarulhos e Guararema, o processo de volta ao abastecimento normal poderá se estender por mais tempo.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-26T13:06:14-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta falta de água real e recente (desde a véspera de Natal, 24/12) em várias cidades da região metropolitana de SP, incluindo São Roque, com intervenção da Arsesp. Não há bairros nem número de afetados, então o impacto em São Roque não é detalhado; gravidade 3. Os eventos publicados não cobrem esse episódio (o 6 e o 12 são outros casos, por queda de energia e alagamento de bombas).",
+   "gravidade_primeiro_leitor": 4
   }
  }
 ]
