@@ -873,12 +873,12 @@
    "abastecimento_interrompido": false,
    "alerta": "risco_localizado"
   },
-  "gravidade": 4,
+  "gravidade": 5,
   "urgencia": "imediata",
   "resumo": "Balanço da Defesa Civil estadual aponta 21.385 pessoas afetadas em 51 municípios, 48 desabrigadas e 449 desalojadas, além de uma morte em Rosário do Sul. Os rios Quaraí e Santa Maria transbordaram, e Dom Pedrito e Quaraí estão sob alerta vermelho de inundação.",
   "titulo": "Enchente no RS afeta 51 municípios; rios Quaraí e Santa Maria transbordam",
   "primeiro_visto_em": "2026-12-26T13:00:05-03:00",
-  "atualizado_em": "2026-12-26T13:03:29-03:00",
+  "atualizado_em": "2026-12-26T19:04:07-03:00",
   "fontes": [
    {
     "id": "8e981b1ad973",
@@ -890,6 +890,17 @@
     "visto_em": "2026-12-26T13:00:05-03:00",
     "evidencia": "O balanço estadual registra ainda uma morte: uma professora de 66 anos foi arrastada pela correnteza em Rosário do Sul.",
     "tem_texto": true
+   },
+   {
+    "id": "81a0f7052507",
+    "titulo": "Mulher morre após queda de árvore em Passo Fundo e RS chega a duas mortes por temporais",
+    "veiculo": "Sul 21",
+    "site": "https://sul21.com.br",
+    "url": "https://sul21.com.br/noticias/geral/2026/12/mulher-morre-apos-queda-de-arvore-em-passo-fundo-e-rs-chega-a-duas-mortes-por-temporais/",
+    "publicado_rss": "2026-12-26T21:54:00+00:00",
+    "visto_em": "2026-12-26T19:00:08-03:00",
+    "evidencia": "Uma mulher de 62 anos morreu após ser atingida pela queda de uma árvore em Passo Fundo, no norte do Rio Grande do Sul.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -898,7 +909,13 @@
    "publicar": true,
    "motivo": "O texto sustenta cheia real e atual no RS (26/12/2026): rios Quaraí e Santa Maria transbordados, balanço da Defesa Civil com 21.385 afetados, 497 fora de casa e uma morte em Rosário do Sul. Há mais de um evento já publicado (Quaraí, Rosário do Sul, alerta de Dom Pedrito), mas esta notícia consolida a enchente estadual em vários municípios, então não é duplicata exata de nenhum. Gravidade 5 pela morte, mas a morte decorre de enxurrada em Rosário do Sul, já publicada; mantenho 4 para o evento consolidado, com desabrigados e cheia em áreas urbanas.",
    "gravidade_primeiro_leitor": 5
-  }
+  },
+  "chaves_extras": [
+   "cheia|4314100"
+  ],
+  "outros_locais": [
+   "Passo Fundo"
+  ]
  },
  {
   "id": "7cb16c3786c7",
@@ -1573,6 +1590,58 @@
    "em": "2026-12-26T18:36:35-03:00",
    "publicar": true,
    "motivo": "O texto relata fato ocorrido em 25/12 (menos de 72 h): vendaval em Garça derrubou muro, destelhou uma casa e danificou outras quatro, deixando uma família de quatro pessoas desalojada. É desastre com impacto local. Gravidade 3, não 4: há desalojados, mas a família foi acolhida por parentes e não há decreto nem vítimas. Não é o mesmo evento de nenhum item publicado.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "b8389b14f3dc",
+  "chave": "agua|3521804",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Itaí",
+  "uf": "SP",
+  "cod_ibge": "3521804",
+  "lat": -23.4715,
+  "lon": -49.0542,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-23",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Moradores de Itaí relatam problemas no abastecimento desde quarta (23), e a Arsesp fiscaliza o desabastecimento em municípios atendidos pela Sabesp, entre eles Itaí. A Sabesp diz que o vazamento na estação de tratamento veio de uma parada no bombeamento, já retomado, e que a unidade opera normalmente.",
+  "titulo": "Falta de água em Itaí (SP) desde 23/12 e vazamento na ETA",
+  "primeiro_visto_em": "2026-12-26T19:00:08-03:00",
+  "atualizado_em": "2026-12-26T19:03:39-03:00",
+  "fontes": [
+   {
+    "id": "469c7832bb83",
+    "titulo": "Morador flagra desperdício de água em estação de tratamento durante crise no abastecimento em Itaí; VÍDEO",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/26/morador-flagra-desperdicio-de-agua-em-estacao-de-tratamento-durante-crise-no-abastecimento-em-itai-video.ghtml",
+    "publicado_rss": "2026-12-26T20:57:30+00:00",
+    "visto_em": "2026-12-26T19:00:08-03:00",
+    "evidencia": "Moradores relatam que o município enfrenta problemas no abastecimento de água desde quarta-feira (23).",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-26T19:05:41-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta falta de água em Itaí (SP) desde 23/12, dentro da janela de 72 h, com a Arsesp fiscalizando o desabastecimento. A Sabesp diz que o bombeamento foi retomado, mas não afirma que o abastecimento normalizou. Não há dado sobre a extensão do impacto, então a gravidade fica em 3 e não 4. Não corresponde a nenhum evento já publicado.",
    "gravidade_primeiro_leitor": 4
   }
  }
