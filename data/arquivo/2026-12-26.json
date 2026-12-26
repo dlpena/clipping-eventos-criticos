@@ -1644,5 +1644,57 @@
    "motivo": "O texto sustenta falta de água em Itaí (SP) desde 23/12, dentro da janela de 72 h, com a Arsesp fiscalizando o desabastecimento. A Sabesp diz que o bombeamento foi retomado, mas não afirma que o abastecimento normalizou. Não há dado sobre a extensão do impacto, então a gravidade fica em 3 e não 4. Não corresponde a nenhum evento já publicado.",
    "gravidade_primeiro_leitor": 4
   }
+ },
+ {
+  "id": "c3a047d66bf9",
+  "chave": "alerta|4311007",
+  "secao": "agua_barragens",
+  "tipo_evento": "alerta_oficial",
+  "municipio": "Jaguarão",
+  "uf": "RS",
+  "cod_ibge": "4311007",
+  "lat": -32.41,
+  "lon": -53.3359,
+  "localizacao": "município",
+  "corpo_hidrico": "rio Jaguarão",
+  "data_evento": "2026-12-26",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "atencao",
+   "abastecimento_interrompido": false,
+   "alerta": "risco_localizado"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "A Defesa Civil do RS emitiu alerta laranja de alto risco de inundação no entorno do rio Jaguarão, válido até as 7h de domingo (27) e podendo ser prorrogado. O rio está em 3,90 m, abaixo da cota de transbordamento de 4,50 m, após 250 mm de chuva em 72 horas, e não há desalojados ou desabrigados até o momento.",
+  "titulo": "Defesa Civil emite alerta laranja de inundação para o rio Jaguarão (RS)",
+  "primeiro_visto_em": "2026-12-26T20:00:06-03:00",
+  "atualizado_em": "2026-12-26T20:03:26-03:00",
+  "fontes": [
+   {
+    "id": "5cc4d596ebd3",
+    "titulo": "Defesa Civil emite alerta de inundação para o rio Jaguarão",
+    "veiculo": "A Hora do Sul",
+    "site": "https://ahoradosul.com.br",
+    "url": "https://ahoradosul.com.br/conteudos/2026/12/26/defesa-civil-emite-alerta-de-inundacao-para-o-rio-jaguarao/",
+    "publicado_rss": "2026-12-26T22:50:00+00:00",
+    "visto_em": "2026-12-26T20:00:06-03:00",
+    "evidencia": "Nas últimas 72 horas o acumulado de chuva chega a 250 milímetros em Jaguarão.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-26T20:04:58-03:00",
+   "publicar": true,
+   "motivo": "O texto relata alerta oficial da Defesa Civil estadual para o rio Jaguarão, um rio e município nomeados, com risco concreto de inundação na noite de 26/12. Há 250 mm em 72 h e o rio está em 3,90 m, abaixo da cota de transbordamento de 4,50 m. É alerta de risco localizado (gravidade 3), e não mera previsão de chuva. É um evento distinto do nº 12, que trata dos alagamentos por chuva na cidade, e não do alerta de inundação do rio.",
+   "gravidade_primeiro_leitor": 3
+  }
  }
 ]
