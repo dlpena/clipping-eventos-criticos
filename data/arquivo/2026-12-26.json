@@ -29,7 +29,7 @@
   "resumo": "Jateí, Glória de Dourados e Bela Vista, no sul de Mato Grosso do Sul, estão em situação de emergência por causa das enchentes. O governo federal liberou R$ 5 milhões para o atendimento na região.mmm",
   "titulo": "Jateí, Glória de Dourados e Bela Vista (MS) em situação de emergência por enchentes",
   "primeiro_visto_em": "2026-12-26T07:00:07-03:00",
-  "atualizado_em": "2026-12-26T07:04:34-03:00",
+  "atualizado_em": "2026-12-26T10:03:42-03:00",
   "fontes": [
    {
     "id": "d84bba59fd19",
@@ -40,6 +40,17 @@
     "publicado_rss": "2026-12-26T02:45:57+00:00",
     "visto_em": "2026-12-26T07:00:07-03:00",
     "evidencia": "Jateí, Glória de Dourados e Bela Vista estão em situação de emergência.",
+    "tem_texto": true
+   },
+   {
+    "id": "434b0a4bfa19",
+    "titulo": "Lula determina envio de 38 bombeiros ao Paraguai após enchentes",
+    "veiculo": "Rádio Itatiaia",
+    "site": "https://www.itatiaia.com.br",
+    "url": "https://www.itatiaia.com.br/politica/lula-determina-envio-de-38-bombeiros-ao-paraguai-apos-enchentes/",
+    "publicado_rss": "2026-12-26T12:49:38+00:00",
+    "visto_em": "2026-12-26T10:00:07-03:00",
+    "evidencia": "Desde então, três municípios sul-mato-grossenses tiveram a situação de emergência reconhecida pelo governo federal: Jateí, Glória de Dourados e Bela Vista.",
     "tem_texto": true
    }
   ],
@@ -423,6 +434,58 @@
    "em": "2026-12-26T09:36:35-03:00",
    "publicar": true,
    "motivo": "O texto relata fato em curso: comunidades rurais de Ponta Porã sem energia há oito dias, completados em 26/12, após a cheia do Rio Dourados destruir a rede elétrica, sem prazo da Energisa. É apagão com impacto local em várias comunidades, com dificuldade de abastecimento de água, e se enquadra em abastecimento_energia. Não há decreto, mortes ou desabrigados citados, então gravidade 3. Não é o mesmo evento de nenhum dos publicados: o item 12 trata da chuva e do isolamento da cidade, não da falta de energia.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "7088da03951d",
+  "chave": "agua|3306305",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Volta Redonda",
+  "uf": "RJ",
+  "cod_ibge": "3306305",
+  "lat": -22.4909,
+  "lon": -44.0889,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-26",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "O Saae-VR informa que a demanda superou em até 20% a capacidade do sistema, com a ETA Belmonte em produção máxima, causando dificuldades de abastecimento em algumas localidades. O órgão faz manobras na rede, atende áreas afetadas com caminhões-pipa e pede uso consciente da água.",
+  "titulo": "Onda de calor causa dificuldades de abastecimento de água em Volta Redonda (RJ)",
+  "primeiro_visto_em": "2026-12-26T10:00:07-03:00",
+  "atualizado_em": "2026-12-26T10:04:46-03:00",
+  "fontes": [
+   {
+    "id": "fda9cc2aa113",
+    "titulo": "Saae alerta: onda de calor aumenta risco de falta de água em Volta Redonda",
+    "veiculo": "Diário do Vale",
+    "site": "https://diariodovale.com.br",
+    "url": "https://diariodovale.com.br/cidade/saae-alerta-onda-de-calor-aumenta-risco-de-falta-de-agua-em-volta-redonda/",
+    "publicado_rss": "2026-12-26T12:55:07+00:00",
+    "visto_em": "2026-12-26T10:00:07-03:00",
+    "evidencia": "ocasionando dificuldades no abastecimento em algumas localidades",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-26T10:06:00-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato em curso: a onda de calor elevou a demanda até 20% acima da capacidade do sistema, causando dificuldades de abastecimento em algumas localidades de Volta Redonda, com caminhões-pipa. O impacto é localizado e sem bairros ou número de moradores especificados, e não há racionamento nem colapso declarado, por isso a gravidade é moderada e não alta. Não é o mesmo evento de nenhum item publicado, pois é outro município e outra causa.",
    "gravidade_primeiro_leitor": 4
   }
  }
