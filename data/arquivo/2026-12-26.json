@@ -373,5 +373,57 @@
    "motivo": "Alerta oficial de risco localizado (Rio Santa Maria, Dom Pedrito), emitido hoje, 26/12, com nível do rio subindo e validade até as 15h30. Enquadra-se como gravidade 3 pela rubrica. Não há decreto, desabrigados, cota informada nem impacto confirmado, então a gravidade 4 do primeiro leitor não se sustenta. O evento de Dom Pedrito já publicado (vendaval rural, nº 7) é outro acontecimento.",
    "gravidade_primeiro_leitor": 4
   }
+ },
+ {
+  "id": "13df3b9b0e8b",
+  "chave": "energia|5006606",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "energia",
+  "municipio": "Ponta Porã",
+  "uf": "MS",
+  "cod_ibge": "5006606",
+  "lat": -22.2023,
+  "lon": -55.5836,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Dourados",
+  "data_evento": "2026-12-18",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "A Energisa diz que precisará reconstruir trechos da rede elétrica arrancados pela correnteza do Rio Dourados, e comunidades rurais de Ponta Porã completam oito dias sem energia em 26/12. A empresa não informou prazo para os reparos, e o Exército distribui água, mas o abastecimento emergencial seria insuficiente, segundo uma vereadora.",
+  "titulo": "Comunidades rurais de Ponta Porã (MS) seguem sem energia há oito dias após cheia do Rio Dourados",
+  "primeiro_visto_em": "2026-12-26T09:30:06-03:00",
+  "atualizado_em": "2026-12-26T09:35:18-03:00",
+  "fontes": [
+   {
+    "id": "d06fb5a25937",
+    "titulo": "Energisa terá de reconstruir rede elétrica destruída pela cheia do Rio Dourados",
+    "veiculo": "Dourados Agora",
+    "site": "https://www.douradosagora.com.br",
+    "url": "https://www.douradosagora.com.br/noticias/cidades/energisa-tera-de-reconstruir-rede-eletrica-destruida-pela-cheia-do-rio-dourados",
+    "publicado_rss": "2026-12-26T10:50:00+00:00",
+    "visto_em": "2026-12-26T09:30:06-03:00",
+    "evidencia": "Comunidades rurais de Ponta Porã estão há oito dias sem energia e concessionária ainda não informou prazo para normalização do serviço",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-26T09:36:35-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato em curso: comunidades rurais de Ponta Porã sem energia há oito dias, completados em 26/12, após a cheia do Rio Dourados destruir a rede elétrica, sem prazo da Energisa. É apagão com impacto local em várias comunidades, com dificuldade de abastecimento de água, e se enquadra em abastecimento_energia. Não há decreto, mortes ou desabrigados citados, então gravidade 3. Não é o mesmo evento de nenhum dos publicados: o item 12 trata da chuva e do isolamento da cidade, não da falta de energia.",
+   "gravidade_primeiro_leitor": 4
+  }
  }
 ]
