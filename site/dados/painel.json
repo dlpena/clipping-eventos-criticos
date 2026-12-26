@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T16:05:29-03:00",
+ "gerado_em": "2026-12-26T16:34:46-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -6857,97 +6857,137 @@
    ]
   },
   {
-   "id": "f34eb7eb3169",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Queda de muro sobre adutora deixa 80 mil imóveis sem água em Guarulhos (SP)",
-   "resumo": "A queda de um muro sobre uma adutora da Sabesp comprometeu o abastecimento de cerca de 80 mil imóveis em Guarulhos, sem prazo de restabelecimento segundo a empresa. Também há relatos de falta de água em Embu das Artes, em ao menos dez cidades do interior e em Hortolândia.",
+   "id": "333d74eec339",
+   "secao": "desastres",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Quaraí passa da cota de inundação e desaloja moradores em Quaraí (RS)",
+   "resumo": "O Rio Quaraí chegou a 11,45 m na sexta-feira (25), acima da cota de inundação, e seguia subindo. A Defesa Civil estima ao menos 200 pessoas fora de casa, com possível chegada a 400 afetados, e há abrigos montados no município.",
    "gravidade": 4,
    "urgencia": "imediata",
-   "municipio": "Guarulhos",
-   "uf": "SP",
-   "cod_ibge": "3518800",
-   "lat": -23.4027,
-   "lon": -46.4549,
+   "municipio": "Quaraí",
+   "uf": "RS",
+   "cod_ibge": "4315305",
+   "lat": -30.2795,
+   "lon": -56.153,
    "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-25",
+   "corpo_hidrico": "Rio Quaraí",
+   "data_evento": "2026-12-24",
    "indicadores": {
-    "mortes": 0,
+    "mortes": 1,
     "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
+    "desabrigados_ou_desalojados": 1,
     "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
-    "evacuacao": false,
+    "evacuacao": true,
     "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
    },
-   "primeiro_visto_em": "2026-12-25T15:30:08-03:00",
-   "atualizado_em": "2026-12-26T16:03:43-03:00",
-   "outros_locais": null,
-   "n_fontes": 7,
-   "n_veiculos": 7,
+   "primeiro_visto_em": "2026-12-25T15:00:07-03:00",
+   "atualizado_em": "2026-12-26T16:34:46-03:00",
+   "outros_locais": [],
+   "n_fontes": 12,
+   "n_veiculos": 11,
    "fonte_unica": false,
-   "com_evidencia": 7,
-   "com_texto": 7,
+   "com_evidencia": 12,
+   "com_texto": 12,
    "fontes": [
     {
-     "titulo": "Sabesp pede economia de água em meio ao calor infernal em SP",
-     "veiculo": "Área VIP",
-     "url": "https://www.areavip.com.br/noticias/brasil/sabesp-pede-economia-de-agua-em-meio-ao-calor-infernal-em-sp/",
-     "publicado_rss": "2026-12-26T18:35:17+00:00",
-     "visto_em": "2026-12-26T16:00:07-03:00",
-     "evidencia": "Um dos problemas mais graves ocorreu em Guarulhos, onde o rompimento de uma adutora, provocado pela queda de um muro durante um temporal, deixou aproximadamente 80 mil imóveis sem abastecimento."
+     "titulo": "Chuva deixa centenas atingidas por inundação no RS",
+     "veiculo": "SpaceMoney",
+     "url": "https://www.spacemoney.com.br/noticias/inundacao-rio-quarai-rs/",
+     "publicado_rss": "2026-12-26T19:07:00+00:00",
+     "visto_em": "2026-12-26T16:30:06-03:00",
+     "evidencia": "Centenas de pessoas foram atingidas pela inundação do Rio Quaraí, no Rio Grande do Sul, após um grande volume de chuva atingir cidades da região central e da fronteira gaúcha."
     },
     {
-     "titulo": "Represas a 79,3%, mas Sabesp admite limite da rede no calor de SP",
+     "titulo": "Acumulado de chuva supera 300 mm em Quaraí; rios transbordam no RS",
+     "veiculo": "Jornal SERRANOSSA",
+     "url": "https://serranossa.com.br/chuvas-rs-rios-transbordam-quarai-dom-pedrito/",
+     "publicado_rss": "2026-12-26T16:51:58+00:00",
+     "visto_em": "2026-12-26T14:00:06-03:00",
+     "evidencia": "Em Rosário do Sul, uma pessoa morreu."
+    },
+    {
+     "titulo": "Cheias avançam na Fronteira Oeste, Rio Quaraí supera em quatro metros a cota de inundação e Ibirapuitã segue subindo",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/cheias-avancam-na-fronteira-oeste-rio-quarai-supera-em-quatro-metros-a-cota-de-inundacao-e-ibirapuita-segue-subindo/",
+     "publicado_rss": "2026-12-26T16:34:54+00:00",
+     "visto_em": "2026-12-26T14:00:06-03:00",
+     "evidencia": "Pelo menos 200 pessoas precisaram deixar suas residências."
+    },
+    {
+     "titulo": "Cheia do Rio Quaraí desaloja 200 pessoas e RS espera mais chuva no sábado",
      "veiculo": "O Cafezinho",
-     "url": "https://www.ocafezinho.com/2026-12-26/represas-a-793-mas-sabesp-admite-limite-da-rede-no-calor-de-sp/",
-     "publicado_rss": "2026-12-26T14:00:00+00:00",
-     "visto_em": "2026-12-26T11:30:07-03:00",
-     "evidencia": "Em Guarulhos, uma adutora rompida após a queda do muro de uma empresa durante o temporal afeta cerca de 80 mil imóveis, e a retomada gradual está prevista para sábado (26)."
+     "url": "https://www.ocafezinho.com/2026-12-26/cheia-do-rio-quarai-desaloja-200-pessoas-e-rs-espera-mais-chuva-no-sabado/",
+     "publicado_rss": "2026-12-26T12:10:00+00:00",
+     "visto_em": "2026-12-26T09:30:06-03:00",
+     "evidencia": "Pelo menos 200 moradores de Quaraí, no oeste gaúcho, tiveram de sair de casa depois que o Rio Quaraí subiu a 11,45 metros, 2,45 metros acima da cota de inundação de 9 metros"
     },
     {
-     "titulo": "Arsesp cobra Sabesp por falta de água em Guarulhos e admite demora na normalização",
-     "veiculo": "GuarulhosWeb",
-     "url": "https://guarulhosweb.com.br/arsesp-cobra-sabesp-por-falta-de-agua-em-guarulhos-e-admite-demora-na-normalizacao/",
-     "publicado_rss": "2026-12-26T11:45:26+00:00",
-     "visto_em": "2026-12-26T09:00:07-03:00",
-     "evidencia": "A queda de um muro pertencente ao imóvel de uma empresa atingiu uma adutora da Sabesp e comprometeu o abastecimento de aproximadamente 80 mil imóveis."
+     "titulo": "Rondas da Fronteira: enchentes, estragos e fatos que movimentam a região neste sábado",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/rondas-da-fronteira-enchentes-estragos-e-fatos-que-movimentam-a-regiao-neste-sabado/",
+     "publicado_rss": "2026-12-26T12:16:53+00:00",
+     "visto_em": "2026-12-26T09:30:06-03:00",
+     "evidencia": "Na tarde de Natal, o rio que leva o nome da cidade atingiu 11,45 metros, obrigando moradores a deixarem suas residências."
     },
     {
-     "titulo": "Sabesp pede economia de água e usa caminhões-pipa com calor recorde em SP",
-     "veiculo": "Portal Tela",
-     "url": "https://www.portaltela.com/brasil/2026/12/25/sabesp-pede-economia-de-agua-e-usa-caminhoes-pipa-com-calor-recorde-em-sp/",
-     "publicado_rss": "2026-12-25T20:44:19+00:00",
-     "visto_em": "2026-12-25T18:00:06-03:00",
-     "evidencia": "O caso mais grave é em Guarulhos, na Grande São Paulo, onde o rompimento de uma adutora cortou o abastecimento de cerca de 80 mil imóveis."
+     "titulo": "Defesa Civil alerta para risco muito alto de inundação em Quaraí",
+     "veiculo": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/cidades/2026/12/26/1053193-defesa-civil-alerta-para-risco-muito-alto-de-inundacao-em-quarai",
+     "publicado_rss": "2026-12-26T11:08:00+00:00",
+     "visto_em": "2026-12-26T08:30:07-03:00",
+     "evidencia": "A Defesa Civil do Rio Grande do Sul mantém neste sábado (26) um aviso de risco muito alto de inundação do rio Quaraí no município de mesmo nome, na fronteira com o Uruguai."
     },
     {
-     "titulo": "Calor de quase 37°C leva Sabesp a usar caminhões-pipa e pedir economia em SP",
-     "veiculo": "Diário do Centro do Mundo",
-     "url": "https://www.diariodocentrodomundo.com.br/sob-calor-extremo-sabesp-privatizada-falha-e-pede-a-populacao-que-poupe-agua/",
-     "publicado_rss": "2026-12-25T20:12:00+00:00",
-     "visto_em": "2026-12-25T17:30:06-03:00",
-     "evidencia": "O problema ocorreu depois que o muro de uma empresa caiu durante o temporal de quinta-feira (24)."
+     "titulo": "Último fim de semana do ano será marcado por calor e risco de enchentes",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/ultimo-fim-de-semana-do-ano-sera-marcado-por-calor-extremo-e-risco-de-enchentes",
+     "publicado_rss": "2026-12-26T07:30:00+00:00",
+     "visto_em": "2026-12-26T07:00:07-03:00",
+     "evidencia": "No Rio Grande do Sul, o rio Quaraí está com risco muito alto de inundação."
     },
     {
-     "titulo": "Onda de calor pressiona abastecimento em SP, Sabesp pede economia e reforça rede com caminhões-pipa",
-     "veiculo": "O GLOBO",
-     "url": "https://oglobo.globo.com/brasil/sao-paulo/noticia/2026/12/25/onda-de-calor-pressiona-abastecimento-em-sp-sabesp-pede-economia-e-reforca-rede-com-caminhoes-pipa.ghtml",
-     "publicado_rss": "2026-12-25T18:22:58+00:00",
-     "visto_em": "2026-12-25T16:00:09-03:00",
-     "evidencia": "Em Guarulhos, na Grande São Paulo, equipes técnicas trabalham em regime emergencial para consertar uma adutora rompida após o muro de uma empresa desabar durante o temporal de quinta-feira."
+     "titulo": "Chuvas de 300 mm causam enchentes e desalojam moradores no RS",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/25/rio-grande-do-sul-enfrenta-enchente-apos-chuva-de-300-mm/",
+     "publicado_rss": "2026-12-25T22:41:34+00:00",
+     "visto_em": "2026-12-25T20:00:05-03:00",
+     "evidencia": "O município de Quaraí figura entre os mais afetados, contabilizando pelo menos 200 pessoas obrigadas a deixar suas residências em decorrência da cheia do Rio Quaraí."
     },
     {
-     "titulo": "Falta de água atinge ao menos dez municípios e Sabesp deixa moradores sem resposta",
-     "veiculo": "Hora do Povo",
-     "url": "https://horadopovo.com.br/falta-de-agua-atinge-ao-menos-dez-municipios-e-sabesp-deixa-moradores-sem-resposta/",
-     "publicado_rss": "2026-12-25T18:07:51+00:00",
-     "visto_em": "2026-12-25T15:30:08-03:00",
-     "evidencia": "Em Guarulhos, outra situação crítica. A queda de um muro sobre uma adutora da Sabesp comprometeu o abastecimento de aproximadamente 80 mil imóveis."
+     "titulo": "Temporais no RS afetam quase 15 mil pessoas no Natal",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovo-al.com.br/noticia/2026/12/25/temporais-no-rs-afetam-quase-15-mil-pessoas-no-natal",
+     "publicado_rss": "2026-12-25T19:53:06+00:00",
+     "visto_em": "2026-12-25T17:00:06-03:00",
+     "evidencia": "Em Quaraí, na Fronteira Oeste, a elevação do Rio Quaraí levou pelo menos 200 pessoas a deixar suas casas."
+    },
+    {
+     "titulo": "Rio Grande do Sul enfrenta enchente após chuva de 300 mm",
+     "veiculo": "MetSul Meteorologia",
+     "url": "https://metsul.com/2026-12-25-enchente-chuva-rios/",
+     "publicado_rss": "2026-12-25T19:24:15+00:00",
+     "visto_em": "2026-12-25T16:30:10-03:00",
+     "evidencia": "Quaraí é um dos municípios mais afetados pelas enchentes nesta sexta-feira (25), com pelo menos 200 pessoas obrigadas a deixar suas casas em consequência da cheia do Rio Quaraí."
+    },
+    {
+     "titulo": "Chuva intensa provoca alagamentos e deixa famílias desabrigadas na Campanha e Fronteira Oeste",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/chuva-intensa-provoca-alagamentos-e-deixa-familias-desabrigadas-na-campanha-e-fronteira-oeste-1.1775729",
+     "publicado_rss": "2026-12-25T19:29:09+00:00",
+     "visto_em": "2026-12-25T16:30:10-03:00",
+     "evidencia": "Em Quaraí, o nível do Rio Quaraí ultrapassou a cota de inundação, atingindo 11,45 metros durante a tarde."
+    },
+    {
+     "titulo": "Temporais no RS deixam mais de 50 mil pontos sem luz",
+     "veiculo": "tmc.com.br",
+     "url": "https://tmc.com.br/brasil/temporais-rs-deixam-mais-50-mil-pontos-sem-luz/",
+     "publicado_rss": "2026-12-25T17:32:16+00:00",
+     "visto_em": "2026-12-25T15:00:07-03:00",
+     "evidencia": "Segundo a Defesa Civil, ao menos 200 pessoas foram forçadas a abandonar suas residências."
     }
    ]
   },
@@ -6980,14 +7020,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-14T10:30:06-03:00",
-   "atualizado_em": "2026-12-26T16:03:39-03:00",
+   "atualizado_em": "2026-12-26T16:33:24-03:00",
    "outros_locais": [],
-   "n_fontes": 211,
+   "n_fontes": 212,
    "n_veiculos": 93,
    "fonte_unica": false,
-   "com_evidencia": 210,
-   "com_texto": 199,
+   "com_evidencia": 211,
+   "com_texto": 200,
    "fontes": [
+    {
+     "titulo": "Famílias contabilizam prejuízos após cheia histórica do Rio Dourados em Fátima do Sul",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/cheia-rio-dourados-prejuizos-fatima-do-sul/",
+     "publicado_rss": "2026-12-26T19:00:00+00:00",
+     "visto_em": "2026-12-26T16:30:06-03:00",
+     "evidencia": "Segundo a administração municipal, o rio atingiu a maior cheia da história local, com a água ultrapassando a rotatória de acesso."
+    },
     {
      "titulo": "Rio Dourados baixa e revela destruição em bairro de Fátima do Sul",
      "veiculo": "Enfoque MS",
@@ -8675,6 +8723,101 @@
      "publicado_rss": "2026-12-14T13:16:43+00:00",
      "visto_em": "2026-12-14T10:30:06-03:00",
      "evidencia": "Segundo o boletim da Sala de Situação do Instituto de Meio Ambiente de Mato Grosso do Sul (Imasul), divulgado na sexta-feira (11), o Rio Dourados atingiu 4,19 metros, ultrapassando a cota de emergência, estabelecida em 4 metros."
+    }
+   ]
+  },
+  {
+   "id": "f34eb7eb3169",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Queda de muro sobre adutora deixa 80 mil imóveis sem água em Guarulhos (SP)",
+   "resumo": "A queda de um muro sobre uma adutora da Sabesp comprometeu o abastecimento de cerca de 80 mil imóveis em Guarulhos, sem prazo de restabelecimento segundo a empresa. Também há relatos de falta de água em Embu das Artes, em ao menos dez cidades do interior e em Hortolândia.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Guarulhos",
+   "uf": "SP",
+   "cod_ibge": "3518800",
+   "lat": -23.4027,
+   "lon": -46.4549,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-25",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-25T15:30:08-03:00",
+   "atualizado_em": "2026-12-26T16:03:43-03:00",
+   "outros_locais": null,
+   "n_fontes": 7,
+   "n_veiculos": 7,
+   "fonte_unica": false,
+   "com_evidencia": 7,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Sabesp pede economia de água em meio ao calor infernal em SP",
+     "veiculo": "Área VIP",
+     "url": "https://www.areavip.com.br/noticias/brasil/sabesp-pede-economia-de-agua-em-meio-ao-calor-infernal-em-sp/",
+     "publicado_rss": "2026-12-26T18:35:17+00:00",
+     "visto_em": "2026-12-26T16:00:07-03:00",
+     "evidencia": "Um dos problemas mais graves ocorreu em Guarulhos, onde o rompimento de uma adutora, provocado pela queda de um muro durante um temporal, deixou aproximadamente 80 mil imóveis sem abastecimento."
+    },
+    {
+     "titulo": "Represas a 79,3%, mas Sabesp admite limite da rede no calor de SP",
+     "veiculo": "O Cafezinho",
+     "url": "https://www.ocafezinho.com/2026-12-26/represas-a-793-mas-sabesp-admite-limite-da-rede-no-calor-de-sp/",
+     "publicado_rss": "2026-12-26T14:00:00+00:00",
+     "visto_em": "2026-12-26T11:30:07-03:00",
+     "evidencia": "Em Guarulhos, uma adutora rompida após a queda do muro de uma empresa durante o temporal afeta cerca de 80 mil imóveis, e a retomada gradual está prevista para sábado (26)."
+    },
+    {
+     "titulo": "Arsesp cobra Sabesp por falta de água em Guarulhos e admite demora na normalização",
+     "veiculo": "GuarulhosWeb",
+     "url": "https://guarulhosweb.com.br/arsesp-cobra-sabesp-por-falta-de-agua-em-guarulhos-e-admite-demora-na-normalizacao/",
+     "publicado_rss": "2026-12-26T11:45:26+00:00",
+     "visto_em": "2026-12-26T09:00:07-03:00",
+     "evidencia": "A queda de um muro pertencente ao imóvel de uma empresa atingiu uma adutora da Sabesp e comprometeu o abastecimento de aproximadamente 80 mil imóveis."
+    },
+    {
+     "titulo": "Sabesp pede economia de água e usa caminhões-pipa com calor recorde em SP",
+     "veiculo": "Portal Tela",
+     "url": "https://www.portaltela.com/brasil/2026/12/25/sabesp-pede-economia-de-agua-e-usa-caminhoes-pipa-com-calor-recorde-em-sp/",
+     "publicado_rss": "2026-12-25T20:44:19+00:00",
+     "visto_em": "2026-12-25T18:00:06-03:00",
+     "evidencia": "O caso mais grave é em Guarulhos, na Grande São Paulo, onde o rompimento de uma adutora cortou o abastecimento de cerca de 80 mil imóveis."
+    },
+    {
+     "titulo": "Calor de quase 37°C leva Sabesp a usar caminhões-pipa e pedir economia em SP",
+     "veiculo": "Diário do Centro do Mundo",
+     "url": "https://www.diariodocentrodomundo.com.br/sob-calor-extremo-sabesp-privatizada-falha-e-pede-a-populacao-que-poupe-agua/",
+     "publicado_rss": "2026-12-25T20:12:00+00:00",
+     "visto_em": "2026-12-25T17:30:06-03:00",
+     "evidencia": "O problema ocorreu depois que o muro de uma empresa caiu durante o temporal de quinta-feira (24)."
+    },
+    {
+     "titulo": "Onda de calor pressiona abastecimento em SP, Sabesp pede economia e reforça rede com caminhões-pipa",
+     "veiculo": "O GLOBO",
+     "url": "https://oglobo.globo.com/brasil/sao-paulo/noticia/2026/12/25/onda-de-calor-pressiona-abastecimento-em-sp-sabesp-pede-economia-e-reforca-rede-com-caminhoes-pipa.ghtml",
+     "publicado_rss": "2026-12-25T18:22:58+00:00",
+     "visto_em": "2026-12-25T16:00:09-03:00",
+     "evidencia": "Em Guarulhos, na Grande São Paulo, equipes técnicas trabalham em regime emergencial para consertar uma adutora rompida após o muro de uma empresa desabar durante o temporal de quinta-feira."
+    },
+    {
+     "titulo": "Falta de água atinge ao menos dez municípios e Sabesp deixa moradores sem resposta",
+     "veiculo": "Hora do Povo",
+     "url": "https://horadopovo.com.br/falta-de-agua-atinge-ao-menos-dez-municipios-e-sabesp-deixa-moradores-sem-resposta/",
+     "publicado_rss": "2026-12-25T18:07:51+00:00",
+     "visto_em": "2026-12-25T15:30:08-03:00",
+     "evidencia": "Em Guarulhos, outra situação crítica. A queda de um muro sobre uma adutora da Sabesp comprometeu o abastecimento de aproximadamente 80 mil imóveis."
     }
    ]
   },
@@ -11534,133 +11677,6 @@
      "publicado_rss": "2026-12-09T11:25:00+00:00",
      "visto_em": "2026-12-09T11:00:07-03:00",
      "evidencia": "Mato Grosso do Sul chega a 19 municípios em emergência ou calamidade após temporais"
-    }
-   ]
-  },
-  {
-   "id": "333d74eec339",
-   "secao": "desastres",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Quaraí passa da cota de inundação e desaloja moradores em Quaraí (RS)",
-   "resumo": "O Rio Quaraí chegou a 11,45 m na sexta-feira (25), acima da cota de inundação, e seguia subindo. A Defesa Civil estima ao menos 200 pessoas fora de casa, com possível chegada a 400 afetados, e há abrigos montados no município.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Quaraí",
-   "uf": "RS",
-   "cod_ibge": "4315305",
-   "lat": -30.2795,
-   "lon": -56.153,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Quaraí",
-   "data_evento": "2026-12-24",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-25T15:00:07-03:00",
-   "atualizado_em": "2026-12-26T14:03:36-03:00",
-   "outros_locais": [],
-   "n_fontes": 11,
-   "n_veiculos": 10,
-   "fonte_unica": false,
-   "com_evidencia": 11,
-   "com_texto": 11,
-   "fontes": [
-    {
-     "titulo": "Acumulado de chuva supera 300 mm em Quaraí; rios transbordam no RS",
-     "veiculo": "Jornal SERRANOSSA",
-     "url": "https://serranossa.com.br/chuvas-rs-rios-transbordam-quarai-dom-pedrito/",
-     "publicado_rss": "2026-12-26T16:51:58+00:00",
-     "visto_em": "2026-12-26T14:00:06-03:00",
-     "evidencia": "Em Rosário do Sul, uma pessoa morreu."
-    },
-    {
-     "titulo": "Cheias avançam na Fronteira Oeste, Rio Quaraí supera em quatro metros a cota de inundação e Ibirapuitã segue subindo",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/cheias-avancam-na-fronteira-oeste-rio-quarai-supera-em-quatro-metros-a-cota-de-inundacao-e-ibirapuita-segue-subindo/",
-     "publicado_rss": "2026-12-26T16:34:54+00:00",
-     "visto_em": "2026-12-26T14:00:06-03:00",
-     "evidencia": "Pelo menos 200 pessoas precisaram deixar suas residências."
-    },
-    {
-     "titulo": "Cheia do Rio Quaraí desaloja 200 pessoas e RS espera mais chuva no sábado",
-     "veiculo": "O Cafezinho",
-     "url": "https://www.ocafezinho.com/2026-12-26/cheia-do-rio-quarai-desaloja-200-pessoas-e-rs-espera-mais-chuva-no-sabado/",
-     "publicado_rss": "2026-12-26T12:10:00+00:00",
-     "visto_em": "2026-12-26T09:30:06-03:00",
-     "evidencia": "Pelo menos 200 moradores de Quaraí, no oeste gaúcho, tiveram de sair de casa depois que o Rio Quaraí subiu a 11,45 metros, 2,45 metros acima da cota de inundação de 9 metros"
-    },
-    {
-     "titulo": "Rondas da Fronteira: enchentes, estragos e fatos que movimentam a região neste sábado",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/rondas-da-fronteira-enchentes-estragos-e-fatos-que-movimentam-a-regiao-neste-sabado/",
-     "publicado_rss": "2026-12-26T12:16:53+00:00",
-     "visto_em": "2026-12-26T09:30:06-03:00",
-     "evidencia": "Na tarde de Natal, o rio que leva o nome da cidade atingiu 11,45 metros, obrigando moradores a deixarem suas residências."
-    },
-    {
-     "titulo": "Defesa Civil alerta para risco muito alto de inundação em Quaraí",
-     "veiculo": "Tribuna do Sertão",
-     "url": "https://www.tribunadosertao.com.br/cidades/2026/12/26/1053193-defesa-civil-alerta-para-risco-muito-alto-de-inundacao-em-quarai",
-     "publicado_rss": "2026-12-26T11:08:00+00:00",
-     "visto_em": "2026-12-26T08:30:07-03:00",
-     "evidencia": "A Defesa Civil do Rio Grande do Sul mantém neste sábado (26) um aviso de risco muito alto de inundação do rio Quaraí no município de mesmo nome, na fronteira com o Uruguai."
-    },
-    {
-     "titulo": "Último fim de semana do ano será marcado por calor e risco de enchentes",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/ultimo-fim-de-semana-do-ano-sera-marcado-por-calor-extremo-e-risco-de-enchentes",
-     "publicado_rss": "2026-12-26T07:30:00+00:00",
-     "visto_em": "2026-12-26T07:00:07-03:00",
-     "evidencia": "No Rio Grande do Sul, o rio Quaraí está com risco muito alto de inundação."
-    },
-    {
-     "titulo": "Chuvas de 300 mm causam enchentes e desalojam moradores no RS",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/25/rio-grande-do-sul-enfrenta-enchente-apos-chuva-de-300-mm/",
-     "publicado_rss": "2026-12-25T22:41:34+00:00",
-     "visto_em": "2026-12-25T20:00:05-03:00",
-     "evidencia": "O município de Quaraí figura entre os mais afetados, contabilizando pelo menos 200 pessoas obrigadas a deixar suas residências em decorrência da cheia do Rio Quaraí."
-    },
-    {
-     "titulo": "Temporais no RS afetam quase 15 mil pessoas no Natal",
-     "veiculo": "Correio do Povo Penedo",
-     "url": "https://correiodopovo-al.com.br/noticia/2026/12/25/temporais-no-rs-afetam-quase-15-mil-pessoas-no-natal",
-     "publicado_rss": "2026-12-25T19:53:06+00:00",
-     "visto_em": "2026-12-25T17:00:06-03:00",
-     "evidencia": "Em Quaraí, na Fronteira Oeste, a elevação do Rio Quaraí levou pelo menos 200 pessoas a deixar suas casas."
-    },
-    {
-     "titulo": "Rio Grande do Sul enfrenta enchente após chuva de 300 mm",
-     "veiculo": "MetSul Meteorologia",
-     "url": "https://metsul.com/2026-12-25-enchente-chuva-rios/",
-     "publicado_rss": "2026-12-25T19:24:15+00:00",
-     "visto_em": "2026-12-25T16:30:10-03:00",
-     "evidencia": "Quaraí é um dos municípios mais afetados pelas enchentes nesta sexta-feira (25), com pelo menos 200 pessoas obrigadas a deixar suas casas em consequência da cheia do Rio Quaraí."
-    },
-    {
-     "titulo": "Chuva intensa provoca alagamentos e deixa famílias desabrigadas na Campanha e Fronteira Oeste",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/chuva-intensa-provoca-alagamentos-e-deixa-familias-desabrigadas-na-campanha-e-fronteira-oeste-1.1775729",
-     "publicado_rss": "2026-12-25T19:29:09+00:00",
-     "visto_em": "2026-12-25T16:30:10-03:00",
-     "evidencia": "Em Quaraí, o nível do Rio Quaraí ultrapassou a cota de inundação, atingindo 11,45 metros durante a tarde."
-    },
-    {
-     "titulo": "Temporais no RS deixam mais de 50 mil pontos sem luz",
-     "veiculo": "tmc.com.br",
-     "url": "https://tmc.com.br/brasil/temporais-rs-deixam-mais-50-mil-pontos-sem-luz/",
-     "publicado_rss": "2026-12-25T17:32:16+00:00",
-     "visto_em": "2026-12-25T15:00:07-03:00",
-     "evidencia": "Segundo a Defesa Civil, ao menos 200 pessoas foram forçadas a abandonar suas residências."
     }
    ]
   },
@@ -15645,6 +15661,299 @@
    ]
   },
   {
+   "id": "bfb4ffde0eaf",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Jaguariaíva (PR) adota rodízio de água após consumo triplicar",
+   "resumo": "O Samae de Jaguariaíva informou que o consumo praticamente triplicou com o calor e adotou rodízio noturno, das 0h às 6h, sem previsão de normalização. Moradores relatam até 5 dias seguidos sem abastecimento na semana do Natal.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Jaguariaíva",
+   "uf": "PR",
+   "cod_ibge": "4112009",
+   "lat": -24.3308,
+   "lon": -49.7052,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-26",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-26T09:00:07-03:00",
+   "atualizado_em": "2026-12-26T16:33:36-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Falta de água no Paraná: milhares ficam sem abastecimento por dias em meio a recordes de calor no Natal",
+     "veiculo": "Folha de Curitiba",
+     "url": "https://folhadecuritiba.com.br/falta-agua-parana-milhares-sem-abastecimento-natal/",
+     "publicado_rss": "2026-12-26T19:16:06+00:00",
+     "visto_em": "2026-12-26T16:30:06-03:00",
+     "evidencia": "moradores relatam cinco dias seguidos sem abastecimento na semana do Natal"
+    },
+    {
+     "titulo": "Falta de água atinge cidades do Paraná após recordes de calor",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/parana/falta-de-agua-atinge-cidades-do-parana-apos-recordes-de-calor-1185266",
+     "publicado_rss": "2026-12-26T18:11:59+00:00",
+     "visto_em": "2026-12-26T15:30:06-03:00",
+     "evidencia": "Milhares de moradores do Paraná enfrentam falta de água ou oscilações no abastecimento em meio a recordes de calor — com marcas acima de 40 °C — e às festas de fim de ano."
+    },
+    {
+     "titulo": "Calor recorde deixa moradores do Paraná dias sem água",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/26/falta-agua-parana-calor-recorde-festas-fim-de-ano/",
+     "publicado_rss": "2026-12-26T18:07:48+00:00",
+     "visto_em": "2026-12-26T15:30:06-03:00",
+     "evidencia": "Em algumas cidades, famílias relatam permanecer até cinco dias consecutivos sem água nas torneiras."
+    },
+    {
+     "titulo": "Em meio a recordes de calor e festas de fim de ano, milhares de paranaenses ficam sem água por dias",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/26/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias.ghtml",
+     "publicado_rss": "2026-12-26T15:35:39+00:00",
+     "visto_em": "2026-12-26T13:00:05-03:00",
+     "evidencia": "Em Jaguariaíva, nos Campos Gerais, moradores contam passar 5 dias seguidos sem abastecimento na semana do Natal."
+    },
+    {
+     "titulo": "Jaguariaíva adota rodízio de água após consumo triplicar",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/pr/parana/videos-bom-dia-sabado-parana/video/jaguariaiva-adota-rodizio-de-agua-apos-consumo-triplicar-15364383.ghtml",
+     "publicado_rss": "2026-12-26T11:31:30+00:00",
+     "visto_em": "2026-12-26T09:00:07-03:00",
+     "evidencia": "Jaguariaíva adota rodízio de água após consumo triplicar"
+    }
+   ]
+  },
+  {
+   "id": "774d31f7eb7f",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Moradores denunciam dias sem luz e semanas sem água no Rio e na Baixada; deputada aciona MPRJ",
+   "resumo": "Moradores relatam cinco dias sem energia no Riachuelo (Rio) e duas semanas sem água em Nilópolis, além de quedas de energia na Baixada e possível contaminação de poços em São Gonçalo. A deputada Renata Souza enviou representação ao MPRJ contra Light, Enel e Águas do Rio.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Rio de Janeiro",
+   "uf": "RJ",
+   "cod_ibge": "3304557",
+   "lat": -22.9255,
+   "lon": -43.458,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-23",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-24T15:30:07-03:00",
+   "atualizado_em": "2026-12-26T16:33:31-03:00",
+   "outros_locais": null,
+   "n_fontes": 6,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 6,
+   "com_texto": 6,
+   "fontes": [
+    {
+     "titulo": "Moradores de Santíssimo enfrentam falta de água em meio ao calor intenso no Rio",
+     "veiculo": "R7",
+     "url": "https://record.r7.com/rio-bom-demais/video/moradores-de-santissimo-enfrentam-falta-de-agua-em-meio-ao-calor-intenso-no-rio-26122026/",
+     "publicado_rss": "2026-12-26T19:03:38+00:00",
+     "visto_em": "2026-12-26T16:30:06-03:00",
+     "evidencia": "Moradores de Santíssimo, zona oeste do Rio de Janeiro, estão enfrentando dias sem água nas torneiras em meio ao calor intenso."
+    },
+    {
+     "titulo": "Moradores de Paciência enfrentam falta de água em dias de calor extremo no Rio",
+     "veiculo": "R7",
+     "url": "https://record.r7.com/cidade-alerta-rj/video/moradores-de-paciencia-enfrentam-falta-de-agua-em-dias-de-calor-extremo-no-rio-26122026/",
+     "publicado_rss": "2026-12-26T16:25:29+00:00",
+     "visto_em": "2026-12-26T13:30:06-03:00",
+     "evidencia": "Moradores de Paciência, na zona oeste do Rio de Janeiro, enfrentam a falta de água há quatro dias."
+    },
+    {
+     "titulo": "Moradores do Rio enfrentam Natal com falta de água e energia durante onda de calor",
+     "veiculo": "Campos Informa",
+     "url": "https://camposinforma.com.br/noticia/16674/moradores-do-rio-enfrentam-natal-com-falta-de-agua-e-energia-durante-onda-de-calor.html",
+     "publicado_rss": "2026-12-25T21:02:23+00:00",
+     "visto_em": "2026-12-25T18:30:06-03:00",
+     "evidencia": "Em Niterói, a situação é de falta de água."
+    },
+    {
+     "titulo": "Falta de água e energia ocorre em meio a onda calor no Rio de Janeiro",
+     "veiculo": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/falta-de-agua-e-energia-ocorre-em-meio-a-onda-calor-no-rio-de-janeiro",
+     "publicado_rss": "2026-12-25T20:04:05+00:00",
+     "visto_em": "2026-12-25T17:30:06-03:00",
+     "evidencia": "Entre os problemas registrados estão falhas no fornecimento de energia elétrica, que comprometeram o funcionamento de sistemas de bombeamento e tratamento."
+    },
+    {
+     "titulo": "Moradores do RJ sofrem com falta de água e luz durante o Natal sob onda de calor",
+     "veiculo": "Brasil 247",
+     "url": "https://www.brasil247.com/brasil/moradores-do-rj-sofrem-com-falta-de-agua-e-luz-durante-o-natal-sob-onda-de-calor/",
+     "publicado_rss": "2026-12-25T19:37:20+00:00",
+     "visto_em": "2026-12-25T17:00:06-03:00",
+     "evidencia": "Em Niterói, moradores de um edifício residencial localizado no Centro completam sete dias contínuos sem água encanada nesta sexta-feira (25), com torneiras desabastecidas desde a última sexta-feira (18)."
+    },
+    {
+     "titulo": "Em meio ao calor extremo, deputada aciona MP contra concessionárias por falta de água e luz no Rio",
+     "veiculo": "Agenda do Poder",
+     "url": "https://agendadopoder.com.br/em-meio-ao-calor-extremo-deputada-aciona-mp-contra-concessionarias-por-falta-de-agua-e-luz-no-rio/",
+     "publicado_rss": "2026-12-24T18:10:00+00:00",
+     "visto_em": "2026-12-24T15:30:07-03:00",
+     "evidencia": "relatos de moradores que enfrentam dias sem energia elétrica e semanas sem abastecimento de água motivaram uma representação encaminhada pela deputada estadual Renata Souza ao Ministério Público do Estado do Rio de Janeiro (MPRJ)"
+    }
+   ]
+  },
+  {
+   "id": "8bc5f8083786",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva de 152 mm alaga bairros e interdita pontes em Bagé (RS)",
+   "resumo": "A chuva de cerca de 152 mm em 48 horas provocou alagamentos, casas invadidas, transbordamento do Arroio Bagé e interdição de pontes em Bagé, segundo a Defesa Civil Municipal. A prefeitura instalou abrigo emergencial para 30 pessoas e ainda contabiliza os atingidos.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Bagé",
+   "uf": "RS",
+   "cod_ibge": "4301602",
+   "lat": -31.2365,
+   "lon": -54.0166,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-25",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-25T11:00:08-03:00",
+   "atualizado_em": "2026-12-26T16:33:20-03:00",
+   "outros_locais": null,
+   "n_fontes": 11,
+   "n_veiculos": 7,
+   "fonte_unica": false,
+   "com_evidencia": 11,
+   "com_texto": 9,
+   "fontes": [
+    {
+     "titulo": "Daeb registra mais de 70 ocorrências em um único dia",
+     "veiculo": "Jornal Minuano",
+     "url": "https://www.jornalminuano.com.br/noticia/2026/12/26/daeb-registra-mais-de-70-ocorrencias-em-um-unico-dia",
+     "publicado_rss": "2026-12-26T18:15:00+00:00",
+     "visto_em": "2026-12-26T16:30:06-03:00",
+     "evidencia": "Somente ontem, as equipes realizaram mais de 70 atendimentos relacionados aos impactos da precipitação."
+    },
+    {
+     "titulo": "Chuva e alagamentos em Bagé",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-rbs-noticias/video/chuva-e-alagamentos-em-bage-15364009.ghtml",
+     "publicado_rss": "2026-12-25T23:08:25+00:00",
+     "visto_em": "2026-12-25T21:30:06-03:00",
+     "evidencia": "Chuva e alagamentos em Bagé G1"
+    },
+    {
+     "titulo": "\"A água estava na minha cintura\": moradores relatam perdas após alagamentos em Bagé",
+     "veiculo": "GZH",
+     "url": "https://gauchazh.clicrbs.com.br/zona-sul/geral/noticia/2026/12/a-agua-estava-na-minha-cintura-moradores-relatam-perdas-apos-alagamentos-em-bage-cmy3ivq4k01it012vg284lrwc.html",
+     "publicado_rss": "2026-12-25T21:50:48+00:00",
+     "visto_em": "2026-12-25T19:00:08-03:00",
+     "evidencia": "O temporal provocou alagamentos em praticamente todos os bairros de Bagé e afetou aproximadamente 4 mil pessoas, segundo estimativa do coordenador da Defesa Civil municipal, Hector Bastide."
+    },
+    {
+     "titulo": "Após a água baixar, moradores encontram cenário de destruição e sujeira em Bagé",
+     "veiculo": "Jornal Minuano",
+     "url": "https://www.jornalminuano.com.br/noticia/2026/12/25/apos-a-agua-baixar-moradores-encontram-cenario-de-destruicao-e-sujeira-em-bage",
+     "publicado_rss": "2026-12-25T21:06:00+00:00",
+     "visto_em": "2026-12-25T18:30:06-03:00",
+     "evidencia": "Casas foram atingidas pela enchente e famílias agora trabalham para retirar o barro e recuperar o que restou."
+    },
+    {
+     "titulo": "Temporal deixa ruas alagadas e casas destelhadas; Veja vídeo",
+     "veiculo": "O Matogrossense",
+     "url": "https://omatogrossense.com/temporal-deixa-ruas-alagadas-e-casas-destelhadas-veja-video/",
+     "publicado_rss": "2026-12-25T19:10:01+00:00",
+     "visto_em": "2026-12-25T16:30:10-03:00",
+     "evidencia": "A chuva registrada na véspera de Natal provocou alagamentos em vias públicas e destelhamentos de residências em diferentes pontos do município."
+    },
+    {
+     "titulo": "Chuva forte causa alagamentos em Bagé",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-jornal-do-almoco/video/chuva-forte-causa-alagamentos-em-bage-15363184.ghtml",
+     "publicado_rss": "2026-12-25T16:31:41+00:00",
+     "visto_em": "2026-12-25T15:30:08-03:00",
+     "evidencia": "Chuva forte causa alagamentos em Bagé G1"
+    },
+    {
+     "titulo": "Chuva passa de 150mm e alaga muitas cidades no Natal",
+     "veiculo": "NP Expresso",
+     "url": "https://npexpresso.com.br/estado/chuva-passa-de-150mm-e-alaga-muitas-cidades-no-natal",
+     "publicado_rss": "2026-12-25T17:58:08+00:00",
+     "visto_em": "2026-12-25T15:30:08-03:00",
+     "evidencia": "Em Bagé, o Arroio Bagé transbordou e atingiu casas no bairro Castro Alves."
+    },
+    {
+     "titulo": "\"Não tenho histórico de alagamento dessa forma\": Defesa Civil estima 4 mil pessoas afetadas por temporal em Bagé",
+     "veiculo": "GZH",
+     "url": "https://gauchazh.clicrbs.com.br/zona-sul/geral/noticia/2026/12/nao-tenho-historico-de-alagamento-dessa-forma-defesa-civil-estima-4-mil-pessoas-afetadas-por-temporal-em-bage-cmy396f3n01fv012v05hh0jqg.html",
+     "publicado_rss": "2026-12-25T17:25:45+00:00",
+     "visto_em": "2026-12-25T14:30:06-03:00",
+     "evidencia": "Os alagamentos provocados pela chuva em Bagé atingiram todos os bairros do município e afetaram aproximadamente 4 mil pessoas, segundo estimativa da Defesa Civil Municipal."
+    },
+    {
+     "titulo": "Chuva de até 150 mm em horas alaga cidades no dia de Natal",
+     "veiculo": "MetSul Meteorologia",
+     "url": "https://metsul.com/2026-12-25-chuva-rs-alagamentos/",
+     "publicado_rss": "2026-12-25T16:42:11+00:00",
+     "visto_em": "2026-12-25T14:00:06-03:00",
+     "evidencia": "Em Bagé, o transbordamento do Arroio Bagé provocou inundações no bairro Castro Alves, onde diversas casas foram atingidas."
+    },
+    {
+     "titulo": "Chuva acumula 152 milímetros em 48 horas e provoca alagamentos e danos em Bagé",
+     "veiculo": "GZH",
+     "url": "https://gauchazh.clicrbs.com.br/zona-sul/geral/noticia/2026/12/chuva-acumula-152-milimetros-em-48-horas-e-provoca-alagamentos-e-danos-em-bage-cmy36j9b401el017ml5br1uq8.html",
+     "publicado_rss": "2026-12-25T16:09:45+00:00",
+     "visto_em": "2026-12-25T13:30:08-03:00",
+     "evidencia": "A chuva registrada entre quinta-feira (24) e esta sexta-feira (25) provocou alagamentos, danos em estruturas e mobilizou equipes da prefeitura em Bagé, na Campanha gaúcha."
+    },
+    {
+     "titulo": "Chuva torrencial provoca alagamentos, interdita pontes e derruba parte de muro de museu em Bagé",
+     "veiculo": "Portal de Camaquã",
+     "url": "https://www.portaldecamaqua.com.br/noticias/115697/chuva-torrencial-provoca-alagamentos-interdita-pontes-e-derruba-parte-de-muro-de-museu-em-bage.html",
+     "publicado_rss": "2026-12-25T13:50:14+00:00",
+     "visto_em": "2026-12-25T11:00:08-03:00",
+     "evidencia": "Em alguns pontos do município, o volume de água também dificultou a circulação de moradores, com a utilização de um barco para permitir o acesso a determinadas áreas."
+    }
+   ]
+  },
+  {
    "id": "236e5c7e17b4",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -15885,77 +16194,6 @@
      "publicado_rss": "2026-12-26T14:02:06+00:00",
      "visto_em": "2026-12-26T12:00:06-03:00",
      "evidencia": "A Sanepar informou que está operando na capacidade máxima de produção."
-    }
-   ]
-  },
-  {
-   "id": "bfb4ffde0eaf",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Jaguariaíva (PR) adota rodízio de água após consumo triplicar",
-   "resumo": "O Samae de Jaguariaíva informou que o consumo praticamente triplicou com o calor e adotou rodízio noturno, das 0h às 6h, sem previsão de normalização. Moradores relatam até 5 dias seguidos sem abastecimento na semana do Natal.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Jaguariaíva",
-   "uf": "PR",
-   "cod_ibge": "4112009",
-   "lat": -24.3308,
-   "lon": -49.7052,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-26",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-26T09:00:07-03:00",
-   "atualizado_em": "2026-12-26T15:33:41-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Falta de água atinge cidades do Paraná após recordes de calor",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/parana/falta-de-agua-atinge-cidades-do-parana-apos-recordes-de-calor-1185266",
-     "publicado_rss": "2026-12-26T18:11:59+00:00",
-     "visto_em": "2026-12-26T15:30:06-03:00",
-     "evidencia": "Milhares de moradores do Paraná enfrentam falta de água ou oscilações no abastecimento em meio a recordes de calor — com marcas acima de 40 °C — e às festas de fim de ano."
-    },
-    {
-     "titulo": "Calor recorde deixa moradores do Paraná dias sem água",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/26/falta-agua-parana-calor-recorde-festas-fim-de-ano/",
-     "publicado_rss": "2026-12-26T18:07:48+00:00",
-     "visto_em": "2026-12-26T15:30:06-03:00",
-     "evidencia": "Em algumas cidades, famílias relatam permanecer até cinco dias consecutivos sem água nas torneiras."
-    },
-    {
-     "titulo": "Em meio a recordes de calor e festas de fim de ano, milhares de paranaenses ficam sem água por dias",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/26/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias.ghtml",
-     "publicado_rss": "2026-12-26T15:35:39+00:00",
-     "visto_em": "2026-12-26T13:00:05-03:00",
-     "evidencia": "Em Jaguariaíva, nos Campos Gerais, moradores contam passar 5 dias seguidos sem abastecimento na semana do Natal."
-    },
-    {
-     "titulo": "Jaguariaíva adota rodízio de água após consumo triplicar",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/pr/parana/videos-bom-dia-sabado-parana/video/jaguariaiva-adota-rodizio-de-agua-apos-consumo-triplicar-15364383.ghtml",
-     "publicado_rss": "2026-12-26T11:31:30+00:00",
-     "visto_em": "2026-12-26T09:00:07-03:00",
-     "evidencia": "Jaguariaíva adota rodízio de água após consumo triplicar"
     }
    ]
   },
@@ -16493,85 +16731,6 @@
      "publicado_rss": "2026-12-25T15:14:03+00:00",
      "visto_em": "2026-12-25T12:30:07-03:00",
      "evidencia": "O problema começou desse jeito nessa nova gestão e se arrasta desde 2025."
-    }
-   ]
-  },
-  {
-   "id": "774d31f7eb7f",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Moradores denunciam dias sem luz e semanas sem água no Rio e na Baixada; deputada aciona MPRJ",
-   "resumo": "Moradores relatam cinco dias sem energia no Riachuelo (Rio) e duas semanas sem água em Nilópolis, além de quedas de energia na Baixada e possível contaminação de poços em São Gonçalo. A deputada Renata Souza enviou representação ao MPRJ contra Light, Enel e Águas do Rio.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Rio de Janeiro",
-   "uf": "RJ",
-   "cod_ibge": "3304557",
-   "lat": -22.9255,
-   "lon": -43.458,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-23",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-24T15:30:07-03:00",
-   "atualizado_em": "2026-12-26T13:33:51-03:00",
-   "outros_locais": null,
-   "n_fontes": 5,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "Moradores de Paciência enfrentam falta de água em dias de calor extremo no Rio",
-     "veiculo": "R7",
-     "url": "https://record.r7.com/cidade-alerta-rj/video/moradores-de-paciencia-enfrentam-falta-de-agua-em-dias-de-calor-extremo-no-rio-26122026/",
-     "publicado_rss": "2026-12-26T16:25:29+00:00",
-     "visto_em": "2026-12-26T13:30:06-03:00",
-     "evidencia": "Moradores de Paciência, na zona oeste do Rio de Janeiro, enfrentam a falta de água há quatro dias."
-    },
-    {
-     "titulo": "Moradores do Rio enfrentam Natal com falta de água e energia durante onda de calor",
-     "veiculo": "Campos Informa",
-     "url": "https://camposinforma.com.br/noticia/16674/moradores-do-rio-enfrentam-natal-com-falta-de-agua-e-energia-durante-onda-de-calor.html",
-     "publicado_rss": "2026-12-25T21:02:23+00:00",
-     "visto_em": "2026-12-25T18:30:06-03:00",
-     "evidencia": "Em Niterói, a situação é de falta de água."
-    },
-    {
-     "titulo": "Falta de água e energia ocorre em meio a onda calor no Rio de Janeiro",
-     "veiculo": "SBT News",
-     "url": "https://sbtnews.sbt.com.br/noticia/brasil/falta-de-agua-e-energia-ocorre-em-meio-a-onda-calor-no-rio-de-janeiro",
-     "publicado_rss": "2026-12-25T20:04:05+00:00",
-     "visto_em": "2026-12-25T17:30:06-03:00",
-     "evidencia": "Entre os problemas registrados estão falhas no fornecimento de energia elétrica, que comprometeram o funcionamento de sistemas de bombeamento e tratamento."
-    },
-    {
-     "titulo": "Moradores do RJ sofrem com falta de água e luz durante o Natal sob onda de calor",
-     "veiculo": "Brasil 247",
-     "url": "https://www.brasil247.com/brasil/moradores-do-rj-sofrem-com-falta-de-agua-e-luz-durante-o-natal-sob-onda-de-calor/",
-     "publicado_rss": "2026-12-25T19:37:20+00:00",
-     "visto_em": "2026-12-25T17:00:06-03:00",
-     "evidencia": "Em Niterói, moradores de um edifício residencial localizado no Centro completam sete dias contínuos sem água encanada nesta sexta-feira (25), com torneiras desabastecidas desde a última sexta-feira (18)."
-    },
-    {
-     "titulo": "Em meio ao calor extremo, deputada aciona MP contra concessionárias por falta de água e luz no Rio",
-     "veiculo": "Agenda do Poder",
-     "url": "https://agendadopoder.com.br/em-meio-ao-calor-extremo-deputada-aciona-mp-contra-concessionarias-por-falta-de-agua-e-luz-no-rio/",
-     "publicado_rss": "2026-12-24T18:10:00+00:00",
-     "visto_em": "2026-12-24T15:30:07-03:00",
-     "evidencia": "relatos de moradores que enfrentam dias sem energia elétrica e semanas sem abastecimento de água motivaram uma representação encaminhada pela deputada estadual Renata Souza ao Ministério Público do Estado do Rio de Janeiro (MPRJ)"
     }
    ]
   },
@@ -17982,125 +18141,6 @@
      "publicado_rss": "2026-12-25T23:34:16+00:00",
      "visto_em": "2026-12-25T22:30:06-03:00",
      "evidencia": "A Emdec registrou 12 pontos de alagamento em vias públicas."
-    }
-   ]
-  },
-  {
-   "id": "8bc5f8083786",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva de 152 mm alaga bairros e interdita pontes em Bagé (RS)",
-   "resumo": "A chuva de cerca de 152 mm em 48 horas provocou alagamentos, casas invadidas, transbordamento do Arroio Bagé e interdição de pontes em Bagé, segundo a Defesa Civil Municipal. A prefeitura instalou abrigo emergencial para 30 pessoas e ainda contabiliza os atingidos.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Bagé",
-   "uf": "RS",
-   "cod_ibge": "4301602",
-   "lat": -31.2365,
-   "lon": -54.0166,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-25",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-25T11:00:08-03:00",
-   "atualizado_em": "2026-12-25T21:33:16-03:00",
-   "outros_locais": null,
-   "n_fontes": 10,
-   "n_veiculos": 7,
-   "fonte_unica": false,
-   "com_evidencia": 10,
-   "com_texto": 8,
-   "fontes": [
-    {
-     "titulo": "Chuva e alagamentos em Bagé",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-rbs-noticias/video/chuva-e-alagamentos-em-bage-15364009.ghtml",
-     "publicado_rss": "2026-12-25T23:08:25+00:00",
-     "visto_em": "2026-12-25T21:30:06-03:00",
-     "evidencia": "Chuva e alagamentos em Bagé G1"
-    },
-    {
-     "titulo": "\"A água estava na minha cintura\": moradores relatam perdas após alagamentos em Bagé",
-     "veiculo": "GZH",
-     "url": "https://gauchazh.clicrbs.com.br/zona-sul/geral/noticia/2026/12/a-agua-estava-na-minha-cintura-moradores-relatam-perdas-apos-alagamentos-em-bage-cmy3ivq4k01it012vg284lrwc.html",
-     "publicado_rss": "2026-12-25T21:50:48+00:00",
-     "visto_em": "2026-12-25T19:00:08-03:00",
-     "evidencia": "O temporal provocou alagamentos em praticamente todos os bairros de Bagé e afetou aproximadamente 4 mil pessoas, segundo estimativa do coordenador da Defesa Civil municipal, Hector Bastide."
-    },
-    {
-     "titulo": "Após a água baixar, moradores encontram cenário de destruição e sujeira em Bagé",
-     "veiculo": "Jornal Minuano",
-     "url": "https://www.jornalminuano.com.br/noticia/2026/12/25/apos-a-agua-baixar-moradores-encontram-cenario-de-destruicao-e-sujeira-em-bage",
-     "publicado_rss": "2026-12-25T21:06:00+00:00",
-     "visto_em": "2026-12-25T18:30:06-03:00",
-     "evidencia": "Casas foram atingidas pela enchente e famílias agora trabalham para retirar o barro e recuperar o que restou."
-    },
-    {
-     "titulo": "Temporal deixa ruas alagadas e casas destelhadas; Veja vídeo",
-     "veiculo": "O Matogrossense",
-     "url": "https://omatogrossense.com/temporal-deixa-ruas-alagadas-e-casas-destelhadas-veja-video/",
-     "publicado_rss": "2026-12-25T19:10:01+00:00",
-     "visto_em": "2026-12-25T16:30:10-03:00",
-     "evidencia": "A chuva registrada na véspera de Natal provocou alagamentos em vias públicas e destelhamentos de residências em diferentes pontos do município."
-    },
-    {
-     "titulo": "Chuva forte causa alagamentos em Bagé",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-jornal-do-almoco/video/chuva-forte-causa-alagamentos-em-bage-15363184.ghtml",
-     "publicado_rss": "2026-12-25T16:31:41+00:00",
-     "visto_em": "2026-12-25T15:30:08-03:00",
-     "evidencia": "Chuva forte causa alagamentos em Bagé G1"
-    },
-    {
-     "titulo": "Chuva passa de 150mm e alaga muitas cidades no Natal",
-     "veiculo": "NP Expresso",
-     "url": "https://npexpresso.com.br/estado/chuva-passa-de-150mm-e-alaga-muitas-cidades-no-natal",
-     "publicado_rss": "2026-12-25T17:58:08+00:00",
-     "visto_em": "2026-12-25T15:30:08-03:00",
-     "evidencia": "Em Bagé, o Arroio Bagé transbordou e atingiu casas no bairro Castro Alves."
-    },
-    {
-     "titulo": "\"Não tenho histórico de alagamento dessa forma\": Defesa Civil estima 4 mil pessoas afetadas por temporal em Bagé",
-     "veiculo": "GZH",
-     "url": "https://gauchazh.clicrbs.com.br/zona-sul/geral/noticia/2026/12/nao-tenho-historico-de-alagamento-dessa-forma-defesa-civil-estima-4-mil-pessoas-afetadas-por-temporal-em-bage-cmy396f3n01fv012v05hh0jqg.html",
-     "publicado_rss": "2026-12-25T17:25:45+00:00",
-     "visto_em": "2026-12-25T14:30:06-03:00",
-     "evidencia": "Os alagamentos provocados pela chuva em Bagé atingiram todos os bairros do município e afetaram aproximadamente 4 mil pessoas, segundo estimativa da Defesa Civil Municipal."
-    },
-    {
-     "titulo": "Chuva de até 150 mm em horas alaga cidades no dia de Natal",
-     "veiculo": "MetSul Meteorologia",
-     "url": "https://metsul.com/2026-12-25-chuva-rs-alagamentos/",
-     "publicado_rss": "2026-12-25T16:42:11+00:00",
-     "visto_em": "2026-12-25T14:00:06-03:00",
-     "evidencia": "Em Bagé, o transbordamento do Arroio Bagé provocou inundações no bairro Castro Alves, onde diversas casas foram atingidas."
-    },
-    {
-     "titulo": "Chuva acumula 152 milímetros em 48 horas e provoca alagamentos e danos em Bagé",
-     "veiculo": "GZH",
-     "url": "https://gauchazh.clicrbs.com.br/zona-sul/geral/noticia/2026/12/chuva-acumula-152-milimetros-em-48-horas-e-provoca-alagamentos-e-danos-em-bage-cmy36j9b401el017ml5br1uq8.html",
-     "publicado_rss": "2026-12-25T16:09:45+00:00",
-     "visto_em": "2026-12-25T13:30:08-03:00",
-     "evidencia": "A chuva registrada entre quinta-feira (24) e esta sexta-feira (25) provocou alagamentos, danos em estruturas e mobilizou equipes da prefeitura em Bagé, na Campanha gaúcha."
-    },
-    {
-     "titulo": "Chuva torrencial provoca alagamentos, interdita pontes e derruba parte de muro de museu em Bagé",
-     "veiculo": "Portal de Camaquã",
-     "url": "https://www.portaldecamaqua.com.br/noticias/115697/chuva-torrencial-provoca-alagamentos-interdita-pontes-e-derruba-parte-de-muro-de-museu-em-bage.html",
-     "publicado_rss": "2026-12-25T13:50:14+00:00",
-     "visto_em": "2026-12-25T11:00:08-03:00",
-     "evidencia": "Em alguns pontos do município, o volume de água também dificultou a circulação de moradores, com a utilização de um barco para permitir o acesso a determinadas áreas."
     }
    ]
   },
@@ -22554,69 +22594,6 @@
    ]
   },
   {
-   "id": "8ca645ecc648",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Acesso à balsa do Porto Caiuá, em Naviraí (MS), segue interditado após cheia do Rio Paraná",
-   "resumo": "A PMA constatou que o acesso à travessia da balsa no Porto Caiuá, em Naviraí, permanece interditado, com trecho intrafegável por atoleiros. Na margem paranaense, em Porto Felício (PR), moradores deixaram seus ranchos por causa da cheia do Rio Paraná; não houve resgates na margem sul-mato-grossense, segundo ribeirinhos.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Naviraí",
-   "uf": "MS",
-   "cod_ibge": "5005707",
-   "lat": -23.0225,
-   "lon": -54.0257,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Paraná",
-   "data_evento": "2026-12-22",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-22T20:30:07-03:00",
-   "atualizado_em": "2026-12-23T16:03:34-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Cheia de rios provoca novos bloqueios na BR-163 e exige atenção dos motoristas em MS",
-     "veiculo": "Rádio Caçula",
-     "url": "https://www.radiocacula.com.br/cheia-de-rios-provoca-novos-bloqueios-na-br-163-e-exige-atencao-dos-motoristas-em-ms/",
-     "publicado_rss": "2026-12-23T18:40:08+00:00",
-     "visto_em": "2026-12-23T16:00:06-03:00",
-     "evidencia": "A elevação do nível dos rios, provocada pelas fortes chuvas dos últimos dias, mantém trechos bloqueados e provocou uma nova restrição de tráfego entre Itaquiraí e Naviraí."
-    },
-    {
-     "titulo": "Rio Amambai sobe novamente e volta alagar a BR-163 em Naviraí",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/23/rio-amambai-sobe-novamente-e-volta-alagar-a-br-163-em-navirai.html",
-     "publicado_rss": "2026-12-23T16:28:00+00:00",
-     "visto_em": "2026-12-23T14:00:07-03:00",
-     "evidencia": "A interdição parcial ocorreu por conta da elevação do nível da água, que até o final da manhã estava encobrindo parte da pista de rolamento."
-    },
-    {
-     "titulo": "PMA monitora áreas de risco em Naviraí e região; acesso ao Porto Caiuá continua interditado",
-     "veiculo": "MS em Foco",
-     "url": "https://msemfoco.com.br/noticia/7790/pma-monitora-areas-de-risco-em-navirai-e-regiao-acesso-ao-porto-caiua-continua-interditado",
-     "publicado_rss": "2026-12-22T22:13:00+00:00",
-     "visto_em": "2026-12-22T20:30:07-03:00",
-     "evidencia": "Já no Porto Caiuá, na rodovia MS-489, o acesso à travessia da balsa permanece interditado."
-    }
-   ]
-  },
-  {
    "id": "4f29e1b43c72",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -22841,126 +22818,6 @@
      "publicado_rss": "2026-12-23T22:54:48+00:00",
      "visto_em": "2026-12-23T20:00:08-03:00",
      "evidencia": "os níveis dos rios já estão acima das máximas históricas para essa data nas estações de Porto Murtinho (no rio Paraguai) e Miranda (no rio Miranda)"
-    }
-   ]
-  },
-  {
-   "id": "741b1d90ee03",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Pernambuco tem 32 reservatórios em colapso e sete secos, aponta Apac",
-   "resumo": "A Apac informou em 22/12 que 32 dos 99 reservatórios monitorados em Pernambuco estão com menos de 10% da capacidade e sete estão com 0%, a maioria no Sertão. O quadro piorou em relação a 9 de novembro, quando eram 29 em colapso e seis vazios.",
-   "gravidade": 3,
-   "urgencia": "acompanhamento",
-   "municipio": null,
-   "uf": "PE",
-   "cod_ibge": null,
-   "lat": -8.2184,
-   "lon": -36.6594,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "reservatórios do Sertão pernambucano (ex.: Jucazinho, Poço Fundo, Parnamirim)",
-   "data_evento": "2026-12-22",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-22T16:00:06-03:00",
-   "atualizado_em": "2026-12-23T16:06:07-03:00",
-   "outros_locais": [
-    "Caruaru"
-   ],
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Pernambuco registra 32 reservatórios em situação de colapso, aponta Apac",
-     "veiculo": "PE Notícias",
-     "url": "https://penoticias.com.br/blog/pernambuco-registra-32-reservatorios-em-situacao-de-colapso-aponta-apac/",
-     "publicado_rss": "2026-12-23T18:45:53+00:00",
-     "visto_em": "2026-12-23T16:00:06-03:00",
-     "evidencia": "Pernambuco possui 32 reservatórios em situação de colapso, com menos de 10% da capacidade de armazenamento."
-    },
-    {
-     "titulo": "Pernambuco tem 32 reservatórios em colapso e outros 18 em situação de pré-colapso ou alerta",
-     "veiculo": "Pernambuco Notícias",
-     "url": "https://pernambuconoticias.com.br/pernambuco-tem-32-reservatorios-em-colapso-e-outros-18-em-situacao-de-pre-colapso-ou-alerta/",
-     "publicado_rss": "2026-12-22T23:19:46+00:00",
-     "visto_em": "2026-12-22T20:30:07-03:00",
-     "evidencia": "Dos 99 reservatórios monitorados pela Agência Pernambucana de Águas e Clima (Apac), 32 estão em situação de colapso, com menos de 10% da capacidade de armazenamento de água."
-    },
-    {
-     "titulo": "Pernambuco tem 32 reservatórios em colapso e sete estão completamente secos, aponta Apac",
-     "veiculo": "Terra",
-     "url": "https://www.terra.com.br/noticias/brasil/cidades/pernambuco-tem-32-reservatorios-em-colapso-e-sete-estao-completamente-secos-aponta-apac,890b6b832fb18406f4a8f9088beab507ehduykkb.html",
-     "publicado_rss": "2026-12-22T18:48:00+00:00",
-     "visto_em": "2026-12-22T16:00:06-03:00",
-     "evidencia": "O estado de Pernambuco tem 32 reservatórios com menos de 10% da capacidade de armazenamento, sendo que sete estão completamente sem água."
-    }
-   ]
-  },
-  {
-   "id": "5d00231c9ff6",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Bahia homologa emergência por seca em mais de 20 municípios do interior em dezembro",
-   "resumo": "O governo da Bahia homologou em dezembro decretos de situação de emergência em mais de 20 municípios do interior, com efeitos atribuídos ao El Niño; Ibipitanga, Ipecaetá, Chorrochó, Juazeiro e Camacan foram os mais recentes. No oeste do estado, a falta de chuva prejudica lavouras de soja, segundo relato de um produtor.",
-   "gravidade": 3,
-   "urgencia": "acompanhamento",
-   "municipio": null,
-   "uf": "BA",
-   "cod_ibge": null,
-   "lat": -12.9147,
-   "lon": -40.4334,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": null,
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-21T11:00:07-03:00",
-   "atualizado_em": "2026-12-23T16:04:13-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "El Niño deve atingir pico em janeiro; seca piora no Nordeste",
-     "veiculo": "bahia.ba",
-     "url": "https://bahia.ba/bahia/el-nino-deve-atingir-pico-em-janeiro-seca-no-nordeste-se-intensifica/",
-     "publicado_rss": "2026-12-23T18:29:49+00:00",
-     "visto_em": "2026-12-23T16:00:06-03:00",
-     "evidencia": "Na Bahia, o governador Jerônimo Rodrigues (PT) já homologou decretos de situação de emergência em diversas cidades do interior por conta dos efeitos do El Niño, somente no mês de dezembro a ação ultrapassou 20 municípios."
-    },
-    {
-     "titulo": "Seca castiga lavouras de soja no oeste da Bahia",
-     "veiculo": "Blog Antônio Carlos",
-     "url": "https://blogantoniocarlos.com.br/seca-castiga-lavouras-de-soja-no-oeste-da-bahia/",
-     "publicado_rss": "2026-12-21T13:10:16+00:00",
-     "visto_em": "2026-12-21T11:00:07-03:00",
-     "evidencia": "A falta de chuva tem prejudicado o desenvolvimento de lavouras de soja no oeste da Bahia."
     }
    ]
   }
@@ -25909,46 +25766,46 @@
   ]
  },
  "contagem": {
-  "publicados": 154,
+  "publicados": 151,
   "em_acompanhamento": 19,
-  "aguardando": 28
+  "aguardando": 26
  },
  "rodada": {
-  "ultima_rodada": "2026-12-26T16:00:07-03:00",
+  "ultima_rodada": "2026-12-26T16:30:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 77,
-   "itens_unicos": 59,
+   "itens_brutos": 73,
+   "itens_unicos": 56,
    "completa": true,
-   "novos": 16,
-   "descartes_filtro": 3
+   "novos": 12,
+   "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 16,
-   "passaram_passo1": 7,
-   "lidas_passo2": 7,
-   "eventos_extraidos": 7,
-   "eventos_decididos": 2,
+   "na_fila": 12,
+   "passaram_passo1": 6,
+   "lidas_passo2": 6,
+   "eventos_extraidos": 6,
+   "eventos_decididos": 1,
    "fora_do_lote": 0,
-   "espera_lote_s": 95,
+   "espera_lote_s": 64,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.013933,
-   "chamadas": 10,
+   "custo_rodada_usd": 0.008085,
+   "chamadas": 8,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.004222,
-    "claude-sonnet-5-5": 0.009711
+    "claude-haiku-5-5": 0.002911,
+    "claude-sonnet-5-5": 0.005174
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.3884,
-  "mes_usd": 25.8948,
+  "hoje_usd": 0.3965,
+  "mes_usd": 25.9029,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
