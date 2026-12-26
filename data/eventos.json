@@ -28971,105 +28971,6 @@
   }
  },
  {
-  "id": "21770c411c53",
-  "chave": "cheia|sem-local|0424ace32269",
-  "secao": "agua_barragens",
-  "tipo_evento": "cheia_inundacao",
-  "municipio": null,
-  "uf": null,
-  "cod_ibge": null,
-  "lat": null,
-  "lon": null,
-  "localizacao": "sem localização",
-  "corpo_hidrico": "rio Paraná",
-  "data_evento": "2026-12-23",
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
-   "decreto": "nenhum",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": false,
-   "alerta": "nenhum"
-  },
-  "gravidade": 3,
-  "urgencia": "dias",
-  "resumo": "Itaipu reduz preventivamente o nível do reservatório após chuvas intensas de dezembro que elevaram a vazão afluente a pico de 30.555 m³/s, com o rio Paraná em 121,67 m na Ponte da Amizade e novas chuvas previstas para 26 a 28 de dezembro.",
-  "titulo": "Itaipu reduz nível do reservatório para se preparar para novas chuvas no fim de dezembro",
-  "primeiro_visto_em": "2026-12-23T20:00:08-03:00",
-  "atualizado_em": "2026-12-23T20:03:39-03:00",
-  "fontes": [
-   {
-    "id": "0424ace32269",
-    "titulo": "Itaipu reduz nível do reservatório para se preparar para novas chuvas no fim de dezembro",
-    "veiculo": "SOT",
-    "site": "https://sot.inf.br",
-    "url": "https://sot.inf.br/noticia/63036/itaipu-reduz-nivel-do-reservatorio-para-se-preparar-para-novas-chuvas-no-fim-de-dezembro",
-    "publicado_rss": "2026-12-23T22:31:00+00:00",
-    "visto_em": "2026-12-23T20:00:08-03:00",
-    "evidencia": "Na região da Ponte da Amizade, o nível do rio Paraná atingiu 121,67 metros.",
-    "tem_texto": true
-   }
-  ],
-  "status": "barrado na confirmação",
-  "confirmacao": {
-   "em": "2026-12-23T20:05:50-03:00",
-   "publicar": false,
-   "motivo": "O texto trata de medida preventiva da Itaipu diante de chuvas apenas previstas para 26 a 28 de dezembro. O pico de vazão (30.555 m³/s) ocorreu nas três primeiras semanas de dezembro, e a notícia não informa impacto, cota de alerta, desabrigados, decreto ou alerta oficial de risco localizado. Os 121,67 m na Ponte da Amizade são registrados sem referência a cota de alerta. Isso é operação preventiva com previsão, sem fato crítico atual que a rubrica sustente. Na dúvida, descarta-se.",
-   "gravidade_primeiro_leitor": 3
-  }
- },
- {
-  "id": "09b7b72a7449",
-  "chave": "cheia|sem-local|ffaa0c7d4b45",
-  "secao": "desastres",
-  "tipo_evento": "enxurrada_alagamento",
-  "municipio": null,
-  "uf": null,
-  "cod_ibge": null,
-  "lat": null,
-  "lon": null,
-  "localizacao": "sem localização",
-  "corpo_hidrico": null,
-  "data_evento": "2026-12-23",
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
-   "decreto": "nenhum",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": false,
-   "alerta": "nenhum"
-  },
-  "gravidade": 3,
-  "urgencia": "dias",
-  "resumo": "Chuvas no município (não identificado) destruíram estrada, pontes e parte das rodovias, segundo título de postagem no Facebook.",
-  "titulo": "Chuvas no Município destruíram estrada, pontes e parte das rodovias⬇️",
-  "primeiro_visto_em": "2026-12-23T20:00:08-03:00",
-  "atualizado_em": "2026-12-23T20:03:53-03:00",
-  "fontes": [
-   {
-    "id": "ffaa0c7d4b45",
-    "titulo": "Chuvas no Município destruíram estrada, pontes e parte das rodovias⬇️",
-    "veiculo": "Facebook",
-    "site": "https://www.facebook.com",
-    "url": "https://www.facebook.com/midiamax/posts/chuvas-no-munic%C3%ADpio-destru%C3%ADram-estrada-pontes-e-parte-das-rodovias/1611567931002449/",
-    "publicado_rss": "2026-12-23T22:45:21+00:00",
-    "visto_em": "2026-12-23T20:00:08-03:00",
-    "evidencia": "Chuvas no Município destruíram estrada, pontes e parte das rodovias⬇️",
-    "tem_texto": false
-   }
-  ],
-  "status": "aguardando segunda fonte",
-  "confirmacao": null
- },
- {
   "id": "0d14d9d357ee",
   "chave": "decreto|MS|mato grosso do sul",
   "secao": "desastres",
@@ -29130,58 +29031,6 @@
    "publicar": true,
    "motivo": "O texto sustenta um evento real, atual e no Brasil: 43 municípios de MS em emergência ou calamidade por temporais, com duas pessoas desaparecidas em 23/12, desabrigados e desalojados em Bela Vista, 47 pontos de interdição e novos decretos publicados no dia. Não é o mesmo acontecimento do item 9, que é o balanço de 41 municípios em 21/12, mas é a atualização do mesmo quadro estadual. Como os números e a data mudaram e há fato novo (novos decretos, desaparecidos), trato como evento distinto de balanço, com dúvida razoável, então 0. Gravidade 5 pelos desaparecidos e pelo grande alcance.",
    "gravidade_primeiro_leitor": 5
-  }
- },
- {
-  "id": "ba0abb72cba4",
-  "chave": "cheia|sem-local|1a0158cf2fe0",
-  "secao": "agua_barragens",
-  "tipo_evento": "cheia_inundacao",
-  "municipio": "Porto Murtinho",
-  "uf": null,
-  "cod_ibge": null,
-  "lat": null,
-  "lon": null,
-  "localizacao": "sem localização",
-  "corpo_hidrico": "rio Paraguai",
-  "data_evento": "2026-12-23",
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
-   "decreto": "nenhum",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": false,
-   "alerta": "nenhum"
-  },
-  "gravidade": 3,
-  "urgencia": "acompanhamento",
-  "resumo": "Boletim do SGB de 23/12 indica níveis acima das máximas históricas para a data em Porto Murtinho (rio Paraguai) e Miranda (rio Miranda). Em Porto Murtinho, a estimativa é de redução de 20 cm nas próximas duas semanas.",
-  "titulo": "Rios Paraguai e Miranda superam máximas históricas para a data em Porto Murtinho e Miranda (MS)",
-  "primeiro_visto_em": "2026-12-23T20:00:08-03:00",
-  "atualizado_em": "2026-12-23T20:04:11-03:00",
-  "fontes": [
-   {
-    "id": "1a0158cf2fe0",
-    "titulo": "Bacia do Rio Paraguai: níveis dos rios superam as cotas máximas históricas para esse período em Porto Murtinho e Miranda",
-    "veiculo": "Jornaldiadia",
-    "site": "https://jornaldiadia.com.br",
-    "url": "https://jornaldiadia.com.br/bacia-do-rio-paraguai-niveis-dos-rios-superam-as-cotas-maximas-historicas-para-esse-periodo-em-porto-murtinho-e-miranda/",
-    "publicado_rss": "2026-12-23T22:54:48+00:00",
-    "visto_em": "2026-12-23T20:00:08-03:00",
-    "evidencia": "os níveis dos rios já estão acima das máximas históricas para essa data nas estações de Porto Murtinho (no rio Paraguai) e Miranda (no rio Miranda)",
-    "tem_texto": true
-   }
-  ],
-  "status": "publicado",
-  "confirmacao": {
-   "em": "2026-12-23T20:05:50-03:00",
-   "publicar": true,
-   "motivo": "Boletim oficial do SGB, divulgado em 23/12/2026, informa que os níveis dos rios Paraguai (Porto Murtinho) e Miranda (Miranda) estão acima das máximas históricas para a data. É fato concreto, atual e no Brasil. Não há cota de alerta, transbordamento, desalojados nem decreto, e a previsão é de queda em Porto Murtinho. Por isso, gravidade 3 (rio acima da máxima histórica) com acompanhamento.",
-   "gravidade_primeiro_leitor": 3
   }
  },
  {
@@ -36950,7 +36799,7 @@
   "resumo": "O Rio Quaraí chegou a 11,45 m na sexta-feira (25), acima da cota de inundação, e seguia subindo. A Defesa Civil estima ao menos 200 pessoas fora de casa, com possível chegada a 400 afetados, e há abrigos montados no município.",
   "titulo": "Rio Quaraí passa da cota de inundação e desaloja moradores em Quaraí (RS)",
   "primeiro_visto_em": "2026-12-25T15:00:07-03:00",
-  "atualizado_em": "2026-12-26T18:34:33-03:00",
+  "atualizado_em": "2026-12-26T20:33:23-03:00",
   "fontes": [
    {
     "id": "cf19bb711796",
@@ -37137,6 +36986,17 @@
     "publicado_rss": "2026-12-26T21:19:57+00:00",
     "visto_em": "2026-12-26T18:30:07-03:00",
     "evidencia": "O status é de alerta VERMELHO de INUNDAÇÃO dos rios Quaraí (em Quaraí) e Santa Maria (em Dom Pedrito)",
+    "tem_texto": true
+   },
+   {
+    "id": "d7edce9077e0",
+    "titulo": "Defesa Civil gaúcha aponta risco de inundação na Fronteira Oeste; saiba quais áreas poderão ser afetadas",
+    "veiculo": "www.abcmais.com",
+    "site": "https://www.abcmais.com",
+    "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/defesa-civil-gaucha-aponta-risco-de-inundacao-na-fronteira-oeste-saiba-quais-areas-poderao-ser-afetadas/",
+    "publicado_rss": "2026-12-26T23:19:42+00:00",
+    "visto_em": "2026-12-26T20:30:06-03:00",
+    "evidencia": "O alerta vermelho indicado pelo órgão estadual pode afetar municípios das regiões da Campanha e fronteira Oeste.",
     "tem_texto": true
    }
   ],
@@ -38259,10 +38119,10 @@
   },
   "gravidade": 3,
   "urgencia": "imediata",
-  "resumo": "Temporal na noite de 25/12 em Campinas causou alagamentos em avenidas e ruas, com carros submersos e um ônibus ilhado com três passageiros. A Emdec monitora 12 pontos de alagamento e a Defesa Civil registrou 11 ocorrências até as 20h15, entre elas quedas de árvores e um alagamento em imóvel.",
+  "resumo": "Temporal na tarde e noite de 25/12 em Campinas teve 46 mm em menos de 1h, com 12 pontos de alagamento monitorados pela Emdec, carro submerso e ônibus ilhado com três passageiros. A Defesa Civil não registrou feridos, desalojados nem desabrigados.",
   "titulo": "Temporal alaga vias e deixa ônibus ilhado em Campinas (SP)",
   "primeiro_visto_em": "2026-12-25T20:30:07-03:00",
-  "atualizado_em": "2026-12-26T14:33:34-03:00",
+  "atualizado_em": "2026-12-26T20:33:18-03:00",
   "fontes": [
    {
     "id": "f747978a759e",
@@ -38417,14 +38277,25 @@
     "visto_em": "2026-12-26T14:30:08-03:00",
     "evidencia": "Campinas registrou 78 ocorrências relacionadas à chuva desde o fim da tarde de sexta-feira (25) até a manhã deste sábado (26)",
     "tem_texto": true
+   },
+   {
+    "id": "d2fc96479ebf",
+    "titulo": "Temporal: Campinas tem 117 quedas de árvores",
+    "veiculo": "ACidade ON",
+    "site": "https://www.acidadeon.com",
+    "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-campinas-tem-117-quedas-de-arvores/",
+    "publicado_rss": "2026-12-26T22:58:49+00:00",
+    "visto_em": "2026-12-26T20:30:06-03:00",
+    "evidencia": "Não houve feridos, desalojados ou desabrigados.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-25T20:35:18-03:00",
+   "em": "2026-12-26T20:35:01-03:00",
    "publicar": true,
-   "motivo": "O texto descreve fato ocorrido hoje (25/12) em Campinas (SP): 46 mm em menos de 1h, vias bloqueadas, carros submersos e ônibus ilhado com três passageiros. É impacto local de alagamento, sem vítimas, desabrigados ou decreto, o que corresponde a gravidade 3. Não há evento igual entre os já publicados.",
-   "gravidade_primeiro_leitor": 3
+   "motivo": "Os textos sustentam um temporal real em Campinas (SP) em 25/12, dentro das últimas 72 horas: 46 mm em menos de 1h, 12 pontos de alagamento monitorados pela Emdec, carro submerso e ônibus ilhado com três passageiros. O impacto é local: sem feridos, desalojados ou desabrigados. Gravidade 3 em vez de 4, pois não há decreto, desabrigados nem cheia em área urbana de grande escala. Não é o mesmo evento de nenhum item da lista (outras datas e cidades).",
+   "gravidade_primeiro_leitor": 4
   }
  },
  {
@@ -41709,5 +41580,167 @@
    "motivo": "O texto relata fato ocorrido no dia 26/12 em Manaus: chuva forte alagou a Rua Imbiri e a água invadiu casas. O impacto é local, sem vítimas, desabrigados ou decreto, o que corresponde à gravidade 3 (alagamento de bairros com impacto local). Há exagero na ficha, pois o texto descreve uma rua e não um bairro inteiro, mas o fato é real e recente. A urgência 'dias' não se sustenta, porque o evento é pontual e a chuva já passou. Não é o mesmo evento dos publicados (queda de energia na captação e estiagem em Boca do Acre).",
    "gravidade_primeiro_leitor": 3
   }
+ },
+ {
+  "id": "1b0957a57b87",
+  "chave": "agua|3513504",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Cubatão",
+  "uf": "SP",
+  "cod_ibge": "3513504",
+  "lat": -23.8659,
+  "lon": -46.4082,
+  "localizacao": "município",
+  "corpo_hidrico": "Barragem Subálvea",
+  "data_evento": "2026-12-26",
+  "indicadores": {
+   "mortes": 1,
+   "desaparecidos": 1,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "A Sabesp informou que vai interromper temporariamente a captação que abastece a ETA Cubatão para as buscas por duas pessoas desaparecidas no entorno da Barragem Subálvea. A medida afetará o abastecimento de Santos, São Vicente, Guarujá e Cubatão, sem prazo informado para o fim da interrupção.",
+  "titulo": "Captação da ETA Cubatão é interrompida e afeta abastecimento na Baixada Santista",
+  "primeiro_visto_em": "2026-12-26T20:30:06-03:00",
+  "atualizado_em": "2026-12-26T20:33:42-03:00",
+  "fontes": [
+   {
+    "id": "344b4b5118ae",
+    "titulo": "Criança e adolescente desaparecem em barragem de SP; um corpo é encontrado",
+    "veiculo": "Metrópoles",
+    "site": "https://www.metropoles.com",
+    "url": "https://www.metropoles.com/sao-paulo/crianca-e-adolescente-desaparecem-em-barragem-de-sp-um-corpo-e-encontrado",
+    "publicado_rss": "2026-12-26T22:26:00+00:00",
+    "visto_em": "2026-12-26T20:30:06-03:00",
+    "evidencia": "Um corpo foi retirado do local, segundo informações preliminares obtidas pelo Metrópoles.",
+    "tem_texto": true
+   },
+   {
+    "id": "2635401144fe",
+    "titulo": "Bombeiros fazem buscas por dois meninos em barragem de Cubatão; abastecimento será afetado",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/26/bombeiros-fazem-buscas-por-dois-meninos-em-barragem-de-cubatao-abastecimento-sera-afetado.ghtml",
+    "publicado_rss": "2026-12-26T23:07:54+00:00",
+    "visto_em": "2026-12-26T20:30:06-03:00",
+    "evidencia": "Segundo a corporação, três equipes foram mobilizadas para tentar localizar os menores.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-26T20:33:51-03:00",
+   "publicar": true,
+   "motivo": "Os textos relatam fato real, de 26/12/2026, em Cubatão (SP): captação da ETA Cubatão interrompida pela Sabesp, com impacto previsto no abastecimento de Santos, São Vicente, Guarujá e Cubatão. O desaparecimento em si é afogamento, fora da rubrica, mas a interrupção da captação sustenta o tema de abastecimento. A gravidade 5 do primeiro leitor não se sustenta: o corpo é preliminar (só o Metrópoles) e a interrupção é temporária, sem duração informada nem falta de água confirmada. Nenhum evento publicado trata do mesmo fato.",
+   "gravidade_primeiro_leitor": 5
+  }
+ },
+ {
+  "id": "ecfe1e93f08b",
+  "chave": "agua|3531803",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Monte Mor",
+  "uf": "SP",
+  "cod_ibge": "3531803",
+  "lat": -22.9532,
+  "lon": -47.3073,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-25",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Moradores de Monte Mor estão sem água desde o feriado de Natal e 19 bairros de Hortolândia tiveram o abastecimento afetado. A Sabesp atribui o problema ao aumento do consumo com o calor e à manutenção de uma bomba, prevê normalização gradual até domingo (27) e a Arsesp cobra medidas.",
+  "titulo": "Falta de água afeta Monte Mor e 19 bairros de Hortolândia (SP)",
+  "primeiro_visto_em": "2026-12-26T20:30:06-03:00",
+  "atualizado_em": "2026-12-26T20:33:32-03:00",
+  "fontes": [
+   {
+    "id": "aa236a48db5f",
+    "titulo": "Estado monitora falta de água em Monte Mor e Hortolândia e cobra medidas da Sabesp",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/estado-monitora-falta-de-agua-em-monte-mor-e-hortolandia-e-cobra-medidas-da-sabesp.ghtml",
+    "publicado_rss": "2026-12-26T23:19:47+00:00",
+    "visto_em": "2026-12-26T20:30:06-03:00",
+    "evidencia": "Em Hortolândia, 19 bairros tiveram o abastecimento afetado durante o feriado, com problemas registrados desde a véspera.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-26T20:35:44-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta falta de água em curso em Monte Mor e em 19 bairros de Hortolândia desde 24-25/12, com Arsesp cobrando medidas e caminhões-pipa. É um evento real, recente e no Brasil. Não há decreto nem racionamento formal e a escala é de cidades pequenas e médias, então a gravidade fica em 3, abaixo dos 4 do primeiro leitor. Não é o mesmo evento de nenhum publicado: Cosmópolis é outro município e outro problema.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "bf314c40eff1",
+  "chave": "agua|sem-local|0dc4f1eda2c9",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Monte Mor",
+  "uf": null,
+  "cod_ibge": null,
+  "lat": null,
+  "lon": null,
+  "localizacao": "sem localização",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-26",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Moradores de Monte Mor relatam falta de água durante onda de calor, com impacto local no abastecimento.",
+  "titulo": "Moradores de Monte Mor relatam falta de água durante onda de calor",
+  "primeiro_visto_em": "2026-12-26T20:30:06-03:00",
+  "atualizado_em": "2026-12-26T20:33:37-03:00",
+  "fontes": [
+   {
+    "id": "0dc4f1eda2c9",
+    "titulo": "Moradores de Monte Mor relatam falta de água durante onda de calor",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/sp/campinas-regiao/videos-jornal-da-eptv-2-edicao-campinas-e-piracicaba/video/moradores-de-monte-mor-relatam-falta-de-agua-durante-onda-de-calor-15365565.ghtml",
+    "publicado_rss": "2026-12-26T23:07:01+00:00",
+    "visto_em": "2026-12-26T20:30:06-03:00",
+    "evidencia": "Moradores de Monte Mor relatam falta de água durante onda de calor",
+    "tem_texto": false
+   }
+  ],
+  "status": "aguardando segunda fonte",
+  "confirmacao": null
  }
 ]
