@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T19:05:11-03:00",
+ "gerado_em": "2026-12-27T19:36:45-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -14426,21 +14426,21 @@
    ]
   },
   {
-   "id": "2ddd0e35a879",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "energia",
-   "titulo": "Apagão em Carauari (AM) passa de 24 horas e afeta abastecimento de água",
-   "resumo": "Carauari ficou mais de 24 horas sem energia desde a tarde de 26/12, por falha na usina, com dificuldades de acesso à água. O alimentador 2 foi reparado e a energia voltou em alguns bairros, mas o alimentador 1 ainda estava sem conserto, e o MPAM acionou a Âmbar Energia na Justiça.",
+   "id": "b5d472ff7bac",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Ribeirão dos Pombos transborda e alaga centro de Roseira (SP) e pista da Dutra",
+   "resumo": "Chuva forte na tarde de 27/12 fez o Ribeirão dos Pombos transbordar, alagando ruas do centro de Roseira e a pista da Dutra, sentido Rio de Janeiro. A Defesa Civil orientou evitar a área alagada; não há balanço de danos ou vítimas.",
    "gravidade": 3,
    "urgencia": "imediata",
-   "municipio": "Carauari",
-   "uf": "AM",
-   "cod_ibge": "1301001",
-   "lat": -5.1185,
-   "lon": -67.3375,
+   "municipio": "Roseira",
+   "uf": "SP",
+   "cod_ibge": "3544301",
+   "lat": -22.933,
+   "lon": -45.3025,
    "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-26",
+   "corpo_hidrico": "Ribeirão dos Pombos",
+   "data_evento": "2026-12-27",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
@@ -14450,11 +14450,11 @@
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
    },
-   "primeiro_visto_em": "2026-12-27T19:00:09-03:00",
-   "atualizado_em": "2026-12-27T19:03:56-03:00",
+   "primeiro_visto_em": "2026-12-27T19:30:07-03:00",
+   "atualizado_em": "2026-12-27T19:34:59-03:00",
    "outros_locais": null,
    "n_fontes": 1,
    "n_veiculos": 1,
@@ -14463,12 +14463,59 @@
    "com_texto": 1,
    "fontes": [
     {
-     "titulo": "Apagão em Carauari supera 24 horas e MP aciona Âmbar Energia",
-     "veiculo": "Fato Amazônico",
-     "url": "https://fatoamazonico.com.br/carauari-enfrenta-mais-de-24-horas-de-apagao-e-falta-de-agua-mp-aciona-ambar-energia-e-pede-multa-diaria-de-r-100-mil/",
-     "publicado_rss": "2026-12-27T21:57:39+00:00",
-     "visto_em": "2026-12-27T19:00:09-03:00",
-     "evidencia": "Mais de 24 horas sem energia elétrica, dificuldades no abastecimento de água e serviços públicos comprometidos levaram o Ministério Público do Estado do Amazonas (MPAM) a ingressar, neste domingo (27), com uma ação civil pública contra a Âmbar Energia Amazonas S.A."
+     "titulo": "Diário | Chuva forte provoca transbordamento de córrego e alaga ruas na região central de Roseira",
+     "veiculo": "T7news",
+     "url": "https://t7news.com.br/noticia/chuva-forte-provoca-transbordamento-de-corrego-e-alaga-ruas-na-regiao-central-de-roseira",
+     "publicado_rss": "2026-12-27T22:08:00+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "Transbordamento do Ribeirão dos Pombos provoca alagamentos no centro da cidade e atinge pista da Rodovia Presidente Dutra, próximo ao Posto Arco-Íris."
+    }
+   ]
+  },
+  {
+   "id": "f16f44ed2010",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva forte causa alagamentos e queda de árvores em Ribeirão Preto (SP)",
+   "resumo": "A chuva da tarde de domingo (27) alagou vias como a Avenida Leão XIII e derrubou árvore que impediu o acesso a residências na Ribeirânia. Não havia informação sobre feridos, desabrigados ou desalojados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Ribeirão Preto",
+   "uf": "SP",
+   "cod_ibge": "3543402",
+   "lat": -21.2108,
+   "lon": -47.8213,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-27",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-27T19:30:07-03:00",
+   "atualizado_em": "2026-12-27T19:34:54-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Chuva forte causa estragos e provoca pontos de alagamento em Ribeirão Preto, SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/27/chuva-forte-causa-estragos-e-provoca-alagamentos-em-ribeirao-preto-sp.ghtml",
+     "publicado_rss": "2026-12-27T21:59:45+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "Avenida Leão XIII, em Ribeirão Preto (SP), registrou alagamentos após chuva na tarde deste domingo (27)"
     }
    ]
   },
@@ -14501,14 +14548,38 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-25T20:30:07-03:00",
-   "atualizado_em": "2026-12-27T19:03:31-03:00",
+   "atualizado_em": "2026-12-27T19:34:50-03:00",
    "outros_locais": null,
-   "n_fontes": 17,
+   "n_fontes": 20,
    "n_veiculos": 8,
    "fonte_unica": false,
-   "com_evidencia": 17,
-   "com_texto": 17,
+   "com_evidencia": 20,
+   "com_texto": 20,
    "fontes": [
+    {
+     "titulo": "Ônibus tem motor danificado após ficar ilhado em enchente e precisa ser substituído em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/onibus-tem-motor-danificado-apos-ficar-ilhado-em-enchente-e-precisa-ser-substituido-em-campinas.ghtml",
+     "publicado_rss": "2026-12-27T21:58:49+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "A Prefeitura de Campinas divulgou balanço de 28 ocorrências relacionadas à forte chuva, sendo 19 de quedas de árvores e de galhos e outras 9 de alagamentos em imóveis e quedas de muro."
+    },
+    {
+     "titulo": "Temporal provoca alagamentos, queda de árvore e deixa ônibus ilhado",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-provoca-alagamentos-queda-de-arvore-e-deixa-onibus-ilhado/",
+     "publicado_rss": "2026-12-27T21:50:00+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "Temporal provocou 28 ocorrências em Campinas, entre alagamentos, quedas de árvores e de muros"
+    },
+    {
+     "titulo": "Ônibus tem motor danificado após ficar ilhado em enchente em Campinas",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/94149/onibus-tem-motor-danificado-apos-ficar-ilhado-em-enchente-em-campinas",
+     "publicado_rss": "2026-12-27T22:21:03+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "A Prefeitura de Campinas divulgou um balanço de 28 ocorrências relacionadas à chuva, sendo 19 de quedas de árvores e galhos, e 9 de alagamentos em imóveis e quedas de muro."
+    },
     {
      "titulo": "Enchentes afetam casas durante forte chuva em Campinas",
      "veiculo": "G1",
@@ -14644,6 +14715,53 @@
      "publicado_rss": "2026-12-25T22:53:27+00:00",
      "visto_em": "2026-12-25T20:30:07-03:00",
      "evidencia": "Um temporal que atingiu Campinas (SP) e região entre o fim da tarde e o início da noite desta sexta-feira (25) causou alagamentos e deixou um ônibus com passagerios ilhado."
+    }
+   ]
+  },
+  {
+   "id": "2ddd0e35a879",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "energia",
+   "titulo": "Apagão em Carauari (AM) passa de 24 horas e afeta abastecimento de água",
+   "resumo": "Carauari ficou mais de 24 horas sem energia desde a tarde de 26/12, por falha na usina, com dificuldades de acesso à água. O alimentador 2 foi reparado e a energia voltou em alguns bairros, mas o alimentador 1 ainda estava sem conserto, e o MPAM acionou a Âmbar Energia na Justiça.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Carauari",
+   "uf": "AM",
+   "cod_ibge": "1301001",
+   "lat": -5.1185,
+   "lon": -67.3375,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-26",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-27T19:00:09-03:00",
+   "atualizado_em": "2026-12-27T19:03:56-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Apagão em Carauari supera 24 horas e MP aciona Âmbar Energia",
+     "veiculo": "Fato Amazônico",
+     "url": "https://fatoamazonico.com.br/carauari-enfrenta-mais-de-24-horas-de-apagao-e-falta-de-agua-mp-aciona-ambar-energia-e-pede-multa-diaria-de-r-100-mil/",
+     "publicado_rss": "2026-12-27T21:57:39+00:00",
+     "visto_em": "2026-12-27T19:00:09-03:00",
+     "evidencia": "Mais de 24 horas sem energia elétrica, dificuldades no abastecimento de água e serviços públicos comprometidos levaram o Ministério Público do Estado do Amazonas (MPAM) a ingressar, neste domingo (27), com uma ação civil pública contra a Âmbar Energia Amazonas S.A."
     }
    ]
   },
@@ -20240,61 +20358,6 @@
    ]
   },
   {
-   "id": "b0e9aec0c0ad",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Piratini sobe e alaga camping em Pedro Osório (RS)",
-   "resumo": "O Rio Piratini chegou a 5,58 metros acima do normal em Pedro Osório e alagou o Camping Municipal Paulo Roberto Pons, com pico na noite de sábado (26). A Defesa Civil mantém alerta de risco de inundação em áreas ribeirinhas de Pedro Osório e Cerrito e o Cemaden classifica o risco como alto; não há desabrigados.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Pedro Osório",
-   "uf": "RS",
-   "cod_ibge": "4314209",
-   "lat": -31.9597,
-   "lon": -52.8725,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Piratini",
-   "data_evento": "2026-12-26",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-27T15:00:06-03:00",
-   "atualizado_em": "2026-12-27T17:33:52-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Pedro Osório: Rio Piratini sobe, alaga camping e mantém região em alerta",
-     "veiculo": "Portal de Camaquã",
-     "url": "https://www.portaldecamaqua.com.br/noticias/115781/pedro-osorio-rio-piratini-sobe-alaga-camping-e-mantem-regiao-em-alerta.html",
-     "publicado_rss": "2026-12-27T20:23:15+00:00",
-     "visto_em": "2026-12-27T17:30:06-03:00",
-     "evidencia": "O aumento do nível do Rio Piratini, provocado pelo volume de chuva registrado nos últimos dias, já provoca alagamentos no Camping Municipal Paulo Roberto Pons, em Pedro Osório, na região Sul do Rio Grande do Sul."
-    },
-    {
-     "titulo": "Nível do Rio Piratini sobe após chuvas e Defesa Civil alerta para risco de inundação",
-     "veiculo": "GZH",
-     "url": "https://gauchazh.clicrbs.com.br/zona-sul/geral/noticia/2026/12/nivel-do-rio-piratini-sobe-apos-chuvas-e-defesa-civil-alerta-para-risco-de-inundacao-cmy64wc1w01q3012vhnwr03in.html",
-     "publicado_rss": "2026-12-27T17:45:42+00:00",
-     "visto_em": "2026-12-27T15:00:06-03:00",
-     "evidencia": "A Defesa Civil mantém alerta para risco de inundação em áreas ribeirinhas dos dois municípios."
-    }
-   ]
-  },
-  {
    "id": "7223bb1499d8",
    "secao": "desastres",
    "tipo_evento": "outro",
@@ -20323,14 +20386,38 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-22T17:30:07-03:00",
-   "atualizado_em": "2026-12-27T17:03:41-03:00",
+   "atualizado_em": "2026-12-27T19:34:41-03:00",
    "outros_locais": [],
-   "n_fontes": 18,
+   "n_fontes": 21,
    "n_veiculos": 7,
    "fonte_unica": false,
-   "com_evidencia": 18,
-   "com_texto": 18,
+   "com_evidencia": 21,
+   "com_texto": 21,
    "fontes": [
+    {
+     "titulo": "Sem trégua: enchentes castigam a Fronteira Oeste e ameaça de novas chuvas agrava o cenário",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/sem-tregua-enchentes-castigam-a-fronteira-oeste-e-ameaca-de-novas-chuvas-agrava-o-cenario/",
+     "publicado_rss": "2026-12-27T22:18:17+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "Somente entre as 8h e o meio-dia deste domingo, o número de famílias obrigadas a deixar suas residências passou de sete para 23."
+    },
+    {
+     "titulo": "Guarda Municipal atua no auxílio às famílias atingidas pela enchente",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/guarda-municipal-atua-no-auxilio-as-familias-atingidas-pela-enchente/",
+     "publicado_rss": "2026-12-27T22:28:48+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "Em meio à situação de emergência, os agentes integraram as equipes de atendimento, colaborando nas ações de apoio à população afetada pelas cheias e prestando assistência às famílias que enfrentavam os impactos das inundações."
+    },
+    {
+     "titulo": "Ibirapuitã perto dos 12 metros e Alegrete mobilizada para atender famílias atingidas",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/ibirapuita-perto-dos-12-metros-e-alegrete-mobilizada-para-atender-familias-atingidas/",
+     "publicado_rss": "2026-12-27T22:02:09+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "Desse total, 49 pessoas, pertencentes a 22 famílias, estão desabrigadas, enquanto outras 85 pessoas, de 42 famílias, estão desalojadas."
+    },
     {
      "titulo": "Exército e Prefeitura de Alegrete atuam na retirada e no acolhimento de famílias atingidas pela enchente",
      "veiculo": "Portal Alegrete Tudo",
@@ -20474,6 +20561,61 @@
      "publicado_rss": "2026-12-22T20:15:24+00:00",
      "visto_em": "2026-12-22T17:30:07-03:00",
      "evidencia": "mais de 300 residências foram destelhadas"
+    }
+   ]
+  },
+  {
+   "id": "b0e9aec0c0ad",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Piratini sobe e alaga camping em Pedro Osório (RS)",
+   "resumo": "O Rio Piratini chegou a 5,58 metros acima do normal em Pedro Osório e alagou o Camping Municipal Paulo Roberto Pons, com pico na noite de sábado (26). A Defesa Civil mantém alerta de risco de inundação em áreas ribeirinhas de Pedro Osório e Cerrito e o Cemaden classifica o risco como alto; não há desabrigados.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Pedro Osório",
+   "uf": "RS",
+   "cod_ibge": "4314209",
+   "lat": -31.9597,
+   "lon": -52.8725,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Piratini",
+   "data_evento": "2026-12-26",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-27T15:00:06-03:00",
+   "atualizado_em": "2026-12-27T17:33:52-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Pedro Osório: Rio Piratini sobe, alaga camping e mantém região em alerta",
+     "veiculo": "Portal de Camaquã",
+     "url": "https://www.portaldecamaqua.com.br/noticias/115781/pedro-osorio-rio-piratini-sobe-alaga-camping-e-mantem-regiao-em-alerta.html",
+     "publicado_rss": "2026-12-27T20:23:15+00:00",
+     "visto_em": "2026-12-27T17:30:06-03:00",
+     "evidencia": "O aumento do nível do Rio Piratini, provocado pelo volume de chuva registrado nos últimos dias, já provoca alagamentos no Camping Municipal Paulo Roberto Pons, em Pedro Osório, na região Sul do Rio Grande do Sul."
+    },
+    {
+     "titulo": "Nível do Rio Piratini sobe após chuvas e Defesa Civil alerta para risco de inundação",
+     "veiculo": "GZH",
+     "url": "https://gauchazh.clicrbs.com.br/zona-sul/geral/noticia/2026/12/nivel-do-rio-piratini-sobe-apos-chuvas-e-defesa-civil-alerta-para-risco-de-inundacao-cmy64wc1w01q3012vhnwr03in.html",
+     "publicado_rss": "2026-12-27T17:45:42+00:00",
+     "visto_em": "2026-12-27T15:00:06-03:00",
+     "evidencia": "A Defesa Civil mantém alerta para risco de inundação em áreas ribeirinhas dos dois municípios."
     }
    ]
   },
@@ -22218,19 +22360,6 @@
       "veiculo": "ipiaú on line",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnhVdllDVjNmdzBaSlR3djMyVm50NUFHQ3FmdFU4dWw0NndIWUJ6Q3prT05JUHN4dmJVQ0FNamVNN1NRSjQ2UjBJeGNOaFdSeTBSSzlUX2ZYcEhhbmRVRDVJemZwWUx0WmpXQWtCdkxpTHh5WlZ3elJ2amxMNEZEb0QxTldpUXMxRXFfWWVRcTA1TmpIWWNuT285T0kwU2J4OThtS21Zd0t2UmJX?oc=5",
       "visto_em": "2026-12-21T07:30:07-03:00"
-     }
-    ]
-   },
-   {
-    "data": "2026-12-20T22:20:59+00:00",
-    "titulo": "Rio Acre baixa 62 centímetros e fecha a semana a 2,70 metros em Rio Branco",
-    "resumo": "A ANA mantém declarada a situação de escassez hídrica crítica nos rios Acre, Iaco, Purus e Juruá até 28 de fevereiro de 2027.",
-    "fontes": [
-     {
-      "titulo": "Rio Acre baixa 62 centímetros e fecha a semana a 2,70 metros em Rio Branco",
-      "veiculo": "A Gazeta do Acre",
-      "url": "https://agazetadoacre.com/2026/12/noticias/geral/rio-acre-baixa-62-centimetros-e-fecha-a-semana-a-270-metros-em-rio-branco/",
-      "visto_em": "2026-12-20T19:30:06-03:00"
      }
     ]
    }
@@ -24091,48 +24220,46 @@
   ]
  },
  "contagem": {
-  "publicados": 133,
+  "publicados": 135,
   "em_acompanhamento": 20,
   "aguardando": 19
  },
  "rodada": {
-  "ultima_rodada": "2026-12-27T19:00:09-03:00",
-  "janela_horas": 2,
+  "ultima_rodada": "2026-12-27T19:30:07-03:00",
+  "janela_horas": 3,
   "coleta": {
-   "janela_horas": 2,
-   "buscas": 38,
-   "itens_brutos": 73,
-   "itens_unicos": 53,
-   "completa": false,
-   "novos": 13,
-   "descartes_filtro": 1
+   "janela_horas": 3,
+   "buscas": 39,
+   "itens_brutos": 120,
+   "itens_unicos": 80,
+   "completa": true,
+   "novos": 15,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
-   "na_fila": 13,
-   "passaram_passo1": 6,
-   "lidas_passo2": 6,
-   "eventos_extraidos": 5,
-   "eventos_decididos": 2,
+   "na_fila": 15,
+   "passaram_passo1": 11,
+   "lidas_passo2": 11,
+   "eventos_extraidos": 11,
+   "eventos_decididos": 3,
    "fora_do_lote": 0,
-   "espera_lote_s": 74,
+   "espera_lote_s": 95,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.014332,
-   "chamadas": 9,
+   "custo_rodada_usd": 0.01864,
+   "chamadas": 15,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.004209,
-    "claude-sonnet-5-5": 0.010123
+    "claude-haiku-5-5": 0.005421,
+    "claude-sonnet-5-5": 0.013219
    }
   },
-  "avisos": [
-   "busca 'vertimento usina hidrelétrica': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
-  ]
+  "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.4398,
-  "mes_usd": 26.5987,
+  "hoje_usd": 0.4585,
+  "mes_usd": 26.6174,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }

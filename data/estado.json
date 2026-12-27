@@ -1,37 +1,35 @@
 {
- "ultima_rodada": "2026-12-27T19:00:09-03:00",
- "janela_horas": 2,
- "ultima_coleta_completa": "2026-12-27T18:30:05-03:00",
- "duracao_s": 302,
+ "ultima_rodada": "2026-12-27T19:30:07-03:00",
+ "janela_horas": 3,
+ "ultima_coleta_completa": "2026-12-27T19:30:07-03:00",
+ "duracao_s": 398,
  "coleta": {
-  "janela_horas": 2,
-  "buscas": 38,
-  "itens_brutos": 73,
-  "itens_unicos": 53,
-  "completa": false,
-  "novos": 13,
-  "descartes_filtro": 1
+  "janela_horas": 3,
+  "buscas": 39,
+  "itens_brutos": 120,
+  "itens_unicos": 80,
+  "completa": true,
+  "novos": 15,
+  "descartes_filtro": 2
  },
  "triagem": {
   "executada": true,
-  "na_fila": 13,
-  "passaram_passo1": 6,
-  "lidas_passo2": 6,
-  "eventos_extraidos": 5,
-  "eventos_decididos": 2,
+  "na_fila": 15,
+  "passaram_passo1": 11,
+  "lidas_passo2": 11,
+  "eventos_extraidos": 11,
+  "eventos_decididos": 3,
   "fora_do_lote": 0,
-  "espera_lote_s": 74,
+  "espera_lote_s": 95,
   "pendentes": 0,
   "ana_na_midia": 0,
   "caso": 0,
-  "custo_rodada_usd": 0.014332,
-  "chamadas": 9,
+  "custo_rodada_usd": 0.01864,
+  "chamadas": 15,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.004209,
-   "claude-sonnet-5-5": 0.010123
+   "claude-haiku-5-5": 0.005421,
+   "claude-sonnet-5-5": 0.013219
   }
  },
- "avisos": [
-  "busca 'vertimento usina hidrelétrica': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
- ]
+ "avisos": []
 }
