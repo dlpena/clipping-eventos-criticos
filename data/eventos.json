@@ -28051,162 +28051,6 @@
   }
  },
  {
-  "id": "bf3b2aa8ecfb",
-  "chave": "cheia|sem-local|528ee109517c",
-  "secao": "desastres",
-  "tipo_evento": "enxurrada_alagamento",
-  "municipio": "Faxinal",
-  "uf": null,
-  "cod_ibge": null,
-  "lat": null,
-  "lon": null,
-  "localizacao": "sem localização",
-  "corpo_hidrico": "Córrego São Pedro",
-  "data_evento": "2026-12-22",
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
-   "decreto": "nenhum",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": false,
-   "alerta": "nenhum"
-  },
-  "gravidade": 3,
-  "urgencia": "dias",
-  "resumo": "A chuva de terça-feira (22) provocou pontos de alagamento, destelhamentos de residências e queda de árvore sobre uma casa em Faxinal. O Córrego São Pedro transbordou e a água passou sobre a ponte da Rua Visconde de Mauá; a prefeitura faz limpeza das vias.",
-  "titulo": "Chuva forte causa alagamentos e transbordamento de córrego em Faxinal",
-  "primeiro_visto_em": "2026-12-24T17:30:11-03:00",
-  "atualizado_em": "2026-12-24T17:33:42-03:00",
-  "fontes": [
-   {
-    "id": "528ee109517c",
-    "titulo": "Chuva e ventos fortes provocam alagamentos e destelhamentos de residências em Faxinal",
-    "veiculo": "Jornal Repórter do Vale",
-    "site": "https://jornalreporterdovale.com",
-    "url": "https://jornalreporterdovale.com/chuva-e-ventos-fortes-provocam-alagamentos-e-destelhamentos-de-residencias-em-faxinal/",
-    "publicado_rss": "2026-12-24T20:19:14+00:00",
-    "visto_em": "2026-12-24T17:30:11-03:00",
-    "evidencia": "O grande volume de água também provocou o transbordamento do Córrego São Pedro.",
-    "tem_texto": true
-   }
-  ],
-  "status": "publicado",
-  "confirmacao": {
-   "em": "2026-12-24T17:36:09-03:00",
-   "publicar": true,
-   "motivo": "O texto descreve fato ocorrido em 22/12 (dentro de 72 h): enxurrada, pontos de alagamento, transbordamento do Córrego São Pedro, destelhamentos e queda de árvore em Faxinal, com atendimento da Defesa Civil. É impacto local sem vítimas, desabrigados ou decreto, o que corresponde à gravidade 3. Não há evento igual já publicado.",
-   "gravidade_primeiro_leitor": 3
-  }
- },
- {
-  "id": "44afbc9dcd81",
-  "chave": "agua|4318705",
-  "secao": "abastecimento_energia",
-  "tipo_evento": "falta_de_agua",
-  "municipio": "São Leopoldo",
-  "uf": "RS",
-  "cod_ibge": "4318705",
-  "lat": -29.7553,
-  "lon": -51.1449,
-  "localizacao": "município",
-  "corpo_hidrico": "reservatório R3",
-  "data_evento": "2026-12-24",
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
-   "decreto": "nenhum",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": true,
-   "alerta": "nenhum"
-  },
-  "gravidade": 3,
-  "urgencia": "imediata",
-  "resumo": "Falta de energia no reservatório R3, durante temporal, deixou sem água moradores dos bairros Campestre e Vila Nova em São Leopoldo (RS) na véspera de Natal.",
-  "titulo": "Falta de energia no reservatório R3 provoca desabastecimento de água no Campestre e Vila Nova",
-  "primeiro_visto_em": "2026-12-24T17:30:11-03:00",
-  "atualizado_em": "2026-12-24T17:34:19-03:00",
-  "fontes": [
-   {
-    "id": "52b1c99eda81",
-    "titulo": "Falta de energia no reservatório R3 provoca desabastecimento de água no Campestre e Vila Nova",
-    "veiculo": "Berlinda News",
-    "site": "https://berlinda.com.br",
-    "url": "https://berlinda.com.br/destaques/falta-de-energia-no-reservatorio-r3-provoca-desabastecimento-de-agua-no-campestre-e-vila-nova",
-    "publicado_rss": "2026-12-24T20:02:31+00:00",
-    "visto_em": "2026-12-24T17:30:11-03:00",
-    "evidencia": "Moradores da Rua Francisco Andrade, na região dos bairros Campestre e Vila Nova, estão relatando falta de água nesta quinta-feira (24), véspera de Natal.",
-    "tem_texto": true
-   }
-  ],
-  "status": "barrado na confirmação",
-  "confirmacao": {
-   "em": "2026-12-24T17:36:09-03:00",
-   "publicar": false,
-   "motivo": "O texto sustenta um fato real e atual (24/12), mas de alcance pontual: moradores da Rua Francisco Andrade, na região do Campestre e Vila Nova, relatam falta de água por falta de energia no reservatório R3, com a RGE já acionada. A rubrica descarta falta de água pontual, e o texto não mostra bairros inteiros sem água nem colapso de captação. O resumo do primeiro leitor, que fala em bairros inteiros, exagera o que a notícia afirma. Gravidade 2, abaixo do limite da página principal.",
-   "gravidade_primeiro_leitor": 3
-  }
- },
- {
-  "id": "e0e8f806f82a",
-  "chave": "agua|RJ|santo antonio de padua; miracema",
-  "secao": "abastecimento_energia",
-  "tipo_evento": "falta_de_agua",
-  "municipio": "Santo Antônio de Pádua; Miracema",
-  "uf": "RJ",
-  "cod_ibge": null,
-  "lat": -22.2764,
-  "lon": -42.824,
-  "localizacao": "aproximada (UF)",
-  "corpo_hidrico": null,
-  "data_evento": "2026-12-24",
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
-   "decreto": "nenhum",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": true,
-   "alerta": "nenhum"
-  },
-  "gravidade": 3,
-  "urgencia": "imediata",
-  "resumo": "Moradores de bairros de Santo Antônio de Pádua e do distrito de Paraíso do Tobias, em Miracema, estão sem água em 24/12, e há filas em minas e caminhões-pipa em Ibitinema e Meia Laranja. A Águas do Rio prevê recuperação gradual em até 36 horas, e a Águas de Pádua cita alta demanda com o calor e suspeita de vazamento.",
-  "titulo": "Falta de água atinge bairros de Santo Antônio de Pádua e Miracema (RJ)",
-  "primeiro_visto_em": "2026-12-24T17:30:11-03:00",
-  "atualizado_em": "2026-12-24T17:34:27-03:00",
-  "fontes": [
-   {
-    "id": "37860668518b",
-    "titulo": "Falta de água atinge cidades do Noroeste Fluminense no Natal",
-    "veiculo": "portalfluminense.com.br",
-    "site": "https://portalfluminense.com.br",
-    "url": "https://portalfluminense.com.br/2026/12/24/na-vespera-de-natal-moradores-enfrentam-falta-dagua-em-miracema-e-santo-antonio-de-padua/",
-    "publicado_rss": "2026-12-24T20:08:06+00:00",
-    "visto_em": "2026-12-24T17:30:11-03:00",
-    "evidencia": "O desabastecimento atinge diversas famílias de Santo Antônio de Pádua e Miracema, no Noroeste Fluminense, nesta quinta-feira (24).",
-    "tem_texto": true
-   }
-  ],
-  "status": "publicado",
-  "confirmacao": {
-   "em": "2026-12-24T17:36:09-03:00",
-   "publicar": true,
-   "motivo": "O texto relata falta de água em curso em 24/12/2026 em bairros de Santo Antônio de Pádua e em um distrito de Miracema (RJ), com filas em minas e caminhões-pipa. É impacto em vários bairros, mas não colapso de cidade inteira, então gravidade 3. É um acontecimento distinto dos já publicados, que tratam dos temporais de 19/12, de Itaperuna e da Baixada.",
-   "gravidade_primeiro_leitor": 4
-  }
- },
- {
   "id": "b6d212130bf7",
   "chave": "cheia|3503901",
   "secao": "agua_barragens",
@@ -33257,7 +33101,7 @@
   "resumo": "Temporal na tarde e noite de 25/12 em Campinas teve 46 mm em menos de 1h, com 12 pontos de alagamento monitorados pela Emdec, carro submerso e ônibus ilhado com três passageiros. A Defesa Civil não registrou feridos, desalojados nem desabrigados.",
   "titulo": "Temporal alaga vias e deixa ônibus ilhado em Campinas (SP)",
   "primeiro_visto_em": "2026-12-25T20:30:07-03:00",
-  "atualizado_em": "2026-12-26T20:33:18-03:00",
+  "atualizado_em": "2026-12-27T18:03:33-03:00",
   "fontes": [
    {
     "id": "f747978a759e",
@@ -33422,6 +33266,17 @@
     "publicado_rss": "2026-12-26T22:58:49+00:00",
     "visto_em": "2026-12-26T20:30:06-03:00",
     "evidencia": "Não houve feridos, desalojados ou desabrigados.",
+    "tem_texto": true
+   },
+   {
+    "id": "d683b63a2d8e",
+    "titulo": "Forte chuva volta a causar alagamentos em Campinas",
+    "veiculo": "G1",
+    "site": "https://g1.globo.com",
+    "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/forte-chuva-volta-a-causar-alagamentos-campinas.ghtml",
+    "publicado_rss": "2026-12-27T20:43:14+00:00",
+    "visto_em": "2026-12-27T18:00:05-03:00",
+    "evidencia": "Dois dias depois de viver uma noite caótica devido a um temporal, Campinas (SP) voltou a registrar pontos de alagamento neste domingo (27) após uma forte chuva, que teve início às 16h50.",
     "tem_texto": true
    }
   ],
@@ -39478,7 +39333,7 @@
   "resumo": "Temporal na tarde de 27/12 alagou ruas de Mafra, e a enxurrada invadiu casas na Vila Argentina. No Alto de Mafra, um muro desabou sobre veículos, sem balanço oficial nem confirmação de feridos até o fim da tarde.",
   "titulo": "Temporal causa alagamentos e queda de muro em Mafra (SC)",
   "primeiro_visto_em": "2026-12-27T17:30:06-03:00",
-  "atualizado_em": "2026-12-27T17:33:48-03:00",
+  "atualizado_em": "2026-12-27T18:03:37-03:00",
   "fontes": [
    {
     "id": "7b43d3378713",
@@ -39500,6 +39355,28 @@
     "publicado_rss": "2026-12-27T20:10:15+00:00",
     "visto_em": "2026-12-27T17:30:06-03:00",
     "evidencia": "Um bloco de concreto parou sobre o capô de um carro vermelho, e o para-brisa ficou estilhaçado.",
+    "tem_texto": true
+   },
+   {
+    "id": "77e3300383f0",
+    "titulo": "Ruas viram ‘rios’ durante temporal em SC, chuva intensa toma conta da cidade e provoca alagamentos e queda de muros",
+    "veiculo": "ND Mais",
+    "site": "https://ndmais.com.br",
+    "url": "https://ndmais.com.br/tempo/ruas-viram-rios-temporal-alagamentos-queda-de-muros-sc/",
+    "publicado_rss": "2026-12-27T20:50:12+00:00",
+    "visto_em": "2026-12-27T18:00:05-03:00",
+    "evidencia": "Fortes chuvas provocaram alagamentos em ruas e queda de muros em edificações particulares em Mafra, no Planalto Norte catarinense, na tarde deste domingo (27).",
+    "tem_texto": true
+   },
+   {
+    "id": "8795f93797cd",
+    "titulo": "Temporal em Mafra derruba muro em cima de carro e alaga ruas e casa",
+    "veiculo": "TopElegance",
+    "site": "https://www.topelegance.com.br",
+    "url": "https://www.topelegance.com.br/geral/temporal-em-mafra-derruba-muro-em-cima-de-carro-e-alaga-ruas-e-casa",
+    "publicado_rss": "2026-12-27T20:50:00+00:00",
+    "visto_em": "2026-12-27T18:00:05-03:00",
+    "evidencia": "Um muro desabou e caiu em cima de um carro durante o temporal que atingiu Mafra, no Planalto Norte de Santa Catarina, na tarde deste domingo (27).",
     "tem_texto": true
    }
   ],
@@ -39614,5 +39491,52 @@
    "motivo": "O texto trata de manutenção elétrica que \"pode afetar\" o abastecimento, com redução de vazão não quantificada e conclusão prevista para o fim da tarde. A interrupção em Pão de Açúcar vem de instabilidade elétrica pontual e temporária. Não há racionamento em vigor, colapso de captação nem falta de água prolongada para a cidade. O impacto é potencial e de curta duração, mais próximo de manutenção do que de evento crítico. Na dúvida, não publicar.",
    "gravidade_primeiro_leitor": 3
   }
+ },
+ {
+  "id": "db97b22a267f",
+  "chave": "alerta|3170206",
+  "secao": "desastres",
+  "tipo_evento": "alerta_oficial",
+  "municipio": "Uberlândia",
+  "uf": "MG",
+  "cod_ibge": "3170206",
+  "lat": -19.0278,
+  "lon": -48.3317,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-27",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "aviso_meteorologico"
+  },
+  "gravidade": 2,
+  "urgencia": "acompanhamento",
+  "resumo": "Defesa Civil de Uberlândia (MG) elevou para nível laranja o alerta para domingo (27), sem detalhes de fato ocorrido no texto disponível.",
+  "titulo": "Alerta da Defesa Civil evolui para laranja neste domingo (27)",
+  "primeiro_visto_em": "2026-12-27T18:00:05-03:00",
+  "atualizado_em": "2026-12-27T18:03:28-03:00",
+  "fontes": [
+   {
+    "id": "ebaa66c643ac",
+    "titulo": "Alerta da Defesa Civil evolui para laranja neste domingo (27)",
+    "veiculo": "Portal da Prefeitura de Uberlândia",
+    "site": "https://www.uberlandia.mg.gov.br",
+    "url": "https://www.uberlandia.mg.gov.br/2026/12/27/alerta-da-defesa-civil-evolui-para-laranja-neste-domingo-27/",
+    "publicado_rss": "2026-12-27T20:36:44+00:00",
+    "visto_em": "2026-12-27T18:00:05-03:00",
+    "evidencia": "Alerta da Defesa Civil evolui para laranja neste domingo (27)",
+    "tem_texto": false
+   }
+  ],
+  "status": "monitorar",
+  "confirmacao": null
  }
 ]
