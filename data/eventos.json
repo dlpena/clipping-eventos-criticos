@@ -3050,7 +3050,7 @@
   "resumo": "Segundo Midiamax e Capital News, 19 a 20 municípios de Mato Grosso do Sul estão em situação de emergência ou calamidade após temporais. O Midiamax diz que isso equivale a 25% do estado.",
   "titulo": "Temporais levam 19 a 20 municípios de MS a decretos de emergência ou calamidade",
   "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-  "atualizado_em": "2026-12-26T23:03:16-03:00",
+  "atualizado_em": "2026-12-27T10:03:20-03:00",
   "fontes": [
    {
     "id": "b06054b4d89d",
@@ -5735,6 +5735,17 @@
     "visto_em": "2026-12-26T23:00:07-03:00",
     "evidencia": "45 municípios do MS continuam em situação em emergência por causa das enchentes",
     "tem_texto": false
+   },
+   {
+    "id": "3a3852e8dcf5",
+    "titulo": "União mobiliza Exército, FAB e Funai e autoriza milhões para socorrer MS",
+    "veiculo": "Folha MS",
+    "site": "https://folhams.com.br",
+    "url": "https://folhams.com.br/2026/12/27/ajuda-federal-enchentes-ms-missao-paraguai-recursos/",
+    "publicado_rss": "2026-12-27T12:30:00+00:00",
+    "visto_em": "2026-12-27T10:00:06-03:00",
+    "evidencia": "As forças de segurança já haviam realizado mais de 400 resgates, segundo o mesmo levantamento.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -26297,23 +26308,23 @@
   "corpo_hidrico": null,
   "data_evento": "2026-12-22",
   "indicadores": {
-   "mortes": 0,
+   "mortes": 1,
    "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
+   "desabrigados_ou_desalojados": 48,
    "decreto": "nenhum",
    "rompimento_de_barragem": false,
    "risco_de_rompimento": false,
    "evacuacao": false,
-   "cota": "atencao",
+   "cota": "inundacao",
    "abastecimento_interrompido": false,
-   "alerta": "risco_localizado"
+   "alerta": "nenhum"
   },
-  "gravidade": 4,
-  "urgencia": "imediata",
-  "resumo": "Rio Ibirapuitã sobe 81 cm em 24 horas e atinge 7,42 m em Alegrete, com Cemaden apontando risco moderado de inundação após temporal que atingiu cerca de 300 residências.",
-  "titulo": "Temporal destelha mais de 300 casas em Alegrete (RS) e afeta energia e água",
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "Temporal com vendaval em 22/12 destelhou mais de 300 casas em Alegrete e deixou mais de 21 mil clientes sem energia, prejudicando o abastecimento de água; a prefeitura avaliava decretar situação de emergência. Em 25/12, a PRF alertou para alagamentos na BR-290, em Alegrete.",
+  "titulo": "Temporal destelha mais de 300 casas e deixa Alegrete (RS) sem energia e com abastecimento de água afetado",
   "primeiro_visto_em": "2026-12-22T17:30:07-03:00",
-  "atualizado_em": "2026-12-27T09:33:17-03:00",
+  "atualizado_em": "2026-12-27T10:03:26-03:00",
   "fontes": [
    {
     "id": "421a25a2b2c1",
@@ -26424,14 +26435,25 @@
     "visto_em": "2026-12-27T09:30:07-03:00",
     "evidencia": "Nível atual: 10,76 metros (às 8h).",
     "tem_texto": true
+   },
+   {
+    "id": "964c5a27775c",
+    "titulo": "Uma morte, milhares de atingidos e rios transbordando: o retrato das enchentes na Fronteira Oeste",
+    "veiculo": "Portal Alegrete Tudo",
+    "site": "https://www.alegretetudo.com.br",
+    "url": "https://www.alegretetudo.com.br/uma-morte-milhares-de-atingidos-e-rios-transbordando-o-retrato-das-enchentes-na-fronteira-oeste/",
+    "publicado_rss": "2026-12-27T12:42:17+00:00",
+    "visto_em": "2026-12-27T10:00:06-03:00",
+    "evidencia": "Rosário do Sul contabiliza uma morte e expressivos prejuízos materiais.",
+    "tem_texto": true
    }
   ],
-  "status": "barrado na confirmação",
+  "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-25T15:36:07-03:00",
-   "publicar": false,
-   "motivo": "Os textos fornecidos (22/12 e 25/12) não sustentam a ficha: não mencionam o Rio Ibirapuitã a 7,42 m, nem alerta do Cemaden, nem cheia em Alegrete. Relatam vendaval do dia 22 com mais de 300 casas destelhadas e queda de energia, com prefeitura apenas avaliando decreto, e um alagamento pontual na BR-290 em 25/12 sem impacto relevante. A ficha traz dados sem respaldo no texto; na dúvida, não publicar. O vendaval já é coberto pelo evento 3 e o alagamento na rodovia pelo evento 10.",
-   "gravidade_primeiro_leitor": 4
+   "em": "2026-12-27T10:04:19-03:00",
+   "publicar": true,
+   "motivo": "Os textos sustentam fatos reais e recentes em Alegrete: temporal de 22/12 com mais de 300 casas destelhadas, 21 mil clientes sem energia e abastecimento de água prejudicado, e alagamento na BR-290 em 25/12. A ficha do leitor trata de cheia com morte e rio Ibirapuitã acima da cota, mas isso não consta destas notícias. A morte é em Rosário do Sul e já está coberta por outros eventos. A data de 22/12 está a 5 dias de hoje, fora das 72 horas, e o alagamento de 25/12 é só um aviso da PRF, sem impacto detalhado. Gravidade 3 por impacto local, sem decreto nem vítimas em Alegrete.",
+   "gravidade_primeiro_leitor": 5
   },
   "chaves_extras": [
    "cheia|4300406"
@@ -26919,113 +26941,6 @@
    "publicar": true,
    "motivo": "O texto relata fato ocorrido hoje (22/12) em São Paulo e São Bernardo do Campo: a queda de energia impediu o bombeamento e afetou o abastecimento de água em bairros nomeados. O impacto é em bairros, sem colapso de cidade inteira e com solução dependente do restabelecimento da energia, então a gravidade 4 do primeiro leitor é exagerada; corrijo para 3. Não coincide com nenhum evento publicado.",
    "gravidade_primeiro_leitor": 4
-  }
- },
- {
-  "id": "982af36ec0da",
-  "chave": "cheia|3547809",
-  "secao": "desastres",
-  "tipo_evento": "enxurrada_alagamento",
-  "municipio": "Santo André",
-  "uf": "SP",
-  "cod_ibge": "3547809",
-  "lat": -23.728,
-  "lon": -46.4416,
-  "localizacao": "município",
-  "corpo_hidrico": "piscinão da Avenida Capitão Mário Toledo de Camargo",
-  "data_evento": "2026-12-22",
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
-   "decreto": "nenhum",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": false,
-   "alerta": "aviso_meteorologico"
-  },
-  "gravidade": 3,
-  "urgencia": "imediata",
-  "resumo": "Temporal na tarde de 22/12 causou alagamentos na Vila Luzita e na Vila Pires, em Santo André, e bloqueou vias como a Avenida Capitão Mário Toledo de Camargo. A Defesa Civil emitiu alerta severo para a região; o texto não relata vítimas nem desabrigados.",
-  "titulo": "Temporal alaga vias e bloqueia avenida em Santo André (SP)",
-  "primeiro_visto_em": "2026-12-22T21:00:07-03:00",
-  "atualizado_em": "2026-12-24T09:34:03-03:00",
-  "fontes": [
-   {
-    "id": "729ee64a0e30",
-    "titulo": "Alagamento em Santo André bloqueia vias em diversos pontos",
-    "veiculo": "Portal ABC do ABC",
-    "site": "https://abcdoabc.com.br",
-    "url": "https://abcdoabc.com.br/alagamento-em-santo-andre-bloqueia-vias/",
-    "publicado_rss": "2026-12-22T23:50:20+00:00",
-    "visto_em": "2026-12-22T21:00:07-03:00",
-    "evidencia": "Um temporal de forte intensidade atingiu o município na tarde desta terça-feira (22/12) e provocou pontos de alagamento em Santo André, gerando transtornos imediatos na mobilidade urbana.",
-    "tem_texto": true
-   },
-   {
-    "id": "5da141bca393",
-    "titulo": "Temporal causa alagamentos, quedas de árvores e falta de energia no ABC",
-    "veiculo": "Repórter Diário",
-    "site": "https://www.reporterdiario.com.br",
-    "url": "https://www.reporterdiario.com.br/noticia/3948668/temporal-causa-alagamentos-quedas-de-arvores-e-falta-de-energia-no-abc/",
-    "publicado_rss": "2026-12-23T00:39:06+00:00",
-    "visto_em": "2026-12-22T22:00:07-03:00",
-    "evidencia": "As fortes chuvas que atingiram o ABC na tarde desta terça-feira (22/12) provocaram alagamentos, quedas de árvores, falta de energia e problemas na circulação de trens.",
-    "tem_texto": true
-   },
-   {
-    "id": "eb14df4f7aed",
-    "titulo": "CHUVAS DEIXAM PONTOS DE ALAGAMENTO E DANOS NO ASFALTO EM CIDADES DO ABC PAULISTA",
-    "veiculo": "TV São Bernardo",
-    "site": "https://tvsaobernardo.com",
-    "url": "https://tvsaobernardo.com/chuvas-deixam-pontos-de-alagamento-e-danos-no-asfalto-em-cidades-do-abc-paulista/",
-    "publicado_rss": "2026-12-23T01:36:52+00:00",
-    "visto_em": "2026-12-22T23:00:07-03:00",
-    "evidencia": "Entre as cidades que mais chamaram a atenção durante a tarde está Santo André, com diversos registros de alagamentos.",
-    "tem_texto": true
-   },
-   {
-    "id": "9a45f59a2468",
-    "titulo": "CHUVA FORTE PROVOCA ALAGAMENTOS NA REGIÃO DO TERMINAL VILA LUZITA EM SANTO ANDRÉ",
-    "veiculo": "TV São Bernardo",
-    "site": "https://tvsaobernardo.com",
-    "url": "https://tvsaobernardo.com/chuva-forte-provoca-alagamentos-na-regiao-do-terminal-vila-luzita-em-santo-andre/",
-    "publicado_rss": "2026-12-23T01:09:18+00:00",
-    "visto_em": "2026-12-23T07:00:05-03:00",
-    "evidencia": "Imagens registradas durante a chuva mostram o acúmulo de água nas vias próximas ao terminal.",
-    "tem_texto": true
-   },
-   {
-    "id": "617cd1f6819b",
-    "titulo": "Temporal no Grande ABC derruba 38 árvores, causa 11 pontos de inundação e fecha prédio histórico",
-    "veiculo": "ABCD Jornal",
-    "site": "https://abcdjornal.com.br",
-    "url": "https://abcdjornal.com.br/santo-andre/noticia/2026/12/23/temporal-no-grande-abc-derruba-38-arvores-causa-11-pontos-de-inundacao-e-fecha-predio-historico/",
-    "publicado_rss": "2026-12-23T14:49:10+00:00",
-    "visto_em": "2026-12-23T13:30:06-03:00",
-    "evidencia": "Até o momento, o balanço na cidade aponta 28 quedas de árvores, 11 pontos de inundação (nas regiões da Vila Pires, Cata Preta, Recreio da Borda do Campo, Vila América, Guarará e Vila Luzita), quatro ocorrências em edificações (Jardim Santo André, Vila Junqueira, Vila Suíça e Guarará), três deslizamentos de terra (Recreio da Borda do Campo, Jardim Santo André e Vila João Ramalho) e três quedas de muro (Vila Suíça e Parque Miami).",
-    "tem_texto": true
-   },
-   {
-    "id": "8b76c7784a41",
-    "titulo": "Alagamento Na Vila Pires Em Santo André.",
-    "veiculo": "Sou Mais Pop",
-    "site": "https://soumaispop.com.br",
-    "url": "https://soumaispop.com.br/2026/12/24/alagamento-na-vila-pires-em-santo-andre/",
-    "publicado_rss": "2026-12-24T12:01:48+00:00",
-    "visto_em": "2026-12-24T09:30:08-03:00",
-    "evidencia": "Segundo o balanço divulgado, a cidade registrou 11 ocorrências de inundação, 28 quedas de árvores e três deslizamentos, sem registro de desabrigados.",
-    "tem_texto": true
-   }
-  ],
-  "status": "publicado",
-  "confirmacao": {
-   "em": "2026-12-22T21:07:14-03:00",
-   "publicar": true,
-   "motivo": "Fato ocorrido em 22/12 no Brasil: temporal causou alagamentos reais em Santo André, com vias bloqueadas na Vila Luzita e Vila Pires. É impacto local, sem vítimas, desalojados ou decreto. Não é o mesmo acontecimento de nenhum evento publicado.",
-   "gravidade_primeiro_leitor": 3
   }
  },
  {
@@ -29255,53 +29170,6 @@
    "motivo": "Os textos sustentam um fato real e atual: queda de energia no Complexo Ponta do Ismael na noite de 23/12 causou oscilações ou interrupções no abastecimento em bairros de seis zonas de Manaus, com normalização prevista até 25/12. Não é pontual nem manutenção programada. A gravidade 5 do primeiro leitor é exagerada: os textos falam em 'oscilações ou interrupções', não em colapso total do abastecimento, e a manutenção já foi concluída, com retomada gradual. Gravidade 3 (impacto amplo, mas temporário). Não é o mesmo evento de nenhum dos publicados, que tratam de estiagem.",
    "gravidade_primeiro_leitor": 5
   }
- },
- {
-  "id": "bc59d0733d79",
-  "chave": "alerta|4315602",
-  "secao": "desastres",
-  "tipo_evento": "alerta_oficial",
-  "municipio": "Rio Grande",
-  "uf": "RS",
-  "cod_ibge": "4315602",
-  "lat": -32.2175,
-  "lon": -52.4035,
-  "localizacao": "município",
-  "corpo_hidrico": null,
-  "data_evento": "2026-12-24",
-  "indicadores": {
-   "mortes": 0,
-   "desaparecidos": 0,
-   "desabrigados_ou_desalojados": 0,
-   "decreto": "nenhum",
-   "rompimento_de_barragem": false,
-   "risco_de_rompimento": false,
-   "evacuacao": false,
-   "cota": "nao_informada",
-   "abastecimento_interrompido": false,
-   "alerta": "aviso_meteorologico"
-  },
-  "gravidade": 2,
-  "urgencia": "imediata",
-  "resumo": "Defesa Civil do RS alerta para tempestade com vento e granizo nas proximidades de Rio Grande, com risco alto de alagamentos e destelhamentos até 10h35 de 24/12.",
-  "titulo": "condição de ALERTA para tempestades c/ granizo e ventos atuando em Rio Grande",
-  "primeiro_visto_em": "2026-12-24T09:30:08-03:00",
-  "atualizado_em": "2026-12-24T09:33:48-03:00",
-  "fontes": [
-   {
-    "id": "8b363c3eb2af",
-    "titulo": "condição de ALERTA para tempestades c/ granizo e ventos atuando em Rio Grande",
-    "veiculo": "Defesa Civil do Rio Grande do Sul",
-    "site": "https://www.defesacivil.rs.gov.br",
-    "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d085f47d95",
-    "publicado_rss": "2026-12-24T12:02:13+00:00",
-    "visto_em": "2026-12-24T09:30:08-03:00",
-    "evidencia": "Defesa Civil alerta: condição de ALERTA para tempestade c/ vento e granizo atuando nas proximidades de Rio Grande.",
-    "tem_texto": true
-   }
-  ],
-  "status": "monitorar",
-  "confirmacao": null
  },
  {
   "id": "ec9df51d4b97",
@@ -33583,7 +33451,7 @@
   "resumo": "A Sanepar relata falta de água em diferentes regiões de Foz do Iguaçu em 24/12, com consumo elevado pela onda de calor, e mantém manobras operacionais até 26/12. Caminhões-pipa reforçam o abastecimento em áreas estratégicas e unidades prioritárias, e a empresa pede economia.",
   "titulo": "Falta de água atinge várias regiões de Foz do Iguaçu (PR)",
   "primeiro_visto_em": "2026-12-25T10:00:18-03:00",
-  "atualizado_em": "2026-12-27T08:33:41-03:00",
+  "atualizado_em": "2026-12-27T10:04:01-03:00",
   "fontes": [
    {
     "id": "5b52e3b579c7",
@@ -33660,6 +33528,17 @@
     "publicado_rss": "2026-12-27T11:16:27+00:00",
     "visto_em": "2026-12-27T08:30:06-03:00",
     "evidencia": "Casas cheias, famílias reunidas, preparação dos alimentos e nada de água.",
+    "tem_texto": true
+   },
+   {
+    "id": "ca2d95633b7d",
+    "titulo": "FOZ DO IGUAÇU E OUTRAS CIDADES DO PARANÁ ENFRENTAM PROBLEMAS NO ABASTECIMENTO DE ÁGUA EM MEIO AO CALOR INTENSO",
+    "veiculo": "www.oesteagora.com.br",
+    "site": "https://www.oesteagora.com.br",
+    "url": "https://www.oesteagora.com.br/2026/12/27/foz-do-iguacu-e-outras-cidades-do-parana-enfrentam-problemas-no-abastecimento-de-agua-em-meio-ao-calor-intenso/",
+    "publicado_rss": "2026-12-27T12:45:56+00:00",
+    "visto_em": "2026-12-27T10:00:06-03:00",
+    "evidencia": "A solução adotada para minimizar os problemas no abastecimento foi um rodízio noturno, das 0h às 6h.",
     "tem_texto": true
    }
   ],
@@ -40660,7 +40539,7 @@
   "resumo": "A Sabesp informou que vai interromper temporariamente a captação que abastece a ETA Cubatão para as buscas por duas pessoas desaparecidas no entorno da Barragem Subálvea. A medida afetará o abastecimento de Santos, São Vicente, Guarujá e Cubatão, sem prazo informado para o fim da interrupção.",
   "titulo": "Captação da ETA Cubatão é interrompida e afeta abastecimento na Baixada Santista",
   "primeiro_visto_em": "2026-12-26T20:30:06-03:00",
-  "atualizado_em": "2026-12-27T07:34:15-03:00",
+  "atualizado_em": "2026-12-27T10:04:08-03:00",
   "fontes": [
    {
     "id": "344b4b5118ae",
@@ -40693,6 +40572,28 @@
     "publicado_rss": "2026-12-27T09:00:00+00:00",
     "visto_em": "2026-12-27T07:00:07-03:00",
     "evidencia": "Dois menores, de 7 e 17 anos, morreram após se afogarem na região da barragem da Rua Elias Zarzur, em uma área rural de Cubatão, neste sábado (26).",
+    "tem_texto": true
+   },
+   {
+    "id": "60f9cf0ac4fb",
+    "titulo": "SP: jovens são encontrados mortos após se afogarem em barragem em Cubatão; abastecimento de água foi afetado",
+    "veiculo": "CNN Brasil",
+    "site": "https://www.cnnbrasil.com.br",
+    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sp-jovens-sao-encontrados-mortos-apos-se-afogarem-em-barragem-em-cubatao-abastecimento-de-agua-foi-afetado/",
+    "publicado_rss": "2026-12-27T12:47:19+00:00",
+    "visto_em": "2026-12-27T10:00:06-03:00",
+    "evidencia": "Os corpos de um menino de 7 anos e de um adolescente de 17 foram localizados sem vida, neste sábado (26), após eles se afogarem e desaparecerem na Barragem Subálvea de Cubatão, na Baixada Santista.",
+    "tem_texto": true
+   },
+   {
+    "id": "dbf13016e051",
+    "titulo": "Afogamentos em Cubatão afetam abastecimento de água na Baixada Santista",
+    "veiculo": "Portal Tela",
+    "site": "https://www.portaltela.com",
+    "url": "https://www.portaltela.com/brasil/2026/12/27/afogamentos-em-cubatao-afetam-abastecimento-de-agua-na-baixada-santista/",
+    "publicado_rss": "2026-12-27T12:49:10+00:00",
+    "visto_em": "2026-12-27T10:00:06-03:00",
+    "evidencia": "O abastecimento de água em quatro cidades da Baixada Santista foi afetado após um acidente que deixou dois mortos em uma barragem do Rio Cubatão, na tarde deste sábado (26).",
     "tem_texto": true
    }
   ],
@@ -41603,6 +41504,110 @@
    "publicar": true,
    "motivo": "O texto relata fatos reais e recentes no Brasil: rompimento de adutora em São Sebastião (AL) em 27/12, com abastecimento comprometido e conserto previsto até as 18h, e oscilações em Arapiraca, Craíbas e Igaci após manutenção emergencial na captação de Traipu. Não é o mesmo evento dos publicados (estiagem geral em 17/12 e vazamento no Sistema Carangueja em Palmeira dos Índios). O impacto é de município inteiro, mas de curta duração, e a notícia não diz que a falta de água é total, então gravidade 3.",
    "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "63732a232b46",
+  "chave": "agua|3548906",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "São Carlos",
+  "uf": "SP",
+  "cod_ibge": "3548906",
+  "lat": -21.9189,
+  "lon": -47.8672,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-27",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "O prefeito de São Carlos afirmou que vários bairros, entre eles Antenor Garcia, Cidade Aracy e Santa Felícia, enfrentam desabastecimento por causa da alta demanda na onda de calor. A prefeitura mobilizou caminhões-pipa, sem informar quantidade nem prazo para normalizar o abastecimento.",
+  "titulo": "Falta de água atinge diversos bairros de São Carlos (SP) em onda de calor",
+  "primeiro_visto_em": "2026-12-27T10:00:06-03:00",
+  "atualizado_em": "2026-12-27T10:03:45-03:00",
+  "fontes": [
+   {
+    "id": "af51c6489d8e",
+    "titulo": "Falta de água em São Carlos: Netto Donato anuncia caminhões-pipa e pede economia",
+    "veiculo": "Região em Destake",
+    "site": "https://regiaoemdestake.com.br",
+    "url": "https://regiaoemdestake.com.br/falta-de-agua-sao-carlos-netto-donato-caminhoes-pipa/",
+    "publicado_rss": "2026-12-27T13:00:31+00:00",
+    "visto_em": "2026-12-27T10:00:06-03:00",
+    "evidencia": "O prefeito reconheceu que diversos pontos da cidade enfrentam dificuldades no fornecimento de água e destacou o trabalho das equipes do Serviço Autônomo de Água e Esgoto (SAAE).",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-27T10:05:01-03:00",
+   "publicar": true,
+   "motivo": "O texto relata falta de água em curso em vários bairros de São Carlos (SP), em 27/12/2026, com mobilização de caminhões-pipa pela prefeitura. Não há colapso do abastecimento da cidade inteira nem racionamento formal, então a gravidade fica em 3. Não é o mesmo evento de nenhum já publicado: Ibaté, Cosmópolis e Botucatu são outros municípios.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "bb82f4ed3ffb",
+  "chave": "agua|2905701",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Camaçari",
+  "uf": "BA",
+  "cod_ibge": "2905701",
+  "lat": -12.666,
+  "lon": -38.2063,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-24",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Moradores do loteamento Las Palmas, em Abrantes, relatam falta de água há mais de 20 dias, com torneiras secas, e há relatos semelhantes em Arembepe. Vídeos mostram água marrom fornecida por carro-pipa, e a Embasa ainda não explicou as causas.",
+  "titulo": "Falta de água atinge Abrantes e Arembepe, na orla de Camaçari (BA)",
+  "primeiro_visto_em": "2026-12-27T10:00:06-03:00",
+  "atualizado_em": "2026-12-27T10:03:52-03:00",
+  "fontes": [
+   {
+    "id": "fb09a68a387b",
+    "titulo": "Falta de água castiga moradores de Abrantes e da orla de Camaçari; Embasa precisa dar explicações",
+    "veiculo": "Portal Abrantes",
+    "site": "https://www.portalabrantes.com.br",
+    "url": "https://www.portalabrantes.com.br/noticia/50565-falta-de-agua-castiga-moradores-de-abrantes-e-da-orla-de-camacari-embasa-precisa-dar-explicacoes",
+    "publicado_rss": "2026-12-27T12:11:00+00:00",
+    "visto_em": "2026-12-27T10:00:06-03:00",
+    "evidencia": "No loteamento Las Palmas, em Abrantes, moradores relatam problemas no abastecimento há mais de 20 dias.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-27T10:05:01-03:00",
+   "publicar": true,
+   "motivo": "O texto relata falta de água em curso há mais de 20 dias em Abrantes (loteamento Las Palmas) e relatos em Arembepe, na orla de Camaçari (BA), com carro-pipa de água marrom, nos últimos dias. O impacto é em localidades inteiras, não em uma rua, mas a fonte é única (um portal local) e a Embasa ainda não se manifestou. Por isso a gravidade fica em 3, abaixo dos 4 do primeiro leitor, pois não há racionamento oficial nem colapso de cidade inteira.",
+   "gravidade_primeiro_leitor": 4
   }
  }
 ]
