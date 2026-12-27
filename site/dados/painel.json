@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T09:04:54-03:00",
+ "gerado_em": "2026-12-27T09:35:12-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,551 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "0d14d9d357ee",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "MS chega a 43 municípios em emergência ou calamidade após temporais",
+   "resumo": "Com o decreto de Laguna Carapã em 23/12, 43 dos 79 municípios de MS estão em emergência ou calamidade, e há duas pessoas desaparecidas por alagamentos e enxurradas, em Dourados e Fátima do Sul. Em Bela Vista, o Rio Apa subiu de 5,5 m para 11 m em 15 dias, com 70 desabrigados, 212 desalojados e cerca de 5,4 mil pessoas sem água potável; há 47 pontos de interdição nas rodovias.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Mato Grosso do Sul",
+   "uf": "MS",
+   "cod_ibge": null,
+   "lat": -21.1878,
+   "lon": -54.4729,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Rio Apa",
+   "data_evento": "2026-12-23",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 2,
+    "desabrigados_ou_desalojados": 282,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-23T20:00:08-03:00",
+   "atualizado_em": "2026-12-27T09:33:52-03:00",
+   "outros_locais": [
+    "Miranda"
+   ],
+   "n_fontes": 7,
+   "n_veiculos": 6,
+   "fonte_unica": false,
+   "com_evidencia": 7,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Governo de MS mantém assistência a 43 municípios afetados pelas chuvas",
+     "veiculo": "Jornal Notícias do Estado",
+     "url": "https://jnediario.com.br/governo-de-ms-mantem-assistencia-a-43-municipios-afetados-pelas-chuvas/",
+     "publicado_rss": "2026-12-27T12:12:04+00:00",
+     "visto_em": "2026-12-27T09:30:07-03:00",
+     "evidencia": "Miranda teve reconhecido estado de calamidade pública."
+    },
+    {
+     "titulo": "MS tem 43 cidades em emergência após chuvas e rodovias bloqueadas",
+     "veiculo": "Portal iG",
+     "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-27/mato-grosso-do-sul-tem-43-cidades-em-emergencia-apos-chuvas.html",
+     "publicado_rss": "2026-12-27T11:18:00+00:00",
+     "visto_em": "2026-12-27T08:30:06-03:00",
+     "evidencia": "Do total, 42 cidades estão em situação de emergência e Miranda decretou estado de calamidade pública."
+    },
+    {
+     "titulo": "Chuvas: MS tem 43 municípios em emergência ou calamidade e mais de 400 pessoas resgatadas",
+     "veiculo": "Jornal da Nova",
+     "url": "https://jornaldanova.com.br/noticia/477686/chuvas-ms-tem-43-municipios-em-emergencia-ou-calamidade-e-mais-de-400-pessoas-resgatadas",
+     "publicado_rss": "2026-12-27T10:34:00+00:00",
+     "visto_em": "2026-12-27T08:00:06-03:00",
+     "evidencia": "Desse total, 42 estão em situação de emergência, enquanto Miranda decretou estado de calamidade pública."
+    },
+    {
+     "titulo": "Novas chuvas deixam 43 municípios em emergência ou calamidade",
+     "veiculo": "REDE JOTA FM",
+     "url": "https://www.radiojotafm.com.br/geral/2026/12/27/novas-chuvas-deixam-43-municipios-em-emergencia-ou-calamidade.html",
+     "publicado_rss": "2026-12-27T09:04:53+00:00",
+     "visto_em": "2026-12-27T07:00:07-03:00",
+     "evidencia": "Desse total, 42 cidades estão em situação de emergência e Miranda decretou estado de calamidade pública."
+    },
+    {
+     "titulo": "Mato Grosso do Sul tem 43 municípios em emergência após temporais",
+     "veiculo": "REDE JOTA FM",
+     "url": "https://www.radiojotafm.com.br/aparecida-do-taboado/2026/12/25/mato-grosso-do-sul-tem-43-municipios-em-emergencia-apos-temporais.html",
+     "publicado_rss": "2026-12-25T11:34:37+00:00",
+     "visto_em": "2026-12-25T09:00:21-03:00",
+     "evidencia": "nesta quarta-feira havia duas pessoas desaparecidas, uma em Dourados e outra em Fátima do Sul"
+    },
+    {
+     "titulo": "Miranda atualiza decreto de emergência por causa das chuvas",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/miranda-atualiza-decreto-situacao-emergencia-chuvas-decreto-4837/",
+     "publicado_rss": "2026-12-24T11:42:58+00:00",
+     "visto_em": "2026-12-24T09:00:10-03:00",
+     "evidencia": "O prefeito de Miranda, Fábio Florença, assinou na quarta-feira (23) o Decreto nº 4.837/2026, que declara situação de emergência nas áreas urbanas e rurais do município atingidas por chuvas, alagamentos e enxurradas registrados em dezembro."
+    },
+    {
+     "titulo": "Mato Grosso do Sul tem 43 municípios em situação de emergência após alagamentos",
+     "veiculo": "Jornaldiadia",
+     "url": "https://jornaldiadia.com.br/mato-grosso-do-sul-tem-43-municipios-em-situacao-de-emergencia-apos-alagamentos/",
+     "publicado_rss": "2026-12-23T22:44:47+00:00",
+     "visto_em": "2026-12-23T20:00:08-03:00",
+     "evidencia": "Nesta quarta-feira (23), há duas pessoas desaparecidas por causa de alagamentos e enxurradas, uma em Dourados e outra em Fátima do Sul."
+    }
+   ]
+  },
+  {
+   "id": "a371b5cab038",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Enxurrada em Rosário do Sul (RS) mata professora arrastada pela correnteza",
+   "resumo": "Uma professora de 66 anos morreu após ser arrastada pela correnteza durante enxurrada em Rosário do Sul, segundo a Defesa Civil estadual. A cidade registrou 109 mm de chuva em seis horas, com alagamentos em residências e bloqueio temporário da rodovia; ainda não há levantamento das casas atingidas.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Rosário do Sul",
+   "uf": "RS",
+   "cod_ibge": "4316402",
+   "lat": -30.3259,
+   "lon": -55.113,
+   "localizacao": "município",
+   "corpo_hidrico": "arroio Itapevi",
+   "data_evento": "2026-12-25",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-25T12:30:07-03:00",
+   "atualizado_em": "2026-12-27T09:33:37-03:00",
+   "outros_locais": [],
+   "n_fontes": 40,
+   "n_veiculos": 31,
+   "fonte_unica": false,
+   "com_evidencia": 40,
+   "com_texto": 38,
+   "fontes": [
+    {
+     "titulo": "Quatro municípios do RS estão em alerta vermelho de inundação neste domingo",
+     "veiculo": "Porto Alegre 24 Horas",
+     "url": "https://poa24horas.com.br/rio-grande-do-sul/2026/12/rios-quarai-santa-maria-e-ibirapuita-seguem-acima-da-cota-de-inundacao-neste-domingo-no-rs/",
+     "publicado_rss": "2026-12-27T12:00:31+00:00",
+     "visto_em": "2026-12-27T09:30:07-03:00",
+     "evidencia": "Em todos os casos, o risco é classificado como muito alto e a orientação é evitar áreas inundáveis."
+    },
+    {
+     "titulo": "60 mil clientes ficam sem energia após temporais no RS",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovo-al.com.br/noticia/2026/12/27/60-mil-clientes-ficam-sem-energia-apos-temporais-no-rs",
+     "publicado_rss": "2026-12-27T10:12:04+00:00",
+     "visto_em": "2026-12-27T07:30:06-03:00",
+     "evidencia": "Em Quaraí, o aumento do nível do Rio Quaraí obrigou cerca de mil pessoas a deixar suas casas."
+    },
+    {
+     "titulo": "\"Não é fácil\", lamenta marido de professora morta arrastada por enxurrada em Rosário do Sul",
+     "veiculo": "GZH",
+     "url": "https://gauchazh.clicrbs.com.br/geral/noticia/2026/12/nao-e-facil-lamenta-marido-de-professora-morta-arrastada-por-enxurrada-em-rosario-do-sul-cmy4xm7dn01mc017mxvo7g7px.html",
+     "publicado_rss": "2026-12-26T21:41:24+00:00",
+     "visto_em": "2026-12-26T19:00:08-03:00",
+     "evidencia": "Ela foi resgatada, levada ao hospital, mas não resistiu e morreu nesta sexta-feira (25)."
+    },
+    {
+     "titulo": "» Rosário do Sul enfrenta cenário de destruição após fortes chuvas; município decreta situação de emergência",
+     "veiculo": "Jornal A Plateia",
+     "url": "https://www.aplateia.com.br/2026/12/rosario-do-sul-enfrenta-cenario-de-destruicao-apos-fortes-chuvas-municipio-decreta-situacao-de-emergencia/",
+     "publicado_rss": "2026-12-26T20:59:00+00:00",
+     "visto_em": "2026-12-26T18:00:06-03:00",
+     "evidencia": "A tragédia também deixou uma vítima fatal."
+    },
+    {
+     "titulo": "Temporais no RS deixam uma morta em Rosário do Sul e 400 fora de casa na cheia do rio Quaraí",
+     "veiculo": "PIRANOT",
+     "url": "https://www.piranot.com.br/2026/12/26/noticias/meio-ambiente/amalia-goncalves-pacheco-morre-enxurrada-rosario-sul/",
+     "publicado_rss": "2026-12-26T17:30:09+00:00",
+     "visto_em": "2026-12-26T15:00:07-03:00",
+     "evidencia": "A enxurrada em Rosário do Sul, na região central gaúcha, matou na sexta-feira (25) uma professora que tinha 66 anos, levada pela correnteza."
+    },
+    {
+     "titulo": "Professora morre após ser arrastada por correnteza durante temporal",
+     "veiculo": "Agora1",
+     "url": "https://agora1.info/geral/professora-morre-apos-ser-arrastada-por-correnteza-durante-temporal",
+     "publicado_rss": "2026-12-26T17:23:17+00:00",
+     "visto_em": "2026-12-26T14:30:08-03:00",
+     "evidencia": "Uma mulher morreu após ser arrastada pela correnteza em Rosário do Sul, na Fronteira Oeste do Rio Grande do Sul, nessa sexta-feira (25)."
+    },
+    {
+     "titulo": "Professora morre arrastada por enxurrada durante temporal",
+     "veiculo": "Massa.com.br",
+     "url": "https://massa.com.br/seguranca/amalia-goncalves-pacheco/",
+     "publicado_rss": "2026-12-26T17:24:00+00:00",
+     "visto_em": "2026-12-26T14:30:08-03:00",
+     "evidencia": "Uma professora de 66 anos morreu após ser arrastada pela força da correnteza em Rosário do Sul, na Fronteira Oeste do Rio Grande do Sul, nesta sexta-feira (25)."
+    },
+    {
+     "titulo": "Chuvas fortes atingem o Rio Grande do Sul e deixam desabrigados",
+     "veiculo": "O Republicano",
+     "url": "https://www.orepublicano.com.br/noticias/10689/chuvas-fortes-atingem-o-rio-grande-do-sul-e-deixam-desabrigados",
+     "publicado_rss": "2026-12-26T15:03:47+00:00",
+     "visto_em": "2026-12-26T14:00:06-03:00",
+     "evidencia": "A professora municipal Amália Gonçalves Pacheco, de 66 anos, morreu nesta sexta-feira (25) após ser arrastada pela correnteza durante uma enxurrada provocada pelas fortes chuvas em Rosário do Sul, na Fronteira Oeste do Rio Grande do Sul."
+    },
+    {
+     "titulo": "Temporais afetam 21.385 pessoas em 51 municípios do Rio Grande do Sul",
+     "veiculo": "Acontece no RS",
+     "url": "https://www.acontecenors.com.br/noticia/236229/temporais-afetam-21-385-pessoas-em-51-municipios-do-rio-grande-do-sul",
+     "publicado_rss": "2026-12-26T16:18:00+00:00",
+     "visto_em": "2026-12-26T13:30:06-03:00",
+     "evidencia": "A vítima fatal é uma professora de 66 anos, arrastada pela correnteza em Rosário do Sul."
+    },
+    {
+     "titulo": "VÍDEO: nuvem-prateleira volta a aparecer em Rosário do Sul após chuva deixar uma morte e 1,5 mil casas alagadas",
+     "veiculo": "Bei Notícias",
+     "url": "http://bei.net.br/plantao/video-nuvem-prateleira-volta-a-aparecer-em-rosario-do-sul-apos-chuva-deixar-uma-morte-e-1-5-mil-casas-alagadas.30901819",
+     "publicado_rss": "2026-12-26T14:18:00+00:00",
+     "visto_em": "2026-12-26T12:00:06-03:00",
+     "evidencia": "após o município enfrentar uma enxurrada que deixou uma morte e 1,5 mil casas alagadas"
+    },
+    {
+     "titulo": "Cheia do Rio Santa Maria mobiliza equipes e deixa quatro famílias desalojadas em Rosário do Sul",
+     "veiculo": "Portal de Camaquã",
+     "url": "https://www.portaldecamaqua.com.br/noticias/115741/cheia-do-rio-santa-maria-mobiliza-equipes-e-deixa-quatro-familias-desalojadas-em-rosario-do-sul.html",
+     "publicado_rss": "2026-12-26T14:40:50+00:00",
+     "visto_em": "2026-12-26T12:00:06-03:00",
+     "evidencia": "A cheia do Rio Santa Maria provocou a retirada de quatro famílias de suas residências no bairro Progresso, em Rosário do Sul, na manhã deste sábado, dia 26 de dezembro de 2026."
+    },
+    {
+     "titulo": "Rio Grande do Sul terá mais chuva neste sábado após temporais e alagamentos; veja áreas de risco",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/26/rio-grande-do-sul-mais-chuva-temporais/",
+     "publicado_rss": "2026-12-26T12:30:02+00:00",
+     "visto_em": "2026-12-26T10:00:07-03:00",
+     "evidencia": "causou a morte de uma mulher em Rosário do Sul"
+    },
+    {
+     "titulo": "Temporais deixam um morto e afetam mais de 21 mil pessoas no RS",
+     "veiculo": "Sul 21",
+     "url": "https://sul21.com.br/noticias/geral/2026/12/temporais-deixam-um-morto-e-afetam-mais-de-21-mil-pessoas-no-rs/",
+     "publicado_rss": "2026-12-26T12:38:00+00:00",
+     "visto_em": "2026-12-26T10:00:07-03:00",
+     "evidencia": "Os temporais que atingem o Rio Grande do Sul desde o dia 20 de dezembro deixaram uma pessoa morta e duas feridas."
+    },
+    {
+     "titulo": "Professora de 66 anos morre arrastada pela correnteza",
+     "veiculo": "NP Expresso",
+     "url": "https://npexpresso.com.br/geral/professora-de-66-anos-morre-arrastada-pela-correnteza",
+     "publicado_rss": "2026-12-26T12:54:54+00:00",
+     "visto_em": "2026-12-26T10:00:07-03:00",
+     "evidencia": "A professora Amália Gonçalves Pacheco, de 66 anos, morreu após ser arrastada pela correnteza durante a enxurrada que atingiu o município nesta sexta (25)."
+    },
+    {
+     "titulo": "VÍDEO: Nova nuvem prateleira é registrada no RS; temporais podem ter ventos de até 100 km/h neste sábado",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/26/nova-nuvem-prateleira-alerta-temporal.ghtml",
+     "publicado_rss": "2026-12-26T11:48:43+00:00",
+     "visto_em": "2026-12-26T09:30:06-03:00",
+     "evidencia": "Em Rosário do Sul, uma mulher morreu após ser arrastada pela força da água."
+    },
+    {
+     "titulo": "Brasil - Professora morre após ser arrastada por correnteza durante temporal no RS",
+     "veiculo": "Portal Guaíra",
+     "url": "https://portalguaira.com/brasil-professora-morre-apos-ser-arrastada-por-correnteza-durante-temporal-no-rs",
+     "publicado_rss": "2026-12-26T12:00:00+00:00",
+     "visto_em": "2026-12-26T09:30:06-03:00",
+     "evidencia": "Professora morre após ser arrastada por correnteza durante temporal no RS"
+    },
+    {
+     "titulo": "Após nuvem prateleira, temporal com morte e alagamentos, RS deve ter mais chuva neste sábado",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/26/rs-deve-ter-mais-chuva-neste-sabado.ghtml",
+     "publicado_rss": "2026-12-26T03:00:00+00:00",
+     "visto_em": "2026-12-26T07:00:07-03:00",
+     "evidencia": "Uma pessoa morreu em decorrência do temporal que deixou diversos pontos de alagamento em Rosário do Sul (RS)"
+    },
+    {
+     "titulo": "Temporais provocam morte, alagamentos e deixam milhares sem luz no Rio Grande do Sul",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/jornal-da-globo/video/temporais-provocam-morte-alagamentos-e-deixam-milhares-sem-luz-no-rio-grande-do-sul-15364308.ghtml",
+     "publicado_rss": "2026-12-26T04:05:28+00:00",
+     "visto_em": "2026-12-26T07:00:07-03:00",
+     "evidencia": "Temporais provocam morte, alagamentos e deixam milhares sem luz no Rio Grande do Sul"
+    },
+    {
+     "titulo": "Rosário do Sul decreta situação de emergência após temporal que atingiu 6 mil pessoas e deixou uma vítima fatal",
+     "veiculo": "Coluna Ponto de Vista",
+     "url": "https://www.colunapontodevista.com/2026/12/rosario-do-sul-decreta-situacao-de.html",
+     "publicado_rss": "2026-12-26T01:49:00+00:00",
+     "visto_em": "2026-12-25T23:30:06-03:00",
+     "evidencia": "Temporal deixou uma vítima fatal"
+    },
+    {
+     "titulo": "Enxurrada no Interior e afogamento no Litoral causam duas mortes no RS durante o feriado de Natal",
+     "veiculo": "Rádio Pampa",
+     "url": "https://www.radiopampa.com.br/enxurrada-no-interior-e-afogamento-no-litoral-causam-duas-mortes-no-rs-durante-o-feriado-de-natal-2/",
+     "publicado_rss": "2026-12-26T01:32:05+00:00",
+     "visto_em": "2026-12-25T23:00:06-03:00",
+     "evidencia": "As vítimas são uma idosa de 66 anos, arrastada por enxurrada no município de Rosário do Sul"
+    },
+    {
+     "titulo": "Temporal no RS mata professora de 66 anos arrastada por correnteza",
+     "veiculo": "O Cafezinho",
+     "url": "https://www.ocafezinho.com/2026-12-25/temporal-no-rs-mata-professora-de-66-anos-arrastada-por-correnteza/",
+     "publicado_rss": "2026-12-26T01:20:00+00:00",
+     "visto_em": "2026-12-25T22:30:06-03:00",
+     "evidencia": "Uma mulher de 66 anos morreu em decorrência dos fortes temporais que atingem o Rio Grande do Sul nesta sexta-feira (25), de Natal."
+    },
+    {
+     "titulo": "No Rio Grande do Sul, impactos dos temporais vão da produção agrícola ao Natal das famílias",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/no-rio-grande-do-sul-impactos-dos-temporais-vao-da-producao-agricola-ao-natal-das-familias.ghtml",
+     "publicado_rss": "2026-12-26T00:04:05+00:00",
+     "visto_em": "2026-12-25T22:00:05-03:00",
+     "evidencia": "Em Rosário do Sul, na fronteira oeste, uma professora de 66 anos morreu depois de ser arrastada pela enxurrada."
+    },
+    {
+     "titulo": "Com o maior volume de chuva registrado no Estado, Rosário do Sul decreta situação de emergência",
+     "veiculo": "GZH",
+     "url": "https://gauchazh.clicrbs.com.br/geral/noticia/2026/12/com-o-maior-volume-de-chuva-registrado-no-estado-rosario-do-sul-decreta-situacao-de-emergencia-cmy3m6vx001iy017m97hndslw.html",
+     "publicado_rss": "2026-12-25T23:37:30+00:00",
+     "visto_em": "2026-12-25T21:00:07-03:00",
+     "evidencia": "Na manhã desta sexta-feira (25), uma idosa morreu arrastada pela água."
+    },
+    {
+     "titulo": "Fronteira Hoje: Natal tem morte em Rosário do Sul, enchente em Quaraí e Ibirapuitã em elevação",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/fronteira-hoje-natal-tem-morte-em-rosario-do-sul-enchente-em-quarai-e-ibirapuita-em-elevacao/",
+     "publicado_rss": "2026-12-25T23:28:36+00:00",
+     "visto_em": "2026-12-25T20:30:07-03:00",
+     "evidencia": "A professora Amália Gonçalves Pacheco, de 66 anos, morreu nesta sexta-feira (25), após ser arrastada pela correnteza durante as fortes chuvas que atingiram Rosário do Sul."
+    },
+    {
+     "titulo": "Temporais afetam 14,7 mil pessoas no RS e deixam uma morte",
+     "veiculo": "Blog do Esmael",
+     "url": "https://www.esmaelmorais.com.br/temporais-rs-morte-rosario-do-sul-14-mil-afetados/",
+     "publicado_rss": "2026-12-25T23:21:37+00:00",
+     "visto_em": "2026-12-25T20:30:07-03:00",
+     "evidencia": "Uma mulher de 66 anos morreu em 25 de dezembro de 2026 ao ser arrastada pela correnteza em Rosário do Sul, na Fronteira Oeste do Rio Grande do Sul."
+    },
+    {
+     "titulo": "Professora de 66 anos morre após ser arrastada por correnteza durante fortes chuvas",
+     "veiculo": "Maringa FM",
+     "url": "https://maringafm.com.br/noticia/professora-de-66-anos-morre-apos-ser-arrastada-por-correnteza-durante-fortes-chuvas",
+     "publicado_rss": "2026-12-25T22:47:09+00:00",
+     "visto_em": "2026-12-25T20:00:05-03:00",
+     "evidencia": "Uma professora de 66 anos morreu após ser arrastada pela correnteza durante as fortes chuvas que atingiram o município de Rosário do Sul, no Rio Grande do Sul."
+    },
+    {
+     "titulo": "Mulher morre após ser arrastada por correnteza durante fortes chuvas no Rio Grande do Sul",
+     "veiculo": "Jornal de Brasília",
+     "url": "https://jornaldebrasilia.com.br/noticias/brasil/mulher-morre-apos-ser-arrastada-por-correnteza-durante-fortes-chuvas-no-rio-grande-do-sul/",
+     "publicado_rss": "2026-12-25T22:25:11+00:00",
+     "visto_em": "2026-12-25T19:30:08-03:00",
+     "evidencia": "Uma mulher de 66 anos morreu após ser arrastada nesta quinta-feira (25) por correnteza no município de Rosário do Sul (RS), a cerca de 390 km de Porto Alegre."
+    },
+    {
+     "titulo": "Temporais no Natal causam morte, deixam feridos e espalham danos em 44 cidades no RS",
+     "veiculo": "O Liberal",
+     "url": "https://www.oliberal.com/variedades/temporais-no-natal-causam-morte-deixam-feridos-e-espalham-danos-em-44-cidades-no-rs-1.1207353",
+     "publicado_rss": "2026-12-25T22:19:35+00:00",
+     "visto_em": "2026-12-25T19:30:08-03:00",
+     "evidencia": "A morte foi registrada em Rosário do Sul, onde uma mulher de 66 anos foi arrastada pela força da enxurrada."
+    },
+    {
+     "titulo": "Professora morre arrastada por correnteza em temporal no RS",
+     "veiculo": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/rs/rosario-do-sul/infra/noticia/2026/12/25/professora-morre-arrastada-correnteza-temporal-rs",
+     "publicado_rss": "2026-12-25T21:55:00+00:00",
+     "visto_em": "2026-12-25T19:00:08-03:00",
+     "evidencia": "Segundo o Corpo de Bombeiros, ela caiu em um bueiro na Rua General Osório, levada pela força das águas."
+    },
+    {
+     "titulo": "Temporais provocam estragos no RS e causam morte em Rosário do Sul",
+     "veiculo": "Sul 21",
+     "url": "https://sul21.com.br/noticias/geral/2026/12/temporal-provoca-estragos-no-rs-e-mulher-morre-arrastada-pela-correnteza/",
+     "publicado_rss": "2026-12-25T21:07:00+00:00",
+     "visto_em": "2026-12-25T18:30:06-03:00",
+     "evidencia": "Em Rosário do Sul, uma mulher de 66 anos morreu após ser arrastada pela correnteza."
+    },
+    {
+     "titulo": "Notícias - Últimas - Professora de 66 anos morre após ser arrastada por correnteza durante enxurrada no RS",
+     "veiculo": "PORTAL FARRAPO",
+     "url": "https://farrapo.com.br/noticias-detalhe/9/a-ltimas/38345/professora-de-66-anos-morre-apos-ser-arrastada-por-correnteza-durante-enxurrada-no-rs.html",
+     "publicado_rss": "2026-12-25T20:51:29+00:00",
+     "visto_em": "2026-12-25T18:30:06-03:00",
+     "evidencia": "Uma professora de 66 anos morreu nesta sexta-feira (25), após ser arrastada pela correnteza durante a enxurrada que atingiu o município de Rosário do Sul, na região central do Rio Grande do Sul."
+    },
+    {
+     "titulo": "Professora morre após ser arrastada por enxurrada durante temporal em Rosário do Sul",
+     "veiculo": "Portal de Camaquã",
+     "url": "https://www.portaldecamaqua.com.br/noticias/115712/professora-morre-apos-ser-arrastada-por-enxurrada-durante-temporal-em-rosario-do-sul.html",
+     "publicado_rss": "2026-12-25T21:11:54+00:00",
+     "visto_em": "2026-12-25T18:30:06-03:00",
+     "evidencia": "A educadora tinha 66 anos e foi encontrada em um bueiro na Rua General Osório, depois de ser levada pela força da água."
+    },
+    {
+     "titulo": "Chuva: professora de 66 anos morre após ser arrastada pela correnteza no RS",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/chuva-professora-de-66-anos-morre-apos-ser-arrastada-pela-correnteza-no-rs",
+     "publicado_rss": "2026-12-25T21:18:00+00:00",
+     "visto_em": "2026-12-25T18:30:06-03:00",
+     "evidencia": "Uma professora de 66 anos morreu nesta sexta-feira (25/12) após ser arrastada pela correnteza em meio às fortes chuvas que atingiram o município de Rosário do Sul (RS)."
+    },
+    {
+     "titulo": "Professora de 66 anos morre após ser arrastada pela correnteza durante temporal em Rosário do Sul",
+     "veiculo": "Bei Notícias",
+     "url": "http://bei.net.br/plantao/professora-de-66-anos-morre-apos-ser-arrastada-pela-correnteza-durante-temporal-em-rosario-do-sul.30901807",
+     "publicado_rss": "2026-12-25T19:15:00+00:00",
+     "visto_em": "2026-12-25T17:00:06-03:00",
+     "evidencia": "Uma mulher de 66 anos morreu nesta sexta-feira (25), em Rosário do Sul, após ser arrastada pela correnteza durante os alagamentos provocados pelas fortes chuvas que atingiram o município."
+    },
+    {
+     "titulo": "Professora morre após ser arrastada por correnteza durante temporal no RS",
+     "veiculo": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/professora-morre-apos-ser-arrastada-por-correnteza-durante-temporal-no-rs",
+     "publicado_rss": "2026-12-25T19:53:40+00:00",
+     "visto_em": "2026-12-25T17:00:06-03:00",
+     "evidencia": "Uma mulher de 66 anos morreu após ser arrastada pela correnteza em Rosário do Sul, na Fronteira Oeste do Rio Grande do Sul, nesta sexta-feira (25)."
+    },
+    {
+     "titulo": "Professora morre após ser arrastada por enxurrada em Rosário do Sul",
+     "veiculo": "boca.com.br",
+     "url": "https://boca.com.br/brasil/professora-morre-enxurrada-rosario-do-sul",
+     "publicado_rss": "2026-12-25T19:33:30+00:00",
+     "visto_em": "2026-12-25T17:00:06-03:00",
+     "evidencia": "Uma professora de 66 anos faleceu nesta sexta-feira (25) em decorrência de uma enxurrada que atingiu Rosário do Sul, no Rio Grande do Sul."
+    },
+    {
+     "titulo": "Professora de 66 anos morre após ser arrastada por correnteza durante enxurrada no RS",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/professora-de-66-anos-morre-apos-ser-arrastada-por-correnteza-durante-enxurrada-no-rs/",
+     "publicado_rss": "2026-12-25T19:16:48+00:00",
+     "visto_em": "2026-12-25T16:30:10-03:00",
+     "evidencia": "Uma professora de 66 anos morreu nesta sexta-feira (25), após ser arrastada pela correnteza durante a enxurrada que atingiu o município de Rosário do Sul, na região central do Rio Grande do Sul."
+    },
+    {
+     "titulo": "Rosário do Sul registra 109 milímetros de chuva em seis horas e enfrenta alagamentos",
+     "veiculo": "Bei Notícias",
+     "url": "http://bei.net.br/plantao/rosario-do-sul-registra-109-milimetros-de-chuva-em-seis-horas-e-enfrenta-alagamentos.30901804",
+     "publicado_rss": "2026-12-25T18:18:00+00:00",
+     "visto_em": "2026-12-25T15:30:08-03:00",
+     "evidencia": "O volume colocou o município no topo do ranking de precipitação divulgado pela Defesa Civil do Rio Grande do Sul no início da tarde."
+    },
+    {
+     "titulo": "Defesa Civil emite alertas de alto risco para temporais em Rosário do Sul e Santa Maria",
+     "veiculo": "GZH",
+     "url": "https://gauchazh.clicrbs.com.br/ambiente/noticia/2026/12/defesa-civil-emite-alertas-de-alto-risco-para-temporais-em-rosario-do-sul-e-santa-maria-cmy39bowr01g0012v5plc50xy.html",
+     "publicado_rss": "2026-12-25T17:31:46+00:00",
+     "visto_em": "2026-12-25T15:00:07-03:00",
+     "evidencia": "O alerta de Rosário do Sul abrange, além de alagamentos, cheias em arroios, com orientação para evacuação das áreas indundáveis."
+    },
+    {
+     "titulo": "Alagamentos afetam duas rodovias federais na Fronteira Oeste do RS; confira",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/alagamentos-afetam-duas-rodovias-federais-na-fronteira-oeste-do-rs-confira-1.1775664",
+     "publicado_rss": "2026-12-25T15:09:56+00:00",
+     "visto_em": "2026-12-25T12:30:07-03:00",
+     "evidencia": "Em Rosário do Sul, a BR-158 está totalmente interditada no km 475 por causa da chuva."
+    }
+   ]
+  },
+  {
+   "id": "1493125752c5",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Enchente no RS afeta 51 municípios; rios Quaraí e Santa Maria transbordam",
+   "resumo": "Balanço da Defesa Civil estadual aponta 21.385 pessoas afetadas em 51 municípios, 48 desabrigadas e 449 desalojadas, além de uma morte em Rosário do Sul. Os rios Quaraí e Santa Maria transbordaram, e Dom Pedrito e Quaraí estão sob alerta vermelho de inundação.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Dom Pedrito",
+   "uf": "RS",
+   "cod_ibge": "4306601",
+   "lat": -31.0571,
+   "lon": -54.6651,
+   "localizacao": "município",
+   "corpo_hidrico": "rio Santa Maria",
+   "data_evento": "2026-12-26",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 497,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "inundacao",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-26T13:00:05-03:00",
+   "atualizado_em": "2026-12-27T09:33:21-03:00",
+   "outros_locais": [
+    "Passo Fundo"
+   ],
+   "n_fontes": 6,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 6,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Mulher morre após ser atingida por árvore durante vendaval em Passo Fundo",
+     "veiculo": "Leouve",
+     "url": "https://leouve.com.br/plantao/eventos-climaticos/mulher-morre-apos-ser-atingida-por-arvore-durante-vendaval-em-passo-fundo/",
+     "publicado_rss": "2026-12-27T12:09:38+00:00",
+     "visto_em": "2026-12-27T09:30:07-03:00",
+     "evidencia": "A queda de uma árvore matou uma mulher de 62 anos em Passo Fundo, na tarde do último sábado (26)."
+    },
+    {
+     "titulo": "Após deixar dois mortos, chuva começa a se afastar, mas RS ainda tem chance de temporais neste domingo",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/27/chuva-comeca-a-se-afastar-mas-rs-ainda-tem-chance-de-temporais-domingo.ghtml",
+     "publicado_rss": "2026-12-27T03:00:00+00:00",
+     "visto_em": "2026-12-27T07:00:07-03:00",
+     "evidencia": "O Rio Grande do Sul registrou dois óbitos em decorrência de tempestades no Feriado de Natal."
+    },
+    {
+     "titulo": "Vendaval mata mulher de 62 anos em temporal no Rio Grande do Sul",
+     "veiculo": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/rs/passo-fundo/infra/noticia/2026/12/26/vendaval-mata-mulher-62-anos-temporal-rio-grande-sul",
+     "publicado_rss": "2026-12-27T00:29:00+00:00",
+     "visto_em": "2026-12-26T22:00:06-03:00",
+     "evidencia": "Uma mulher de 62 anos morreu no sábado (26 de dezembro) em Passo Fundo, no norte do Rio Grande do Sul, atingida pela queda de uma árvore durante um vendaval com chuva."
+    },
+    {
+     "titulo": "Dom Pedrito: rio tira famílias de casa",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-rbs-noticias/video/dom-pedrito-rio-tira-familias-de-casa-15365656.ghtml",
+     "publicado_rss": "2026-12-26T23:27:42+00:00",
+     "visto_em": "2026-12-26T21:30:07-03:00",
+     "evidencia": "Dom Pedrito: rio tira famílias de casa G1"
+    },
+    {
+     "titulo": "Mulher morre após queda de árvore em Passo Fundo e RS chega a duas mortes por temporais",
+     "veiculo": "Sul 21",
+     "url": "https://sul21.com.br/noticias/geral/2026/12/mulher-morre-apos-queda-de-arvore-em-passo-fundo-e-rs-chega-a-duas-mortes-por-temporais/",
+     "publicado_rss": "2026-12-26T21:54:00+00:00",
+     "visto_em": "2026-12-26T19:00:08-03:00",
+     "evidencia": "Uma mulher de 62 anos morreu após ser atingida pela queda de uma árvore em Passo Fundo, no norte do Rio Grande do Sul."
+    },
+    {
+     "titulo": "Enchente no Rio Grande do Sul: rios Quaraí e Santa Maria transbordam, Dom Pedrito entra em alerta vermelho e temporais afetam 21,3 mil pessoas",
+     "veiculo": "Folha de Curitiba",
+     "url": "https://folhadecuritiba.com.br/enchente-rio-grande-do-sul-quarai-dom-pedrito/",
+     "publicado_rss": "2026-12-26T15:45:46+00:00",
+     "visto_em": "2026-12-26T13:00:05-03:00",
+     "evidencia": "O balanço estadual registra ainda uma morte: uma professora de 66 anos foi arrastada pela correnteza em Rosário do Sul."
+    }
+   ]
+  },
   {
    "id": "b8fad4b9da14",
    "secao": "desastres",
@@ -891,527 +1436,6 @@
      "publicado_rss": "2026-12-03T11:18:00+00:00",
      "visto_em": "2026-12-03T11:09:08-03:00",
      "evidencia": "Os temporais causaram alagamento em 40% da cidade, afetaram mais de 850 pessoas, com ao menos 90 famílias desalojadas e 21 pessoas acolhidas em abrigos municipais."
-    }
-   ]
-  },
-  {
-   "id": "0d14d9d357ee",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "MS chega a 43 municípios em emergência ou calamidade após temporais",
-   "resumo": "Com o decreto de Laguna Carapã em 23/12, 43 dos 79 municípios de MS estão em emergência ou calamidade, e há duas pessoas desaparecidas por alagamentos e enxurradas, em Dourados e Fátima do Sul. Em Bela Vista, o Rio Apa subiu de 5,5 m para 11 m em 15 dias, com 70 desabrigados, 212 desalojados e cerca de 5,4 mil pessoas sem água potável; há 47 pontos de interdição nas rodovias.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Mato Grosso do Sul",
-   "uf": "MS",
-   "cod_ibge": null,
-   "lat": -21.1878,
-   "lon": -54.4729,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "Rio Apa",
-   "data_evento": "2026-12-23",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 2,
-    "desabrigados_ou_desalojados": 282,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-23T20:00:08-03:00",
-   "atualizado_em": "2026-12-27T08:33:37-03:00",
-   "outros_locais": [
-    "Miranda"
-   ],
-   "n_fontes": 6,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "MS tem 43 cidades em emergência após chuvas e rodovias bloqueadas",
-     "veiculo": "Portal iG",
-     "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-27/mato-grosso-do-sul-tem-43-cidades-em-emergencia-apos-chuvas.html",
-     "publicado_rss": "2026-12-27T11:18:00+00:00",
-     "visto_em": "2026-12-27T08:30:06-03:00",
-     "evidencia": "Do total, 42 cidades estão em situação de emergência e Miranda decretou estado de calamidade pública."
-    },
-    {
-     "titulo": "Chuvas: MS tem 43 municípios em emergência ou calamidade e mais de 400 pessoas resgatadas",
-     "veiculo": "Jornal da Nova",
-     "url": "https://jornaldanova.com.br/noticia/477686/chuvas-ms-tem-43-municipios-em-emergencia-ou-calamidade-e-mais-de-400-pessoas-resgatadas",
-     "publicado_rss": "2026-12-27T10:34:00+00:00",
-     "visto_em": "2026-12-27T08:00:06-03:00",
-     "evidencia": "Desse total, 42 estão em situação de emergência, enquanto Miranda decretou estado de calamidade pública."
-    },
-    {
-     "titulo": "Novas chuvas deixam 43 municípios em emergência ou calamidade",
-     "veiculo": "REDE JOTA FM",
-     "url": "https://www.radiojotafm.com.br/geral/2026/12/27/novas-chuvas-deixam-43-municipios-em-emergencia-ou-calamidade.html",
-     "publicado_rss": "2026-12-27T09:04:53+00:00",
-     "visto_em": "2026-12-27T07:00:07-03:00",
-     "evidencia": "Desse total, 42 cidades estão em situação de emergência e Miranda decretou estado de calamidade pública."
-    },
-    {
-     "titulo": "Mato Grosso do Sul tem 43 municípios em emergência após temporais",
-     "veiculo": "REDE JOTA FM",
-     "url": "https://www.radiojotafm.com.br/aparecida-do-taboado/2026/12/25/mato-grosso-do-sul-tem-43-municipios-em-emergencia-apos-temporais.html",
-     "publicado_rss": "2026-12-25T11:34:37+00:00",
-     "visto_em": "2026-12-25T09:00:21-03:00",
-     "evidencia": "nesta quarta-feira havia duas pessoas desaparecidas, uma em Dourados e outra em Fátima do Sul"
-    },
-    {
-     "titulo": "Miranda atualiza decreto de emergência por causa das chuvas",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/miranda-atualiza-decreto-situacao-emergencia-chuvas-decreto-4837/",
-     "publicado_rss": "2026-12-24T11:42:58+00:00",
-     "visto_em": "2026-12-24T09:00:10-03:00",
-     "evidencia": "O prefeito de Miranda, Fábio Florença, assinou na quarta-feira (23) o Decreto nº 4.837/2026, que declara situação de emergência nas áreas urbanas e rurais do município atingidas por chuvas, alagamentos e enxurradas registrados em dezembro."
-    },
-    {
-     "titulo": "Mato Grosso do Sul tem 43 municípios em situação de emergência após alagamentos",
-     "veiculo": "Jornaldiadia",
-     "url": "https://jornaldiadia.com.br/mato-grosso-do-sul-tem-43-municipios-em-situacao-de-emergencia-apos-alagamentos/",
-     "publicado_rss": "2026-12-23T22:44:47+00:00",
-     "visto_em": "2026-12-23T20:00:08-03:00",
-     "evidencia": "Nesta quarta-feira (23), há duas pessoas desaparecidas por causa de alagamentos e enxurradas, uma em Dourados e outra em Fátima do Sul."
-    }
-   ]
-  },
-  {
-   "id": "a371b5cab038",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Enxurrada em Rosário do Sul (RS) mata professora arrastada pela correnteza",
-   "resumo": "Uma professora de 66 anos morreu após ser arrastada pela correnteza durante enxurrada em Rosário do Sul, segundo a Defesa Civil estadual. A cidade registrou 109 mm de chuva em seis horas, com alagamentos em residências e bloqueio temporário da rodovia; ainda não há levantamento das casas atingidas.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Rosário do Sul",
-   "uf": "RS",
-   "cod_ibge": "4316402",
-   "lat": -30.3259,
-   "lon": -55.113,
-   "localizacao": "município",
-   "corpo_hidrico": "arroio Itapevi",
-   "data_evento": "2026-12-25",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-25T12:30:07-03:00",
-   "atualizado_em": "2026-12-27T07:34:20-03:00",
-   "outros_locais": [],
-   "n_fontes": 39,
-   "n_veiculos": 30,
-   "fonte_unica": false,
-   "com_evidencia": 39,
-   "com_texto": 37,
-   "fontes": [
-    {
-     "titulo": "60 mil clientes ficam sem energia após temporais no RS",
-     "veiculo": "Correio do Povo Penedo",
-     "url": "https://correiodopovo-al.com.br/noticia/2026/12/27/60-mil-clientes-ficam-sem-energia-apos-temporais-no-rs",
-     "publicado_rss": "2026-12-27T10:12:04+00:00",
-     "visto_em": "2026-12-27T07:30:06-03:00",
-     "evidencia": "Em Quaraí, o aumento do nível do Rio Quaraí obrigou cerca de mil pessoas a deixar suas casas."
-    },
-    {
-     "titulo": "\"Não é fácil\", lamenta marido de professora morta arrastada por enxurrada em Rosário do Sul",
-     "veiculo": "GZH",
-     "url": "https://gauchazh.clicrbs.com.br/geral/noticia/2026/12/nao-e-facil-lamenta-marido-de-professora-morta-arrastada-por-enxurrada-em-rosario-do-sul-cmy4xm7dn01mc017mxvo7g7px.html",
-     "publicado_rss": "2026-12-26T21:41:24+00:00",
-     "visto_em": "2026-12-26T19:00:08-03:00",
-     "evidencia": "Ela foi resgatada, levada ao hospital, mas não resistiu e morreu nesta sexta-feira (25)."
-    },
-    {
-     "titulo": "» Rosário do Sul enfrenta cenário de destruição após fortes chuvas; município decreta situação de emergência",
-     "veiculo": "Jornal A Plateia",
-     "url": "https://www.aplateia.com.br/2026/12/rosario-do-sul-enfrenta-cenario-de-destruicao-apos-fortes-chuvas-municipio-decreta-situacao-de-emergencia/",
-     "publicado_rss": "2026-12-26T20:59:00+00:00",
-     "visto_em": "2026-12-26T18:00:06-03:00",
-     "evidencia": "A tragédia também deixou uma vítima fatal."
-    },
-    {
-     "titulo": "Temporais no RS deixam uma morta em Rosário do Sul e 400 fora de casa na cheia do rio Quaraí",
-     "veiculo": "PIRANOT",
-     "url": "https://www.piranot.com.br/2026/12/26/noticias/meio-ambiente/amalia-goncalves-pacheco-morre-enxurrada-rosario-sul/",
-     "publicado_rss": "2026-12-26T17:30:09+00:00",
-     "visto_em": "2026-12-26T15:00:07-03:00",
-     "evidencia": "A enxurrada em Rosário do Sul, na região central gaúcha, matou na sexta-feira (25) uma professora que tinha 66 anos, levada pela correnteza."
-    },
-    {
-     "titulo": "Professora morre após ser arrastada por correnteza durante temporal",
-     "veiculo": "Agora1",
-     "url": "https://agora1.info/geral/professora-morre-apos-ser-arrastada-por-correnteza-durante-temporal",
-     "publicado_rss": "2026-12-26T17:23:17+00:00",
-     "visto_em": "2026-12-26T14:30:08-03:00",
-     "evidencia": "Uma mulher morreu após ser arrastada pela correnteza em Rosário do Sul, na Fronteira Oeste do Rio Grande do Sul, nessa sexta-feira (25)."
-    },
-    {
-     "titulo": "Professora morre arrastada por enxurrada durante temporal",
-     "veiculo": "Massa.com.br",
-     "url": "https://massa.com.br/seguranca/amalia-goncalves-pacheco/",
-     "publicado_rss": "2026-12-26T17:24:00+00:00",
-     "visto_em": "2026-12-26T14:30:08-03:00",
-     "evidencia": "Uma professora de 66 anos morreu após ser arrastada pela força da correnteza em Rosário do Sul, na Fronteira Oeste do Rio Grande do Sul, nesta sexta-feira (25)."
-    },
-    {
-     "titulo": "Chuvas fortes atingem o Rio Grande do Sul e deixam desabrigados",
-     "veiculo": "O Republicano",
-     "url": "https://www.orepublicano.com.br/noticias/10689/chuvas-fortes-atingem-o-rio-grande-do-sul-e-deixam-desabrigados",
-     "publicado_rss": "2026-12-26T15:03:47+00:00",
-     "visto_em": "2026-12-26T14:00:06-03:00",
-     "evidencia": "A professora municipal Amália Gonçalves Pacheco, de 66 anos, morreu nesta sexta-feira (25) após ser arrastada pela correnteza durante uma enxurrada provocada pelas fortes chuvas em Rosário do Sul, na Fronteira Oeste do Rio Grande do Sul."
-    },
-    {
-     "titulo": "Temporais afetam 21.385 pessoas em 51 municípios do Rio Grande do Sul",
-     "veiculo": "Acontece no RS",
-     "url": "https://www.acontecenors.com.br/noticia/236229/temporais-afetam-21-385-pessoas-em-51-municipios-do-rio-grande-do-sul",
-     "publicado_rss": "2026-12-26T16:18:00+00:00",
-     "visto_em": "2026-12-26T13:30:06-03:00",
-     "evidencia": "A vítima fatal é uma professora de 66 anos, arrastada pela correnteza em Rosário do Sul."
-    },
-    {
-     "titulo": "VÍDEO: nuvem-prateleira volta a aparecer em Rosário do Sul após chuva deixar uma morte e 1,5 mil casas alagadas",
-     "veiculo": "Bei Notícias",
-     "url": "http://bei.net.br/plantao/video-nuvem-prateleira-volta-a-aparecer-em-rosario-do-sul-apos-chuva-deixar-uma-morte-e-1-5-mil-casas-alagadas.30901819",
-     "publicado_rss": "2026-12-26T14:18:00+00:00",
-     "visto_em": "2026-12-26T12:00:06-03:00",
-     "evidencia": "após o município enfrentar uma enxurrada que deixou uma morte e 1,5 mil casas alagadas"
-    },
-    {
-     "titulo": "Cheia do Rio Santa Maria mobiliza equipes e deixa quatro famílias desalojadas em Rosário do Sul",
-     "veiculo": "Portal de Camaquã",
-     "url": "https://www.portaldecamaqua.com.br/noticias/115741/cheia-do-rio-santa-maria-mobiliza-equipes-e-deixa-quatro-familias-desalojadas-em-rosario-do-sul.html",
-     "publicado_rss": "2026-12-26T14:40:50+00:00",
-     "visto_em": "2026-12-26T12:00:06-03:00",
-     "evidencia": "A cheia do Rio Santa Maria provocou a retirada de quatro famílias de suas residências no bairro Progresso, em Rosário do Sul, na manhã deste sábado, dia 26 de dezembro de 2026."
-    },
-    {
-     "titulo": "Rio Grande do Sul terá mais chuva neste sábado após temporais e alagamentos; veja áreas de risco",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/26/rio-grande-do-sul-mais-chuva-temporais/",
-     "publicado_rss": "2026-12-26T12:30:02+00:00",
-     "visto_em": "2026-12-26T10:00:07-03:00",
-     "evidencia": "causou a morte de uma mulher em Rosário do Sul"
-    },
-    {
-     "titulo": "Temporais deixam um morto e afetam mais de 21 mil pessoas no RS",
-     "veiculo": "Sul 21",
-     "url": "https://sul21.com.br/noticias/geral/2026/12/temporais-deixam-um-morto-e-afetam-mais-de-21-mil-pessoas-no-rs/",
-     "publicado_rss": "2026-12-26T12:38:00+00:00",
-     "visto_em": "2026-12-26T10:00:07-03:00",
-     "evidencia": "Os temporais que atingem o Rio Grande do Sul desde o dia 20 de dezembro deixaram uma pessoa morta e duas feridas."
-    },
-    {
-     "titulo": "Professora de 66 anos morre arrastada pela correnteza",
-     "veiculo": "NP Expresso",
-     "url": "https://npexpresso.com.br/geral/professora-de-66-anos-morre-arrastada-pela-correnteza",
-     "publicado_rss": "2026-12-26T12:54:54+00:00",
-     "visto_em": "2026-12-26T10:00:07-03:00",
-     "evidencia": "A professora Amália Gonçalves Pacheco, de 66 anos, morreu após ser arrastada pela correnteza durante a enxurrada que atingiu o município nesta sexta (25)."
-    },
-    {
-     "titulo": "VÍDEO: Nova nuvem prateleira é registrada no RS; temporais podem ter ventos de até 100 km/h neste sábado",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/26/nova-nuvem-prateleira-alerta-temporal.ghtml",
-     "publicado_rss": "2026-12-26T11:48:43+00:00",
-     "visto_em": "2026-12-26T09:30:06-03:00",
-     "evidencia": "Em Rosário do Sul, uma mulher morreu após ser arrastada pela força da água."
-    },
-    {
-     "titulo": "Brasil - Professora morre após ser arrastada por correnteza durante temporal no RS",
-     "veiculo": "Portal Guaíra",
-     "url": "https://portalguaira.com/brasil-professora-morre-apos-ser-arrastada-por-correnteza-durante-temporal-no-rs",
-     "publicado_rss": "2026-12-26T12:00:00+00:00",
-     "visto_em": "2026-12-26T09:30:06-03:00",
-     "evidencia": "Professora morre após ser arrastada por correnteza durante temporal no RS"
-    },
-    {
-     "titulo": "Após nuvem prateleira, temporal com morte e alagamentos, RS deve ter mais chuva neste sábado",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/26/rs-deve-ter-mais-chuva-neste-sabado.ghtml",
-     "publicado_rss": "2026-12-26T03:00:00+00:00",
-     "visto_em": "2026-12-26T07:00:07-03:00",
-     "evidencia": "Uma pessoa morreu em decorrência do temporal que deixou diversos pontos de alagamento em Rosário do Sul (RS)"
-    },
-    {
-     "titulo": "Temporais provocam morte, alagamentos e deixam milhares sem luz no Rio Grande do Sul",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/jornal-da-globo/video/temporais-provocam-morte-alagamentos-e-deixam-milhares-sem-luz-no-rio-grande-do-sul-15364308.ghtml",
-     "publicado_rss": "2026-12-26T04:05:28+00:00",
-     "visto_em": "2026-12-26T07:00:07-03:00",
-     "evidencia": "Temporais provocam morte, alagamentos e deixam milhares sem luz no Rio Grande do Sul"
-    },
-    {
-     "titulo": "Rosário do Sul decreta situação de emergência após temporal que atingiu 6 mil pessoas e deixou uma vítima fatal",
-     "veiculo": "Coluna Ponto de Vista",
-     "url": "https://www.colunapontodevista.com/2026/12/rosario-do-sul-decreta-situacao-de.html",
-     "publicado_rss": "2026-12-26T01:49:00+00:00",
-     "visto_em": "2026-12-25T23:30:06-03:00",
-     "evidencia": "Temporal deixou uma vítima fatal"
-    },
-    {
-     "titulo": "Enxurrada no Interior e afogamento no Litoral causam duas mortes no RS durante o feriado de Natal",
-     "veiculo": "Rádio Pampa",
-     "url": "https://www.radiopampa.com.br/enxurrada-no-interior-e-afogamento-no-litoral-causam-duas-mortes-no-rs-durante-o-feriado-de-natal-2/",
-     "publicado_rss": "2026-12-26T01:32:05+00:00",
-     "visto_em": "2026-12-25T23:00:06-03:00",
-     "evidencia": "As vítimas são uma idosa de 66 anos, arrastada por enxurrada no município de Rosário do Sul"
-    },
-    {
-     "titulo": "Temporal no RS mata professora de 66 anos arrastada por correnteza",
-     "veiculo": "O Cafezinho",
-     "url": "https://www.ocafezinho.com/2026-12-25/temporal-no-rs-mata-professora-de-66-anos-arrastada-por-correnteza/",
-     "publicado_rss": "2026-12-26T01:20:00+00:00",
-     "visto_em": "2026-12-25T22:30:06-03:00",
-     "evidencia": "Uma mulher de 66 anos morreu em decorrência dos fortes temporais que atingem o Rio Grande do Sul nesta sexta-feira (25), de Natal."
-    },
-    {
-     "titulo": "No Rio Grande do Sul, impactos dos temporais vão da produção agrícola ao Natal das famílias",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/no-rio-grande-do-sul-impactos-dos-temporais-vao-da-producao-agricola-ao-natal-das-familias.ghtml",
-     "publicado_rss": "2026-12-26T00:04:05+00:00",
-     "visto_em": "2026-12-25T22:00:05-03:00",
-     "evidencia": "Em Rosário do Sul, na fronteira oeste, uma professora de 66 anos morreu depois de ser arrastada pela enxurrada."
-    },
-    {
-     "titulo": "Com o maior volume de chuva registrado no Estado, Rosário do Sul decreta situação de emergência",
-     "veiculo": "GZH",
-     "url": "https://gauchazh.clicrbs.com.br/geral/noticia/2026/12/com-o-maior-volume-de-chuva-registrado-no-estado-rosario-do-sul-decreta-situacao-de-emergencia-cmy3m6vx001iy017m97hndslw.html",
-     "publicado_rss": "2026-12-25T23:37:30+00:00",
-     "visto_em": "2026-12-25T21:00:07-03:00",
-     "evidencia": "Na manhã desta sexta-feira (25), uma idosa morreu arrastada pela água."
-    },
-    {
-     "titulo": "Fronteira Hoje: Natal tem morte em Rosário do Sul, enchente em Quaraí e Ibirapuitã em elevação",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/fronteira-hoje-natal-tem-morte-em-rosario-do-sul-enchente-em-quarai-e-ibirapuita-em-elevacao/",
-     "publicado_rss": "2026-12-25T23:28:36+00:00",
-     "visto_em": "2026-12-25T20:30:07-03:00",
-     "evidencia": "A professora Amália Gonçalves Pacheco, de 66 anos, morreu nesta sexta-feira (25), após ser arrastada pela correnteza durante as fortes chuvas que atingiram Rosário do Sul."
-    },
-    {
-     "titulo": "Temporais afetam 14,7 mil pessoas no RS e deixam uma morte",
-     "veiculo": "Blog do Esmael",
-     "url": "https://www.esmaelmorais.com.br/temporais-rs-morte-rosario-do-sul-14-mil-afetados/",
-     "publicado_rss": "2026-12-25T23:21:37+00:00",
-     "visto_em": "2026-12-25T20:30:07-03:00",
-     "evidencia": "Uma mulher de 66 anos morreu em 25 de dezembro de 2026 ao ser arrastada pela correnteza em Rosário do Sul, na Fronteira Oeste do Rio Grande do Sul."
-    },
-    {
-     "titulo": "Professora de 66 anos morre após ser arrastada por correnteza durante fortes chuvas",
-     "veiculo": "Maringa FM",
-     "url": "https://maringafm.com.br/noticia/professora-de-66-anos-morre-apos-ser-arrastada-por-correnteza-durante-fortes-chuvas",
-     "publicado_rss": "2026-12-25T22:47:09+00:00",
-     "visto_em": "2026-12-25T20:00:05-03:00",
-     "evidencia": "Uma professora de 66 anos morreu após ser arrastada pela correnteza durante as fortes chuvas que atingiram o município de Rosário do Sul, no Rio Grande do Sul."
-    },
-    {
-     "titulo": "Mulher morre após ser arrastada por correnteza durante fortes chuvas no Rio Grande do Sul",
-     "veiculo": "Jornal de Brasília",
-     "url": "https://jornaldebrasilia.com.br/noticias/brasil/mulher-morre-apos-ser-arrastada-por-correnteza-durante-fortes-chuvas-no-rio-grande-do-sul/",
-     "publicado_rss": "2026-12-25T22:25:11+00:00",
-     "visto_em": "2026-12-25T19:30:08-03:00",
-     "evidencia": "Uma mulher de 66 anos morreu após ser arrastada nesta quinta-feira (25) por correnteza no município de Rosário do Sul (RS), a cerca de 390 km de Porto Alegre."
-    },
-    {
-     "titulo": "Temporais no Natal causam morte, deixam feridos e espalham danos em 44 cidades no RS",
-     "veiculo": "O Liberal",
-     "url": "https://www.oliberal.com/variedades/temporais-no-natal-causam-morte-deixam-feridos-e-espalham-danos-em-44-cidades-no-rs-1.1207353",
-     "publicado_rss": "2026-12-25T22:19:35+00:00",
-     "visto_em": "2026-12-25T19:30:08-03:00",
-     "evidencia": "A morte foi registrada em Rosário do Sul, onde uma mulher de 66 anos foi arrastada pela força da enxurrada."
-    },
-    {
-     "titulo": "Professora morre arrastada por correnteza em temporal no RS",
-     "veiculo": "TV Sim Brasil",
-     "url": "https://tvsimbrasil.com.br/rs/rosario-do-sul/infra/noticia/2026/12/25/professora-morre-arrastada-correnteza-temporal-rs",
-     "publicado_rss": "2026-12-25T21:55:00+00:00",
-     "visto_em": "2026-12-25T19:00:08-03:00",
-     "evidencia": "Segundo o Corpo de Bombeiros, ela caiu em um bueiro na Rua General Osório, levada pela força das águas."
-    },
-    {
-     "titulo": "Temporais provocam estragos no RS e causam morte em Rosário do Sul",
-     "veiculo": "Sul 21",
-     "url": "https://sul21.com.br/noticias/geral/2026/12/temporal-provoca-estragos-no-rs-e-mulher-morre-arrastada-pela-correnteza/",
-     "publicado_rss": "2026-12-25T21:07:00+00:00",
-     "visto_em": "2026-12-25T18:30:06-03:00",
-     "evidencia": "Em Rosário do Sul, uma mulher de 66 anos morreu após ser arrastada pela correnteza."
-    },
-    {
-     "titulo": "Notícias - Últimas - Professora de 66 anos morre após ser arrastada por correnteza durante enxurrada no RS",
-     "veiculo": "PORTAL FARRAPO",
-     "url": "https://farrapo.com.br/noticias-detalhe/9/a-ltimas/38345/professora-de-66-anos-morre-apos-ser-arrastada-por-correnteza-durante-enxurrada-no-rs.html",
-     "publicado_rss": "2026-12-25T20:51:29+00:00",
-     "visto_em": "2026-12-25T18:30:06-03:00",
-     "evidencia": "Uma professora de 66 anos morreu nesta sexta-feira (25), após ser arrastada pela correnteza durante a enxurrada que atingiu o município de Rosário do Sul, na região central do Rio Grande do Sul."
-    },
-    {
-     "titulo": "Professora morre após ser arrastada por enxurrada durante temporal em Rosário do Sul",
-     "veiculo": "Portal de Camaquã",
-     "url": "https://www.portaldecamaqua.com.br/noticias/115712/professora-morre-apos-ser-arrastada-por-enxurrada-durante-temporal-em-rosario-do-sul.html",
-     "publicado_rss": "2026-12-25T21:11:54+00:00",
-     "visto_em": "2026-12-25T18:30:06-03:00",
-     "evidencia": "A educadora tinha 66 anos e foi encontrada em um bueiro na Rua General Osório, depois de ser levada pela força da água."
-    },
-    {
-     "titulo": "Chuva: professora de 66 anos morre após ser arrastada pela correnteza no RS",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/chuva-professora-de-66-anos-morre-apos-ser-arrastada-pela-correnteza-no-rs",
-     "publicado_rss": "2026-12-25T21:18:00+00:00",
-     "visto_em": "2026-12-25T18:30:06-03:00",
-     "evidencia": "Uma professora de 66 anos morreu nesta sexta-feira (25/12) após ser arrastada pela correnteza em meio às fortes chuvas que atingiram o município de Rosário do Sul (RS)."
-    },
-    {
-     "titulo": "Professora de 66 anos morre após ser arrastada pela correnteza durante temporal em Rosário do Sul",
-     "veiculo": "Bei Notícias",
-     "url": "http://bei.net.br/plantao/professora-de-66-anos-morre-apos-ser-arrastada-pela-correnteza-durante-temporal-em-rosario-do-sul.30901807",
-     "publicado_rss": "2026-12-25T19:15:00+00:00",
-     "visto_em": "2026-12-25T17:00:06-03:00",
-     "evidencia": "Uma mulher de 66 anos morreu nesta sexta-feira (25), em Rosário do Sul, após ser arrastada pela correnteza durante os alagamentos provocados pelas fortes chuvas que atingiram o município."
-    },
-    {
-     "titulo": "Professora morre após ser arrastada por correnteza durante temporal no RS",
-     "veiculo": "SBT News",
-     "url": "https://sbtnews.sbt.com.br/noticia/brasil/professora-morre-apos-ser-arrastada-por-correnteza-durante-temporal-no-rs",
-     "publicado_rss": "2026-12-25T19:53:40+00:00",
-     "visto_em": "2026-12-25T17:00:06-03:00",
-     "evidencia": "Uma mulher de 66 anos morreu após ser arrastada pela correnteza em Rosário do Sul, na Fronteira Oeste do Rio Grande do Sul, nesta sexta-feira (25)."
-    },
-    {
-     "titulo": "Professora morre após ser arrastada por enxurrada em Rosário do Sul",
-     "veiculo": "boca.com.br",
-     "url": "https://boca.com.br/brasil/professora-morre-enxurrada-rosario-do-sul",
-     "publicado_rss": "2026-12-25T19:33:30+00:00",
-     "visto_em": "2026-12-25T17:00:06-03:00",
-     "evidencia": "Uma professora de 66 anos faleceu nesta sexta-feira (25) em decorrência de uma enxurrada que atingiu Rosário do Sul, no Rio Grande do Sul."
-    },
-    {
-     "titulo": "Professora de 66 anos morre após ser arrastada por correnteza durante enxurrada no RS",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/professora-de-66-anos-morre-apos-ser-arrastada-por-correnteza-durante-enxurrada-no-rs/",
-     "publicado_rss": "2026-12-25T19:16:48+00:00",
-     "visto_em": "2026-12-25T16:30:10-03:00",
-     "evidencia": "Uma professora de 66 anos morreu nesta sexta-feira (25), após ser arrastada pela correnteza durante a enxurrada que atingiu o município de Rosário do Sul, na região central do Rio Grande do Sul."
-    },
-    {
-     "titulo": "Rosário do Sul registra 109 milímetros de chuva em seis horas e enfrenta alagamentos",
-     "veiculo": "Bei Notícias",
-     "url": "http://bei.net.br/plantao/rosario-do-sul-registra-109-milimetros-de-chuva-em-seis-horas-e-enfrenta-alagamentos.30901804",
-     "publicado_rss": "2026-12-25T18:18:00+00:00",
-     "visto_em": "2026-12-25T15:30:08-03:00",
-     "evidencia": "O volume colocou o município no topo do ranking de precipitação divulgado pela Defesa Civil do Rio Grande do Sul no início da tarde."
-    },
-    {
-     "titulo": "Defesa Civil emite alertas de alto risco para temporais em Rosário do Sul e Santa Maria",
-     "veiculo": "GZH",
-     "url": "https://gauchazh.clicrbs.com.br/ambiente/noticia/2026/12/defesa-civil-emite-alertas-de-alto-risco-para-temporais-em-rosario-do-sul-e-santa-maria-cmy39bowr01g0012v5plc50xy.html",
-     "publicado_rss": "2026-12-25T17:31:46+00:00",
-     "visto_em": "2026-12-25T15:00:07-03:00",
-     "evidencia": "O alerta de Rosário do Sul abrange, além de alagamentos, cheias em arroios, com orientação para evacuação das áreas indundáveis."
-    },
-    {
-     "titulo": "Alagamentos afetam duas rodovias federais na Fronteira Oeste do RS; confira",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/alagamentos-afetam-duas-rodovias-federais-na-fronteira-oeste-do-rs-confira-1.1775664",
-     "publicado_rss": "2026-12-25T15:09:56+00:00",
-     "visto_em": "2026-12-25T12:30:07-03:00",
-     "evidencia": "Em Rosário do Sul, a BR-158 está totalmente interditada no km 475 por causa da chuva."
-    }
-   ]
-  },
-  {
-   "id": "1493125752c5",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Enchente no RS afeta 51 municípios; rios Quaraí e Santa Maria transbordam",
-   "resumo": "Balanço da Defesa Civil estadual aponta 21.385 pessoas afetadas em 51 municípios, 48 desabrigadas e 449 desalojadas, além de uma morte em Rosário do Sul. Os rios Quaraí e Santa Maria transbordaram, e Dom Pedrito e Quaraí estão sob alerta vermelho de inundação.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Dom Pedrito",
-   "uf": "RS",
-   "cod_ibge": "4306601",
-   "lat": -31.0571,
-   "lon": -54.6651,
-   "localizacao": "município",
-   "corpo_hidrico": "rio Santa Maria",
-   "data_evento": "2026-12-26",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 497,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "inundacao",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-26T13:00:05-03:00",
-   "atualizado_em": "2026-12-27T07:04:21-03:00",
-   "outros_locais": [
-    "Passo Fundo"
-   ],
-   "n_fontes": 5,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Após deixar dois mortos, chuva começa a se afastar, mas RS ainda tem chance de temporais neste domingo",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/27/chuva-comeca-a-se-afastar-mas-rs-ainda-tem-chance-de-temporais-domingo.ghtml",
-     "publicado_rss": "2026-12-27T03:00:00+00:00",
-     "visto_em": "2026-12-27T07:00:07-03:00",
-     "evidencia": "O Rio Grande do Sul registrou dois óbitos em decorrência de tempestades no Feriado de Natal."
-    },
-    {
-     "titulo": "Vendaval mata mulher de 62 anos em temporal no Rio Grande do Sul",
-     "veiculo": "TV Sim Brasil",
-     "url": "https://tvsimbrasil.com.br/rs/passo-fundo/infra/noticia/2026/12/26/vendaval-mata-mulher-62-anos-temporal-rio-grande-sul",
-     "publicado_rss": "2026-12-27T00:29:00+00:00",
-     "visto_em": "2026-12-26T22:00:06-03:00",
-     "evidencia": "Uma mulher de 62 anos morreu no sábado (26 de dezembro) em Passo Fundo, no norte do Rio Grande do Sul, atingida pela queda de uma árvore durante um vendaval com chuva."
-    },
-    {
-     "titulo": "Dom Pedrito: rio tira famílias de casa",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-rbs-noticias/video/dom-pedrito-rio-tira-familias-de-casa-15365656.ghtml",
-     "publicado_rss": "2026-12-26T23:27:42+00:00",
-     "visto_em": "2026-12-26T21:30:07-03:00",
-     "evidencia": "Dom Pedrito: rio tira famílias de casa G1"
-    },
-    {
-     "titulo": "Mulher morre após queda de árvore em Passo Fundo e RS chega a duas mortes por temporais",
-     "veiculo": "Sul 21",
-     "url": "https://sul21.com.br/noticias/geral/2026/12/mulher-morre-apos-queda-de-arvore-em-passo-fundo-e-rs-chega-a-duas-mortes-por-temporais/",
-     "publicado_rss": "2026-12-26T21:54:00+00:00",
-     "visto_em": "2026-12-26T19:00:08-03:00",
-     "evidencia": "Uma mulher de 62 anos morreu após ser atingida pela queda de uma árvore em Passo Fundo, no norte do Rio Grande do Sul."
-    },
-    {
-     "titulo": "Enchente no Rio Grande do Sul: rios Quaraí e Santa Maria transbordam, Dom Pedrito entra em alerta vermelho e temporais afetam 21,3 mil pessoas",
-     "veiculo": "Folha de Curitiba",
-     "url": "https://folhadecuritiba.com.br/enchente-rio-grande-do-sul-quarai-dom-pedrito/",
-     "publicado_rss": "2026-12-26T15:45:46+00:00",
-     "visto_em": "2026-12-26T13:00:05-03:00",
-     "evidencia": "O balanço estadual registra ainda uma morte: uma professora de 66 anos foi arrastada pela correnteza em Rosário do Sul."
     }
    ]
   },
@@ -6995,14 +7019,22 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-24T16:00:08-03:00",
-   "atualizado_em": "2026-12-27T09:04:49-03:00",
+   "atualizado_em": "2026-12-27T09:34:01-03:00",
    "outros_locais": null,
-   "n_fontes": 21,
+   "n_fontes": 22,
    "n_veiculos": 17,
    "fonte_unica": false,
-   "com_evidencia": 21,
-   "com_texto": 21,
+   "com_evidencia": 22,
+   "com_texto": 22,
    "fontes": [
+    {
+     "titulo": "Calor intenso agrava falta de água em cidades do Vale do Itajaí e mobiliza ações emergenciais",
+     "veiculo": "Jornal de Pomerode",
+     "url": "https://www.jornaldepomerode.com.br/calor-intenso-agrava-falta-de-agua-em-cidades-do-vale-do-itajai-e-mobiliza-acoes-emergenciais/",
+     "publicado_rss": "2026-12-27T12:03:35+00:00",
+     "visto_em": "2026-12-27T09:30:07-03:00",
+     "evidencia": "Em Timbó, a situação levou a Prefeitura a decretar situação de emergência na véspera de Natal, com validade de até 180 dias ou até que o sistema seja normalizado."
+    },
     {
      "titulo": "Falta de água atinge cidades do Vale e Timbó decreta emergência",
      "veiculo": "Rádio Cidade",
@@ -15596,6 +15628,155 @@
    ]
   },
   {
+   "id": "67634d0b240e",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Rompimento de adutora compromete abastecimento em São Sebastião (AL)",
+   "resumo": "A Casal informou que o rompimento de uma adutora em São Sebastião comprometeu o abastecimento neste domingo (27), com conserto previsto até as 18h e retomada gradual. Arapiraca, Craíbas e Igaci também podem ter oscilações após manutenção emergencial na captação de Traipu.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "São Sebastião",
+   "uf": "AL",
+   "cod_ibge": "2708808",
+   "lat": -9.9634,
+   "lon": -36.5503,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-27",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-27T09:30:07-03:00",
+   "atualizado_em": "2026-12-27T09:34:18-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Falhas no abastecimento comprometem fornecimento de água em quatro municípios do Agreste",
+     "veiculo": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/cidades/2026/12/27/1053707-falhas-no-abastecimento-comprometem-fornecimento-de-agua-em-quatro-municipios-do-agreste",
+     "publicado_rss": "2026-12-27T12:07:00+00:00",
+     "visto_em": "2026-12-27T09:30:07-03:00",
+     "evidencia": "O rompimento de uma adutora em São Sebastião, comprometeu o abastecimento no município."
+    }
+   ]
+  },
+  {
+   "id": "cb1bf1b9cf9a",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água atinge vários bairros de Caconde (SP) há dias",
+   "resumo": "Moradores de diferentes bairros de Caconde estão há vários dias com torneiras secas, e a água que chega à noite vem escura. A prefeitura atribui o problema à dificuldade de captar a água e transportá-la até a estação de tratamento, e não ao nível da represa.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Caconde",
+   "uf": "SP",
+   "cod_ibge": "3508702",
+   "lat": -21.5395,
+   "lon": -46.617,
+   "localizacao": "município",
+   "corpo_hidrico": "represa",
+   "data_evento": "2026-12-27",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-27T09:30:07-03:00",
+   "atualizado_em": "2026-12-27T09:33:56-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Falta de água deixa famílias sem banho e dificulta rotina no interior de SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/27/falta-de-agua-deixa-familias-sem-banho-e-dificulta-rotina-no-interior-de-sp.ghtml",
+     "publicado_rss": "2026-12-27T12:22:44+00:00",
+     "visto_em": "2026-12-27T09:30:07-03:00",
+     "evidencia": "Moradores de diferentes bairros de Caconde (SP) enfrentam problemas no abastecimento de água há vários dias."
+    }
+   ]
+  },
+  {
+   "id": "f04e192df5c2",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Reservatórios críticos causam falta de água em bairros de Itapira (SP)",
+   "resumo": "O Saae informa que reservatórios do setor Prados atingiram nível crítico, com risco de desabastecimento no bairro, e anunciou interrupção programada de cinco horas, das 3h às 8h de 25/12, no sistema Braz Cavenaghi. O município segue em emergência hídrica pelo Decreto 160/2026, e a causa apontada é calor, alta demanda e problemas no bombeamento.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Itapira",
+   "uf": "SP",
+   "cod_ibge": "3522604",
+   "lat": -22.432,
+   "lon": -46.7721,
+   "localizacao": "município",
+   "corpo_hidrico": "reservatórios do Saae (setores Prados e Braz Cavenaghi)",
+   "data_evento": "2026-12-24",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-24T21:00:07-03:00",
+   "atualizado_em": "2026-12-27T09:33:48-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Saae emite alerta de urgência e aponta risco de falta de água em toda a cidade",
+     "veiculo": "Itapira News",
+     "url": "https://www.itapiranews.com.br/saae-emite-alerta-de-urgencia-e-aponta-risco-de-falta-de-agua-em-toda-a-cidade/",
+     "publicado_rss": "2026-12-27T12:13:25+00:00",
+     "visto_em": "2026-12-27T09:30:07-03:00",
+     "evidencia": "Itapira permanece sob decreto de emergência hídrica, em vigor desde novembro, que estabelece restrições ao uso de água tratada para atividades como lavagem de veículos e calçadas, irrigação de jardins e enchimento de piscinas."
+    },
+    {
+     "titulo": "Moradores de Itapira enfrentam falta de água em plena véspera de Natal",
+     "veiculo": "Itapira News",
+     "url": "https://www.itapiranews.com.br/moradores-de-itapira-enfrentam-falta-de-agua-em-plena-vespera-de-natal/",
+     "publicado_rss": "2026-12-24T23:40:32+00:00",
+     "visto_em": "2026-12-24T21:00:07-03:00",
+     "evidencia": "A falta de água tem provocado transtornos a moradores de diversos bairros de Itapira nesta quinta-feira (24), véspera de Natal."
+    }
+   ]
+  },
+  {
    "id": "f6ae982566a9",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -20422,53 +20603,6 @@
    ]
   },
   {
-   "id": "f04e192df5c2",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Reservatórios críticos causam falta de água em bairros de Itapira (SP)",
-   "resumo": "O Saae informa que reservatórios do setor Prados atingiram nível crítico, com risco de desabastecimento no bairro, e anunciou interrupção programada de cinco horas, das 3h às 8h de 25/12, no sistema Braz Cavenaghi. O município segue em emergência hídrica pelo Decreto 160/2026, e a causa apontada é calor, alta demanda e problemas no bombeamento.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Itapira",
-   "uf": "SP",
-   "cod_ibge": "3522604",
-   "lat": -22.432,
-   "lon": -46.7721,
-   "localizacao": "município",
-   "corpo_hidrico": "reservatórios do Saae (setores Prados e Braz Cavenaghi)",
-   "data_evento": "2026-12-24",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-24T21:00:07-03:00",
-   "atualizado_em": "2026-12-24T21:03:31-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Moradores de Itapira enfrentam falta de água em plena véspera de Natal",
-     "veiculo": "Itapira News",
-     "url": "https://www.itapiranews.com.br/moradores-de-itapira-enfrentam-falta-de-agua-em-plena-vespera-de-natal/",
-     "publicado_rss": "2026-12-24T23:40:32+00:00",
-     "visto_em": "2026-12-24T21:00:07-03:00",
-     "evidencia": "A falta de água tem provocado transtornos a moradores de diversos bairros de Itapira nesta quinta-feira (24), véspera de Natal."
-    }
-   ]
-  },
-  {
    "id": "8c07a8e812ce",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -21507,53 +21641,6 @@
      "publicado_rss": "2026-12-22T23:50:20+00:00",
      "visto_em": "2026-12-22T21:00:07-03:00",
      "evidencia": "Um temporal de forte intensidade atingiu o município na tarde desta terça-feira (22/12) e provocou pontos de alagamento em Santo André, gerando transtornos imediatos na mobilidade urbana."
-    }
-   ]
-  },
-  {
-   "id": "b92135db5e82",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água atinge quatro bairros de Nova Serrana (MG)",
-   "resumo": "Moradores dos bairros Pouso Alegre, Morada Nova, Mangabeiras e Cidade Jardim, em Nova Serrana, relatam falta de água desde 23/12. A Copasa ainda não informou a causa nem a previsão de normalização.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Nova Serrana",
-   "uf": "MG",
-   "cod_ibge": "3145208",
-   "lat": -19.8523,
-   "lon": -44.974,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-23",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-24T09:00:10-03:00",
-   "atualizado_em": "2026-12-24T09:06:58-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "MORADORES DE NOVA SERRANA RELATAM FALTA DE ÁGUA NA VÉSPERA DE NATAL",
-     "veiculo": "www.radio96fmns.com.br",
-     "url": "https://www.radio96fmns.com.br/noticia/moradores-de-nova-serrana-relatam-falta-de-agua-na-vespera-de-natal-loc45944",
-     "publicado_rss": "2026-12-24T12:01:29+00:00",
-     "visto_em": "2026-12-24T09:00:10-03:00",
-     "evidencia": "Moradores dos bairros Pouso Alegre, Morada Nova, Mangabeiras e Cidade Jardim, em Nova Serrana, entraram em contato com a Rádio 96 FM para relatar a falta de água nesta véspera de Natal."
     }
    ]
   },
@@ -25428,45 +25515,46 @@
   ]
  },
  "contagem": {
-  "publicados": 145,
-  "em_acompanhamento": 20,
+  "publicados": 146,
+  "em_acompanhamento": 21,
   "aguardando": 21
  },
  "rodada": {
-  "ultima_rodada": "2026-12-27T09:00:07-03:00",
+  "ultima_rodada": "2026-12-27T09:30:07-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 57,
-   "itens_unicos": 41,
+   "itens_brutos": 68,
+   "itens_unicos": 49,
    "completa": true,
-   "novos": 12,
-   "descartes_filtro": 3
+   "novos": 14,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
-   "na_fila": 12,
-   "passaram_passo1": 6,
-   "lidas_passo2": 6,
-   "eventos_extraidos": 5,
-   "eventos_decididos": 1,
+   "na_fila": 14,
+   "passaram_passo1": 12,
+   "lidas_passo2": 12,
+   "eventos_extraidos": 10,
+   "eventos_decididos": 4,
    "fora_do_lote": 0,
-   "espera_lote_s": 0,
+   "espera_lote_s": 54,
    "pendentes": 0,
-   "ana_na_midia": 1,
+   "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.003898,
-   "chamadas": 8,
+   "custo_rodada_usd": 0.026486,
+   "chamadas": 16,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.003898
+    "claude-haiku-5-5": 0.006171,
+    "claude-sonnet-5-5": 0.020315
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.067,
-  "mes_usd": 26.2259,
+  "hoje_usd": 0.0935,
+  "mes_usd": 26.2524,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
