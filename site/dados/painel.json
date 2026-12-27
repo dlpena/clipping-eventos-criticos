@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T20:04:33-03:00",
+ "gerado_em": "2026-12-27T20:34:34-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,22 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
-   "atualizado_em": "2026-12-27T17:04:21-03:00",
+   "atualizado_em": "2026-12-27T20:33:28-03:00",
    "outros_locais": [],
-   "n_fontes": 510,
+   "n_fontes": 511,
    "n_veiculos": 167,
    "fonte_unica": false,
-   "com_evidencia": 506,
-   "com_texto": 467,
+   "com_evidencia": 507,
+   "com_texto": 468,
    "fontes": [
+    {
+     "titulo": "Chuva e alagamentos: regiões de SP têm alerta e entram em estado de atenção",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/chuva-e-alagamentos-regioes-de-sp-tem-alerta-e-entram-em-estado-de-atencao",
+     "publicado_rss": "2026-12-27T23:00:00+00:00",
+     "visto_em": "2026-12-27T20:30:10-03:00",
+     "evidencia": "já se observa chuva na região da Casa Verde e Santana"
+    },
     {
      "titulo": "Chuva coloca Zona Norte de São Paulo em estado de atenção para alagamentos neste domingo",
      "veiculo": "Diário de São Paulo",
@@ -14105,26 +14113,26 @@
    ]
   },
   {
-   "id": "0d7eaf7e3ff0",
+   "id": "9b6b322d0687",
    "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Bahia reconhece situação de emergência por estiagem em Ibipitanga e Ipecaetá",
-   "resumo": "O governo da Bahia reconheceu situação de emergência por estiagem em Ibipitanga (zona rural) e Ipecaetá (todo o território), com decretos publicados no DOE de 22/12. As medidas valem por 180 dias e consideram prejuízos às atividades econômicas e às condições de vida da população.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Ibipitanga",
-   "uf": "BA",
-   "cod_ibge": "2912509",
-   "lat": -12.8593,
-   "lon": -42.3597,
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga vias e deixa ônibus ilhado em Campinas (SP)",
+   "resumo": "Temporal na tarde e noite de 25/12 em Campinas teve 46 mm em menos de 1h, com 12 pontos de alagamento monitorados pela Emdec, carro submerso e ônibus ilhado com três passageiros. A Defesa Civil não registrou feridos, desalojados nem desabrigados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Campinas",
+   "uf": "SP",
+   "cod_ibge": "3509502",
+   "lat": -22.8838,
+   "lon": -47.0438,
    "localizacao": "município",
    "corpo_hidrico": null,
-   "data_evento": "2026-12-22",
+   "data_evento": "2026-12-25",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
     "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
+    "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
     "evacuacao": false,
@@ -14132,129 +14140,190 @@
     "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-22T07:00:05-03:00",
-   "atualizado_em": "2026-12-24T20:03:37-03:00",
-   "outros_locais": [
-    "Ibipitanga; Ipecaetá",
-    "Ibipitanga e Ipecaetá"
-   ],
-   "n_fontes": 14,
-   "n_veiculos": 13,
+   "primeiro_visto_em": "2026-12-25T20:30:07-03:00",
+   "atualizado_em": "2026-12-27T20:33:42-03:00",
+   "outros_locais": null,
+   "n_fontes": 22,
+   "n_veiculos": 8,
    "fonte_unica": false,
-   "com_evidencia": 14,
-   "com_texto": 14,
+   "com_evidencia": 22,
+   "com_texto": 22,
    "fontes": [
     {
-     "titulo": "Estiagem em Ibipitanga tem emergência reconhecida pela União",
-     "veiculo": "Relata Bahia",
-     "url": "https://www.relatabahia.com.br/noticias/ibipitanga-estiagem-reconhecimento-federal-emergencia-dezembro-2026",
-     "publicado_rss": "2026-12-24T22:36:00+00:00",
-     "visto_em": "2026-12-24T20:00:06-03:00",
-     "evidencia": "O governo federal reconheceu nesta quinta-feira (24) a situação de emergência em Ibipitanga, na Bahia, em decorrência da estiagem."
+     "titulo": "Corrente humana resgata mulheres durante alagamento em Campinas",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/94152/corrente-humana-resgata-mulheres-durante-alagamento-em-campinas",
+     "publicado_rss": "2026-12-27T22:58:07+00:00",
+     "visto_em": "2026-12-27T20:30:10-03:00",
+     "evidencia": "Uma corrente humana salvou duas mulheres de serem levadas pela enxurrada na Avenida Orosimbo Maia, em Campinas (SP), durante fortes chuvas no domingo (27)."
     },
     {
-     "titulo": "Correntina registra 41,3°C e entra no top 3 do Brasil",
-     "veiculo": "Mídia Bahia",
-     "url": "https://midiabahia.com.br/correntina-413c-cidades-mais-quentes-do-brasil/",
-     "publicado_rss": "2026-12-24T21:58:47+00:00",
-     "visto_em": "2026-12-24T19:30:07-03:00",
-     "evidencia": "O Governo da Bahia reconheceu situação de emergência em Ibipitanga e Ipecaetá devido à falta prolongada de chuvas."
+     "titulo": "Defesa Civil de Campinas registra 28 ocorrências após chuvas deste domingo",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/defesa-civil-de-campinas-registra-28-ocorrencias-apos-chuvas-deste-domingo",
+     "publicado_rss": "2026-12-27T23:14:00+00:00",
+     "visto_em": "2026-12-27T20:30:10-03:00",
+     "evidencia": "A Defesa Civil de Campinas (SP) registrou, até o momento, 28 ocorrências relacionadas à chuva na tarde deste domingo (27), após a forte chuva com vento."
     },
     {
-     "titulo": "Governo reconhece situação de emergência em Ibipitanga, na Bahia",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/politica/2026/12/24/governo-reconhece-situacao-de-emergencia-em-ibipitanga-na-bahia",
-     "publicado_rss": "2026-12-24T16:31:34+00:00",
-     "visto_em": "2026-12-24T14:00:07-03:00",
-     "evidencia": "a decisão foi motivada pela ocorrência de estiagem (período prolongado de seca) na localidade."
+     "titulo": "Ônibus tem motor danificado após ficar ilhado em enchente e precisa ser substituído em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/onibus-tem-motor-danificado-apos-ficar-ilhado-em-enchente-e-precisa-ser-substituido-em-campinas.ghtml",
+     "publicado_rss": "2026-12-27T21:58:49+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "A Prefeitura de Campinas divulgou balanço de 28 ocorrências relacionadas à forte chuva, sendo 19 de quedas de árvores e de galhos e outras 9 de alagamentos em imóveis e quedas de muro."
     },
     {
-     "titulo": "Dois municípios baianos têm situação de emergência reconhecida por causa da seca",
-     "veiculo": "Se Ligue Bahia",
-     "url": "https://seliguebahia.com.br/bahia/dois-municipios-baianos-tem-situacao-de-emergencia-reconhecida-por-causa-da-seca/",
-     "publicado_rss": "2026-12-22T21:18:39+00:00",
-     "visto_em": "2026-12-22T18:30:06-03:00",
-     "evidencia": "O Governo da Bahia reconheceu situação de emergência por estiagem nos municípios de Ibipitanga e Ipecaetá."
+     "titulo": "Temporal provoca alagamentos, queda de árvore e deixa ônibus ilhado",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-provoca-alagamentos-queda-de-arvore-e-deixa-onibus-ilhado/",
+     "publicado_rss": "2026-12-27T21:50:00+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "Temporal provocou 28 ocorrências em Campinas, entre alagamentos, quedas de árvores e de muros"
     },
     {
-     "titulo": "Alerta de estiagem: duas cidades da Bahia terão medidas de emergência por 180 dias",
-     "veiculo": "Aratu On",
-     "url": "https://aratuon.com.br/meio-ambiente/alerta-de-estiagem-duas-cidades-da-bahia-terao-medidas-de-emergencia-por-180-dias/",
-     "publicado_rss": "2026-12-22T20:59:00+00:00",
-     "visto_em": "2026-12-22T18:30:06-03:00",
-     "evidencia": "Nesse município, a emergência foi decretada para todo o território, também pelo período de 180 dias."
+     "titulo": "Ônibus tem motor danificado após ficar ilhado em enchente em Campinas",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/94149/onibus-tem-motor-danificado-apos-ficar-ilhado-em-enchente-em-campinas",
+     "publicado_rss": "2026-12-27T22:21:03+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "A Prefeitura de Campinas divulgou um balanço de 28 ocorrências relacionadas à chuva, sendo 19 de quedas de árvores e galhos, e 9 de alagamentos em imóveis e quedas de muro."
     },
     {
-     "titulo": "Seca na Bahia: dois municípios têm situação de emergência declarada",
-     "veiculo": "A TARDE",
-     "url": "https://atarde.com.br/bahia/seca-na-bahia-dois-municipios-tem-situacao-de-emergencia-declarada-1413493",
-     "publicado_rss": "2026-12-22T16:04:52+00:00",
-     "visto_em": "2026-12-22T14:00:07-03:00",
-     "evidencia": "Dois municípios baianos tiveram a situação de emergência por estiagem reconhecida pelo Governo do Estado."
+     "titulo": "Enchentes afetam casas durante forte chuva em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/enchentes-afetam-casas-durante-forte-chuva-em-campinas.ghtml",
+     "publicado_rss": "2026-12-27T21:31:59+00:00",
+     "visto_em": "2026-12-27T19:00:09-03:00",
+     "evidencia": "A forte chuva deste domingo (27), em Campinas (SP), causou enchentes que afetaram casas nos bairros Vila Satúrnia, Vila Industrial e Jardim Eulina."
     },
     {
-     "titulo": "Bahia reconhece emergência por estiagem em Ibipitanga e Ipecaetá",
-     "veiculo": "Muita Informação",
-     "url": "https://muitainformacao.com.br/cidades/estiagem-leva-bahia-a-decretar-emergencia-em-duas-cidades-por-180-dias/",
-     "publicado_rss": "2026-12-22T16:00:00+00:00",
-     "visto_em": "2026-12-22T13:30:06-03:00",
-     "evidencia": "O Governo da Bahia reconheceu situação de emergência em dois municípios do estado em razão dos impactos provocados pela estiagem."
+     "titulo": "Forte chuva volta a causar alagamentos em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/forte-chuva-volta-a-causar-alagamentos-campinas.ghtml",
+     "publicado_rss": "2026-12-27T20:43:14+00:00",
+     "visto_em": "2026-12-27T18:00:05-03:00",
+     "evidencia": "Dois dias depois de viver uma noite caótica devido a um temporal, Campinas (SP) voltou a registrar pontos de alagamento neste domingo (27) após uma forte chuva, que teve início às 16h50."
     },
     {
-     "titulo": "Governo da Bahia reconhece emergência por seca em municípios",
-     "veiculo": "Mídia Bahia",
-     "url": "https://midiabahia.com.br/governo-emergencia-seca-ibipitanga-ipecaeta/",
-     "publicado_rss": "2026-12-22T12:46:50+00:00",
-     "visto_em": "2026-12-22T10:00:08-03:00",
-     "evidencia": "Dois municípios baianos tiveram a situação de emergência reconhecida pelo Governo da Bahia devido à prolongada falta de chuvas."
+     "titulo": "Temporal: Campinas tem 117 quedas de árvores",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-campinas-tem-117-quedas-de-arvores/",
+     "publicado_rss": "2026-12-26T22:58:49+00:00",
+     "visto_em": "2026-12-26T20:30:06-03:00",
+     "evidencia": "Não houve feridos, desalojados ou desabrigados."
     },
     {
-     "titulo": "Estiagem leva dois municípios baianos a decretar situação de emergência por 180 dias",
-     "veiculo": "De Olho na Cidade",
-     "url": "https://www.deolhonacidade.net/estiagem-leva-dois-municipios-baianos-a-decretar-situacao-de-emergencia-por-180-dias",
-     "publicado_rss": "2026-12-22T10:41:10+00:00",
-     "visto_em": "2026-12-22T08:00:06-03:00",
-     "evidencia": "Ibipitanga e Ipecaetá tiveram os decretos assinados pelo governador Jerônimo Rodrigues (PT), publicados no Diário Oficial do Estado desta terça-feira (22)."
+     "titulo": "Temporal de Natal deixa rastros de destruição na região",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-de-natal-deixa-rastros-de-destruicao-na-regiao/",
+     "publicado_rss": "2026-12-26T16:30:35+00:00",
+     "visto_em": "2026-12-26T14:30:08-03:00",
+     "evidencia": "Campinas registrou 78 ocorrências relacionadas à chuva desde o fim da tarde de sexta-feira (25) até a manhã deste sábado (26)"
     },
     {
-     "titulo": "Estiagem castiga Ibipitanga e municípios da região, reforçando a urgência da Barragem do Rio da Caixa",
-     "veiculo": "oecojornal.com.br",
-     "url": "https://oecojornal.com.br/estiagem-castiga-ibipitanga-e-municipios-da-regiao-reforcando-a-urgencia-da-barragem-do-rio-da-caixa/",
-     "publicado_rss": "2026-12-22T10:35:42+00:00",
-     "visto_em": "2026-12-22T08:00:06-03:00",
-     "evidencia": "Nesta terça-feira, 22 de dezembro, o Governo do Estado oficializou o reconhecimento da situação de emergência nos municípios de Ibipitanga e Ipecaetá, em decorrência dos prejuízos provocados pela irregularidade das chuvas."
+     "titulo": "Enxurrada em Campinas causa alagamentos, danos a veículos e interrupção de energia",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/94019/enxurrada-em-campinas-causa-alagamentos-danos-a-veiculos-e-interrupcao-de-energia",
+     "publicado_rss": "2026-12-26T16:20:58+00:00",
+     "visto_em": "2026-12-26T13:30:06-03:00",
+     "evidencia": "O temporal também afetou o fornecimento de energia, com a CPFL informando que aproximadamente 57 mil clientes tiveram o serviço interrompido."
     },
     {
-     "titulo": "Estiagem Leva Dois Municípios Baianos à Situação De Emergência",
-     "veiculo": "Taktá No AR",
-     "url": "https://takta.com.br/municipios/estiagem-leva-dois-municipios-baianos-a-situacao-de-emergencia/",
-     "publicado_rss": "2026-12-22T10:45:33+00:00",
-     "visto_em": "2026-12-22T08:00:06-03:00",
-     "evidencia": "Os decretos, assinados pelo governador Jerônimo Rodrigues (PT), foram publicados no Diário Oficial do Estado (DOE) desta terça-feira (22) e têm validade de 180 dias."
+     "titulo": "Mulheres ficam ilhadas sobre carro durante enxurrada no interior de SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/mulheres-ficam-ilhadas-sobre-carro-durante-enxurrada-no-interior-de-sp.ghtml",
+     "publicado_rss": "2026-12-26T16:02:26+00:00",
+     "visto_em": "2026-12-26T13:30:06-03:00",
+     "evidencia": "Duas mulheres ficaram ilhadas em cima de um carro durante a enxurrada que atingiu Campinas (SP) na noite de sexta-feira (25)."
     },
     {
-     "titulo": "Governo da Bahia decreta emergência em municípios afetados pela estiagem",
-     "veiculo": "Rádio Metrópole",
-     "url": "https://www.metro1.com.br/noticias/bahia/193203,governo-da-bahia-decreta-emergencia-em-municipios-afetados-pela-estiagem",
-     "publicado_rss": "2026-12-22T09:54:00+00:00",
-     "visto_em": "2026-12-22T07:30:07-03:00",
-     "evidencia": "O governo da Bahia reconheceu situação de emergência em Ibipitanga e Ipecaetá devido aos efeitos da estiagem."
+     "titulo": "Campinas registra 78 ocorrências e mobiliza equipes após chuva",
+     "veiculo": "Hora Campinas",
+     "url": "https://horacampinas.com.br/campinas-registra-78-ocorrencias-e-mobiliza-equipes-apos-chuva/",
+     "publicado_rss": "2026-12-26T14:44:19+00:00",
+     "visto_em": "2026-12-26T12:30:07-03:00",
+     "evidencia": "A Defesa Civil de Campinas registrou 78 ocorrências relacionadas à chuva desde o fim da tarde de sexta-feira de Natal até a manhã deste sábado (26)."
     },
     {
-     "titulo": "Bahia reconhece situação de emergência em dois municípios por causa da estiagem",
-     "veiculo": "Voz da Bahia",
-     "url": "https://vozdabahia.com.br/bahia-reconhece-emergencia-estiagem-ibipitanga-ipecaeta/",
-     "publicado_rss": "2026-12-22T10:18:00+00:00",
-     "visto_em": "2026-12-22T07:30:07-03:00",
-     "evidencia": "Os decretos assinados pelo governador Jerônimo Rodrigues (PT) foram publicados no Diário Oficial do Estado (DOE) desta terça-feira (22) e terão validade de 180 dias."
+     "titulo": "Temporal provoca alagamentos e deixa 51 ocorrências em Campinas",
+     "veiculo": "www.noveen.com.br",
+     "url": "https://www.noveen.com.br/brasil/temporal-provoca-alagamentos-e-deixa-51-ocorrencias-em-campinas/50638",
+     "publicado_rss": "2026-12-26T14:41:00+00:00",
+     "visto_em": "2026-12-26T12:00:06-03:00",
+     "evidencia": "A Defesa Civil contabilizou 51 ocorrências relacionadas à chuva."
     },
     {
-     "titulo": "Governo decreta emergência em duas cidades por causa da estiagem",
-     "veiculo": "bahia.ba",
-     "url": "https://bahia.ba/bahia/governo-decreta-emergencia-em-duas-cidades-por-causa-da-estiagem/",
-     "publicado_rss": "2026-12-22T09:14:50+00:00",
-     "visto_em": "2026-12-22T07:00:05-03:00",
-     "evidencia": "O governo da Bahia reconheceu situação de emergência nos municípios de Ibipitanga e Ipecaetá em razão dos efeitos da estiagem."
+     "titulo": "Campinas atualiza balanço da chuva para 78 ocorrências e mantém bloqueio em avenida neste sábado",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/campinas/campinas-atualiza-balanco-da-chuva-para-78-ocorrencias-e-mantem-bloqueio-em-avenida/",
+     "publicado_rss": "2026-12-26T13:45:54+00:00",
+     "visto_em": "2026-12-26T11:00:06-03:00",
+     "evidencia": "A chuva que atingiu Campinas na noite de sexta-feira (25), feriado de Natal, provocou 78 ocorrências atendidas pela Defesa Civil até a manhã deste sábado (26)."
+    },
+    {
+     "titulo": "Temporal derruba muro e destrói sala de casa em Campinas",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovo-al.com.br/noticia/2026/12/26/temporal-derruba-muro-e-destroi-sala-de-casa-em-campinas",
+     "publicado_rss": "2026-12-26T08:34:04+00:00",
+     "visto_em": "2026-12-26T07:00:07-03:00",
+     "evidencia": "Um temporal registrado no fim da tarde e no início da noite desta sexta-feira (25) derrubou um muro de aproximadamente 10 metros no Jardim Leonor, em Campinas, no interior de São Paulo."
+    },
+    {
+     "titulo": "Tempestade de Natal em Campinas deixa 51 ocorrências e alagamentos",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/tempestade-de-natal-em-campinas-deixa-51-ocorrencias-e-alagamentos",
+     "publicado_rss": "2026-12-26T09:29:39+00:00",
+     "visto_em": "2026-12-26T07:00:07-03:00",
+     "evidencia": "Campinas (SP) registrou 51 ocorrências provocadas pela chuva forte com granizo desta sexta-feira (25), feriado de Natal, segundo atualização da Defesa Civil das 22h47."
+    },
+    {
+     "titulo": "Temporal deixa 57 mil pontos sem energia elétrica em Campinas",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-deixa-57-mil-pontos-sem-energia-eletrica-em-campinas/",
+     "publicado_rss": "2026-12-26T00:38:44+00:00",
+     "visto_em": "2026-12-25T23:30:06-03:00",
+     "evidencia": "O forte temporal que caiu sobre Campinas no início da noite desta sexta-feira (25) deixou 57 mil clientes da CPFL Paulista sem energia elétrica na cidade."
+    },
+    {
+     "titulo": "Temporal derruba muro e arrasta moto e carro em Campinas; veja vídeo",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-derruba-muro-e-arrasta-moto-e-carro-em-campinas-veja-video/",
+     "publicado_rss": "2026-12-26T01:51:35+00:00",
+     "visto_em": "2026-12-25T23:00:06-03:00",
+     "evidencia": "O temporal que atingiu ano início da noite desta sexta-feira (25) derrubou um muro, arrastou uma motocicleta e um carro pela enxurrada e provocou alagamentos."
+    },
+    {
+     "titulo": "VÍDEO: motociclista enfrenta água e carro é arrastado por enxurrada durante temporal em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/motociclista-enfrenta-agua-carro-arrastado-enxurrada-durante-temporal-campinas.ghtml",
+     "publicado_rss": "2026-12-26T01:12:52+00:00",
+     "visto_em": "2026-12-25T22:30:06-03:00",
+     "evidencia": "Choveu 46 mm em menos de 1h na região central e a maior rajada de vento chegou a 63,4 km/h às 18h50."
+    },
+    {
+     "titulo": "Chuva de Natal causa alagamentos em Campinas e deixa bairros sem energia em Piracicaba",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/campinas/chuva-de-natal-causa-alagamentos-em-campinas-e-deixa-bairros-sem-energia-em-piracicaba/",
+     "publicado_rss": "2026-12-25T23:32:38+00:00",
+     "visto_em": "2026-12-25T21:00:07-03:00",
+     "evidencia": "Em Campinas, a Defesa Civil registrou 11 ocorrências relacionadas à chuva."
+    },
+    {
+     "titulo": "Chuva forte com granizo atinge região de Campinas no Natal",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/chuva-forte-com-granizo-atinge-regiao-de-campinas-no-natal",
+     "publicado_rss": "2026-12-25T23:26:08+00:00",
+     "visto_em": "2026-12-25T21:00:07-03:00",
+     "evidencia": "Apesar do impacto e dos alagamentos no Centro, a Defesa Civil confirmou que não há registro de feridos, desalojados ou desabrigados."
+    },
+    {
+     "titulo": "Temporal causa alagamentos e deixa ônibus com passageiros ilhado em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/temporal-causa-alagamentos-e-deixa-onibus-ilhado-com-passageiros-em-campinas.ghtml",
+     "publicado_rss": "2026-12-25T22:53:27+00:00",
+     "visto_em": "2026-12-25T20:30:07-03:00",
+     "evidencia": "Um temporal que atingiu Campinas (SP) e região entre o fim da tarde e o início da noite desta sexta-feira (25) causou alagamentos e deixou um ônibus com passagerios ilhado."
     }
    ]
   },
@@ -14475,205 +14544,6 @@
      "publicado_rss": "2026-12-27T21:59:45+00:00",
      "visto_em": "2026-12-27T19:30:07-03:00",
      "evidencia": "Avenida Leão XIII, em Ribeirão Preto (SP), registrou alagamentos após chuva na tarde deste domingo (27)"
-    }
-   ]
-  },
-  {
-   "id": "9b6b322d0687",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga vias e deixa ônibus ilhado em Campinas (SP)",
-   "resumo": "Temporal na tarde e noite de 25/12 em Campinas teve 46 mm em menos de 1h, com 12 pontos de alagamento monitorados pela Emdec, carro submerso e ônibus ilhado com três passageiros. A Defesa Civil não registrou feridos, desalojados nem desabrigados.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Campinas",
-   "uf": "SP",
-   "cod_ibge": "3509502",
-   "lat": -22.8838,
-   "lon": -47.0438,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-25",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-25T20:30:07-03:00",
-   "atualizado_em": "2026-12-27T19:34:50-03:00",
-   "outros_locais": null,
-   "n_fontes": 20,
-   "n_veiculos": 8,
-   "fonte_unica": false,
-   "com_evidencia": 20,
-   "com_texto": 20,
-   "fontes": [
-    {
-     "titulo": "Ônibus tem motor danificado após ficar ilhado em enchente e precisa ser substituído em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/onibus-tem-motor-danificado-apos-ficar-ilhado-em-enchente-e-precisa-ser-substituido-em-campinas.ghtml",
-     "publicado_rss": "2026-12-27T21:58:49+00:00",
-     "visto_em": "2026-12-27T19:30:07-03:00",
-     "evidencia": "A Prefeitura de Campinas divulgou balanço de 28 ocorrências relacionadas à forte chuva, sendo 19 de quedas de árvores e de galhos e outras 9 de alagamentos em imóveis e quedas de muro."
-    },
-    {
-     "titulo": "Temporal provoca alagamentos, queda de árvore e deixa ônibus ilhado",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-provoca-alagamentos-queda-de-arvore-e-deixa-onibus-ilhado/",
-     "publicado_rss": "2026-12-27T21:50:00+00:00",
-     "visto_em": "2026-12-27T19:30:07-03:00",
-     "evidencia": "Temporal provocou 28 ocorrências em Campinas, entre alagamentos, quedas de árvores e de muros"
-    },
-    {
-     "titulo": "Ônibus tem motor danificado após ficar ilhado em enchente em Campinas",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/94149/onibus-tem-motor-danificado-apos-ficar-ilhado-em-enchente-em-campinas",
-     "publicado_rss": "2026-12-27T22:21:03+00:00",
-     "visto_em": "2026-12-27T19:30:07-03:00",
-     "evidencia": "A Prefeitura de Campinas divulgou um balanço de 28 ocorrências relacionadas à chuva, sendo 19 de quedas de árvores e galhos, e 9 de alagamentos em imóveis e quedas de muro."
-    },
-    {
-     "titulo": "Enchentes afetam casas durante forte chuva em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/enchentes-afetam-casas-durante-forte-chuva-em-campinas.ghtml",
-     "publicado_rss": "2026-12-27T21:31:59+00:00",
-     "visto_em": "2026-12-27T19:00:09-03:00",
-     "evidencia": "A forte chuva deste domingo (27), em Campinas (SP), causou enchentes que afetaram casas nos bairros Vila Satúrnia, Vila Industrial e Jardim Eulina."
-    },
-    {
-     "titulo": "Forte chuva volta a causar alagamentos em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/forte-chuva-volta-a-causar-alagamentos-campinas.ghtml",
-     "publicado_rss": "2026-12-27T20:43:14+00:00",
-     "visto_em": "2026-12-27T18:00:05-03:00",
-     "evidencia": "Dois dias depois de viver uma noite caótica devido a um temporal, Campinas (SP) voltou a registrar pontos de alagamento neste domingo (27) após uma forte chuva, que teve início às 16h50."
-    },
-    {
-     "titulo": "Temporal: Campinas tem 117 quedas de árvores",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-campinas-tem-117-quedas-de-arvores/",
-     "publicado_rss": "2026-12-26T22:58:49+00:00",
-     "visto_em": "2026-12-26T20:30:06-03:00",
-     "evidencia": "Não houve feridos, desalojados ou desabrigados."
-    },
-    {
-     "titulo": "Temporal de Natal deixa rastros de destruição na região",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-de-natal-deixa-rastros-de-destruicao-na-regiao/",
-     "publicado_rss": "2026-12-26T16:30:35+00:00",
-     "visto_em": "2026-12-26T14:30:08-03:00",
-     "evidencia": "Campinas registrou 78 ocorrências relacionadas à chuva desde o fim da tarde de sexta-feira (25) até a manhã deste sábado (26)"
-    },
-    {
-     "titulo": "Enxurrada em Campinas causa alagamentos, danos a veículos e interrupção de energia",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/94019/enxurrada-em-campinas-causa-alagamentos-danos-a-veiculos-e-interrupcao-de-energia",
-     "publicado_rss": "2026-12-26T16:20:58+00:00",
-     "visto_em": "2026-12-26T13:30:06-03:00",
-     "evidencia": "O temporal também afetou o fornecimento de energia, com a CPFL informando que aproximadamente 57 mil clientes tiveram o serviço interrompido."
-    },
-    {
-     "titulo": "Mulheres ficam ilhadas sobre carro durante enxurrada no interior de SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/mulheres-ficam-ilhadas-sobre-carro-durante-enxurrada-no-interior-de-sp.ghtml",
-     "publicado_rss": "2026-12-26T16:02:26+00:00",
-     "visto_em": "2026-12-26T13:30:06-03:00",
-     "evidencia": "Duas mulheres ficaram ilhadas em cima de um carro durante a enxurrada que atingiu Campinas (SP) na noite de sexta-feira (25)."
-    },
-    {
-     "titulo": "Campinas registra 78 ocorrências e mobiliza equipes após chuva",
-     "veiculo": "Hora Campinas",
-     "url": "https://horacampinas.com.br/campinas-registra-78-ocorrencias-e-mobiliza-equipes-apos-chuva/",
-     "publicado_rss": "2026-12-26T14:44:19+00:00",
-     "visto_em": "2026-12-26T12:30:07-03:00",
-     "evidencia": "A Defesa Civil de Campinas registrou 78 ocorrências relacionadas à chuva desde o fim da tarde de sexta-feira de Natal até a manhã deste sábado (26)."
-    },
-    {
-     "titulo": "Temporal provoca alagamentos e deixa 51 ocorrências em Campinas",
-     "veiculo": "www.noveen.com.br",
-     "url": "https://www.noveen.com.br/brasil/temporal-provoca-alagamentos-e-deixa-51-ocorrencias-em-campinas/50638",
-     "publicado_rss": "2026-12-26T14:41:00+00:00",
-     "visto_em": "2026-12-26T12:00:06-03:00",
-     "evidencia": "A Defesa Civil contabilizou 51 ocorrências relacionadas à chuva."
-    },
-    {
-     "titulo": "Campinas atualiza balanço da chuva para 78 ocorrências e mantém bloqueio em avenida neste sábado",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/campinas/campinas-atualiza-balanco-da-chuva-para-78-ocorrencias-e-mantem-bloqueio-em-avenida/",
-     "publicado_rss": "2026-12-26T13:45:54+00:00",
-     "visto_em": "2026-12-26T11:00:06-03:00",
-     "evidencia": "A chuva que atingiu Campinas na noite de sexta-feira (25), feriado de Natal, provocou 78 ocorrências atendidas pela Defesa Civil até a manhã deste sábado (26)."
-    },
-    {
-     "titulo": "Temporal derruba muro e destrói sala de casa em Campinas",
-     "veiculo": "Correio do Povo Penedo",
-     "url": "https://correiodopovo-al.com.br/noticia/2026/12/26/temporal-derruba-muro-e-destroi-sala-de-casa-em-campinas",
-     "publicado_rss": "2026-12-26T08:34:04+00:00",
-     "visto_em": "2026-12-26T07:00:07-03:00",
-     "evidencia": "Um temporal registrado no fim da tarde e no início da noite desta sexta-feira (25) derrubou um muro de aproximadamente 10 metros no Jardim Leonor, em Campinas, no interior de São Paulo."
-    },
-    {
-     "titulo": "Tempestade de Natal em Campinas deixa 51 ocorrências e alagamentos",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/tempestade-de-natal-em-campinas-deixa-51-ocorrencias-e-alagamentos",
-     "publicado_rss": "2026-12-26T09:29:39+00:00",
-     "visto_em": "2026-12-26T07:00:07-03:00",
-     "evidencia": "Campinas (SP) registrou 51 ocorrências provocadas pela chuva forte com granizo desta sexta-feira (25), feriado de Natal, segundo atualização da Defesa Civil das 22h47."
-    },
-    {
-     "titulo": "Temporal deixa 57 mil pontos sem energia elétrica em Campinas",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-deixa-57-mil-pontos-sem-energia-eletrica-em-campinas/",
-     "publicado_rss": "2026-12-26T00:38:44+00:00",
-     "visto_em": "2026-12-25T23:30:06-03:00",
-     "evidencia": "O forte temporal que caiu sobre Campinas no início da noite desta sexta-feira (25) deixou 57 mil clientes da CPFL Paulista sem energia elétrica na cidade."
-    },
-    {
-     "titulo": "Temporal derruba muro e arrasta moto e carro em Campinas; veja vídeo",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-derruba-muro-e-arrasta-moto-e-carro-em-campinas-veja-video/",
-     "publicado_rss": "2026-12-26T01:51:35+00:00",
-     "visto_em": "2026-12-25T23:00:06-03:00",
-     "evidencia": "O temporal que atingiu ano início da noite desta sexta-feira (25) derrubou um muro, arrastou uma motocicleta e um carro pela enxurrada e provocou alagamentos."
-    },
-    {
-     "titulo": "VÍDEO: motociclista enfrenta água e carro é arrastado por enxurrada durante temporal em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/motociclista-enfrenta-agua-carro-arrastado-enxurrada-durante-temporal-campinas.ghtml",
-     "publicado_rss": "2026-12-26T01:12:52+00:00",
-     "visto_em": "2026-12-25T22:30:06-03:00",
-     "evidencia": "Choveu 46 mm em menos de 1h na região central e a maior rajada de vento chegou a 63,4 km/h às 18h50."
-    },
-    {
-     "titulo": "Chuva de Natal causa alagamentos em Campinas e deixa bairros sem energia em Piracicaba",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/campinas/chuva-de-natal-causa-alagamentos-em-campinas-e-deixa-bairros-sem-energia-em-piracicaba/",
-     "publicado_rss": "2026-12-25T23:32:38+00:00",
-     "visto_em": "2026-12-25T21:00:07-03:00",
-     "evidencia": "Em Campinas, a Defesa Civil registrou 11 ocorrências relacionadas à chuva."
-    },
-    {
-     "titulo": "Chuva forte com granizo atinge região de Campinas no Natal",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/chuva-forte-com-granizo-atinge-regiao-de-campinas-no-natal",
-     "publicado_rss": "2026-12-25T23:26:08+00:00",
-     "visto_em": "2026-12-25T21:00:07-03:00",
-     "evidencia": "Apesar do impacto e dos alagamentos no Centro, a Defesa Civil confirmou que não há registro de feridos, desalojados ou desabrigados."
-    },
-    {
-     "titulo": "Temporal causa alagamentos e deixa ônibus com passageiros ilhado em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/temporal-causa-alagamentos-e-deixa-onibus-ilhado-com-passageiros-em-campinas.ghtml",
-     "publicado_rss": "2026-12-25T22:53:27+00:00",
-     "visto_em": "2026-12-25T20:30:07-03:00",
-     "evidencia": "Um temporal que atingiu Campinas (SP) e região entre o fim da tarde e o início da noite desta sexta-feira (25) causou alagamentos e deixou um ônibus com passagerios ilhado."
     }
    ]
   },
@@ -20246,6 +20116,53 @@
    ]
   },
   {
+   "id": "f20b37509225",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Piracicaba (SP) cadastra famílias atingidas por enchentes e prevê auxílio de até R$ 3 mil",
+   "resumo": "A Prefeitura de Piracicaba iniciou o cadastro porta a porta de famílias atingidas pelas enchentes, em bairros como Maracanã (área prioritária), Serra Verde e Piracicamirim. Lei aprovada prevê auxílio de até R$ 3.000 por família e isenção da conta de água de dezembro, enquanto máquinas fazem a limpeza das vias.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Piracicaba",
+   "uf": "SP",
+   "cod_ibge": "3538709",
+   "lat": -22.7265,
+   "lon": -47.784,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": null,
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-27T20:30:10-03:00",
+   "atualizado_em": "2026-12-27T20:33:37-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Piracicaba inicia cadastro porta a porta de famílias atingidas pelas enchentes para pagamento de auxílio de até R$ 3 mil",
+     "veiculo": "THMais",
+     "url": "https://thmais.com.br/cidades/campinas/piracicaba-inicia-cadastro-porta-a-porta-de-familias-atingidas-pelas-enchentes-para-pagamento-de-auxilio-de-ate-r-3-mil/",
+     "publicado_rss": "2026-12-27T23:03:29+00:00",
+     "visto_em": "2026-12-27T20:30:10-03:00",
+     "evidencia": "Após as enchentes que atingiram o município, a Prefeitura de Piracicaba colocou em prática um plano emergencial para auxiliar as famílias que tiveram suas casas e rotinas afetadas."
+    }
+   ]
+  },
+  {
    "id": "7223bb1499d8",
    "secao": "desastres",
    "tipo_evento": "outro",
@@ -24126,46 +24043,44 @@
  "contagem": {
   "publicados": 135,
   "em_acompanhamento": 20,
-  "aguardando": 21
+  "aguardando": 22
  },
  "rodada": {
-  "ultima_rodada": "2026-12-27T20:00:07-03:00",
-  "janela_horas": 2,
+  "ultima_rodada": "2026-12-27T20:30:10-03:00",
+  "janela_horas": 3,
   "coleta": {
-   "janela_horas": 2,
-   "buscas": 38,
-   "itens_brutos": 71,
-   "itens_unicos": 51,
-   "completa": false,
-   "novos": 17,
-   "descartes_filtro": 0
+   "janela_horas": 3,
+   "buscas": 39,
+   "itens_brutos": 106,
+   "itens_unicos": 74,
+   "completa": true,
+   "novos": 11,
+   "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 17,
-   "passaram_passo1": 7,
-   "lidas_passo2": 7,
-   "eventos_extraidos": 6,
-   "eventos_decididos": 3,
+   "na_fila": 11,
+   "passaram_passo1": 6,
+   "lidas_passo2": 6,
+   "eventos_extraidos": 5,
+   "eventos_decididos": 2,
    "fora_do_lote": 0,
    "espera_lote_s": 43,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.007007,
-   "chamadas": 9,
+   "custo_rodada_usd": 0.009495,
+   "chamadas": 8,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.0033,
-    "claude-sonnet-5-5": 0.003707
+    "claude-haiku-5-5": 0.003425,
+    "claude-sonnet-5-5": 0.00607
    }
   },
-  "avisos": [
-   "busca 'barragem \"risco de rompimento\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
-  ]
+  "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.4655,
-  "mes_usd": 26.6244,
+  "hoje_usd": 0.475,
+  "mes_usd": 26.6339,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
