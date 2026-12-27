@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T07:34:28-03:00",
+ "gerado_em": "2026-12-27T08:05:52-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,87 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "0d14d9d357ee",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "MS chega a 43 municípios em emergência ou calamidade após temporais",
+   "resumo": "Com o decreto de Laguna Carapã em 23/12, 43 dos 79 municípios de MS estão em emergência ou calamidade, e há duas pessoas desaparecidas por alagamentos e enxurradas, em Dourados e Fátima do Sul. Em Bela Vista, o Rio Apa subiu de 5,5 m para 11 m em 15 dias, com 70 desabrigados, 212 desalojados e cerca de 5,4 mil pessoas sem água potável; há 47 pontos de interdição nas rodovias.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Mato Grosso do Sul",
+   "uf": "MS",
+   "cod_ibge": null,
+   "lat": -21.1878,
+   "lon": -54.4729,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Rio Apa",
+   "data_evento": "2026-12-23",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 2,
+    "desabrigados_ou_desalojados": 282,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-23T20:00:08-03:00",
+   "atualizado_em": "2026-12-27T08:05:39-03:00",
+   "outros_locais": [
+    "Miranda"
+   ],
+   "n_fontes": 5,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Chuvas: MS tem 43 municípios em emergência ou calamidade e mais de 400 pessoas resgatadas",
+     "veiculo": "Jornal da Nova",
+     "url": "https://jornaldanova.com.br/noticia/477686/chuvas-ms-tem-43-municipios-em-emergencia-ou-calamidade-e-mais-de-400-pessoas-resgatadas",
+     "publicado_rss": "2026-12-27T10:34:00+00:00",
+     "visto_em": "2026-12-27T08:00:06-03:00",
+     "evidencia": "Desse total, 42 estão em situação de emergência, enquanto Miranda decretou estado de calamidade pública."
+    },
+    {
+     "titulo": "Novas chuvas deixam 43 municípios em emergência ou calamidade",
+     "veiculo": "REDE JOTA FM",
+     "url": "https://www.radiojotafm.com.br/geral/2026/12/27/novas-chuvas-deixam-43-municipios-em-emergencia-ou-calamidade.html",
+     "publicado_rss": "2026-12-27T09:04:53+00:00",
+     "visto_em": "2026-12-27T07:00:07-03:00",
+     "evidencia": "Desse total, 42 cidades estão em situação de emergência e Miranda decretou estado de calamidade pública."
+    },
+    {
+     "titulo": "Mato Grosso do Sul tem 43 municípios em emergência após temporais",
+     "veiculo": "REDE JOTA FM",
+     "url": "https://www.radiojotafm.com.br/aparecida-do-taboado/2026/12/25/mato-grosso-do-sul-tem-43-municipios-em-emergencia-apos-temporais.html",
+     "publicado_rss": "2026-12-25T11:34:37+00:00",
+     "visto_em": "2026-12-25T09:00:21-03:00",
+     "evidencia": "nesta quarta-feira havia duas pessoas desaparecidas, uma em Dourados e outra em Fátima do Sul"
+    },
+    {
+     "titulo": "Miranda atualiza decreto de emergência por causa das chuvas",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/cidades/miranda-atualiza-decreto-situacao-emergencia-chuvas-decreto-4837/",
+     "publicado_rss": "2026-12-24T11:42:58+00:00",
+     "visto_em": "2026-12-24T09:00:10-03:00",
+     "evidencia": "O prefeito de Miranda, Fábio Florença, assinou na quarta-feira (23) o Decreto nº 4.837/2026, que declara situação de emergência nas áreas urbanas e rurais do município atingidas por chuvas, alagamentos e enxurradas registrados em dezembro."
+    },
+    {
+     "titulo": "Mato Grosso do Sul tem 43 municípios em situação de emergência após alagamentos",
+     "veiculo": "Jornaldiadia",
+     "url": "https://jornaldiadia.com.br/mato-grosso-do-sul-tem-43-municipios-em-situacao-de-emergencia-apos-alagamentos/",
+     "publicado_rss": "2026-12-23T22:44:47+00:00",
+     "visto_em": "2026-12-23T20:00:08-03:00",
+     "evidencia": "Nesta quarta-feira (23), há duas pessoas desaparecidas por causa de alagamentos e enxurradas, uma em Dourados e outra em Fátima do Sul."
+    }
+   ]
+  },
   {
    "id": "a371b5cab038",
    "secao": "desastres",
@@ -355,79 +436,6 @@
      "publicado_rss": "2026-12-25T15:09:56+00:00",
      "visto_em": "2026-12-25T12:30:07-03:00",
      "evidencia": "Em Rosário do Sul, a BR-158 está totalmente interditada no km 475 por causa da chuva."
-    }
-   ]
-  },
-  {
-   "id": "0d14d9d357ee",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "MS chega a 43 municípios em emergência ou calamidade após temporais",
-   "resumo": "Com o decreto de Laguna Carapã em 23/12, 43 dos 79 municípios de MS estão em emergência ou calamidade, e há duas pessoas desaparecidas por alagamentos e enxurradas, em Dourados e Fátima do Sul. Em Bela Vista, o Rio Apa subiu de 5,5 m para 11 m em 15 dias, com 70 desabrigados, 212 desalojados e cerca de 5,4 mil pessoas sem água potável; há 47 pontos de interdição nas rodovias.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Mato Grosso do Sul",
-   "uf": "MS",
-   "cod_ibge": null,
-   "lat": -21.1878,
-   "lon": -54.4729,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "Rio Apa",
-   "data_evento": "2026-12-23",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 2,
-    "desabrigados_ou_desalojados": 282,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-23T20:00:08-03:00",
-   "atualizado_em": "2026-12-27T07:04:38-03:00",
-   "outros_locais": [
-    "Miranda"
-   ],
-   "n_fontes": 4,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Novas chuvas deixam 43 municípios em emergência ou calamidade",
-     "veiculo": "REDE JOTA FM",
-     "url": "https://www.radiojotafm.com.br/geral/2026/12/27/novas-chuvas-deixam-43-municipios-em-emergencia-ou-calamidade.html",
-     "publicado_rss": "2026-12-27T09:04:53+00:00",
-     "visto_em": "2026-12-27T07:00:07-03:00",
-     "evidencia": "Desse total, 42 cidades estão em situação de emergência e Miranda decretou estado de calamidade pública."
-    },
-    {
-     "titulo": "Mato Grosso do Sul tem 43 municípios em emergência após temporais",
-     "veiculo": "REDE JOTA FM",
-     "url": "https://www.radiojotafm.com.br/aparecida-do-taboado/2026/12/25/mato-grosso-do-sul-tem-43-municipios-em-emergencia-apos-temporais.html",
-     "publicado_rss": "2026-12-25T11:34:37+00:00",
-     "visto_em": "2026-12-25T09:00:21-03:00",
-     "evidencia": "nesta quarta-feira havia duas pessoas desaparecidas, uma em Dourados e outra em Fátima do Sul"
-    },
-    {
-     "titulo": "Miranda atualiza decreto de emergência por causa das chuvas",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/miranda-atualiza-decreto-situacao-emergencia-chuvas-decreto-4837/",
-     "publicado_rss": "2026-12-24T11:42:58+00:00",
-     "visto_em": "2026-12-24T09:00:10-03:00",
-     "evidencia": "O prefeito de Miranda, Fábio Florença, assinou na quarta-feira (23) o Decreto nº 4.837/2026, que declara situação de emergência nas áreas urbanas e rurais do município atingidas por chuvas, alagamentos e enxurradas registrados em dezembro."
-    },
-    {
-     "titulo": "Mato Grosso do Sul tem 43 municípios em situação de emergência após alagamentos",
-     "veiculo": "Jornaldiadia",
-     "url": "https://jornaldiadia.com.br/mato-grosso-do-sul-tem-43-municipios-em-situacao-de-emergencia-apos-alagamentos/",
-     "publicado_rss": "2026-12-23T22:44:47+00:00",
-     "visto_em": "2026-12-23T20:00:08-03:00",
-     "evidencia": "Nesta quarta-feira (23), há duas pessoas desaparecidas por causa de alagamentos e enxurradas, uma em Dourados e outra em Fátima do Sul."
     }
    ]
   },
@@ -6990,6 +6998,245 @@
    ]
   },
   {
+   "id": "333d74eec339",
+   "secao": "desastres",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Quaraí passa da cota de inundação e desaloja moradores em Quaraí (RS)",
+   "resumo": "O Rio Quaraí chegou a 11,45 m na sexta-feira (25), acima da cota de inundação, e seguia subindo. A Defesa Civil estima ao menos 200 pessoas fora de casa, com possível chegada a 400 afetados, e há abrigos montados no município.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Quaraí",
+   "uf": "RS",
+   "cod_ibge": "4315305",
+   "lat": -30.2795,
+   "lon": -56.153,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Quaraí",
+   "data_evento": "2026-12-24",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 1,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-25T15:00:07-03:00",
+   "atualizado_em": "2026-12-27T08:05:30-03:00",
+   "outros_locais": [],
+   "n_fontes": 25,
+   "n_veiculos": 20,
+   "fonte_unica": false,
+   "com_evidencia": 25,
+   "com_texto": 25,
+   "fontes": [
+    {
+     "titulo": "Por que a cheia do Rio Quaraí é a maior em 11 anos na fronteira do RS",
+     "veiculo": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/rs/quarai/infra/noticia/2026/12/27/por-que-cheia-rio-quarai-maior-11-anos-fronteira-rs",
+     "publicado_rss": "2026-12-27T10:09:38+00:00",
+     "visto_em": "2026-12-27T08:00:06-03:00",
+     "evidencia": "Quaraí tem 120 pessoas desabrigadas e 800 desalojadas, com cerca de 1.820 afetados no município."
+    },
+    {
+     "titulo": "Fronteira Hoje | Cheia se agrava em Quaraí e Artigas e mais de 1,6 mil pessoas deixam suas casas",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/fronteira-hoje-cheia-se-agrava-em-quarai-e-artigas-e-mais-de-16-mil-pessoas-deixam-suas-casas/",
+     "publicado_rss": "2026-12-27T02:02:56+00:00",
+     "visto_em": "2026-12-26T23:30:07-03:00",
+     "evidencia": "Às 17h deste sábado, o nível das águas atingiu 13,66 metros no lado brasileiro, aproximando-se dos 14 metros registrados na grande enchente de 2001."
+    },
+    {
+     "titulo": "Cheia do Rio Quaraí deixa cerca de mil pessoas fora de casa; 120 estão em abrigos",
+     "veiculo": "PIRANOT",
+     "url": "https://www.piranot.com.br/2026/12/26/noticias/meio-ambiente/temporais-rs-segunda-morte-passo-fundo/",
+     "publicado_rss": "2026-12-27T01:49:45+00:00",
+     "visto_em": "2026-12-26T23:00:07-03:00",
+     "evidencia": "No mesmo dia, a cheia do Rio Quaraí já tirava cerca de mil pessoas de casa, e mais de 60 mil clientes continuavam sem luz no estado."
+    },
+    {
+     "titulo": "Rio sobe e deixa mais de 1.600 pessoas fora de casa na fronteira entre RS e Uruguai",
+     "veiculo": "Jornal de Gramado",
+     "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/rio-sobe-e-deixa-mais-de-1-600-pessoas-fora-de-casa-na-fronteira-entre-rs-e-uruguai/",
+     "publicado_rss": "2026-12-27T00:30:31+00:00",
+     "visto_em": "2026-12-26T22:00:06-03:00",
+     "evidencia": "Mais de 1.600 pessoas precisaram deixar as casas após uma enchente neste sábado (26), na fronteira entre o Rio Grande do Sul e o Uruguai."
+    },
+    {
+     "titulo": "Rios passam da cota de inundação em Quaraí, Alegrete e Dom Pedrito",
+     "veiculo": "Agora RS",
+     "url": "https://agorars.com/agora-no-tempo/rios-cota-inundacao-quarai-alegrete-dom-pedrito/",
+     "publicado_rss": "2026-12-27T00:21:31+00:00",
+     "visto_em": "2026-12-26T22:00:06-03:00",
+     "evidencia": "Os rios Quaraí, Ibirapuitã e Santa Maria estão acima da cota de inundação em três cidades do Rio Grande do Sul."
+    },
+    {
+     "titulo": "Passa de 60 mil o número de clientes sem energia elétrica no Rio Grande do Sul",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/passa-de-60-mil-o-numero-de-clientes-sem-energia-eletrica-no-rio-grande-do-sul.ghtml",
+     "publicado_rss": "2026-12-27T00:51:34+00:00",
+     "visto_em": "2026-12-26T22:00:06-03:00",
+     "evidencia": "Em Quaraí, a cheia do Rio Quaraí obrigou cerca de mil pessoas a deixar as casas; 120 moradores estão em abrigos montados pela prefeitura."
+    },
+    {
+     "titulo": "Enchente do Rio Quaraí deixa mais de 1,6 mil pessoas fora de casa no RS",
+     "veiculo": "Leouve",
+     "url": "https://leouve.com.br/plantao/eventos-climaticos/enchente-do-rio-quarai-deixa-mais-de-16-mil-pessoas-fora-de-casa-no-rs/",
+     "publicado_rss": "2026-12-27T00:00:00+00:00",
+     "visto_em": "2026-12-26T21:00:07-03:00",
+     "evidencia": "Conforme boletim divulgado pela Defesa Civil municipal às 12h30 deste sábado, 120 pessoas estavam desabrigadas e outras 800 desalojadas."
+    },
+    {
+     "titulo": "Defesa Civil gaúcha aponta risco de inundação na Fronteira Oeste; saiba quais áreas poderão ser afetadas",
+     "veiculo": "www.abcmais.com",
+     "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/defesa-civil-gaucha-aponta-risco-de-inundacao-na-fronteira-oeste-saiba-quais-areas-poderao-ser-afetadas/",
+     "publicado_rss": "2026-12-26T23:19:42+00:00",
+     "visto_em": "2026-12-26T20:30:06-03:00",
+     "evidencia": "O alerta vermelho indicado pelo órgão estadual pode afetar municípios das regiões da Campanha e fronteira Oeste."
+    },
+    {
+     "titulo": "Rios transbordam em Quaraí e Dom Pedrito, no RS",
+     "veiculo": "News Rondônia",
+     "url": "https://newsrondonia.com.br/brasil/2026/12/26/rios-transbordam-quarai-dom-pedrito-rs/",
+     "publicado_rss": "2026-12-26T21:24:44+00:00",
+     "visto_em": "2026-12-26T18:30:07-03:00",
+     "evidencia": "Os rios Quaraí e Santa Maria transbordaram em Quaraí e Dom Pedrito, respectivamente, segundo boletim do Cemaden deste sábado (26)."
+    },
+    {
+     "titulo": "Temporais devastam 51 cidades no RS: 21 mil afetados e 131 mil sem luz",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/temporais-51-cidades-rs-21-mil-afetados-131-mil-sem-luz/",
+     "publicado_rss": "2026-12-26T21:00:00+00:00",
+     "visto_em": "2026-12-26T18:30:07-03:00",
+     "evidencia": "O rio que dá nome à cidade chegou a 11,45 metros, bem acima da cota de inundação, de 9 metros, depois de mais de 300 milímetros de chuva na semana."
+    },
+    {
+     "titulo": "Centro de Monitoramento da Defesa Civil do Estado atualiza as condições hidrológicas para os próximos dias no RS",
+     "veiculo": "Defesa Civil do Rio Grande do Sul",
+     "url": "https://www.defesacivil.rs.gov.br/centro-de-monitoramento-da-defesa-civil-do-estado-atualiza-as-condicoes-hidrologicas-para-os-proximos-dias-no-rs",
+     "publicado_rss": "2026-12-26T21:19:57+00:00",
+     "visto_em": "2026-12-26T18:30:07-03:00",
+     "evidencia": "O status é de alerta VERMELHO de INUNDAÇÃO dos rios Quaraí (em Quaraí) e Santa Maria (em Dom Pedrito)"
+    },
+    {
+     "titulo": "Piora a enchente na fronteira com mais de mil fora de casa",
+     "veiculo": "MetSul Meteorologia",
+     "url": "https://metsul.com/2026-12-26-enchente-artigas-quarai/",
+     "publicado_rss": "2026-12-26T20:42:05+00:00",
+     "visto_em": "2026-12-26T18:00:06-03:00",
+     "evidencia": "Com o nível das águas acima dos 13 metros, tanto em Quaraí, no Rio Grande do Sul, quanto em Artigas, no território uruguaio, mais de 1600 pessoas precisaram deixar suas casas."
+    },
+    {
+     "titulo": "Enchente agrava situação em Quaraí e restringe entrada no município",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/enchente-agrava-situacao-em-quarai-e-restringe-entrada-no-municipio/",
+     "publicado_rss": "2026-12-26T19:38:30+00:00",
+     "visto_em": "2026-12-26T17:00:07-03:00",
+     "evidencia": "Informações anteriores da Defesa Civil municipal apontavam que pelo menos 200 pessoas precisaram deixar suas residências em decorrência do avanço das águas."
+    },
+    {
+     "titulo": "Chuva deixa centenas atingidas por inundação no RS",
+     "veiculo": "SpaceMoney",
+     "url": "https://www.spacemoney.com.br/noticias/inundacao-rio-quarai-rs/",
+     "publicado_rss": "2026-12-26T19:07:00+00:00",
+     "visto_em": "2026-12-26T16:30:06-03:00",
+     "evidencia": "Centenas de pessoas foram atingidas pela inundação do Rio Quaraí, no Rio Grande do Sul, após um grande volume de chuva atingir cidades da região central e da fronteira gaúcha."
+    },
+    {
+     "titulo": "Acumulado de chuva supera 300 mm em Quaraí; rios transbordam no RS",
+     "veiculo": "Jornal SERRANOSSA",
+     "url": "https://serranossa.com.br/chuvas-rs-rios-transbordam-quarai-dom-pedrito/",
+     "publicado_rss": "2026-12-26T16:51:58+00:00",
+     "visto_em": "2026-12-26T14:00:06-03:00",
+     "evidencia": "Em Rosário do Sul, uma pessoa morreu."
+    },
+    {
+     "titulo": "Cheias avançam na Fronteira Oeste, Rio Quaraí supera em quatro metros a cota de inundação e Ibirapuitã segue subindo",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/cheias-avancam-na-fronteira-oeste-rio-quarai-supera-em-quatro-metros-a-cota-de-inundacao-e-ibirapuita-segue-subindo/",
+     "publicado_rss": "2026-12-26T16:34:54+00:00",
+     "visto_em": "2026-12-26T14:00:06-03:00",
+     "evidencia": "Pelo menos 200 pessoas precisaram deixar suas residências."
+    },
+    {
+     "titulo": "Cheia do Rio Quaraí desaloja 200 pessoas e RS espera mais chuva no sábado",
+     "veiculo": "O Cafezinho",
+     "url": "https://www.ocafezinho.com/2026-12-26/cheia-do-rio-quarai-desaloja-200-pessoas-e-rs-espera-mais-chuva-no-sabado/",
+     "publicado_rss": "2026-12-26T12:10:00+00:00",
+     "visto_em": "2026-12-26T09:30:06-03:00",
+     "evidencia": "Pelo menos 200 moradores de Quaraí, no oeste gaúcho, tiveram de sair de casa depois que o Rio Quaraí subiu a 11,45 metros, 2,45 metros acima da cota de inundação de 9 metros"
+    },
+    {
+     "titulo": "Rondas da Fronteira: enchentes, estragos e fatos que movimentam a região neste sábado",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/rondas-da-fronteira-enchentes-estragos-e-fatos-que-movimentam-a-regiao-neste-sabado/",
+     "publicado_rss": "2026-12-26T12:16:53+00:00",
+     "visto_em": "2026-12-26T09:30:06-03:00",
+     "evidencia": "Na tarde de Natal, o rio que leva o nome da cidade atingiu 11,45 metros, obrigando moradores a deixarem suas residências."
+    },
+    {
+     "titulo": "Defesa Civil alerta para risco muito alto de inundação em Quaraí",
+     "veiculo": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/cidades/2026/12/26/1053193-defesa-civil-alerta-para-risco-muito-alto-de-inundacao-em-quarai",
+     "publicado_rss": "2026-12-26T11:08:00+00:00",
+     "visto_em": "2026-12-26T08:30:07-03:00",
+     "evidencia": "A Defesa Civil do Rio Grande do Sul mantém neste sábado (26) um aviso de risco muito alto de inundação do rio Quaraí no município de mesmo nome, na fronteira com o Uruguai."
+    },
+    {
+     "titulo": "Último fim de semana do ano será marcado por calor e risco de enchentes",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/ultimo-fim-de-semana-do-ano-sera-marcado-por-calor-extremo-e-risco-de-enchentes",
+     "publicado_rss": "2026-12-26T07:30:00+00:00",
+     "visto_em": "2026-12-26T07:00:07-03:00",
+     "evidencia": "No Rio Grande do Sul, o rio Quaraí está com risco muito alto de inundação."
+    },
+    {
+     "titulo": "Chuvas de 300 mm causam enchentes e desalojam moradores no RS",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/25/rio-grande-do-sul-enfrenta-enchente-apos-chuva-de-300-mm/",
+     "publicado_rss": "2026-12-25T22:41:34+00:00",
+     "visto_em": "2026-12-25T20:00:05-03:00",
+     "evidencia": "O município de Quaraí figura entre os mais afetados, contabilizando pelo menos 200 pessoas obrigadas a deixar suas residências em decorrência da cheia do Rio Quaraí."
+    },
+    {
+     "titulo": "Temporais no RS afetam quase 15 mil pessoas no Natal",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovo-al.com.br/noticia/2026/12/25/temporais-no-rs-afetam-quase-15-mil-pessoas-no-natal",
+     "publicado_rss": "2026-12-25T19:53:06+00:00",
+     "visto_em": "2026-12-25T17:00:06-03:00",
+     "evidencia": "Em Quaraí, na Fronteira Oeste, a elevação do Rio Quaraí levou pelo menos 200 pessoas a deixar suas casas."
+    },
+    {
+     "titulo": "Rio Grande do Sul enfrenta enchente após chuva de 300 mm",
+     "veiculo": "MetSul Meteorologia",
+     "url": "https://metsul.com/2026-12-25-enchente-chuva-rios/",
+     "publicado_rss": "2026-12-25T19:24:15+00:00",
+     "visto_em": "2026-12-25T16:30:10-03:00",
+     "evidencia": "Quaraí é um dos municípios mais afetados pelas enchentes nesta sexta-feira (25), com pelo menos 200 pessoas obrigadas a deixar suas casas em consequência da cheia do Rio Quaraí."
+    },
+    {
+     "titulo": "Chuva intensa provoca alagamentos e deixa famílias desabrigadas na Campanha e Fronteira Oeste",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/chuva-intensa-provoca-alagamentos-e-deixa-familias-desabrigadas-na-campanha-e-fronteira-oeste-1.1775729",
+     "publicado_rss": "2026-12-25T19:29:09+00:00",
+     "visto_em": "2026-12-25T16:30:10-03:00",
+     "evidencia": "Em Quaraí, o nível do Rio Quaraí ultrapassou a cota de inundação, atingindo 11,45 metros durante a tarde."
+    },
+    {
+     "titulo": "Temporais no RS deixam mais de 50 mil pontos sem luz",
+     "veiculo": "tmc.com.br",
+     "url": "https://tmc.com.br/brasil/temporais-rs-deixam-mais-50-mil-pontos-sem-luz/",
+     "publicado_rss": "2026-12-25T17:32:16+00:00",
+     "visto_em": "2026-12-25T15:00:07-03:00",
+     "evidencia": "Segundo a Defesa Civil, ao menos 200 pessoas foram forçadas a abandonar suas residências."
+    }
+   ]
+  },
+  {
    "id": "1a65dca06518",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -7185,237 +7432,6 @@
      "publicado_rss": "2026-12-24T18:28:32+00:00",
      "visto_em": "2026-12-24T16:00:08-03:00",
      "evidencia": "Prefeito anuncia situação de emergência hídrica em Timbó"
-    }
-   ]
-  },
-  {
-   "id": "333d74eec339",
-   "secao": "desastres",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Quaraí passa da cota de inundação e desaloja moradores em Quaraí (RS)",
-   "resumo": "O Rio Quaraí chegou a 11,45 m na sexta-feira (25), acima da cota de inundação, e seguia subindo. A Defesa Civil estima ao menos 200 pessoas fora de casa, com possível chegada a 400 afetados, e há abrigos montados no município.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Quaraí",
-   "uf": "RS",
-   "cod_ibge": "4315305",
-   "lat": -30.2795,
-   "lon": -56.153,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Quaraí",
-   "data_evento": "2026-12-24",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-25T15:00:07-03:00",
-   "atualizado_em": "2026-12-26T23:33:16-03:00",
-   "outros_locais": [],
-   "n_fontes": 24,
-   "n_veiculos": 19,
-   "fonte_unica": false,
-   "com_evidencia": 24,
-   "com_texto": 24,
-   "fontes": [
-    {
-     "titulo": "Fronteira Hoje | Cheia se agrava em Quaraí e Artigas e mais de 1,6 mil pessoas deixam suas casas",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/fronteira-hoje-cheia-se-agrava-em-quarai-e-artigas-e-mais-de-16-mil-pessoas-deixam-suas-casas/",
-     "publicado_rss": "2026-12-27T02:02:56+00:00",
-     "visto_em": "2026-12-26T23:30:07-03:00",
-     "evidencia": "Às 17h deste sábado, o nível das águas atingiu 13,66 metros no lado brasileiro, aproximando-se dos 14 metros registrados na grande enchente de 2001."
-    },
-    {
-     "titulo": "Cheia do Rio Quaraí deixa cerca de mil pessoas fora de casa; 120 estão em abrigos",
-     "veiculo": "PIRANOT",
-     "url": "https://www.piranot.com.br/2026/12/26/noticias/meio-ambiente/temporais-rs-segunda-morte-passo-fundo/",
-     "publicado_rss": "2026-12-27T01:49:45+00:00",
-     "visto_em": "2026-12-26T23:00:07-03:00",
-     "evidencia": "No mesmo dia, a cheia do Rio Quaraí já tirava cerca de mil pessoas de casa, e mais de 60 mil clientes continuavam sem luz no estado."
-    },
-    {
-     "titulo": "Rio sobe e deixa mais de 1.600 pessoas fora de casa na fronteira entre RS e Uruguai",
-     "veiculo": "Jornal de Gramado",
-     "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/rio-sobe-e-deixa-mais-de-1-600-pessoas-fora-de-casa-na-fronteira-entre-rs-e-uruguai/",
-     "publicado_rss": "2026-12-27T00:30:31+00:00",
-     "visto_em": "2026-12-26T22:00:06-03:00",
-     "evidencia": "Mais de 1.600 pessoas precisaram deixar as casas após uma enchente neste sábado (26), na fronteira entre o Rio Grande do Sul e o Uruguai."
-    },
-    {
-     "titulo": "Rios passam da cota de inundação em Quaraí, Alegrete e Dom Pedrito",
-     "veiculo": "Agora RS",
-     "url": "https://agorars.com/agora-no-tempo/rios-cota-inundacao-quarai-alegrete-dom-pedrito/",
-     "publicado_rss": "2026-12-27T00:21:31+00:00",
-     "visto_em": "2026-12-26T22:00:06-03:00",
-     "evidencia": "Os rios Quaraí, Ibirapuitã e Santa Maria estão acima da cota de inundação em três cidades do Rio Grande do Sul."
-    },
-    {
-     "titulo": "Passa de 60 mil o número de clientes sem energia elétrica no Rio Grande do Sul",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/passa-de-60-mil-o-numero-de-clientes-sem-energia-eletrica-no-rio-grande-do-sul.ghtml",
-     "publicado_rss": "2026-12-27T00:51:34+00:00",
-     "visto_em": "2026-12-26T22:00:06-03:00",
-     "evidencia": "Em Quaraí, a cheia do Rio Quaraí obrigou cerca de mil pessoas a deixar as casas; 120 moradores estão em abrigos montados pela prefeitura."
-    },
-    {
-     "titulo": "Enchente do Rio Quaraí deixa mais de 1,6 mil pessoas fora de casa no RS",
-     "veiculo": "Leouve",
-     "url": "https://leouve.com.br/plantao/eventos-climaticos/enchente-do-rio-quarai-deixa-mais-de-16-mil-pessoas-fora-de-casa-no-rs/",
-     "publicado_rss": "2026-12-27T00:00:00+00:00",
-     "visto_em": "2026-12-26T21:00:07-03:00",
-     "evidencia": "Conforme boletim divulgado pela Defesa Civil municipal às 12h30 deste sábado, 120 pessoas estavam desabrigadas e outras 800 desalojadas."
-    },
-    {
-     "titulo": "Defesa Civil gaúcha aponta risco de inundação na Fronteira Oeste; saiba quais áreas poderão ser afetadas",
-     "veiculo": "www.abcmais.com",
-     "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/defesa-civil-gaucha-aponta-risco-de-inundacao-na-fronteira-oeste-saiba-quais-areas-poderao-ser-afetadas/",
-     "publicado_rss": "2026-12-26T23:19:42+00:00",
-     "visto_em": "2026-12-26T20:30:06-03:00",
-     "evidencia": "O alerta vermelho indicado pelo órgão estadual pode afetar municípios das regiões da Campanha e fronteira Oeste."
-    },
-    {
-     "titulo": "Rios transbordam em Quaraí e Dom Pedrito, no RS",
-     "veiculo": "News Rondônia",
-     "url": "https://newsrondonia.com.br/brasil/2026/12/26/rios-transbordam-quarai-dom-pedrito-rs/",
-     "publicado_rss": "2026-12-26T21:24:44+00:00",
-     "visto_em": "2026-12-26T18:30:07-03:00",
-     "evidencia": "Os rios Quaraí e Santa Maria transbordaram em Quaraí e Dom Pedrito, respectivamente, segundo boletim do Cemaden deste sábado (26)."
-    },
-    {
-     "titulo": "Temporais devastam 51 cidades no RS: 21 mil afetados e 131 mil sem luz",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/temporais-51-cidades-rs-21-mil-afetados-131-mil-sem-luz/",
-     "publicado_rss": "2026-12-26T21:00:00+00:00",
-     "visto_em": "2026-12-26T18:30:07-03:00",
-     "evidencia": "O rio que dá nome à cidade chegou a 11,45 metros, bem acima da cota de inundação, de 9 metros, depois de mais de 300 milímetros de chuva na semana."
-    },
-    {
-     "titulo": "Centro de Monitoramento da Defesa Civil do Estado atualiza as condições hidrológicas para os próximos dias no RS",
-     "veiculo": "Defesa Civil do Rio Grande do Sul",
-     "url": "https://www.defesacivil.rs.gov.br/centro-de-monitoramento-da-defesa-civil-do-estado-atualiza-as-condicoes-hidrologicas-para-os-proximos-dias-no-rs",
-     "publicado_rss": "2026-12-26T21:19:57+00:00",
-     "visto_em": "2026-12-26T18:30:07-03:00",
-     "evidencia": "O status é de alerta VERMELHO de INUNDAÇÃO dos rios Quaraí (em Quaraí) e Santa Maria (em Dom Pedrito)"
-    },
-    {
-     "titulo": "Piora a enchente na fronteira com mais de mil fora de casa",
-     "veiculo": "MetSul Meteorologia",
-     "url": "https://metsul.com/2026-12-26-enchente-artigas-quarai/",
-     "publicado_rss": "2026-12-26T20:42:05+00:00",
-     "visto_em": "2026-12-26T18:00:06-03:00",
-     "evidencia": "Com o nível das águas acima dos 13 metros, tanto em Quaraí, no Rio Grande do Sul, quanto em Artigas, no território uruguaio, mais de 1600 pessoas precisaram deixar suas casas."
-    },
-    {
-     "titulo": "Enchente agrava situação em Quaraí e restringe entrada no município",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/enchente-agrava-situacao-em-quarai-e-restringe-entrada-no-municipio/",
-     "publicado_rss": "2026-12-26T19:38:30+00:00",
-     "visto_em": "2026-12-26T17:00:07-03:00",
-     "evidencia": "Informações anteriores da Defesa Civil municipal apontavam que pelo menos 200 pessoas precisaram deixar suas residências em decorrência do avanço das águas."
-    },
-    {
-     "titulo": "Chuva deixa centenas atingidas por inundação no RS",
-     "veiculo": "SpaceMoney",
-     "url": "https://www.spacemoney.com.br/noticias/inundacao-rio-quarai-rs/",
-     "publicado_rss": "2026-12-26T19:07:00+00:00",
-     "visto_em": "2026-12-26T16:30:06-03:00",
-     "evidencia": "Centenas de pessoas foram atingidas pela inundação do Rio Quaraí, no Rio Grande do Sul, após um grande volume de chuva atingir cidades da região central e da fronteira gaúcha."
-    },
-    {
-     "titulo": "Acumulado de chuva supera 300 mm em Quaraí; rios transbordam no RS",
-     "veiculo": "Jornal SERRANOSSA",
-     "url": "https://serranossa.com.br/chuvas-rs-rios-transbordam-quarai-dom-pedrito/",
-     "publicado_rss": "2026-12-26T16:51:58+00:00",
-     "visto_em": "2026-12-26T14:00:06-03:00",
-     "evidencia": "Em Rosário do Sul, uma pessoa morreu."
-    },
-    {
-     "titulo": "Cheias avançam na Fronteira Oeste, Rio Quaraí supera em quatro metros a cota de inundação e Ibirapuitã segue subindo",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/cheias-avancam-na-fronteira-oeste-rio-quarai-supera-em-quatro-metros-a-cota-de-inundacao-e-ibirapuita-segue-subindo/",
-     "publicado_rss": "2026-12-26T16:34:54+00:00",
-     "visto_em": "2026-12-26T14:00:06-03:00",
-     "evidencia": "Pelo menos 200 pessoas precisaram deixar suas residências."
-    },
-    {
-     "titulo": "Cheia do Rio Quaraí desaloja 200 pessoas e RS espera mais chuva no sábado",
-     "veiculo": "O Cafezinho",
-     "url": "https://www.ocafezinho.com/2026-12-26/cheia-do-rio-quarai-desaloja-200-pessoas-e-rs-espera-mais-chuva-no-sabado/",
-     "publicado_rss": "2026-12-26T12:10:00+00:00",
-     "visto_em": "2026-12-26T09:30:06-03:00",
-     "evidencia": "Pelo menos 200 moradores de Quaraí, no oeste gaúcho, tiveram de sair de casa depois que o Rio Quaraí subiu a 11,45 metros, 2,45 metros acima da cota de inundação de 9 metros"
-    },
-    {
-     "titulo": "Rondas da Fronteira: enchentes, estragos e fatos que movimentam a região neste sábado",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/rondas-da-fronteira-enchentes-estragos-e-fatos-que-movimentam-a-regiao-neste-sabado/",
-     "publicado_rss": "2026-12-26T12:16:53+00:00",
-     "visto_em": "2026-12-26T09:30:06-03:00",
-     "evidencia": "Na tarde de Natal, o rio que leva o nome da cidade atingiu 11,45 metros, obrigando moradores a deixarem suas residências."
-    },
-    {
-     "titulo": "Defesa Civil alerta para risco muito alto de inundação em Quaraí",
-     "veiculo": "Tribuna do Sertão",
-     "url": "https://www.tribunadosertao.com.br/cidades/2026/12/26/1053193-defesa-civil-alerta-para-risco-muito-alto-de-inundacao-em-quarai",
-     "publicado_rss": "2026-12-26T11:08:00+00:00",
-     "visto_em": "2026-12-26T08:30:07-03:00",
-     "evidencia": "A Defesa Civil do Rio Grande do Sul mantém neste sábado (26) um aviso de risco muito alto de inundação do rio Quaraí no município de mesmo nome, na fronteira com o Uruguai."
-    },
-    {
-     "titulo": "Último fim de semana do ano será marcado por calor e risco de enchentes",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/ultimo-fim-de-semana-do-ano-sera-marcado-por-calor-extremo-e-risco-de-enchentes",
-     "publicado_rss": "2026-12-26T07:30:00+00:00",
-     "visto_em": "2026-12-26T07:00:07-03:00",
-     "evidencia": "No Rio Grande do Sul, o rio Quaraí está com risco muito alto de inundação."
-    },
-    {
-     "titulo": "Chuvas de 300 mm causam enchentes e desalojam moradores no RS",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/25/rio-grande-do-sul-enfrenta-enchente-apos-chuva-de-300-mm/",
-     "publicado_rss": "2026-12-25T22:41:34+00:00",
-     "visto_em": "2026-12-25T20:00:05-03:00",
-     "evidencia": "O município de Quaraí figura entre os mais afetados, contabilizando pelo menos 200 pessoas obrigadas a deixar suas residências em decorrência da cheia do Rio Quaraí."
-    },
-    {
-     "titulo": "Temporais no RS afetam quase 15 mil pessoas no Natal",
-     "veiculo": "Correio do Povo Penedo",
-     "url": "https://correiodopovo-al.com.br/noticia/2026/12/25/temporais-no-rs-afetam-quase-15-mil-pessoas-no-natal",
-     "publicado_rss": "2026-12-25T19:53:06+00:00",
-     "visto_em": "2026-12-25T17:00:06-03:00",
-     "evidencia": "Em Quaraí, na Fronteira Oeste, a elevação do Rio Quaraí levou pelo menos 200 pessoas a deixar suas casas."
-    },
-    {
-     "titulo": "Rio Grande do Sul enfrenta enchente após chuva de 300 mm",
-     "veiculo": "MetSul Meteorologia",
-     "url": "https://metsul.com/2026-12-25-enchente-chuva-rios/",
-     "publicado_rss": "2026-12-25T19:24:15+00:00",
-     "visto_em": "2026-12-25T16:30:10-03:00",
-     "evidencia": "Quaraí é um dos municípios mais afetados pelas enchentes nesta sexta-feira (25), com pelo menos 200 pessoas obrigadas a deixar suas casas em consequência da cheia do Rio Quaraí."
-    },
-    {
-     "titulo": "Chuva intensa provoca alagamentos e deixa famílias desabrigadas na Campanha e Fronteira Oeste",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/chuva-intensa-provoca-alagamentos-e-deixa-familias-desabrigadas-na-campanha-e-fronteira-oeste-1.1775729",
-     "publicado_rss": "2026-12-25T19:29:09+00:00",
-     "visto_em": "2026-12-25T16:30:10-03:00",
-     "evidencia": "Em Quaraí, o nível do Rio Quaraí ultrapassou a cota de inundação, atingindo 11,45 metros durante a tarde."
-    },
-    {
-     "titulo": "Temporais no RS deixam mais de 50 mil pontos sem luz",
-     "veiculo": "tmc.com.br",
-     "url": "https://tmc.com.br/brasil/temporais-rs-deixam-mais-50-mil-pontos-sem-luz/",
-     "publicado_rss": "2026-12-25T17:32:16+00:00",
-     "visto_em": "2026-12-25T15:00:07-03:00",
-     "evidencia": "Segundo a Defesa Civil, ao menos 200 pessoas foram forçadas a abandonar suas residências."
     }
    ]
   },
@@ -14693,61 +14709,6 @@
    ]
   },
   {
-   "id": "85d805bd3726",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Rompimento de adutora deixa Macacos (Nova Lima) e bairros de BH sem água",
-   "resumo": "Desde 20/12, o rompimento de uma adutora deixa moradores de Macacos, em Nova Lima, sem água, e a Copasa diz que mais de 50 bairros de Nova Lima e Belo Horizonte podem ser afetados. O prazo de reparo foi prorrogado e a normalização gradativa está prevista para a tarde de 24/12.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Nova Lima",
-   "uf": "MG",
-   "cod_ibge": "3144805",
-   "lat": -20.0741,
-   "lon": -43.904,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-20",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-23T19:30:06-03:00",
-   "atualizado_em": "2026-12-24T07:34:11-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Moradores de Macacos enfrentam falta de água a três dias do Natal",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/com-falta-de-agua-ha-tres-dias-moradores-de-macacos-temem-passar-natal-sem-abastecimento/",
-     "publicado_rss": "2026-12-24T05:17:57+00:00",
-     "visto_em": "2026-12-24T07:00:06-03:00",
-     "evidencia": "A Copasa informou que a normalização do serviço deve ocorrer gradativamente ao longo da tarde de quinta-feira (24/12), afetando mais de 50 bairros na cidade e na capital mineira."
-    },
-    {
-     "titulo": "Com falta de água há três dias, moradores de Macacos temem passar Natal sem abastecimento",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/23/com-falta-de-agua-ha-tres-dias-moradores-de-macacos-temem-passar-natal-sem-abastecimento",
-     "publicado_rss": "2026-12-23T22:16:39+00:00",
-     "visto_em": "2026-12-23T19:30:06-03:00",
-     "evidencia": "Eles sofrem com torneiras vazias desde o último domingo (20/12), após o rompimento de uma adutora responsável pelo abastecimento da região."
-    }
-   ]
-  },
-  {
    "id": "af9aebdbc133",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -21837,53 +21798,6 @@
    ]
   },
   {
-   "id": "038d80265f0f",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuvas bloqueiam 42 pontos de rodovias em Mato Grosso do Sul",
-   "resumo": "Boletim das 18h de 23/12 da Agesul e da PM Rodoviária aponta 42 pontos de rodovias estaduais e federais com bloqueio total ou parcial (25 interdições totais e 17 restrições), com alagamentos, erosões, pistas rompidas e pontes danificadas. Os bloqueios se concentram no sul e sudoeste do estado.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": null,
-   "uf": "MS",
-   "cod_ibge": null,
-   "lat": -21.1878,
-   "lon": -54.4729,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "Rio Amambai",
-   "data_evento": "2026-12-23",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-24T08:00:06-03:00",
-   "atualizado_em": "2026-12-24T08:03:57-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Chuvas bloqueiam 42 pontos de rodovias em Mato Grosso do Sul; veja a lista",
-     "veiculo": "www.bra1.com.br",
-     "url": "https://www.bra1.com.br/agronegocio/id-758431/chuvas_bloqueiam_42_pontos_de_rodovias_em_mato_grosso_do_sul_veja_a_lista",
-     "publicado_rss": "2026-12-24T10:33:37+00:00",
-     "visto_em": "2026-12-24T08:00:06-03:00",
-     "evidencia": "As fortes chuvas em Mato Grosso do Sul deixaram 42 pontos de rodovias estaduais e federais com bloqueio total ou parcial."
-    }
-   ]
-  },
-  {
    "id": "d6e7e6629e04",
    "secao": "desastres",
    "tipo_evento": "outro",
@@ -25785,27 +25699,27 @@
   ]
  },
  "contagem": {
-  "publicados": 149,
+  "publicados": 147,
   "em_acompanhamento": 19,
-  "aguardando": 22
+  "aguardando": 21
  },
  "rodada": {
-  "ultima_rodada": "2026-12-27T07:30:06-03:00",
+  "ultima_rodada": "2026-12-27T08:00:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 25,
-   "itens_unicos": 21,
+   "itens_brutos": 36,
+   "itens_unicos": 30,
    "completa": true,
-   "novos": 9,
-   "descartes_filtro": 3
+   "novos": 14,
+   "descartes_filtro": 0
   },
   "triagem": {
    "executada": true,
-   "na_fila": 15,
-   "passaram_passo1": 3,
-   "lidas_passo2": 3,
+   "na_fila": 14,
+   "passaram_passo1": 6,
+   "lidas_passo2": 6,
    "eventos_extraidos": 3,
    "eventos_decididos": 0,
    "fora_do_lote": 0,
@@ -25813,17 +25727,17 @@
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.002219,
-   "chamadas": 4,
+   "custo_rodada_usd": 0.004437,
+   "chamadas": 8,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.002219
+    "claude-haiku-5-5": 0.004437
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.0546,
-  "mes_usd": 26.2135,
+  "hoje_usd": 0.0591,
+  "mes_usd": 26.218,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
