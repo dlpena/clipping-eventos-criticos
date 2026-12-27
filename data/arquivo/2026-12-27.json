@@ -310,5 +310,68 @@
    "motivo": "O texto relata temporal ocorrido em 25/12, dentro das 72 horas, com decreto de situação de emergência (nº 6.874) em Águas de São Pedro (SP). O decreto é por causa natural e há danos concretos: 13 pontos atingidos, imóveis danificados e falta de energia. Não há vítimas nem desabrigados informados. Não é o mesmo evento de nenhum item da lista.",
    "gravidade_primeiro_leitor": 4
   }
+ },
+ {
+  "id": "796f050b4de3",
+  "chave": "agua|3548500",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Santos",
+  "uf": "SP",
+  "cod_ibge": "3548500",
+  "lat": -23.8689,
+  "lon": -46.2916,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Cubatão",
+  "data_evento": "2026-12-26",
+  "indicadores": {
+   "mortes": 2,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "imediata",
+  "resumo": "A Sabesp suspendeu a captação no Rio Cubatão para as buscas por dois jovens afogados em 26/12, e o abastecimento em Santos, São Vicente, Cubatão e Guarujá deve ser afetado por pelo menos 48 horas. O Governo de SP instalou gabinete de crise em 27/12, e a Sabesp mantém cerca de 100 caminhões-pipa na região.",
+  "titulo": "Captação no Rio Cubatão é suspensa e deixa Baixada Santista com abastecimento afetado",
+  "primeiro_visto_em": "2026-12-27T11:30:06-03:00",
+  "atualizado_em": "2026-12-27T11:34:18-03:00",
+  "fontes": [
+   {
+    "id": "778692e37fec",
+    "titulo": "Governo de SP cria gabinete para retomar abastecimento de água na Baixada Santista",
+    "veiculo": "tmc.com.br",
+    "site": "https://tmc.com.br",
+    "url": "https://tmc.com.br/brasil/sabesp-gabinete-crise-abastecimento-agua-baixada-santista/",
+    "publicado_rss": "2026-12-27T14:09:04+00:00",
+    "visto_em": "2026-12-27T11:30:06-03:00",
+    "evidencia": "A interrupção deve afetar o sistema de abastecimento por pelo menos 48 horas.",
+    "tem_texto": true
+   },
+   {
+    "id": "35a1f853d84a",
+    "titulo": "Governo de SP monta gabinete de crise para acompanhar falta de água na Baixada",
+    "veiculo": "Jornal da Orla",
+    "site": "https://jornaldaorla.com.br",
+    "url": "https://jornaldaorla.com.br/noticias/governosp-gabinete-falta-agua-baixada/",
+    "publicado_rss": "2026-12-27T14:00:00+00:00",
+    "visto_em": "2026-12-27T11:30:06-03:00",
+    "evidencia": "Os quatro municípios foram afetados pela interrupção temporária da captação de água no Rio Cubatão, após o afogamento de dois jovens no local, neste sábado (26).",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-27T11:34:38-03:00",
+   "publicar": true,
+   "motivo": "Os dois textos relatam fato real e recente (26-27/12/2026): a Sabesp suspendeu a captação no Rio Cubatão e o abastecimento ficou afetado em Santos, São Vicente, Cubatão e Guarujá por pelo menos 48 horas, com gabinete de crise instalado. É interrupção de captação com impacto em várias cidades. As mortes por afogamento não são desastre hídrico, então a gravidade 5 do primeiro leitor não se sustenta; fica 4, pela interrupção do abastecimento em várias cidades. Não é o mesmo evento de nenhum da lista.",
+   "gravidade_primeiro_leitor": 5
+  }
  }
 ]
