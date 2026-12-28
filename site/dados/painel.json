@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T22:37:48-03:00",
+ "gerado_em": "2026-12-27T23:03:28-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -13869,16 +13869,24 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-26T22:00:06-03:00",
-   "atualizado_em": "2026-12-27T18:35:14-03:00",
+   "atualizado_em": "2026-12-27T23:03:27-03:00",
    "outros_locais": [
     "Coari"
    ],
-   "n_fontes": 3,
-   "n_veiculos": 3,
+   "n_fontes": 4,
+   "n_veiculos": 4,
    "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
+   "com_evidencia": 4,
+   "com_texto": 4,
    "fontes": [
+    {
+     "titulo": "Prefeitura de Coari prevê R$ 2,4 milhões em shows de Réveillon em meio à estiagem",
+     "veiculo": "Portal do Zacarias",
+     "url": "https://portaldozacarias.com.br/site/noticia/prefeitura-de-coari-preve-r--2-4-milhoes-em-shows-de-reveillon-em-meio-a-estiagem/",
+     "publicado_rss": "2026-12-28T01:32:00+00:00",
+     "visto_em": "2026-12-27T23:00:10-03:00",
+     "evidencia": "Enquanto organiza as festividades, Coari está entre os municípios amazonenses que tiveram situação de emergência reconhecida em razão da estiagem."
+    },
     {
      "titulo": "Em emergência por estiagem, Coari contrata Calcinha Preta e Raça Negra por R$ 2,4 milhões",
      "veiculo": "G1",
@@ -23998,41 +24006,40 @@
   "aguardando": 20
  },
  "rodada": {
-  "ultima_rodada": "2026-12-27T22:30:06-03:00",
+  "ultima_rodada": "2026-12-27T23:00:10-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 53,
-   "itens_unicos": 41,
+   "itens_brutos": 40,
+   "itens_unicos": 33,
    "completa": true,
-   "novos": 10,
-   "descartes_filtro": 0
+   "novos": 5,
+   "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 10,
-   "passaram_passo1": 6,
-   "lidas_passo2": 6,
-   "eventos_extraidos": 6,
-   "eventos_decididos": 3,
-   "fora_do_lote": 1,
-   "espera_lote_s": 178,
+   "na_fila": 5,
+   "passaram_passo1": 2,
+   "lidas_passo2": 2,
+   "eventos_extraidos": 1,
+   "eventos_decididos": 0,
+   "fora_do_lote": 0,
+   "espera_lote_s": 0,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.043423,
-   "chamadas": 10,
+   "custo_rodada_usd": 0.00112,
+   "chamadas": 3,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.003068,
-    "claude-sonnet-5-5": 0.040355
+    "claude-haiku-5-5": 0.00112
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.53,
-  "mes_usd": 26.6889,
+  "hoje_usd": 0.5311,
+  "mes_usd": 26.69,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
