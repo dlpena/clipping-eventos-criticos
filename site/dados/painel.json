@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T21:33:59-03:00",
+ "gerado_em": "2026-12-27T22:04:43-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,22 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
-   "atualizado_em": "2026-12-27T21:04:20-03:00",
+   "atualizado_em": "2026-12-27T22:04:23-03:00",
    "outros_locais": [],
-   "n_fontes": 512,
+   "n_fontes": 513,
    "n_veiculos": 167,
    "fonte_unica": false,
-   "com_evidencia": 508,
-   "com_texto": 469,
+   "com_evidencia": 509,
+   "com_texto": 470,
    "fontes": [
+    {
+     "titulo": "Chuva forte coloca regiões de São Paulo em alerta para alagamentos",
+     "veiculo": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/geral/2026/12/27/1054002-chuva-forte-coloca-regioes-de-sao-paulo-em-alerta-para-alagamentos",
+     "publicado_rss": "2026-12-28T00:33:00+00:00",
+     "visto_em": "2026-12-27T22:00:08-03:00",
+     "evidencia": "De acordo com dados da Prefeitura de São Paulo, havia quatro pontos de alagamento intransitáveis na cidade."
+    },
     {
      "titulo": "Chuva e alagamentos: regiões de SP entram em estado de atenção",
      "veiculo": "Estadão",
@@ -14056,26 +14064,26 @@
    ]
   },
   {
-   "id": "5efe269f5591",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Estiagem leva 38 municípios de Alagoas à situação de emergência",
-   "resumo": "A estiagem prolongada em Alagoas colocou 38 dos 102 municípios sob decreto de situação de emergência, atingindo 24% da população, segundo o painel Monitor El Niño. Em Coité do Nóia, falta água até para consumo humano; 35 cidades já têm reconhecimento federal e 3 aguardam validação.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": null,
-   "uf": "AL",
-   "cod_ibge": null,
-   "lat": -9.5023,
-   "lon": -36.4849,
-   "localizacao": "aproximada (UF)",
+   "id": "e6b118b1fc94",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva forte causa alagamentos e inunda casas em Taió (SC)",
+   "resumo": "A forte chuva provocou alagamentos em Taió e inundou residências na Rua José Novotni. O alagamento interrompeu a ligação entre os bairros Padre Eduardo, Francisco Tomazoni, São José e João Paulo II e o Centro.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Taió",
+   "uf": "SC",
+   "cod_ibge": "4217808",
+   "lat": -27.0785,
+   "lon": -50.0924,
+   "localizacao": "município",
    "corpo_hidrico": null,
-   "data_evento": "2026-12-17",
+   "data_evento": "2026-12-27",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
     "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
+    "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
     "evacuacao": false,
@@ -14083,56 +14091,30 @@
     "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-18T07:00:05-03:00",
-   "atualizado_em": "2026-12-24T21:33:36-03:00",
-   "outros_locais": [
-    "38 municípios (cita Santana do Ipanema, Maribondo, Estrela de Alagoas e Palmeira dos Índios)"
-   ],
-   "n_fontes": 5,
-   "n_veiculos": 4,
+   "primeiro_visto_em": "2026-12-27T20:00:07-03:00",
+   "atualizado_em": "2026-12-27T22:04:29-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
    "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
+   "com_evidencia": 2,
+   "com_texto": 2,
    "fontes": [
     {
-     "titulo": "💧 Crise hídrica: municípios alagoanos enfrentam os impactos da seca | #CidadeAL",
-     "veiculo": "TNH1",
-     "url": "https://www.tnh1.com.br/videos/single-de-video/vid/crise-hidrica-municipios-alagoanos-enfrentam-os-impactos-da-seca-cidadeal-fia_JY3_S2E/",
-     "publicado_rss": "2026-12-24T23:30:13+00:00",
-     "visto_em": "2026-12-24T21:30:07-03:00",
-     "evidencia": "A crise hídrica atinge municípios de Alagoas, com 90% dos reservatórios de água secos nas localidades afetadas."
+     "titulo": "Temporal provoca alagamentos e enxurradas em Taió, Braço do Trombudo e Ituporanga neste domingo",
+     "veiculo": "RWTV",
+     "url": "https://rwtv.com.br/altovale/temporal-provoca-alagamentos-e-enxurradas-em-taio-braco-do-trombudo-e-ituporanga-neste-domingo/",
+     "publicado_rss": "2026-12-27T23:26:22+00:00",
+     "visto_em": "2026-12-27T22:00:08-03:00",
+     "evidencia": "Água invadiu escola em Braço do Trombudo e poste explodiu em Taió."
     },
     {
-     "titulo": "Força-tarefa em Alagoas enfrenta crise hídrica e agrícola em 38 Municípios",
-     "veiculo": "BNews Alagoas",
-     "url": "https://www.bnewsalagoas.com.br/noticias/municipios/forca-tarefa-em-alagoas-enfrenta-crise-hidrica-e-agricola-em-38-municipios.html",
-     "publicado_rss": "2026-12-23T13:15:33+00:00",
-     "visto_em": "2026-12-23T11:30:08-03:00",
-     "evidencia": "A situação de estiagem nos municípios é grave."
-    },
-    {
-     "titulo": "Alagoas cria Fundo Caatinga sem aporte obrigatório em meio a 38 cidades em emergência pela seca",
-     "veiculo": "Cadaminuto",
-     "url": "https://www.cadaminuto.com.br/noticia/2026/12/21/alagoas-cria-fundo-caatinga-sem-aporte-obrigatorio-em-meio-a-38-cidades-em-emergencia-pela-seca",
-     "publicado_rss": "2026-12-21T10:00:00+00:00",
-     "visto_em": "2026-12-21T07:30:07-03:00",
-     "evidencia": "38 municípios alagoanos estavam em situação de emergência por estiagem, com reconhecimentos federais publicados em lotes no Diário Oficial da União (DOU)"
-    },
-    {
-     "titulo": "Estiagem coloca 38 municípios de Alagoas em emergência e ameaça produção rural",
-     "veiculo": "Tribuna Hoje",
-     "url": "https://tribunahoje.com/noticias/cidades/2026/12/18/201331-estiagem-coloca-38-municipios-de-alagoas-em-emergencia-e-ameaca-producao-rural",
-     "publicado_rss": "2026-12-18T10:44:00+00:00",
-     "visto_em": "2026-12-18T08:00:06-03:00",
-     "evidencia": "O cenário levou 38 dos 102 municípios alagoanos a decretarem situação de emergência, segundo levantamento atualizado em 17 de dezembro de 2026 pelo Monitor El Niño."
-    },
-    {
-     "titulo": "Do umbuzeiro ao prato vazio: com 38 cidades em emergência, seca castiga o campo em AL enquanto plano estadual segue no papel",
-     "veiculo": "Cadaminuto",
-     "url": "https://www.cadaminuto.com.br/noticia/2026/12/18/do-umbuzeiro-ao-prato-vazio-com-38-cidades-em-emergencia-seca-castiga-o-campo-em-al-enquanto-plano-estadual-segue-no-papel",
-     "publicado_rss": "2026-12-18T09:00:00+00:00",
-     "visto_em": "2026-12-18T07:00:05-03:00",
-     "evidencia": "a estiagem prolongada já colocou 38 dos 102 municípios sob decreto de situação de emergência, atingindo 24% da população alagoana"
+     "titulo": "Forte chuva provoca alagamentos, invade residências e interrompe ligação entre bairros em Taió",
+     "veiculo": "Rádio Educadora",
+     "url": "https://www.portaleducadora.com/noticia/forte-chuva-provoca-alagamentos-invade-residencias-e-interrompe-ligacao-entre-bairros-em-taio/",
+     "publicado_rss": "2026-12-27T22:31:44+00:00",
+     "visto_em": "2026-12-27T20:00:07-03:00",
+     "evidencia": "A forte chuva que atingiu Taió provocou alagamentos e transtornos em diferentes pontos do município."
     }
    ]
   },
@@ -14364,53 +14346,6 @@
      "publicado_rss": "2026-12-25T22:53:27+00:00",
      "visto_em": "2026-12-25T20:30:07-03:00",
      "evidencia": "Um temporal que atingiu Campinas (SP) e região entre o fim da tarde e o início da noite desta sexta-feira (25) causou alagamentos e deixou um ônibus com passagerios ilhado."
-    }
-   ]
-  },
-  {
-   "id": "e6b118b1fc94",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva forte causa alagamentos e inunda casas em Taió (SC)",
-   "resumo": "A forte chuva provocou alagamentos em Taió e inundou residências na Rua José Novotni. O alagamento interrompeu a ligação entre os bairros Padre Eduardo, Francisco Tomazoni, São José e João Paulo II e o Centro.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Taió",
-   "uf": "SC",
-   "cod_ibge": "4217808",
-   "lat": -27.0785,
-   "lon": -50.0924,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-27",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-27T20:00:07-03:00",
-   "atualizado_em": "2026-12-27T20:03:45-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Forte chuva provoca alagamentos, invade residências e interrompe ligação entre bairros em Taió",
-     "veiculo": "Rádio Educadora",
-     "url": "https://www.portaleducadora.com/noticia/forte-chuva-provoca-alagamentos-invade-residencias-e-interrompe-ligacao-entre-bairros-em-taio/",
-     "publicado_rss": "2026-12-27T22:31:44+00:00",
-     "visto_em": "2026-12-27T20:00:07-03:00",
-     "evidencia": "A forte chuva que atingiu Taió provocou alagamentos e transtornos em diferentes pontos do município."
     }
    ]
   },
@@ -19991,49 +19926,65 @@
    ]
   },
   {
-   "id": "671e8570564e",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água atinge bairros de Campos (RJ) há até duas semanas",
-   "resumo": "Moradores da Tapera relatam cerca de duas semanas sem água, e em Guarus e na Codim a queixa é de uma semana, com protestos que fecharam a BR-101 e a BR-356. A Águas do Paraíba não apresentou explicação nem previsão de normalização.",
+   "id": "9c93cd521647",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Sidrolândia (MS) decreta situação de emergência por 180 dias após chuvas",
+   "resumo": "A prefeitura de Sidrolândia declarou situação de emergência por 180 dias (Decreto 522, de 16/12, publicado em 24/12) após chuvas intensas que causaram alagamentos, erosões e danos a estradas e pontes rurais. O decreto cita prejuízo ao transporte de pacientes e ao atendimento de saúde, e duas frentes de trabalho recuperavam estradas até 22/12.",
    "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Campos",
-   "uf": "RJ",
-   "cod_ibge": null,
-   "lat": -22.2764,
-   "lon": -42.824,
-   "localizacao": "aproximada (UF)",
+   "urgencia": "dias",
+   "municipio": "Sidrolândia",
+   "uf": "MS",
+   "cod_ibge": "5007901",
+   "lat": -21.0939,
+   "lon": -54.9421,
+   "localizacao": "município",
    "corpo_hidrico": null,
-   "data_evento": "2026-12-24",
+   "data_evento": "2026-12-20",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
+    "desabrigados_ou_desalojados": 83,
+    "decreto": "situacao_de_emergencia",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
-    "abastecimento_interrompido": true,
+    "abastecimento_interrompido": false,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-24T22:00:07-03:00",
-   "atualizado_em": "2026-12-24T22:03:43-03:00",
+   "primeiro_visto_em": "2026-12-25T07:30:07-03:00",
+   "atualizado_em": "2026-12-27T22:04:43-03:00",
    "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 2,
    "fontes": [
     {
-     "titulo": "Falta de água em Campos: moradores cobram resposta da Águas do Paraíba na véspera de Natal",
-     "veiculo": "www.portalviu.com.br",
-     "url": "https://www.portalviu.com.br/cidades/falta-de-agua-campos-tapera-guarus-codim",
-     "publicado_rss": "2026-12-25T00:48:00+00:00",
-     "visto_em": "2026-12-24T22:00:07-03:00",
-     "evidencia": "A falta de água em Campos chega à véspera de Natal com moradores de diferentes regiões da cidade sem abastecimento regular."
+     "titulo": "Sidrolândia decreta emergência por 180 dias após chuva superar média mensal e comprometer estradas rurais",
+     "veiculo": "Região News",
+     "url": "https://www.regiaonews.com.br/sidrolandia-ms/sidrolandia-decreta-emergencia-por-180-dias-apos-chuva-superar-media-mensal-e-comprometer-estradas-rurais",
+     "publicado_rss": "2026-12-28T00:06:00+00:00",
+     "visto_em": "2026-12-27T22:00:08-03:00",
+     "evidencia": "A Prefeitura de Sidrolândia decretou situação de emergência por 180 dias em razão dos estragos provocados pelas chuvas, que comprometeram estradas rurais, pontes e acessos utilizados por produtores e moradores de comunidades do município."
+    },
+    {
+     "titulo": "Sidrolândia decreta emergência e total chega a 44 municípios em Mato Grosso do Sul",
+     "veiculo": "Capital News",
+     "url": "https://www.capitalnews.com.br/politica-e-poder/executivo/sidrolandia-decreta-emergencia-e-total-chega-a-44-municipios-em-mato-grosso-do-sul/452240",
+     "publicado_rss": "2026-12-25T17:40:00+00:00",
+     "visto_em": "2026-12-25T15:00:07-03:00",
+     "evidencia": "Sidrolândia decreta emergência e total chega a 44 municípios em Mato Grosso do Sul"
+    },
+    {
+     "titulo": "Sidrolândia decreta emergência por 180 dias por causa das chuvas",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/meio-ambiente/sidrolandia-decreta-emergencia-180-dias-chuvas-jardim-ponta-pora-guia-lopes/",
+     "publicado_rss": "2026-12-25T10:00:00+00:00",
+     "visto_em": "2026-12-25T07:30:07-03:00",
+     "evidencia": "Segundo estimativa de levantamento de campo citada no decreto, os alagamentos de 20 de dezembro na sede do município atingiram cerca de 83 famílias, e 28 delas estão em alojamentos provisórios."
     }
    ]
   },
@@ -20911,61 +20862,6 @@
      "publicado_rss": "2026-12-24T19:16:36+00:00",
      "visto_em": "2026-12-24T16:30:07-03:00",
      "evidencia": "Vai continuar faltando água. Nos dias mais quentes, nos dias de alto consumo”, afirmou o prefeito."
-    }
-   ]
-  },
-  {
-   "id": "9c93cd521647",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Sidrolândia (MS) decreta situação de emergência por 180 dias após chuvas",
-   "resumo": "A prefeitura de Sidrolândia declarou situação de emergência por 180 dias (Decreto 522, de 16/12, publicado em 24/12) após chuvas intensas que causaram alagamentos, erosões e danos a estradas e pontes rurais. O decreto cita prejuízo ao transporte de pacientes e ao atendimento de saúde, e duas frentes de trabalho recuperavam estradas até 22/12.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Sidrolândia",
-   "uf": "MS",
-   "cod_ibge": "5007901",
-   "lat": -21.0939,
-   "lon": -54.9421,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-20",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 83,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-25T07:30:07-03:00",
-   "atualizado_em": "2026-12-25T15:03:51-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Sidrolândia decreta emergência e total chega a 44 municípios em Mato Grosso do Sul",
-     "veiculo": "Capital News",
-     "url": "https://www.capitalnews.com.br/politica-e-poder/executivo/sidrolandia-decreta-emergencia-e-total-chega-a-44-municipios-em-mato-grosso-do-sul/452240",
-     "publicado_rss": "2026-12-25T17:40:00+00:00",
-     "visto_em": "2026-12-25T15:00:07-03:00",
-     "evidencia": "Sidrolândia decreta emergência e total chega a 44 municípios em Mato Grosso do Sul"
-    },
-    {
-     "titulo": "Sidrolândia decreta emergência por 180 dias por causa das chuvas",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/meio-ambiente/sidrolandia-decreta-emergencia-180-dias-chuvas-jardim-ponta-pora-guia-lopes/",
-     "publicado_rss": "2026-12-25T10:00:00+00:00",
-     "visto_em": "2026-12-25T07:30:07-03:00",
-     "evidencia": "Segundo estimativa de levantamento de campo citada no decreto, os alagamentos de 20 de dezembro na sede do município atingiram cerca de 83 famílias, e 28 delas estão em alojamentos provisórios."
     }
    ]
   },
@@ -23971,45 +23867,45 @@
   ]
  },
  "contagem": {
-  "publicados": 133,
+  "publicados": 131,
   "em_acompanhamento": 20,
-  "aguardando": 21
+  "aguardando": 20
  },
  "rodada": {
-  "ultima_rodada": "2026-12-27T21:30:08-03:00",
+  "ultima_rodada": "2026-12-27T22:00:08-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 52,
+   "itens_brutos": 50,
    "itens_unicos": 39,
    "completa": true,
-   "novos": 11,
-   "descartes_filtro": 1
+   "novos": 15,
+   "descartes_filtro": 3
   },
   "triagem": {
    "executada": true,
-   "na_fila": 11,
-   "passaram_passo1": 7,
-   "lidas_passo2": 7,
-   "eventos_extraidos": 3,
+   "na_fila": 15,
+   "passaram_passo1": 4,
+   "lidas_passo2": 4,
+   "eventos_extraidos": 4,
    "eventos_decididos": 0,
    "fora_do_lote": 0,
    "espera_lote_s": 0,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.004723,
-   "chamadas": 8,
+   "custo_rodada_usd": 0.003256,
+   "chamadas": 5,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.004723
+    "claude-haiku-5-5": 0.003256
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.4833,
-  "mes_usd": 26.6422,
+  "hoje_usd": 0.4866,
+  "mes_usd": 26.6455,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
