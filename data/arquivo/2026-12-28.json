@@ -514,7 +514,7 @@
   "resumo": "Chuva com ventos de até 58 km/h em 27/12 derrubou 13 árvores, causou danos estruturais em duas casas e deixou quatro moradores desalojados em Presidente Prudente. Houve interrupção de energia em pontos da cidade, e a Energisa mobilizou equipes para os reparos.",
   "titulo": "Temporal derruba 13 árvores e deixa 4 desalojados em Presidente Prudente (SP)",
   "primeiro_visto_em": "2026-12-28T09:00:06-03:00",
-  "atualizado_em": "2026-12-28T09:06:10-03:00",
+  "atualizado_em": "2026-12-28T10:34:47-03:00",
   "fontes": [
    {
     "id": "2f21bc6d5324",
@@ -525,6 +525,17 @@
     "publicado_rss": "2026-12-28T11:52:58+00:00",
     "visto_em": "2026-12-28T09:00:06-03:00",
     "evidencia": "Os imóveis foram parcialmente interditados, e os quatro moradores desalojados ficaram na casa de familiares.",
+    "tem_texto": true
+   },
+   {
+    "id": "563bbefbda0d",
+    "titulo": "Chuva e ventania derrubam árvores, danificam casas e deixam quatro desalojados em Presidente Prudente",
+    "veiculo": "Diário de Prudente",
+    "site": "https://www.diariodeprudente.com",
+    "url": "https://www.diariodeprudente.com/chuva-e-ventania-derrubam-arvores-danificam-casas-e-deixam-quatro-desalojados-em-presidente-prudente/",
+    "publicado_rss": "2026-12-28T13:25:45+00:00",
+    "visto_em": "2026-12-28T10:30:07-03:00",
+    "evidencia": "deixou quatro pessoas desalojadas.",
     "tem_texto": true
    }
   ],
@@ -868,6 +879,162 @@
    "publicar": true,
    "motivo": "O texto sustenta fato real e recente: rompimento da Barragem da Garra durante as inundações de 25/12 e decreto de situação de emergência atualizado em 27/12 em Rosário do Sul (RS). É um evento novo em relação aos publicados, que não citam o rompimento. Gravidade 5 pela rubrica (rompimento de barragem). O texto não menciona mortes, desabrigados nem evacuação.",
    "gravidade_primeiro_leitor": 5
+  }
+ },
+ {
+  "id": "8c8b6628930c",
+  "chave": "agua|2915601",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Itamaraju",
+  "uf": "BA",
+  "cod_ibge": "2915601",
+  "lat": -17.0088,
+  "lon": -39.7648,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio do Ouro",
+  "data_evento": "2026-12-27",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "A Embasa informou em 27/12 que a estiagem reduziu o nível do Rio do Ouro e causa oscilações de pressão e falta de água em algumas áreas de Itamaraju. A empresa instala nova captação no Rio Jucuruçu e não deu prazo para normalizar o fornecimento.",
+  "titulo": "Baixo nível do Rio do Ouro compromete abastecimento de água em Itamaraju (BA)",
+  "primeiro_visto_em": "2026-12-28T10:30:07-03:00",
+  "atualizado_em": "2026-12-28T10:34:38-03:00",
+  "fontes": [
+   {
+    "id": "b86e4e7f7a01",
+    "titulo": "Nível crítico do Rio do Ouro afeta abastecimento de água em Itamaraju",
+    "veiculo": "Siga a Notícia",
+    "site": "https://sigaanoticia.com.br",
+    "url": "https://sigaanoticia.com.br/nivel-critico-do-rio-do-ouro-afeta-abastecimento-de-agua-em-itamaraju/",
+    "publicado_rss": "2026-12-28T13:05:08+00:00",
+    "visto_em": "2026-12-28T10:30:07-03:00",
+    "evidencia": "O sistema apresenta oscilações na pressão, comprometendo o fornecimento de água em algumas áreas da cidade.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-28T10:37:03-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta um fato real e atual no Brasil: a Embasa divulgou em 27/12 que o baixo nível do Rio do Ouro, por causa da estiagem, afeta o abastecimento de Itamaraju. Há oscilação de pressão e falta de água em algumas áreas, sem prazo de normalização. Não é falta pontual nem evento já resolvido. O impacto é parcial (algumas áreas), sem racionamento ou decreto, então a gravidade fica em 3, abaixo da estimativa do primeiro leitor. Não coincide com os eventos já publicados (Camaçari e Ibipitanga).",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "313d1abfdf4a",
+  "chave": "cheia|3541406",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Presidente Prudente",
+  "uf": "SP",
+  "cod_ibge": "3541406",
+  "lat": -21.9932,
+  "lon": -51.3431,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-27",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 4,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "Chuva forte com ventos na tarde de 27/12 derrubou 13 árvores e danificou duas casas no Jardim Itapura, que foram parcialmente interditadas, deixando quatro moradores desalojados. A Energisa registrou danos na rede elétrica, principalmente nas regiões Leste e Sul, e a Defesa Civil mediu rajada máxima de 58 km/h.",
+  "titulo": "Temporal derruba 13 árvores e deixa quatro desalojados em Presidente Prudente (SP)",
+  "primeiro_visto_em": "2026-12-28T10:30:07-03:00",
+  "atualizado_em": "2026-12-28T10:34:42-03:00",
+  "fontes": [
+   {
+    "id": "c8786ec57aa3",
+    "titulo": "Temporal derruba 13 árvores e deixa quatro desalojados em Presidente Prudente",
+    "veiculo": "sentidohorario.com.br",
+    "site": "https://sentidohorario.com.br",
+    "url": "https://sentidohorario.com.br/temporal-derruba-13-arvores-e-deixa-quatro-desalojados-em-presidente-prudente/",
+    "publicado_rss": "2026-12-28T13:06:00+00:00",
+    "visto_em": "2026-12-28T10:30:07-03:00",
+    "evidencia": "Os imóveis foram parcialmente interditados, e os quatro moradores desalojados ficaram na casa de familiares.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-28T10:37:03-03:00",
+   "publicar": true,
+   "motivo": "Temporal real em 27/12 em Presidente Prudente (SP), com 13 árvores caídas, duas casas interditadas e quatro desalojados, sustentado pelo texto. Impacto local, sem decreto, vítimas ou alagamento relevante; gravidade 3 (a ficha tinha 4). Não é o mesmo evento da falta de água de 24/12 (nº 11).",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "703c80882743",
+  "chave": "agua|3509700",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Campos do Jordão",
+  "uf": "SP",
+  "cod_ibge": "3509700",
+  "lat": -22.7016,
+  "lon": -45.5331,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-28",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "A falta de água atingiu moradores e turistas em bairros como Pica-Pau, Alto da Boa Vista, Vila São Paulo e Vila Natal durante o feriado de Natal. Em 28/12 a Prefeitura notificou a Sabesp exigindo solução, e a Defesa Civil mantém um caminhão-pipa disponível.",
+  "titulo": "Falta de água atinge bairros de Campos do Jordão (SP) e Prefeitura notifica Sabesp",
+  "primeiro_visto_em": "2026-12-28T10:30:07-03:00",
+  "atualizado_em": "2026-12-28T10:35:24-03:00",
+  "fontes": [
+   {
+    "id": "cf6df9c3323e",
+    "titulo": "Prefeitura notifica Sabesp após falta de água em bairros e cobra solução para o abastecimento em Campos do Jordão",
+    "veiculo": "AgoraVale",
+    "site": "https://agoravale.com.br",
+    "url": "https://agoravale.com.br/noticias/servicos/prefeitura-notifica-sabesp-apos-falta-de-agua-em-bairros-e-cobra-solucao-para-o-abastecimento-em-campos-do-jordao",
+    "publicado_rss": "2026-12-28T13:23:37+00:00",
+    "visto_em": "2026-12-28T10:30:07-03:00",
+    "evidencia": "A falta de água atingiu moradores e turistas, principalmente nas regiões do Pica-Pau, Alto da Boa Vista, Vila São Paulo e Vila Natal, além de outras localidades do município.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-28T10:40:02-03:00",
+   "publicar": true,
+   "motivo": "Falta de água em vários bairros de Campos do Jordão (SP) durante o feriado de Natal, com notificação formal da Prefeitura à Sabesp em 28/12 e caminhão-pipa da Defesa Civil. O texto sustenta um fato real, recente e que não é pontual. O número de bairros afetados é limitado e não há racionamento declarado nem colapso da cidade inteira, então a gravidade é moderada. Nenhum evento publicado trata de Campos do Jordão.",
+   "gravidade_primeiro_leitor": 3
   }
  }
 ]
