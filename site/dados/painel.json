@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T15:35:38-03:00",
+ "gerado_em": "2026-12-28T16:06:05-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,185 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "1493125752c5",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Enchente no RS afeta 51 municípios; rios Quaraí e Santa Maria transbordam",
+   "resumo": "Balanço da Defesa Civil estadual aponta 21.385 pessoas afetadas em 51 municípios, 48 desabrigadas e 449 desalojadas, além de uma morte em Rosário do Sul. Os rios Quaraí e Santa Maria transbordaram, e Dom Pedrito e Quaraí estão sob alerta vermelho de inundação.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Dom Pedrito",
+   "uf": "RS",
+   "cod_ibge": "4306601",
+   "lat": -31.0571,
+   "lon": -54.6651,
+   "localizacao": "município",
+   "corpo_hidrico": "rio Santa Maria",
+   "data_evento": "2026-12-26",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 497,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "inundacao",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-26T13:00:05-03:00",
+   "atualizado_em": "2026-12-28T16:03:31-03:00",
+   "outros_locais": [
+    "Passo Fundo",
+    "Alegrete",
+    "Muliterno"
+   ],
+   "n_fontes": 17,
+   "n_veiculos": 16,
+   "fonte_unica": false,
+   "com_evidencia": 17,
+   "com_texto": 15,
+   "fontes": [
+    {
+     "titulo": "Membros da COMPDEC se reúnem para definir ações diante da cheia do Rio Santa Maria",
+     "veiculo": "FOLHA DA CIDADE",
+     "url": "https://www.jornalfolhadacidade.com.br/2026/12/membros-da-compdec-se-reunem-para.html",
+     "publicado_rss": "2026-12-28T17:26:00+00:00",
+     "visto_em": "2026-12-28T16:00:08-03:00",
+     "evidencia": "O nível do Rio Santa Maria estava em 11,69 metros, ultrapassando em 75 centímetros a cota de inundação, estabelecida em 11 metros."
+    },
+    {
+     "titulo": "Temporais deixam três mortos no Rio Grande do Sul; uma das vítimas é de Passo Fundo",
+     "veiculo": "Rádio Uirapuru",
+     "url": "https://rduirapuru.com.br/temporais-deixam-tres-mortos-no-rio-grande-do-sul-uma-das-vitimas-e-de-passo-fundo/",
+     "publicado_rss": "2026-12-28T18:16:02+00:00",
+     "visto_em": "2026-12-28T15:30:09-03:00",
+     "evidencia": "Subiu para três o número de mortes provocadas pelos temporais que atingem o Rio Grande do Sul desde o dia 20 de dezembro."
+    },
+    {
+     "titulo": "Defesa Civil estadual alerta para risco muito alto de inundação do Rio Ibirapuitã no município de Alegrete",
+     "veiculo": "Portal do Estado do Rio Grande do Sul",
+     "url": "https://estado.rs.gov.br/defesa-civil-estadual-alerta-para-risco-muito-alto-de-inundacao-do-rio-ibirapuita-no-municipio-de-alegrete",
+     "publicado_rss": "2026-12-28T17:56:24+00:00",
+     "visto_em": "2026-12-28T15:30:09-03:00",
+     "evidencia": "Defesa Civil estadual emitiu, na tarde desta segunda-feira (28/12), um alerta vermelho que aponta risco muito alto de inundação do Rio Ibirapuitã na cidade de Alegrete."
+    },
+    {
+     "titulo": "Homem de 79 anos morre após ser atingido por árvore em temporal no RS",
+     "veiculo": "viva.com.br",
+     "url": "https://viva.com.br/noticias/homem-de-79-anos-morre-apos-ser-atingido-por-arvore-em-temporal-no-rs.html",
+     "publicado_rss": "2026-12-28T17:06:00+00:00",
+     "visto_em": "2026-12-28T14:30:06-03:00",
+     "evidencia": "Um homem de 79 anos morreu no sábado, 26, após ser atingido por uma árvore na cidade de Muliterno, em meio às fortes chuvas registradas no Rio Grande do Sul."
+    },
+    {
+     "titulo": "Idoso de 79 anos morre atingido por árvore em temporal no RS; estado tem 3 mortes",
+     "veiculo": "www.bra1.com.br",
+     "url": "https://www.bra1.com.br/geral/id-760964/idoso_de_79_anos_morre_atingido_por_arvore_em_temporal_no_rs_estado_tem_3_mortes",
+     "publicado_rss": "2026-12-28T17:02:34+00:00",
+     "visto_em": "2026-12-28T14:30:06-03:00",
+     "evidencia": "Um homem de 79 anos morreu no sábado, 26, depois de ser atingido por uma árvore na cidade de Muliterno, em meio às fortes chuvas que atingem o Rio Grande do Sul."
+    },
+    {
+     "titulo": "Inmet emite alertas laranja e amarelo para temporais no RS até quarta-feira; rios têm risco de inundação",
+     "veiculo": "abc+",
+     "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/inmet-emite-alertas-laranja-e-amarelo-para-temporais-no-rs-ate-quarta-feira-rios-tem-risco-de-inundacao/",
+     "publicado_rss": "2026-12-28T16:31:14+00:00",
+     "visto_em": "2026-12-28T14:00:07-03:00",
+     "evidencia": "A Defesa Civil alerta para o risco muito alto de inundação do rio Ibirapuitã, em Alegrete, com aviso válido até as 13h20 desta segunda-feira (28)."
+    },
+    {
+     "titulo": "Idoso morre após queda de árvore durante as fortes chuvas no Rio Grande do Sul",
+     "veiculo": "Estadão",
+     "url": "https://www.estadao.com.br/brasil/idoso-morre-apos-queda-de-arvore-durante-as-fortes-chuvas-no-rio-grande-do-sul/",
+     "publicado_rss": "2026-12-28T14:22:00+00:00",
+     "visto_em": "2026-12-28T12:00:06-03:00",
+     "evidencia": "Um homem de 79 anos morreu no sábado, 26, após ser atingido por uma árvore na cidade de Muliterno, em meio às fortes chuvas registradas no Rio Grande do Sul."
+    },
+    {
+     "titulo": "Subiu para três o número de mortos em decorrência dos temporais que atingem o Rio Grande do Sul desde 20 de dezembro. A terceira morte foi confirmada em Muliterno, no Norte do estado, onde um homem de 79 anos morreu após ser atingido por uma ár",
+     "veiculo": "Instagram",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UcHRrbHZoaGZuUUYyYVk3TTdrV1B2OGFIdVlRWHBaZzFNR1p2TjI3T2JNMUFiVHRPakxwWFBobU5lbE1ZdzZTZUlnVWNBcWJuY3c?oc=5",
+     "publicado_rss": "2026-12-28T14:52:47+00:00",
+     "visto_em": "2026-12-28T12:00:06-03:00",
+     "evidencia": "Subiu para três o número de mortos em decorrência dos temporais que atingem o Rio Grande do Sul desde 20 de dezembro."
+    },
+    {
+     "titulo": "Defesa Civil confirma terceira morte após temporais no Rio Grande do Sul e soma 1.143 fora de casa",
+     "veiculo": "Mix Vale",
+     "url": "https://www.mixvale.com.br/2026/12/28/defesa-civil-confirma-terceira-morte-apos-temporais-no-rio-grande-do-sul-e-soma-1-143-fora-de-casa/",
+     "publicado_rss": "2026-12-28T13:27:35+00:00",
+     "visto_em": "2026-12-28T11:00:07-03:00",
+     "evidencia": "Três pessoas morreram após os temporais no Rio Grande do Sul desde 20 de dezembro de 2026, segundo balanço da Defesa Civil estadual."
+    },
+    {
+     "titulo": "Cidades do Rio Grande do Sul têm alerta alto de risco de inundação",
+     "veiculo": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/cidades-do-rio-grande-do-sul-tem-alerta-alto-de-risco-de-inundacao-veja-lista",
+     "publicado_rss": "2026-12-28T09:12:00+00:00",
+     "visto_em": "2026-12-28T07:00:08-03:00",
+     "evidencia": "O Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden) mantém alerta de nível alto para risco de inundação em quatro cidades do Rio Grande do Sul: Alegrete, Dom Pedrito, Jaguarão e Rosário do Sul."
+    },
+    {
+     "titulo": "Rio Santa Maria ultrapassa cota de inundação e famílias deixam residências em Dom Pedrito",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/rio-santa-maria-ultrapassa-cota-de-inundacao-e-familias-deixam-residencias-em-dom-pedrito-1.1776033",
+     "publicado_rss": "2026-12-27T17:15:00+00:00",
+     "visto_em": "2026-12-27T14:30:07-03:00",
+     "evidencia": "ao menos 17 famílias, num total 38 pessoas, já deixaram suas casas e estão acolhidas no Parque Juventino Corrêa de Moura"
+    },
+    {
+     "titulo": "Mulher morre após ser atingida por árvore durante vendaval em Passo Fundo",
+     "veiculo": "Leouve",
+     "url": "https://leouve.com.br/plantao/eventos-climaticos/mulher-morre-apos-ser-atingida-por-arvore-durante-vendaval-em-passo-fundo/",
+     "publicado_rss": "2026-12-27T12:09:38+00:00",
+     "visto_em": "2026-12-27T09:30:07-03:00",
+     "evidencia": "A queda de uma árvore matou uma mulher de 62 anos em Passo Fundo, na tarde do último sábado (26)."
+    },
+    {
+     "titulo": "Após deixar dois mortos, chuva começa a se afastar, mas RS ainda tem chance de temporais neste domingo",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/27/chuva-comeca-a-se-afastar-mas-rs-ainda-tem-chance-de-temporais-domingo.ghtml",
+     "publicado_rss": "2026-12-27T03:00:00+00:00",
+     "visto_em": "2026-12-27T07:00:07-03:00",
+     "evidencia": "O Rio Grande do Sul registrou dois óbitos em decorrência de tempestades no Feriado de Natal."
+    },
+    {
+     "titulo": "Vendaval mata mulher de 62 anos em temporal no Rio Grande do Sul",
+     "veiculo": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/rs/passo-fundo/infra/noticia/2026/12/26/vendaval-mata-mulher-62-anos-temporal-rio-grande-sul",
+     "publicado_rss": "2026-12-27T00:29:00+00:00",
+     "visto_em": "2026-12-26T22:00:06-03:00",
+     "evidencia": "Uma mulher de 62 anos morreu no sábado (26 de dezembro) em Passo Fundo, no norte do Rio Grande do Sul, atingida pela queda de uma árvore durante um vendaval com chuva."
+    },
+    {
+     "titulo": "Dom Pedrito: rio tira famílias de casa",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-rbs-noticias/video/dom-pedrito-rio-tira-familias-de-casa-15365656.ghtml",
+     "publicado_rss": "2026-12-26T23:27:42+00:00",
+     "visto_em": "2026-12-26T21:30:07-03:00",
+     "evidencia": "Dom Pedrito: rio tira famílias de casa G1"
+    },
+    {
+     "titulo": "Mulher morre após queda de árvore em Passo Fundo e RS chega a duas mortes por temporais",
+     "veiculo": "Sul 21",
+     "url": "https://sul21.com.br/noticias/geral/2026/12/mulher-morre-apos-queda-de-arvore-em-passo-fundo-e-rs-chega-a-duas-mortes-por-temporais/",
+     "publicado_rss": "2026-12-26T21:54:00+00:00",
+     "visto_em": "2026-12-26T19:00:08-03:00",
+     "evidencia": "Uma mulher de 62 anos morreu após ser atingida pela queda de uma árvore em Passo Fundo, no norte do Rio Grande do Sul."
+    },
+    {
+     "titulo": "Enchente no Rio Grande do Sul: rios Quaraí e Santa Maria transbordam, Dom Pedrito entra em alerta vermelho e temporais afetam 21,3 mil pessoas",
+     "veiculo": "Folha de Curitiba",
+     "url": "https://folhadecuritiba.com.br/enchente-rio-grande-do-sul-quarai-dom-pedrito/",
+     "publicado_rss": "2026-12-26T15:45:46+00:00",
+     "visto_em": "2026-12-26T13:00:05-03:00",
+     "evidencia": "O balanço estadual registra ainda uma morte: uma professora de 66 anos foi arrastada pela correnteza em Rosário do Sul."
+    }
+   ]
+  },
   {
    "id": "ffe2d7bc5e69",
    "secao": "desastres",
@@ -36,14 +215,22 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
-   "atualizado_em": "2026-12-28T15:34:20-03:00",
+   "atualizado_em": "2026-12-28T16:03:27-03:00",
    "outros_locais": [],
-   "n_fontes": 559,
+   "n_fontes": 560,
    "n_veiculos": 175,
    "fonte_unica": false,
-   "com_evidencia": 555,
-   "com_texto": 513,
+   "com_evidencia": 556,
+   "com_texto": 514,
    "fontes": [
+    {
+     "titulo": "Enchentes na Zona Norte: homem morre após ser arrastado por enxurrada",
+     "veiculo": "VEJA SÃO PAULO",
+     "url": "https://vejasp.abril.com.br/cidades/homem-morre-enxurrada-preso-carro-enchentes-zona-norte-sp/",
+     "publicado_rss": "2026-12-28T18:50:00+00:00",
+     "visto_em": "2026-12-28T16:00:08-03:00",
+     "evidencia": "Um homem morreu na noite deste domingo (27) depois de ser arrastado por uma enxurrada e ficar preso debaixo de um carro na Brasilândia."
+    },
     {
      "titulo": "G7News. Giulio Cercato · Invincible. PIRITUBA | Um morador utilizou uma canoa para se deslocar pela Rua Antônio Furquim Pedroso, em Pirituba, na zona norte de São Paulo, após o forte temporal que atingiu a capital paulista na noite deste domingo (27).\n\nNas imagens, é possível observar o morador remando em meio à água barrenta, que tomou conta de toda a via e avançou até os portões dos imóveis. Um carro também aparece parcialmente submerso, enquanto outras pessoas acompanham a situação de um trecho mais elevado da rua.\n\nO registro evidencia a dimensão do alagamento e os transtornos enfrentados pela população da região após as fortes chuvas.\n\nCréditos: falapirituba (IG) | falapirituba (FB) | falapirituba (YT) | falapirituba (TK) | falapirituba (X) | myhood",
      "veiculo": "Facebook",
@@ -4519,177 +4706,6 @@
    ]
   },
   {
-   "id": "1493125752c5",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Enchente no RS afeta 51 municípios; rios Quaraí e Santa Maria transbordam",
-   "resumo": "Balanço da Defesa Civil estadual aponta 21.385 pessoas afetadas em 51 municípios, 48 desabrigadas e 449 desalojadas, além de uma morte em Rosário do Sul. Os rios Quaraí e Santa Maria transbordaram, e Dom Pedrito e Quaraí estão sob alerta vermelho de inundação.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Dom Pedrito",
-   "uf": "RS",
-   "cod_ibge": "4306601",
-   "lat": -31.0571,
-   "lon": -54.6651,
-   "localizacao": "município",
-   "corpo_hidrico": "rio Santa Maria",
-   "data_evento": "2026-12-26",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 497,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "inundacao",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-26T13:00:05-03:00",
-   "atualizado_em": "2026-12-28T15:34:01-03:00",
-   "outros_locais": [
-    "Passo Fundo",
-    "Alegrete",
-    "Muliterno"
-   ],
-   "n_fontes": 16,
-   "n_veiculos": 15,
-   "fonte_unica": false,
-   "com_evidencia": 16,
-   "com_texto": 14,
-   "fontes": [
-    {
-     "titulo": "Temporais deixam três mortos no Rio Grande do Sul; uma das vítimas é de Passo Fundo",
-     "veiculo": "Rádio Uirapuru",
-     "url": "https://rduirapuru.com.br/temporais-deixam-tres-mortos-no-rio-grande-do-sul-uma-das-vitimas-e-de-passo-fundo/",
-     "publicado_rss": "2026-12-28T18:16:02+00:00",
-     "visto_em": "2026-12-28T15:30:09-03:00",
-     "evidencia": "Subiu para três o número de mortes provocadas pelos temporais que atingem o Rio Grande do Sul desde o dia 20 de dezembro."
-    },
-    {
-     "titulo": "Defesa Civil estadual alerta para risco muito alto de inundação do Rio Ibirapuitã no município de Alegrete",
-     "veiculo": "Portal do Estado do Rio Grande do Sul",
-     "url": "https://estado.rs.gov.br/defesa-civil-estadual-alerta-para-risco-muito-alto-de-inundacao-do-rio-ibirapuita-no-municipio-de-alegrete",
-     "publicado_rss": "2026-12-28T17:56:24+00:00",
-     "visto_em": "2026-12-28T15:30:09-03:00",
-     "evidencia": "Defesa Civil estadual emitiu, na tarde desta segunda-feira (28/12), um alerta vermelho que aponta risco muito alto de inundação do Rio Ibirapuitã na cidade de Alegrete."
-    },
-    {
-     "titulo": "Homem de 79 anos morre após ser atingido por árvore em temporal no RS",
-     "veiculo": "viva.com.br",
-     "url": "https://viva.com.br/noticias/homem-de-79-anos-morre-apos-ser-atingido-por-arvore-em-temporal-no-rs.html",
-     "publicado_rss": "2026-12-28T17:06:00+00:00",
-     "visto_em": "2026-12-28T14:30:06-03:00",
-     "evidencia": "Um homem de 79 anos morreu no sábado, 26, após ser atingido por uma árvore na cidade de Muliterno, em meio às fortes chuvas registradas no Rio Grande do Sul."
-    },
-    {
-     "titulo": "Idoso de 79 anos morre atingido por árvore em temporal no RS; estado tem 3 mortes",
-     "veiculo": "www.bra1.com.br",
-     "url": "https://www.bra1.com.br/geral/id-760964/idoso_de_79_anos_morre_atingido_por_arvore_em_temporal_no_rs_estado_tem_3_mortes",
-     "publicado_rss": "2026-12-28T17:02:34+00:00",
-     "visto_em": "2026-12-28T14:30:06-03:00",
-     "evidencia": "Um homem de 79 anos morreu no sábado, 26, depois de ser atingido por uma árvore na cidade de Muliterno, em meio às fortes chuvas que atingem o Rio Grande do Sul."
-    },
-    {
-     "titulo": "Inmet emite alertas laranja e amarelo para temporais no RS até quarta-feira; rios têm risco de inundação",
-     "veiculo": "abc+",
-     "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/inmet-emite-alertas-laranja-e-amarelo-para-temporais-no-rs-ate-quarta-feira-rios-tem-risco-de-inundacao/",
-     "publicado_rss": "2026-12-28T16:31:14+00:00",
-     "visto_em": "2026-12-28T14:00:07-03:00",
-     "evidencia": "A Defesa Civil alerta para o risco muito alto de inundação do rio Ibirapuitã, em Alegrete, com aviso válido até as 13h20 desta segunda-feira (28)."
-    },
-    {
-     "titulo": "Idoso morre após queda de árvore durante as fortes chuvas no Rio Grande do Sul",
-     "veiculo": "Estadão",
-     "url": "https://www.estadao.com.br/brasil/idoso-morre-apos-queda-de-arvore-durante-as-fortes-chuvas-no-rio-grande-do-sul/",
-     "publicado_rss": "2026-12-28T14:22:00+00:00",
-     "visto_em": "2026-12-28T12:00:06-03:00",
-     "evidencia": "Um homem de 79 anos morreu no sábado, 26, após ser atingido por uma árvore na cidade de Muliterno, em meio às fortes chuvas registradas no Rio Grande do Sul."
-    },
-    {
-     "titulo": "Subiu para três o número de mortos em decorrência dos temporais que atingem o Rio Grande do Sul desde 20 de dezembro. A terceira morte foi confirmada em Muliterno, no Norte do estado, onde um homem de 79 anos morreu após ser atingido por uma ár",
-     "veiculo": "Instagram",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UcHRrbHZoaGZuUUYyYVk3TTdrV1B2OGFIdVlRWHBaZzFNR1p2TjI3T2JNMUFiVHRPakxwWFBobU5lbE1ZdzZTZUlnVWNBcWJuY3c?oc=5",
-     "publicado_rss": "2026-12-28T14:52:47+00:00",
-     "visto_em": "2026-12-28T12:00:06-03:00",
-     "evidencia": "Subiu para três o número de mortos em decorrência dos temporais que atingem o Rio Grande do Sul desde 20 de dezembro."
-    },
-    {
-     "titulo": "Defesa Civil confirma terceira morte após temporais no Rio Grande do Sul e soma 1.143 fora de casa",
-     "veiculo": "Mix Vale",
-     "url": "https://www.mixvale.com.br/2026/12/28/defesa-civil-confirma-terceira-morte-apos-temporais-no-rio-grande-do-sul-e-soma-1-143-fora-de-casa/",
-     "publicado_rss": "2026-12-28T13:27:35+00:00",
-     "visto_em": "2026-12-28T11:00:07-03:00",
-     "evidencia": "Três pessoas morreram após os temporais no Rio Grande do Sul desde 20 de dezembro de 2026, segundo balanço da Defesa Civil estadual."
-    },
-    {
-     "titulo": "Cidades do Rio Grande do Sul têm alerta alto de risco de inundação",
-     "veiculo": "SBT News",
-     "url": "https://sbtnews.sbt.com.br/noticia/brasil/cidades-do-rio-grande-do-sul-tem-alerta-alto-de-risco-de-inundacao-veja-lista",
-     "publicado_rss": "2026-12-28T09:12:00+00:00",
-     "visto_em": "2026-12-28T07:00:08-03:00",
-     "evidencia": "O Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden) mantém alerta de nível alto para risco de inundação em quatro cidades do Rio Grande do Sul: Alegrete, Dom Pedrito, Jaguarão e Rosário do Sul."
-    },
-    {
-     "titulo": "Rio Santa Maria ultrapassa cota de inundação e famílias deixam residências em Dom Pedrito",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/rio-santa-maria-ultrapassa-cota-de-inundacao-e-familias-deixam-residencias-em-dom-pedrito-1.1776033",
-     "publicado_rss": "2026-12-27T17:15:00+00:00",
-     "visto_em": "2026-12-27T14:30:07-03:00",
-     "evidencia": "ao menos 17 famílias, num total 38 pessoas, já deixaram suas casas e estão acolhidas no Parque Juventino Corrêa de Moura"
-    },
-    {
-     "titulo": "Mulher morre após ser atingida por árvore durante vendaval em Passo Fundo",
-     "veiculo": "Leouve",
-     "url": "https://leouve.com.br/plantao/eventos-climaticos/mulher-morre-apos-ser-atingida-por-arvore-durante-vendaval-em-passo-fundo/",
-     "publicado_rss": "2026-12-27T12:09:38+00:00",
-     "visto_em": "2026-12-27T09:30:07-03:00",
-     "evidencia": "A queda de uma árvore matou uma mulher de 62 anos em Passo Fundo, na tarde do último sábado (26)."
-    },
-    {
-     "titulo": "Após deixar dois mortos, chuva começa a se afastar, mas RS ainda tem chance de temporais neste domingo",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/27/chuva-comeca-a-se-afastar-mas-rs-ainda-tem-chance-de-temporais-domingo.ghtml",
-     "publicado_rss": "2026-12-27T03:00:00+00:00",
-     "visto_em": "2026-12-27T07:00:07-03:00",
-     "evidencia": "O Rio Grande do Sul registrou dois óbitos em decorrência de tempestades no Feriado de Natal."
-    },
-    {
-     "titulo": "Vendaval mata mulher de 62 anos em temporal no Rio Grande do Sul",
-     "veiculo": "TV Sim Brasil",
-     "url": "https://tvsimbrasil.com.br/rs/passo-fundo/infra/noticia/2026/12/26/vendaval-mata-mulher-62-anos-temporal-rio-grande-sul",
-     "publicado_rss": "2026-12-27T00:29:00+00:00",
-     "visto_em": "2026-12-26T22:00:06-03:00",
-     "evidencia": "Uma mulher de 62 anos morreu no sábado (26 de dezembro) em Passo Fundo, no norte do Rio Grande do Sul, atingida pela queda de uma árvore durante um vendaval com chuva."
-    },
-    {
-     "titulo": "Dom Pedrito: rio tira famílias de casa",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-rbs-noticias/video/dom-pedrito-rio-tira-familias-de-casa-15365656.ghtml",
-     "publicado_rss": "2026-12-26T23:27:42+00:00",
-     "visto_em": "2026-12-26T21:30:07-03:00",
-     "evidencia": "Dom Pedrito: rio tira famílias de casa G1"
-    },
-    {
-     "titulo": "Mulher morre após queda de árvore em Passo Fundo e RS chega a duas mortes por temporais",
-     "veiculo": "Sul 21",
-     "url": "https://sul21.com.br/noticias/geral/2026/12/mulher-morre-apos-queda-de-arvore-em-passo-fundo-e-rs-chega-a-duas-mortes-por-temporais/",
-     "publicado_rss": "2026-12-26T21:54:00+00:00",
-     "visto_em": "2026-12-26T19:00:08-03:00",
-     "evidencia": "Uma mulher de 62 anos morreu após ser atingida pela queda de uma árvore em Passo Fundo, no norte do Rio Grande do Sul."
-    },
-    {
-     "titulo": "Enchente no Rio Grande do Sul: rios Quaraí e Santa Maria transbordam, Dom Pedrito entra em alerta vermelho e temporais afetam 21,3 mil pessoas",
-     "veiculo": "Folha de Curitiba",
-     "url": "https://folhadecuritiba.com.br/enchente-rio-grande-do-sul-quarai-dom-pedrito/",
-     "publicado_rss": "2026-12-26T15:45:46+00:00",
-     "visto_em": "2026-12-26T13:00:05-03:00",
-     "evidencia": "O balanço estadual registra ainda uma morte: uma professora de 66 anos foi arrastada pela correnteza em Rosário do Sul."
-    }
-   ]
-  },
-  {
    "id": "a371b5cab038",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -4718,14 +4734,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-25T12:30:07-03:00",
-   "atualizado_em": "2026-12-28T15:03:45-03:00",
+   "atualizado_em": "2026-12-28T16:03:18-03:00",
    "outros_locais": [],
-   "n_fontes": 61,
+   "n_fontes": 62,
    "n_veiculos": 44,
    "fonte_unica": false,
-   "com_evidencia": 61,
-   "com_texto": 59,
+   "com_evidencia": 62,
+   "com_texto": 60,
    "fontes": [
+    {
+     "titulo": "Cresce o número de pessoas fora de casa devido à enchente em Rosário do Sul",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/cresce-o-numero-de-pessoas-fora-de-casa-devido-a-enchente-em-rosario-do-sul-1.1776354",
+     "publicado_rss": "2026-12-28T18:34:14+00:00",
+     "visto_em": "2026-12-28T16:00:08-03:00",
+     "evidencia": "Até a tarde desta segunda-feira, a prefeitura contabilizava seis famílias (22 pessoas) abrigadas no Ginásio Municipal Oliveiro Thaddeo e outras oito famílias (43 pessoas) em residências de amigos ou familiares."
+    },
     {
      "titulo": "Sobe para três o número de mortes após temporais no Rio Grande do Sul",
      "veiculo": "Rádio Pampa",
@@ -14670,6 +14694,388 @@
    ]
   },
   {
+   "id": "d9e0e500ee7a",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Rio Jucu em nível crítico compromete abastecimento na Grande Vitória (ES)",
+   "resumo": "Com onda de calor e o Rio Jucu perto de patamar crítico, a Cesan diz que os reservatórios não recuperam níveis e o abastecimento está comprometido em alguns pontos, com caminhões-pipa em apoio. A companhia admite restringir o fornecimento e pede que a população economize água.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Vila Velha",
+   "uf": "ES",
+   "cod_ibge": "3205200",
+   "lat": -20.4342,
+   "lon": -40.3784,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Jucu",
+   "data_evento": "2026-12-27",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-27T15:00:06-03:00",
+   "atualizado_em": "2026-12-28T16:05:22-03:00",
+   "outros_locais": [
+    "Vitória"
+   ],
+   "n_fontes": 4,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Pazolini cobra explicações sobre falta de água e falhas no PIX do Banestes",
+     "veiculo": "Sim Notícias",
+     "url": "https://simnoticias.com.br/politica/pazolini-cobra-explicacoes-sobre-falta-de-agua-e-falhas-no-pix-do-banestes/",
+     "publicado_rss": "2026-12-28T18:53:00+00:00",
+     "visto_em": "2026-12-28T16:00:08-03:00",
+     "evidencia": "Também criticou a dependência de caminhões-pipa para atender moradores e estabelecimentos comerciais."
+    },
+    {
+     "titulo": "Falta de água afeta bairros de cinco cidades da Grande Vitória",
+     "veiculo": "Sim Notícias",
+     "url": "https://simnoticias.com.br/cidades/falta-de-agua-afeta-bairros-de-cinco-cidades-da-grande-vitoria/",
+     "publicado_rss": "2026-12-28T17:42:00+00:00",
+     "visto_em": "2026-12-28T15:00:08-03:00",
+     "evidencia": "Há relatos de falta de água em Cariacica, Vila Velha, Vitória, Serra e Viana."
+    },
+    {
+     "titulo": "Em meio ao alerta para economizar água, morador relata vazamento há 48 horas em Vitória",
+     "veiculo": "Folha Vitória",
+     "url": "https://www.folhavitoria.com.br/cotidiano/em-meio-ao-alerta-para-economizar-agua-morador-relata-vazamento-ha-48-horas-em-vitoria/",
+     "publicado_rss": "2026-12-27T20:58:31+00:00",
+     "visto_em": "2026-12-27T18:30:05-03:00",
+     "evidencia": "Nos últimos dias, as altas temperaturas e o aumento do consumo de água acenderam um alerta para o risco de desabastecimento na Grande Vitória."
+    },
+    {
+     "titulo": "Alerta! Com calorão e Rio Jucu em baixa, pode faltar água na Grande Vitória",
+     "veiculo": "Folha Vitória",
+     "url": "https://www.folhavitoria.com.br/cotidiano/alerta-com-calorao-e-rio-jucu-em-baixa-pode-faltar-agua-na-grande-vitoria/",
+     "publicado_rss": "2026-12-27T17:30:45+00:00",
+     "visto_em": "2026-12-27T15:00:06-03:00",
+     "evidencia": "Os reservatórios de água tratada não conseguem recuperar seus níveis, o que tem comprometido o abastecimento em alguns pontos, sobretudo nas regiões mais altas e nas extremidades das redes de distribuição."
+    }
+   ]
+  },
+  {
+   "id": "f034f787f69e",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água atinge localidades de Marataízes (ES) e prefeitura envia caminhões-pipa",
+   "resumo": "Em Boa Vista do Sul, Caculucagem, Sol Nascente e outros bairros do interior de Marataízes a rede está sem pressão adequada, e a prefeitura e o SAAE reforçam o abastecimento com caminhões-pipa. O problema se agravou nos últimos dias com a onda de calor, que chegou a dobrar o consumo de água.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Marataízes",
+   "uf": "ES",
+   "cod_ibge": "3203320",
+   "lat": -21.1001,
+   "lon": -40.8936,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": null,
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-28T16:00:08-03:00",
+   "atualizado_em": "2026-12-28T16:03:58-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Marataízes adota medidas emergenciais para reduzir a falta de água",
+     "veiculo": "Aqui Notícias",
+     "url": "https://aquinoticias.com/2026/12/marataizes-adota-medidas-emergenciais-para-reduzir-a-falta-de-agua/",
+     "publicado_rss": "2026-12-28T18:33:16+00:00",
+     "visto_em": "2026-12-28T16:00:08-03:00",
+     "evidencia": "O problema se agravou nos últimos dias por causa da onda de calor que atinge 16 estados do Brasil, chegando a dobrar o consumo de água potável."
+    }
+   ]
+  },
+  {
+   "id": "1b0957a57b87",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Captação da ETA Cubatão é interrompida e afeta abastecimento na Baixada Santista",
+   "resumo": "A Sabesp informou que vai interromper temporariamente a captação que abastece a ETA Cubatão para as buscas por duas pessoas desaparecidas no entorno da Barragem Subálvea. A medida afetará o abastecimento de Santos, São Vicente, Guarujá e Cubatão, sem prazo informado para o fim da interrupção.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Cubatão",
+   "uf": "SP",
+   "cod_ibge": "3513504",
+   "lat": -23.8659,
+   "lon": -46.4082,
+   "localizacao": "município",
+   "corpo_hidrico": "Barragem Subálvea",
+   "data_evento": "2026-12-26",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 1,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-26T20:30:06-03:00",
+   "atualizado_em": "2026-12-28T16:03:53-03:00",
+   "outros_locais": null,
+   "n_fontes": 20,
+   "n_veiculos": 19,
+   "fonte_unica": false,
+   "com_evidencia": 20,
+   "com_texto": 20,
+   "fontes": [
+    {
+     "titulo": "O que se sabe sobre o risco de desabastecimento de água no Guarujá e em mais áreas do litoral",
+     "veiculo": "diariodenoticias.com.br",
+     "url": "https://www.diariodenoticias.com.br/materia/o-que-se-sabe-sobre-o-risco-de-desabastecimento-de-agua-no-guaruja-e-em-mais-areas-do-litoral",
+     "publicado_rss": "2026-12-28T17:03:05+00:00",
+     "visto_em": "2026-12-28T16:00:08-03:00",
+     "evidencia": "Alguns pontos das cidades de Santos, São Vicente, Cubatão e Guarujá, no litoral paulista, podem ficar sem abastecimento de água até a noite desta segunda-feira, 28, informa a Companhia de Saneamento Básico do Estado de São Paulo (Sabesp)."
+    },
+    {
+     "titulo": "O que se sabe sobre o risco de desabastecimento de água no Guarujá e em mais áreas do litoral de SP",
+     "veiculo": "Estadão",
+     "url": "https://www.estadao.com.br/sao-paulo/o-que-se-sabe-sobre-o-risco-de-desabastecimento-de-agua-no-guaruja-e-em-mais-areas-do-litoral-de-sp-npr/",
+     "publicado_rss": "2026-12-28T16:22:00+00:00",
+     "visto_em": "2026-12-28T13:30:06-03:00",
+     "evidencia": "Alguns pontos das cidades de Santos, São Vicente, Cubatão e Guarujá, no litoral paulista, podem ficar sem abastecimento de água até a noite desta segunda-feira, 28, informa a Companhia de Saneamento Básico do Estado de São Paulo (Sabesp)."
+    },
+    {
+     "titulo": "Criança e adolescente morrem afogados em barragem de SP",
+     "veiculo": "Portal iG",
+     "url": "https://ultimosegundo.ig.com.br/brasil/sp/2026-12-27/crianca-e-adolescente-morrem-afogados-em-barragem-de-sp.html",
+     "publicado_rss": "2026-12-27T18:20:00+00:00",
+     "visto_em": "2026-12-27T16:00:06-03:00",
+     "evidencia": "A companhia também informou que a captação de água foi interrompida temporariamente para permitir a realização dos trabalhos do Corpo de Bombeiros."
+    },
+    {
+     "titulo": "Vai descer pro litoral? Falta de água atinge Santos, São Vicente, Cubatão e Guarujá após acidente no Rio Cubatão",
+     "veiculo": "Taboão em foco",
+     "url": "https://taboaoemfoco.com.br/vai-descer-pro-litoral-falta-de-agua-atinge-santos-sao-vicente-cubatao-e-guaruja-apos-acidente-no-rio-cubatao/",
+     "publicado_rss": "2026-12-27T17:18:23+00:00",
+     "visto_em": "2026-12-27T15:30:06-03:00",
+     "evidencia": "o abastecimento de água em Santos, São Vicente, Cubatão e Guarujá está afetado desde sábado (26)"
+    },
+    {
+     "titulo": "Acidente em represa afeta água no litoral; problema deve durar ao menos 48h",
+     "veiculo": "viva.com.br",
+     "url": "https://viva.com.br/noticias/acidente-em-represa-afeta-agua-no-litoral-problema-deve-durar-ao-menos-48h.html",
+     "publicado_rss": "2026-12-27T16:42:22+00:00",
+     "visto_em": "2026-12-27T15:00:06-03:00",
+     "evidencia": "O afogamento de dois jovens na represa de captação de água em Cubatão, no litoral de São Paulo, obrigou a Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) a desligar o bombeamento do local, deixando grande parte do litoral paulista com problemas no fornecimento de água, neste domingo, 27."
+    },
+    {
+     "titulo": "Governo de SP cria gabinete de crise após interrupção no abastecimento de água na Baixada Santista",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/noticias/governo-de-sp-cria-gabinete-de-crise-apos-interrupcao-no-abastecimento-de-agua-na-baixada-santista/",
+     "publicado_rss": "2026-12-27T16:43:08+00:00",
+     "visto_em": "2026-12-27T14:00:07-03:00",
+     "evidencia": "Segundo a Sabesp, a expectativa é de que o abastecimento seja totalmente normalizado em menos de 48 horas."
+    },
+    {
+     "titulo": "Após acidente em represa, Sabesp tenta normalizar fornecimento de água no litoral",
+     "veiculo": "InfoMoney",
+     "url": "https://www.infomoney.com.br/brasil/apos-acidente-em-represa-sabesp-tenta-normalizar-fornecimento-de-agua-no-litoral/",
+     "publicado_rss": "2026-12-27T15:50:00+00:00",
+     "visto_em": "2026-12-27T13:30:06-03:00",
+     "evidencia": "O afogamento de dois jovens na represa de captação de água em Cubatão, no litoral de São Paulo, obrigou a Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) a desligar o bombeamento do local, deixando grande parte do litoral paulista com problemas no fornecimento de água"
+    },
+    {
+     "titulo": "Sabesp: falta de água no litoral deve durar 48 horas",
+     "veiculo": "SpaceMoney",
+     "url": "https://www.spacemoney.com.br/noticias/sabesp-falta-de-agua-litoral-represa-cubatao/",
+     "publicado_rss": "2026-12-27T16:19:00+00:00",
+     "visto_em": "2026-12-27T13:30:06-03:00",
+     "evidencia": "A Sabesp desligou o bombeamento da represa de captação em Cubatão, no litoral paulista, e a medida deixou parte da Baixada Santista com falhas no fornecimento de água neste domingo, 27."
+    },
+    {
+     "titulo": "Sabesp tenta reestabelecer fornecimento de água no litoral de SP após acidente em represa",
+     "veiculo": "Estadão",
+     "url": "https://www.estadao.com.br/sao-paulo/sabesp-tenta-reestabelecer-fornecimento-de-agua-no-litoral-de-sp-apos-acidente-em-represa-npr/",
+     "publicado_rss": "2026-12-27T15:05:00+00:00",
+     "visto_em": "2026-12-27T13:00:06-03:00",
+     "evidencia": "A previsão é de que a falta de água perdure por pelo menos 48 horas."
+    },
+    {
+     "titulo": "Criança e adolescente morrem em barragem de Cubatão; água em 4 cidades é afetada",
+     "veiculo": "Revista Fórum",
+     "url": "https://revistaforum.com.br/brasil/barragem-de-cubatao-mortes-agua/",
+     "publicado_rss": "2026-12-27T14:52:02+00:00",
+     "visto_em": "2026-12-27T12:00:06-03:00",
+     "evidencia": "Um menino de 7 anos e um adolescente de 17 morreram afogados neste sábado (26) na barragem de Cubatão onde a Sabesp capta água para a Baixada Santista."
+    },
+    {
+     "titulo": "Buscas em barragem afetam fornecimento de água em quatro cidades da Baixada Santista",
+     "veiculo": "BNews SP",
+     "url": "https://www.bnewssaopaulo.com.br/noticias/policia/buscas-em-barragem-afetam-fornecimento-de-agua-em-quatro-cidades-da-baixada-santista.html",
+     "publicado_rss": "2026-12-27T14:50:00+00:00",
+     "visto_em": "2026-12-27T12:00:06-03:00",
+     "evidencia": "O abastecimento de água em Santos, São Vicente, Cubatão e Guarujá foi afetado após a interrupção temporária da captação na Barragem Subálvea, em Cubatão, durante buscas por duas vítimas."
+    },
+    {
+     "titulo": "Afogamento no Rio Cubatão afeta água em quatro cidades da Baixada Santista",
+     "veiculo": "vtvnews.com.br",
+     "url": "https://vtvnews.com.br/baixada-santista/afogamento-rio-cubatao-afeta-agua-baixada-santista-b/",
+     "publicado_rss": "2026-12-27T14:45:03+00:00",
+     "visto_em": "2026-12-27T12:00:06-03:00",
+     "evidencia": "Em nota, a Sabesp informou que foi necessário interromper temporariamente a captação de água na área de barragem para auxiliar nas buscas realizadas pelo Corpo de Bombeiros."
+    },
+    {
+     "titulo": "Tragédia em barragem de Cubatão impacta abastecimento de água na Baixada Santista",
+     "veiculo": "Diário de São Paulo",
+     "url": "https://spdiario.com.br/noticias/noticias-de-sp/tragedia-em-barragem-de-cubatao-impacta-abastecimento-de-agua-na-baixada-santista.html",
+     "publicado_rss": "2026-12-27T13:26:33+00:00",
+     "visto_em": "2026-12-27T11:30:06-03:00",
+     "evidencia": "Os corpos das duas vítimas foram encontrados pelo Corpo de Bombeiros no sábado (26)."
+    },
+    {
+     "titulo": "Governo de São Paulo Instala Gabinete de Crise para Monitorar Abastecimento na Baixada Santista",
+     "veiculo": "Jornal Digital da Região Oeste",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/governo-de-sao-paulo-instala-gabinete-de-crise-para-monitorar-abastecimento-na-baixada-santista/",
+     "publicado_rss": "2026-12-27T13:22:57+00:00",
+     "visto_em": "2026-12-27T10:30:06-03:00",
+     "evidencia": "Para viabilizar e dar segurança aos trabalhos de busca e resgate conduzidos pelo Corpo de Bombeiros, a Sabesp precisou paralisar temporariamente a captação de água do manancial."
+    },
+    {
+     "titulo": "Criança de 7 anos e adolescente de 17 são encontrados mortos em barragem de Cubatão",
+     "veiculo": "Pernambuco Notícias",
+     "url": "https://pernambuconoticias.com.br/crianca-de-7-anos-e-adolescente-de-17-sao-encontrados-mortos-em-barragem-de-cubatao/",
+     "publicado_rss": "2026-12-27T13:11:48+00:00",
+     "visto_em": "2026-12-27T10:30:06-03:00",
+     "evidencia": "Uma criança de 7 anos e um adolescente de 17 foram encontrados mortos em uma barragem no município de Cubatão, no litoral paulista."
+    },
+    {
+     "titulo": "SP: jovens são encontrados mortos após se afogarem em barragem em Cubatão; abastecimento de água foi afetado",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sp-jovens-sao-encontrados-mortos-apos-se-afogarem-em-barragem-em-cubatao-abastecimento-de-agua-foi-afetado/",
+     "publicado_rss": "2026-12-27T12:47:19+00:00",
+     "visto_em": "2026-12-27T10:00:06-03:00",
+     "evidencia": "Os corpos de um menino de 7 anos e de um adolescente de 17 foram localizados sem vida, neste sábado (26), após eles se afogarem e desaparecerem na Barragem Subálvea de Cubatão, na Baixada Santista."
+    },
+    {
+     "titulo": "Afogamentos em Cubatão afetam abastecimento de água na Baixada Santista",
+     "veiculo": "Portal Tela",
+     "url": "https://www.portaltela.com/brasil/2026/12/27/afogamentos-em-cubatao-afetam-abastecimento-de-agua-na-baixada-santista/",
+     "publicado_rss": "2026-12-27T12:49:10+00:00",
+     "visto_em": "2026-12-27T10:00:06-03:00",
+     "evidencia": "O abastecimento de água em quatro cidades da Baixada Santista foi afetado após um acidente que deixou dois mortos em uma barragem do Rio Cubatão, na tarde deste sábado (26)."
+    },
+    {
+     "titulo": "Dois menores morrem afogados em barragem de Cubatão; acidente afeta abastecimento de água",
+     "veiculo": "Santa Portal",
+     "url": "https://santaportal.com.br/baixada/dois-menores-morrem-afogados-em-barragem-de-cubatao-acidente-afeta-abastecimento-de-agua/",
+     "publicado_rss": "2026-12-27T09:00:00+00:00",
+     "visto_em": "2026-12-27T07:00:07-03:00",
+     "evidencia": "Dois menores, de 7 e 17 anos, morreram após se afogarem na região da barragem da Rua Elias Zarzur, em uma área rural de Cubatão, neste sábado (26)."
+    },
+    {
+     "titulo": "Criança e adolescente desaparecem em barragem de SP; um corpo é encontrado",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/crianca-e-adolescente-desaparecem-em-barragem-de-sp-um-corpo-e-encontrado",
+     "publicado_rss": "2026-12-26T22:26:00+00:00",
+     "visto_em": "2026-12-26T20:30:06-03:00",
+     "evidencia": "Um corpo foi retirado do local, segundo informações preliminares obtidas pelo Metrópoles."
+    },
+    {
+     "titulo": "Bombeiros fazem buscas por dois meninos em barragem de Cubatão; abastecimento será afetado",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/26/bombeiros-fazem-buscas-por-dois-meninos-em-barragem-de-cubatao-abastecimento-sera-afetado.ghtml",
+     "publicado_rss": "2026-12-26T23:07:54+00:00",
+     "visto_em": "2026-12-26T20:30:06-03:00",
+     "evidencia": "Segundo a corporação, três equipes foram mobilizadas para tentar localizar os menores."
+    }
+   ]
+  },
+  {
+   "id": "7aeed1418fd1",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água atinge bairros de Cariacica e Vila Velha, no ES, e há manutenção emergencial em Conceição da Barra",
+   "resumo": "Moradores de Vista Dourada (Cariacica) relatam quatro dias sem água, atingindo cerca de 20 a 30 famílias em uma rua, e um condomínio de 140 apartamentos em Coqueiral de Itaparica (Vila Velha) ficou sem abastecimento regular no Natal. A Cesan faz manutenção emergencial em Braço do Rio (Conceição da Barra) e não informou previsão de normalização para os dois bairros da Grande Vitória.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Cariacica",
+   "uf": "ES",
+   "cod_ibge": "3201308",
+   "lat": -20.2907,
+   "lon": -40.442,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-26",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-26T16:00:07-03:00",
+   "atualizado_em": "2026-12-28T16:03:41-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Cariacica notifica Cesan por falta de água e cobra solução em até 24 horas",
+     "veiculo": "ES Hoje",
+     "url": "https://eshoje.com.br/espirito-santo/2026/12/cariacica-cesan-falta-de-agua/",
+     "publicado_rss": "2026-12-28T18:30:19+00:00",
+     "visto_em": "2026-12-28T16:00:08-03:00",
+     "evidencia": "A falta de água em diversos bairros de Cariacica levou a prefeitura a notificar oficialmente a Companhia Espírito Santense de Saneamento (Cesan) nesta segunda-feira (28)."
+    },
+    {
+     "titulo": "Situação crítica do Rio Jucu já provoca falta de água e Cesan não descarta restrição",
+     "veiculo": "A Gazeta",
+     "url": "https://www.agazeta.com.br/es/cotidiano/situacao-critica-do-rio-jucu-ja-provoca-falta-de-agua-e-cesan-nao-descarta-restricao-1226",
+     "publicado_rss": "2026-12-28T15:18:00+00:00",
+     "visto_em": "2026-12-28T12:30:07-03:00",
+     "evidencia": "Moradores de bairros de Cariacica enviaram mensagens à Rede Gazeta relatando falta d'água."
+    },
+    {
+     "titulo": "Falta de água no ES: moradores cobram solução após o Natal e medições em campo registram pressão de até 11 mca",
+     "veiculo": "ES Hoje",
+     "url": "https://eshoje.com.br/espirito-santo/2026/12/falta-de-agua-no-es-moradores-cobram-solucao-apos-o-natal-e-medicoes-em-campo-registram-pressao-de-ate-11-mca/",
+     "publicado_rss": "2026-12-26T18:45:24+00:00",
+     "visto_em": "2026-12-26T16:00:07-03:00",
+     "evidencia": "moradores afirmam estar há quatro dias sem água, atingindo cerca de 20 a 30 famílias apenas em uma rua"
+    }
+   ]
+  },
+  {
    "id": "bef67b20d319",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -15706,71 +16112,6 @@
    ]
   },
   {
-   "id": "d9e0e500ee7a",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Rio Jucu em nível crítico compromete abastecimento na Grande Vitória (ES)",
-   "resumo": "Com onda de calor e o Rio Jucu perto de patamar crítico, a Cesan diz que os reservatórios não recuperam níveis e o abastecimento está comprometido em alguns pontos, com caminhões-pipa em apoio. A companhia admite restringir o fornecimento e pede que a população economize água.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Vila Velha",
-   "uf": "ES",
-   "cod_ibge": "3205200",
-   "lat": -20.4342,
-   "lon": -40.3784,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Jucu",
-   "data_evento": "2026-12-27",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-27T15:00:06-03:00",
-   "atualizado_em": "2026-12-28T15:05:08-03:00",
-   "outros_locais": [
-    "Vitória"
-   ],
-   "n_fontes": 3,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Falta de água afeta bairros de cinco cidades da Grande Vitória",
-     "veiculo": "Sim Notícias",
-     "url": "https://simnoticias.com.br/cidades/falta-de-agua-afeta-bairros-de-cinco-cidades-da-grande-vitoria/",
-     "publicado_rss": "2026-12-28T17:42:00+00:00",
-     "visto_em": "2026-12-28T15:00:08-03:00",
-     "evidencia": "Há relatos de falta de água em Cariacica, Vila Velha, Vitória, Serra e Viana."
-    },
-    {
-     "titulo": "Em meio ao alerta para economizar água, morador relata vazamento há 48 horas em Vitória",
-     "veiculo": "Folha Vitória",
-     "url": "https://www.folhavitoria.com.br/cotidiano/em-meio-ao-alerta-para-economizar-agua-morador-relata-vazamento-ha-48-horas-em-vitoria/",
-     "publicado_rss": "2026-12-27T20:58:31+00:00",
-     "visto_em": "2026-12-27T18:30:05-03:00",
-     "evidencia": "Nos últimos dias, as altas temperaturas e o aumento do consumo de água acenderam um alerta para o risco de desabastecimento na Grande Vitória."
-    },
-    {
-     "titulo": "Alerta! Com calorão e Rio Jucu em baixa, pode faltar água na Grande Vitória",
-     "veiculo": "Folha Vitória",
-     "url": "https://www.folhavitoria.com.br/cotidiano/alerta-com-calorao-e-rio-jucu-em-baixa-pode-faltar-agua-na-grande-vitoria/",
-     "publicado_rss": "2026-12-27T17:30:45+00:00",
-     "visto_em": "2026-12-27T15:00:06-03:00",
-     "evidencia": "Os reservatórios de água tratada não conseguem recuperar seus níveis, o que tem comprometido o abastecimento em alguns pontos, sobretudo nas regiões mais altas e nas extremidades das redes de distribuição."
-    }
-   ]
-  },
-  {
    "id": "e7e8305ac0f2",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -16291,197 +16632,6 @@
    ]
   },
   {
-   "id": "1b0957a57b87",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Captação da ETA Cubatão é interrompida e afeta abastecimento na Baixada Santista",
-   "resumo": "A Sabesp informou que vai interromper temporariamente a captação que abastece a ETA Cubatão para as buscas por duas pessoas desaparecidas no entorno da Barragem Subálvea. A medida afetará o abastecimento de Santos, São Vicente, Guarujá e Cubatão, sem prazo informado para o fim da interrupção.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Cubatão",
-   "uf": "SP",
-   "cod_ibge": "3513504",
-   "lat": -23.8659,
-   "lon": -46.4082,
-   "localizacao": "município",
-   "corpo_hidrico": "Barragem Subálvea",
-   "data_evento": "2026-12-26",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 1,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-26T20:30:06-03:00",
-   "atualizado_em": "2026-12-28T13:35:31-03:00",
-   "outros_locais": null,
-   "n_fontes": 19,
-   "n_veiculos": 18,
-   "fonte_unica": false,
-   "com_evidencia": 19,
-   "com_texto": 19,
-   "fontes": [
-    {
-     "titulo": "O que se sabe sobre o risco de desabastecimento de água no Guarujá e em mais áreas do litoral de SP",
-     "veiculo": "Estadão",
-     "url": "https://www.estadao.com.br/sao-paulo/o-que-se-sabe-sobre-o-risco-de-desabastecimento-de-agua-no-guaruja-e-em-mais-areas-do-litoral-de-sp-npr/",
-     "publicado_rss": "2026-12-28T16:22:00+00:00",
-     "visto_em": "2026-12-28T13:30:06-03:00",
-     "evidencia": "Alguns pontos das cidades de Santos, São Vicente, Cubatão e Guarujá, no litoral paulista, podem ficar sem abastecimento de água até a noite desta segunda-feira, 28, informa a Companhia de Saneamento Básico do Estado de São Paulo (Sabesp)."
-    },
-    {
-     "titulo": "Criança e adolescente morrem afogados em barragem de SP",
-     "veiculo": "Portal iG",
-     "url": "https://ultimosegundo.ig.com.br/brasil/sp/2026-12-27/crianca-e-adolescente-morrem-afogados-em-barragem-de-sp.html",
-     "publicado_rss": "2026-12-27T18:20:00+00:00",
-     "visto_em": "2026-12-27T16:00:06-03:00",
-     "evidencia": "A companhia também informou que a captação de água foi interrompida temporariamente para permitir a realização dos trabalhos do Corpo de Bombeiros."
-    },
-    {
-     "titulo": "Vai descer pro litoral? Falta de água atinge Santos, São Vicente, Cubatão e Guarujá após acidente no Rio Cubatão",
-     "veiculo": "Taboão em foco",
-     "url": "https://taboaoemfoco.com.br/vai-descer-pro-litoral-falta-de-agua-atinge-santos-sao-vicente-cubatao-e-guaruja-apos-acidente-no-rio-cubatao/",
-     "publicado_rss": "2026-12-27T17:18:23+00:00",
-     "visto_em": "2026-12-27T15:30:06-03:00",
-     "evidencia": "o abastecimento de água em Santos, São Vicente, Cubatão e Guarujá está afetado desde sábado (26)"
-    },
-    {
-     "titulo": "Acidente em represa afeta água no litoral; problema deve durar ao menos 48h",
-     "veiculo": "viva.com.br",
-     "url": "https://viva.com.br/noticias/acidente-em-represa-afeta-agua-no-litoral-problema-deve-durar-ao-menos-48h.html",
-     "publicado_rss": "2026-12-27T16:42:22+00:00",
-     "visto_em": "2026-12-27T15:00:06-03:00",
-     "evidencia": "O afogamento de dois jovens na represa de captação de água em Cubatão, no litoral de São Paulo, obrigou a Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) a desligar o bombeamento do local, deixando grande parte do litoral paulista com problemas no fornecimento de água, neste domingo, 27."
-    },
-    {
-     "titulo": "Governo de SP cria gabinete de crise após interrupção no abastecimento de água na Baixada Santista",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/noticias/governo-de-sp-cria-gabinete-de-crise-apos-interrupcao-no-abastecimento-de-agua-na-baixada-santista/",
-     "publicado_rss": "2026-12-27T16:43:08+00:00",
-     "visto_em": "2026-12-27T14:00:07-03:00",
-     "evidencia": "Segundo a Sabesp, a expectativa é de que o abastecimento seja totalmente normalizado em menos de 48 horas."
-    },
-    {
-     "titulo": "Após acidente em represa, Sabesp tenta normalizar fornecimento de água no litoral",
-     "veiculo": "InfoMoney",
-     "url": "https://www.infomoney.com.br/brasil/apos-acidente-em-represa-sabesp-tenta-normalizar-fornecimento-de-agua-no-litoral/",
-     "publicado_rss": "2026-12-27T15:50:00+00:00",
-     "visto_em": "2026-12-27T13:30:06-03:00",
-     "evidencia": "O afogamento de dois jovens na represa de captação de água em Cubatão, no litoral de São Paulo, obrigou a Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) a desligar o bombeamento do local, deixando grande parte do litoral paulista com problemas no fornecimento de água"
-    },
-    {
-     "titulo": "Sabesp: falta de água no litoral deve durar 48 horas",
-     "veiculo": "SpaceMoney",
-     "url": "https://www.spacemoney.com.br/noticias/sabesp-falta-de-agua-litoral-represa-cubatao/",
-     "publicado_rss": "2026-12-27T16:19:00+00:00",
-     "visto_em": "2026-12-27T13:30:06-03:00",
-     "evidencia": "A Sabesp desligou o bombeamento da represa de captação em Cubatão, no litoral paulista, e a medida deixou parte da Baixada Santista com falhas no fornecimento de água neste domingo, 27."
-    },
-    {
-     "titulo": "Sabesp tenta reestabelecer fornecimento de água no litoral de SP após acidente em represa",
-     "veiculo": "Estadão",
-     "url": "https://www.estadao.com.br/sao-paulo/sabesp-tenta-reestabelecer-fornecimento-de-agua-no-litoral-de-sp-apos-acidente-em-represa-npr/",
-     "publicado_rss": "2026-12-27T15:05:00+00:00",
-     "visto_em": "2026-12-27T13:00:06-03:00",
-     "evidencia": "A previsão é de que a falta de água perdure por pelo menos 48 horas."
-    },
-    {
-     "titulo": "Criança e adolescente morrem em barragem de Cubatão; água em 4 cidades é afetada",
-     "veiculo": "Revista Fórum",
-     "url": "https://revistaforum.com.br/brasil/barragem-de-cubatao-mortes-agua/",
-     "publicado_rss": "2026-12-27T14:52:02+00:00",
-     "visto_em": "2026-12-27T12:00:06-03:00",
-     "evidencia": "Um menino de 7 anos e um adolescente de 17 morreram afogados neste sábado (26) na barragem de Cubatão onde a Sabesp capta água para a Baixada Santista."
-    },
-    {
-     "titulo": "Buscas em barragem afetam fornecimento de água em quatro cidades da Baixada Santista",
-     "veiculo": "BNews SP",
-     "url": "https://www.bnewssaopaulo.com.br/noticias/policia/buscas-em-barragem-afetam-fornecimento-de-agua-em-quatro-cidades-da-baixada-santista.html",
-     "publicado_rss": "2026-12-27T14:50:00+00:00",
-     "visto_em": "2026-12-27T12:00:06-03:00",
-     "evidencia": "O abastecimento de água em Santos, São Vicente, Cubatão e Guarujá foi afetado após a interrupção temporária da captação na Barragem Subálvea, em Cubatão, durante buscas por duas vítimas."
-    },
-    {
-     "titulo": "Afogamento no Rio Cubatão afeta água em quatro cidades da Baixada Santista",
-     "veiculo": "vtvnews.com.br",
-     "url": "https://vtvnews.com.br/baixada-santista/afogamento-rio-cubatao-afeta-agua-baixada-santista-b/",
-     "publicado_rss": "2026-12-27T14:45:03+00:00",
-     "visto_em": "2026-12-27T12:00:06-03:00",
-     "evidencia": "Em nota, a Sabesp informou que foi necessário interromper temporariamente a captação de água na área de barragem para auxiliar nas buscas realizadas pelo Corpo de Bombeiros."
-    },
-    {
-     "titulo": "Tragédia em barragem de Cubatão impacta abastecimento de água na Baixada Santista",
-     "veiculo": "Diário de São Paulo",
-     "url": "https://spdiario.com.br/noticias/noticias-de-sp/tragedia-em-barragem-de-cubatao-impacta-abastecimento-de-agua-na-baixada-santista.html",
-     "publicado_rss": "2026-12-27T13:26:33+00:00",
-     "visto_em": "2026-12-27T11:30:06-03:00",
-     "evidencia": "Os corpos das duas vítimas foram encontrados pelo Corpo de Bombeiros no sábado (26)."
-    },
-    {
-     "titulo": "Governo de São Paulo Instala Gabinete de Crise para Monitorar Abastecimento na Baixada Santista",
-     "veiculo": "Jornal Digital da Região Oeste",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/governo-de-sao-paulo-instala-gabinete-de-crise-para-monitorar-abastecimento-na-baixada-santista/",
-     "publicado_rss": "2026-12-27T13:22:57+00:00",
-     "visto_em": "2026-12-27T10:30:06-03:00",
-     "evidencia": "Para viabilizar e dar segurança aos trabalhos de busca e resgate conduzidos pelo Corpo de Bombeiros, a Sabesp precisou paralisar temporariamente a captação de água do manancial."
-    },
-    {
-     "titulo": "Criança de 7 anos e adolescente de 17 são encontrados mortos em barragem de Cubatão",
-     "veiculo": "Pernambuco Notícias",
-     "url": "https://pernambuconoticias.com.br/crianca-de-7-anos-e-adolescente-de-17-sao-encontrados-mortos-em-barragem-de-cubatao/",
-     "publicado_rss": "2026-12-27T13:11:48+00:00",
-     "visto_em": "2026-12-27T10:30:06-03:00",
-     "evidencia": "Uma criança de 7 anos e um adolescente de 17 foram encontrados mortos em uma barragem no município de Cubatão, no litoral paulista."
-    },
-    {
-     "titulo": "SP: jovens são encontrados mortos após se afogarem em barragem em Cubatão; abastecimento de água foi afetado",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sp-jovens-sao-encontrados-mortos-apos-se-afogarem-em-barragem-em-cubatao-abastecimento-de-agua-foi-afetado/",
-     "publicado_rss": "2026-12-27T12:47:19+00:00",
-     "visto_em": "2026-12-27T10:00:06-03:00",
-     "evidencia": "Os corpos de um menino de 7 anos e de um adolescente de 17 foram localizados sem vida, neste sábado (26), após eles se afogarem e desaparecerem na Barragem Subálvea de Cubatão, na Baixada Santista."
-    },
-    {
-     "titulo": "Afogamentos em Cubatão afetam abastecimento de água na Baixada Santista",
-     "veiculo": "Portal Tela",
-     "url": "https://www.portaltela.com/brasil/2026/12/27/afogamentos-em-cubatao-afetam-abastecimento-de-agua-na-baixada-santista/",
-     "publicado_rss": "2026-12-27T12:49:10+00:00",
-     "visto_em": "2026-12-27T10:00:06-03:00",
-     "evidencia": "O abastecimento de água em quatro cidades da Baixada Santista foi afetado após um acidente que deixou dois mortos em uma barragem do Rio Cubatão, na tarde deste sábado (26)."
-    },
-    {
-     "titulo": "Dois menores morrem afogados em barragem de Cubatão; acidente afeta abastecimento de água",
-     "veiculo": "Santa Portal",
-     "url": "https://santaportal.com.br/baixada/dois-menores-morrem-afogados-em-barragem-de-cubatao-acidente-afeta-abastecimento-de-agua/",
-     "publicado_rss": "2026-12-27T09:00:00+00:00",
-     "visto_em": "2026-12-27T07:00:07-03:00",
-     "evidencia": "Dois menores, de 7 e 17 anos, morreram após se afogarem na região da barragem da Rua Elias Zarzur, em uma área rural de Cubatão, neste sábado (26)."
-    },
-    {
-     "titulo": "Criança e adolescente desaparecem em barragem de SP; um corpo é encontrado",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/sao-paulo/crianca-e-adolescente-desaparecem-em-barragem-de-sp-um-corpo-e-encontrado",
-     "publicado_rss": "2026-12-26T22:26:00+00:00",
-     "visto_em": "2026-12-26T20:30:06-03:00",
-     "evidencia": "Um corpo foi retirado do local, segundo informações preliminares obtidas pelo Metrópoles."
-    },
-    {
-     "titulo": "Bombeiros fazem buscas por dois meninos em barragem de Cubatão; abastecimento será afetado",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/26/bombeiros-fazem-buscas-por-dois-meninos-em-barragem-de-cubatao-abastecimento-sera-afetado.ghtml",
-     "publicado_rss": "2026-12-26T23:07:54+00:00",
-     "visto_em": "2026-12-26T20:30:06-03:00",
-     "evidencia": "Segundo a corporação, três equipes foram mobilizadas para tentar localizar os menores."
-    }
-   ]
-  },
-  {
    "id": "1340a9ac6212",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -16825,61 +16975,6 @@
      "publicado_rss": "2026-12-28T01:01:44+00:00",
      "visto_em": "2026-12-27T22:30:06-03:00",
      "evidencia": "As fortes chuvas registradas na tarde deste domingo (27) provocaram alagamentos e situações de risco em diferentes bairros de Ituporanga."
-    }
-   ]
-  },
-  {
-   "id": "7aeed1418fd1",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água atinge bairros de Cariacica e Vila Velha, no ES, e há manutenção emergencial em Conceição da Barra",
-   "resumo": "Moradores de Vista Dourada (Cariacica) relatam quatro dias sem água, atingindo cerca de 20 a 30 famílias em uma rua, e um condomínio de 140 apartamentos em Coqueiral de Itaparica (Vila Velha) ficou sem abastecimento regular no Natal. A Cesan faz manutenção emergencial em Braço do Rio (Conceição da Barra) e não informou previsão de normalização para os dois bairros da Grande Vitória.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Cariacica",
-   "uf": "ES",
-   "cod_ibge": "3201308",
-   "lat": -20.2907,
-   "lon": -40.442,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-26",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-26T16:00:07-03:00",
-   "atualizado_em": "2026-12-28T12:34:43-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Situação crítica do Rio Jucu já provoca falta de água e Cesan não descarta restrição",
-     "veiculo": "A Gazeta",
-     "url": "https://www.agazeta.com.br/es/cotidiano/situacao-critica-do-rio-jucu-ja-provoca-falta-de-agua-e-cesan-nao-descarta-restricao-1226",
-     "publicado_rss": "2026-12-28T15:18:00+00:00",
-     "visto_em": "2026-12-28T12:30:07-03:00",
-     "evidencia": "Moradores de bairros de Cariacica enviaram mensagens à Rede Gazeta relatando falta d'água."
-    },
-    {
-     "titulo": "Falta de água no ES: moradores cobram solução após o Natal e medições em campo registram pressão de até 11 mca",
-     "veiculo": "ES Hoje",
-     "url": "https://eshoje.com.br/espirito-santo/2026/12/falta-de-agua-no-es-moradores-cobram-solucao-apos-o-natal-e-medicoes-em-campo-registram-pressao-de-ate-11-mca/",
-     "publicado_rss": "2026-12-26T18:45:24+00:00",
-     "visto_em": "2026-12-26T16:00:07-03:00",
-     "evidencia": "moradores afirmam estar há quatro dias sem água, atingindo cerca de 20 a 30 famílias apenas em uma rua"
     }
    ]
   },
@@ -21310,108 +21405,6 @@
    ]
   },
   {
-   "id": "603a6290240a",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água atinge diversos pontos de Lavras (MG) no Natal",
-   "resumo": "Moradores de diferentes pontos de Lavras relatam falta de água em 25/12, sem aviso prévio. A Copasa não havia divulgado comunicado sobre a causa, os bairros atingidos ou a previsão de normalização.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Lavras",
-   "uf": "MG",
-   "cod_ibge": "3138203",
-   "lat": -21.2647,
-   "lon": -45.0385,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-25",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-25T15:30:08-03:00",
-   "atualizado_em": "2026-12-25T15:34:17-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Calor intenso, focos de incêndio e falta de água marcam o Natal em Lavras",
-     "veiculo": "Lavras24Horas",
-     "url": "https://lavras24horas.com.br/portal/calor-intenso-focos-de-incendio-e-falta-de-agua-marcam-o-natal-em-lavras/",
-     "publicado_rss": "2026-12-25T18:20:00+00:00",
-     "visto_em": "2026-12-25T15:30:08-03:00",
-     "evidencia": "Segundo relatos recebidos pelo Lavras24Horas, o problema atinge diferentes pontos do município."
-    }
-   ]
-  },
-  {
-   "id": "313d1abfdf4a",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal derruba 13 árvores e deixa quatro desalojados em Presidente Prudente (SP)",
-   "resumo": "Chuva forte com ventos na tarde de 27/12 derrubou 13 árvores e danificou duas casas no Jardim Itapura, que foram parcialmente interditadas, deixando quatro moradores desalojados. A Energisa registrou danos na rede elétrica, principalmente nas regiões Leste e Sul, e a Defesa Civil mediu rajada máxima de 58 km/h.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Presidente Prudente",
-   "uf": "SP",
-   "cod_ibge": "3541406",
-   "lat": -21.9932,
-   "lon": -51.3431,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-27",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 4,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-28T10:30:07-03:00",
-   "atualizado_em": "2026-12-28T15:34:30-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Chuva e fortes ventos derrubam árvores, danificam casas e deixam desalojados em Presidente Prudente",
-     "veiculo": "Jornal da Comarca",
-     "url": "https://jornaldacomarca.com.br/chuva-e-fortes-ventos-derrubam-arvores-danificam-casas-e-deixam-desalojados-em-presidente-prudente/",
-     "publicado_rss": "2026-12-28T18:05:00+00:00",
-     "visto_em": "2026-12-28T15:30:09-03:00",
-     "evidencia": "Chuva e fortes ventos derrubam árvores, danificam casas e deixam desalojados em Presidente Prudente"
-    },
-    {
-     "titulo": "Temporal derruba 13 árvores e deixa quatro desalojados em Presidente Prudente",
-     "veiculo": "sentidohorario.com.br",
-     "url": "https://sentidohorario.com.br/temporal-derruba-13-arvores-e-deixa-quatro-desalojados-em-presidente-prudente/",
-     "publicado_rss": "2026-12-28T13:06:00+00:00",
-     "visto_em": "2026-12-28T10:30:07-03:00",
-     "evidencia": "Os imóveis foram parcialmente interditados, e os quatro moradores desalojados ficaram na casa de familiares."
-    }
-   ]
-  },
-  {
    "id": "7223bb1499d8",
    "secao": "desastres",
    "tipo_evento": "outro",
@@ -21440,14 +21433,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-22T17:30:07-03:00",
-   "atualizado_em": "2026-12-28T15:33:47-03:00",
+   "atualizado_em": "2026-12-28T16:03:22-03:00",
    "outros_locais": [],
-   "n_fontes": 45,
+   "n_fontes": 46,
    "n_veiculos": 8,
    "fonte_unica": false,
-   "com_evidencia": 45,
-   "com_texto": 45,
+   "com_evidencia": 46,
+   "com_texto": 46,
    "fontes": [
+    {
+     "titulo": "Enchente: ponte Borges de Medeiros é interditada para veículos",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/enchente-ponte-borges-de-medeiros-e-interditada-para-veiculos/",
+     "publicado_rss": "2026-12-28T18:48:08+00:00",
+     "visto_em": "2026-12-28T16:00:08-03:00",
+     "evidencia": "Segundo a Defesa Civil, o rio atingiu a marca de 12,94 metros, aumentando o risco para a travessia e motivando o bloqueio da estrutura."
+    },
     {
      "titulo": "Enchente atinge Estádio Farroupilha e provoca adiamento do EFIPAN 2027",
      "veiculo": "Portal Alegrete Tudo",
@@ -21807,6 +21808,61 @@
      "publicado_rss": "2026-12-22T20:15:24+00:00",
      "visto_em": "2026-12-22T17:30:07-03:00",
      "evidencia": "mais de 300 residências foram destelhadas"
+    }
+   ]
+  },
+  {
+   "id": "313d1abfdf4a",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal derruba 13 árvores e deixa quatro desalojados em Presidente Prudente (SP)",
+   "resumo": "Chuva forte com ventos na tarde de 27/12 derrubou 13 árvores e danificou duas casas no Jardim Itapura, que foram parcialmente interditadas, deixando quatro moradores desalojados. A Energisa registrou danos na rede elétrica, principalmente nas regiões Leste e Sul, e a Defesa Civil mediu rajada máxima de 58 km/h.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Presidente Prudente",
+   "uf": "SP",
+   "cod_ibge": "3541406",
+   "lat": -21.9932,
+   "lon": -51.3431,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-27",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 4,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-28T10:30:07-03:00",
+   "atualizado_em": "2026-12-28T15:34:30-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Chuva e fortes ventos derrubam árvores, danificam casas e deixam desalojados em Presidente Prudente",
+     "veiculo": "Jornal da Comarca",
+     "url": "https://jornaldacomarca.com.br/chuva-e-fortes-ventos-derrubam-arvores-danificam-casas-e-deixam-desalojados-em-presidente-prudente/",
+     "publicado_rss": "2026-12-28T18:05:00+00:00",
+     "visto_em": "2026-12-28T15:30:09-03:00",
+     "evidencia": "Chuva e fortes ventos derrubam árvores, danificam casas e deixam desalojados em Presidente Prudente"
+    },
+    {
+     "titulo": "Temporal derruba 13 árvores e deixa quatro desalojados em Presidente Prudente",
+     "veiculo": "sentidohorario.com.br",
+     "url": "https://sentidohorario.com.br/temporal-derruba-13-arvores-e-deixa-quatro-desalojados-em-presidente-prudente/",
+     "publicado_rss": "2026-12-28T13:06:00+00:00",
+     "visto_em": "2026-12-28T10:30:07-03:00",
+     "evidencia": "Os imóveis foram parcialmente interditados, e os quatro moradores desalojados ficaram na casa de familiares."
     }
    ]
   },
@@ -23979,19 +24035,6 @@
       "visto_em": "2026-12-22T07:00:05-03:00"
      }
     ]
-   },
-   {
-    "data": "2026-12-21T18:46:24+00:00",
-    "titulo": "Taxa de lixo: a Câmara rejeitou o projeto, mas a obrigação legal permanece",
-    "resumo": "A ANA divulgou, no ciclo de 2025, lista de apenas 39 municípios que comprovaram aderência às normas de limpeza urbana e manejo de resíduos sólidos.",
-    "fontes": [
-     {
-      "titulo": "Taxa de lixo: a Câmara rejeitou o projeto, mas a obrigação legal permanece",
-      "veiculo": "Gazeta de Toledo",
-      "url": "https://gazetadetoledo.com.br/taxa-de-lixo-a-camara-rejeitou-o-projeto-mas-a-obrigacao-legal-permanece/",
-      "visto_em": "2026-12-21T16:30:06-03:00"
-     }
-    ]
    }
   ]
  },
@@ -25855,41 +25898,41 @@
   "aguardando": 32
  },
  "rodada": {
-  "ultima_rodada": "2026-12-28T15:30:09-03:00",
+  "ultima_rodada": "2026-12-28T16:00:08-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 140,
-   "itens_unicos": 103,
+   "itens_brutos": 121,
+   "itens_unicos": 87,
    "completa": true,
-   "novos": 26,
-   "descartes_filtro": 4
+   "novos": 15,
+   "descartes_filtro": 0
   },
   "triagem": {
    "executada": true,
-   "na_fila": 26,
-   "passaram_passo1": 17,
-   "lidas_passo2": 17,
-   "eventos_extraidos": 15,
-   "eventos_decididos": 1,
+   "na_fila": 15,
+   "passaram_passo1": 9,
+   "lidas_passo2": 9,
+   "eventos_extraidos": 8,
+   "eventos_decididos": 2,
    "fora_do_lote": 0,
-   "espera_lote_s": 53,
+   "espera_lote_s": 127,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.011082,
-   "chamadas": 20,
+   "custo_rodada_usd": 0.012705,
+   "chamadas": 12,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.008305,
-    "claude-sonnet-5-5": 0.002777
+    "claude-haiku-5-5": 0.004326,
+    "claude-sonnet-5-5": 0.008379
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.5795,
-  "mes_usd": 27.2707,
+  "hoje_usd": 0.5922,
+  "mes_usd": 27.2834,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
