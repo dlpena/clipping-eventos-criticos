@@ -1,34 +1,33 @@
 {
- "ultima_rodada": "2026-12-28T13:00:06-03:00",
+ "ultima_rodada": "2026-12-28T13:30:06-03:00",
  "janela_horas": 2,
- "ultima_coleta_completa": "2026-12-28T13:00:06-03:00",
- "duracao_s": 501,
+ "ultima_coleta_completa": "2026-12-28T13:30:06-03:00",
+ "duracao_s": 325,
  "coleta": {
   "janela_horas": 2,
   "buscas": 39,
-  "itens_brutos": 150,
-  "itens_unicos": 113,
+  "itens_brutos": 151,
+  "itens_unicos": 108,
   "completa": true,
-  "novos": 39,
-  "descartes_filtro": 5
+  "novos": 23,
+  "descartes_filtro": 2
  },
  "triagem": {
   "executada": true,
-  "na_fila": 39,
-  "passaram_passo1": 20,
-  "lidas_passo2": 20,
-  "eventos_extraidos": 20,
-  "eventos_decididos": 7,
+  "na_fila": 23,
+  "passaram_passo1": 13,
+  "lidas_passo2": 13,
+  "eventos_extraidos": 10,
+  "eventos_decididos": 1,
   "fora_do_lote": 0,
-  "espera_lote_s": 189,
+  "espera_lote_s": 0,
   "pendentes": 0,
   "ana_na_midia": 0,
   "caso": 0,
-  "custo_rodada_usd": 0.036198,
-  "chamadas": 27,
+  "custo_rodada_usd": 0.007129,
+  "chamadas": 16,
   "custo_por_modelo_usd": {
-   "claude-haiku-5-5": 0.011118,
-   "claude-sonnet-5-5": 0.02508
+   "claude-haiku-5-5": 0.007129
   }
  },
  "avisos": []
