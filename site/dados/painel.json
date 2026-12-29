@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T23:04:38-03:00",
+ "gerado_em": "2026-12-28T23:33:29-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -14534,16 +14534,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-20T20:00:11-03:00",
-   "atualizado_em": "2026-12-28T23:03:33-03:00",
+   "atualizado_em": "2026-12-28T23:33:22-03:00",
    "outros_locais": [
     "Ribeirão das Neves"
    ],
-   "n_fontes": 22,
+   "n_fontes": 23,
    "n_veiculos": 14,
    "fonte_unica": false,
-   "com_evidencia": 22,
-   "com_texto": 21,
+   "com_evidencia": 23,
+   "com_texto": 22,
    "fontes": [
+    {
+     "titulo": "Falta de água na Grande BH é resultado do consumo excessivo",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/copasa-diz-que-falta-de-agua-em-meio-a-onda-de-calor-se-deve-ao-consumo-excessivo-e-atinge-regioes-mais-altas-da-grande-bh/",
+     "publicado_rss": "2026-12-29T02:10:13+00:00",
+     "visto_em": "2026-12-28T23:30:09-03:00",
+     "evidencia": "Moradores de Belo Horizonte e cidades da região metropolitana enfrentam falta de água em meio à onda de calor que atinge Minas Gerais."
+    },
     {
      "titulo": "Calor em BH faz consumo de água disparar e provoca desabastecimento",
      "veiculo": "Conexão 424",
@@ -26391,41 +26399,40 @@
   "aguardando": 35
  },
  "rodada": {
-  "ultima_rodada": "2026-12-28T23:00:08-03:00",
+  "ultima_rodada": "2026-12-28T23:30:09-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 45,
-   "itens_unicos": 30,
+   "itens_brutos": 38,
+   "itens_unicos": 26,
    "completa": true,
-   "novos": 7,
+   "novos": 5,
    "descartes_filtro": 0
   },
   "triagem": {
    "executada": true,
-   "na_fila": 7,
+   "na_fila": 5,
    "passaram_passo1": 3,
    "lidas_passo2": 3,
-   "eventos_extraidos": 3,
-   "eventos_decididos": 2,
+   "eventos_extraidos": 2,
+   "eventos_decididos": 0,
    "fora_do_lote": 0,
-   "espera_lote_s": 65,
+   "espera_lote_s": 0,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.010735,
-   "chamadas": 6,
+   "custo_rodada_usd": 0.001308,
+   "chamadas": 4,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.00211,
-    "claude-sonnet-5-5": 0.008625
+    "claude-haiku-5-5": 0.001308
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.8725,
-  "mes_usd": 27.5637,
+  "hoje_usd": 0.8738,
+  "mes_usd": 27.565,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
