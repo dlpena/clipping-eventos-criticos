@@ -1131,7 +1131,7 @@
   "resumo": "O transbordamento do rio Tietê e de córregos provocou inundações em Itaquaquecetuba, afetando cerca de 2.625 moradias. A estimativa inicial é de 650 pessoas desalojadas e 111 desabrigadas, e o governo estadual enviou ajuda humanitária em 29/12.",
   "titulo": "Transbordamento do Tietê e de córregos atinge 2.625 moradias em Itaquaquecetuba (SP)",
   "primeiro_visto_em": "2026-12-29T14:00:06-03:00",
-  "atualizado_em": "2026-12-29T14:34:40-03:00",
+  "atualizado_em": "2026-12-29T15:03:35-03:00",
   "fontes": [
    {
     "id": "b54f0a630425",
@@ -1154,6 +1154,17 @@
     "visto_em": "2026-12-29T14:30:07-03:00",
     "evidencia": "Cerca de 2.625 moradias foram afetadas pelas chuvas em Itaquaquecetuba.",
     "tem_texto": true
+   },
+   {
+    "id": "4bac9ace818e",
+    "titulo": "SP envia ajuda humanitária a Itaquaquecetuba após chuvas",
+    "veiculo": "JORNAL DA REGIÃO",
+    "site": "https://jr.jor.br",
+    "url": "https://jr.jor.br/2026/12/29/sp-envia-ajuda-humanitaria-a-itaquaquecetuba-apos-chuvas/",
+    "publicado_rss": "2026-12-29T17:31:19+00:00",
+    "visto_em": "2026-12-29T15:00:07-03:00",
+    "evidencia": "A mobilização ocorre após o transbordamento do rio Tietê e de córregos da região, que provocou inundações em diferentes pontos da cidade.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -1161,6 +1172,58 @@
    "em": "2026-12-29T14:05:17-03:00",
    "publicar": true,
    "motivo": "O texto relata fato real e atual (ajuda enviada em 29/12) após transbordamento do rio Tietê e córregos em Itaquaquecetuba (SP), com 2.625 moradias afetadas e 761 pessoas desalojadas ou desabrigadas. Enquadra-se em desastres e gravidade 4 (desabrigados e desalojados). É um evento distinto do de Suzano, que é outro município e outro decreto, então não há duplicidade segura.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "1e4f99cfd83a",
+  "chave": "agua|3526704",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Leme",
+  "uf": "SP",
+  "cod_ibge": "3526704",
+  "lat": -22.1722,
+  "lon": -47.3376,
+  "localizacao": "município",
+  "corpo_hidrico": "Represa Dr. Euclides Morelli; Ribeirão do Roque",
+  "data_evento": "2026-12-28",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Falhas elétricas na Estação de Captação de Leme, com geradores em uso desde 25/12, danificaram os painéis das bombas em 28/12 e deixaram mais de dez bairros sem água ou com baixa pressão. A Saecil pede economia extrema até o reparo; a represa de Santa Cruz da Conceição, esvaziada por falha na comporta, não causou cortes diretos até o momento.",
+  "titulo": "Falhas elétricas na captação deixam mais de dez bairros de Leme (SP) sem água",
+  "primeiro_visto_em": "2026-12-29T15:00:07-03:00",
+  "atualizado_em": "2026-12-29T15:04:11-03:00",
+  "fontes": [
+   {
+    "id": "1b5c203c2a1b",
+    "titulo": "Represa Euclides Morelli: esvaziamento causa rachaduras no solo e gera alerta ambiental em Santa Cruz; entenda os danos ao ecossistema",
+    "veiculo": "O Popular de Leme",
+    "site": "https://opopulardeleme.com.br",
+    "url": "https://opopulardeleme.com.br/noticia/represa-euclides-morelli-esvaziamento-causa-rachaduras-no-solo-e-gera-alerta-ambiental-em-santa-cruz-entenda-os-danos-ao-ecossistema",
+    "publicado_rss": "2026-12-29T17:44:49+00:00",
+    "visto_em": "2026-12-29T15:00:07-03:00",
+    "evidencia": "Segundo os boletins divulgados pela Saecil, o desabastecimento e a baixa pressão atingiram mais de dez bairros — entre eles Jardim Capitólio, Jardim Amália, Bom Jesus, Jardim Eroise, São José e Santa Rita —, levando a autarquia a pedir economia extrema até o reparo completo dos equipamentos.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-29T15:05:25-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta fato real e recente: falhas elétricas na captação de Leme deixaram mais de dez bairros sem água ou com baixa pressão em 28/12, e a Saecil pediu economia extrema. Não é pontual nem manutenção programada. O esvaziamento da represa começou em novembro e é contexto, sem corte direto de abastecimento. O impacto atinge bairros e não a cidade inteira, então a gravidade 4 do primeiro leitor foi rebaixada para 3. Nenhum dos eventos já publicados é o mesmo acontecimento.",
    "gravidade_primeiro_leitor": 4
   }
  }
