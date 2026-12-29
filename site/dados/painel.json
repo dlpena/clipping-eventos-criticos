@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T10:05:07-03:00",
+ "gerado_em": "2026-12-29T10:36:48-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7200,16 +7200,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-29T10:03:29-03:00",
+   "atualizado_em": "2026-12-29T10:33:23-03:00",
    "outros_locais": [
     "Caarapó"
    ],
-   "n_fontes": 260,
+   "n_fontes": 261,
    "n_veiculos": 89,
    "fonte_unica": false,
-   "com_evidencia": 260,
+   "com_evidencia": 261,
    "com_texto": 164,
    "fontes": [
+    {
+     "titulo": "Vai viajar? MS segue com 34 interdições em rodovias e mantém alerta para novos alagamentos",
+     "veiculo": "Midiamax",
+     "url": "https://midiamax.com.br/cotidiano/2026/vai-viajar-ms-segue-34-interdicoes-rodovias-mantem-alerta-novos-alagamentos/",
+     "publicado_rss": "2026-12-29T12:10:00+00:00",
+     "visto_em": "2026-12-29T10:30:08-03:00",
+     "evidencia": "MS segue com 34 interdições em rodovias e mantém alerta para novos alagamentos"
+    },
     {
      "titulo": "MS acumula 654 registros de enxurradas e inundações em 33 municípios",
      "veiculo": "Dourados Informa",
@@ -14421,61 +14429,6 @@
    ]
   },
   {
-   "id": "9bd7830e210a",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Jateí, Glória de Dourados e Bela Vista (MS) em situação de emergência por enchentes",
-   "resumo": "Jateí, Glória de Dourados e Bela Vista, no sul de Mato Grosso do Sul, estão em situação de emergência por causa das enchentes. O governo federal liberou R$ 5 milhões para o atendimento na região.mmm",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Jateí",
-   "uf": "MS",
-   "cod_ibge": "5005103",
-   "lat": -22.7067,
-   "lon": -53.9573,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-25",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-26T07:00:07-03:00",
-   "atualizado_em": "2026-12-26T10:03:42-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Lula determina envio de 38 bombeiros ao Paraguai após enchentes",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/politica/lula-determina-envio-de-38-bombeiros-ao-paraguai-apos-enchentes/",
-     "publicado_rss": "2026-12-26T12:49:38+00:00",
-     "visto_em": "2026-12-26T10:00:07-03:00",
-     "evidencia": "Desde então, três municípios sul-mato-grossenses tiveram a situação de emergência reconhecida pelo governo federal: Jateí, Glória de Dourados e Bela Vista."
-    },
-    {
-     "titulo": "Enchentes no Paraguai: Brasil envia 38 bombeiros, barcos, drones e cães de busca",
-     "veiculo": "Metrovale Notícias",
-     "url": "https://metrovalenoticias.com.br/noticias/enchentes-paraguai-brasil-envia-bombeiros-ajuda-humanitaria-2512/",
-     "publicado_rss": "2026-12-26T02:45:57+00:00",
-     "visto_em": "2026-12-26T07:00:07-03:00",
-     "evidencia": "Jateí, Glória de Dourados e Bela Vista estão em situação de emergência."
-    }
-   ]
-  },
-  {
    "id": "c50933f14bc4",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -14750,6 +14703,100 @@
      "publicado_rss": "2026-12-24T14:11:01+00:00",
      "visto_em": "2026-12-24T11:30:07-03:00",
      "evidencia": "Boca do Acre é um dos quatro municípios contemplados em razão da estiagem."
+    }
+   ]
+  },
+  {
+   "id": "e941eed3c0f4",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Compesa suspende água em bairros de Recife, Camaragibe e Jaboatão por vazamento no Sistema Tapacurá",
+   "resumo": "A Compesa interrompeu nesta terça (29) o abastecimento em dezenas de bairros de Recife, Camaragibe e Jaboatão dos Guararapes para reparar um vazamento de grande porte em adutora do Sistema Tapacurá, com obras das 7h às 16h. A normalização completa está prevista ao longo de quarta-feira (30).",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Recife",
+   "uf": "PE",
+   "cod_ibge": "2611606",
+   "lat": -8.0393,
+   "lon": -34.9331,
+   "localizacao": "município",
+   "corpo_hidrico": "Sistema Tapacurá",
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-29T10:30:08-03:00",
+   "atualizado_em": "2026-12-29T10:34:44-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Compesa suspende abastecimento de água no Recife, Camaragibe e Jaboatão nesta terça (29)",
+     "veiculo": "Pernambuco Notícias",
+     "url": "https://pernambuconoticias.com.br/compesa-suspende-abastecimento-de-agua-no-recife-camaragibe-e-jaboatao-nesta-terca-29/",
+     "publicado_rss": "2026-12-29T13:20:00+00:00",
+     "visto_em": "2026-12-29T10:30:08-03:00",
+     "evidencia": "Vazamento de grandes proporções no Sistema Tapacurá exige manutenção emergencial."
+    }
+   ]
+  },
+  {
+   "id": "25347a5f7e11",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Alagamento e erosão interditam BR-487 em Icaraíma e Alto Paraíso (PR)",
+   "resumo": "A PRF informa que dois trechos da BR-487 (Estrada Boiadeira) seguem totalmente interditados em 29/12: o km 37, em Icaraíma, por alagamento, e o km 6,9, em Alto Paraíso, por erosão na cabeceira da ponte sobre o rio Amambai. O DNIT faz a desobstrução de um bueiro e avalia a recuperação do aterro.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Icaraíma",
+   "uf": "PR",
+   "cod_ibge": "4109906",
+   "lat": -23.3736,
+   "lon": -53.5856,
+   "localizacao": "município",
+   "corpo_hidrico": "rio Amambai",
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-29T10:30:08-03:00",
+   "atualizado_em": "2026-12-29T10:33:31-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "BR-487 (Estrada Boiadeira) segue com dois trechos interditados no Noroeste do Paraná",
+     "veiculo": "OBemdito",
+     "url": "https://obemdito.com.br/noticia/484125/br-487-estrada-boiadeira-segue-com-dois-trechos-interditados-no-noroeste-do-parana",
+     "publicado_rss": "2026-12-29T13:05:00+00:00",
+     "visto_em": "2026-12-29T10:30:08-03:00",
+     "evidencia": "Nesse trecho, a pista está totalmente interditada em decorrência de alagamento."
     }
    ]
   },
@@ -21351,373 +21398,6 @@
    ]
   },
   {
-   "id": "68c50ae5c269",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Bairro de Embu das Artes (SP) está há mais de 20 dias sem água",
-   "resumo": "Moradores do Jardim São Francisco, em Embu das Artes, dizem estar sem água há mais de 20 dias, inclusive no Natal, e os caminhões-pipa da Sabesp não alcançam todas as casas. A Sabesp atribui as interrupções ao aumento do consumo com o calor e não informa quando o abastecimento será normalizado.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Embu das Artes",
-   "uf": "SP",
-   "cod_ibge": "3515004",
-   "lat": -23.6513,
-   "lon": -46.8515,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-25",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-25T12:00:10-03:00",
-   "atualizado_em": "2026-12-26T10:04:57-03:00",
-   "outros_locais": null,
-   "n_fontes": 5,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "Sabesp deixa moradores de Embu das Artes há mais de 20 dias sem água",
-     "veiculo": "Jornal na Net",
-     "url": "https://www.jornalnanet.com.br/noticias/36114/sabesp-deixa-moradores-de-embu-das-artes-ha-mais-de-20-dias-sem-agua",
-     "publicado_rss": "2026-12-26T12:38:28+00:00",
-     "visto_em": "2026-12-26T10:00:07-03:00",
-     "evidencia": "Moradores de Embu das Artes enfrentam uma crise no abastecimento de água que se prolonga há semanas e ganhou contornos ainda mais graves durante o Natal."
-    },
-    {
-     "titulo": "Moradores de Embu das Artes dizem passar o Natal sem água há mais de 20 dias",
-     "veiculo": "O Cafezinho",
-     "url": "https://www.ocafezinho.com/2026-12-26/moradores-de-embu-das-artes-dizem-passar-o-natal-sem-agua-ha-mais-de-20-dias/",
-     "publicado_rss": "2026-12-26T10:30:00+00:00",
-     "visto_em": "2026-12-26T08:30:07-03:00",
-     "evidencia": "O Natal chegou sem água nas torneiras do Jardim São Francisco, bairro de Embu das Artes, município da Grande São Paulo."
-    },
-    {
-     "titulo": "Moradores de Embu das Artes relatam falta de água há mais de 20 dias",
-     "veiculo": "Diário do Centro do Mundo",
-     "url": "https://www.diariodocentrodomundo.com.br/essencial/embu-das-artes-falta-agua-mais-de-20-dias/",
-     "publicado_rss": "2026-12-25T22:48:56+00:00",
-     "visto_em": "2026-12-25T21:30:06-03:00",
-     "evidencia": "Moradores do Jardim São Francisco, em Embu das Artes, na Grande São Paulo, relatam estar sem água há mais de 20 dias."
-    },
-    {
-     "titulo": "Jardim São Francisco, em Embu, chega ao Natal com mais de 20 dias sem água",
-     "veiculo": "Portal Tela",
-     "url": "https://www.portaltela.com/brasil/2026/12/25/jardim-sao-francisco-em-embu-chega-ao-natal-com-mais-de-20-dias-sem-agua/",
-     "publicado_rss": "2026-12-25T18:09:19+00:00",
-     "visto_em": "2026-12-25T15:30:08-03:00",
-     "evidencia": "A falta de água já passa de 20 dias."
-    },
-    {
-     "titulo": "Moradores de Embu das Artes reclamam de falta de água há mais de 20 dias, inclusive no Natal",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/25/moradores-de-embu-das-artes-reclamam-de-falta-de-agua-ha-mais-de-20-dias-inclusive-no-natal.ghtml",
-     "publicado_rss": "2026-12-25T14:33:33+00:00",
-     "visto_em": "2026-12-25T12:00:10-03:00",
-     "evidencia": "Moradores do Jardim São Francisco, em Embu das Artes, na Grande São Paulo, reclamam que estão sem água há mais de 20 dias."
-    }
-   ]
-  },
-  {
-   "id": "7088da03951d",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Onda de calor causa dificuldades de abastecimento de água em Volta Redonda (RJ)",
-   "resumo": "O Saae-VR informa que a demanda superou em até 20% a capacidade do sistema, com a ETA Belmonte em produção máxima, causando dificuldades de abastecimento em algumas localidades. O órgão faz manobras na rede, atende áreas afetadas com caminhões-pipa e pede uso consciente da água.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Volta Redonda",
-   "uf": "RJ",
-   "cod_ibge": "3306305",
-   "lat": -22.4909,
-   "lon": -44.0889,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-26",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-26T10:00:07-03:00",
-   "atualizado_em": "2026-12-26T10:04:46-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Saae alerta: onda de calor aumenta risco de falta de água em Volta Redonda",
-     "veiculo": "Diário do Vale",
-     "url": "https://diariodovale.com.br/cidade/saae-alerta-onda-de-calor-aumenta-risco-de-falta-de-agua-em-volta-redonda/",
-     "publicado_rss": "2026-12-26T12:55:07+00:00",
-     "visto_em": "2026-12-26T10:00:07-03:00",
-     "evidencia": "ocasionando dificuldades no abastecimento em algumas localidades"
-    }
-   ]
-  },
-  {
-   "id": "1c82f472b02a",
-   "secao": "agua_barragens",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva de 89 mm alaga Itaquaquecetuba e Mogi das Cruzes (SP) e Tietê extravasa",
-   "resumo": "A chuva da noite de 14/12 à madrugada de 15/12 causou alagamentos, ruas interditadas e crateras em Itaquaquecetuba, onde o Cemaden registrou 89 mm em cerca de 3 horas. Em Mogi das Cruzes o Tietê chegou a 4,10 m e extravasou em bairros, e em Guararema houve alagamentos, deslizamentos e quedas de pontes; as prefeituras não registram desalojados nem desabrigados.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Itaquaquecetuba",
-   "uf": "SP",
-   "cod_ibge": "3523107",
-   "lat": -23.4615,
-   "lon": -46.3339,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Tietê",
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-15T13:30:06-03:00",
-   "atualizado_em": "2026-12-26T10:04:13-03:00",
-   "outros_locais": [
-    "Alto Tietê"
-   ],
-   "n_fontes": 25,
-   "n_veiculos": 14,
-   "fonte_unica": false,
-   "com_evidencia": 25,
-   "com_texto": 22,
-   "fontes": [
-    {
-     "titulo": "Famílias desabrigadas por alagamentos em Itaquaquecetuba celebram Natal em abrigo",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/videos-diario-tv-2-edicao/video/familias-desabrigadas-por-alagamentos-em-itaquaquecetuba-celebram-natal-em-abrigo-15363996.ghtml",
-     "publicado_rss": "2026-12-26T11:54:09+00:00",
-     "visto_em": "2026-12-26T10:00:07-03:00",
-     "evidencia": "Famílias desabrigadas por alagamentos em Itaquaquecetuba celebram Natal em abrigo"
-    },
-    {
-     "titulo": "Após enchentes, Itaquaquecetuba reforça atenção aos animais de estimação desabrigados",
-     "veiculo": "avozdocampo",
-     "url": "https://avozdocampo.com/brasil/apos-enchentes-itaquaquecetuba-reforca-atencao-aos-animais-de-estimacao-desabrigados/",
-     "publicado_rss": "2026-12-25T03:00:15+00:00",
-     "visto_em": "2026-12-25T07:00:08-03:00",
-     "evidencia": "Fortes chuvas provocaram alagamentos e deixaram famílias fora de casa."
-    },
-    {
-     "titulo": "Mais de 140 pessoas passam Natal em abrigo após enchentes de Itaquaquecetuba",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/24/mais-de-140-pessoas-passam-natal-em-abrigo-apos-enchentes-de-itaquaquecetuba.ghtml",
-     "publicado_rss": "2026-12-24T21:55:37+00:00",
-     "visto_em": "2026-12-24T19:30:07-03:00",
-     "evidencia": "Após deixarem as casas por causa das enchentes que atingiram Itaquaquecetuba, 146 pessoas vão passar o Natal em um abrigo da cidade."
-    },
-    {
-     "titulo": "Sabesp distribui 10 mil kits a famílias que enfrentaram enchentes",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/conteudo-especial/sabesp-kits-chuvas",
-     "publicado_rss": "2026-12-23T20:45:00+00:00",
-     "visto_em": "2026-12-23T18:30:07-03:00",
-     "evidencia": "Na semana em que a água invadiu casas e ruas, a solidariedade também chegou."
-    },
-    {
-     "titulo": "Governo de SP anuncia bombas contra enchentes, pacote de R 230 milhões e auxílio de R 1 mil para cidades afetadas por chuvas",
-     "veiculo": "www.bra1.com.br",
-     "url": "https://www.bra1.com.br/geral/id-757193/governo_de_sp_anuncia_bombas_contra_enchentes_pacote_de_r_230_milhoes_e_auxilio_de_r_1_mil_para_cidades_afetadas_por_chuvas",
-     "publicado_rss": "2026-12-22T21:10:38+00:00",
-     "visto_em": "2026-12-22T18:30:06-03:00",
-     "evidencia": "Governo de São Paulo libera pacote emergencial de R$ 230 milhões, instala bombas para controlar cheias do Rio Tietê, constrói 2,7 mil moradias e envia auxílio de R$ 1 mil para famílias atingidas por enchentes na capital e no Alto Tietê"
-    },
-    {
-     "titulo": "Itaquá recebe governador e reforça ações de recuperação após fortes chuvas",
-     "veiculo": "gazetapopularoficial.com.br",
-     "url": "https://gazetapopularoficial.com.br/itaqua-recebe-governador-e-reforca-acoes-de-recuperacao-apos-fortes-chuvas/",
-     "publicado_rss": "2026-12-21T18:17:40+00:00",
-     "visto_em": "2026-12-21T15:30:07-03:00",
-     "evidencia": "O levantamento ainda estima 650 pessoas desalojadas, com registros concentrados na Vila Japão, Maria Augusta, Vila Sônia e Fiorelo."
-    },
-    {
-     "titulo": "Tarcísio diz que não sabe como resolver enchentes em São Paulo",
-     "veiculo": "Hora do Povo",
-     "url": "https://horadopovo.com.br/tarcisio-diz-que-nao-sabe-como-resolver-enchentes-em-sao-paulo/",
-     "publicado_rss": "2026-12-21T16:57:46+00:00",
-     "visto_em": "2026-12-21T14:00:06-03:00",
-     "evidencia": "A região registrou alagamentos que deixaram centenas de famílias desalojadas."
-    },
-    {
-     "titulo": "Governo de SP anuncia 2.700 moradias em Itaquaquecetuba, no Alto Tiête paulista, para famílias que vivem em áreas de alagamento",
-     "veiculo": "Gazeta de São Paulo",
-     "url": "https://www.gazetasp.com.br/brasil/governo-de-sp-anuncia-2-700-moradias-em-itaquaquecetuba-no-alto-tiete-paulista-para-familias-que-vivem-em-areas-de-alagamento/",
-     "publicado_rss": "2026-12-21T16:00:00+00:00",
-     "visto_em": "2026-12-21T13:30:05-03:00",
-     "evidencia": "Anúncio ocorre após enchentes no Alto Tietê"
-    },
-    {
-     "titulo": "Tarcísio admite demora contra alagamentos e destina R$ 230 mi",
-     "veiculo": "tmc.com.br",
-     "url": "https://tmc.com.br/brasil/tarcisio-alagamentos-sp-sem-solucao-pacote-alto-tiete/",
-     "publicado_rss": "2026-12-20T11:11:47+00:00",
-     "visto_em": "2026-12-20T08:30:07-03:00",
-     "evidencia": "Em Itaquaquecetuba, as precipitações iniciadas na terça-feira (15/12) deixaram ao menos 320 pessoas desalojadas, conforme informou a Prefeitura municipal."
-    },
-    {
-     "titulo": "Tarcísio anuncia 2.700 moradias e medidas de drenagem para áreas afetadas por enchentes",
-     "veiculo": "Jornal da Cidade Online",
-     "url": "https://www.jornaldacidadeonline.com.br/noticias/93048/tarcisio-anuncia-2700-moradias-e-medidas-de-drenagem-para-areas-afetadas-por-enchentes",
-     "publicado_rss": "2026-12-20T10:15:00+00:00",
-     "visto_em": "2026-12-20T07:30:06-03:00",
-     "evidencia": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), anunciou neste sábado (19) a construção de 2.700 moradias em Itaquaquecetuba para moradores de áreas alagáveis às margens do Rio Tietê."
-    },
-    {
-     "titulo": "Governo de SP libera R$ 230 milhões para cidades do Alto Tietê atingidas por chuvas",
-     "veiculo": "MT HOJE",
-     "url": "https://www.mthoje.com.br/cidades/id-754050/governo_de_sp_libera_r_230_milhoes_para_cidades_do_alto_tiete_atingidas_por_chuvas",
-     "publicado_rss": "2026-12-20T00:10:30+00:00",
-     "visto_em": "2026-12-19T21:30:05-03:00",
-     "evidencia": "para famílias atingidas pelos alagamentos em Itaquaquecetuba"
-    },
-    {
-     "titulo": "Tarcísio visita Alto Tietê e diz não haver ‘solução’ para chuvas no estado de São Paulo",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/19/tarcisio-visita-alto-tiete-e-diz-nao-haver-solucao-para-chuvas-no-estado-de-sao-paulo.ghtml",
-     "publicado_rss": "2026-12-19T23:07:28+00:00",
-     "visto_em": "2026-12-19T20:30:05-03:00",
-     "evidencia": "Em Itaquaquecetuba, ao menos 320 pessoas ficaram desalojadas após as chuvas que atingiram a cidade desde terça-feira (15)."
-    },
-    {
-     "titulo": "SP anuncia 2.700 moradias para famílias que vivem em áreas de várzea em Itaquaquecetuba",
-     "veiculo": "MT HOJE",
-     "url": "https://www.mthoje.com.br/cidades/id-754047/sp_anuncia_2.700_moradias_para_familias_que_vivem_em_areas_de_varzea_em_itaquaquecetuba",
-     "publicado_rss": "2026-12-19T21:10:05+00:00",
-     "visto_em": "2026-12-19T18:30:07-03:00",
-     "evidencia": "O anúncio foi feito durante visita às cidades do Alto Tietê atingidas pelas chuvas."
-    },
-    {
-     "titulo": "SP planeja 2,7 mil moradias para famílias de áreas de várzea em Itaquaquecetuba",
-     "veiculo": "Jornal Diário do Povo",
-     "url": "https://diario.dopovo.com.br/2026/12/19/sp-planeja-27-mil-moradias-para-familias-de-areas-de-varzea-em-itaquaquecetuba/",
-     "publicado_rss": "2026-12-19T21:17:00+00:00",
-     "visto_em": "2026-12-19T18:30:07-03:00",
-     "evidencia": "O anúncio foi feito pelo governador Tarcísio de Freitas durante visita a cidades do Alto Tietê atingidas pelas chuvas."
-    },
-    {
-     "titulo": "Governo de SP anuncia pacote de R$ 230 milhões para recuperar cidades do Alto Tietê atingidas pelas chuvas",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/92975/governo-de-sp-anuncia-pacote-de-r-230-milhoes-para-recuperar-cidades-do-alto-tiete-atingidas-pelas-chuvas",
-     "publicado_rss": "2026-12-19T17:06:15+00:00",
-     "visto_em": "2026-12-19T14:30:06-03:00",
-     "evidencia": "visitar abrigos que recebem famílias desalojadas"
-    },
-    {
-     "titulo": "Governo de SP amplia ajuda humanitária com geladeiras e fogões para famílias afetadas por enchentes",
-     "veiculo": "MT HOJE",
-     "url": "https://www.mthoje.com.br/geral/id-753572/governo_de_sp_amplia_ajuda_humanitaria_com_geladeiras_e_fogoes_para_familias_afetadas_por_enchentes",
-     "publicado_rss": "2026-12-19T12:10:23+00:00",
-     "visto_em": "2026-12-19T09:30:06-03:00",
-     "evidencia": "O governador anunciou ainda a extensão da ajuda financeira de R$ 1 mil para cada família desabrigada."
-    },
-    {
-     "titulo": "Itaquá amplia acolhimento às vítimas da chuva e chega a 99 pessoas abrigadas; animais também são resgatados",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/18/itaqua-amplia-acolhimento-as-vitimas-da-chuva-e-chega-a-99-pessoas-abrigadas-animais-tambem-sao-resgatados.html",
-     "publicado_rss": "2026-12-18T20:54:00+00:00",
-     "visto_em": "2026-12-18T18:00:08-03:00",
-     "evidencia": "Até o momento, 32 famílias, totalizando 99 pessoas, foram acolhidas pelo município."
-    },
-    {
-     "titulo": "Governo de SP fornece 3 mil refeições para famílias atingidas por alagamentos em Itaquaquecetuba",
-     "veiculo": "vamos adiante",
-     "url": "https://vamosadiante.com.br/noticia/170845/governo-de-sp-fornece-3-mil-refeicoes-para-familias-atingidas-por-alagamentos-em-itaquaquecetuba",
-     "publicado_rss": "2026-12-18T15:50:22+00:00",
-     "visto_em": "2026-12-18T13:30:05-03:00",
-     "evidencia": "O Bom Prato, programa do Governo de São Paulo, vai fornecer 3 mil marmitas para o atendimento emergencial de famílias atingidas pelos temporais das últimas semanas em Itaquaquecetuba, na Grande São Paulo."
-    },
-    {
-     "titulo": "Alto Tietê segue sem previsão para o fim dos alagamentos, diz diretor da SP Águas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/18/alto-tiete-segue-sem-previsao-para-o-fim-dos-alagamentos-diz-diretor-da-sp-aguas.ghtml",
-     "publicado_rss": "2026-12-18T12:27:06+00:00",
-     "visto_em": "2026-12-18T10:00:08-03:00",
-     "evidencia": "Itaquaquecetuba concentra o maior número de pessoas afetadas pelas chuvas no Alto Tietê, com cerca de 320 desalojados e 2.625 moradias atingidas."
-    },
-    {
-     "titulo": "Chuva deixa mais de 300 pessoas desalojadas e alaga bairros em Itaquaquecetuba",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/videos-bom-dia-diario/video/chuva-deixa-mais-de-300-pessoas-desalojadas-e-alaga-bairros-em-itaquaquecetuba-15344922.ghtml",
-     "publicado_rss": "2026-12-18T11:58:58+00:00",
-     "visto_em": "2026-12-18T09:30:04-03:00",
-     "evidencia": "Chuva deixa mais de 300 pessoas desalojadas e alaga bairros em Itaquaquecetuba"
-    },
-    {
-     "titulo": "Chuva deixa mais de 300 pessoas desalojadas e alaga cinco bairros de Itaquaquecetuba",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/videos-diario-tv-2-edicao/video/chuva-deixa-mais-de-300-pessoas-desalojadas-e-alaga-cinco-bairros-de-itaquaquecetuba-15344106.ghtml",
-     "publicado_rss": "2026-12-17T23:46:26+00:00",
-     "visto_em": "2026-12-17T21:30:04-03:00",
-     "evidencia": "Chuva deixa mais de 300 pessoas desalojadas e alaga cinco bairros de Itaquaquecetuba"
-    },
-    {
-     "titulo": "Governo de SP mobiliza ajuda para municípios do Alto Tietê afetados pelas chuvas",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/regiao/2026/12/17/governo-de-sp-mobiliza-ajuda-para-municipios-do-alto-tiete-afetados-pelas-chuvas.html",
-     "publicado_rss": "2026-12-17T18:49:00+00:00",
-     "visto_em": "2026-12-17T16:30:07-03:00",
-     "evidencia": "até a tarde desta quinta-feira (17), havia 131 pessoas desabrigadas e 112 desalojadas"
-    },
-    {
-     "titulo": "Chuvas deixam 320 desalojados em cidade da Grande SP e afetam 2,6 mil moradias",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/17/chuvas-deixam-320-desalojados-em-cidade-da-grande-sp-e-afetam-26-mil-moradias.ghtml",
-     "publicado_rss": "2026-12-17T15:33:30+00:00",
-     "visto_em": "2026-12-17T13:00:06-03:00",
-     "evidencia": "Ao menos 320 pessoas estão desalojadas em Itaquaquecetuba, na Grande São Paulo, após as fortes chuvas que atingiram a cidade desde terça-feira (15)."
-    },
-    {
-     "titulo": "Chuvas provocam alagamentos e danos em cidades do Alto Tietê; acúmulo chegou a 89 mm",
-     "veiculo": "Diário de Suzano",
-     "url": "https://www.diariodesuzano.com.br/cidades/2026/12/15/chuvas-provocam-alagamentos-e-danos-em-cidades-do-alto-tiete-acumulo-chegou-a-89-mm.html",
-     "publicado_rss": "2026-12-15T16:00:00+00:00",
-     "visto_em": "2026-12-15T13:30:06-03:00",
-     "evidencia": "Itaquá registrando 89 milímetros de chuva em aproximadamente três horas"
-    },
-    {
-     "titulo": "Chuva em Itaquaquecetuba: alagamentos e ruas interditadas hoje",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/15/chuva-causa-alagamentos-prejuizos-e-interdicoes-em-itaquaquecetuba.ghtml",
-     "publicado_rss": "2026-12-15T16:02:23+00:00",
-     "visto_em": "2026-12-15T13:30:06-03:00",
-     "evidencia": "A chuva que atingiu Itaquaquecetuba na madrugada desta terça-feira (15) provocou alagamentos, danos em vias públicas e interdições em ruas de cinco bairros."
-    }
-   ]
-  },
-  {
    "id": "b3ae110e2c10",
    "secao": "abastecimento_energia",
    "tipo_evento": "energia",
@@ -21746,14 +21426,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-23T17:30:07-03:00",
-   "atualizado_em": "2026-12-29T10:03:52-03:00",
+   "atualizado_em": "2026-12-29T10:34:49-03:00",
    "outros_locais": null,
-   "n_fontes": 16,
+   "n_fontes": 17,
    "n_veiculos": 13,
    "fonte_unica": false,
-   "com_evidencia": 16,
-   "com_texto": 16,
+   "com_evidencia": 17,
+   "com_texto": 17,
    "fontes": [
+    {
+     "titulo": "Rio tem mais de 37 mil clientes sem luz nesta terça-feira; pelo menos mil estão há pelo menos 48 horas sem energia",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/rio-falta-luz-terca.ghtml",
+     "publicado_rss": "2026-12-29T10:43:15+00:00",
+     "visto_em": "2026-12-29T10:30:08-03:00",
+     "evidencia": "A cidade do Rio de Janeiro começou a manhã desta terça-feira (29) com 38.509 clientes sem energia elétrica, segundo dados do painel de ocorrências da Light."
+    },
     {
      "titulo": "Em meio ao calor extremo, Rio de Janeiro tem mais de 47 mil clientes sem luz nesta terça-feira",
      "veiculo": "Terra",
@@ -21881,6 +21569,61 @@
      "publicado_rss": "2026-12-23T20:26:00+00:00",
      "visto_em": "2026-12-23T17:30:07-03:00",
      "evidencia": "A rede foi danificada pelo temporal de sábado (19), que derrubou árvores e postes."
+    }
+   ]
+  },
+  {
+   "id": "8deb1c95f9cc",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Alagamentos em Braço do Trombudo (SC) deixam 38 desalojados em temporais que afetam 14 municípios",
+   "resumo": "Segundo a Defesa Civil estadual, temporais entre 25 e 28/12 atingiram 14 municípios de SC, com 6.096 habitações afetadas e 44 desalojados. Em Braço do Trombudo, alagamentos atingiram 15 residências e oito comércios, com 38 pessoas desalojadas.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Braço do Trombudo",
+   "uf": "SC",
+   "cod_ibge": "4202859",
+   "lat": -27.3686,
+   "lon": -49.9036,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-27",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 44,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-28T21:30:08-03:00",
+   "atualizado_em": "2026-12-29T10:34:09-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Braço do Trombudo decreta situação de emergência após enxurrada",
+     "veiculo": "Portal GCD",
+     "url": "https://www.gcd.com.br/alto-vale/braco-do-trombudo-decreta-situacao-de-emergencia-apos-enxurrada/",
+     "publicado_rss": "2026-12-29T13:25:00+00:00",
+     "visto_em": "2026-12-29T10:30:08-03:00",
+     "evidencia": "A Prefeitura de Braço do Trombudo decretou situação de emergência após a enxurrada que atingiu dez localidades do município na tarde de domingo (27)."
+    },
+    {
+     "titulo": "Temporais atingem 14 municípios de Santa Catarina e deixam mais de 6 mil residências afetadas",
+     "veiculo": "Perfil Multi",
+     "url": "https://perfilmulti.com.br/87922/temporais-atingem-14-municipios-de-santa-catarina-e-deixam-mais-de-6-mil-residencias-afetadas/",
+     "publicado_rss": "2026-12-29T00:03:00+00:00",
+     "visto_em": "2026-12-28T21:30:08-03:00",
+     "evidencia": "Entre sexta-feira (25) e a manhã desta segunda-feira (28), 14 municípios registraram ocorrências, com 6.096 habitações afetadas e 44 pessoas desalojadas, conforme levantamento da Defesa Civil estadual."
     }
    ]
   },
@@ -22564,53 +22307,6 @@
      "publicado_rss": "2026-12-29T10:15:51+00:00",
      "visto_em": "2026-12-29T07:30:05-03:00",
      "evidencia": "Durante seis dias, a afluência média diária ao reservatório de Itaipu permaneceu acima dos 30 mil m³/s"
-    }
-   ]
-  },
-  {
-   "id": "8deb1c95f9cc",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Alagamentos em Braço do Trombudo (SC) deixam 38 desalojados em temporais que afetam 14 municípios",
-   "resumo": "Segundo a Defesa Civil estadual, temporais entre 25 e 28/12 atingiram 14 municípios de SC, com 6.096 habitações afetadas e 44 desalojados. Em Braço do Trombudo, alagamentos atingiram 15 residências e oito comércios, com 38 pessoas desalojadas.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Braço do Trombudo",
-   "uf": "SC",
-   "cod_ibge": "4202859",
-   "lat": -27.3686,
-   "lon": -49.9036,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-27",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 44,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-28T21:30:08-03:00",
-   "atualizado_em": "2026-12-28T21:33:38-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Temporais atingem 14 municípios de Santa Catarina e deixam mais de 6 mil residências afetadas",
-     "veiculo": "Perfil Multi",
-     "url": "https://perfilmulti.com.br/87922/temporais-atingem-14-municipios-de-santa-catarina-e-deixam-mais-de-6-mil-residencias-afetadas/",
-     "publicado_rss": "2026-12-29T00:03:00+00:00",
-     "visto_em": "2026-12-28T21:30:08-03:00",
-     "evidencia": "Entre sexta-feira (25) e a manhã desta segunda-feira (28), 14 municípios registraram ocorrências, com 6.096 habitações afetadas e 44 pessoas desalojadas, conforme levantamento da Defesa Civil estadual."
     }
    ]
   },
@@ -24751,19 +24447,6 @@
       "visto_em": "2026-12-22T11:30:07-03:00"
      }
     ]
-   },
-   {
-    "data": "2026-12-22T13:30:00+00:00",
-    "titulo": "Insegurança hídrica e calor excessivo desafiam agropecuária no Nordeste",
-    "resumo": "A ANA monitora 543 reservatórios no Nordeste, que registram cerca de 48% do volume acumulado em 2026.",
-    "fontes": [
-     {
-      "titulo": "Insegurança hídrica e calor excessivo desafiam agropecuária no Nordeste",
-      "veiculo": "TV Guararapes",
-      "url": "https://www.tvguararapes.com.br/brasil/2026/12/22/inseguranca-hidrica-e-calor-excessivo-desafiam-agropecuaria-no-nordeste.html",
-      "visto_em": "2026-12-22T11:00:07-03:00"
-     }
-    ]
    }
   ]
  },
@@ -26622,48 +26305,46 @@
   ]
  },
  "contagem": {
-  "publicados": 163,
-  "em_acompanhamento": 23,
-  "aguardando": 35
+  "publicados": 161,
+  "em_acompanhamento": 21,
+  "aguardando": 36
  },
  "rodada": {
-  "ultima_rodada": "2026-12-29T10:00:06-03:00",
-  "janela_horas": 2,
+  "ultima_rodada": "2026-12-29T10:30:08-03:00",
+  "janela_horas": 3,
   "coleta": {
-   "janela_horas": 2,
-   "buscas": 38,
-   "itens_brutos": 105,
-   "itens_unicos": 83,
-   "completa": false,
-   "novos": 21,
-   "descartes_filtro": 2
+   "janela_horas": 3,
+   "buscas": 39,
+   "itens_brutos": 147,
+   "itens_unicos": 119,
+   "completa": true,
+   "novos": 22,
+   "descartes_filtro": 3
   },
   "triagem": {
    "executada": true,
-   "na_fila": 21,
-   "passaram_passo1": 7,
-   "lidas_passo2": 7,
-   "eventos_extraidos": 6,
-   "eventos_decididos": 2,
+   "na_fila": 22,
+   "passaram_passo1": 14,
+   "lidas_passo2": 14,
+   "eventos_extraidos": 12,
+   "eventos_decididos": 7,
    "fora_do_lote": 0,
-   "espera_lote_s": 74,
+   "espera_lote_s": 118,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.010641,
-   "chamadas": 11,
+   "custo_rodada_usd": 0.039244,
+   "chamadas": 23,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.004018,
-    "claude-sonnet-5-5": 0.006623
+    "claude-haiku-5-5": 0.009524,
+    "claude-sonnet-5-5": 0.02972
    }
   },
-  "avisos": [
-   "busca 'barragem \"risco de rompimento\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
-  ]
+  "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.1559,
-  "mes_usd": 27.7209,
+  "hoje_usd": 0.1951,
+  "mes_usd": 27.7601,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
