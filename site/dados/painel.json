@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T18:45:14-03:00",
+ "gerado_em": "2026-12-29T19:16:41-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,22 @@
     "alerta": "aviso_meteorologico"
    },
    "primeiro_visto_em": "2026-12-15T07:00:07-03:00",
-   "atualizado_em": "2026-12-29T18:33:44-03:00",
+   "atualizado_em": "2026-12-29T19:05:26-03:00",
    "outros_locais": [],
-   "n_fontes": 577,
+   "n_fontes": 578,
    "n_veiculos": 179,
    "fonte_unica": false,
-   "com_evidencia": 573,
-   "com_texto": 530,
+   "com_evidencia": 574,
+   "com_texto": 531,
    "fontes": [
+    {
+     "titulo": "Chuvas deixam bairros paulistanos em estado de atenção para alagamentos",
+     "veiculo": "Jornal Correio do Brasil",
+     "url": "https://correiodobrasil.com.br/a/chuvas-deixam-bairros-paulistanos-estado-atencao-alagamentos",
+     "publicado_rss": "2026-12-29T21:40:30+00:00",
+     "visto_em": "2026-12-29T19:00:08-03:00",
+     "evidencia": "No Tatuapé e na Vila Prudente, já havia registros de queda de granizos e chuva forte."
+    },
     {
      "titulo": "Chuva forte provoca alagamentos e causa transtornos na zona leste de São Paulo",
      "veiculo": "R7",
@@ -7330,6 +7338,53 @@
      "publicado_rss": "2026-12-28T12:31:33+00:00",
      "visto_em": "2026-12-28T10:00:06-03:00",
      "evidencia": "A inundação atingiu casas, estradas do interior e áreas de produção rural."
+    }
+   ]
+  },
+  {
+   "id": "e1329d856563",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Rompimento de adutora da Sanepar causa falta de água em Curitiba e Fazenda Rio Grande (PR)",
+   "resumo": "Adutora rompida entre os reservatórios Campo do Santana, em Curitiba, e Fazenda Rio Grande deixa moradores sem água, com reparo desde a tarde de 29/12. A Sanepar prevê normalização gradual até a manhã de quinta-feira (31) e usará caminhões-pipa em hospitais e postos de saúde.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Curitiba",
+   "uf": "PR",
+   "cod_ibge": "4106902",
+   "lat": -25.4779,
+   "lon": -49.2882,
+   "localizacao": "município",
+   "corpo_hidrico": "adutora Campo do Santana - Fazenda Rio Grande",
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-29T19:00:08-03:00",
+   "atualizado_em": "2026-12-29T19:06:00-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Adutora rompe e moradores da RMC podem ficar sem água até o Réveillon",
+     "veiculo": "Tribuna do Paraná",
+     "url": "https://www.tribunapr.com.br/noticias/parana/adutora-rompe-e-moradores-da-rmc-podem-ficar-sem-agua-ate-o-reveillon/",
+     "publicado_rss": "2026-12-29T21:39:00+00:00",
+     "visto_em": "2026-12-29T19:00:08-03:00",
+     "evidencia": "A Companhia de Saneamento do Paraná (Sanepar) trabalha no conserto de uma adutora rompida entre os dois municípios"
     }
    ]
   },
@@ -14727,6 +14782,61 @@
    ]
   },
   {
+   "id": "2c3cae5637fa",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Estiagem leva 30 municípios de Sergipe à situação de emergência",
+   "resumo": "Segundo boletim do Governo de Sergipe, 30 municípios decretaram situação de emergência por estiagem ou seca, entre eles Aracaju, Barra dos Coqueiros e Nossa Senhora do Socorro. A Barragem do Poxim está com 11,7% do volume útil e permanece em alerta.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": null,
+   "uf": "SE",
+   "cod_ibge": null,
+   "lat": -10.6204,
+   "lon": -37.2861,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Barragem do Poxim",
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-29T17:00:07-03:00",
+   "atualizado_em": "2026-12-29T19:16:29-03:00",
+   "outros_locais": [],
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Confira o boletim informativo do Governo de Sergipe com indicadores de monitoramento e enfrentamento aos efeitos do El Niño desta terça-feira, 29",
+     "veiculo": "vamos adiante",
+     "url": "https://vamosadiante.com.br/noticia/171769/confira-o-boletim-informativo-do-governo-de-sergipe-com-indicadores-de-monitoramento-e-enfrentamento-aos-efeitos-do-el-nino-desta-terca-feira-29",
+     "publicado_rss": "2026-12-29T20:37:16+00:00",
+     "visto_em": "2026-12-29T19:00:08-03:00",
+     "evidencia": "O número de municípios sergipanos que decretaram situação de emergência em decorrência da estiagem ou da seca chegou a 30"
+    },
+    {
+     "titulo": "El Niño: estiagem e seca deixam 30 municípios em situação de emergência em Sergipe",
+     "veiculo": "Fan F1",
+     "url": "https://fanf1.com.br/2026/12/29/el-nino-estiagem-e-seca-deixam-30-municipios-em-situacao-de-emergencia-em-sergipe/",
+     "publicado_rss": "2026-12-29T19:49:00+00:00",
+     "visto_em": "2026-12-29T17:00:07-03:00",
+     "evidencia": "o número de municípios que decretaram situação de emergência por conta da estiagem ou da seca chegou a 30 em Sergipe"
+    }
+   ]
+  },
+  {
    "id": "c50933f14bc4",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -15032,53 +15142,6 @@
    ]
   },
   {
-   "id": "2c3cae5637fa",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Estiagem leva 30 municípios de Sergipe à situação de emergência",
-   "resumo": "Segundo boletim do Governo de Sergipe, 30 municípios decretaram situação de emergência por estiagem ou seca, entre eles Aracaju, Barra dos Coqueiros e Nossa Senhora do Socorro. A Barragem do Poxim está com 11,7% do volume útil e permanece em alerta.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": null,
-   "uf": "SE",
-   "cod_ibge": null,
-   "lat": -10.6204,
-   "lon": -37.2861,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "Barragem do Poxim",
-   "data_evento": "2026-12-29",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-29T17:00:07-03:00",
-   "atualizado_em": "2026-12-29T17:05:10-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "El Niño: estiagem e seca deixam 30 municípios em situação de emergência em Sergipe",
-     "veiculo": "Fan F1",
-     "url": "https://fanf1.com.br/2026/12/29/el-nino-estiagem-e-seca-deixam-30-municipios-em-situacao-de-emergencia-em-sergipe/",
-     "publicado_rss": "2026-12-29T19:49:00+00:00",
-     "visto_em": "2026-12-29T17:00:07-03:00",
-     "evidencia": "o número de municípios que decretaram situação de emergência por conta da estiagem ou da seca chegou a 30 em Sergipe"
-    }
-   ]
-  },
-  {
    "id": "5eec89857b0e",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -15138,6 +15201,53 @@
      "publicado_rss": "2026-12-28T12:02:42+00:00",
      "visto_em": "2026-12-28T09:30:07-03:00",
      "evidencia": "O Governo Federal reconheceu a situação de emergência no município de Ibipitanga, em razão da estiagem que atinge a região."
+    }
+   ]
+  },
+  {
+   "id": "bda3aab8a321",
+   "secao": "desastres",
+   "tipo_evento": "outro",
+   "titulo": "Chuvas destroem ponte e isolam Aldeia Pirakuá em Bela Vista (MS)",
+   "resumo": "Fortes chuvas destruíram a ponte de acesso à Aldeia Pirakuá, em Bela Vista (MS), e isolaram famílias Guarani Kaiowá, o que dificultou o acesso a saúde e água potável. Mais de uma tonelada de donativos foi levada por helicóptero em 29/12.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Bela Vista",
+   "uf": "MS",
+   "cod_ibge": "5002100",
+   "lat": -21.9346,
+   "lon": -56.5384,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-29T19:00:08-03:00",
+   "atualizado_em": "2026-12-29T19:05:38-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Helicóptero leva doações à Aldeia Pirakuá após destruição de ponte",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/29/helicoptero-leva-doacoes-a-aldeia-pirakua-apos-destruicao-de-ponte/",
+     "publicado_rss": "2026-12-29T21:40:03+00:00",
+     "visto_em": "2026-12-29T19:00:08-03:00",
+     "evidencia": "A comunidade ficou isolada após fortes chuvas destruírem a ponte de acesso, e tentativas de chegada por terra não tiveram sucesso."
     }
    ]
   },
@@ -21553,195 +21663,6 @@
    ]
   },
   {
-   "id": "b8389b14f3dc",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água em Itaí (SP) desde 23/12 e vazamento na ETA",
-   "resumo": "Moradores de Itaí relatam problemas no abastecimento desde quarta (23), e a Arsesp fiscaliza o desabastecimento em municípios atendidos pela Sabesp, entre eles Itaí. A Sabesp diz que o vazamento na estação de tratamento veio de uma parada no bombeamento, já retomado, e que a unidade opera normalmente.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Itaí",
-   "uf": "SP",
-   "cod_ibge": "3521804",
-   "lat": -23.4715,
-   "lon": -49.0542,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-23",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-26T19:00:08-03:00",
-   "atualizado_em": "2026-12-26T19:03:39-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Morador flagra desperdício de água em estação de tratamento durante crise no abastecimento em Itaí; VÍDEO",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/26/morador-flagra-desperdicio-de-agua-em-estacao-de-tratamento-durante-crise-no-abastecimento-em-itai-video.ghtml",
-     "publicado_rss": "2026-12-26T20:57:30+00:00",
-     "visto_em": "2026-12-26T19:00:08-03:00",
-     "evidencia": "Moradores relatam que o município enfrenta problemas no abastecimento de água desde quarta-feira (23)."
-    }
-   ]
-  },
-  {
-   "id": "cd39a44de08a",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva com granizo alaga avenidas e rodovia em Bauru (SP)",
-   "resumo": "Chuva forte com granizo atingiu Bauru na tarde de 25/12, alagando as avenidas Nações Unidas e Daniel Pacífico e trecho da rodovia Bauru-Marília. A enxurrada levou parte do asfalto da rua Floresta, no Parque Vista Alegre, e o trânsito ficou prejudicado.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Bauru",
-   "uf": "SP",
-   "cod_ibge": "3506003",
-   "lat": -22.254,
-   "lon": -49.1261,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-25",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-25T19:00:08-03:00",
-   "atualizado_em": "2026-12-26T19:03:30-03:00",
-   "outros_locais": null,
-   "n_fontes": 6,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "Enxurrada abre buraco em calçada e dificulta acesso de moradores a casa em Bauru",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/26/enxurrada-abre-buraco-em-calcada-e-dificulta-acesso-de-moradores-a-casa-em-bauru.ghtml",
-     "publicado_rss": "2026-12-26T21:29:25+00:00",
-     "visto_em": "2026-12-26T19:00:08-03:00",
-     "evidencia": "A força da enxurrada provocada pela chuva com granizo que atingiu Bauru (SP) na tarde de sexta-feira (25) abriu um buraco na calçada em frente a uma residência e dificultou o acesso dos moradores ao imóvel."
-    },
-    {
-     "titulo": "Vídeo mostra força de enxurrada arrancando asfalto durante temporal em Bauru",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/26/video-mostra-forca-de-enxurrada-arrancando-asfalto-durante-temporal-em-bauru.ghtml",
-     "publicado_rss": "2026-12-26T17:03:21+00:00",
-     "visto_em": "2026-12-26T14:30:08-03:00",
-     "evidencia": "Nas imagens, a água toma a rua em alta velocidade e arranca placas da pavimentação de um ponto mais alto da cidade, na região do Vista Alegre."
-    },
-    {
-     "titulo": "Câmera de segurança registra enxurrada arrancando asfalto no interior de SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/video/camera-de-seguranca-registra-enxurrada-arrancando-asfalto-no-interior-de-sp-15364112.ghtml",
-     "publicado_rss": "2026-12-25T23:37:14+00:00",
-     "visto_em": "2026-12-25T22:30:06-03:00",
-     "evidencia": "Uma forte chuva atingiu Bauru (SP) na tarde desta sexta-feira (25), um dia após a cidade registrar o dia mais quente do ano"
-    },
-    {
-     "titulo": "Temporal com granizo e ventos intensos provoca alagamentos e estragos em Bauru",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/videos-tem-noticias-2-edicao/video/temporal-com-granizo-e-ventos-intensos-provoca-alagamentos-e-estragos-em-bauru-15364062.ghtml",
-     "publicado_rss": "2026-12-25T23:18:01+00:00",
-     "visto_em": "2026-12-25T21:30:06-03:00",
-     "evidencia": "Temporal com granizo e ventos intensos provoca alagamentos e estragos em Bauru"
-    },
-    {
-     "titulo": "Temporal com granizo abre buracos no asfalto, alaga avenidas e paralisa poços de abastecimento em Bauru",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/25/temporal-com-granizo-abre-buracos-no-asfalto-alaga-avenidas-e-paralisa-pocos-de-abastecimento-em-bauru.ghtml",
-     "publicado_rss": "2026-12-25T23:23:21+00:00",
-     "visto_em": "2026-12-25T20:30:07-03:00",
-     "evidencia": "A situação pode comprometer o fornecimento de água em alguns bairros da região, que já registrava aumento significativo no consumo em razão das altas temperaturas."
-    },
-    {
-     "titulo": "JCNET: Forte chuva com granizo atinge Bauru e ruas alagam",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/bauru/noticias/3027626/bauru-e-regiao/2026/12/forte-chuva-com-granizo-atinge-bauru-e-ruas-alagam",
-     "publicado_rss": "2026-12-25T20:08:31+00:00",
-     "visto_em": "2026-12-25T19:00:08-03:00",
-     "evidencia": "Uma chuva forte atingiu Bauru na tarde desta sexta-feira (25)."
-    }
-   ]
-  },
-  {
-   "id": "af9c27a2ddef",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "energia",
-   "titulo": "Cheia do Rio Dourados destrói rede elétrica e deixa imóveis sem energia em Fátima do Sul (MS)",
-   "resumo": "Postes arrancados pela correnteza e o difícil acesso às áreas inundadas impedem a normalização da energia em Fátima do Sul, onde imóveis seguem sem luz em 26/12. Segundo a Energisa, parte das interrupções foi preventiva; o número de imóveis afetados e o prazo de normalização não foram informados.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Fátima do Sul",
-   "uf": "MS",
-   "cod_ibge": "5003801",
-   "lat": -22.3373,
-   "lon": -54.4397,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-25T14:00:06-03:00",
-   "atualizado_em": "2026-12-26T18:33:27-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Cheia do Rio Dourados destrói parte da rede elétrica e mantém imóveis sem energia",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/cidades/cheia-rio-dourados-falta-energia/",
-     "publicado_rss": "2026-12-26T21:20:00+00:00",
-     "visto_em": "2026-12-26T18:30:07-03:00",
-     "evidencia": "Postes arrancados pela correnteza e dificuldades de acesso às áreas inundadas ainda impedem a normalização do fornecimento de energia elétrica em Fátima do Sul."
-    },
-    {
-     "titulo": "Jornal Midiamax. . Inundações em Mato Grosso do Sul provocadas pelas fortes chuvas danificaram redes de energia elétrica nas últimas semanas e dificultaram os trabalhos dos eletricistas da concessionária responsável pela distribuição do serviço no Estado.\n\nEm um caso específico, o servidor da Energisa, Fernando Borges, expôs um perrengue enfrentado pela equipe para religar a energia no bairro Jardim Brasilândia, em Fátima do Sul, um dos municípios atingidos pelas cheias.\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #enchentesms #noticias #matogrossodosul #ms",
-     "veiculo": "Facebook",
-     "url": "https://www.facebook.com/midiamax/videos/inunda%C3%A7%C3%B5es-em-mato-grosso-do-sul-provocadas-pelas-fortes-chuvas-danificaram-rede/1511071927655041/",
-     "publicado_rss": "2026-12-25T15:49:39+00:00",
-     "visto_em": "2026-12-25T14:00:06-03:00",
-     "evidencia": "Inundações em Mato Grosso do Sul provocadas pelas fortes chuvas danificaram redes de energia elétrica nas últimas semanas e dificultaram os trabalhos dos eletricistas da concessionária responsável pela distribuição do serviço no Estado."
-    }
-   ]
-  },
-  {
    "id": "8deb1c95f9cc",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -23819,116 +23740,6 @@
    ]
   },
   {
-   "id": "6d78f34901f8",
-   "secao": "desastres",
-   "tipo_evento": "outro",
-   "titulo": "Vendaval derruba árvores e destelha casas no interior de SP; família fica desalojada em Garça",
-   "resumo": "Temporais na tarde de 25/12 trouxeram rajadas de até 117 km/h em Piraju e causaram quedas de árvores em várias cidades paulistas. Em Garça, o vendaval destelhou casas e uma família de quatro pessoas ficou desalojada.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Garça",
-   "uf": "SP",
-   "cod_ibge": "3516705",
-   "lat": -22.231,
-   "lon": -49.6896,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-25",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 4,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-26T11:30:07-03:00",
-   "atualizado_em": "2026-12-26T18:34:46-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Ventania de 117 km/h no Natal derruba árvores e deixa família desalojada em SP",
-     "veiculo": "MT HOJE",
-     "url": "https://www.mthoje.com.br/cidades/id-759984/ventania_de_117_km_h_no_natal_derruba_arvores_e_deixa_familia_desalojada_em_sp",
-     "publicado_rss": "2026-12-26T21:11:42+00:00",
-     "visto_em": "2026-12-26T18:30:07-03:00",
-     "evidencia": "Uma família de quatro pessoas ficou desalojada e foi acolhida por parentes, com acompanhamento da Assistência Social do município."
-    },
-    {
-     "titulo": "Defesa Civil registra rajadas de vento de 117 km/h",
-     "veiculo": "JORNAL DA REGIÃO",
-     "url": "https://jr.jor.br/2026/12/26/defesa-civil-registra-rajadas-de-vento-de-117-km-h/",
-     "publicado_rss": "2026-12-26T14:30:28+00:00",
-     "visto_em": "2026-12-26T12:00:06-03:00",
-     "evidencia": "Uma família de quatro pessoas ficou desalojada e foi acolhida por parentes, com acompanhamento da Assistência Social do município."
-    },
-    {
-     "titulo": "SP tem rajadas de vento de até 117 km/h; veja cidades que tiveram estragos",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/sp-tem-rajadas-de-vento-de-ate-117-km-h-veja-cidades-que-tiveram-estragos",
-     "publicado_rss": "2026-12-26T14:12:29+00:00",
-     "visto_em": "2026-12-26T11:30:07-03:00",
-     "evidencia": "Uma família de quatro pessoas ficou desalojada e recebeu acolhimento de parentes, com acompanhamento da Assistência Social do município."
-    }
-   ]
-  },
-  {
-   "id": "ab7a5918d320",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Vendaval destelha casas e deixa família desalojada em Garça (SP)",
-   "resumo": "Temporal de 25/12 com ventos fortes derrubou muro, destelhou totalmente uma casa e danificou o teto de outros quatro imóveis em Garça. Uma família de quatro pessoas ficou desalojada e foi acolhida por parentes; a rajada máxima no estado foi de 117 km/h, em Piraju.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Garça",
-   "uf": "SP",
-   "cod_ibge": "3516705",
-   "lat": -22.231,
-   "lon": -49.6896,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-25",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 4,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-26T18:30:07-03:00",
-   "atualizado_em": "2026-12-26T18:34:38-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Temporais do Natal têm rajadas de 117 km/h e derrubam árvores em cidades paulistas",
-     "veiculo": "Portal NN1",
-     "url": "https://nn1.com.br/2026/12/26/temporais-do-natal-tem-rajadas-de-117-km-h-e-derrubam-arvores-em-cidades-paulistas",
-     "publicado_rss": "2026-12-26T21:10:42+00:00",
-     "visto_em": "2026-12-26T18:30:07-03:00",
-     "evidencia": "Uma família de quatro pessoas ficou desalojada e foi acolhida por parentes, com acompanhamento da assistência social e lonas para a proteção provisória das casas."
-    }
-   ]
-  },
-  {
    "id": "d63db1501344",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -24220,6 +24031,12 @@
       "veiculo": "Impacto News",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbjc0dmVYT1E5TFBiMnBKVDF5bDBaQTlJRVJEeXRmSXVPUzNjM2VXZUs0Q2h0VnprWDFQYzZuV0hkaGNjcUFrQ095ZHFNNGhDMGMxZzRoSjhVM1V6ZUhpQ0tIdTNwcmdVNy0ya2F5VTdSbExwNTRlSU5JM2tXRjQteXFXM1pIbEhPMFdIZWFvNmVYRjJXLW5BNXYtNWpvcGlsdlZQQ3pUa0k?oc=5",
       "visto_em": "2026-12-29T16:30:06-03:00"
+     },
+     {
+      "titulo": "MS garante condição para ter acesso a recursos de saneamento",
+      "veiculo": "diariodigital.com.br",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVVMcWZKZTlyTVpnUVFFOTIzQUlhUnhWcEZhRHNjWmQ0djRpOGV6cmhsbUVRaUpuZ0pNd3ZfQm5QUndLdWxWN0VWSkNFWjUtZmdxbnRqMFhtTTlVdUFaMlNrRUR5SUpCSWVnaElJclRXeTJmY3FKclVOTmZjZ2FhQzN1TEJPRnFCNWh1Nzk0R3UwU2dkYkZOeVVSQ3p5X3pC0gGgAUFVX3lxTE13Mnk5VjFua2hVc2xBUVRKMlA4MzExU2tfTDg3TmcxWGcxeUpZeVhCcG9pNmtuYXliVmRySGpGNEpYY0tQcjlBTDVLc2FCR1luMGRpOThsSDFIbTNnbC00WTBJRGdMMEpuNlFVMjlMWTZzQjhRZy1mLTRid3NmdmlVWmdtclRnNzN4ZDNIandpa0o0UGZuTDhMMmllLU54ZWc?oc=5",
+      "visto_em": "2026-12-29T19:00:08-03:00"
      }
     ]
    },
@@ -26870,46 +26687,46 @@
   ]
  },
  "contagem": {
-  "publicados": 160,
+  "publicados": 157,
   "em_acompanhamento": 20,
-  "aguardando": 40
+  "aguardando": 39
  },
  "rodada": {
-  "ultima_rodada": "2026-12-29T18:30:08-03:00",
-  "janela_horas": 3,
+  "ultima_rodada": "2026-12-29T19:00:08-03:00",
+  "janela_horas": 2,
   "coleta": {
-   "janela_horas": 3,
+   "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 152,
-   "itens_unicos": 117,
+   "itens_brutos": 101,
+   "itens_unicos": 82,
    "completa": true,
-   "novos": 22,
-   "descartes_filtro": 3
+   "novos": 17,
+   "descartes_filtro": 4
   },
   "triagem": {
    "executada": true,
-   "na_fila": 22,
-   "passaram_passo1": 13,
-   "lidas_passo2": 13,
-   "eventos_extraidos": 11,
-   "eventos_decididos": 2,
-   "fora_do_lote": 1,
-   "espera_lote_s": 634,
+   "na_fila": 17,
+   "passaram_passo1": 8,
+   "lidas_passo2": 8,
+   "eventos_extraidos": 7,
+   "eventos_decididos": 6,
+   "fora_do_lote": 5,
+   "espera_lote_s": 625,
    "pendentes": 0,
-   "ana_na_midia": 1,
-   "caso": 1,
-   "custo_rodada_usd": 0.015957,
-   "chamadas": 18,
+   "ana_na_midia": 0,
+   "caso": 0,
+   "custo_rodada_usd": 0.057448,
+   "chamadas": 15,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.00865,
-    "claude-sonnet-5-5": 0.007307
+    "claude-haiku-5-5": 0.004289,
+    "claude-sonnet-5-5": 0.053159
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.5808,
-  "mes_usd": 28.1459,
+  "hoje_usd": 0.6383,
+  "mes_usd": 28.2033,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
