@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T16:44:46-03:00",
+ "gerado_em": "2026-12-29T17:17:38-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-25T12:30:07-03:00",
-   "atualizado_em": "2026-12-29T16:03:31-03:00",
+   "atualizado_em": "2026-12-29T17:04:56-03:00",
    "outros_locais": [],
-   "n_fontes": 77,
+   "n_fontes": 78,
    "n_veiculos": 52,
    "fonte_unica": false,
-   "com_evidencia": 76,
-   "com_texto": 75,
+   "com_evidencia": 77,
+   "com_texto": 76,
    "fontes": [
+    {
+     "titulo": "Temporais no RS deixam centenas fora de casa; Rosário do Sul decreta emergência",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/temporais-no-rs-deixam-centenas-fora-de-casa-rosario-do-sul-decreta-emergencia/",
+     "publicado_rss": "2026-12-29T19:50:37+00:00",
+     "visto_em": "2026-12-29T17:00:07-03:00",
+     "evidencia": "A situação também foi agravada pelo rompimento da Barragem da Garra."
+    },
     {
      "titulo": "Atriz Leona Cavalli mostra ruas alagadas em Rosário do Sul e cobra solução para enchentes recorrentes",
      "veiculo": "R7",
@@ -14183,53 +14191,6 @@
    ]
   },
   {
-   "id": "98e604879e8e",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Águas de São Pedro decreta situação de emergência após tempestade",
-   "resumo": "O prefeito de Águas de São Pedro decretou situação de emergência nas áreas atingidas pela tempestade da noite anterior, que derrubou árvores, arrancou telhados e deixou algumas localidades sem energia. A prefeitura diz que os danos são de pequeno e médio porte e que a capacidade de resposta do município ficou comprometida em parte.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Águas de São Pedro",
-   "uf": null,
-   "cod_ibge": null,
-   "lat": null,
-   "lon": null,
-   "localizacao": "sem localização",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-26",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-26T17:00:07-03:00",
-   "atualizado_em": "2026-12-26T17:04:04-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Prefeito de Águas de São Pedro pede ajuda da população e de órgãos estaduais e federais",
-     "veiculo": "PIRANOT",
-     "url": "https://www.piranot.com.br/2026/12/26/noticias/brasil/estado-sao-paulo/interior/rmp/aguas-de-sao-pedro/prefeito-aguas-sao-pedro-pede-ajuda/",
-     "publicado_rss": "2026-12-26T19:41:11+00:00",
-     "visto_em": "2026-12-26T17:00:07-03:00",
-     "evidencia": "O prefeito de Águas de São Pedro, João Victor Barboza, assinou no sábado, 26 de dezembro, o decreto que declara situação de emergência nas áreas atingidas pela tempestade da noite anterior."
-    }
-   ]
-  },
-  {
    "id": "f7630ba735d8",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -14702,6 +14663,158 @@
    ]
   },
   {
+   "id": "6f15f2989166",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Porangatu (GO) tem racionamento de água prorrogado até 9 de janeiro",
+   "resumo": "A Saneago prorrogou pela terceira vez o rodízio no abastecimento de Porangatu, em vigor desde 10 de novembro, por causa da lenta recuperação do Ribeirão Funil. Segundo informe de 20 de dezembro, a represa armazenava 67.968 m³, cerca de 5% da capacidade, e a companhia usa poços e caminhões-pipa para reforçar a oferta.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Porangatu",
+   "uf": "GO",
+   "cod_ibge": "5218003",
+   "lat": -13.2923,
+   "lon": -49.2306,
+   "localizacao": "município",
+   "corpo_hidrico": "Ribeirão Funil",
+   "data_evento": "2026-11-10",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-29T17:00:07-03:00",
+   "atualizado_em": "2026-12-29T17:06:12-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Porangatu pode completar 61 dias de racionamento de água",
+     "veiculo": "Diário de Goiás",
+     "url": "https://diariodegoias.com.br/porangatu-pode-completar-61-dias-de-racionamento-de-agua/560783/",
+     "publicado_rss": "2026-12-29T20:00:00+00:00",
+     "visto_em": "2026-12-29T17:00:07-03:00",
+     "evidencia": "A Saneago prorrogou pela terceira vez as restrições no município, que agora estão previstas para durar até 9 de janeiro."
+    }
+   ]
+  },
+  {
+   "id": "7fd309ad3acb",
+   "secao": "desastres",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "55 dos 62 municípios do Amazonas estão em emergência por estiagem",
+   "resumo": "Boletim da Defesa Civil estadual de 26/12 aponta 55 dos 62 municípios em situação de emergência e outros sete em alerta por estiagem e queimadas. Ao todo, 205.024 famílias foram atingidas, e houve envio de ajuda humanitária a 15 municípios.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": null,
+   "uf": "AM",
+   "cod_ibge": null,
+   "lat": -4.1023,
+   "lon": -63.6049,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-26",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-26T22:00:06-03:00",
+   "atualizado_em": "2026-12-29T17:05:21-03:00",
+   "outros_locais": [
+    "Coari"
+   ],
+   "n_fontes": 8,
+   "n_veiculos": 8,
+   "fonte_unica": false,
+   "com_evidencia": 8,
+   "com_texto": 8,
+   "fontes": [
+    {
+     "titulo": "O Amazonas. Coari. O Raça Negra. A Calcinha Preta. O Contrato de R$ 2,4 Milhões. A Situação de Emergência e o Contraste",
+     "veiculo": "O Antagônico",
+     "url": "https://oantagonico.net.br/o-amazonas-coari-o-raca-negra-a-calcinha-preta-o-contrato-de-r-24-milhoes-a-situacao-de-emergencia-e-o-contraste/",
+     "publicado_rss": "2026-12-29T19:30:37+00:00",
+     "visto_em": "2026-12-29T17:00:07-03:00",
+     "evidencia": "O município está em situação de emergência devido aos impactos da estiagem que atinge o estado."
+    },
+    {
+     "titulo": "Coari enfrenta emergência por estiagem, mas contrata shows milionários",
+     "veiculo": "Portal Você Online",
+     "url": "https://portalvoce.com/coari-enfrenta-emergencia-por-estiagem-mas-contrata-shows-milionarios/",
+     "publicado_rss": "2026-12-29T11:51:11+00:00",
+     "visto_em": "2026-12-29T09:00:07-03:00",
+     "evidencia": "Em meio à situação de emergência provocada pela estiagem, a Prefeitura de Coari, no interior do Amazonas, contratou as bandas Calcinha Preta e Raça Negra por R$ 2,4 milhões para apresentações no Réveillon 2027."
+    },
+    {
+     "titulo": "Em meio à emergência por estiagem, Prefeitura de Coari usa ‘direito à cultura’ para defender R$ 2,4 milhões em shows no Réveillon",
+     "veiculo": "Portal - Rios de Notícias",
+     "url": "https://www.riosdenoticias.com.br/em-meio-a-emergencia-por-estiagem-prefeitura-de-coari-usa-direito-a-cultura-para-defender-r-24-milhoes-em-shows-no-reveillon/",
+     "publicado_rss": "2026-12-28T20:02:53+00:00",
+     "visto_em": "2026-12-28T17:30:08-03:00",
+     "evidencia": "enquanto o município enfrenta os efeitos da estiagem e mantém decreto de emergência em razão da seca."
+    },
+    {
+     "titulo": "Prefeitura de Coari diz que Réveillon não usa dinheiro da estiagem e defende festa de R$ 2,4 milhões",
+     "veiculo": "Portal Remador",
+     "url": "https://remador.com.br/prefeitura-de-coari-diz-que-reveillon-nao-usa-dinheiro-da-estiagem-e-defende-festa-de-r-24-milhoes/",
+     "publicado_rss": "2026-12-28T19:19:54+00:00",
+     "visto_em": "2026-12-28T16:30:07-03:00",
+     "evidencia": "a emergência reconhecida pelo Decreto nº 1.318/2026 é específica para os efeitos da seca nas comunidades ribeirinhas atingidas"
+    },
+    {
+     "titulo": "Prefeitura de Coari prevê R$ 2,4 milhões em shows de Réveillon em meio à estiagem",
+     "veiculo": "Portal do Zacarias",
+     "url": "https://portaldozacarias.com.br/site/noticia/prefeitura-de-coari-preve-r--2-4-milhoes-em-shows-de-reveillon-em-meio-a-estiagem/",
+     "publicado_rss": "2026-12-28T01:32:00+00:00",
+     "visto_em": "2026-12-27T23:00:10-03:00",
+     "evidencia": "Enquanto organiza as festividades, Coari está entre os municípios amazonenses que tiveram situação de emergência reconhecida em razão da estiagem."
+    },
+    {
+     "titulo": "Em emergência por estiagem, Coari contrata Calcinha Preta e Raça Negra por R$ 2,4 milhões",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/27/em-emergencia-por-estiagem-coari-contrata-calcinha-preta-e-raca-negra-por-r-24-milhoes.ghtml",
+     "publicado_rss": "2026-12-27T21:19:09+00:00",
+     "visto_em": "2026-12-27T18:30:05-03:00",
+     "evidencia": "O município está em situação de emergência devido aos impactos da estiagem que atinge o estado."
+    },
+    {
+     "titulo": "Mais de 205 mil famílias são atingidas pela estiagem no Amazonas",
+     "veiculo": "Amazonas1",
+     "url": "https://amazonas1.com.br/estiagem-atinge-205-mil-familias-no-amazonas/",
+     "publicado_rss": "2026-12-27T13:47:00+00:00",
+     "visto_em": "2026-12-27T12:00:06-03:00",
+     "evidencia": "Ao todo, 55 estão em situação de emergência e outros sete permanecem em alerta."
+    },
+    {
+     "titulo": "Estiagem e queimadas: 55 municípios do Amazonas estão em emergência e outros sete permanecem em alerta",
+     "veiculo": "AM POST",
+     "url": "https://ampost.com.br/amazonas/estiagem-e-queimadas-55-municipios-do-amazonas-estao-em-emergencia-e-outros-sete-permanecem-em-alerta/",
+     "publicado_rss": "2026-12-27T00:37:38+00:00",
+     "visto_em": "2026-12-26T22:00:06-03:00",
+     "evidencia": "Pelo menos 55 dos 62 municípios do estado estão em situação de emergência, enquanto outros sete permanecem em alerta por causa dos impactos da estiagem e das queimadas."
+    }
+   ]
+  },
+  {
    "id": "c50933f14bc4",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -14730,14 +14843,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-29T08:30:06-03:00",
-   "atualizado_em": "2026-12-29T16:33:38-03:00",
+   "atualizado_em": "2026-12-29T17:05:16-03:00",
    "outros_locais": [],
-   "n_fontes": 11,
-   "n_veiculos": 10,
+   "n_fontes": 12,
+   "n_veiculos": 11,
    "fonte_unica": false,
-   "com_evidencia": 11,
-   "com_texto": 10,
+   "com_evidencia": 12,
+   "com_texto": 11,
    "fontes": [
+    {
+     "titulo": "Sob efeitos do El Niño, Pernambuco decreta emergência por seca extrema em 90 municípios",
+     "veiculo": "Exame",
+     "url": "https://exame.com/esg/sob-efeitos-do-el-nino-pernambuco-decreta-emergencia-por-seca-extrema-em-90-municipios/",
+     "publicado_rss": "2026-12-29T19:45:20+00:00",
+     "visto_em": "2026-12-29T17:00:07-03:00",
+     "evidencia": "O avanço da seca extrema no Nordeste levou o governo de Pernambuco a decretar situação de emergência por estiagem em 90 municípios do estado."
+    },
     {
      "titulo": "g1 em 1 minuto: Governo de PE decreta emergência por estiagem em 90 municípios",
      "veiculo": "G1",
@@ -14829,6 +14950,53 @@
    ]
   },
   {
+   "id": "2c3cae5637fa",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Estiagem leva 30 municípios de Sergipe à situação de emergência",
+   "resumo": "Segundo boletim do Governo de Sergipe, 30 municípios decretaram situação de emergência por estiagem ou seca, entre eles Aracaju, Barra dos Coqueiros e Nossa Senhora do Socorro. A Barragem do Poxim está com 11,7% do volume útil e permanece em alerta.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": null,
+   "uf": "SE",
+   "cod_ibge": null,
+   "lat": -10.6204,
+   "lon": -37.2861,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Barragem do Poxim",
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-29T17:00:07-03:00",
+   "atualizado_em": "2026-12-29T17:05:10-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "El Niño: estiagem e seca deixam 30 municípios em situação de emergência em Sergipe",
+     "veiculo": "Fan F1",
+     "url": "https://fanf1.com.br/2026/12/29/el-nino-estiagem-e-seca-deixam-30-municipios-em-situacao-de-emergencia-em-sergipe/",
+     "publicado_rss": "2026-12-29T19:49:00+00:00",
+     "visto_em": "2026-12-29T17:00:07-03:00",
+     "evidencia": "o número de municípios que decretaram situação de emergência por conta da estiagem ou da seca chegou a 30 em Sergipe"
+    }
+   ]
+  },
+  {
    "id": "5eec89857b0e",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -14892,99 +15060,147 @@
    ]
   },
   {
-   "id": "7fd309ad3acb",
-   "secao": "desastres",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "55 dos 62 municípios do Amazonas estão em emergência por estiagem",
-   "resumo": "Boletim da Defesa Civil estadual de 26/12 aponta 55 dos 62 municípios em situação de emergência e outros sete em alerta por estiagem e queimadas. Ao todo, 205.024 famílias foram atingidas, e houve envio de ajuda humanitária a 15 municípios.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": null,
-   "uf": "AM",
-   "cod_ibge": null,
-   "lat": -4.1023,
-   "lon": -63.6049,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-26",
+   "id": "1dd01bd82ae3",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "contaminacao_de_agua",
+   "titulo": "Turbidez do Itajaí-Açu reduz produção de água da ETA 2 em Blumenau (SC)",
+   "resumo": "A turbidez do Rio Itajaí-Açu chegou a 2.000 NTU nesta terça (29), dez vezes a média normal, após chuvas no Alto Vale. O Samae reduziu a produção da ETA 2, que abastece 70% da cidade, pede economia de água e enviará caminhões-pipa aos pontos críticos.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Blumenau",
+   "uf": "SC",
+   "cod_ibge": "4202404",
+   "lat": -26.8858,
+   "lon": -49.0973,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Itajaí-Açu",
+   "data_evento": "2026-12-29",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
     "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
+    "decreto": "nenhum",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
     "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
+    "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-26T22:00:06-03:00",
-   "atualizado_em": "2026-12-29T09:05:31-03:00",
+   "primeiro_visto_em": "2026-12-29T17:00:07-03:00",
+   "atualizado_em": "2026-12-29T17:05:36-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Blumenau pode ter falta de água: turbidez do Rio Itajaí-Açu passa 10 vezes o normal",
+     "veiculo": "CLICSC",
+     "url": "https://clicsc.com.br/blumenau-turbidez-rio-itajai-acu-2000-ntu-abastecimento-agua-samae/",
+     "publicado_rss": "2026-12-29T19:50:52+00:00",
+     "visto_em": "2026-12-29T17:00:07-03:00",
+     "evidencia": "A turbidez das águas do Rio Itajaí-Açu passou de 2.000 NTU nesta terça-feira (29) em Blumenau, dez vezes a média normal de 200 NTU registrada na Estação de Tratamento de Água 2."
+    }
+   ]
+  },
+  {
+   "id": "d9e0e500ee7a",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Rio Jucu em nível crítico compromete abastecimento na Grande Vitória (ES)",
+   "resumo": "Com onda de calor e o Rio Jucu perto de patamar crítico, a Cesan diz que os reservatórios não recuperam níveis e o abastecimento está comprometido em alguns pontos, com caminhões-pipa em apoio. A companhia admite restringir o fornecimento e pede que a população economize água.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Vila Velha",
+   "uf": "ES",
+   "cod_ibge": "3205200",
+   "lat": -20.4342,
+   "lon": -40.3784,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Jucu",
+   "data_evento": "2026-12-27",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-27T15:00:06-03:00",
+   "atualizado_em": "2026-12-29T17:05:31-03:00",
    "outros_locais": [
-    "Coari"
+    "Vitória",
+    "Grande Vitória"
    ],
    "n_fontes": 7,
-   "n_veiculos": 7,
+   "n_veiculos": 5,
    "fonte_unica": false,
    "com_evidencia": 7,
    "com_texto": 7,
    "fontes": [
     {
-     "titulo": "Coari enfrenta emergência por estiagem, mas contrata shows milionários",
-     "veiculo": "Portal Você Online",
-     "url": "https://portalvoce.com/coari-enfrenta-emergencia-por-estiagem-mas-contrata-shows-milionarios/",
-     "publicado_rss": "2026-12-29T11:51:11+00:00",
-     "visto_em": "2026-12-29T09:00:07-03:00",
-     "evidencia": "Em meio à situação de emergência provocada pela estiagem, a Prefeitura de Coari, no interior do Amazonas, contratou as bandas Calcinha Preta e Raça Negra por R$ 2,4 milhões para apresentações no Réveillon 2027."
+     "titulo": "MPES vai à Justiça contra a Cesan por falta de água na Grande Vitória",
+     "veiculo": "A Gazeta",
+     "url": "https://www.agazeta.com.br/es/cotidiano/mpes-vai-a-justica-contra-a-cesan-por-falta-de-agua-na-grande-vitoria-1226",
+     "publicado_rss": "2026-12-29T19:52:00+00:00",
+     "visto_em": "2026-12-29T17:00:07-03:00",
+     "evidencia": "Segundo o órgão, moradores relataram estar há vários dias sem fornecimento regular, o que compromete a higiene pessoal, o preparo de alimentos e a limpeza doméstica."
     },
     {
-     "titulo": "Em meio à emergência por estiagem, Prefeitura de Coari usa ‘direito à cultura’ para defender R$ 2,4 milhões em shows no Réveillon",
-     "veiculo": "Portal - Rios de Notícias",
-     "url": "https://www.riosdenoticias.com.br/em-meio-a-emergencia-por-estiagem-prefeitura-de-coari-usa-direito-a-cultura-para-defender-r-24-milhoes-em-shows-no-reveillon/",
-     "publicado_rss": "2026-12-28T20:02:53+00:00",
-     "visto_em": "2026-12-28T17:30:08-03:00",
-     "evidencia": "enquanto o município enfrenta os efeitos da estiagem e mantém decreto de emergência em razão da seca."
+     "titulo": "Procon notifica Cesan e cobra explicações sobre falta d'água",
+     "veiculo": "ES Hoje",
+     "url": "https://eshoje.com.br/espirito-santo/2026/12/procon-notifica-cesan-agua/",
+     "publicado_rss": "2026-12-29T17:57:48+00:00",
+     "visto_em": "2026-12-29T16:00:07-03:00",
+     "evidencia": "Entre os dias 1º e 23 de dezembro de 2026, o Procon-ES recebeu 15 reclamações contra a Cesan relacionadas à falta de água."
     },
     {
-     "titulo": "Prefeitura de Coari diz que Réveillon não usa dinheiro da estiagem e defende festa de R$ 2,4 milhões",
-     "veiculo": "Portal Remador",
-     "url": "https://remador.com.br/prefeitura-de-coari-diz-que-reveillon-nao-usa-dinheiro-da-estiagem-e-defende-festa-de-r-24-milhoes/",
-     "publicado_rss": "2026-12-28T19:19:54+00:00",
-     "visto_em": "2026-12-28T16:30:07-03:00",
-     "evidencia": "a emergência reconhecida pelo Decreto nº 1.318/2026 é específica para os efeitos da seca nas comunidades ribeirinhas atingidas"
+     "titulo": "Rodízio de água na Grande Vitória pode ser adotado pela Cesan",
+     "veiculo": "Tribuna Online",
+     "url": "https://tribunaonline.com.br/cotidiano/rodizio-de-agua-grande-vitoria/",
+     "publicado_rss": "2026-12-29T09:56:53+00:00",
+     "visto_em": "2026-12-29T07:00:08-03:00",
+     "evidencia": "Em Cariacica e Vila Velha, por exemplo, moradores têm reclamado da falta de água que tem sido recorrente."
     },
     {
-     "titulo": "Prefeitura de Coari prevê R$ 2,4 milhões em shows de Réveillon em meio à estiagem",
-     "veiculo": "Portal do Zacarias",
-     "url": "https://portaldozacarias.com.br/site/noticia/prefeitura-de-coari-preve-r--2-4-milhoes-em-shows-de-reveillon-em-meio-a-estiagem/",
-     "publicado_rss": "2026-12-28T01:32:00+00:00",
-     "visto_em": "2026-12-27T23:00:10-03:00",
-     "evidencia": "Enquanto organiza as festividades, Coari está entre os municípios amazonenses que tiveram situação de emergência reconhecida em razão da estiagem."
+     "titulo": "Pazolini cobra explicações sobre falta de água e falhas no PIX do Banestes",
+     "veiculo": "Sim Notícias",
+     "url": "https://simnoticias.com.br/politica/pazolini-cobra-explicacoes-sobre-falta-de-agua-e-falhas-no-pix-do-banestes/",
+     "publicado_rss": "2026-12-28T18:53:00+00:00",
+     "visto_em": "2026-12-28T16:00:08-03:00",
+     "evidencia": "Também criticou a dependência de caminhões-pipa para atender moradores e estabelecimentos comerciais."
     },
     {
-     "titulo": "Em emergência por estiagem, Coari contrata Calcinha Preta e Raça Negra por R$ 2,4 milhões",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/27/em-emergencia-por-estiagem-coari-contrata-calcinha-preta-e-raca-negra-por-r-24-milhoes.ghtml",
-     "publicado_rss": "2026-12-27T21:19:09+00:00",
+     "titulo": "Falta de água afeta bairros de cinco cidades da Grande Vitória",
+     "veiculo": "Sim Notícias",
+     "url": "https://simnoticias.com.br/cidades/falta-de-agua-afeta-bairros-de-cinco-cidades-da-grande-vitoria/",
+     "publicado_rss": "2026-12-28T17:42:00+00:00",
+     "visto_em": "2026-12-28T15:00:08-03:00",
+     "evidencia": "Há relatos de falta de água em Cariacica, Vila Velha, Vitória, Serra e Viana."
+    },
+    {
+     "titulo": "Em meio ao alerta para economizar água, morador relata vazamento há 48 horas em Vitória",
+     "veiculo": "Folha Vitória",
+     "url": "https://www.folhavitoria.com.br/cotidiano/em-meio-ao-alerta-para-economizar-agua-morador-relata-vazamento-ha-48-horas-em-vitoria/",
+     "publicado_rss": "2026-12-27T20:58:31+00:00",
      "visto_em": "2026-12-27T18:30:05-03:00",
-     "evidencia": "O município está em situação de emergência devido aos impactos da estiagem que atinge o estado."
+     "evidencia": "Nos últimos dias, as altas temperaturas e o aumento do consumo de água acenderam um alerta para o risco de desabastecimento na Grande Vitória."
     },
     {
-     "titulo": "Mais de 205 mil famílias são atingidas pela estiagem no Amazonas",
-     "veiculo": "Amazonas1",
-     "url": "https://amazonas1.com.br/estiagem-atinge-205-mil-familias-no-amazonas/",
-     "publicado_rss": "2026-12-27T13:47:00+00:00",
-     "visto_em": "2026-12-27T12:00:06-03:00",
-     "evidencia": "Ao todo, 55 estão em situação de emergência e outros sete permanecem em alerta."
-    },
-    {
-     "titulo": "Estiagem e queimadas: 55 municípios do Amazonas estão em emergência e outros sete permanecem em alerta",
-     "veiculo": "AM POST",
-     "url": "https://ampost.com.br/amazonas/estiagem-e-queimadas-55-municipios-do-amazonas-estao-em-emergencia-e-outros-sete-permanecem-em-alerta/",
-     "publicado_rss": "2026-12-27T00:37:38+00:00",
-     "visto_em": "2026-12-26T22:00:06-03:00",
-     "evidencia": "Pelo menos 55 dos 62 municípios do estado estão em situação de emergência, enquanto outros sete permanecem em alerta por causa dos impactos da estiagem e das queimadas."
+     "titulo": "Alerta! Com calorão e Rio Jucu em baixa, pode faltar água na Grande Vitória",
+     "veiculo": "Folha Vitória",
+     "url": "https://www.folhavitoria.com.br/cotidiano/alerta-com-calorao-e-rio-jucu-em-baixa-pode-faltar-agua-na-grande-vitoria/",
+     "publicado_rss": "2026-12-27T17:30:45+00:00",
+     "visto_em": "2026-12-27T15:00:06-03:00",
+     "evidencia": "Os reservatórios de água tratada não conseguem recuperar seus níveis, o que tem comprometido o abastecimento em alguns pontos, sobretudo nas regiões mais altas e nas extremidades das redes de distribuição."
     }
    ]
   },
@@ -15017,14 +15233,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-24T15:30:07-03:00",
-   "atualizado_em": "2026-12-29T16:34:18-03:00",
+   "atualizado_em": "2026-12-29T17:05:27-03:00",
    "outros_locais": null,
-   "n_fontes": 12,
-   "n_veiculos": 10,
+   "n_fontes": 13,
+   "n_veiculos": 11,
    "fonte_unica": false,
-   "com_evidencia": 12,
-   "com_texto": 12,
+   "com_evidencia": 13,
+   "com_texto": 13,
    "fontes": [
+    {
+     "titulo": "Vereadores do Rio oficiam Light e Agenersa cobrando soluções urgentes para falta de luz e água em meio ao calor extremo",
+     "veiculo": "TV Prefeito",
+     "url": "https://tvprefeito.com/vereadores-do-rio-oficiam-light-e-agenersa-cobrando-solucoes-urgentes-para-falta-de-luz-e-agua-em-meio-ao-calor-extremo/",
+     "publicado_rss": "2026-12-29T19:39:26+00:00",
+     "visto_em": "2026-12-29T17:00:07-03:00",
+     "evidencia": "A produção de água foi retomada de forma gradual ao longo do fim de semana, com normalização prevista para a noite desta terça-feira (29/12), podendo levar até 72 horas em regiões mais altas ou nas extremidades da rede."
+    },
     {
      "titulo": "Falta de água atinge Humaitá, Jardim Botânico e Lagoa no Rio",
      "veiculo": "O Fluminense",
@@ -15120,6 +15344,341 @@
      "publicado_rss": "2026-12-24T18:10:00+00:00",
      "visto_em": "2026-12-24T15:30:07-03:00",
      "evidencia": "relatos de moradores que enfrentam dias sem energia elétrica e semanas sem abastecimento de água motivaram uma representação encaminhada pela deputada estadual Renata Souza ao Ministério Público do Estado do Rio de Janeiro (MPRJ)"
+    }
+   ]
+  },
+  {
+   "id": "9b6b322d0687",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga vias e deixa ônibus ilhado em Campinas (SP)",
+   "resumo": "Temporal na tarde e noite de 25/12 em Campinas teve 46 mm em menos de 1h, com 12 pontos de alagamento monitorados pela Emdec, carro submerso e ônibus ilhado com três passageiros. A Defesa Civil não registrou feridos, desalojados nem desabrigados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Campinas",
+   "uf": "SP",
+   "cod_ibge": "3509502",
+   "lat": -22.8838,
+   "lon": -47.0438,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-25",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-25T20:30:07-03:00",
+   "atualizado_em": "2026-12-29T17:04:34-03:00",
+   "outros_locais": null,
+   "n_fontes": 37,
+   "n_veiculos": 13,
+   "fonte_unica": false,
+   "com_evidencia": 37,
+   "com_texto": 36,
+   "fontes": [
+    {
+     "titulo": "Cordão humano em Campinas salva mulheres de enxurrada após forte temporal",
+     "veiculo": "vtvnews.com.br",
+     "url": "https://vtvnews.com.br/campinas-e-regiao/cordao-humano-salva-mulheres-temporal-campinas-bb/",
+     "publicado_rss": "2026-12-29T19:30:00+00:00",
+     "visto_em": "2026-12-29T17:00:07-03:00",
+     "evidencia": "Um cordão humano em Campinas evitou uma tragédia e salvou duas mulheres da força da enxurrada na tarde de domingo (27)."
+    },
+    {
+     "titulo": "Após novos alagamentos, Prefeitura diz que piscinões vão reduzir enchentes em até 90%",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/apos-novos-alagamentos-prefeitura-diz-que-piscinoes-vao-reduzir-enchentes-em-ate-90/",
+     "publicado_rss": "2026-12-28T21:55:35+00:00",
+     "visto_em": "2026-12-28T19:30:08-03:00",
+     "evidencia": "Elas foram socorridas com a ajuda de uma corrente humana, que impediu que fossem arrastadas pela correnteza."
+    },
+    {
+     "titulo": "Temporais dos últimos dias provocam alagamentos, derrubam árvores e afetam serviços em Campinas",
+     "veiculo": "portalporque.com.br",
+     "url": "https://www.portalporque.com.br/campinas/temporais-dos-ultimos-dias-provocam-alagamentos-derrubam-arvores-e-afetam-servicos-em-campinas/",
+     "publicado_rss": "2026-12-28T18:19:17+00:00",
+     "visto_em": "2026-12-28T15:30:09-03:00",
+     "evidencia": "O temporal que atingiu Campinas na tarde deste domingo (27) provocou alagamentos em imóveis, quedas de árvores e muros, deslizamento de terra e danos à pavimentação de ruas e avenidas."
+    },
+    {
+     "titulo": "Campinas mobiliza ao menos 650 para reparar danos da chuva",
+     "veiculo": "Portal Hortolândia",
+     "url": "https://portalhortolandia.com.br/noticias/campinas/campinas-mobiliza-ao-menos-650-para-reparar-danos-da-chuva-251466/",
+     "publicado_rss": "2026-12-28T14:45:35+00:00",
+     "visto_em": "2026-12-28T14:30:06-03:00",
+     "evidencia": "A equipe constatou que a força da enxurrada deslocou o asfalto e os paralelepípedos, mas não danificou a galeria de águas pluviais."
+    },
+    {
+     "titulo": "“Queria mostrar o heroísmo”, diz enfermeira que filmou resgate na Orosimbo Maia",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/queria-mostrar-o-heroismo-diz-enfermeira-que-filmou-resgate-na-orosimbo-maia/",
+     "publicado_rss": "2026-12-28T16:35:01+00:00",
+     "visto_em": "2026-12-28T14:00:07-03:00",
+     "evidencia": "O resgate de duas mulheres durante o temporal que atingiu Campinas neste domingo (27) chamou a atenção nas redes sociais"
+    },
+    {
+     "titulo": "Sampi Campinas: Enxurrada arranca asfalto e mobiliza equipes em Campinas",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/campinas/noticias/3028002/campinas/2026/12/enxurrada-arranca-asfalto-e-mobiliza-equipes-em-campinas",
+     "publicado_rss": "2026-12-28T14:39:47+00:00",
+     "visto_em": "2026-12-28T13:30:06-03:00",
+     "evidencia": "Enxurrada arrancou pavimento no Centro"
+    },
+    {
+     "titulo": "Chuvas em Campinas provocam remanejamento de vacinação em 10 centros de saúde",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/94255/chuvas-em-campinas-provocam-remanejamento-de-vacinacao-em-10-centros-de-saude",
+     "publicado_rss": "2026-12-28T15:46:05+00:00",
+     "visto_em": "2026-12-28T13:00:06-03:00",
+     "evidencia": "A Defesa Civil registrou 56 ocorrências relacionadas à chuva entre a tarde de domingo (27) e a manhã de segunda-feira (28), incluindo quedas de árvores, alagamentos em imóveis e quedas de muros."
+    },
+    {
+     "titulo": "Erosão, destruição e tensão: as cenas que se repetem a cada chuva forte em Campinas",
+     "veiculo": "Hora Campinas",
+     "url": "https://horacampinas.com.br/erosao-destruicao-e-tensao-as-cenas-que-se-repetem-a-cada-chuva-forte-em-campinas/",
+     "publicado_rss": "2026-12-28T15:11:15+00:00",
+     "visto_em": "2026-12-28T12:30:07-03:00",
+     "evidencia": "A Defesa Civil da cidade registrou 56 ocorrências relacionadas ao temporal entre a tarde de domingo (27) e a manhã desta segunda-feira (28)."
+    },
+    {
+     "titulo": "“Já tomei muito prejuízo” diz morador da Vila Industrial sobre alagamentos",
+     "veiculo": "www.band.com.br",
+     "url": "https://www.band.com.br/nacional/sp/ja-tomei-muito-prejuizo-diz-morador-da-vila-industrial-sobre-alagamentos",
+     "publicado_rss": "2026-12-28T13:48:56+00:00",
+     "visto_em": "2026-12-28T11:00:07-03:00",
+     "evidencia": "Após as chuvas desta sexta-feira (25), alguns moradores precisaram lavar as casas e as calçadas."
+    },
+    {
+     "titulo": "Chuva fecha sete parques na região Sul de Campinas",
+     "veiculo": "Zatum",
+     "url": "https://www.zatum.com.br/noticia/44615/chuva-fecha-sete-parques-na-regiao-sul-de-campinas",
+     "publicado_rss": "2026-12-28T13:29:28+00:00",
+     "visto_em": "2026-12-28T11:00:07-03:00",
+     "evidencia": "A Prefeitura de Campinas fechou nesta segunda-feira (28) sete parques da região Sul da cidade depois dos temporais que atingiram a cidade no domingo (27)."
+    },
+    {
+     "titulo": "Temporal causa quedas de árvore e pontos de alagamento em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/videos-bom-dia-cidade-campinas-e-piracicaba/video/temporal-causa-quedas-de-arvore-e-pontos-de-alagamento-em-campinas-15366776.ghtml",
+     "publicado_rss": "2026-12-28T12:31:17+00:00",
+     "visto_em": "2026-12-28T10:00:06-03:00",
+     "evidencia": "Temporal causa quedas de árvore e pontos de alagamento em Campinas"
+    },
+    {
+     "titulo": "Campinas fecha sete parques da região Sul após temporais",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/94206/campinas-fecha-sete-parques-da-regiao-sul-apos-temporais",
+     "publicado_rss": "2026-12-28T11:51:17+00:00",
+     "visto_em": "2026-12-28T09:00:06-03:00",
+     "evidencia": "A Defesa Civil registrou 56 ocorrências relacionadas à chuva entre a tarde de domingo (27) e a manhã desta segunda-feira (28)."
+    },
+    {
+     "titulo": "Campinas fecha sete parques após temporal; veja locais e estragos da chuva",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/28/campinas-fecha-sete-parques-apos-temporal-veja-locais-e-estragos-da-chuva.ghtml",
+     "publicado_rss": "2026-12-28T11:32:12+00:00",
+     "visto_em": "2026-12-28T09:00:06-03:00",
+     "evidencia": "Campinas (SP) fechou sete parques da região Sul nesta segunda-feira (28), após o volume de chuva acumulado chegar a 91,8 milímetros em 72 horas."
+    },
+    {
+     "titulo": "Grupo forma cordão humano para resgatar mulheres de alagamento",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/grupo-forma-cordao-humano-para-resgatar-mulheres-de-alagamento/",
+     "publicado_rss": "2026-12-28T00:08:22+00:00",
+     "visto_em": "2026-12-27T21:30:08-03:00",
+     "evidencia": "Duas mulheres foram resgatadas de uma área alagada na Avenida Orosimbo Maia, em frente à Maternidade de Campinas, durante o temporal que atingiu a cidade neste domingo (27)."
+    },
+    {
+     "titulo": "Chuva deixa 28 ocorrências e 11 pontos de alagamento em Campinas",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/campinas/chuva-deixa-28-ocorrencias-e-11-pontos-de-alagamento-em-campinas/",
+     "publicado_rss": "2026-12-27T23:36:32+00:00",
+     "visto_em": "2026-12-27T21:00:09-03:00",
+     "evidencia": "A Defesa Civil de Campinas registrou 28 ocorrências relacionadas à chuva na tarde deste domingo (27)."
+    },
+    {
+     "titulo": "Corrente humana resgata mulheres durante alagamento em Campinas",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/94152/corrente-humana-resgata-mulheres-durante-alagamento-em-campinas",
+     "publicado_rss": "2026-12-27T22:58:07+00:00",
+     "visto_em": "2026-12-27T20:30:10-03:00",
+     "evidencia": "Uma corrente humana salvou duas mulheres de serem levadas pela enxurrada na Avenida Orosimbo Maia, em Campinas (SP), durante fortes chuvas no domingo (27)."
+    },
+    {
+     "titulo": "Defesa Civil de Campinas registra 28 ocorrências após chuvas deste domingo",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/defesa-civil-de-campinas-registra-28-ocorrencias-apos-chuvas-deste-domingo",
+     "publicado_rss": "2026-12-27T23:14:00+00:00",
+     "visto_em": "2026-12-27T20:30:10-03:00",
+     "evidencia": "A Defesa Civil de Campinas (SP) registrou, até o momento, 28 ocorrências relacionadas à chuva na tarde deste domingo (27), após a forte chuva com vento."
+    },
+    {
+     "titulo": "Ônibus tem motor danificado após ficar ilhado em enchente e precisa ser substituído em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/onibus-tem-motor-danificado-apos-ficar-ilhado-em-enchente-e-precisa-ser-substituido-em-campinas.ghtml",
+     "publicado_rss": "2026-12-27T21:58:49+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "A Prefeitura de Campinas divulgou balanço de 28 ocorrências relacionadas à forte chuva, sendo 19 de quedas de árvores e de galhos e outras 9 de alagamentos em imóveis e quedas de muro."
+    },
+    {
+     "titulo": "Temporal provoca alagamentos, queda de árvore e deixa ônibus ilhado",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-provoca-alagamentos-queda-de-arvore-e-deixa-onibus-ilhado/",
+     "publicado_rss": "2026-12-27T21:50:00+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "Temporal provocou 28 ocorrências em Campinas, entre alagamentos, quedas de árvores e de muros"
+    },
+    {
+     "titulo": "Ônibus tem motor danificado após ficar ilhado em enchente em Campinas",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/94149/onibus-tem-motor-danificado-apos-ficar-ilhado-em-enchente-em-campinas",
+     "publicado_rss": "2026-12-27T22:21:03+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "A Prefeitura de Campinas divulgou um balanço de 28 ocorrências relacionadas à chuva, sendo 19 de quedas de árvores e galhos, e 9 de alagamentos em imóveis e quedas de muro."
+    },
+    {
+     "titulo": "Enchentes afetam casas durante forte chuva em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/enchentes-afetam-casas-durante-forte-chuva-em-campinas.ghtml",
+     "publicado_rss": "2026-12-27T21:31:59+00:00",
+     "visto_em": "2026-12-27T19:00:09-03:00",
+     "evidencia": "A forte chuva deste domingo (27), em Campinas (SP), causou enchentes que afetaram casas nos bairros Vila Satúrnia, Vila Industrial e Jardim Eulina."
+    },
+    {
+     "titulo": "Forte chuva volta a causar alagamentos em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/forte-chuva-volta-a-causar-alagamentos-campinas.ghtml",
+     "publicado_rss": "2026-12-27T20:43:14+00:00",
+     "visto_em": "2026-12-27T18:00:05-03:00",
+     "evidencia": "Dois dias depois de viver uma noite caótica devido a um temporal, Campinas (SP) voltou a registrar pontos de alagamento neste domingo (27) após uma forte chuva, que teve início às 16h50."
+    },
+    {
+     "titulo": "Temporal: Campinas tem 117 quedas de árvores",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-campinas-tem-117-quedas-de-arvores/",
+     "publicado_rss": "2026-12-26T22:58:49+00:00",
+     "visto_em": "2026-12-26T20:30:06-03:00",
+     "evidencia": "Não houve feridos, desalojados ou desabrigados."
+    },
+    {
+     "titulo": "Temporal de Natal deixa rastros de destruição na região",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-de-natal-deixa-rastros-de-destruicao-na-regiao/",
+     "publicado_rss": "2026-12-26T16:30:35+00:00",
+     "visto_em": "2026-12-26T14:30:08-03:00",
+     "evidencia": "Campinas registrou 78 ocorrências relacionadas à chuva desde o fim da tarde de sexta-feira (25) até a manhã deste sábado (26)"
+    },
+    {
+     "titulo": "Enxurrada em Campinas causa alagamentos, danos a veículos e interrupção de energia",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/94019/enxurrada-em-campinas-causa-alagamentos-danos-a-veiculos-e-interrupcao-de-energia",
+     "publicado_rss": "2026-12-26T16:20:58+00:00",
+     "visto_em": "2026-12-26T13:30:06-03:00",
+     "evidencia": "O temporal também afetou o fornecimento de energia, com a CPFL informando que aproximadamente 57 mil clientes tiveram o serviço interrompido."
+    },
+    {
+     "titulo": "Mulheres ficam ilhadas sobre carro durante enxurrada no interior de SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/mulheres-ficam-ilhadas-sobre-carro-durante-enxurrada-no-interior-de-sp.ghtml",
+     "publicado_rss": "2026-12-26T16:02:26+00:00",
+     "visto_em": "2026-12-26T13:30:06-03:00",
+     "evidencia": "Duas mulheres ficaram ilhadas em cima de um carro durante a enxurrada que atingiu Campinas (SP) na noite de sexta-feira (25)."
+    },
+    {
+     "titulo": "Campinas registra 78 ocorrências e mobiliza equipes após chuva",
+     "veiculo": "Hora Campinas",
+     "url": "https://horacampinas.com.br/campinas-registra-78-ocorrencias-e-mobiliza-equipes-apos-chuva/",
+     "publicado_rss": "2026-12-26T14:44:19+00:00",
+     "visto_em": "2026-12-26T12:30:07-03:00",
+     "evidencia": "A Defesa Civil de Campinas registrou 78 ocorrências relacionadas à chuva desde o fim da tarde de sexta-feira de Natal até a manhã deste sábado (26)."
+    },
+    {
+     "titulo": "Temporal provoca alagamentos e deixa 51 ocorrências em Campinas",
+     "veiculo": "www.noveen.com.br",
+     "url": "https://www.noveen.com.br/brasil/temporal-provoca-alagamentos-e-deixa-51-ocorrencias-em-campinas/50638",
+     "publicado_rss": "2026-12-26T14:41:00+00:00",
+     "visto_em": "2026-12-26T12:00:06-03:00",
+     "evidencia": "A Defesa Civil contabilizou 51 ocorrências relacionadas à chuva."
+    },
+    {
+     "titulo": "Campinas atualiza balanço da chuva para 78 ocorrências e mantém bloqueio em avenida neste sábado",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/campinas/campinas-atualiza-balanco-da-chuva-para-78-ocorrencias-e-mantem-bloqueio-em-avenida/",
+     "publicado_rss": "2026-12-26T13:45:54+00:00",
+     "visto_em": "2026-12-26T11:00:06-03:00",
+     "evidencia": "A chuva que atingiu Campinas na noite de sexta-feira (25), feriado de Natal, provocou 78 ocorrências atendidas pela Defesa Civil até a manhã deste sábado (26)."
+    },
+    {
+     "titulo": "Temporal derruba muro e destrói sala de casa em Campinas",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovo-al.com.br/noticia/2026/12/26/temporal-derruba-muro-e-destroi-sala-de-casa-em-campinas",
+     "publicado_rss": "2026-12-26T08:34:04+00:00",
+     "visto_em": "2026-12-26T07:00:07-03:00",
+     "evidencia": "Um temporal registrado no fim da tarde e no início da noite desta sexta-feira (25) derrubou um muro de aproximadamente 10 metros no Jardim Leonor, em Campinas, no interior de São Paulo."
+    },
+    {
+     "titulo": "Tempestade de Natal em Campinas deixa 51 ocorrências e alagamentos",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/tempestade-de-natal-em-campinas-deixa-51-ocorrencias-e-alagamentos",
+     "publicado_rss": "2026-12-26T09:29:39+00:00",
+     "visto_em": "2026-12-26T07:00:07-03:00",
+     "evidencia": "Campinas (SP) registrou 51 ocorrências provocadas pela chuva forte com granizo desta sexta-feira (25), feriado de Natal, segundo atualização da Defesa Civil das 22h47."
+    },
+    {
+     "titulo": "Temporal deixa 57 mil pontos sem energia elétrica em Campinas",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-deixa-57-mil-pontos-sem-energia-eletrica-em-campinas/",
+     "publicado_rss": "2026-12-26T00:38:44+00:00",
+     "visto_em": "2026-12-25T23:30:06-03:00",
+     "evidencia": "O forte temporal que caiu sobre Campinas no início da noite desta sexta-feira (25) deixou 57 mil clientes da CPFL Paulista sem energia elétrica na cidade."
+    },
+    {
+     "titulo": "Temporal derruba muro e arrasta moto e carro em Campinas; veja vídeo",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-derruba-muro-e-arrasta-moto-e-carro-em-campinas-veja-video/",
+     "publicado_rss": "2026-12-26T01:51:35+00:00",
+     "visto_em": "2026-12-25T23:00:06-03:00",
+     "evidencia": "O temporal que atingiu ano início da noite desta sexta-feira (25) derrubou um muro, arrastou uma motocicleta e um carro pela enxurrada e provocou alagamentos."
+    },
+    {
+     "titulo": "VÍDEO: motociclista enfrenta água e carro é arrastado por enxurrada durante temporal em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/motociclista-enfrenta-agua-carro-arrastado-enxurrada-durante-temporal-campinas.ghtml",
+     "publicado_rss": "2026-12-26T01:12:52+00:00",
+     "visto_em": "2026-12-25T22:30:06-03:00",
+     "evidencia": "Choveu 46 mm em menos de 1h na região central e a maior rajada de vento chegou a 63,4 km/h às 18h50."
+    },
+    {
+     "titulo": "Chuva de Natal causa alagamentos em Campinas e deixa bairros sem energia em Piracicaba",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/campinas/chuva-de-natal-causa-alagamentos-em-campinas-e-deixa-bairros-sem-energia-em-piracicaba/",
+     "publicado_rss": "2026-12-25T23:32:38+00:00",
+     "visto_em": "2026-12-25T21:00:07-03:00",
+     "evidencia": "Em Campinas, a Defesa Civil registrou 11 ocorrências relacionadas à chuva."
+    },
+    {
+     "titulo": "Chuva forte com granizo atinge região de Campinas no Natal",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/chuva-forte-com-granizo-atinge-regiao-de-campinas-no-natal",
+     "publicado_rss": "2026-12-25T23:26:08+00:00",
+     "visto_em": "2026-12-25T21:00:07-03:00",
+     "evidencia": "Apesar do impacto e dos alagamentos no Centro, a Defesa Civil confirmou que não há registro de feridos, desalojados ou desabrigados."
+    },
+    {
+     "titulo": "Temporal causa alagamentos e deixa ônibus com passageiros ilhado em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/temporal-causa-alagamentos-e-deixa-onibus-ilhado-com-passageiros-em-campinas.ghtml",
+     "publicado_rss": "2026-12-25T22:53:27+00:00",
+     "visto_em": "2026-12-25T20:30:07-03:00",
+     "evidencia": "Um temporal que atingiu Campinas (SP) e região entre o fim da tarde e o início da noite desta sexta-feira (25) causou alagamentos e deixou um ônibus com passagerios ilhado."
     }
    ]
   },
@@ -15373,96 +15932,6 @@
      "publicado_rss": "2026-12-29T19:04:00+00:00",
      "visto_em": "2026-12-29T16:30:06-03:00",
      "evidencia": "Moradores do município de Jacaré dos Homens bloquearam um trecho dos dois sentidos da rodovia AL-220."
-    }
-   ]
-  },
-  {
-   "id": "d9e0e500ee7a",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Rio Jucu em nível crítico compromete abastecimento na Grande Vitória (ES)",
-   "resumo": "Com onda de calor e o Rio Jucu perto de patamar crítico, a Cesan diz que os reservatórios não recuperam níveis e o abastecimento está comprometido em alguns pontos, com caminhões-pipa em apoio. A companhia admite restringir o fornecimento e pede que a população economize água.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Vila Velha",
-   "uf": "ES",
-   "cod_ibge": "3205200",
-   "lat": -20.4342,
-   "lon": -40.3784,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Jucu",
-   "data_evento": "2026-12-27",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-27T15:00:06-03:00",
-   "atualizado_em": "2026-12-29T16:15:21-03:00",
-   "outros_locais": [
-    "Vitória",
-    "Grande Vitória"
-   ],
-   "n_fontes": 6,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Procon notifica Cesan e cobra explicações sobre falta d'água",
-     "veiculo": "ES Hoje",
-     "url": "https://eshoje.com.br/espirito-santo/2026/12/procon-notifica-cesan-agua/",
-     "publicado_rss": "2026-12-29T17:57:48+00:00",
-     "visto_em": "2026-12-29T16:00:07-03:00",
-     "evidencia": "Entre os dias 1º e 23 de dezembro de 2026, o Procon-ES recebeu 15 reclamações contra a Cesan relacionadas à falta de água."
-    },
-    {
-     "titulo": "Rodízio de água na Grande Vitória pode ser adotado pela Cesan",
-     "veiculo": "Tribuna Online",
-     "url": "https://tribunaonline.com.br/cotidiano/rodizio-de-agua-grande-vitoria/",
-     "publicado_rss": "2026-12-29T09:56:53+00:00",
-     "visto_em": "2026-12-29T07:00:08-03:00",
-     "evidencia": "Em Cariacica e Vila Velha, por exemplo, moradores têm reclamado da falta de água que tem sido recorrente."
-    },
-    {
-     "titulo": "Pazolini cobra explicações sobre falta de água e falhas no PIX do Banestes",
-     "veiculo": "Sim Notícias",
-     "url": "https://simnoticias.com.br/politica/pazolini-cobra-explicacoes-sobre-falta-de-agua-e-falhas-no-pix-do-banestes/",
-     "publicado_rss": "2026-12-28T18:53:00+00:00",
-     "visto_em": "2026-12-28T16:00:08-03:00",
-     "evidencia": "Também criticou a dependência de caminhões-pipa para atender moradores e estabelecimentos comerciais."
-    },
-    {
-     "titulo": "Falta de água afeta bairros de cinco cidades da Grande Vitória",
-     "veiculo": "Sim Notícias",
-     "url": "https://simnoticias.com.br/cidades/falta-de-agua-afeta-bairros-de-cinco-cidades-da-grande-vitoria/",
-     "publicado_rss": "2026-12-28T17:42:00+00:00",
-     "visto_em": "2026-12-28T15:00:08-03:00",
-     "evidencia": "Há relatos de falta de água em Cariacica, Vila Velha, Vitória, Serra e Viana."
-    },
-    {
-     "titulo": "Em meio ao alerta para economizar água, morador relata vazamento há 48 horas em Vitória",
-     "veiculo": "Folha Vitória",
-     "url": "https://www.folhavitoria.com.br/cotidiano/em-meio-ao-alerta-para-economizar-agua-morador-relata-vazamento-ha-48-horas-em-vitoria/",
-     "publicado_rss": "2026-12-27T20:58:31+00:00",
-     "visto_em": "2026-12-27T18:30:05-03:00",
-     "evidencia": "Nos últimos dias, as altas temperaturas e o aumento do consumo de água acenderam um alerta para o risco de desabastecimento na Grande Vitória."
-    },
-    {
-     "titulo": "Alerta! Com calorão e Rio Jucu em baixa, pode faltar água na Grande Vitória",
-     "veiculo": "Folha Vitória",
-     "url": "https://www.folhavitoria.com.br/cotidiano/alerta-com-calorao-e-rio-jucu-em-baixa-pode-faltar-agua-na-grande-vitoria/",
-     "publicado_rss": "2026-12-27T17:30:45+00:00",
-     "visto_em": "2026-12-27T15:00:06-03:00",
-     "evidencia": "Os reservatórios de água tratada não conseguem recuperar seus níveis, o que tem comprometido o abastecimento em alguns pontos, sobretudo nas regiões mais altas e nas extremidades das redes de distribuição."
     }
    ]
   },
@@ -17724,333 +18193,6 @@
      "publicado_rss": "2026-12-28T21:10:00+00:00",
      "visto_em": "2026-12-28T19:00:08-03:00",
      "evidencia": "Chuva forte alaga avenidas em Cuiabá e derruba árvore que bloqueou a estrada para Chapada dos Guimarães"
-    }
-   ]
-  },
-  {
-   "id": "9b6b322d0687",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga vias e deixa ônibus ilhado em Campinas (SP)",
-   "resumo": "Temporal na tarde e noite de 25/12 em Campinas teve 46 mm em menos de 1h, com 12 pontos de alagamento monitorados pela Emdec, carro submerso e ônibus ilhado com três passageiros. A Defesa Civil não registrou feridos, desalojados nem desabrigados.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Campinas",
-   "uf": "SP",
-   "cod_ibge": "3509502",
-   "lat": -22.8838,
-   "lon": -47.0438,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-25",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-25T20:30:07-03:00",
-   "atualizado_em": "2026-12-28T19:33:52-03:00",
-   "outros_locais": null,
-   "n_fontes": 36,
-   "n_veiculos": 12,
-   "fonte_unica": false,
-   "com_evidencia": 36,
-   "com_texto": 35,
-   "fontes": [
-    {
-     "titulo": "Após novos alagamentos, Prefeitura diz que piscinões vão reduzir enchentes em até 90%",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/apos-novos-alagamentos-prefeitura-diz-que-piscinoes-vao-reduzir-enchentes-em-ate-90/",
-     "publicado_rss": "2026-12-28T21:55:35+00:00",
-     "visto_em": "2026-12-28T19:30:08-03:00",
-     "evidencia": "Elas foram socorridas com a ajuda de uma corrente humana, que impediu que fossem arrastadas pela correnteza."
-    },
-    {
-     "titulo": "Temporais dos últimos dias provocam alagamentos, derrubam árvores e afetam serviços em Campinas",
-     "veiculo": "portalporque.com.br",
-     "url": "https://www.portalporque.com.br/campinas/temporais-dos-ultimos-dias-provocam-alagamentos-derrubam-arvores-e-afetam-servicos-em-campinas/",
-     "publicado_rss": "2026-12-28T18:19:17+00:00",
-     "visto_em": "2026-12-28T15:30:09-03:00",
-     "evidencia": "O temporal que atingiu Campinas na tarde deste domingo (27) provocou alagamentos em imóveis, quedas de árvores e muros, deslizamento de terra e danos à pavimentação de ruas e avenidas."
-    },
-    {
-     "titulo": "Campinas mobiliza ao menos 650 para reparar danos da chuva",
-     "veiculo": "Portal Hortolândia",
-     "url": "https://portalhortolandia.com.br/noticias/campinas/campinas-mobiliza-ao-menos-650-para-reparar-danos-da-chuva-251466/",
-     "publicado_rss": "2026-12-28T14:45:35+00:00",
-     "visto_em": "2026-12-28T14:30:06-03:00",
-     "evidencia": "A equipe constatou que a força da enxurrada deslocou o asfalto e os paralelepípedos, mas não danificou a galeria de águas pluviais."
-    },
-    {
-     "titulo": "“Queria mostrar o heroísmo”, diz enfermeira que filmou resgate na Orosimbo Maia",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/queria-mostrar-o-heroismo-diz-enfermeira-que-filmou-resgate-na-orosimbo-maia/",
-     "publicado_rss": "2026-12-28T16:35:01+00:00",
-     "visto_em": "2026-12-28T14:00:07-03:00",
-     "evidencia": "O resgate de duas mulheres durante o temporal que atingiu Campinas neste domingo (27) chamou a atenção nas redes sociais"
-    },
-    {
-     "titulo": "Sampi Campinas: Enxurrada arranca asfalto e mobiliza equipes em Campinas",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/campinas/noticias/3028002/campinas/2026/12/enxurrada-arranca-asfalto-e-mobiliza-equipes-em-campinas",
-     "publicado_rss": "2026-12-28T14:39:47+00:00",
-     "visto_em": "2026-12-28T13:30:06-03:00",
-     "evidencia": "Enxurrada arrancou pavimento no Centro"
-    },
-    {
-     "titulo": "Chuvas em Campinas provocam remanejamento de vacinação em 10 centros de saúde",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/94255/chuvas-em-campinas-provocam-remanejamento-de-vacinacao-em-10-centros-de-saude",
-     "publicado_rss": "2026-12-28T15:46:05+00:00",
-     "visto_em": "2026-12-28T13:00:06-03:00",
-     "evidencia": "A Defesa Civil registrou 56 ocorrências relacionadas à chuva entre a tarde de domingo (27) e a manhã de segunda-feira (28), incluindo quedas de árvores, alagamentos em imóveis e quedas de muros."
-    },
-    {
-     "titulo": "Erosão, destruição e tensão: as cenas que se repetem a cada chuva forte em Campinas",
-     "veiculo": "Hora Campinas",
-     "url": "https://horacampinas.com.br/erosao-destruicao-e-tensao-as-cenas-que-se-repetem-a-cada-chuva-forte-em-campinas/",
-     "publicado_rss": "2026-12-28T15:11:15+00:00",
-     "visto_em": "2026-12-28T12:30:07-03:00",
-     "evidencia": "A Defesa Civil da cidade registrou 56 ocorrências relacionadas ao temporal entre a tarde de domingo (27) e a manhã desta segunda-feira (28)."
-    },
-    {
-     "titulo": "“Já tomei muito prejuízo” diz morador da Vila Industrial sobre alagamentos",
-     "veiculo": "www.band.com.br",
-     "url": "https://www.band.com.br/nacional/sp/ja-tomei-muito-prejuizo-diz-morador-da-vila-industrial-sobre-alagamentos",
-     "publicado_rss": "2026-12-28T13:48:56+00:00",
-     "visto_em": "2026-12-28T11:00:07-03:00",
-     "evidencia": "Após as chuvas desta sexta-feira (25), alguns moradores precisaram lavar as casas e as calçadas."
-    },
-    {
-     "titulo": "Chuva fecha sete parques na região Sul de Campinas",
-     "veiculo": "Zatum",
-     "url": "https://www.zatum.com.br/noticia/44615/chuva-fecha-sete-parques-na-regiao-sul-de-campinas",
-     "publicado_rss": "2026-12-28T13:29:28+00:00",
-     "visto_em": "2026-12-28T11:00:07-03:00",
-     "evidencia": "A Prefeitura de Campinas fechou nesta segunda-feira (28) sete parques da região Sul da cidade depois dos temporais que atingiram a cidade no domingo (27)."
-    },
-    {
-     "titulo": "Temporal causa quedas de árvore e pontos de alagamento em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/videos-bom-dia-cidade-campinas-e-piracicaba/video/temporal-causa-quedas-de-arvore-e-pontos-de-alagamento-em-campinas-15366776.ghtml",
-     "publicado_rss": "2026-12-28T12:31:17+00:00",
-     "visto_em": "2026-12-28T10:00:06-03:00",
-     "evidencia": "Temporal causa quedas de árvore e pontos de alagamento em Campinas"
-    },
-    {
-     "titulo": "Campinas fecha sete parques da região Sul após temporais",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/94206/campinas-fecha-sete-parques-da-regiao-sul-apos-temporais",
-     "publicado_rss": "2026-12-28T11:51:17+00:00",
-     "visto_em": "2026-12-28T09:00:06-03:00",
-     "evidencia": "A Defesa Civil registrou 56 ocorrências relacionadas à chuva entre a tarde de domingo (27) e a manhã desta segunda-feira (28)."
-    },
-    {
-     "titulo": "Campinas fecha sete parques após temporal; veja locais e estragos da chuva",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/28/campinas-fecha-sete-parques-apos-temporal-veja-locais-e-estragos-da-chuva.ghtml",
-     "publicado_rss": "2026-12-28T11:32:12+00:00",
-     "visto_em": "2026-12-28T09:00:06-03:00",
-     "evidencia": "Campinas (SP) fechou sete parques da região Sul nesta segunda-feira (28), após o volume de chuva acumulado chegar a 91,8 milímetros em 72 horas."
-    },
-    {
-     "titulo": "Grupo forma cordão humano para resgatar mulheres de alagamento",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/grupo-forma-cordao-humano-para-resgatar-mulheres-de-alagamento/",
-     "publicado_rss": "2026-12-28T00:08:22+00:00",
-     "visto_em": "2026-12-27T21:30:08-03:00",
-     "evidencia": "Duas mulheres foram resgatadas de uma área alagada na Avenida Orosimbo Maia, em frente à Maternidade de Campinas, durante o temporal que atingiu a cidade neste domingo (27)."
-    },
-    {
-     "titulo": "Chuva deixa 28 ocorrências e 11 pontos de alagamento em Campinas",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/campinas/chuva-deixa-28-ocorrencias-e-11-pontos-de-alagamento-em-campinas/",
-     "publicado_rss": "2026-12-27T23:36:32+00:00",
-     "visto_em": "2026-12-27T21:00:09-03:00",
-     "evidencia": "A Defesa Civil de Campinas registrou 28 ocorrências relacionadas à chuva na tarde deste domingo (27)."
-    },
-    {
-     "titulo": "Corrente humana resgata mulheres durante alagamento em Campinas",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/94152/corrente-humana-resgata-mulheres-durante-alagamento-em-campinas",
-     "publicado_rss": "2026-12-27T22:58:07+00:00",
-     "visto_em": "2026-12-27T20:30:10-03:00",
-     "evidencia": "Uma corrente humana salvou duas mulheres de serem levadas pela enxurrada na Avenida Orosimbo Maia, em Campinas (SP), durante fortes chuvas no domingo (27)."
-    },
-    {
-     "titulo": "Defesa Civil de Campinas registra 28 ocorrências após chuvas deste domingo",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/defesa-civil-de-campinas-registra-28-ocorrencias-apos-chuvas-deste-domingo",
-     "publicado_rss": "2026-12-27T23:14:00+00:00",
-     "visto_em": "2026-12-27T20:30:10-03:00",
-     "evidencia": "A Defesa Civil de Campinas (SP) registrou, até o momento, 28 ocorrências relacionadas à chuva na tarde deste domingo (27), após a forte chuva com vento."
-    },
-    {
-     "titulo": "Ônibus tem motor danificado após ficar ilhado em enchente e precisa ser substituído em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/onibus-tem-motor-danificado-apos-ficar-ilhado-em-enchente-e-precisa-ser-substituido-em-campinas.ghtml",
-     "publicado_rss": "2026-12-27T21:58:49+00:00",
-     "visto_em": "2026-12-27T19:30:07-03:00",
-     "evidencia": "A Prefeitura de Campinas divulgou balanço de 28 ocorrências relacionadas à forte chuva, sendo 19 de quedas de árvores e de galhos e outras 9 de alagamentos em imóveis e quedas de muro."
-    },
-    {
-     "titulo": "Temporal provoca alagamentos, queda de árvore e deixa ônibus ilhado",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-provoca-alagamentos-queda-de-arvore-e-deixa-onibus-ilhado/",
-     "publicado_rss": "2026-12-27T21:50:00+00:00",
-     "visto_em": "2026-12-27T19:30:07-03:00",
-     "evidencia": "Temporal provocou 28 ocorrências em Campinas, entre alagamentos, quedas de árvores e de muros"
-    },
-    {
-     "titulo": "Ônibus tem motor danificado após ficar ilhado em enchente em Campinas",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/94149/onibus-tem-motor-danificado-apos-ficar-ilhado-em-enchente-em-campinas",
-     "publicado_rss": "2026-12-27T22:21:03+00:00",
-     "visto_em": "2026-12-27T19:30:07-03:00",
-     "evidencia": "A Prefeitura de Campinas divulgou um balanço de 28 ocorrências relacionadas à chuva, sendo 19 de quedas de árvores e galhos, e 9 de alagamentos em imóveis e quedas de muro."
-    },
-    {
-     "titulo": "Enchentes afetam casas durante forte chuva em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/enchentes-afetam-casas-durante-forte-chuva-em-campinas.ghtml",
-     "publicado_rss": "2026-12-27T21:31:59+00:00",
-     "visto_em": "2026-12-27T19:00:09-03:00",
-     "evidencia": "A forte chuva deste domingo (27), em Campinas (SP), causou enchentes que afetaram casas nos bairros Vila Satúrnia, Vila Industrial e Jardim Eulina."
-    },
-    {
-     "titulo": "Forte chuva volta a causar alagamentos em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/forte-chuva-volta-a-causar-alagamentos-campinas.ghtml",
-     "publicado_rss": "2026-12-27T20:43:14+00:00",
-     "visto_em": "2026-12-27T18:00:05-03:00",
-     "evidencia": "Dois dias depois de viver uma noite caótica devido a um temporal, Campinas (SP) voltou a registrar pontos de alagamento neste domingo (27) após uma forte chuva, que teve início às 16h50."
-    },
-    {
-     "titulo": "Temporal: Campinas tem 117 quedas de árvores",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-campinas-tem-117-quedas-de-arvores/",
-     "publicado_rss": "2026-12-26T22:58:49+00:00",
-     "visto_em": "2026-12-26T20:30:06-03:00",
-     "evidencia": "Não houve feridos, desalojados ou desabrigados."
-    },
-    {
-     "titulo": "Temporal de Natal deixa rastros de destruição na região",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-de-natal-deixa-rastros-de-destruicao-na-regiao/",
-     "publicado_rss": "2026-12-26T16:30:35+00:00",
-     "visto_em": "2026-12-26T14:30:08-03:00",
-     "evidencia": "Campinas registrou 78 ocorrências relacionadas à chuva desde o fim da tarde de sexta-feira (25) até a manhã deste sábado (26)"
-    },
-    {
-     "titulo": "Enxurrada em Campinas causa alagamentos, danos a veículos e interrupção de energia",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/94019/enxurrada-em-campinas-causa-alagamentos-danos-a-veiculos-e-interrupcao-de-energia",
-     "publicado_rss": "2026-12-26T16:20:58+00:00",
-     "visto_em": "2026-12-26T13:30:06-03:00",
-     "evidencia": "O temporal também afetou o fornecimento de energia, com a CPFL informando que aproximadamente 57 mil clientes tiveram o serviço interrompido."
-    },
-    {
-     "titulo": "Mulheres ficam ilhadas sobre carro durante enxurrada no interior de SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/mulheres-ficam-ilhadas-sobre-carro-durante-enxurrada-no-interior-de-sp.ghtml",
-     "publicado_rss": "2026-12-26T16:02:26+00:00",
-     "visto_em": "2026-12-26T13:30:06-03:00",
-     "evidencia": "Duas mulheres ficaram ilhadas em cima de um carro durante a enxurrada que atingiu Campinas (SP) na noite de sexta-feira (25)."
-    },
-    {
-     "titulo": "Campinas registra 78 ocorrências e mobiliza equipes após chuva",
-     "veiculo": "Hora Campinas",
-     "url": "https://horacampinas.com.br/campinas-registra-78-ocorrencias-e-mobiliza-equipes-apos-chuva/",
-     "publicado_rss": "2026-12-26T14:44:19+00:00",
-     "visto_em": "2026-12-26T12:30:07-03:00",
-     "evidencia": "A Defesa Civil de Campinas registrou 78 ocorrências relacionadas à chuva desde o fim da tarde de sexta-feira de Natal até a manhã deste sábado (26)."
-    },
-    {
-     "titulo": "Temporal provoca alagamentos e deixa 51 ocorrências em Campinas",
-     "veiculo": "www.noveen.com.br",
-     "url": "https://www.noveen.com.br/brasil/temporal-provoca-alagamentos-e-deixa-51-ocorrencias-em-campinas/50638",
-     "publicado_rss": "2026-12-26T14:41:00+00:00",
-     "visto_em": "2026-12-26T12:00:06-03:00",
-     "evidencia": "A Defesa Civil contabilizou 51 ocorrências relacionadas à chuva."
-    },
-    {
-     "titulo": "Campinas atualiza balanço da chuva para 78 ocorrências e mantém bloqueio em avenida neste sábado",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/campinas/campinas-atualiza-balanco-da-chuva-para-78-ocorrencias-e-mantem-bloqueio-em-avenida/",
-     "publicado_rss": "2026-12-26T13:45:54+00:00",
-     "visto_em": "2026-12-26T11:00:06-03:00",
-     "evidencia": "A chuva que atingiu Campinas na noite de sexta-feira (25), feriado de Natal, provocou 78 ocorrências atendidas pela Defesa Civil até a manhã deste sábado (26)."
-    },
-    {
-     "titulo": "Temporal derruba muro e destrói sala de casa em Campinas",
-     "veiculo": "Correio do Povo Penedo",
-     "url": "https://correiodopovo-al.com.br/noticia/2026/12/26/temporal-derruba-muro-e-destroi-sala-de-casa-em-campinas",
-     "publicado_rss": "2026-12-26T08:34:04+00:00",
-     "visto_em": "2026-12-26T07:00:07-03:00",
-     "evidencia": "Um temporal registrado no fim da tarde e no início da noite desta sexta-feira (25) derrubou um muro de aproximadamente 10 metros no Jardim Leonor, em Campinas, no interior de São Paulo."
-    },
-    {
-     "titulo": "Tempestade de Natal em Campinas deixa 51 ocorrências e alagamentos",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/tempestade-de-natal-em-campinas-deixa-51-ocorrencias-e-alagamentos",
-     "publicado_rss": "2026-12-26T09:29:39+00:00",
-     "visto_em": "2026-12-26T07:00:07-03:00",
-     "evidencia": "Campinas (SP) registrou 51 ocorrências provocadas pela chuva forte com granizo desta sexta-feira (25), feriado de Natal, segundo atualização da Defesa Civil das 22h47."
-    },
-    {
-     "titulo": "Temporal deixa 57 mil pontos sem energia elétrica em Campinas",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-deixa-57-mil-pontos-sem-energia-eletrica-em-campinas/",
-     "publicado_rss": "2026-12-26T00:38:44+00:00",
-     "visto_em": "2026-12-25T23:30:06-03:00",
-     "evidencia": "O forte temporal que caiu sobre Campinas no início da noite desta sexta-feira (25) deixou 57 mil clientes da CPFL Paulista sem energia elétrica na cidade."
-    },
-    {
-     "titulo": "Temporal derruba muro e arrasta moto e carro em Campinas; veja vídeo",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-derruba-muro-e-arrasta-moto-e-carro-em-campinas-veja-video/",
-     "publicado_rss": "2026-12-26T01:51:35+00:00",
-     "visto_em": "2026-12-25T23:00:06-03:00",
-     "evidencia": "O temporal que atingiu ano início da noite desta sexta-feira (25) derrubou um muro, arrastou uma motocicleta e um carro pela enxurrada e provocou alagamentos."
-    },
-    {
-     "titulo": "VÍDEO: motociclista enfrenta água e carro é arrastado por enxurrada durante temporal em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/motociclista-enfrenta-agua-carro-arrastado-enxurrada-durante-temporal-campinas.ghtml",
-     "publicado_rss": "2026-12-26T01:12:52+00:00",
-     "visto_em": "2026-12-25T22:30:06-03:00",
-     "evidencia": "Choveu 46 mm em menos de 1h na região central e a maior rajada de vento chegou a 63,4 km/h às 18h50."
-    },
-    {
-     "titulo": "Chuva de Natal causa alagamentos em Campinas e deixa bairros sem energia em Piracicaba",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/campinas/chuva-de-natal-causa-alagamentos-em-campinas-e-deixa-bairros-sem-energia-em-piracicaba/",
-     "publicado_rss": "2026-12-25T23:32:38+00:00",
-     "visto_em": "2026-12-25T21:00:07-03:00",
-     "evidencia": "Em Campinas, a Defesa Civil registrou 11 ocorrências relacionadas à chuva."
-    },
-    {
-     "titulo": "Chuva forte com granizo atinge região de Campinas no Natal",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/chuva-forte-com-granizo-atinge-regiao-de-campinas-no-natal",
-     "publicado_rss": "2026-12-25T23:26:08+00:00",
-     "visto_em": "2026-12-25T21:00:07-03:00",
-     "evidencia": "Apesar do impacto e dos alagamentos no Centro, a Defesa Civil confirmou que não há registro de feridos, desalojados ou desabrigados."
-    },
-    {
-     "titulo": "Temporal causa alagamentos e deixa ônibus com passageiros ilhado em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/temporal-causa-alagamentos-e-deixa-onibus-ilhado-com-passageiros-em-campinas.ghtml",
-     "publicado_rss": "2026-12-25T22:53:27+00:00",
-     "visto_em": "2026-12-25T20:30:07-03:00",
-     "evidencia": "Um temporal que atingiu Campinas (SP) e região entre o fim da tarde e o início da noite desta sexta-feira (25) causou alagamentos e deixou um ônibus com passagerios ilhado."
     }
    ]
   },
@@ -21588,85 +21730,6 @@
    ]
   },
   {
-   "id": "bfb4ffde0eaf",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Jaguariaíva (PR) adota rodízio de água após consumo triplicar",
-   "resumo": "O Samae de Jaguariaíva informou que o consumo praticamente triplicou com o calor e adotou rodízio noturno, das 0h às 6h, sem previsão de normalização. Moradores relatam até 5 dias seguidos sem abastecimento na semana do Natal.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Jaguariaíva",
-   "uf": "PR",
-   "cod_ibge": "4112009",
-   "lat": -24.3308,
-   "lon": -49.7052,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-26",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-26T09:00:07-03:00",
-   "atualizado_em": "2026-12-26T16:33:36-03:00",
-   "outros_locais": null,
-   "n_fontes": 5,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Falta de água no Paraná: milhares ficam sem abastecimento por dias em meio a recordes de calor no Natal",
-     "veiculo": "Folha de Curitiba",
-     "url": "https://folhadecuritiba.com.br/falta-agua-parana-milhares-sem-abastecimento-natal/",
-     "publicado_rss": "2026-12-26T19:16:06+00:00",
-     "visto_em": "2026-12-26T16:30:06-03:00",
-     "evidencia": "moradores relatam cinco dias seguidos sem abastecimento na semana do Natal"
-    },
-    {
-     "titulo": "Falta de água atinge cidades do Paraná após recordes de calor",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/parana/falta-de-agua-atinge-cidades-do-parana-apos-recordes-de-calor-1185266",
-     "publicado_rss": "2026-12-26T18:11:59+00:00",
-     "visto_em": "2026-12-26T15:30:06-03:00",
-     "evidencia": "Milhares de moradores do Paraná enfrentam falta de água ou oscilações no abastecimento em meio a recordes de calor — com marcas acima de 40 °C — e às festas de fim de ano."
-    },
-    {
-     "titulo": "Calor recorde deixa moradores do Paraná dias sem água",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/26/falta-agua-parana-calor-recorde-festas-fim-de-ano/",
-     "publicado_rss": "2026-12-26T18:07:48+00:00",
-     "visto_em": "2026-12-26T15:30:06-03:00",
-     "evidencia": "Em algumas cidades, famílias relatam permanecer até cinco dias consecutivos sem água nas torneiras."
-    },
-    {
-     "titulo": "Em meio a recordes de calor e festas de fim de ano, milhares de paranaenses ficam sem água por dias",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/26/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias.ghtml",
-     "publicado_rss": "2026-12-26T15:35:39+00:00",
-     "visto_em": "2026-12-26T13:00:05-03:00",
-     "evidencia": "Em Jaguariaíva, nos Campos Gerais, moradores contam passar 5 dias seguidos sem abastecimento na semana do Natal."
-    },
-    {
-     "titulo": "Jaguariaíva adota rodízio de água após consumo triplicar",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/pr/parana/videos-bom-dia-sabado-parana/video/jaguariaiva-adota-rodizio-de-agua-apos-consumo-triplicar-15364383.ghtml",
-     "publicado_rss": "2026-12-26T11:31:30+00:00",
-     "visto_em": "2026-12-26T09:00:07-03:00",
-     "evidencia": "Jaguariaíva adota rodízio de água após consumo triplicar"
-    }
-   ]
-  },
-  {
    "id": "7223bb1499d8",
    "secao": "desastres",
    "tipo_evento": "outro",
@@ -21695,14 +21758,30 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-22T17:30:07-03:00",
-   "atualizado_em": "2026-12-29T16:33:48-03:00",
+   "atualizado_em": "2026-12-29T17:05:05-03:00",
    "outros_locais": [],
-   "n_fontes": 65,
+   "n_fontes": 67,
    "n_veiculos": 12,
    "fonte_unica": false,
-   "com_evidencia": 64,
-   "com_texto": 65,
+   "com_evidencia": 66,
+   "com_texto": 67,
    "fontes": [
+    {
+     "titulo": "Virada de ano longe de casa | Enchentes deixam milhares de pessoas em situação de incerteza no RS",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/virada-de-ano-longe-de-casa-enchentes-deixam-milhares-de-pessoas-em-situacao-de-incerteza-no-rs/",
+     "publicado_rss": "2026-12-29T19:42:50+00:00",
+     "visto_em": "2026-12-29T17:00:07-03:00",
+     "evidencia": "Em Alegrete, onde o Rio Ibirapuitã atingiu 13,17 metros ao meio-dia desta terça-feira, 479 famílias precisaram abandonar suas residências."
+    },
+    {
+     "titulo": "Com Ibirapuitã acima da cota de inundação, Alegrete tem alerta para mais chuva",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/com-ibirapuita-acima-da-cota-de-inundacao-alegrete-tem-alerta-para-mais-chuva/",
+     "publicado_rss": "2026-12-29T19:44:32+00:00",
+     "visto_em": "2026-12-29T17:00:07-03:00",
+     "evidencia": "O monitoramento estadual indica condição de inundação, com alerta muito alto para elevação do nível dos rios."
+    },
     {
      "titulo": "Ciclone extratropical deve trazer temporais com granizo e inundações ao RS; Defesa Civil prevê até 200 mm de chuva",
      "veiculo": "G1",
@@ -24094,6 +24173,19 @@
   "dias": 7,
   "itens": [
    {
+    "data": "2026-12-29T19:45:20+00:00",
+    "titulo": "Sob efeitos do El Niño, Pernambuco decreta emergência por seca extrema em 90 municípios",
+    "resumo": "A ANA divulgou dados do Monitor de Secas mostrando que a parcela do território brasileiro afetada pela seca passou de 67% para 75% entre agosto e setembro.",
+    "fontes": [
+     {
+      "titulo": "Sob efeitos do El Niño, Pernambuco decreta emergência por seca extrema em 90 municípios",
+      "veiculo": "Exame",
+      "url": "https://exame.com/esg/sob-efeitos-do-el-nino-pernambuco-decreta-emergencia-por-seca-extrema-em-90-municipios/",
+      "visto_em": "2026-12-29T17:00:07-03:00"
+     }
+    ]
+   },
+   {
     "data": "2026-12-29T17:44:49+00:00",
     "titulo": "Represa Euclides Morelli: esvaziamento causa rachaduras no solo e gera alerta ambiental em Santa Cruz; entenda os danos ao ecossistema",
     "resumo": "A ANA é citada em manual técnico de segurança de barragens que aponta o rebaixamento rápido como causa de redução da resistência do terreno e de escorregamentos nas encostas.",
@@ -25395,6 +25487,12 @@
       "veiculo": "Portal Caparaó",
       "url": "https://portalcaparao.com.br/2026/12/mpmg-pede-bloqueio-de-r-1-milhao-de-empresas-apos-derramamento-de-produto-toxico-em-lajinha/",
       "visto_em": "2026-12-19T07:00:07-03:00"
+     },
+     {
+      "titulo": "MPMG pede bloqueio de R$ 1 milhão após derramamento de produto tóxico em Lajinha",
+      "veiculo": "RCWTV",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNjYzX0VxeDVLdURZVWJOeEctbTNzSDZvdGJTYkpKd3Y4UnZKeUtIZkJNLW1vemRtX0F4Z0lkWWpmN3BQX2hRLXFZUmJ2UGw0OTFhdG5tRE1UOUlMdWlpTFF4Q2kyVGpvZmtITHBSR3VCOUlFZWY4cmxPbm1VOUFKaDN1amFrME1tMEJGeUxGUURkYjc1dGtXV0xsTW5BR2U3S2RvWk1adlpQNjNVa2FN?oc=5",
+      "visto_em": "2026-12-29T17:00:07-03:00"
      }
     ]
    },
@@ -26809,46 +26907,46 @@
   ]
  },
  "contagem": {
-  "publicados": 162,
+  "publicados": 163,
   "em_acompanhamento": 20,
   "aguardando": 39
  },
  "rodada": {
-  "ultima_rodada": "2026-12-29T16:30:06-03:00",
+  "ultima_rodada": "2026-12-29T17:00:07-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 97,
+   "itens_brutos": 100,
    "itens_unicos": 77,
    "completa": true,
-   "novos": 22,
-   "descartes_filtro": 5
+   "novos": 26,
+   "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 22,
-   "passaram_passo1": 13,
-   "lidas_passo2": 13,
-   "eventos_extraidos": 9,
-   "eventos_decididos": 2,
-   "fora_do_lote": 1,
-   "espera_lote_s": 624,
+   "na_fila": 26,
+   "passaram_passo1": 16,
+   "lidas_passo2": 16,
+   "eventos_extraidos": 14,
+   "eventos_decididos": 5,
+   "fora_do_lote": 5,
+   "espera_lote_s": 664,
    "pendentes": 0,
-   "ana_na_midia": 0,
+   "ana_na_midia": 1,
    "caso": 0,
-   "custo_rodada_usd": 0.035498,
-   "chamadas": 17,
+   "custo_rodada_usd": 0.041461,
+   "chamadas": 23,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.006737,
-    "claude-sonnet-5-5": 0.028761
+    "claude-haiku-5-5": 0.009403,
+    "claude-sonnet-5-5": 0.032058
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.4691,
-  "mes_usd": 28.0341,
+  "hoje_usd": 0.5105,
+  "mes_usd": 28.0756,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
