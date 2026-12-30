@@ -876,23 +876,23 @@
   "corpo_hidrico": "Rio Jacuí",
   "data_evento": "2026-12-30",
   "indicadores": {
-   "mortes": 0,
+   "mortes": 1,
    "desaparecidos": 0,
    "desabrigados_ou_desalojados": 0,
    "decreto": "nenhum",
    "rompimento_de_barragem": false,
    "risco_de_rompimento": false,
    "evacuacao": false,
-   "cota": "inundacao",
+   "cota": "nao_informada",
    "abastecimento_interrompido": false,
    "alerta": "nenhum"
   },
   "gravidade": 3,
   "urgencia": "imediata",
-  "resumo": "O Rio Jacuí chegou à cota de inundação de 7 m no Passo São Lourenço, em Cachoeira do Sul, e subiu para 7,06 m às 11h de 30/12, com nível em elevação, segundo o SGB. A Defesa Civil Municipal monitora o rio e avalia remover famílias ribeirinhas se ele subir mais.",
-  "titulo": "Rio Jacuí atinge a cota de inundação no Passo São Lourenço, em Cachoeira do Sul (RS)",
+  "resumo": "O Rio Jacuí atingiu a cota de inundação de 7 m no Passo São Lourenço, em Cachoeira do Sul, e seguia em elevação. A Defesa Civil estadual emitiu alerta vermelho, com risco muito alto de inundação, válido até as 10h30 de 31/12.",
+  "titulo": "Rio Jacuí atinge cota de inundação e Cachoeira do Sul recebe alerta vermelho",
   "primeiro_visto_em": "2026-12-30T12:00:07-03:00",
-  "atualizado_em": "2026-12-30T15:34:02-03:00",
+  "atualizado_em": "2026-12-30T19:04:28-03:00",
   "fontes": [
    {
     "id": "8e589969a518",
@@ -926,14 +926,25 @@
     "visto_em": "2026-12-30T15:30:06-03:00",
     "evidencia": "A Defesa Civil recomenda atenção redobrada aos moradores de áreas ribeirinhas e de locais historicamente atingidos por inundações.",
     "tem_texto": true
+   },
+   {
+    "id": "8f6d84ea2fee",
+    "titulo": "Mulher morre após queda da cobertura de galpão em Cachoeira do Sul",
+    "veiculo": "Agora RS",
+    "site": "https://agorars.com",
+    "url": "https://agorars.com/rs/central/mulher-morre-queda-cobertura-galpao-cachoeira-do-sul/",
+    "publicado_rss": "2026-12-30T21:25:26+00:00",
+    "visto_em": "2026-12-30T19:00:08-03:00",
+    "evidencia": "Uma mulher de 46 anos morreu e três irmãs ficaram feridas após a cobertura de um galpão cair sobre elas nesta quarta-feira (30), em Cachoeira do Sul, na região Central do RS.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-30T12:35:49-03:00",
+   "em": "2026-12-30T19:05:17-03:00",
    "publicar": true,
-   "motivo": "Os textos sustentam fato real e atual: em 30/12 o Jacuí atingiu a cota de inundação (7 m) no Passo São Lourenço, em Cachoeira do Sul, segundo medições do SGB, e continua subindo. Não há desalojados, decreto nem evacuação; a Defesa Civil só monitora, então a gravidade fica em 3, abaixo dos 4 do primeiro leitor. Outra notícia diz que o rio ainda está 70 cm abaixo da cota de inundação no município, mas a divergência decorre de estações de medição diferentes. Não é o mesmo evento de nenhum item da lista.",
-   "gravidade_primeiro_leitor": 4
+   "motivo": "Os textos sustentam cheia real em curso: o Jacuí atingiu a cota de inundação (7 m) no Passo São Lourenço em 30/12 segundo o SGB, e a Defesa Civil estadual emitiu alerta vermelho (risco muito alto) para Cachoeira do Sul. A ficha do primeiro leitor trata de uma morte por temporal e galpão, que não consta nas notícias; a gravidade 5 não se sustenta. Sem desalojados, decreto ou evacuação, é alerta oficial localizado com rio na cota de inundação: gravidade 3. Evento distinto dos já publicados.",
+   "gravidade_primeiro_leitor": 5
   }
  },
  {
@@ -1995,6 +2006,110 @@
    "em": "2026-12-30T18:35:06-03:00",
    "publicar": true,
    "motivo": "O texto sustenta fato real e atual: a represa do Jaguari (SP) está a cerca de 102% do volume útil e libera água pelo vertedouro desde 20/12, sem registro desde 2024. Em 26/12 duas motos aquáticas foram arrastadas ao vertedouro e duas pessoas ficaram feridas. Não há notícia de impacto a jusante, evacuação ou risco de rompimento, e o vertimento é consequência normal das chuvas da temporada. Gravidade 3, e não 4, por falta de impacto relevante. Urgência passa a 'dias' porque o vertimento segue em curso, sem evidência de emergência nas próximas 24 h. Nenhum evento publicado trata desta represa.",
+   "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "ef7c140aed4d",
+  "chave": "agua|4311403",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Lajeado",
+  "uf": "RS",
+  "cod_ibge": "4311403",
+  "lat": -29.4435,
+  "lon": -52.0073,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-30",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "Temporal no Vale do Taquari em 30/12 derrubou uma árvore e deixou sem energia a principal subestação de tratamento de água da Corsan em Lajeado, sem previsão de normalização. A Corsan diz que, além de Lajeado, outros cinco municípios podem ter desabastecimento.",
+  "titulo": "Queda de árvore deixa estação de tratamento da Corsan sem energia em Lajeado (RS)",
+  "primeiro_visto_em": "2026-12-30T19:00:08-03:00",
+  "atualizado_em": "2026-12-30T19:04:55-03:00",
+  "fontes": [
+   {
+    "id": "e639197a534b",
+    "titulo": "Queda de árvore deixa estação de tratamento da Corsan sem energia em Lajeado",
+    "veiculo": "Rádio Independente",
+    "site": "https://www.independente.com.br",
+    "url": "https://www.independente.com.br/artigo/queda-de-arvore-deixa-estacao-de-tratamento-da-corsan-sem-energia-em-lajeado",
+    "publicado_rss": "2026-12-30T21:28:14+00:00",
+    "visto_em": "2026-12-30T19:00:08-03:00",
+    "evidencia": "Com isso, moradores atendidos pela companhia devem enfrentar problemas no abastecimento de água nas próximas horas.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-30T19:06:41-03:00",
+   "publicar": true,
+   "motivo": "Fato real e atual (30/12): queda de árvore em temporal deixou sem energia a principal estação de tratamento da Corsan em Lajeado (RS), com desabastecimento esperado nas próximas horas em Lajeado e outros cinco municípios. Impacto de abastecimento não pontual; porém o texto fala em risco, sem confirmar falta de água generalizada, então gravidade 3. Não é o mesmo evento de nenhum publicado.",
+   "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "71dbf47b5005",
+  "chave": "agua|3516200",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Franca",
+  "uf": "SP",
+  "cod_ibge": "3516200",
+  "lat": -20.5552,
+  "lon": -47.3811,
+  "localizacao": "município",
+  "corpo_hidrico": "Rio Canoas",
+  "data_evento": "2026-12-30",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "A Sabesp informou que o abastecimento em Franca está em recuperação em 30/12, após manutenção emergencial no sistema elétrico da captação do Rio Canoas. Foram afetados bairros da zona alta, e a normalização deve ocorrer de forma gradual ao longo da noite.",
+  "titulo": "Falta de água atinge bairros da zona alta de Franca (SP) após falha na captação do Rio Canoas",
+  "primeiro_visto_em": "2026-12-30T19:00:08-03:00",
+  "atualizado_em": "2026-12-30T19:05:11-03:00",
+  "fontes": [
+   {
+    "id": "56661afd5dba",
+    "titulo": "Sabesp diz que abastecimento está voltando ao normal, depois de reparos na captação do Rio Canoas",
+    "veiculo": "Jornal da Franca",
+    "site": "https://www.jornaldafranca.com.br",
+    "url": "https://www.jornaldafranca.com.br/sabesp-faz-reparo-eletrico-na-captacao-do-rio-canoas-mas-abastecimento-esta-voltando-ao-normal/",
+    "publicado_rss": "2026-12-30T21:38:14+00:00",
+    "visto_em": "2026-12-30T19:00:08-03:00",
+    "evidencia": "Foram afetados bairros da zona alta da cidade, nas regiões do Recreio Campo Belo, Vila Santa Terezinha, Parque Moema, Chico Júlio, Pinhais, Dom Pedro, Horto, Leporace, City Petrópolis e adjacências.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-30T19:06:41-03:00",
+   "publicar": true,
+   "motivo": "Falta de água em vários bairros da zona alta de Franca (SP) em 30/12, causada por falha elétrica na captação do Rio Canoas, com normalização gradual prevista para a noite. O evento é real, atual e no Brasil, e afeta bairros inteiros. Não é igual a nenhum evento já publicado, pois nenhum trata de Franca. O impacto é local e já em recuperação, por isso gravidade 3.",
    "gravidade_primeiro_leitor": 3
   }
  }
