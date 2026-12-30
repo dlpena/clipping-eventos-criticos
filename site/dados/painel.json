@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T16:05:08-03:00",
+ "gerado_em": "2026-12-30T16:35:04-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7478,6 +7478,63 @@
    ]
   },
   {
+   "id": "64ff54946c9e",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "MS tem 44 municípios em emergência e 976 pessoas fora de casa após enchentes",
+   "resumo": "Segundo a Defesa Civil, 44 municípios de Mato Grosso do Sul decretaram emergência ou calamidade, e 976 pessoas estão fora de casa (300 em abrigos e 676 desalojadas). Há 36 pontos de interdição em rodovias, e um ciclone extratropical traz previsão de novos temporais em 28/12.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": null,
+   "uf": "MS",
+   "cod_ibge": null,
+   "lat": -21.1878,
+   "lon": -54.4729,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "rios Alto Paraguai e Paraná",
+   "data_evento": "2026-12-28",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 976,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-28T12:00:06-03:00",
+   "atualizado_em": "2026-12-30T16:35:04-03:00",
+   "outros_locais": [
+    "Campo Grande"
+   ],
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Campanhas de doação mobilizam MS em apoio às vítimas das enchentes",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/cidades/interior/campanhas-de-doacao-mobilizam-ms-em-apoio-as-vitimas-das-enchentes",
+     "publicado_rss": "2026-12-30T18:24:00+00:00",
+     "visto_em": "2026-12-30T16:30:07-03:00",
+     "evidencia": "Em Mato Grosso do Sul, 43 dos 79 municípios decretaram situação de emergência."
+    },
+    {
+     "titulo": "Novo ciclone mantém MS sob risco de temporais e preocupa áreas atingidas por enchentes",
+     "veiculo": "Notícias Agrícolas",
+     "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/433588-novo-ciclone-mantem-ms-sob-risco-de-temporais-e-preocupa-areas-atingidas-por-enchentes.html",
+     "publicado_rss": "2026-12-28T14:26:48+00:00",
+     "visto_em": "2026-12-28T12:00:06-03:00",
+     "evidencia": "Há 976 pessoas fora de suas residências, sendo 300 acolhidas em abrigos e outras 676 desalojadas."
+    }
+   ]
+  },
+  {
    "id": "b598bd54d764",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -7506,14 +7563,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-30T09:30:07-03:00",
-   "atualizado_em": "2026-12-30T16:03:33-03:00",
+   "atualizado_em": "2026-12-30T16:34:17-03:00",
    "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
+   "n_fontes": 4,
+   "n_veiculos": 4,
    "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
+   "com_evidencia": 4,
+   "com_texto": 4,
    "fontes": [
+    {
+     "titulo": "Avaria em tubo da Sabesp causou vazamento que afetou cidades da Grande SP",
+     "veiculo": "GazetaWeb",
+     "url": "https://www.gazetaweb.com/noticias/brasil/avaria-em-tubo-da-sabesp-causou-vazamento-que-afetou-cidades-da-grande-sp-968354",
+     "publicado_rss": "2026-12-30T19:06:07+00:00",
+     "visto_em": "2026-12-30T16:30:07-03:00",
+     "evidencia": "A ocorrência afeta o abastecimento nos municípios de Carapicuíba, Jandira e Itapevi e, parcialmente, em Cotia, Barueri, Santana de Parnaíba e Pirapora do Bom Jesus."
+    },
     {
      "titulo": "Falta de água e lixo na rua: os transtornos em SP antes da virada de ano",
      "veiculo": "Metrópoles",
@@ -7537,6 +7602,381 @@
      "publicado_rss": "2026-12-30T12:12:39+00:00",
      "visto_em": "2026-12-30T09:30:07-03:00",
      "evidencia": "Por causa da parada necessária para o conserto, o abastecimento segue comprometido em Carapicuíba, Jandira e Itapevi."
+    }
+   ]
+  },
+  {
+   "id": "333d74eec339",
+   "secao": "desastres",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Quaraí passa da cota de inundação e desaloja moradores em Quaraí (RS)",
+   "resumo": "O Rio Quaraí chegou a 11,45 m na sexta-feira (25), acima da cota de inundação, e seguia subindo. A Defesa Civil estima ao menos 200 pessoas fora de casa, com possível chegada a 400 afetados, e há abrigos montados no município.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Quaraí",
+   "uf": "RS",
+   "cod_ibge": "4315305",
+   "lat": -30.2795,
+   "lon": -56.153,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Quaraí",
+   "data_evento": "2026-12-24",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 1,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": true,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-25T15:00:07-03:00",
+   "atualizado_em": "2026-12-30T16:33:39-03:00",
+   "outros_locais": [],
+   "n_fontes": 42,
+   "n_veiculos": 28,
+   "fonte_unica": false,
+   "com_evidencia": 42,
+   "com_texto": 42,
+   "fontes": [
+    {
+     "titulo": "Defesa Civil eleva risco de inundação em Quaraí para muito alto e mantém alerta em Cachoeira do Sul",
+     "veiculo": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/cidades/2026/12/30/1056415-defesa-civil-eleva-risco-de-inundacao-em-quarai-para-muito-alto-e-mantem-alerta-em-cachoeira-do-sul",
+     "publicado_rss": "2026-12-30T19:04:31+00:00",
+     "visto_em": "2026-12-30T16:30:07-03:00",
+     "evidencia": "A Defesa Civil do Rio Grande do Sul elevou para muito alto o risco de inundação em Quaraí na tarde desta quarta-feira (30)."
+    },
+    {
+     "titulo": "Após atingir 13,66 metros, Rio Quaraí recua, mas enchentes ainda preocupam municípios do RS",
+     "veiculo": "Leouve",
+     "url": "https://leouve.com.br/plantao/eventos-climaticos/apos-atingir-1366-metros-rio-quarai-recua-mas-enchentes-ainda-preocupam-municipios-do-rs/",
+     "publicado_rss": "2026-12-29T14:30:00+00:00",
+     "visto_em": "2026-12-29T12:00:06-03:00",
+     "evidencia": "Mesmo com a redução, a prefeitura mantém as ações de assistência à população e decretou situação de emergência Nível II."
+    },
+    {
+     "titulo": "Cheia do Rio Quaraí atinge mais de 200 residências e obriga mais de 950 pessoas a sair de casa",
+     "veiculo": "Studio TV",
+     "url": "https://www.studio.tv.br/2026/12/cheia-do-rio-quarai-atinge-mais-de-200-residencias-e-obriga-mais-de-950-pessoas-a-sair-de-casa/",
+     "publicado_rss": "2026-12-29T11:45:24+00:00",
+     "visto_em": "2026-12-29T09:00:07-03:00",
+     "evidencia": "A cheia do Rio Quaraí atingiu mais de 200 residências no município da Fronteira Oeste gaúcha."
+    },
+    {
+     "titulo": "Rio Grande do Sul entra na reta final de ano com enchentes em diversos municípios",
+     "veiculo": "Jornal O Sul",
+     "url": "https://www.osul.com.br/rio-grande-do-sul-entra-em-reta-final-de-ano-com-enchentes-em-diversos-municipios/",
+     "publicado_rss": "2026-12-29T02:29:29+00:00",
+     "visto_em": "2026-12-29T07:00:08-03:00",
+     "evidencia": "a prefeitura decretou situação de emergência Nível II e mobilizou equipes para atender a população."
+    },
+    {
+     "titulo": "Temporal causa enchentes e deixa milhares desalojados no Rio Grande do Sul",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/28/fim-de-ano-com-enchente-no-rio-grande-do-sul-veja-a-situacao-por-cidades/",
+     "publicado_rss": "2026-12-28T22:58:58+00:00",
+     "visto_em": "2026-12-28T20:00:07-03:00",
+     "evidencia": "Em Quaraí, a prefeitura decretou situação de emergência após a inundação atingir múltiplos bairros e forçar a saída de cerca de mil pessoas de suas residências."
+    },
+    {
+     "titulo": "Fim de ano com enchente no Rio Grande do Sul; veja a situação por cidades",
+     "veiculo": "MetSul Meteorologia",
+     "url": "https://metsul.com/2026-12-28-enchente-chuva-rs/",
+     "publicado_rss": "2026-12-28T16:18:10+00:00",
+     "visto_em": "2026-12-28T13:30:06-03:00",
+     "evidencia": "obrigou aproximadamente mil moradores a deixar suas casas"
+    },
+    {
+     "titulo": "Enchente em Quaraí: mobilização, solidariedade e trabalho continuam",
+     "veiculo": "Jornal O Sul",
+     "url": "https://www.osul.com.br/enchente-em-quarai-mobilizacao-solidariedade-e-trabalho-continuam/",
+     "publicado_rss": "2026-12-28T16:14:35+00:00",
+     "visto_em": "2026-12-28T13:30:06-03:00",
+     "evidencia": "Até o momento, em torno de mil pessoas precisaram deixar suas casas, a grande maioria buscando acolhimento na residência de familiares e amigos."
+    },
+    {
+     "titulo": "Rio Quaraí começa a recuar na Fronteira Oeste",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/rio-quarai-comeca-a-recuar-na-fronteira-oeste-1.1776279",
+     "publicado_rss": "2026-12-28T15:44:09+00:00",
+     "visto_em": "2026-12-28T13:00:06-03:00",
+     "evidencia": "Apesar da diminuição, a situação continua sendo de inundação, com mais de 800 pessoas desalojadas e mais de 150 desabrigadas."
+    },
+    {
+     "titulo": "Rio Grande do Sul tem quatro cidades em alerta de alto risco de inundações",
+     "veiculo": "Portal Tela",
+     "url": "https://www.portaltela.com/brasil/2026/12/28/rio-grande-do-sul-tem-quatro-cidades-em-alerta-de-alto-risco-de-inundacoes/",
+     "publicado_rss": "2026-12-28T14:59:24+00:00",
+     "visto_em": "2026-12-28T12:30:07-03:00",
+     "evidencia": "Quatro cidades do Rio Grande do Sul estão em alerta de nível alto para risco hidrológico na manhã desta segunda-feira (28)."
+    },
+    {
+     "titulo": "Enchentes atingem Quaraí, deixam 230 casas alagadas e obstruem três vias",
+     "veiculo": "Terra",
+     "url": "https://www.terra.com.br/noticias/previsao-do-tempo/enchentes-atingem-quarai-deixam-230-casas-alagadas-e-obstruem-tres-vias,967263376cdbe3020cb6bc2946038a7fe19p2z6t.html",
+     "publicado_rss": "2026-12-28T13:30:00+00:00",
+     "visto_em": "2026-12-28T11:00:07-03:00",
+     "evidencia": "Até o momento, 230 casas foram atingidas pela água e três vias locais estão obstruídas, dificultando a circulação na região."
+    },
+    {
+     "titulo": "Cheias obrigam mais de mil pessoas a deixar suas casas em Quaraí e Alegrete",
+     "veiculo": "Studio TV",
+     "url": "https://www.studio.tv.br/2026/12/cheias-obrigam-mais-de-mil-pessoas-a-deixar-suas-casas-em-quarai-e-alegrete/",
+     "publicado_rss": "2026-12-28T12:11:33+00:00",
+     "visto_em": "2026-12-28T09:30:07-03:00",
+     "evidencia": "A prefeitura decretou situação de emergência e disponibilizou pelo menos três locais de acolhimento."
+    },
+    {
+     "titulo": "Em meio à dor de uma cidade inundada, gestos de amor salvam animais em Quaraí",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/em-meio-a-dor-de-uma-cidade-inundada-gestos-de-amor-salvam-animais-em-quarai/",
+     "publicado_rss": "2026-12-27T16:57:10+00:00",
+     "visto_em": "2026-12-27T14:00:07-03:00",
+     "evidencia": "O município decretou situação de emergência de nível II e contabiliza:"
+    },
+    {
+     "titulo": "Enchente deixa mais de mil fora de casa",
+     "veiculo": "Sou Agro",
+     "url": "https://souagro.net/noticia/2026/12/enchente-deixa-mais-de-mil-fora-de-casa/",
+     "publicado_rss": "2026-12-27T15:33:09+00:00",
+     "visto_em": "2026-12-27T13:00:06-03:00",
+     "evidencia": "Com o nível das águas acima dos 13 metros, tanto em Quaraí, no Rio Grande do Sul, quanto em Artigas, no território uruguaio, mais de 1600 pessoas precisaram deixar suas casas."
+    },
+    {
+     "titulo": "Inundação do Rio Quaraí deixa 1 mil moradores fora de casa e prefeitura decreta situação de emergência",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/inundacao-do-rio-quarai-deixa-1-mil-moradores-fora-de-casa-e-prefeitura-decreta-situacao-de-emergencia-1.1776000",
+     "publicado_rss": "2026-12-27T14:54:31+00:00",
+     "visto_em": "2026-12-27T12:00:06-03:00",
+     "evidencia": "Cerca de mil pessoas precisaram deixar suas casas no município de Quaraí, a grande maioria buscando acolhimento na residência de familiares e amigos, em decorrência da cheia do Rio Quaraí que, na manhã deste domingo, atingiu a marca de 13,42m."
+    },
+    {
+     "titulo": "Rio Quaraí supera 13 metros e 1.600 pessoas saem de casa entre Brasil e Uruguai",
+     "veiculo": "Diário do Litoral",
+     "url": "https://www.diariodolitoral.com.br/brasil/rio-quarai-supera-13-metros-e-1-600-pessoas-saem-de-casa-entre-brasil-e-uruguai/",
+     "publicado_rss": "2026-12-27T13:09:00+00:00",
+     "visto_em": "2026-12-27T10:30:06-03:00",
+     "evidencia": "O prefeito de Quaraí, Jéferson da Silva Pires, decretou situação de emergência nível II nas áreas atingidas pela inundação."
+    },
+    {
+     "titulo": "Mais de 60 mil clientes passaram a noite sem luz no Rio Grande do Sul",
+     "veiculo": "Acontece no RS",
+     "url": "https://www.acontecenors.com.br/noticia/236245/mais-de-60-mil-clientes-passaram-a-noite-sem-luz-no-rio-grande-do-sul",
+     "publicado_rss": "2026-12-27T13:12:23+00:00",
+     "visto_em": "2026-12-27T10:30:06-03:00",
+     "evidencia": "a cheia do Rio Quaraí obrigou cerca de mil pessoas a deixar as casas em Quaraí"
+    },
+    {
+     "titulo": "Quaraí decreta situação de emergência com rio a 13,66 metros e 920 pessoas fora de casa",
+     "veiculo": "Porto Alegre 24 Horas",
+     "url": "https://poa24horas.com.br/rio-grande-do-sul/2026/12/quarai-decreta-situacao-de-emergencia-com-rio-a-1366-metros-e-920-pessoas-fora-de-casa/",
+     "publicado_rss": "2026-12-27T13:00:24+00:00",
+     "visto_em": "2026-12-27T10:30:06-03:00",
+     "evidencia": "No boletim divulgado pela Defesa Civil municipal às 12h30 de sábado, eram 120 pessoas desabrigadas, acolhidas em abrigos públicos, e outras 800 desalojadas, na casa de familiares — 920 pessoas fora de casa apenas no lado brasileiro."
+    },
+    {
+     "titulo": "Por que a cheia do Rio Quaraí é a maior em 11 anos na fronteira do RS",
+     "veiculo": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/rs/quarai/infra/noticia/2026/12/27/por-que-cheia-rio-quarai-maior-11-anos-fronteira-rs",
+     "publicado_rss": "2026-12-27T10:09:38+00:00",
+     "visto_em": "2026-12-27T08:00:06-03:00",
+     "evidencia": "Quaraí tem 120 pessoas desabrigadas e 800 desalojadas, com cerca de 1.820 afetados no município."
+    },
+    {
+     "titulo": "Fronteira Hoje | Cheia se agrava em Quaraí e Artigas e mais de 1,6 mil pessoas deixam suas casas",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/fronteira-hoje-cheia-se-agrava-em-quarai-e-artigas-e-mais-de-16-mil-pessoas-deixam-suas-casas/",
+     "publicado_rss": "2026-12-27T02:02:56+00:00",
+     "visto_em": "2026-12-26T23:30:07-03:00",
+     "evidencia": "Às 17h deste sábado, o nível das águas atingiu 13,66 metros no lado brasileiro, aproximando-se dos 14 metros registrados na grande enchente de 2001."
+    },
+    {
+     "titulo": "Cheia do Rio Quaraí deixa cerca de mil pessoas fora de casa; 120 estão em abrigos",
+     "veiculo": "PIRANOT",
+     "url": "https://www.piranot.com.br/2026/12/26/noticias/meio-ambiente/temporais-rs-segunda-morte-passo-fundo/",
+     "publicado_rss": "2026-12-27T01:49:45+00:00",
+     "visto_em": "2026-12-26T23:00:07-03:00",
+     "evidencia": "No mesmo dia, a cheia do Rio Quaraí já tirava cerca de mil pessoas de casa, e mais de 60 mil clientes continuavam sem luz no estado."
+    },
+    {
+     "titulo": "Rio sobe e deixa mais de 1.600 pessoas fora de casa na fronteira entre RS e Uruguai",
+     "veiculo": "Jornal de Gramado",
+     "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/rio-sobe-e-deixa-mais-de-1-600-pessoas-fora-de-casa-na-fronteira-entre-rs-e-uruguai/",
+     "publicado_rss": "2026-12-27T00:30:31+00:00",
+     "visto_em": "2026-12-26T22:00:06-03:00",
+     "evidencia": "Mais de 1.600 pessoas precisaram deixar as casas após uma enchente neste sábado (26), na fronteira entre o Rio Grande do Sul e o Uruguai."
+    },
+    {
+     "titulo": "Rios passam da cota de inundação em Quaraí, Alegrete e Dom Pedrito",
+     "veiculo": "Agora RS",
+     "url": "https://agorars.com/agora-no-tempo/rios-cota-inundacao-quarai-alegrete-dom-pedrito/",
+     "publicado_rss": "2026-12-27T00:21:31+00:00",
+     "visto_em": "2026-12-26T22:00:06-03:00",
+     "evidencia": "Os rios Quaraí, Ibirapuitã e Santa Maria estão acima da cota de inundação em três cidades do Rio Grande do Sul."
+    },
+    {
+     "titulo": "Passa de 60 mil o número de clientes sem energia elétrica no Rio Grande do Sul",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/passa-de-60-mil-o-numero-de-clientes-sem-energia-eletrica-no-rio-grande-do-sul.ghtml",
+     "publicado_rss": "2026-12-27T00:51:34+00:00",
+     "visto_em": "2026-12-26T22:00:06-03:00",
+     "evidencia": "Em Quaraí, a cheia do Rio Quaraí obrigou cerca de mil pessoas a deixar as casas; 120 moradores estão em abrigos montados pela prefeitura."
+    },
+    {
+     "titulo": "Enchente do Rio Quaraí deixa mais de 1,6 mil pessoas fora de casa no RS",
+     "veiculo": "Leouve",
+     "url": "https://leouve.com.br/plantao/eventos-climaticos/enchente-do-rio-quarai-deixa-mais-de-16-mil-pessoas-fora-de-casa-no-rs/",
+     "publicado_rss": "2026-12-27T00:00:00+00:00",
+     "visto_em": "2026-12-26T21:00:07-03:00",
+     "evidencia": "Conforme boletim divulgado pela Defesa Civil municipal às 12h30 deste sábado, 120 pessoas estavam desabrigadas e outras 800 desalojadas."
+    },
+    {
+     "titulo": "Defesa Civil gaúcha aponta risco de inundação na Fronteira Oeste; saiba quais áreas poderão ser afetadas",
+     "veiculo": "www.abcmais.com",
+     "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/defesa-civil-gaucha-aponta-risco-de-inundacao-na-fronteira-oeste-saiba-quais-areas-poderao-ser-afetadas/",
+     "publicado_rss": "2026-12-26T23:19:42+00:00",
+     "visto_em": "2026-12-26T20:30:06-03:00",
+     "evidencia": "O alerta vermelho indicado pelo órgão estadual pode afetar municípios das regiões da Campanha e fronteira Oeste."
+    },
+    {
+     "titulo": "Rios transbordam em Quaraí e Dom Pedrito, no RS",
+     "veiculo": "News Rondônia",
+     "url": "https://newsrondonia.com.br/brasil/2026/12/26/rios-transbordam-quarai-dom-pedrito-rs/",
+     "publicado_rss": "2026-12-26T21:24:44+00:00",
+     "visto_em": "2026-12-26T18:30:07-03:00",
+     "evidencia": "Os rios Quaraí e Santa Maria transbordaram em Quaraí e Dom Pedrito, respectivamente, segundo boletim do Cemaden deste sábado (26)."
+    },
+    {
+     "titulo": "Temporais devastam 51 cidades no RS: 21 mil afetados e 131 mil sem luz",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/temporais-51-cidades-rs-21-mil-afetados-131-mil-sem-luz/",
+     "publicado_rss": "2026-12-26T21:00:00+00:00",
+     "visto_em": "2026-12-26T18:30:07-03:00",
+     "evidencia": "O rio que dá nome à cidade chegou a 11,45 metros, bem acima da cota de inundação, de 9 metros, depois de mais de 300 milímetros de chuva na semana."
+    },
+    {
+     "titulo": "Centro de Monitoramento da Defesa Civil do Estado atualiza as condições hidrológicas para os próximos dias no RS",
+     "veiculo": "Defesa Civil do Rio Grande do Sul",
+     "url": "https://www.defesacivil.rs.gov.br/centro-de-monitoramento-da-defesa-civil-do-estado-atualiza-as-condicoes-hidrologicas-para-os-proximos-dias-no-rs",
+     "publicado_rss": "2026-12-26T21:19:57+00:00",
+     "visto_em": "2026-12-26T18:30:07-03:00",
+     "evidencia": "O status é de alerta VERMELHO de INUNDAÇÃO dos rios Quaraí (em Quaraí) e Santa Maria (em Dom Pedrito)"
+    },
+    {
+     "titulo": "Piora a enchente na fronteira com mais de mil fora de casa",
+     "veiculo": "MetSul Meteorologia",
+     "url": "https://metsul.com/2026-12-26-enchente-artigas-quarai/",
+     "publicado_rss": "2026-12-26T20:42:05+00:00",
+     "visto_em": "2026-12-26T18:00:06-03:00",
+     "evidencia": "Com o nível das águas acima dos 13 metros, tanto em Quaraí, no Rio Grande do Sul, quanto em Artigas, no território uruguaio, mais de 1600 pessoas precisaram deixar suas casas."
+    },
+    {
+     "titulo": "Enchente agrava situação em Quaraí e restringe entrada no município",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/enchente-agrava-situacao-em-quarai-e-restringe-entrada-no-municipio/",
+     "publicado_rss": "2026-12-26T19:38:30+00:00",
+     "visto_em": "2026-12-26T17:00:07-03:00",
+     "evidencia": "Informações anteriores da Defesa Civil municipal apontavam que pelo menos 200 pessoas precisaram deixar suas residências em decorrência do avanço das águas."
+    },
+    {
+     "titulo": "Chuva deixa centenas atingidas por inundação no RS",
+     "veiculo": "SpaceMoney",
+     "url": "https://www.spacemoney.com.br/noticias/inundacao-rio-quarai-rs/",
+     "publicado_rss": "2026-12-26T19:07:00+00:00",
+     "visto_em": "2026-12-26T16:30:06-03:00",
+     "evidencia": "Centenas de pessoas foram atingidas pela inundação do Rio Quaraí, no Rio Grande do Sul, após um grande volume de chuva atingir cidades da região central e da fronteira gaúcha."
+    },
+    {
+     "titulo": "Acumulado de chuva supera 300 mm em Quaraí; rios transbordam no RS",
+     "veiculo": "Jornal SERRANOSSA",
+     "url": "https://serranossa.com.br/chuvas-rs-rios-transbordam-quarai-dom-pedrito/",
+     "publicado_rss": "2026-12-26T16:51:58+00:00",
+     "visto_em": "2026-12-26T14:00:06-03:00",
+     "evidencia": "Em Rosário do Sul, uma pessoa morreu."
+    },
+    {
+     "titulo": "Cheias avançam na Fronteira Oeste, Rio Quaraí supera em quatro metros a cota de inundação e Ibirapuitã segue subindo",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/cheias-avancam-na-fronteira-oeste-rio-quarai-supera-em-quatro-metros-a-cota-de-inundacao-e-ibirapuita-segue-subindo/",
+     "publicado_rss": "2026-12-26T16:34:54+00:00",
+     "visto_em": "2026-12-26T14:00:06-03:00",
+     "evidencia": "Pelo menos 200 pessoas precisaram deixar suas residências."
+    },
+    {
+     "titulo": "Cheia do Rio Quaraí desaloja 200 pessoas e RS espera mais chuva no sábado",
+     "veiculo": "O Cafezinho",
+     "url": "https://www.ocafezinho.com/2026-12-26/cheia-do-rio-quarai-desaloja-200-pessoas-e-rs-espera-mais-chuva-no-sabado/",
+     "publicado_rss": "2026-12-26T12:10:00+00:00",
+     "visto_em": "2026-12-26T09:30:06-03:00",
+     "evidencia": "Pelo menos 200 moradores de Quaraí, no oeste gaúcho, tiveram de sair de casa depois que o Rio Quaraí subiu a 11,45 metros, 2,45 metros acima da cota de inundação de 9 metros"
+    },
+    {
+     "titulo": "Rondas da Fronteira: enchentes, estragos e fatos que movimentam a região neste sábado",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/rondas-da-fronteira-enchentes-estragos-e-fatos-que-movimentam-a-regiao-neste-sabado/",
+     "publicado_rss": "2026-12-26T12:16:53+00:00",
+     "visto_em": "2026-12-26T09:30:06-03:00",
+     "evidencia": "Na tarde de Natal, o rio que leva o nome da cidade atingiu 11,45 metros, obrigando moradores a deixarem suas residências."
+    },
+    {
+     "titulo": "Defesa Civil alerta para risco muito alto de inundação em Quaraí",
+     "veiculo": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/cidades/2026/12/26/1053193-defesa-civil-alerta-para-risco-muito-alto-de-inundacao-em-quarai",
+     "publicado_rss": "2026-12-26T11:08:00+00:00",
+     "visto_em": "2026-12-26T08:30:07-03:00",
+     "evidencia": "A Defesa Civil do Rio Grande do Sul mantém neste sábado (26) um aviso de risco muito alto de inundação do rio Quaraí no município de mesmo nome, na fronteira com o Uruguai."
+    },
+    {
+     "titulo": "Último fim de semana do ano será marcado por calor e risco de enchentes",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/ultimo-fim-de-semana-do-ano-sera-marcado-por-calor-extremo-e-risco-de-enchentes",
+     "publicado_rss": "2026-12-26T07:30:00+00:00",
+     "visto_em": "2026-12-26T07:00:07-03:00",
+     "evidencia": "No Rio Grande do Sul, o rio Quaraí está com risco muito alto de inundação."
+    },
+    {
+     "titulo": "Chuvas de 300 mm causam enchentes e desalojam moradores no RS",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/25/rio-grande-do-sul-enfrenta-enchente-apos-chuva-de-300-mm/",
+     "publicado_rss": "2026-12-25T22:41:34+00:00",
+     "visto_em": "2026-12-25T20:00:05-03:00",
+     "evidencia": "O município de Quaraí figura entre os mais afetados, contabilizando pelo menos 200 pessoas obrigadas a deixar suas residências em decorrência da cheia do Rio Quaraí."
+    },
+    {
+     "titulo": "Temporais no RS afetam quase 15 mil pessoas no Natal",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovo-al.com.br/noticia/2026/12/25/temporais-no-rs-afetam-quase-15-mil-pessoas-no-natal",
+     "publicado_rss": "2026-12-25T19:53:06+00:00",
+     "visto_em": "2026-12-25T17:00:06-03:00",
+     "evidencia": "Em Quaraí, na Fronteira Oeste, a elevação do Rio Quaraí levou pelo menos 200 pessoas a deixar suas casas."
+    },
+    {
+     "titulo": "Rio Grande do Sul enfrenta enchente após chuva de 300 mm",
+     "veiculo": "MetSul Meteorologia",
+     "url": "https://metsul.com/2026-12-25-enchente-chuva-rios/",
+     "publicado_rss": "2026-12-25T19:24:15+00:00",
+     "visto_em": "2026-12-25T16:30:10-03:00",
+     "evidencia": "Quaraí é um dos municípios mais afetados pelas enchentes nesta sexta-feira (25), com pelo menos 200 pessoas obrigadas a deixar suas casas em consequência da cheia do Rio Quaraí."
+    },
+    {
+     "titulo": "Chuva intensa provoca alagamentos e deixa famílias desabrigadas na Campanha e Fronteira Oeste",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/chuva-intensa-provoca-alagamentos-e-deixa-familias-desabrigadas-na-campanha-e-fronteira-oeste-1.1775729",
+     "publicado_rss": "2026-12-25T19:29:09+00:00",
+     "visto_em": "2026-12-25T16:30:10-03:00",
+     "evidencia": "Em Quaraí, o nível do Rio Quaraí ultrapassou a cota de inundação, atingindo 11,45 metros durante a tarde."
+    },
+    {
+     "titulo": "Temporais no RS deixam mais de 50 mil pontos sem luz",
+     "veiculo": "tmc.com.br",
+     "url": "https://tmc.com.br/brasil/temporais-rs-deixam-mais-50-mil-pontos-sem-luz/",
+     "publicado_rss": "2026-12-25T17:32:16+00:00",
+     "visto_em": "2026-12-25T15:00:07-03:00",
+     "evidencia": "Segundo a Defesa Civil, ao menos 200 pessoas foram forçadas a abandonar suas residências."
     }
    ]
   },
@@ -13222,373 +13662,6 @@
    ]
   },
   {
-   "id": "333d74eec339",
-   "secao": "desastres",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Quaraí passa da cota de inundação e desaloja moradores em Quaraí (RS)",
-   "resumo": "O Rio Quaraí chegou a 11,45 m na sexta-feira (25), acima da cota de inundação, e seguia subindo. A Defesa Civil estima ao menos 200 pessoas fora de casa, com possível chegada a 400 afetados, e há abrigos montados no município.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Quaraí",
-   "uf": "RS",
-   "cod_ibge": "4315305",
-   "lat": -30.2795,
-   "lon": -56.153,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Quaraí",
-   "data_evento": "2026-12-24",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": true,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-25T15:00:07-03:00",
-   "atualizado_em": "2026-12-29T12:03:27-03:00",
-   "outros_locais": [],
-   "n_fontes": 41,
-   "n_veiculos": 28,
-   "fonte_unica": false,
-   "com_evidencia": 41,
-   "com_texto": 41,
-   "fontes": [
-    {
-     "titulo": "Após atingir 13,66 metros, Rio Quaraí recua, mas enchentes ainda preocupam municípios do RS",
-     "veiculo": "Leouve",
-     "url": "https://leouve.com.br/plantao/eventos-climaticos/apos-atingir-1366-metros-rio-quarai-recua-mas-enchentes-ainda-preocupam-municipios-do-rs/",
-     "publicado_rss": "2026-12-29T14:30:00+00:00",
-     "visto_em": "2026-12-29T12:00:06-03:00",
-     "evidencia": "Mesmo com a redução, a prefeitura mantém as ações de assistência à população e decretou situação de emergência Nível II."
-    },
-    {
-     "titulo": "Cheia do Rio Quaraí atinge mais de 200 residências e obriga mais de 950 pessoas a sair de casa",
-     "veiculo": "Studio TV",
-     "url": "https://www.studio.tv.br/2026/12/cheia-do-rio-quarai-atinge-mais-de-200-residencias-e-obriga-mais-de-950-pessoas-a-sair-de-casa/",
-     "publicado_rss": "2026-12-29T11:45:24+00:00",
-     "visto_em": "2026-12-29T09:00:07-03:00",
-     "evidencia": "A cheia do Rio Quaraí atingiu mais de 200 residências no município da Fronteira Oeste gaúcha."
-    },
-    {
-     "titulo": "Rio Grande do Sul entra na reta final de ano com enchentes em diversos municípios",
-     "veiculo": "Jornal O Sul",
-     "url": "https://www.osul.com.br/rio-grande-do-sul-entra-em-reta-final-de-ano-com-enchentes-em-diversos-municipios/",
-     "publicado_rss": "2026-12-29T02:29:29+00:00",
-     "visto_em": "2026-12-29T07:00:08-03:00",
-     "evidencia": "a prefeitura decretou situação de emergência Nível II e mobilizou equipes para atender a população."
-    },
-    {
-     "titulo": "Temporal causa enchentes e deixa milhares desalojados no Rio Grande do Sul",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/28/fim-de-ano-com-enchente-no-rio-grande-do-sul-veja-a-situacao-por-cidades/",
-     "publicado_rss": "2026-12-28T22:58:58+00:00",
-     "visto_em": "2026-12-28T20:00:07-03:00",
-     "evidencia": "Em Quaraí, a prefeitura decretou situação de emergência após a inundação atingir múltiplos bairros e forçar a saída de cerca de mil pessoas de suas residências."
-    },
-    {
-     "titulo": "Fim de ano com enchente no Rio Grande do Sul; veja a situação por cidades",
-     "veiculo": "MetSul Meteorologia",
-     "url": "https://metsul.com/2026-12-28-enchente-chuva-rs/",
-     "publicado_rss": "2026-12-28T16:18:10+00:00",
-     "visto_em": "2026-12-28T13:30:06-03:00",
-     "evidencia": "obrigou aproximadamente mil moradores a deixar suas casas"
-    },
-    {
-     "titulo": "Enchente em Quaraí: mobilização, solidariedade e trabalho continuam",
-     "veiculo": "Jornal O Sul",
-     "url": "https://www.osul.com.br/enchente-em-quarai-mobilizacao-solidariedade-e-trabalho-continuam/",
-     "publicado_rss": "2026-12-28T16:14:35+00:00",
-     "visto_em": "2026-12-28T13:30:06-03:00",
-     "evidencia": "Até o momento, em torno de mil pessoas precisaram deixar suas casas, a grande maioria buscando acolhimento na residência de familiares e amigos."
-    },
-    {
-     "titulo": "Rio Quaraí começa a recuar na Fronteira Oeste",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/rio-quarai-comeca-a-recuar-na-fronteira-oeste-1.1776279",
-     "publicado_rss": "2026-12-28T15:44:09+00:00",
-     "visto_em": "2026-12-28T13:00:06-03:00",
-     "evidencia": "Apesar da diminuição, a situação continua sendo de inundação, com mais de 800 pessoas desalojadas e mais de 150 desabrigadas."
-    },
-    {
-     "titulo": "Rio Grande do Sul tem quatro cidades em alerta de alto risco de inundações",
-     "veiculo": "Portal Tela",
-     "url": "https://www.portaltela.com/brasil/2026/12/28/rio-grande-do-sul-tem-quatro-cidades-em-alerta-de-alto-risco-de-inundacoes/",
-     "publicado_rss": "2026-12-28T14:59:24+00:00",
-     "visto_em": "2026-12-28T12:30:07-03:00",
-     "evidencia": "Quatro cidades do Rio Grande do Sul estão em alerta de nível alto para risco hidrológico na manhã desta segunda-feira (28)."
-    },
-    {
-     "titulo": "Enchentes atingem Quaraí, deixam 230 casas alagadas e obstruem três vias",
-     "veiculo": "Terra",
-     "url": "https://www.terra.com.br/noticias/previsao-do-tempo/enchentes-atingem-quarai-deixam-230-casas-alagadas-e-obstruem-tres-vias,967263376cdbe3020cb6bc2946038a7fe19p2z6t.html",
-     "publicado_rss": "2026-12-28T13:30:00+00:00",
-     "visto_em": "2026-12-28T11:00:07-03:00",
-     "evidencia": "Até o momento, 230 casas foram atingidas pela água e três vias locais estão obstruídas, dificultando a circulação na região."
-    },
-    {
-     "titulo": "Cheias obrigam mais de mil pessoas a deixar suas casas em Quaraí e Alegrete",
-     "veiculo": "Studio TV",
-     "url": "https://www.studio.tv.br/2026/12/cheias-obrigam-mais-de-mil-pessoas-a-deixar-suas-casas-em-quarai-e-alegrete/",
-     "publicado_rss": "2026-12-28T12:11:33+00:00",
-     "visto_em": "2026-12-28T09:30:07-03:00",
-     "evidencia": "A prefeitura decretou situação de emergência e disponibilizou pelo menos três locais de acolhimento."
-    },
-    {
-     "titulo": "Em meio à dor de uma cidade inundada, gestos de amor salvam animais em Quaraí",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/em-meio-a-dor-de-uma-cidade-inundada-gestos-de-amor-salvam-animais-em-quarai/",
-     "publicado_rss": "2026-12-27T16:57:10+00:00",
-     "visto_em": "2026-12-27T14:00:07-03:00",
-     "evidencia": "O município decretou situação de emergência de nível II e contabiliza:"
-    },
-    {
-     "titulo": "Enchente deixa mais de mil fora de casa",
-     "veiculo": "Sou Agro",
-     "url": "https://souagro.net/noticia/2026/12/enchente-deixa-mais-de-mil-fora-de-casa/",
-     "publicado_rss": "2026-12-27T15:33:09+00:00",
-     "visto_em": "2026-12-27T13:00:06-03:00",
-     "evidencia": "Com o nível das águas acima dos 13 metros, tanto em Quaraí, no Rio Grande do Sul, quanto em Artigas, no território uruguaio, mais de 1600 pessoas precisaram deixar suas casas."
-    },
-    {
-     "titulo": "Inundação do Rio Quaraí deixa 1 mil moradores fora de casa e prefeitura decreta situação de emergência",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/inundacao-do-rio-quarai-deixa-1-mil-moradores-fora-de-casa-e-prefeitura-decreta-situacao-de-emergencia-1.1776000",
-     "publicado_rss": "2026-12-27T14:54:31+00:00",
-     "visto_em": "2026-12-27T12:00:06-03:00",
-     "evidencia": "Cerca de mil pessoas precisaram deixar suas casas no município de Quaraí, a grande maioria buscando acolhimento na residência de familiares e amigos, em decorrência da cheia do Rio Quaraí que, na manhã deste domingo, atingiu a marca de 13,42m."
-    },
-    {
-     "titulo": "Rio Quaraí supera 13 metros e 1.600 pessoas saem de casa entre Brasil e Uruguai",
-     "veiculo": "Diário do Litoral",
-     "url": "https://www.diariodolitoral.com.br/brasil/rio-quarai-supera-13-metros-e-1-600-pessoas-saem-de-casa-entre-brasil-e-uruguai/",
-     "publicado_rss": "2026-12-27T13:09:00+00:00",
-     "visto_em": "2026-12-27T10:30:06-03:00",
-     "evidencia": "O prefeito de Quaraí, Jéferson da Silva Pires, decretou situação de emergência nível II nas áreas atingidas pela inundação."
-    },
-    {
-     "titulo": "Mais de 60 mil clientes passaram a noite sem luz no Rio Grande do Sul",
-     "veiculo": "Acontece no RS",
-     "url": "https://www.acontecenors.com.br/noticia/236245/mais-de-60-mil-clientes-passaram-a-noite-sem-luz-no-rio-grande-do-sul",
-     "publicado_rss": "2026-12-27T13:12:23+00:00",
-     "visto_em": "2026-12-27T10:30:06-03:00",
-     "evidencia": "a cheia do Rio Quaraí obrigou cerca de mil pessoas a deixar as casas em Quaraí"
-    },
-    {
-     "titulo": "Quaraí decreta situação de emergência com rio a 13,66 metros e 920 pessoas fora de casa",
-     "veiculo": "Porto Alegre 24 Horas",
-     "url": "https://poa24horas.com.br/rio-grande-do-sul/2026/12/quarai-decreta-situacao-de-emergencia-com-rio-a-1366-metros-e-920-pessoas-fora-de-casa/",
-     "publicado_rss": "2026-12-27T13:00:24+00:00",
-     "visto_em": "2026-12-27T10:30:06-03:00",
-     "evidencia": "No boletim divulgado pela Defesa Civil municipal às 12h30 de sábado, eram 120 pessoas desabrigadas, acolhidas em abrigos públicos, e outras 800 desalojadas, na casa de familiares — 920 pessoas fora de casa apenas no lado brasileiro."
-    },
-    {
-     "titulo": "Por que a cheia do Rio Quaraí é a maior em 11 anos na fronteira do RS",
-     "veiculo": "TV Sim Brasil",
-     "url": "https://tvsimbrasil.com.br/rs/quarai/infra/noticia/2026/12/27/por-que-cheia-rio-quarai-maior-11-anos-fronteira-rs",
-     "publicado_rss": "2026-12-27T10:09:38+00:00",
-     "visto_em": "2026-12-27T08:00:06-03:00",
-     "evidencia": "Quaraí tem 120 pessoas desabrigadas e 800 desalojadas, com cerca de 1.820 afetados no município."
-    },
-    {
-     "titulo": "Fronteira Hoje | Cheia se agrava em Quaraí e Artigas e mais de 1,6 mil pessoas deixam suas casas",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/fronteira-hoje-cheia-se-agrava-em-quarai-e-artigas-e-mais-de-16-mil-pessoas-deixam-suas-casas/",
-     "publicado_rss": "2026-12-27T02:02:56+00:00",
-     "visto_em": "2026-12-26T23:30:07-03:00",
-     "evidencia": "Às 17h deste sábado, o nível das águas atingiu 13,66 metros no lado brasileiro, aproximando-se dos 14 metros registrados na grande enchente de 2001."
-    },
-    {
-     "titulo": "Cheia do Rio Quaraí deixa cerca de mil pessoas fora de casa; 120 estão em abrigos",
-     "veiculo": "PIRANOT",
-     "url": "https://www.piranot.com.br/2026/12/26/noticias/meio-ambiente/temporais-rs-segunda-morte-passo-fundo/",
-     "publicado_rss": "2026-12-27T01:49:45+00:00",
-     "visto_em": "2026-12-26T23:00:07-03:00",
-     "evidencia": "No mesmo dia, a cheia do Rio Quaraí já tirava cerca de mil pessoas de casa, e mais de 60 mil clientes continuavam sem luz no estado."
-    },
-    {
-     "titulo": "Rio sobe e deixa mais de 1.600 pessoas fora de casa na fronteira entre RS e Uruguai",
-     "veiculo": "Jornal de Gramado",
-     "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/rio-sobe-e-deixa-mais-de-1-600-pessoas-fora-de-casa-na-fronteira-entre-rs-e-uruguai/",
-     "publicado_rss": "2026-12-27T00:30:31+00:00",
-     "visto_em": "2026-12-26T22:00:06-03:00",
-     "evidencia": "Mais de 1.600 pessoas precisaram deixar as casas após uma enchente neste sábado (26), na fronteira entre o Rio Grande do Sul e o Uruguai."
-    },
-    {
-     "titulo": "Rios passam da cota de inundação em Quaraí, Alegrete e Dom Pedrito",
-     "veiculo": "Agora RS",
-     "url": "https://agorars.com/agora-no-tempo/rios-cota-inundacao-quarai-alegrete-dom-pedrito/",
-     "publicado_rss": "2026-12-27T00:21:31+00:00",
-     "visto_em": "2026-12-26T22:00:06-03:00",
-     "evidencia": "Os rios Quaraí, Ibirapuitã e Santa Maria estão acima da cota de inundação em três cidades do Rio Grande do Sul."
-    },
-    {
-     "titulo": "Passa de 60 mil o número de clientes sem energia elétrica no Rio Grande do Sul",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/passa-de-60-mil-o-numero-de-clientes-sem-energia-eletrica-no-rio-grande-do-sul.ghtml",
-     "publicado_rss": "2026-12-27T00:51:34+00:00",
-     "visto_em": "2026-12-26T22:00:06-03:00",
-     "evidencia": "Em Quaraí, a cheia do Rio Quaraí obrigou cerca de mil pessoas a deixar as casas; 120 moradores estão em abrigos montados pela prefeitura."
-    },
-    {
-     "titulo": "Enchente do Rio Quaraí deixa mais de 1,6 mil pessoas fora de casa no RS",
-     "veiculo": "Leouve",
-     "url": "https://leouve.com.br/plantao/eventos-climaticos/enchente-do-rio-quarai-deixa-mais-de-16-mil-pessoas-fora-de-casa-no-rs/",
-     "publicado_rss": "2026-12-27T00:00:00+00:00",
-     "visto_em": "2026-12-26T21:00:07-03:00",
-     "evidencia": "Conforme boletim divulgado pela Defesa Civil municipal às 12h30 deste sábado, 120 pessoas estavam desabrigadas e outras 800 desalojadas."
-    },
-    {
-     "titulo": "Defesa Civil gaúcha aponta risco de inundação na Fronteira Oeste; saiba quais áreas poderão ser afetadas",
-     "veiculo": "www.abcmais.com",
-     "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/defesa-civil-gaucha-aponta-risco-de-inundacao-na-fronteira-oeste-saiba-quais-areas-poderao-ser-afetadas/",
-     "publicado_rss": "2026-12-26T23:19:42+00:00",
-     "visto_em": "2026-12-26T20:30:06-03:00",
-     "evidencia": "O alerta vermelho indicado pelo órgão estadual pode afetar municípios das regiões da Campanha e fronteira Oeste."
-    },
-    {
-     "titulo": "Rios transbordam em Quaraí e Dom Pedrito, no RS",
-     "veiculo": "News Rondônia",
-     "url": "https://newsrondonia.com.br/brasil/2026/12/26/rios-transbordam-quarai-dom-pedrito-rs/",
-     "publicado_rss": "2026-12-26T21:24:44+00:00",
-     "visto_em": "2026-12-26T18:30:07-03:00",
-     "evidencia": "Os rios Quaraí e Santa Maria transbordaram em Quaraí e Dom Pedrito, respectivamente, segundo boletim do Cemaden deste sábado (26)."
-    },
-    {
-     "titulo": "Temporais devastam 51 cidades no RS: 21 mil afetados e 131 mil sem luz",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/temporais-51-cidades-rs-21-mil-afetados-131-mil-sem-luz/",
-     "publicado_rss": "2026-12-26T21:00:00+00:00",
-     "visto_em": "2026-12-26T18:30:07-03:00",
-     "evidencia": "O rio que dá nome à cidade chegou a 11,45 metros, bem acima da cota de inundação, de 9 metros, depois de mais de 300 milímetros de chuva na semana."
-    },
-    {
-     "titulo": "Centro de Monitoramento da Defesa Civil do Estado atualiza as condições hidrológicas para os próximos dias no RS",
-     "veiculo": "Defesa Civil do Rio Grande do Sul",
-     "url": "https://www.defesacivil.rs.gov.br/centro-de-monitoramento-da-defesa-civil-do-estado-atualiza-as-condicoes-hidrologicas-para-os-proximos-dias-no-rs",
-     "publicado_rss": "2026-12-26T21:19:57+00:00",
-     "visto_em": "2026-12-26T18:30:07-03:00",
-     "evidencia": "O status é de alerta VERMELHO de INUNDAÇÃO dos rios Quaraí (em Quaraí) e Santa Maria (em Dom Pedrito)"
-    },
-    {
-     "titulo": "Piora a enchente na fronteira com mais de mil fora de casa",
-     "veiculo": "MetSul Meteorologia",
-     "url": "https://metsul.com/2026-12-26-enchente-artigas-quarai/",
-     "publicado_rss": "2026-12-26T20:42:05+00:00",
-     "visto_em": "2026-12-26T18:00:06-03:00",
-     "evidencia": "Com o nível das águas acima dos 13 metros, tanto em Quaraí, no Rio Grande do Sul, quanto em Artigas, no território uruguaio, mais de 1600 pessoas precisaram deixar suas casas."
-    },
-    {
-     "titulo": "Enchente agrava situação em Quaraí e restringe entrada no município",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/enchente-agrava-situacao-em-quarai-e-restringe-entrada-no-municipio/",
-     "publicado_rss": "2026-12-26T19:38:30+00:00",
-     "visto_em": "2026-12-26T17:00:07-03:00",
-     "evidencia": "Informações anteriores da Defesa Civil municipal apontavam que pelo menos 200 pessoas precisaram deixar suas residências em decorrência do avanço das águas."
-    },
-    {
-     "titulo": "Chuva deixa centenas atingidas por inundação no RS",
-     "veiculo": "SpaceMoney",
-     "url": "https://www.spacemoney.com.br/noticias/inundacao-rio-quarai-rs/",
-     "publicado_rss": "2026-12-26T19:07:00+00:00",
-     "visto_em": "2026-12-26T16:30:06-03:00",
-     "evidencia": "Centenas de pessoas foram atingidas pela inundação do Rio Quaraí, no Rio Grande do Sul, após um grande volume de chuva atingir cidades da região central e da fronteira gaúcha."
-    },
-    {
-     "titulo": "Acumulado de chuva supera 300 mm em Quaraí; rios transbordam no RS",
-     "veiculo": "Jornal SERRANOSSA",
-     "url": "https://serranossa.com.br/chuvas-rs-rios-transbordam-quarai-dom-pedrito/",
-     "publicado_rss": "2026-12-26T16:51:58+00:00",
-     "visto_em": "2026-12-26T14:00:06-03:00",
-     "evidencia": "Em Rosário do Sul, uma pessoa morreu."
-    },
-    {
-     "titulo": "Cheias avançam na Fronteira Oeste, Rio Quaraí supera em quatro metros a cota de inundação e Ibirapuitã segue subindo",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/cheias-avancam-na-fronteira-oeste-rio-quarai-supera-em-quatro-metros-a-cota-de-inundacao-e-ibirapuita-segue-subindo/",
-     "publicado_rss": "2026-12-26T16:34:54+00:00",
-     "visto_em": "2026-12-26T14:00:06-03:00",
-     "evidencia": "Pelo menos 200 pessoas precisaram deixar suas residências."
-    },
-    {
-     "titulo": "Cheia do Rio Quaraí desaloja 200 pessoas e RS espera mais chuva no sábado",
-     "veiculo": "O Cafezinho",
-     "url": "https://www.ocafezinho.com/2026-12-26/cheia-do-rio-quarai-desaloja-200-pessoas-e-rs-espera-mais-chuva-no-sabado/",
-     "publicado_rss": "2026-12-26T12:10:00+00:00",
-     "visto_em": "2026-12-26T09:30:06-03:00",
-     "evidencia": "Pelo menos 200 moradores de Quaraí, no oeste gaúcho, tiveram de sair de casa depois que o Rio Quaraí subiu a 11,45 metros, 2,45 metros acima da cota de inundação de 9 metros"
-    },
-    {
-     "titulo": "Rondas da Fronteira: enchentes, estragos e fatos que movimentam a região neste sábado",
-     "veiculo": "Portal Alegrete Tudo",
-     "url": "https://www.alegretetudo.com.br/rondas-da-fronteira-enchentes-estragos-e-fatos-que-movimentam-a-regiao-neste-sabado/",
-     "publicado_rss": "2026-12-26T12:16:53+00:00",
-     "visto_em": "2026-12-26T09:30:06-03:00",
-     "evidencia": "Na tarde de Natal, o rio que leva o nome da cidade atingiu 11,45 metros, obrigando moradores a deixarem suas residências."
-    },
-    {
-     "titulo": "Defesa Civil alerta para risco muito alto de inundação em Quaraí",
-     "veiculo": "Tribuna do Sertão",
-     "url": "https://www.tribunadosertao.com.br/cidades/2026/12/26/1053193-defesa-civil-alerta-para-risco-muito-alto-de-inundacao-em-quarai",
-     "publicado_rss": "2026-12-26T11:08:00+00:00",
-     "visto_em": "2026-12-26T08:30:07-03:00",
-     "evidencia": "A Defesa Civil do Rio Grande do Sul mantém neste sábado (26) um aviso de risco muito alto de inundação do rio Quaraí no município de mesmo nome, na fronteira com o Uruguai."
-    },
-    {
-     "titulo": "Último fim de semana do ano será marcado por calor e risco de enchentes",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/ultimo-fim-de-semana-do-ano-sera-marcado-por-calor-extremo-e-risco-de-enchentes",
-     "publicado_rss": "2026-12-26T07:30:00+00:00",
-     "visto_em": "2026-12-26T07:00:07-03:00",
-     "evidencia": "No Rio Grande do Sul, o rio Quaraí está com risco muito alto de inundação."
-    },
-    {
-     "titulo": "Chuvas de 300 mm causam enchentes e desalojam moradores no RS",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/25/rio-grande-do-sul-enfrenta-enchente-apos-chuva-de-300-mm/",
-     "publicado_rss": "2026-12-25T22:41:34+00:00",
-     "visto_em": "2026-12-25T20:00:05-03:00",
-     "evidencia": "O município de Quaraí figura entre os mais afetados, contabilizando pelo menos 200 pessoas obrigadas a deixar suas residências em decorrência da cheia do Rio Quaraí."
-    },
-    {
-     "titulo": "Temporais no RS afetam quase 15 mil pessoas no Natal",
-     "veiculo": "Correio do Povo Penedo",
-     "url": "https://correiodopovo-al.com.br/noticia/2026/12/25/temporais-no-rs-afetam-quase-15-mil-pessoas-no-natal",
-     "publicado_rss": "2026-12-25T19:53:06+00:00",
-     "visto_em": "2026-12-25T17:00:06-03:00",
-     "evidencia": "Em Quaraí, na Fronteira Oeste, a elevação do Rio Quaraí levou pelo menos 200 pessoas a deixar suas casas."
-    },
-    {
-     "titulo": "Rio Grande do Sul enfrenta enchente após chuva de 300 mm",
-     "veiculo": "MetSul Meteorologia",
-     "url": "https://metsul.com/2026-12-25-enchente-chuva-rios/",
-     "publicado_rss": "2026-12-25T19:24:15+00:00",
-     "visto_em": "2026-12-25T16:30:10-03:00",
-     "evidencia": "Quaraí é um dos municípios mais afetados pelas enchentes nesta sexta-feira (25), com pelo menos 200 pessoas obrigadas a deixar suas casas em consequência da cheia do Rio Quaraí."
-    },
-    {
-     "titulo": "Chuva intensa provoca alagamentos e deixa famílias desabrigadas na Campanha e Fronteira Oeste",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/chuva-intensa-provoca-alagamentos-e-deixa-familias-desabrigadas-na-campanha-e-fronteira-oeste-1.1775729",
-     "publicado_rss": "2026-12-25T19:29:09+00:00",
-     "visto_em": "2026-12-25T16:30:10-03:00",
-     "evidencia": "Em Quaraí, o nível do Rio Quaraí ultrapassou a cota de inundação, atingindo 11,45 metros durante a tarde."
-    },
-    {
-     "titulo": "Temporais no RS deixam mais de 50 mil pontos sem luz",
-     "veiculo": "tmc.com.br",
-     "url": "https://tmc.com.br/brasil/temporais-rs-deixam-mais-50-mil-pontos-sem-luz/",
-     "publicado_rss": "2026-12-25T17:32:16+00:00",
-     "visto_em": "2026-12-25T15:00:07-03:00",
-     "evidencia": "Segundo a Defesa Civil, ao menos 200 pessoas foram forçadas a abandonar suas residências."
-    }
-   ]
-  },
-  {
    "id": "796f050b4de3",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -14270,53 +14343,6 @@
      "publicado_rss": "2026-12-22T13:19:00+00:00",
      "visto_em": "2026-12-22T11:30:07-03:00",
      "evidencia": "O abastecimento de água em Dourados enfrenta um cenário crítico em razão das enchentes que atingiram o município, agravadas pelo rompimento de uma hidrelétrica"
-    }
-   ]
-  },
-  {
-   "id": "64ff54946c9e",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "MS tem 44 municípios em emergência e 976 pessoas fora de casa após enchentes",
-   "resumo": "Segundo a Defesa Civil, 44 municípios de Mato Grosso do Sul decretaram emergência ou calamidade, e 976 pessoas estão fora de casa (300 em abrigos e 676 desalojadas). Há 36 pontos de interdição em rodovias, e um ciclone extratropical traz previsão de novos temporais em 28/12.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": null,
-   "uf": "MS",
-   "cod_ibge": null,
-   "lat": -21.1878,
-   "lon": -54.4729,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "rios Alto Paraguai e Paraná",
-   "data_evento": "2026-12-28",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 976,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-28T12:00:06-03:00",
-   "atualizado_em": "2026-12-28T12:04:56-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Novo ciclone mantém MS sob risco de temporais e preocupa áreas atingidas por enchentes",
-     "veiculo": "Notícias Agrícolas",
-     "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/433588-novo-ciclone-mantem-ms-sob-risco-de-temporais-e-preocupa-areas-atingidas-por-enchentes.html",
-     "publicado_rss": "2026-12-28T14:26:48+00:00",
-     "visto_em": "2026-12-28T12:00:06-03:00",
-     "evidencia": "Há 976 pessoas fora de suas residências, sendo 300 acolhidas em abrigos e outras 676 desalojadas."
     }
    ]
   },
@@ -15148,6 +15174,61 @@
    ]
   },
   {
+   "id": "a4f410d25e11",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Governo da Bahia homologa situação de emergência por estiagem em Remanso",
+   "resumo": "O governo estadual homologou o decreto municipal de 8 de dezembro que declarou situação de emergência por estiagem em todo o território de Remanso, no norte da Bahia. O reconhecimento vale por 180 dias, até o início de junho de 2027.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Remanso",
+   "uf": "BA",
+   "cod_ibge": "2926004",
+   "lat": -9.5948,
+   "lon": -42.2453,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-30T12:30:06-03:00",
+   "atualizado_em": "2026-12-30T16:34:08-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Governo da Bahia reconhece emergência em Remanso (BA) por estiagem",
+     "veiculo": "Blog Nossa Voz",
+     "url": "https://www.blognossavoz.com.br/news/79160",
+     "publicado_rss": "2026-12-30T19:00:32+00:00",
+     "visto_em": "2026-12-30T16:30:07-03:00",
+     "evidencia": "Governo da Bahia reconhece emergência em Remanso (BA) por estiagem"
+    },
+    {
+     "titulo": "Governo da Bahia reconhece emergência em Remanso por estiagem",
+     "veiculo": "bahia.ba",
+     "url": "https://bahia.ba/municipios/governo-da-bahia-reconhece-emergencia-em-remanso-por-estiagem/",
+     "publicado_rss": "2026-12-30T14:46:27+00:00",
+     "visto_em": "2026-12-30T12:30:06-03:00",
+     "evidencia": "O governador Jerônimo Rodrigues homologou, nesta quarta-feira (30), o decreto municipal que declarou situação de emergência em Remanso, no norte da Bahia, devido à estiagem."
+    }
+   ]
+  },
+  {
    "id": "c50933f14bc4",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -15537,53 +15618,6 @@
    ]
   },
   {
-   "id": "a4f410d25e11",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Governo da Bahia homologa situação de emergência por estiagem em Remanso",
-   "resumo": "O governo estadual homologou o decreto municipal de 8 de dezembro que declarou situação de emergência por estiagem em todo o território de Remanso, no norte da Bahia. O reconhecimento vale por 180 dias, até o início de junho de 2027.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Remanso",
-   "uf": "BA",
-   "cod_ibge": "2926004",
-   "lat": -9.5948,
-   "lon": -42.2453,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-30T12:30:06-03:00",
-   "atualizado_em": "2026-12-30T12:33:44-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Governo da Bahia reconhece emergência em Remanso por estiagem",
-     "veiculo": "bahia.ba",
-     "url": "https://bahia.ba/municipios/governo-da-bahia-reconhece-emergencia-em-remanso-por-estiagem/",
-     "publicado_rss": "2026-12-30T14:46:27+00:00",
-     "visto_em": "2026-12-30T12:30:06-03:00",
-     "evidencia": "O governador Jerônimo Rodrigues homologou, nesta quarta-feira (30), o decreto municipal que declarou situação de emergência em Remanso, no norte da Bahia, devido à estiagem."
-    }
-   ]
-  },
-  {
    "id": "ea297d50b90d",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -15800,6 +15834,355 @@
      "publicado_rss": "2026-12-28T12:02:42+00:00",
      "visto_em": "2026-12-28T09:30:07-03:00",
      "evidencia": "O Governo Federal reconheceu a situação de emergência no município de Ibipitanga, em razão da estiagem que atinge a região."
+    }
+   ]
+  },
+  {
+   "id": "9b47f3268c70",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Moradores de Santa Luzia (MG) relatam oito dias de falta de água",
+   "resumo": "Moradores de Santa Luzia, na Grande BH, relatam oito dias com abastecimento intermitente. A Copasa atribui o problema ao consumo elevado na onda de calor, não deu prazo para normalizar e diz que usa caminhões-pipa; há relatos também em Ribeirão das Neves, Pedro Leopoldo, Lagoa Santa, Capim Branco, Betim e Belo Horizonte.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Santa Luzia",
+   "uf": "MG",
+   "cod_ibge": "3157807",
+   "lat": -19.7448,
+   "lon": -43.8366,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-28",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-28T07:00:08-03:00",
+   "atualizado_em": "2026-12-30T16:34:22-03:00",
+   "outros_locais": null,
+   "n_fontes": 6,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 6,
+   "com_texto": 6,
+   "fontes": [
+    {
+     "titulo": "Após falta d’água por mais de 8 dias, Prefeitura de Santa Luzia aciona Copasa no MP",
+     "veiculo": "BH 24 Horas",
+     "url": "https://bh24horas.com.br/grande-bh/apos-falta-dagua-por-mais-de-8-dias-prefeitura-de-santa-luzia-aciona-copasa-no-mp/",
+     "publicado_rss": "2026-12-30T18:27:25+00:00",
+     "visto_em": "2026-12-30T16:30:07-03:00",
+     "evidencia": "A representação foi protocolada pelo prefeito na segunda-feira (28)."
+    },
+    {
+     "titulo": "Prefeitura de Santa Luzia aciona MP contra Copasa após oito dias de falta de água",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/30/prefeitura-de-santa-luzia-aciona-mp-contra-copasa-apos-oito-dias-de-falta-de-agua.ghtml",
+     "publicado_rss": "2026-12-30T14:43:37+00:00",
+     "visto_em": "2026-12-30T13:30:06-03:00",
+     "evidencia": "A falta de água que já dura mais de oito dias em alguns bairros da cidade."
+    },
+    {
+     "titulo": "Prefeitura de Santa Luzia aciona MP contra Copasa por falta de água",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/prefeitura-de-santa-luzia-aciona-mp-contra-copasa-apos-oito-dias-de-falta-de-agua/",
+     "publicado_rss": "2026-12-30T15:08:58+00:00",
+     "visto_em": "2026-12-30T12:30:06-03:00",
+     "evidencia": "devido à falta de água que persiste por mais de oito dias em diversos bairros da cidade"
+    },
+    {
+     "titulo": "Técnicos da Arsae MG cobram da Copasa solução para desabastecimento de água",
+     "veiculo": "R7",
+     "url": "https://www.r7.com/minas-gerais/balanco-geral-mg/video/tecnicos-da-arsae-mg-cobram-da-copasa-solucao-para-desabastecimento-de-agua-29122026/",
+     "publicado_rss": "2026-12-29T18:52:04+00:00",
+     "visto_em": "2026-12-29T16:00:07-03:00",
+     "evidencia": "Moradores de vários bairros da Grande Belo Horizonte estão enfrentando problemas de abastecimento de água."
+    },
+    {
+     "titulo": "Prefeito de Santa Luzia denuncia Copasa por falta de água",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/prefeito-paulo-bigodinho-denuncia-copasa-no-ministerio-publico-por-falta-de-agua/",
+     "publicado_rss": "2026-12-29T03:12:08+00:00",
+     "visto_em": "2026-12-29T07:00:08-03:00",
+     "evidencia": "falta de abastecimento de água em vários bairros da cidade"
+    },
+    {
+     "titulo": "Moradores de Santa Luzia enfrentam falta de água há oito dias",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/morador-de-santa-luzia-passa-oito-dias-sem-agua-e-copasa-nao-da-prazo-para-normalizar/",
+     "publicado_rss": "2026-12-28T03:09:09+00:00",
+     "visto_em": "2026-12-28T07:00:08-03:00",
+     "evidencia": "Um morador de Santa Luzia, na Região Metropolitana de Belo Horizonte, viveu a experiência de passar oito dias sem água em casa, chegando ao Natal em meio a essa dificuldade."
+    }
+   ]
+  },
+  {
+   "id": "40c98fffa9ac",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água atinge várias regiões de Foz do Iguaçu (PR)",
+   "resumo": "A Sanepar relata falta de água em diferentes regiões de Foz do Iguaçu em 24/12, com consumo elevado pela onda de calor, e mantém manobras operacionais até 26/12. Caminhões-pipa reforçam o abastecimento em áreas estratégicas e unidades prioritárias, e a empresa pede economia.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Foz do Iguaçu",
+   "uf": "PR",
+   "cod_ibge": "4108304",
+   "lat": -25.468,
+   "lon": -54.4832,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-24",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-25T10:00:18-03:00",
+   "atualizado_em": "2026-12-30T16:34:13-03:00",
+   "outros_locais": null,
+   "n_fontes": 20,
+   "n_veiculos": 12,
+   "fonte_unica": false,
+   "com_evidencia": 20,
+   "com_texto": 18,
+   "fontes": [
+    {
+     "titulo": "Falta de água em Foz: Prefeitura dá 48 horas para a Sanepar explicar",
+     "veiculo": "100fronteiras.com",
+     "url": "https://100fronteiras.com/foz-do-iguacu/noticia/falta-de-agua-em-foz-prefeitura-da-48-horas-para-a-sanepar-explicar/",
+     "publicado_rss": "2026-12-30T19:10:00+00:00",
+     "visto_em": "2026-12-30T16:30:07-03:00",
+     "evidencia": "Quem está sem água em Foz do Iguaçu desde a véspera de Natal agora tem o município cobrando explicações da Sanepar."
+    },
+    {
+     "titulo": "Falta de água se arrasta por dias e afeta bairros de Foz do Iguaçu",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/pr/parana/videos-meio-dia-parana/video/falta-de-agua-se-arrasta-por-dias-e-afeta-bairros-de-foz-do-iguacu-15373009.ghtml",
+     "publicado_rss": "2026-12-30T17:29:09+00:00",
+     "visto_em": "2026-12-30T15:00:07-03:00",
+     "evidencia": "Falta de água se arrasta por dias e afeta bairros de Foz do Iguaçu"
+    },
+    {
+     "titulo": "Sanepar mantém redução de água nesta 4.ª, e prefeitura notifica companhia",
+     "veiculo": "H2FOZ",
+     "url": "https://www.h2foz.com.br/geral/sanepar-mantem-reducao-agua-foz-do-iguacu/",
+     "publicado_rss": "2026-12-30T11:15:32+00:00",
+     "visto_em": "2026-12-30T10:00:06-03:00",
+     "evidencia": "moradores convivem com o infortúnio diário da falta ou restrição de água."
+    },
+    {
+     "titulo": "Falta de água deve continuar em Foz até a virada do ano, diz Sanepar",
+     "veiculo": "GDia",
+     "url": "https://gdia.com.br/noticia/7624/falta-de-agua-deve-continuar-em-foz-ate-a-virada-do-ano-diz-sanepar",
+     "publicado_rss": "2026-12-30T12:20:00+00:00",
+     "visto_em": "2026-12-30T09:30:07-03:00",
+     "evidencia": "A crise no abastecimento de água em Foz do Iguaçu deve atravessar os últimos dias de 2026 sem uma previsão definida para a normalização do serviço."
+    },
+    {
+     "titulo": "Prefeitura notifica Sanepar e dá prazo de 48 horas para explicar falta de água em Foz do Iguaçu",
+     "veiculo": "Rádio Cultura Foz",
+     "url": "https://www.radioculturafoz.com.br/2026/12/29/prefeitura-notifica-sanepar-e-da-prazo-de-48-horas-para-explicar-falta-de-agua-em-foz-do-iguacu/",
+     "publicado_rss": "2026-12-30T02:00:16+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "foram registradas reclamações de falta de água em pelo menos 23 localidades desde o dia 24 de dezembro."
+    },
+    {
+     "titulo": "Prefeitura dá 48 horas para Sanepar explicar falta de água em pelo menos 23 localidades",
+     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
+     "url": "https://foz.portaldacidade.com/noticias/cidade/prefeitura-da-48-horas-para-sanepar-explicar-falta-de-agua-em-pelo-menos-23-localidades-1324",
+     "publicado_rss": "2026-12-30T02:12:00+00:00",
+     "visto_em": "2026-12-29T23:30:07-03:00",
+     "evidencia": "Segundo a Secretaria Municipal de Meio Ambiente, foram registradas reclamações de falta de água em pelo menos 23 localidades."
+    },
+    {
+     "titulo": "Sanepar reduz pressão em alguns bairros para abastecer outros e falta de água persiste",
+     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
+     "url": "https://foz.portaldacidade.com/noticias/cidade/sanepar-reduz-pressao-em-alguns-bairros-para-abastecer-outros-e-falta-de-agua-persiste-2848",
+     "publicado_rss": "2026-12-29T18:27:00+00:00",
+     "visto_em": "2026-12-29T16:00:07-03:00",
+     "evidencia": "Moradores de diferentes bairros de Foz do Iguaçu continuam enfrentando problemas no fornecimento de água nesta terça-feira (29), uma semana após o início da onda de calor que atingiu o município."
+    },
+    {
+     "titulo": "Moradores compram galões para enfrentar a falta de água em Foz do Iguaçu",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/pr/parana/videos-boa-noite-parana/video/moradores-compram-galoes-para-enfrentar-a-falta-de-agua-em-foz-do-iguacu-15368730.ghtml",
+     "publicado_rss": "2026-12-29T00:01:14+00:00",
+     "visto_em": "2026-12-28T21:30:08-03:00",
+     "evidencia": "Moradores compram galões para enfrentar a falta de água em Foz do Iguaçu"
+    },
+    {
+     "titulo": "Falta de água em Foz leva vereadores a propor CPI da Sanepar",
+     "veiculo": "Clickfoz",
+     "url": "https://clickfozdoiguacu.com.br/falta-de-agua-foz-cpi-sanepar/",
+     "publicado_rss": "2026-12-28T17:32:13+00:00",
+     "visto_em": "2026-12-28T15:00:08-03:00",
+     "evidencia": "famílias de diferentes regiões da cidade enfrentaram torneiras secas e baixa pressão na rede de abastecimento"
+    },
+    {
+     "titulo": "Silva e Luna se manifesta sobre falta de água em Foz",
+     "veiculo": "Não viu?",
+     "url": "https://www.naoviu.com.br/silva-e-luna-se-manifesta-sobre-falta-de-agua-em-foz/",
+     "publicado_rss": "2026-12-28T12:57:12+00:00",
+     "visto_em": "2026-12-28T11:30:07-03:00",
+     "evidencia": "A falta de água em diferentes regiões de Foz do Iguaçu levou o prefeito General Silva e Luna a se manifestar publicamente neste domingo (27)."
+    },
+    {
+     "titulo": "“Falta de água não pode virar rotina”, diz Silva e Luna ao cobrar medidas da Sanepar",
+     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
+     "url": "https://foz.portaldacidade.com/noticias/cidade/falta-de-agua-nao-pode-virar-rotina-diz-silva-e-luna-ao-cobrar-medidas-da-sanepar-3655",
+     "publicado_rss": "2026-12-28T12:49:00+00:00",
+     "visto_em": "2026-12-28T10:00:06-03:00",
+     "evidencia": "Apesar disso, moradores de diferentes bairros continuavam relatando falta de água e baixa pressão nas torneiras."
+    },
+    {
+     "titulo": "Réveillon em Foz, falta de água e missão humanitária: quatro notícias para começar a semana bem informado",
+     "veiculo": "Clickfoz",
+     "url": "https://clickfozdoiguacu.com.br/reveillon-em-foz-falta-de-agua-e-missao-humanitaria-quatro-noticias-para-comecar-a-semana-bem-informado/",
+     "publicado_rss": "2026-12-28T12:13:25+00:00",
+     "visto_em": "2026-12-28T09:30:07-03:00",
+     "evidencia": "Os problemas no abastecimento de água durante o Natal mobilizaram sete vereadores de Foz do Iguaçu"
+    },
+    {
+     "titulo": "FOZ DO IGUAÇU E OUTRAS CIDADES DO PARANÁ ENFRENTAM PROBLEMAS NO ABASTECIMENTO DE ÁGUA EM MEIO AO CALOR INTENSO",
+     "veiculo": "www.oesteagora.com.br",
+     "url": "https://www.oesteagora.com.br/2026/12/27/foz-do-iguacu-e-outras-cidades-do-parana-enfrentam-problemas-no-abastecimento-de-agua-em-meio-ao-calor-intenso/",
+     "publicado_rss": "2026-12-27T12:45:56+00:00",
+     "visto_em": "2026-12-27T10:00:06-03:00",
+     "evidencia": "A solução adotada para minimizar os problemas no abastecimento foi um rodízio noturno, das 0h às 6h."
+    },
+    {
+     "titulo": "Calor, falta de água e indignação com a Sanepar",
+     "veiculo": "H2FOZ",
+     "url": "https://www.h2foz.com.br/editorial/calor-falta-de-agua-e-indignacao-com-a-sanepar/",
+     "publicado_rss": "2026-12-27T11:16:27+00:00",
+     "visto_em": "2026-12-27T08:30:06-03:00",
+     "evidencia": "Casas cheias, famílias reunidas, preparação dos alimentos e nada de água."
+    },
+    {
+     "titulo": "Após novo episódio de falta de água no Natal, vereadores querem abrir CPI da Sanepar",
+     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
+     "url": "https://foz.portaldacidade.com/noticias/politica/apos-novo-episodio-de-falta-de-agua-no-natal-vereadores-querem-abrir-cpi-da-sanepar-3707",
+     "publicado_rss": "2026-12-26T19:34:00+00:00",
+     "visto_em": "2026-12-26T17:00:07-03:00",
+     "evidencia": "Problemas no abastecimento começaram na véspera de Natal e seguem neste sábado (26)."
+    },
+    {
+     "titulo": "Com sensação térmica de até 45°C, moradores podem enfrentar falta de água neste sábado",
+     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
+     "url": "https://foz.portaldacidade.com/noticias/cidade/com-sensacao-termica-de-ate-450c-moradores-podem-enfrentar-falta-de-agua-neste-sabado-5803",
+     "publicado_rss": "2026-12-26T13:57:00+00:00",
+     "visto_em": "2026-12-26T11:30:07-03:00",
+     "evidencia": "Caminhões-pipa também estão sendo utilizados para reforçar o abastecimento em áreas estratégicas e unidades prioritárias, como hospitais e postos de saúde."
+    },
+    {
+     "titulo": "Falta de água continua em bairros e moradores denunciam água suja nas torneiras; veja vídeo",
+     "veiculo": "Perrengue Mato Grosso",
+     "url": "https://perrenguematogrosso.com/noticia/78138/falta-de-agua-continua-em-bairros-e-moradores-denunciam-agua-suja-nas-torneiras-veja-video",
+     "publicado_rss": "2026-12-26T13:09:00+00:00",
+     "visto_em": "2026-12-26T10:30:06-03:00",
+     "evidencia": "Para algumas famílias, o problema continua sendo a falta de água para atividades básicas."
+    },
+    {
+     "titulo": "Moradores enfrentam falta de água e denunciam retorno do abastecimento com líquido escuro; veja vídeo",
+     "veiculo": "O Matogrossense",
+     "url": "https://omatogrossense.com/moradores-enfrentam-falta-de-agua-e-denunciam-retorno-do-abastecimento-com-liquido-escuro-veja-video/",
+     "publicado_rss": "2026-12-26T13:09:00+00:00",
+     "visto_em": "2026-12-26T10:30:06-03:00",
+     "evidencia": "Em alguns bairros, os moradores seguem sem água para atender às necessidades básicas."
+    },
+    {
+     "titulo": "Falta de água volta a atingir Foz durante onda de calor; Sanepar prevê manobras no abastecimento",
+     "veiculo": "Prensa Mercosur",
+     "url": "https://prensamercosur.org/2026/12/25/falta-de-agua-volta-a-atingir-foz-durante-onda-de-calor-sanepar-preve-manobras-no-abastecimento/",
+     "publicado_rss": "2026-12-25T13:20:58+00:00",
+     "visto_em": "2026-12-25T10:30:09-03:00",
+     "evidencia": "Moradores de diferentes regiões de Foz do Iguaçu relataram problemas no abastecimento de água na véspera de Natal."
+    },
+    {
+     "titulo": "Com falta de água em Foz do Iguaçu, Sanepar pede economia",
+     "veiculo": "H2FOZ",
+     "url": "https://www.h2foz.com.br/geral/falta-de-agua-foz-do-iguacu-sanepar/",
+     "publicado_rss": "2026-12-25T12:51:24+00:00",
+     "visto_em": "2026-12-25T10:00:18-03:00",
+     "evidencia": "Com relatos de falta de água em diferentes regiões de Foz do Iguaçu nessa quinta-feira, 24, véspera de Natal"
+    }
+   ]
+  },
+  {
+   "id": "5925f4f1ba54",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "energia",
+   "titulo": "Cheia do Rio Ivinhema deixa bairros rurais de Nova Andradina (MS) seis dias sem energia",
+   "resumo": "Centenas de famílias dos bairros rurais Laranjal, São Bento e Papagaio estão sem energia desde 22/12, quando a Energisa desligou a rede de forma preventiva diante da cheia do Rio Ivinhema. Não há previsão de religação, e produtores usam geradores para manter água ao gado e refrigerar o leite.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Nova Andradina",
+   "uf": "MS",
+   "cod_ibge": "5006200",
+   "lat": -21.9256,
+   "lon": -53.422,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Ivinhema",
+   "data_evento": "2026-12-22",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-28T09:00:06-03:00",
+   "atualizado_em": "2026-12-30T16:33:53-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "MPMS apura interrupção prolongada de energia elétrica em bairros rurais de Nova Andradina",
+     "veiculo": "Enfoque MS",
+     "url": "https://www.enfoquems.com.br/mpms-apura-interrupcao-prolongada-de-energia-eletrica-em-bairros-rurais-de-nova-andradina/",
+     "publicado_rss": "2026-12-30T19:12:03+00:00",
+     "visto_em": "2026-12-30T16:30:07-03:00",
+     "evidencia": "moradores relatam que há famílias sem acesso à energia elétrica desde o dia 22 de dezembro"
+    },
+    {
+     "titulo": "Apagões deixam 4.750 imóveis sem energia em 71 cidades de MS; fazendas em Nova Andradina somam seis dias no escuro",
+     "veiculo": "Hoje Cidades",
+     "url": "https://hojecidades.com.br/apagoes-4750-imoveis-sem-energia-71-cidades-ms-nova-andradina/",
+     "publicado_rss": "2026-12-28T15:24:25+00:00",
+     "visto_em": "2026-12-28T12:30:07-03:00",
+     "evidencia": "produtores do município relataram completar seis dias sem energia após desligamento preventivo realizado por segurança devido à cheia do Rio Ivinhema"
+    },
+    {
+     "titulo": "Há seis dias sem energia, produtores rurais recorrem a geradores e temem perdas na pecuária em MS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/28/ha-seis-dias-sem-energia-produtores-rurais-recorrem-a-geradores-e-temem-perdas-na-pecuaria-em-ms.ghtml",
+     "publicado_rss": "2026-12-28T11:33:16+00:00",
+     "visto_em": "2026-12-28T09:00:06-03:00",
+     "evidencia": "que estão há seis dias sem energia elétrica após a cheia do Rio Ivinhema"
     }
    ]
   },
@@ -16133,197 +16516,6 @@
      "publicado_rss": "2026-12-30T17:30:20+00:00",
      "visto_em": "2026-12-30T15:00:07-03:00",
      "evidencia": "O objetivo é atender principalmente os bairros mais afetados pela falta de água."
-    }
-   ]
-  },
-  {
-   "id": "40c98fffa9ac",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água atinge várias regiões de Foz do Iguaçu (PR)",
-   "resumo": "A Sanepar relata falta de água em diferentes regiões de Foz do Iguaçu em 24/12, com consumo elevado pela onda de calor, e mantém manobras operacionais até 26/12. Caminhões-pipa reforçam o abastecimento em áreas estratégicas e unidades prioritárias, e a empresa pede economia.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Foz do Iguaçu",
-   "uf": "PR",
-   "cod_ibge": "4108304",
-   "lat": -25.468,
-   "lon": -54.4832,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-24",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-25T10:00:18-03:00",
-   "atualizado_em": "2026-12-30T15:04:38-03:00",
-   "outros_locais": null,
-   "n_fontes": 19,
-   "n_veiculos": 11,
-   "fonte_unica": false,
-   "com_evidencia": 19,
-   "com_texto": 17,
-   "fontes": [
-    {
-     "titulo": "Falta de água se arrasta por dias e afeta bairros de Foz do Iguaçu",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/pr/parana/videos-meio-dia-parana/video/falta-de-agua-se-arrasta-por-dias-e-afeta-bairros-de-foz-do-iguacu-15373009.ghtml",
-     "publicado_rss": "2026-12-30T17:29:09+00:00",
-     "visto_em": "2026-12-30T15:00:07-03:00",
-     "evidencia": "Falta de água se arrasta por dias e afeta bairros de Foz do Iguaçu"
-    },
-    {
-     "titulo": "Sanepar mantém redução de água nesta 4.ª, e prefeitura notifica companhia",
-     "veiculo": "H2FOZ",
-     "url": "https://www.h2foz.com.br/geral/sanepar-mantem-reducao-agua-foz-do-iguacu/",
-     "publicado_rss": "2026-12-30T11:15:32+00:00",
-     "visto_em": "2026-12-30T10:00:06-03:00",
-     "evidencia": "moradores convivem com o infortúnio diário da falta ou restrição de água."
-    },
-    {
-     "titulo": "Falta de água deve continuar em Foz até a virada do ano, diz Sanepar",
-     "veiculo": "GDia",
-     "url": "https://gdia.com.br/noticia/7624/falta-de-agua-deve-continuar-em-foz-ate-a-virada-do-ano-diz-sanepar",
-     "publicado_rss": "2026-12-30T12:20:00+00:00",
-     "visto_em": "2026-12-30T09:30:07-03:00",
-     "evidencia": "A crise no abastecimento de água em Foz do Iguaçu deve atravessar os últimos dias de 2026 sem uma previsão definida para a normalização do serviço."
-    },
-    {
-     "titulo": "Prefeitura notifica Sanepar e dá prazo de 48 horas para explicar falta de água em Foz do Iguaçu",
-     "veiculo": "Rádio Cultura Foz",
-     "url": "https://www.radioculturafoz.com.br/2026/12/29/prefeitura-notifica-sanepar-e-da-prazo-de-48-horas-para-explicar-falta-de-agua-em-foz-do-iguacu/",
-     "publicado_rss": "2026-12-30T02:00:16+00:00",
-     "visto_em": "2026-12-30T07:00:06-03:00",
-     "evidencia": "foram registradas reclamações de falta de água em pelo menos 23 localidades desde o dia 24 de dezembro."
-    },
-    {
-     "titulo": "Prefeitura dá 48 horas para Sanepar explicar falta de água em pelo menos 23 localidades",
-     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
-     "url": "https://foz.portaldacidade.com/noticias/cidade/prefeitura-da-48-horas-para-sanepar-explicar-falta-de-agua-em-pelo-menos-23-localidades-1324",
-     "publicado_rss": "2026-12-30T02:12:00+00:00",
-     "visto_em": "2026-12-29T23:30:07-03:00",
-     "evidencia": "Segundo a Secretaria Municipal de Meio Ambiente, foram registradas reclamações de falta de água em pelo menos 23 localidades."
-    },
-    {
-     "titulo": "Sanepar reduz pressão em alguns bairros para abastecer outros e falta de água persiste",
-     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
-     "url": "https://foz.portaldacidade.com/noticias/cidade/sanepar-reduz-pressao-em-alguns-bairros-para-abastecer-outros-e-falta-de-agua-persiste-2848",
-     "publicado_rss": "2026-12-29T18:27:00+00:00",
-     "visto_em": "2026-12-29T16:00:07-03:00",
-     "evidencia": "Moradores de diferentes bairros de Foz do Iguaçu continuam enfrentando problemas no fornecimento de água nesta terça-feira (29), uma semana após o início da onda de calor que atingiu o município."
-    },
-    {
-     "titulo": "Moradores compram galões para enfrentar a falta de água em Foz do Iguaçu",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/pr/parana/videos-boa-noite-parana/video/moradores-compram-galoes-para-enfrentar-a-falta-de-agua-em-foz-do-iguacu-15368730.ghtml",
-     "publicado_rss": "2026-12-29T00:01:14+00:00",
-     "visto_em": "2026-12-28T21:30:08-03:00",
-     "evidencia": "Moradores compram galões para enfrentar a falta de água em Foz do Iguaçu"
-    },
-    {
-     "titulo": "Falta de água em Foz leva vereadores a propor CPI da Sanepar",
-     "veiculo": "Clickfoz",
-     "url": "https://clickfozdoiguacu.com.br/falta-de-agua-foz-cpi-sanepar/",
-     "publicado_rss": "2026-12-28T17:32:13+00:00",
-     "visto_em": "2026-12-28T15:00:08-03:00",
-     "evidencia": "famílias de diferentes regiões da cidade enfrentaram torneiras secas e baixa pressão na rede de abastecimento"
-    },
-    {
-     "titulo": "Silva e Luna se manifesta sobre falta de água em Foz",
-     "veiculo": "Não viu?",
-     "url": "https://www.naoviu.com.br/silva-e-luna-se-manifesta-sobre-falta-de-agua-em-foz/",
-     "publicado_rss": "2026-12-28T12:57:12+00:00",
-     "visto_em": "2026-12-28T11:30:07-03:00",
-     "evidencia": "A falta de água em diferentes regiões de Foz do Iguaçu levou o prefeito General Silva e Luna a se manifestar publicamente neste domingo (27)."
-    },
-    {
-     "titulo": "“Falta de água não pode virar rotina”, diz Silva e Luna ao cobrar medidas da Sanepar",
-     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
-     "url": "https://foz.portaldacidade.com/noticias/cidade/falta-de-agua-nao-pode-virar-rotina-diz-silva-e-luna-ao-cobrar-medidas-da-sanepar-3655",
-     "publicado_rss": "2026-12-28T12:49:00+00:00",
-     "visto_em": "2026-12-28T10:00:06-03:00",
-     "evidencia": "Apesar disso, moradores de diferentes bairros continuavam relatando falta de água e baixa pressão nas torneiras."
-    },
-    {
-     "titulo": "Réveillon em Foz, falta de água e missão humanitária: quatro notícias para começar a semana bem informado",
-     "veiculo": "Clickfoz",
-     "url": "https://clickfozdoiguacu.com.br/reveillon-em-foz-falta-de-agua-e-missao-humanitaria-quatro-noticias-para-comecar-a-semana-bem-informado/",
-     "publicado_rss": "2026-12-28T12:13:25+00:00",
-     "visto_em": "2026-12-28T09:30:07-03:00",
-     "evidencia": "Os problemas no abastecimento de água durante o Natal mobilizaram sete vereadores de Foz do Iguaçu"
-    },
-    {
-     "titulo": "FOZ DO IGUAÇU E OUTRAS CIDADES DO PARANÁ ENFRENTAM PROBLEMAS NO ABASTECIMENTO DE ÁGUA EM MEIO AO CALOR INTENSO",
-     "veiculo": "www.oesteagora.com.br",
-     "url": "https://www.oesteagora.com.br/2026/12/27/foz-do-iguacu-e-outras-cidades-do-parana-enfrentam-problemas-no-abastecimento-de-agua-em-meio-ao-calor-intenso/",
-     "publicado_rss": "2026-12-27T12:45:56+00:00",
-     "visto_em": "2026-12-27T10:00:06-03:00",
-     "evidencia": "A solução adotada para minimizar os problemas no abastecimento foi um rodízio noturno, das 0h às 6h."
-    },
-    {
-     "titulo": "Calor, falta de água e indignação com a Sanepar",
-     "veiculo": "H2FOZ",
-     "url": "https://www.h2foz.com.br/editorial/calor-falta-de-agua-e-indignacao-com-a-sanepar/",
-     "publicado_rss": "2026-12-27T11:16:27+00:00",
-     "visto_em": "2026-12-27T08:30:06-03:00",
-     "evidencia": "Casas cheias, famílias reunidas, preparação dos alimentos e nada de água."
-    },
-    {
-     "titulo": "Após novo episódio de falta de água no Natal, vereadores querem abrir CPI da Sanepar",
-     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
-     "url": "https://foz.portaldacidade.com/noticias/politica/apos-novo-episodio-de-falta-de-agua-no-natal-vereadores-querem-abrir-cpi-da-sanepar-3707",
-     "publicado_rss": "2026-12-26T19:34:00+00:00",
-     "visto_em": "2026-12-26T17:00:07-03:00",
-     "evidencia": "Problemas no abastecimento começaram na véspera de Natal e seguem neste sábado (26)."
-    },
-    {
-     "titulo": "Com sensação térmica de até 45°C, moradores podem enfrentar falta de água neste sábado",
-     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
-     "url": "https://foz.portaldacidade.com/noticias/cidade/com-sensacao-termica-de-ate-450c-moradores-podem-enfrentar-falta-de-agua-neste-sabado-5803",
-     "publicado_rss": "2026-12-26T13:57:00+00:00",
-     "visto_em": "2026-12-26T11:30:07-03:00",
-     "evidencia": "Caminhões-pipa também estão sendo utilizados para reforçar o abastecimento em áreas estratégicas e unidades prioritárias, como hospitais e postos de saúde."
-    },
-    {
-     "titulo": "Falta de água continua em bairros e moradores denunciam água suja nas torneiras; veja vídeo",
-     "veiculo": "Perrengue Mato Grosso",
-     "url": "https://perrenguematogrosso.com/noticia/78138/falta-de-agua-continua-em-bairros-e-moradores-denunciam-agua-suja-nas-torneiras-veja-video",
-     "publicado_rss": "2026-12-26T13:09:00+00:00",
-     "visto_em": "2026-12-26T10:30:06-03:00",
-     "evidencia": "Para algumas famílias, o problema continua sendo a falta de água para atividades básicas."
-    },
-    {
-     "titulo": "Moradores enfrentam falta de água e denunciam retorno do abastecimento com líquido escuro; veja vídeo",
-     "veiculo": "O Matogrossense",
-     "url": "https://omatogrossense.com/moradores-enfrentam-falta-de-agua-e-denunciam-retorno-do-abastecimento-com-liquido-escuro-veja-video/",
-     "publicado_rss": "2026-12-26T13:09:00+00:00",
-     "visto_em": "2026-12-26T10:30:06-03:00",
-     "evidencia": "Em alguns bairros, os moradores seguem sem água para atender às necessidades básicas."
-    },
-    {
-     "titulo": "Falta de água volta a atingir Foz durante onda de calor; Sanepar prevê manobras no abastecimento",
-     "veiculo": "Prensa Mercosur",
-     "url": "https://prensamercosur.org/2026/12/25/falta-de-agua-volta-a-atingir-foz-durante-onda-de-calor-sanepar-preve-manobras-no-abastecimento/",
-     "publicado_rss": "2026-12-25T13:20:58+00:00",
-     "visto_em": "2026-12-25T10:30:09-03:00",
-     "evidencia": "Moradores de diferentes regiões de Foz do Iguaçu relataram problemas no abastecimento de água na véspera de Natal."
-    },
-    {
-     "titulo": "Com falta de água em Foz do Iguaçu, Sanepar pede economia",
-     "veiculo": "H2FOZ",
-     "url": "https://www.h2foz.com.br/geral/falta-de-agua-foz-do-iguacu-sanepar/",
-     "publicado_rss": "2026-12-25T12:51:24+00:00",
-     "visto_em": "2026-12-25T10:00:18-03:00",
-     "evidencia": "Com relatos de falta de água em diferentes regiões de Foz do Iguaçu nessa quinta-feira, 24, véspera de Natal"
     }
    ]
   },
@@ -16722,85 +16914,6 @@
      "publicado_rss": "2026-12-27T17:30:45+00:00",
      "visto_em": "2026-12-27T15:00:06-03:00",
      "evidencia": "Os reservatórios de água tratada não conseguem recuperar seus níveis, o que tem comprometido o abastecimento em alguns pontos, sobretudo nas regiões mais altas e nas extremidades das redes de distribuição."
-    }
-   ]
-  },
-  {
-   "id": "9b47f3268c70",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Moradores de Santa Luzia (MG) relatam oito dias de falta de água",
-   "resumo": "Moradores de Santa Luzia, na Grande BH, relatam oito dias com abastecimento intermitente. A Copasa atribui o problema ao consumo elevado na onda de calor, não deu prazo para normalizar e diz que usa caminhões-pipa; há relatos também em Ribeirão das Neves, Pedro Leopoldo, Lagoa Santa, Capim Branco, Betim e Belo Horizonte.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Santa Luzia",
-   "uf": "MG",
-   "cod_ibge": "3157807",
-   "lat": -19.7448,
-   "lon": -43.8366,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-28",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-28T07:00:08-03:00",
-   "atualizado_em": "2026-12-30T13:34:55-03:00",
-   "outros_locais": null,
-   "n_fontes": 5,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "Prefeitura de Santa Luzia aciona MP contra Copasa após oito dias de falta de água",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/30/prefeitura-de-santa-luzia-aciona-mp-contra-copasa-apos-oito-dias-de-falta-de-agua.ghtml",
-     "publicado_rss": "2026-12-30T14:43:37+00:00",
-     "visto_em": "2026-12-30T13:30:06-03:00",
-     "evidencia": "A falta de água que já dura mais de oito dias em alguns bairros da cidade."
-    },
-    {
-     "titulo": "Prefeitura de Santa Luzia aciona MP contra Copasa por falta de água",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/prefeitura-de-santa-luzia-aciona-mp-contra-copasa-apos-oito-dias-de-falta-de-agua/",
-     "publicado_rss": "2026-12-30T15:08:58+00:00",
-     "visto_em": "2026-12-30T12:30:06-03:00",
-     "evidencia": "devido à falta de água que persiste por mais de oito dias em diversos bairros da cidade"
-    },
-    {
-     "titulo": "Técnicos da Arsae MG cobram da Copasa solução para desabastecimento de água",
-     "veiculo": "R7",
-     "url": "https://www.r7.com/minas-gerais/balanco-geral-mg/video/tecnicos-da-arsae-mg-cobram-da-copasa-solucao-para-desabastecimento-de-agua-29122026/",
-     "publicado_rss": "2026-12-29T18:52:04+00:00",
-     "visto_em": "2026-12-29T16:00:07-03:00",
-     "evidencia": "Moradores de vários bairros da Grande Belo Horizonte estão enfrentando problemas de abastecimento de água."
-    },
-    {
-     "titulo": "Prefeito de Santa Luzia denuncia Copasa por falta de água",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/prefeito-paulo-bigodinho-denuncia-copasa-no-ministerio-publico-por-falta-de-agua/",
-     "publicado_rss": "2026-12-29T03:12:08+00:00",
-     "visto_em": "2026-12-29T07:00:08-03:00",
-     "evidencia": "falta de abastecimento de água em vários bairros da cidade"
-    },
-    {
-     "titulo": "Moradores de Santa Luzia enfrentam falta de água há oito dias",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/morador-de-santa-luzia-passa-oito-dias-sem-agua-e-copasa-nao-da-prazo-para-normalizar/",
-     "publicado_rss": "2026-12-28T03:09:09+00:00",
-     "visto_em": "2026-12-28T07:00:08-03:00",
-     "evidencia": "Um morador de Santa Luzia, na Região Metropolitana de Belo Horizonte, viveu a experiência de passar oito dias sem água em casa, chegando ao Natal em meio a essa dificuldade."
     }
    ]
   },
@@ -21764,61 +21877,6 @@
    ]
   },
   {
-   "id": "5925f4f1ba54",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "energia",
-   "titulo": "Cheia do Rio Ivinhema deixa bairros rurais de Nova Andradina (MS) seis dias sem energia",
-   "resumo": "Centenas de famílias dos bairros rurais Laranjal, São Bento e Papagaio estão sem energia desde 22/12, quando a Energisa desligou a rede de forma preventiva diante da cheia do Rio Ivinhema. Não há previsão de religação, e produtores usam geradores para manter água ao gado e refrigerar o leite.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Nova Andradina",
-   "uf": "MS",
-   "cod_ibge": "5006200",
-   "lat": -21.9256,
-   "lon": -53.422,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Ivinhema",
-   "data_evento": "2026-12-22",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-28T09:00:06-03:00",
-   "atualizado_em": "2026-12-28T12:34:22-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Apagões deixam 4.750 imóveis sem energia em 71 cidades de MS; fazendas em Nova Andradina somam seis dias no escuro",
-     "veiculo": "Hoje Cidades",
-     "url": "https://hojecidades.com.br/apagoes-4750-imoveis-sem-energia-71-cidades-ms-nova-andradina/",
-     "publicado_rss": "2026-12-28T15:24:25+00:00",
-     "visto_em": "2026-12-28T12:30:07-03:00",
-     "evidencia": "produtores do município relataram completar seis dias sem energia após desligamento preventivo realizado por segurança devido à cheia do Rio Ivinhema"
-    },
-    {
-     "titulo": "Há seis dias sem energia, produtores rurais recorrem a geradores e temem perdas na pecuária em MS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/28/ha-seis-dias-sem-energia-produtores-rurais-recorrem-a-geradores-e-temem-perdas-na-pecuaria-em-ms.ghtml",
-     "publicado_rss": "2026-12-28T11:33:16+00:00",
-     "visto_em": "2026-12-28T09:00:06-03:00",
-     "evidencia": "que estão há seis dias sem energia elétrica após a cheia do Rio Ivinhema"
-    }
-   ]
-  },
-  {
    "id": "65e590d8a0dc",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -22706,14 +22764,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-22T17:30:07-03:00",
-   "atualizado_em": "2026-12-30T15:33:36-03:00",
+   "atualizado_em": "2026-12-30T16:33:44-03:00",
    "outros_locais": [],
-   "n_fontes": 98,
-   "n_veiculos": 25,
+   "n_fontes": 99,
+   "n_veiculos": 26,
    "fonte_unica": false,
-   "com_evidencia": 96,
-   "com_texto": 97,
+   "com_evidencia": 97,
+   "com_texto": 98,
    "fontes": [
+    {
+     "titulo": "Mais de 2 mil pessoas seguem fora de casa após temporais no Rio Grande do Sul",
+     "veiculo": "Fato Amazônico",
+     "url": "https://fatoamazonico.com.br/mais-de-2-mil-pessoas-seguem-fora-de-casa-apos-temporais-no-rio-grande-do-sul/",
+     "publicado_rss": "2026-12-30T19:24:11+00:00",
+     "visto_em": "2026-12-30T16:30:07-03:00",
+     "evidencia": "Mais de 2 mil pessoas continuam fora de casa nesta quarta-feira (30), em municípios da Fronteira Oeste do Rio Grande do Sul, após temporais registrados na região há cerca de uma semana."
+    },
     {
      "titulo": "Rio sobe 3,44 metros acima da cota de inundação, e chuva de até 120 mm em 24 horas pode prolongar cheias no RS",
      "veiculo": "ND Mais",
@@ -28378,41 +28444,41 @@
   "aguardando": 37
  },
  "rodada": {
-  "ultima_rodada": "2026-12-30T16:00:07-03:00",
+  "ultima_rodada": "2026-12-30T16:30:07-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 108,
-   "itens_unicos": 87,
+   "itens_brutos": 120,
+   "itens_unicos": 96,
    "completa": true,
-   "novos": 15,
+   "novos": 22,
    "descartes_filtro": 3
   },
   "triagem": {
    "executada": true,
-   "na_fila": 15,
-   "passaram_passo1": 6,
-   "lidas_passo2": 6,
-   "eventos_extraidos": 4,
-   "eventos_decididos": 2,
+   "na_fila": 22,
+   "passaram_passo1": 11,
+   "lidas_passo2": 11,
+   "eventos_extraidos": 9,
+   "eventos_decididos": 1,
    "fora_do_lote": 0,
-   "espera_lote_s": 74,
+   "espera_lote_s": 43,
    "pendentes": 0,
-   "ana_na_midia": 1,
+   "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.007975,
-   "chamadas": 9,
+   "custo_rodada_usd": 0.014393,
+   "chamadas": 14,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.00391,
-    "claude-sonnet-5-5": 0.004065
+    "claude-haiku-5-5": 0.007412,
+    "claude-sonnet-5-5": 0.006981
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.4065,
-  "mes_usd": 28.7258,
+  "hoje_usd": 0.4209,
+  "mes_usd": 28.7402,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
