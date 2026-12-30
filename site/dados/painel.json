@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T15:34:42-03:00",
+ "gerado_em": "2026-12-30T16:05:08-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-25T12:30:07-03:00",
-   "atualizado_em": "2026-12-30T15:33:57-03:00",
+   "atualizado_em": "2026-12-30T16:03:23-03:00",
    "outros_locais": [],
-   "n_fontes": 89,
+   "n_fontes": 90,
    "n_veiculos": 58,
    "fonte_unica": false,
-   "com_evidencia": 88,
-   "com_texto": 86,
+   "com_evidencia": 89,
+   "com_texto": 87,
    "fontes": [
+    {
+     "titulo": "Novo temporal deixa mais de 100 casas destelhadas em Rosário do Sul; nível do Rio Santa Maria se aproxima dos 8 metros",
+     "veiculo": "Bei Notícias",
+     "url": "https://bei.net.br/plantao/novo-temporal-deixa-mais-de-100-casas-destelhadas-em-rosario-do-sul-nivel-do-rio-santa-maria-se-aproxima-dos-8-metros.30902014",
+     "publicado_rss": "2026-12-30T18:51:00+00:00",
+     "visto_em": "2026-12-30T16:00:07-03:00",
+     "evidencia": "Já afetada pela cheia do Rio Santa Maria, Rosário do Sul voltou a ser atingida por um temporal nesta quarta-feira (30), que deixou mais de 100 casas destelhadas e provocou quedas de árvores e postes."
+    },
     {
      "titulo": "Efeito Super El Niño: Enchentes deixam milhares de gaúchos fora de casa na virada do ano | abc+",
      "veiculo": "Howl.Link",
@@ -7470,6 +7478,69 @@
    ]
   },
   {
+   "id": "b598bd54d764",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Reparo em adutora compromete abastecimento em Carapicuíba, Jandira e Itapevi (SP)",
+   "resumo": "A Sabesp faz reparo emergencial em adutora do Sistema São Lourenço, e o abastecimento segue comprometido em Carapicuíba, Jandira e Itapevi, com impactos parciais em Cotia, Barueri, Santana de Parnaíba e Pirapora do Bom Jesus. A conclusão está prevista para a noite de 30/12, com 20 caminhões-pipa mobilizados e até 48 horas para normalizar o fornecimento.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Carapicuíba",
+   "uf": "SP",
+   "cod_ibge": "3510609",
+   "lat": -23.55,
+   "lon": -46.8419,
+   "localizacao": "município",
+   "corpo_hidrico": "Sistema São Lourenço (adutora)",
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T09:30:07-03:00",
+   "atualizado_em": "2026-12-30T16:03:33-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Falta de água e lixo na rua: os transtornos em SP antes da virada de ano",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/falta-de-agua-e-lixo-na-rua-os-transtornos-em-sp-antes-da-virada-de-ano",
+     "publicado_rss": "2026-12-30T18:42:00+00:00",
+     "visto_em": "2026-12-30T16:00:07-03:00",
+     "evidencia": "A Sabesp informou, nessa terça-feira (29/12), ter identificado um vazamento em uma adutora de grande porte do Sistema São Lourenço, o que afetou o abastecimento de água em Carapicuíba, Jandira e Itapevi."
+    },
+    {
+     "titulo": "Dano em adutora da Sabesp coloca 7 cidades da Grande SP sob risco de desabastecimento de água",
+     "veiculo": "O GLOBO",
+     "url": "https://oglobo.globo.com/brasil/noticia/2026/12/30/dano-em-adutora-da-sabesp-coloca-7-cidades-da-grande-sp-sob-risco-de-desabastecimento-de-agua.ghtml",
+     "publicado_rss": "2026-12-30T14:01:28+00:00",
+     "visto_em": "2026-12-30T11:30:07-03:00",
+     "evidencia": "Um vazamento identificado numa adutora de grande porte do Sistema São Lourenço, operado pela Sabesp na região metropolitana de São Paulo, colocou sob risco de desabastecimento de água ao menos seis municípios às vésperas do fim de ano."
+    },
+    {
+     "titulo": "Sabesp prevê fim do reparo na adutora nesta quarta (30)",
+     "veiculo": "Portal ABC do ABC",
+     "url": "https://www.abcdoabc.com.br/sabesp-preve-fim-do-reparo-adutora-quarta-30/",
+     "publicado_rss": "2026-12-30T12:12:39+00:00",
+     "visto_em": "2026-12-30T09:30:07-03:00",
+     "evidencia": "Por causa da parada necessária para o conserto, o abastecimento segue comprometido em Carapicuíba, Jandira e Itapevi."
+    }
+   ]
+  },
+  {
    "id": "e941eed3c0f4",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -12049,61 +12120,6 @@
      "publicado_rss": "2026-12-14T13:16:43+00:00",
      "visto_em": "2026-12-14T10:30:06-03:00",
      "evidencia": "Segundo o boletim da Sala de Situação do Instituto de Meio Ambiente de Mato Grosso do Sul (Imasul), divulgado na sexta-feira (11), o Rio Dourados atingiu 4,19 metros, ultrapassando a cota de emergência, estabelecida em 4 metros."
-    }
-   ]
-  },
-  {
-   "id": "b598bd54d764",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Reparo em adutora compromete abastecimento em Carapicuíba, Jandira e Itapevi (SP)",
-   "resumo": "A Sabesp faz reparo emergencial em adutora do Sistema São Lourenço, e o abastecimento segue comprometido em Carapicuíba, Jandira e Itapevi, com impactos parciais em Cotia, Barueri, Santana de Parnaíba e Pirapora do Bom Jesus. A conclusão está prevista para a noite de 30/12, com 20 caminhões-pipa mobilizados e até 48 horas para normalizar o fornecimento.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Carapicuíba",
-   "uf": "SP",
-   "cod_ibge": "3510609",
-   "lat": -23.55,
-   "lon": -46.8419,
-   "localizacao": "município",
-   "corpo_hidrico": "Sistema São Lourenço (adutora)",
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T09:30:07-03:00",
-   "atualizado_em": "2026-12-30T11:34:45-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Dano em adutora da Sabesp coloca 7 cidades da Grande SP sob risco de desabastecimento de água",
-     "veiculo": "O GLOBO",
-     "url": "https://oglobo.globo.com/brasil/noticia/2026/12/30/dano-em-adutora-da-sabesp-coloca-7-cidades-da-grande-sp-sob-risco-de-desabastecimento-de-agua.ghtml",
-     "publicado_rss": "2026-12-30T14:01:28+00:00",
-     "visto_em": "2026-12-30T11:30:07-03:00",
-     "evidencia": "Um vazamento identificado numa adutora de grande porte do Sistema São Lourenço, operado pela Sabesp na região metropolitana de São Paulo, colocou sob risco de desabastecimento de água ao menos seis municípios às vésperas do fim de ano."
-    },
-    {
-     "titulo": "Sabesp prevê fim do reparo na adutora nesta quarta (30)",
-     "veiculo": "Portal ABC do ABC",
-     "url": "https://www.abcdoabc.com.br/sabesp-preve-fim-do-reparo-adutora-quarta-30/",
-     "publicado_rss": "2026-12-30T12:12:39+00:00",
-     "visto_em": "2026-12-30T09:30:07-03:00",
-     "evidencia": "Por causa da parada necessária para o conserto, o abastecimento segue comprometido em Carapicuíba, Jandira e Itapevi."
     }
    ]
   },
@@ -25591,6 +25607,19 @@
   "dias": 7,
   "itens": [
    {
+    "data": "2026-12-30T18:29:19+00:00",
+    "titulo": "OVALE: VÍDEO: Jaguari chega a 102% e libera água pelo vertedouro",
+    "resumo": "A ANA forneceu dados, atualizados em 28 de dezembro, mostrando que a represa de Jaguari teve o maior crescimento proporcional entre as principais represas da região, de cerca de 38% para 102,65% do volume.",
+    "fontes": [
+     {
+      "titulo": "OVALE: VÍDEO: Jaguari chega a 102% e libera água pelo vertedouro",
+      "veiculo": "sampi.net.br",
+      "url": "https://sampi.net.br/ovale/noticias/3028573/vale-do-paraiba/2026/12/video-jaguari-chega-a-102-e-libera-agua-pelo-vertedouro",
+      "visto_em": "2026-12-30T16:00:07-03:00"
+     }
+    ]
+   },
+   {
     "data": "2026-12-30T17:42:48+00:00",
     "titulo": "Mato Grosso do Sul cumpre requisito da ANA para buscar verbas de saneamento",
     "resumo": "A ANA validou o cumprimento, pelo Mato Grosso do Sul, dos requisitos de regulação para o ciclo de 2027, o que permite a municípios regulados pela agência estadual buscar recursos federais de saneamento.",
@@ -28346,44 +28375,44 @@
  "contagem": {
   "publicados": 171,
   "em_acompanhamento": 27,
-  "aguardando": 36
+  "aguardando": 37
  },
  "rodada": {
-  "ultima_rodada": "2026-12-30T15:30:06-03:00",
+  "ultima_rodada": "2026-12-30T16:00:07-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 116,
-   "itens_unicos": 91,
+   "itens_brutos": 108,
+   "itens_unicos": 87,
    "completa": true,
-   "novos": 30,
-   "descartes_filtro": 5
+   "novos": 15,
+   "descartes_filtro": 3
   },
   "triagem": {
    "executada": true,
-   "na_fila": 30,
-   "passaram_passo1": 12,
-   "lidas_passo2": 12,
-   "eventos_extraidos": 7,
-   "eventos_decididos": 1,
-   "fora_do_lote": 1,
-   "espera_lote_s": 0,
+   "na_fila": 15,
+   "passaram_passo1": 6,
+   "lidas_passo2": 6,
+   "eventos_extraidos": 4,
+   "eventos_decididos": 2,
+   "fora_do_lote": 0,
+   "espera_lote_s": 74,
    "pendentes": 0,
-   "ana_na_midia": 0,
+   "ana_na_midia": 1,
    "caso": 0,
-   "custo_rodada_usd": 0.032337,
-   "chamadas": 16,
+   "custo_rodada_usd": 0.007975,
+   "chamadas": 9,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.007751,
-    "claude-sonnet-5-5": 0.024586
+    "claude-haiku-5-5": 0.00391,
+    "claude-sonnet-5-5": 0.004065
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.3985,
-  "mes_usd": 28.7178,
+  "hoje_usd": 0.4065,
+  "mes_usd": 28.7258,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
