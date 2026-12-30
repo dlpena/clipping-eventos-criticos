@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T07:09:01-03:00",
+ "gerado_em": "2026-12-30T07:46:30-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -14477,6 +14477,53 @@
    ]
   },
   {
+   "id": "a70ac1aae29a",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Faxinal (PR) decreta situação de emergência após temporal de 19 de dezembro",
+   "resumo": "A Prefeitura de Faxinal publicou em 29/12 novo decreto de Situação de Emergência, com vigência de 180 dias, após o temporal de 19/12 que causou enxurradas e inundações. Segundo o texto, houve danos em estradas rurais, pontes e bueiros e prejuízos em lavouras e pastagens.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Faxinal",
+   "uf": null,
+   "cod_ibge": null,
+   "lat": null,
+   "lon": null,
+   "localizacao": "sem localização",
+   "corpo_hidrico": "córrego Machadinho",
+   "data_evento": "2026-12-19",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T07:00:06-03:00",
+   "atualizado_em": "2026-12-30T07:33:49-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Faxinal decreta novamente Situação de Emergência após temporal causar novos prejuízos no município",
+     "veiculo": "Jornal Repórter do Vale",
+     "url": "https://jornalreporterdovale.com/faxinal-decreta-novamente-situacao-de-emergencia-apos-temporal-causar-novos-prejuizos-no-municipio/",
+     "publicado_rss": "2026-12-30T09:09:35+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "A Prefeitura de Faxinal declarou novamente Situação de Emergência nas áreas do município atingidas pelas fortes chuvas."
+    }
+   ]
+  },
+  {
    "id": "516b590acca5",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -15024,17 +15071,26 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-29T08:30:06-03:00",
-   "atualizado_em": "2026-12-30T07:09:01-03:00",
+   "atualizado_em": "2026-12-30T07:46:27-03:00",
    "outros_locais": [
     "Petrolina",
-    "Lagoa Grande"
+    "Lagoa Grande",
+    "Petrolândia"
    ],
-   "n_fontes": 16,
-   "n_veiculos": 14,
+   "n_fontes": 17,
+   "n_veiculos": 15,
    "fonte_unica": false,
-   "com_evidencia": 16,
-   "com_texto": 14,
+   "com_evidencia": 17,
+   "com_texto": 15,
    "fontes": [
+    {
+     "titulo": "Governo de Pernambuco decreta situação de emergência por estiagem em Petrolândia, Tacaratu, Jatobá e mais 87 municípios",
+     "veiculo": "Blog de Assis Ramalho",
+     "url": "https://www.assisramalho.com.br/2026/12/governo-de-pernambuco-decreta-situacao.html",
+     "publicado_rss": "2026-12-30T10:05:00+00:00",
+     "visto_em": "2026-12-30T07:30:07-03:00",
+     "evidencia": "O Governo de Pernambuco decretou situação de emergência por estiagem em 90 municípios do estado."
+    },
     {
      "titulo": "Raquel Lyra decreta situação de emergência em 90 municípios por causa da estiagem agravada pelo El Niño",
      "veiculo": "Blog do Mário Flávio",
@@ -15444,523 +15500,6 @@
    ]
   },
   {
-   "id": "592d01234a83",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Vazamentos em adutoras deixam 12 municípios de Sergipe sem água",
-   "resumo": "Vazamentos nas adutoras Semiárido e da região de Graccho Cardoso interromperam o abastecimento em 12 municípios sergipanos, segundo a Iguá Sergipe. A retomada está prevista a partir da 1h de 30/12 na Adutora Semiárido e das 12h de 31/12 em Graccho Cardoso.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Graccho Cardoso",
-   "uf": "SE",
-   "cod_ibge": "2802601",
-   "lat": -10.2226,
-   "lon": -37.2188,
-   "localizacao": "município",
-   "corpo_hidrico": "Adutora Semiárido",
-   "data_evento": "2026-12-29",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T07:00:06-03:00",
-   "atualizado_em": "2026-12-30T07:07:03-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Vazamentos Em Adutoras Deixam 12 Municipios De Sergipe Sem Agua",
-     "veiculo": "Isto é Aracaju",
-     "url": "https://istoearacaju.com.br/vazamentos-em-adutoras-deixam-12-municipios-de-sergipe-sem-agua/",
-     "publicado_rss": "2026-12-30T06:17:44+00:00",
-     "visto_em": "2026-12-30T07:00:06-03:00",
-     "evidencia": "Moradores de 12 municípios sergipanos tiveram o abastecimento de água interrompido nesta terça-feira, 29 de dezembro de 2026, em razão de vazamentos em adutoras."
-    }
-   ]
-  },
-  {
-   "id": "bda3aab8a321",
-   "secao": "desastres",
-   "tipo_evento": "outro",
-   "titulo": "Chuvas destroem ponte e isolam Aldeia Pirakuá, em Bela Vista (MS)",
-   "resumo": "Fortes chuvas destruíram a ponte de acesso à Aldeia Pirakuá, em Bela Vista, e isolaram a comunidade Guarani Kaiowá. Em 29/12, o Governo de MS levou por helicóptero mais de uma tonelada de donativos, após tentativas de chegada por terra sem êxito.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Bela Vista",
-   "uf": "MS",
-   "cod_ibge": "5002100",
-   "lat": -21.9346,
-   "lon": -56.5384,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-29",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-29T19:00:08-03:00",
-   "atualizado_em": "2026-12-30T07:06:33-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Governo do Estado envia suprimentos por helicóptero a indígenas isolados em Bela Vista",
-     "veiculo": "Jornal Imagem",
-     "url": "https://jornalimagem.com.br/governo-do-estado-envia-suprimentos-por-helicoptero-a-indigenas-isolados-em-bela-vista/",
-     "publicado_rss": "2026-12-30T01:06:07+00:00",
-     "visto_em": "2026-12-30T07:00:06-03:00",
-     "evidencia": "A necessidade do envio aéreo surgiu porque as fortes chuvas na região destruíram a ponte que dá acesso à aldeia."
-    },
-    {
-     "titulo": "Helicóptero leva doações à Aldeia Pirakuá após destruição de ponte",
-     "veiculo": "Folha MS",
-     "url": "https://folhams.com.br/2026/12/29/helicoptero-leva-doacoes-a-aldeia-pirakua-apos-destruicao-de-ponte/",
-     "publicado_rss": "2026-12-29T21:40:03+00:00",
-     "visto_em": "2026-12-29T19:00:08-03:00",
-     "evidencia": "A comunidade ficou isolada após fortes chuvas destruírem a ponte de acesso, e tentativas de chegada por terra não tiveram sucesso."
-    }
-   ]
-  },
-  {
-   "id": "740e07c9da1f",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água afeta Taubaté, Pindamonhangaba e outras cidades paulistas no Natal",
-   "resumo": "A Arsesp determinou medidas emergenciais à Sabesp após falta de água no feriado de Natal em vários municípios paulistas. Em Taubaté, moradores relataram mais de 15 horas sem água em 25/12, e quatro bairros de Pindamonhangaba têm problemas desde 24/12.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Taubaté",
-   "uf": "SP",
-   "cod_ibge": "3554102",
-   "lat": -23.0871,
-   "lon": -45.5024,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-25",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-25T19:30:08-03:00",
-   "atualizado_em": "2026-12-30T07:06:19-03:00",
-   "outros_locais": null,
-   "n_fontes": 18,
-   "n_veiculos": 12,
-   "fonte_unica": false,
-   "com_evidencia": 18,
-   "com_texto": 17,
-   "fontes": [
-    {
-     "titulo": "Justiça dá 24 horas para Sabesp restabelecer o fornecimento de água em Taubaté",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/noticias/justica-determina-que-sabesp-restabeleca-abastecimento-de-agua-em-taubate-em-24-horas/",
-     "publicado_rss": "2026-12-30T03:30:00+00:00",
-     "visto_em": "2026-12-30T07:00:06-03:00",
-     "evidencia": "Justiça dá 24 horas para Sabesp restabelecer o fornecimento de água em Taubaté"
-    },
-    {
-     "titulo": "Justiça determina que Sabesp normalize fornecimento de água em Taubaté",
-     "veiculo": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/justica-determina-que-sabesp-normalize-fornecimento-de-agua-em-taubate",
-     "publicado_rss": "2026-12-29T21:07:00+00:00",
-     "visto_em": "2026-12-29T18:30:08-03:00",
-     "evidencia": "Uma decisão liminar da Justiça obrigou a Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) a restabelecer em até 24 horas o fornecimento regular e contínuo de água encanada em todos os bairros de Taubaté atingidos pelo desabastecimento de água."
-    },
-    {
-     "titulo": "Justiça determina que Sabesp restabeleça água em Taubaté em até 24 horas",
-     "veiculo": "NetCampos",
-     "url": "https://www.netcampos.com/noticias/2026/12/taubate-justica-determina-sabesp-restabelecer-agua-24-horas.html",
-     "publicado_rss": "2026-12-29T21:04:26+00:00",
-     "visto_em": "2026-12-29T18:30:08-03:00",
-     "evidencia": "A Prefeitura informa que as falhas no fornecimento começaram em 23 de dezembro e atingiram imóveis residenciais, unidades de saúde e equipamentos de assistência social."
-    },
-    {
-     "titulo": "Após dias de falta de água, Prefeitura de Taubaté consegue liminar contra Sabesp",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/vale-do-paraiba/apos-dias-de-falta-de-agua-prefeitura-de-taubate-consegue-liminar-contra-sabesp",
-     "publicado_rss": "2026-12-29T20:40:53+00:00",
-     "visto_em": "2026-12-29T18:00:06-03:00",
-     "evidencia": "a falta de água que atinge diversos bairros da cidade desde o dia 23 de dezembro."
-    },
-    {
-     "titulo": "Justiça determina que Sabesp normalize abastecimento de água em bairros afetados de Taubaté em 24 horas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/29/justica-determina-que-sabesp-normalize-abastecimento-de-agua-em-bairros-afetados-de-taubate-em-24-horas.ghtml",
-     "publicado_rss": "2026-12-29T18:52:01+00:00",
-     "visto_em": "2026-12-29T16:30:06-03:00",
-     "evidencia": "Segundo a ação, o desabastecimento começou no dia 23 de dezembro e atingiu diversos bairros da cidade, em um período de altas temperaturas e festas de fim de ano."
-    },
-    {
-     "titulo": "Falta de água em Taubaté: Prefeitura processa a Sabesp",
-     "veiculo": "Metrovale Notícias",
-     "url": "https://metrovalenoticias.com.br/noticias/taubate-prefeitura-aciona-justica-sabesp-falta-de-agua-2912/",
-     "publicado_rss": "2026-12-29T18:01:04+00:00",
-     "visto_em": "2026-12-29T15:00:07-03:00",
-     "evidencia": "A Prefeitura de Taubaté entrou na Justiça contra a Sabesp por causa da falta de água que atinge vários bairros da cidade desde a quarta-feira (23), antevéspera de Natal."
-    },
-    {
-     "titulo": "Prefeitura de Taubaté cobra R$ 500 mil da Sabesp por falta de água",
-     "veiculo": "Guia Taubaté",
-     "url": "https://guiataubate.com.br/noticias/2026/12/prefeitura-de-taubate-cobra-r-500-mil-da-sabesp-por-falta-de-agua",
-     "publicado_rss": "2026-12-29T17:00:00+00:00",
-     "visto_em": "2026-12-29T15:00:07-03:00",
-     "evidencia": "falta de água que atinge diversos bairros do município desde 23 de dezembro"
-    },
-    {
-     "titulo": "Taubaté entra na Justiça contra a Sabesp por falta de água e pede multa de R$ 50 mil por dia",
-     "veiculo": "spriomais",
-     "url": "https://spriomais.com.br/2026/12/29/taubate-entra-na-justica-contra-a-sabesp-por-falta-de-agua-e-pede-multa-de-r-50-mil-por-dia/",
-     "publicado_rss": "2026-12-29T15:56:01+00:00",
-     "visto_em": "2026-12-29T13:00:07-03:00",
-     "evidencia": "A Prefeitura de Taubaté entrou na Justiça contra a Sabesp na segunda (28) por causa da falta d’água e das falhas no abastecimento que afetam vários bairros da cidade desde o dia 23 de dezembro."
-    },
-    {
-     "titulo": "Prefeitura de Taubaté aciona Justiça contra Sabesp por falta de água; entenda",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/vale-do-paraiba/prefeitura-de-taubate-aciona-justica-contra-sabesp-por-falta-de-agua-entenda",
-     "publicado_rss": "2026-12-29T15:23:08+00:00",
-     "visto_em": "2026-12-29T13:00:07-03:00",
-     "evidencia": "As interrupções e irregularidades no abastecimento de água acontecem desde 23 de dezembro."
-    },
-    {
-     "titulo": "Prefeitura de Taubaté aciona Justiça contra Sabesp e pede multa de R$ 50 mil por dia por falta de água",
-     "veiculo": "T7news",
-     "url": "https://t7news.com.br/noticia/prefeitura-de-taubate-aciona-justica-contra-sabesp-e-pede-multa-de-r-50-mil-por-dia-por-falta-de-agua",
-     "publicado_rss": "2026-12-29T14:43:00+00:00",
-     "visto_em": "2026-12-29T12:00:06-03:00",
-     "evidencia": "interrupções e irregularidades no abastecimento de água que atingem diversos bairros do município desde o dia 23 de dezembro."
-    },
-    {
-     "titulo": "Sabesp prevê normalizar abastecimento de água em Taubaté nesta terça-feira (29)",
-     "veiculo": "MEON",
-     "url": "https://www.meon.com.br/noticias/vale-do-paraiba-regiao/sabesp-preve-normalizar-abastecimento-agua-taubate-terca-29",
-     "publicado_rss": "2026-12-29T08:59:59+00:00",
-     "visto_em": "2026-12-29T07:00:08-03:00",
-     "evidencia": "Moradores de vários bairros relataram falta de água desde o feriado prolongado de Natal."
-    },
-    {
-     "titulo": "Moradores da Chácara Silvestre enfrentam falta de água e buraco em rua de Taubaté",
-     "veiculo": "Guia Taubaté",
-     "url": "https://guiataubate.com.br/noticias/2026/12/moradores-da-chacara-silvestre-enfrentam-falta-de-agua-e-buraco-em-rua-de-taubate",
-     "publicado_rss": "2026-12-28T22:20:00+00:00",
-     "visto_em": "2026-12-28T20:30:08-03:00",
-     "evidencia": "O desabastecimento já dura dois dias."
-    },
-    {
-     "titulo": "OVALE: Taubaté: moradores reclamam de falta de água e de cratera na rua",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/ovale/noticias/3028117/vale-do-paraiba/2026/12/taubate-moradores-reclamam-de-falta-de-agua-e-de-cratera-na-rua",
-     "publicado_rss": "2026-12-28T22:13:21+00:00",
-     "visto_em": "2026-12-28T19:30:08-03:00",
-     "evidencia": "Segundo relatos dos moradores, o desabastecimento já dura dois dias."
-    },
-    {
-     "titulo": "Sabesp atinge capacidade máxima de produção de água e alerta para risco de desabastecimento em SP",
-     "veiculo": "T7news",
-     "url": "https://t7news.com.br/noticia/sabesp-atinge-capacidade-maxima-de-producao-de-agua-e-alerta-para-risco-de-desabastecimento-em-sp",
-     "publicado_rss": "2026-12-26T20:41:00+00:00",
-     "visto_em": "2026-12-26T18:30:07-03:00",
-     "evidencia": "Durante o Natal, moradores de Taubaté, Pindamonhangaba e Guaratinguetá reclamaram de problemas no abastecimento."
-    },
-    {
-     "titulo": "Após falta de água em três cidades, Defesa Civil alerta para consumo durante onda de calor",
-     "veiculo": "T7news",
-     "url": "https://t7news.com.br/noticia/apos-falta-de-agua-em-tres-cidades-defesa-civil-alerta-para-consumo-durante-onda-de-calor",
-     "publicado_rss": "2026-12-26T16:45:00+00:00",
-     "visto_em": "2026-12-26T14:00:06-03:00",
-     "evidencia": "Em meio à onda de calor, moradores de Taubaté, Pindamonhangaba e Guaratinguetá relataram falta de abastecimento durante o Natal."
-    },
-    {
-     "titulo": "Arsesp cobra Sabesp após falta de água atingir Taubaté, Pinda e outras cidades no Natal",
-     "veiculo": "Portal AquiVale",
-     "url": "https://portalaquivale.com.br/arsesp-cobra-sabesp-apos-falta-de-agua-atingir-taubate-pinda-e-outras-cidades-no-natal",
-     "publicado_rss": "2026-12-26T14:00:00+00:00",
-     "visto_em": "2026-12-26T11:30:07-03:00",
-     "evidencia": "moradores chegaram a ficar mais de 15 horas sem água"
-    },
-    {
-     "titulo": "Falta de água em Taubaté e Pinda: Arsesp cobra Sabesp e manda reforçar equipes no Natal",
-     "veiculo": "Metrovale Notícias",
-     "url": "https://metrovalenoticias.com.br/noticias/falta-de-agua-taubate-pinda-arsesp-cobra-sabesp-natal-2512/",
-     "publicado_rss": "2026-12-26T01:40:50+00:00",
-     "visto_em": "2026-12-25T23:00:06-03:00",
-     "evidencia": "Em Taubaté, moradores relataram mais de 15 horas sem água nesta sexta-feira (25)."
-    },
-    {
-     "titulo": "OVALE: Arsesp cobra Sabesp por falta de água em Taubaté e outras cidades",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/ovale/noticias/3027639/vale-do-paraiba/2026/12/arsesp-cobra-sabesp-por-falta-de-agua-em-taubate-e-outras-cidades",
-     "publicado_rss": "2026-12-25T22:03:20+00:00",
-     "visto_em": "2026-12-25T19:30:08-03:00",
-     "evidencia": "moradores relataram mais de 15 horas sem água nesta sexta-feira (25)"
-    }
-   ]
-  },
-  {
-   "id": "40c98fffa9ac",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água atinge várias regiões de Foz do Iguaçu (PR)",
-   "resumo": "A Sanepar relata falta de água em diferentes regiões de Foz do Iguaçu em 24/12, com consumo elevado pela onda de calor, e mantém manobras operacionais até 26/12. Caminhões-pipa reforçam o abastecimento em áreas estratégicas e unidades prioritárias, e a empresa pede economia.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Foz do Iguaçu",
-   "uf": "PR",
-   "cod_ibge": "4108304",
-   "lat": -25.468,
-   "lon": -54.4832,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-24",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-25T10:00:18-03:00",
-   "atualizado_em": "2026-12-29T23:33:38-03:00",
-   "outros_locais": null,
-   "n_fontes": 15,
-   "n_veiculos": 9,
-   "fonte_unica": false,
-   "com_evidencia": 15,
-   "com_texto": 14,
-   "fontes": [
-    {
-     "titulo": "Prefeitura dá 48 horas para Sanepar explicar falta de água em pelo menos 23 localidades",
-     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
-     "url": "https://foz.portaldacidade.com/noticias/cidade/prefeitura-da-48-horas-para-sanepar-explicar-falta-de-agua-em-pelo-menos-23-localidades-1324",
-     "publicado_rss": "2026-12-30T02:12:00+00:00",
-     "visto_em": "2026-12-29T23:30:07-03:00",
-     "evidencia": "Segundo a Secretaria Municipal de Meio Ambiente, foram registradas reclamações de falta de água em pelo menos 23 localidades."
-    },
-    {
-     "titulo": "Sanepar reduz pressão em alguns bairros para abastecer outros e falta de água persiste",
-     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
-     "url": "https://foz.portaldacidade.com/noticias/cidade/sanepar-reduz-pressao-em-alguns-bairros-para-abastecer-outros-e-falta-de-agua-persiste-2848",
-     "publicado_rss": "2026-12-29T18:27:00+00:00",
-     "visto_em": "2026-12-29T16:00:07-03:00",
-     "evidencia": "Moradores de diferentes bairros de Foz do Iguaçu continuam enfrentando problemas no fornecimento de água nesta terça-feira (29), uma semana após o início da onda de calor que atingiu o município."
-    },
-    {
-     "titulo": "Moradores compram galões para enfrentar a falta de água em Foz do Iguaçu",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/pr/parana/videos-boa-noite-parana/video/moradores-compram-galoes-para-enfrentar-a-falta-de-agua-em-foz-do-iguacu-15368730.ghtml",
-     "publicado_rss": "2026-12-29T00:01:14+00:00",
-     "visto_em": "2026-12-28T21:30:08-03:00",
-     "evidencia": "Moradores compram galões para enfrentar a falta de água em Foz do Iguaçu"
-    },
-    {
-     "titulo": "Falta de água em Foz leva vereadores a propor CPI da Sanepar",
-     "veiculo": "Clickfoz",
-     "url": "https://clickfozdoiguacu.com.br/falta-de-agua-foz-cpi-sanepar/",
-     "publicado_rss": "2026-12-28T17:32:13+00:00",
-     "visto_em": "2026-12-28T15:00:08-03:00",
-     "evidencia": "famílias de diferentes regiões da cidade enfrentaram torneiras secas e baixa pressão na rede de abastecimento"
-    },
-    {
-     "titulo": "Silva e Luna se manifesta sobre falta de água em Foz",
-     "veiculo": "Não viu?",
-     "url": "https://www.naoviu.com.br/silva-e-luna-se-manifesta-sobre-falta-de-agua-em-foz/",
-     "publicado_rss": "2026-12-28T12:57:12+00:00",
-     "visto_em": "2026-12-28T11:30:07-03:00",
-     "evidencia": "A falta de água em diferentes regiões de Foz do Iguaçu levou o prefeito General Silva e Luna a se manifestar publicamente neste domingo (27)."
-    },
-    {
-     "titulo": "“Falta de água não pode virar rotina”, diz Silva e Luna ao cobrar medidas da Sanepar",
-     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
-     "url": "https://foz.portaldacidade.com/noticias/cidade/falta-de-agua-nao-pode-virar-rotina-diz-silva-e-luna-ao-cobrar-medidas-da-sanepar-3655",
-     "publicado_rss": "2026-12-28T12:49:00+00:00",
-     "visto_em": "2026-12-28T10:00:06-03:00",
-     "evidencia": "Apesar disso, moradores de diferentes bairros continuavam relatando falta de água e baixa pressão nas torneiras."
-    },
-    {
-     "titulo": "Réveillon em Foz, falta de água e missão humanitária: quatro notícias para começar a semana bem informado",
-     "veiculo": "Clickfoz",
-     "url": "https://clickfozdoiguacu.com.br/reveillon-em-foz-falta-de-agua-e-missao-humanitaria-quatro-noticias-para-comecar-a-semana-bem-informado/",
-     "publicado_rss": "2026-12-28T12:13:25+00:00",
-     "visto_em": "2026-12-28T09:30:07-03:00",
-     "evidencia": "Os problemas no abastecimento de água durante o Natal mobilizaram sete vereadores de Foz do Iguaçu"
-    },
-    {
-     "titulo": "FOZ DO IGUAÇU E OUTRAS CIDADES DO PARANÁ ENFRENTAM PROBLEMAS NO ABASTECIMENTO DE ÁGUA EM MEIO AO CALOR INTENSO",
-     "veiculo": "www.oesteagora.com.br",
-     "url": "https://www.oesteagora.com.br/2026/12/27/foz-do-iguacu-e-outras-cidades-do-parana-enfrentam-problemas-no-abastecimento-de-agua-em-meio-ao-calor-intenso/",
-     "publicado_rss": "2026-12-27T12:45:56+00:00",
-     "visto_em": "2026-12-27T10:00:06-03:00",
-     "evidencia": "A solução adotada para minimizar os problemas no abastecimento foi um rodízio noturno, das 0h às 6h."
-    },
-    {
-     "titulo": "Calor, falta de água e indignação com a Sanepar",
-     "veiculo": "H2FOZ",
-     "url": "https://www.h2foz.com.br/editorial/calor-falta-de-agua-e-indignacao-com-a-sanepar/",
-     "publicado_rss": "2026-12-27T11:16:27+00:00",
-     "visto_em": "2026-12-27T08:30:06-03:00",
-     "evidencia": "Casas cheias, famílias reunidas, preparação dos alimentos e nada de água."
-    },
-    {
-     "titulo": "Após novo episódio de falta de água no Natal, vereadores querem abrir CPI da Sanepar",
-     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
-     "url": "https://foz.portaldacidade.com/noticias/politica/apos-novo-episodio-de-falta-de-agua-no-natal-vereadores-querem-abrir-cpi-da-sanepar-3707",
-     "publicado_rss": "2026-12-26T19:34:00+00:00",
-     "visto_em": "2026-12-26T17:00:07-03:00",
-     "evidencia": "Problemas no abastecimento começaram na véspera de Natal e seguem neste sábado (26)."
-    },
-    {
-     "titulo": "Com sensação térmica de até 45°C, moradores podem enfrentar falta de água neste sábado",
-     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
-     "url": "https://foz.portaldacidade.com/noticias/cidade/com-sensacao-termica-de-ate-450c-moradores-podem-enfrentar-falta-de-agua-neste-sabado-5803",
-     "publicado_rss": "2026-12-26T13:57:00+00:00",
-     "visto_em": "2026-12-26T11:30:07-03:00",
-     "evidencia": "Caminhões-pipa também estão sendo utilizados para reforçar o abastecimento em áreas estratégicas e unidades prioritárias, como hospitais e postos de saúde."
-    },
-    {
-     "titulo": "Falta de água continua em bairros e moradores denunciam água suja nas torneiras; veja vídeo",
-     "veiculo": "Perrengue Mato Grosso",
-     "url": "https://perrenguematogrosso.com/noticia/78138/falta-de-agua-continua-em-bairros-e-moradores-denunciam-agua-suja-nas-torneiras-veja-video",
-     "publicado_rss": "2026-12-26T13:09:00+00:00",
-     "visto_em": "2026-12-26T10:30:06-03:00",
-     "evidencia": "Para algumas famílias, o problema continua sendo a falta de água para atividades básicas."
-    },
-    {
-     "titulo": "Moradores enfrentam falta de água e denunciam retorno do abastecimento com líquido escuro; veja vídeo",
-     "veiculo": "O Matogrossense",
-     "url": "https://omatogrossense.com/moradores-enfrentam-falta-de-agua-e-denunciam-retorno-do-abastecimento-com-liquido-escuro-veja-video/",
-     "publicado_rss": "2026-12-26T13:09:00+00:00",
-     "visto_em": "2026-12-26T10:30:06-03:00",
-     "evidencia": "Em alguns bairros, os moradores seguem sem água para atender às necessidades básicas."
-    },
-    {
-     "titulo": "Falta de água volta a atingir Foz durante onda de calor; Sanepar prevê manobras no abastecimento",
-     "veiculo": "Prensa Mercosur",
-     "url": "https://prensamercosur.org/2026/12/25/falta-de-agua-volta-a-atingir-foz-durante-onda-de-calor-sanepar-preve-manobras-no-abastecimento/",
-     "publicado_rss": "2026-12-25T13:20:58+00:00",
-     "visto_em": "2026-12-25T10:30:09-03:00",
-     "evidencia": "Moradores de diferentes regiões de Foz do Iguaçu relataram problemas no abastecimento de água na véspera de Natal."
-    },
-    {
-     "titulo": "Com falta de água em Foz do Iguaçu, Sanepar pede economia",
-     "veiculo": "H2FOZ",
-     "url": "https://www.h2foz.com.br/geral/falta-de-agua-foz-do-iguacu-sanepar/",
-     "publicado_rss": "2026-12-25T12:51:24+00:00",
-     "visto_em": "2026-12-25T10:00:18-03:00",
-     "evidencia": "Com relatos de falta de água em diferentes regiões de Foz do Iguaçu nessa quinta-feira, 24, véspera de Natal"
-    }
-   ]
-  },
-  {
-   "id": "e7e8305ac0f2",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuvas interditam 8 trechos de rodovias no Noroeste do Paraná",
-   "resumo": "Segundo o BPRv, as fortes chuvas provocaram erosões, deslizamentos, rompimentos de aterros e danos em pontes, e 8 trechos de rodovias estão totalmente interditados, com outros 7 sob restrição, sobretudo no Noroeste do Paraná. O boletim não informa previsão de liberação dos trechos interditados.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Umuarama",
-   "uf": "PR",
-   "cod_ibge": "4128104",
-   "lat": -23.6798,
-   "lon": -53.4141,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio do Tigre; Rio Tapiracuí; Rio Paracaí; Córrego do 215; Ribeirão da Garoa",
-   "data_evento": "2026-12-28",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-28T14:00:07-03:00",
-   "atualizado_em": "2026-12-29T22:07:00-03:00",
-   "outros_locais": [
-    "Rio Branco do Ivaí"
-   ],
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Chuvas abrem crateras em rodovias do Paraná e DER prepara 15 contratações emergenciais para atender 22 ocorrências no Noroeste",
-     "veiculo": "CPG Click Petróleo e Gás",
-     "url": "https://clickpetroleoegas.com.br/chuvas-abrem-crateras-em-rodovias-do-parana-e-der-prepara-15-contratacoes-emergenciais-para-atender-22-ocorrencias-no-noroeste-nmb91/",
-     "publicado_rss": "2026-12-30T00:09:00+00:00",
-     "visto_em": "2026-12-29T22:00:08-03:00",
-     "evidencia": "No dia seguinte, a ponte cedeu."
-    },
-    {
-     "titulo": "Paraná tem 15 pontos de interdição em rodovias após chuvas",
-     "veiculo": "Portal Alto Piquiri",
-     "url": "https://www.portalaltopiquiri.com.br/noticia/45961/parana-tem-15-pontos-de-interdicao-em-rodovias-apos-chuvas",
-     "publicado_rss": "2026-12-28T19:20:00+00:00",
-     "visto_em": "2026-12-28T17:00:07-03:00",
-     "evidencia": "São sete trechos com bloqueios parciais e oito com interdição total, principalmente em razão de erosões, deslizamentos de terra, rompimentos de aterros e danos em pontes provocados pelas chuvas."
-    },
-    {
-     "titulo": "Rodovias do Noroeste do Paraná ainda tem 15 pontos com restrições; veja os trechos",
-     "veiculo": "Maringa FM",
-     "url": "https://maringafm.com.br/noticia/rodovias-do-noroeste-do-parana-ainda-tem-15-pontos-com-restricoes-veja-os-trechos",
-     "publicado_rss": "2026-12-28T17:20:03+00:00",
-     "visto_em": "2026-12-28T15:00:08-03:00",
-     "evidencia": "As fortes chuvas provocaram erosões, deslizamentos de terra, rompimentos de aterros, danos nas cabeceiras de pontes e alagamentos."
-    },
-    {
-     "titulo": "Rodovias no Noroeste do Paraná seguem com 15 trechos com restrições nesta segunda-feira",
-     "veiculo": "OBemdito",
-     "url": "https://obemdito.com.br/noticia/483983/interdicoes-nas-rodovias-parana-noroeste",
-     "publicado_rss": "2026-12-28T15:25:00+00:00",
-     "visto_em": "2026-12-28T14:00:07-03:00",
-     "evidencia": "As fortes chuvas provocaram erosões, deslizamentos de terra, rompimentos de aterros, danos nas cabeceiras de pontes e alagamentos."
-    }
-   ]
-  },
-  {
    "id": "f6ae982566a9",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -15989,16 +15528,32 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-20T20:00:11-03:00",
-   "atualizado_em": "2026-12-29T22:04:46-03:00",
+   "atualizado_em": "2026-12-30T07:36:00-03:00",
    "outros_locais": [
     "Ribeirão das Neves"
    ],
-   "n_fontes": 31,
+   "n_fontes": 33,
    "n_veiculos": 19,
    "fonte_unica": false,
-   "com_evidencia": 31,
-   "com_texto": 30,
+   "com_evidencia": 33,
+   "com_texto": 32,
    "fontes": [
+    {
+     "titulo": "Falta de água no calorão: Arsae aperta a fiscalização sobre a Copasa em Minas",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/falta-de-agua-no-calorao-arsae-aperta-a-fiscalizacao-sobre-a-copasa-em-minas/",
+     "publicado_rss": "2026-12-30T10:20:00+00:00",
+     "visto_em": "2026-12-30T07:30:07-03:00",
+     "evidencia": "A agência reguladora do abastecimento de água em Minas Gerais anunciou, nesta segunda-feira (28), que intensificou a fiscalização sobre a Copasa depois de relatos de desabastecimento em várias regiões do estado durante a onda de calor."
+    },
+    {
+     "titulo": "Calor em BH: consumo de água dispara quase 50% e moradores sofrem com torneiras secas",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/calor-bh-consumo-agua-dispara-50-falta-agua-copasa-otempo/",
+     "publicado_rss": "2026-12-30T10:00:00+00:00",
+     "visto_em": "2026-12-30T07:30:07-03:00",
+     "evidencia": "Os transtornos persistiram nesta segunda-feira (28), com relatos de torneiras secas durante várias horas do dia."
+    },
     {
      "titulo": "Falta de água atinge Grande BH em onda de calor",
      "veiculo": "Diário Carioca",
@@ -16250,6 +15805,299 @@
    ]
   },
   {
+   "id": "740e07c9da1f",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água afeta Taubaté, Pindamonhangaba e outras cidades paulistas no Natal",
+   "resumo": "A Arsesp determinou medidas emergenciais à Sabesp após falta de água no feriado de Natal em vários municípios paulistas. Em Taubaté, moradores relataram mais de 15 horas sem água em 25/12, e quatro bairros de Pindamonhangaba têm problemas desde 24/12.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Taubaté",
+   "uf": "SP",
+   "cod_ibge": "3554102",
+   "lat": -23.0871,
+   "lon": -45.5024,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-25",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-25T19:30:08-03:00",
+   "atualizado_em": "2026-12-30T07:35:56-03:00",
+   "outros_locais": null,
+   "n_fontes": 19,
+   "n_veiculos": 13,
+   "fonte_unica": false,
+   "com_evidencia": 19,
+   "com_texto": 18,
+   "fontes": [
+    {
+     "titulo": "Justiça obriga Sabesp a regularizar fornecimento de água em Taubaté",
+     "veiculo": "bra1.com.br",
+     "url": "https://www.bra1.com.br/geral/id-763046/justica_obriga_sabesp_a_regularizar_fornecimento_de_agua_em_taubate",
+     "publicado_rss": "2026-12-30T09:05:37+00:00",
+     "visto_em": "2026-12-30T07:30:07-03:00",
+     "evidencia": "Uma decisão liminar da Justiça paulista obrigou a Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) a restabelecer, em até 24 horas, o fornecimento regular e contínuo de água encanada em todos os bairros de Taubaté atingidos pelo desabastecimento de água."
+    },
+    {
+     "titulo": "Justiça dá 24 horas para Sabesp restabelecer o fornecimento de água em Taubaté",
+     "veiculo": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/noticias/justica-determina-que-sabesp-restabeleca-abastecimento-de-agua-em-taubate-em-24-horas/",
+     "publicado_rss": "2026-12-30T03:30:00+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "Justiça dá 24 horas para Sabesp restabelecer o fornecimento de água em Taubaté"
+    },
+    {
+     "titulo": "Justiça determina que Sabesp normalize fornecimento de água em Taubaté",
+     "veiculo": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/justica-determina-que-sabesp-normalize-fornecimento-de-agua-em-taubate",
+     "publicado_rss": "2026-12-29T21:07:00+00:00",
+     "visto_em": "2026-12-29T18:30:08-03:00",
+     "evidencia": "Uma decisão liminar da Justiça obrigou a Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) a restabelecer em até 24 horas o fornecimento regular e contínuo de água encanada em todos os bairros de Taubaté atingidos pelo desabastecimento de água."
+    },
+    {
+     "titulo": "Justiça determina que Sabesp restabeleça água em Taubaté em até 24 horas",
+     "veiculo": "NetCampos",
+     "url": "https://www.netcampos.com/noticias/2026/12/taubate-justica-determina-sabesp-restabelecer-agua-24-horas.html",
+     "publicado_rss": "2026-12-29T21:04:26+00:00",
+     "visto_em": "2026-12-29T18:30:08-03:00",
+     "evidencia": "A Prefeitura informa que as falhas no fornecimento começaram em 23 de dezembro e atingiram imóveis residenciais, unidades de saúde e equipamentos de assistência social."
+    },
+    {
+     "titulo": "Após dias de falta de água, Prefeitura de Taubaté consegue liminar contra Sabesp",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/vale-do-paraiba/apos-dias-de-falta-de-agua-prefeitura-de-taubate-consegue-liminar-contra-sabesp",
+     "publicado_rss": "2026-12-29T20:40:53+00:00",
+     "visto_em": "2026-12-29T18:00:06-03:00",
+     "evidencia": "a falta de água que atinge diversos bairros da cidade desde o dia 23 de dezembro."
+    },
+    {
+     "titulo": "Justiça determina que Sabesp normalize abastecimento de água em bairros afetados de Taubaté em 24 horas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/29/justica-determina-que-sabesp-normalize-abastecimento-de-agua-em-bairros-afetados-de-taubate-em-24-horas.ghtml",
+     "publicado_rss": "2026-12-29T18:52:01+00:00",
+     "visto_em": "2026-12-29T16:30:06-03:00",
+     "evidencia": "Segundo a ação, o desabastecimento começou no dia 23 de dezembro e atingiu diversos bairros da cidade, em um período de altas temperaturas e festas de fim de ano."
+    },
+    {
+     "titulo": "Falta de água em Taubaté: Prefeitura processa a Sabesp",
+     "veiculo": "Metrovale Notícias",
+     "url": "https://metrovalenoticias.com.br/noticias/taubate-prefeitura-aciona-justica-sabesp-falta-de-agua-2912/",
+     "publicado_rss": "2026-12-29T18:01:04+00:00",
+     "visto_em": "2026-12-29T15:00:07-03:00",
+     "evidencia": "A Prefeitura de Taubaté entrou na Justiça contra a Sabesp por causa da falta de água que atinge vários bairros da cidade desde a quarta-feira (23), antevéspera de Natal."
+    },
+    {
+     "titulo": "Prefeitura de Taubaté cobra R$ 500 mil da Sabesp por falta de água",
+     "veiculo": "Guia Taubaté",
+     "url": "https://guiataubate.com.br/noticias/2026/12/prefeitura-de-taubate-cobra-r-500-mil-da-sabesp-por-falta-de-agua",
+     "publicado_rss": "2026-12-29T17:00:00+00:00",
+     "visto_em": "2026-12-29T15:00:07-03:00",
+     "evidencia": "falta de água que atinge diversos bairros do município desde 23 de dezembro"
+    },
+    {
+     "titulo": "Taubaté entra na Justiça contra a Sabesp por falta de água e pede multa de R$ 50 mil por dia",
+     "veiculo": "spriomais",
+     "url": "https://spriomais.com.br/2026/12/29/taubate-entra-na-justica-contra-a-sabesp-por-falta-de-agua-e-pede-multa-de-r-50-mil-por-dia/",
+     "publicado_rss": "2026-12-29T15:56:01+00:00",
+     "visto_em": "2026-12-29T13:00:07-03:00",
+     "evidencia": "A Prefeitura de Taubaté entrou na Justiça contra a Sabesp na segunda (28) por causa da falta d’água e das falhas no abastecimento que afetam vários bairros da cidade desde o dia 23 de dezembro."
+    },
+    {
+     "titulo": "Prefeitura de Taubaté aciona Justiça contra Sabesp por falta de água; entenda",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/vale-do-paraiba/prefeitura-de-taubate-aciona-justica-contra-sabesp-por-falta-de-agua-entenda",
+     "publicado_rss": "2026-12-29T15:23:08+00:00",
+     "visto_em": "2026-12-29T13:00:07-03:00",
+     "evidencia": "As interrupções e irregularidades no abastecimento de água acontecem desde 23 de dezembro."
+    },
+    {
+     "titulo": "Prefeitura de Taubaté aciona Justiça contra Sabesp e pede multa de R$ 50 mil por dia por falta de água",
+     "veiculo": "T7news",
+     "url": "https://t7news.com.br/noticia/prefeitura-de-taubate-aciona-justica-contra-sabesp-e-pede-multa-de-r-50-mil-por-dia-por-falta-de-agua",
+     "publicado_rss": "2026-12-29T14:43:00+00:00",
+     "visto_em": "2026-12-29T12:00:06-03:00",
+     "evidencia": "interrupções e irregularidades no abastecimento de água que atingem diversos bairros do município desde o dia 23 de dezembro."
+    },
+    {
+     "titulo": "Sabesp prevê normalizar abastecimento de água em Taubaté nesta terça-feira (29)",
+     "veiculo": "MEON",
+     "url": "https://www.meon.com.br/noticias/vale-do-paraiba-regiao/sabesp-preve-normalizar-abastecimento-agua-taubate-terca-29",
+     "publicado_rss": "2026-12-29T08:59:59+00:00",
+     "visto_em": "2026-12-29T07:00:08-03:00",
+     "evidencia": "Moradores de vários bairros relataram falta de água desde o feriado prolongado de Natal."
+    },
+    {
+     "titulo": "Moradores da Chácara Silvestre enfrentam falta de água e buraco em rua de Taubaté",
+     "veiculo": "Guia Taubaté",
+     "url": "https://guiataubate.com.br/noticias/2026/12/moradores-da-chacara-silvestre-enfrentam-falta-de-agua-e-buraco-em-rua-de-taubate",
+     "publicado_rss": "2026-12-28T22:20:00+00:00",
+     "visto_em": "2026-12-28T20:30:08-03:00",
+     "evidencia": "O desabastecimento já dura dois dias."
+    },
+    {
+     "titulo": "OVALE: Taubaté: moradores reclamam de falta de água e de cratera na rua",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/ovale/noticias/3028117/vale-do-paraiba/2026/12/taubate-moradores-reclamam-de-falta-de-agua-e-de-cratera-na-rua",
+     "publicado_rss": "2026-12-28T22:13:21+00:00",
+     "visto_em": "2026-12-28T19:30:08-03:00",
+     "evidencia": "Segundo relatos dos moradores, o desabastecimento já dura dois dias."
+    },
+    {
+     "titulo": "Sabesp atinge capacidade máxima de produção de água e alerta para risco de desabastecimento em SP",
+     "veiculo": "T7news",
+     "url": "https://t7news.com.br/noticia/sabesp-atinge-capacidade-maxima-de-producao-de-agua-e-alerta-para-risco-de-desabastecimento-em-sp",
+     "publicado_rss": "2026-12-26T20:41:00+00:00",
+     "visto_em": "2026-12-26T18:30:07-03:00",
+     "evidencia": "Durante o Natal, moradores de Taubaté, Pindamonhangaba e Guaratinguetá reclamaram de problemas no abastecimento."
+    },
+    {
+     "titulo": "Após falta de água em três cidades, Defesa Civil alerta para consumo durante onda de calor",
+     "veiculo": "T7news",
+     "url": "https://t7news.com.br/noticia/apos-falta-de-agua-em-tres-cidades-defesa-civil-alerta-para-consumo-durante-onda-de-calor",
+     "publicado_rss": "2026-12-26T16:45:00+00:00",
+     "visto_em": "2026-12-26T14:00:06-03:00",
+     "evidencia": "Em meio à onda de calor, moradores de Taubaté, Pindamonhangaba e Guaratinguetá relataram falta de abastecimento durante o Natal."
+    },
+    {
+     "titulo": "Arsesp cobra Sabesp após falta de água atingir Taubaté, Pinda e outras cidades no Natal",
+     "veiculo": "Portal AquiVale",
+     "url": "https://portalaquivale.com.br/arsesp-cobra-sabesp-apos-falta-de-agua-atingir-taubate-pinda-e-outras-cidades-no-natal",
+     "publicado_rss": "2026-12-26T14:00:00+00:00",
+     "visto_em": "2026-12-26T11:30:07-03:00",
+     "evidencia": "moradores chegaram a ficar mais de 15 horas sem água"
+    },
+    {
+     "titulo": "Falta de água em Taubaté e Pinda: Arsesp cobra Sabesp e manda reforçar equipes no Natal",
+     "veiculo": "Metrovale Notícias",
+     "url": "https://metrovalenoticias.com.br/noticias/falta-de-agua-taubate-pinda-arsesp-cobra-sabesp-natal-2512/",
+     "publicado_rss": "2026-12-26T01:40:50+00:00",
+     "visto_em": "2026-12-25T23:00:06-03:00",
+     "evidencia": "Em Taubaté, moradores relataram mais de 15 horas sem água nesta sexta-feira (25)."
+    },
+    {
+     "titulo": "OVALE: Arsesp cobra Sabesp por falta de água em Taubaté e outras cidades",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/ovale/noticias/3027639/vale-do-paraiba/2026/12/arsesp-cobra-sabesp-por-falta-de-agua-em-taubate-e-outras-cidades",
+     "publicado_rss": "2026-12-25T22:03:20+00:00",
+     "visto_em": "2026-12-25T19:30:08-03:00",
+     "evidencia": "moradores relataram mais de 15 horas sem água nesta sexta-feira (25)"
+    }
+   ]
+  },
+  {
+   "id": "3a8d79713c3a",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água fecha comércio do Centro de Arapiraca (AL)",
+   "resumo": "Comerciantes do Centro de Arapiraca fecharam as portas após dias seguidos sem abastecimento de água em dezembro. A prefeitura busca cerca de R$ 50 milhões em recursos emergenciais para o saneamento.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Arapiraca",
+   "uf": "AL",
+   "cod_ibge": "2700300",
+   "lat": -9.7493,
+   "lon": -36.641,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": null,
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-28T07:00:08-03:00",
+   "atualizado_em": "2026-12-30T07:35:38-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Arapiraca: Arsal pede reunião urgente com MP e Luciano Barbosa para discutir crise da água",
+     "veiculo": "Repórter Nordeste",
+     "url": "https://reporternordeste.com.br/arapiraca-arsal-pede-reuniao-urgente-com-mp-e-luciano-barbosa-para-discutir-crise-da-agua/",
+     "publicado_rss": "2026-12-30T09:00:00+00:00",
+     "visto_em": "2026-12-30T07:30:07-03:00",
+     "evidencia": "A mais recente interrupção registrada ocorreu no sábado (26/12)."
+    },
+    {
+     "titulo": "Com shows milionários e gasto social no fim da fila, gestão Barbosa enfrenta grave crise hídrica que preocupa técnicos e governo",
+     "veiculo": "Repórter Nordeste",
+     "url": "https://reporternordeste.com.br/com-shows-milionarios-e-gasto-social-no-fim-da-fila-arapiraca-enfrenta-grave-crise-hidrica-que-preocupa-tecnicos-e-governo/",
+     "publicado_rss": "2026-12-28T09:00:00+00:00",
+     "visto_em": "2026-12-28T07:00:08-03:00",
+     "evidencia": "comerciantes do Centro da cidade precisaram fechar as portas após enfrentarem dias seguidos sem abastecimento"
+    }
+   ]
+  },
+  {
+   "id": "a2f3844b7970",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Adutora Monsenhor Expedito para e afeta abastecimento em 30 municípios do RN",
+   "resumo": "Vazamento e falhas de energia na Estação de Bombeamento 3 paralisaram a Adutora Monsenhor Expedito e comprometeram o abastecimento de 30 municípios do Rio Grande do Norte. A adutora voltou a funcionar, e a Caern diz que a normalização pode levar até 72 horas.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": null,
+   "uf": "RN",
+   "cod_ibge": null,
+   "lat": -5.9818,
+   "lon": -36.6108,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Adutora Monsenhor Expedito",
+   "data_evento": "2026-12-24",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T07:30:07-03:00",
+   "atualizado_em": "2026-12-30T07:35:33-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Adutora Monsenhor Expedito: água em 30 cidades leva até 72h",
+     "veiculo": "Agora RN",
+     "url": "https://agorarn.com.br/rn/adutora-monsenhor-expedito-agua-30-cidades-72-horas/",
+     "publicado_rss": "2026-12-30T08:47:46+00:00",
+     "visto_em": "2026-12-30T07:30:07-03:00",
+     "evidencia": "O abastecimento de água em 30 municípios do Rio Grande do Norte atendidos pela Adutora Monsenhor Expedito está em processo de recuperação após uma série de problemas que comprometeram o funcionamento do sistema na última semana."
+    }
+   ]
+  },
+  {
    "id": "64fd9704d722",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -16278,14 +16126,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-29T13:30:07-03:00",
-   "atualizado_em": "2026-12-29T21:04:06-03:00",
+   "atualizado_em": "2026-12-30T07:34:24-03:00",
    "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
+   "n_fontes": 4,
+   "n_veiculos": 4,
    "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
+   "com_evidencia": 4,
+   "com_texto": 4,
    "fontes": [
+    {
+     "titulo": "Protestos marcam falta de água em cidades da Grande BH nesta semana",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/ao-menos-4-cidades-da-grande-bh-ficam-sem-agua-em-meio-a-onda-de-calor-e-moradores-protestam/",
+     "publicado_rss": "2026-12-30T09:03:41+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "No bairro Santa Cecília, a comunidade relata que enfrenta falta de água há cerca de dez dias."
+    },
     {
      "titulo": "Falta de água leva moradores a protestar e organizar vaquinha para comprar caminhão-pipa na Grande BH",
      "veiculo": "Rede 98",
@@ -16309,6 +16165,403 @@
      "publicado_rss": "2026-12-29T16:17:24+00:00",
      "visto_em": "2026-12-29T13:30:07-03:00",
      "evidencia": "A comunidade relata que enfrenta desabastecimento de água há cerca de 9 dias."
+    }
+   ]
+  },
+  {
+   "id": "40c98fffa9ac",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água atinge várias regiões de Foz do Iguaçu (PR)",
+   "resumo": "A Sanepar relata falta de água em diferentes regiões de Foz do Iguaçu em 24/12, com consumo elevado pela onda de calor, e mantém manobras operacionais até 26/12. Caminhões-pipa reforçam o abastecimento em áreas estratégicas e unidades prioritárias, e a empresa pede economia.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Foz do Iguaçu",
+   "uf": "PR",
+   "cod_ibge": "4108304",
+   "lat": -25.468,
+   "lon": -54.4832,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-24",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-25T10:00:18-03:00",
+   "atualizado_em": "2026-12-30T07:34:18-03:00",
+   "outros_locais": null,
+   "n_fontes": 16,
+   "n_veiculos": 10,
+   "fonte_unica": false,
+   "com_evidencia": 16,
+   "com_texto": 15,
+   "fontes": [
+    {
+     "titulo": "Prefeitura notifica Sanepar e dá prazo de 48 horas para explicar falta de água em Foz do Iguaçu",
+     "veiculo": "Rádio Cultura Foz",
+     "url": "https://www.radioculturafoz.com.br/2026/12/29/prefeitura-notifica-sanepar-e-da-prazo-de-48-horas-para-explicar-falta-de-agua-em-foz-do-iguacu/",
+     "publicado_rss": "2026-12-30T02:00:16+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "foram registradas reclamações de falta de água em pelo menos 23 localidades desde o dia 24 de dezembro."
+    },
+    {
+     "titulo": "Prefeitura dá 48 horas para Sanepar explicar falta de água em pelo menos 23 localidades",
+     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
+     "url": "https://foz.portaldacidade.com/noticias/cidade/prefeitura-da-48-horas-para-sanepar-explicar-falta-de-agua-em-pelo-menos-23-localidades-1324",
+     "publicado_rss": "2026-12-30T02:12:00+00:00",
+     "visto_em": "2026-12-29T23:30:07-03:00",
+     "evidencia": "Segundo a Secretaria Municipal de Meio Ambiente, foram registradas reclamações de falta de água em pelo menos 23 localidades."
+    },
+    {
+     "titulo": "Sanepar reduz pressão em alguns bairros para abastecer outros e falta de água persiste",
+     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
+     "url": "https://foz.portaldacidade.com/noticias/cidade/sanepar-reduz-pressao-em-alguns-bairros-para-abastecer-outros-e-falta-de-agua-persiste-2848",
+     "publicado_rss": "2026-12-29T18:27:00+00:00",
+     "visto_em": "2026-12-29T16:00:07-03:00",
+     "evidencia": "Moradores de diferentes bairros de Foz do Iguaçu continuam enfrentando problemas no fornecimento de água nesta terça-feira (29), uma semana após o início da onda de calor que atingiu o município."
+    },
+    {
+     "titulo": "Moradores compram galões para enfrentar a falta de água em Foz do Iguaçu",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/pr/parana/videos-boa-noite-parana/video/moradores-compram-galoes-para-enfrentar-a-falta-de-agua-em-foz-do-iguacu-15368730.ghtml",
+     "publicado_rss": "2026-12-29T00:01:14+00:00",
+     "visto_em": "2026-12-28T21:30:08-03:00",
+     "evidencia": "Moradores compram galões para enfrentar a falta de água em Foz do Iguaçu"
+    },
+    {
+     "titulo": "Falta de água em Foz leva vereadores a propor CPI da Sanepar",
+     "veiculo": "Clickfoz",
+     "url": "https://clickfozdoiguacu.com.br/falta-de-agua-foz-cpi-sanepar/",
+     "publicado_rss": "2026-12-28T17:32:13+00:00",
+     "visto_em": "2026-12-28T15:00:08-03:00",
+     "evidencia": "famílias de diferentes regiões da cidade enfrentaram torneiras secas e baixa pressão na rede de abastecimento"
+    },
+    {
+     "titulo": "Silva e Luna se manifesta sobre falta de água em Foz",
+     "veiculo": "Não viu?",
+     "url": "https://www.naoviu.com.br/silva-e-luna-se-manifesta-sobre-falta-de-agua-em-foz/",
+     "publicado_rss": "2026-12-28T12:57:12+00:00",
+     "visto_em": "2026-12-28T11:30:07-03:00",
+     "evidencia": "A falta de água em diferentes regiões de Foz do Iguaçu levou o prefeito General Silva e Luna a se manifestar publicamente neste domingo (27)."
+    },
+    {
+     "titulo": "“Falta de água não pode virar rotina”, diz Silva e Luna ao cobrar medidas da Sanepar",
+     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
+     "url": "https://foz.portaldacidade.com/noticias/cidade/falta-de-agua-nao-pode-virar-rotina-diz-silva-e-luna-ao-cobrar-medidas-da-sanepar-3655",
+     "publicado_rss": "2026-12-28T12:49:00+00:00",
+     "visto_em": "2026-12-28T10:00:06-03:00",
+     "evidencia": "Apesar disso, moradores de diferentes bairros continuavam relatando falta de água e baixa pressão nas torneiras."
+    },
+    {
+     "titulo": "Réveillon em Foz, falta de água e missão humanitária: quatro notícias para começar a semana bem informado",
+     "veiculo": "Clickfoz",
+     "url": "https://clickfozdoiguacu.com.br/reveillon-em-foz-falta-de-agua-e-missao-humanitaria-quatro-noticias-para-comecar-a-semana-bem-informado/",
+     "publicado_rss": "2026-12-28T12:13:25+00:00",
+     "visto_em": "2026-12-28T09:30:07-03:00",
+     "evidencia": "Os problemas no abastecimento de água durante o Natal mobilizaram sete vereadores de Foz do Iguaçu"
+    },
+    {
+     "titulo": "FOZ DO IGUAÇU E OUTRAS CIDADES DO PARANÁ ENFRENTAM PROBLEMAS NO ABASTECIMENTO DE ÁGUA EM MEIO AO CALOR INTENSO",
+     "veiculo": "www.oesteagora.com.br",
+     "url": "https://www.oesteagora.com.br/2026/12/27/foz-do-iguacu-e-outras-cidades-do-parana-enfrentam-problemas-no-abastecimento-de-agua-em-meio-ao-calor-intenso/",
+     "publicado_rss": "2026-12-27T12:45:56+00:00",
+     "visto_em": "2026-12-27T10:00:06-03:00",
+     "evidencia": "A solução adotada para minimizar os problemas no abastecimento foi um rodízio noturno, das 0h às 6h."
+    },
+    {
+     "titulo": "Calor, falta de água e indignação com a Sanepar",
+     "veiculo": "H2FOZ",
+     "url": "https://www.h2foz.com.br/editorial/calor-falta-de-agua-e-indignacao-com-a-sanepar/",
+     "publicado_rss": "2026-12-27T11:16:27+00:00",
+     "visto_em": "2026-12-27T08:30:06-03:00",
+     "evidencia": "Casas cheias, famílias reunidas, preparação dos alimentos e nada de água."
+    },
+    {
+     "titulo": "Após novo episódio de falta de água no Natal, vereadores querem abrir CPI da Sanepar",
+     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
+     "url": "https://foz.portaldacidade.com/noticias/politica/apos-novo-episodio-de-falta-de-agua-no-natal-vereadores-querem-abrir-cpi-da-sanepar-3707",
+     "publicado_rss": "2026-12-26T19:34:00+00:00",
+     "visto_em": "2026-12-26T17:00:07-03:00",
+     "evidencia": "Problemas no abastecimento começaram na véspera de Natal e seguem neste sábado (26)."
+    },
+    {
+     "titulo": "Com sensação térmica de até 45°C, moradores podem enfrentar falta de água neste sábado",
+     "veiculo": "Portal da Cidade - Foz do Iguaçu / PR",
+     "url": "https://foz.portaldacidade.com/noticias/cidade/com-sensacao-termica-de-ate-450c-moradores-podem-enfrentar-falta-de-agua-neste-sabado-5803",
+     "publicado_rss": "2026-12-26T13:57:00+00:00",
+     "visto_em": "2026-12-26T11:30:07-03:00",
+     "evidencia": "Caminhões-pipa também estão sendo utilizados para reforçar o abastecimento em áreas estratégicas e unidades prioritárias, como hospitais e postos de saúde."
+    },
+    {
+     "titulo": "Falta de água continua em bairros e moradores denunciam água suja nas torneiras; veja vídeo",
+     "veiculo": "Perrengue Mato Grosso",
+     "url": "https://perrenguematogrosso.com/noticia/78138/falta-de-agua-continua-em-bairros-e-moradores-denunciam-agua-suja-nas-torneiras-veja-video",
+     "publicado_rss": "2026-12-26T13:09:00+00:00",
+     "visto_em": "2026-12-26T10:30:06-03:00",
+     "evidencia": "Para algumas famílias, o problema continua sendo a falta de água para atividades básicas."
+    },
+    {
+     "titulo": "Moradores enfrentam falta de água e denunciam retorno do abastecimento com líquido escuro; veja vídeo",
+     "veiculo": "O Matogrossense",
+     "url": "https://omatogrossense.com/moradores-enfrentam-falta-de-agua-e-denunciam-retorno-do-abastecimento-com-liquido-escuro-veja-video/",
+     "publicado_rss": "2026-12-26T13:09:00+00:00",
+     "visto_em": "2026-12-26T10:30:06-03:00",
+     "evidencia": "Em alguns bairros, os moradores seguem sem água para atender às necessidades básicas."
+    },
+    {
+     "titulo": "Falta de água volta a atingir Foz durante onda de calor; Sanepar prevê manobras no abastecimento",
+     "veiculo": "Prensa Mercosur",
+     "url": "https://prensamercosur.org/2026/12/25/falta-de-agua-volta-a-atingir-foz-durante-onda-de-calor-sanepar-preve-manobras-no-abastecimento/",
+     "publicado_rss": "2026-12-25T13:20:58+00:00",
+     "visto_em": "2026-12-25T10:30:09-03:00",
+     "evidencia": "Moradores de diferentes regiões de Foz do Iguaçu relataram problemas no abastecimento de água na véspera de Natal."
+    },
+    {
+     "titulo": "Com falta de água em Foz do Iguaçu, Sanepar pede economia",
+     "veiculo": "H2FOZ",
+     "url": "https://www.h2foz.com.br/geral/falta-de-agua-foz-do-iguacu-sanepar/",
+     "publicado_rss": "2026-12-25T12:51:24+00:00",
+     "visto_em": "2026-12-25T10:00:18-03:00",
+     "evidencia": "Com relatos de falta de água em diferentes regiões de Foz do Iguaçu nessa quinta-feira, 24, véspera de Natal"
+    }
+   ]
+  },
+  {
+   "id": "30fe3f5e1851",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água em bairros de Gravataí (RS) leva Prefeitura a notificar a Corsan",
+   "resumo": "Gravataí registrou falta de água e oscilações no abastecimento entre 23 e 28 de dezembro, com reclamações em bairros como Monte Belo, Tom Jobim e Morada do Vale III. A Prefeitura notificou a Corsan, abriu procedimento administrativo e cobra o restabelecimento nos locais que seguem sem água.\"",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Gravataí",
+   "uf": "RS",
+   "cod_ibge": "4309209",
+   "lat": -29.8895,
+   "lon": -50.947,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-23",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-29T16:00:07-03:00",
+   "atualizado_em": "2026-12-30T07:34:13-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Falta de água no Natal: Corsan pode levar multa de até R$ 5 milhões em Gravataí",
+     "veiculo": "Vale Notícia",
+     "url": "https://valenoticia.jor.br/urgente/falta-de-agua-no-natal-corsan-pode-levar-multa-de-ate-r-5-milhoes-em-gravatai",
+     "publicado_rss": "2026-12-30T01:35:00+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "Além da falta de água e das oscilações no fornecimento"
+    },
+    {
+     "titulo": "Prefeitura notifica Corsan por falta de água durante o Natal e apura possíveis falhas no abastecimento em Gravataí",
+     "veiculo": "Real News",
+     "url": "https://realnews.com.br/prefeitura-notifica-corsan-por-falta-de-agua-durante-o-natal-e-apura-possiveis-falhas-no-abastecimento-em-gravatai/",
+     "publicado_rss": "2026-12-29T18:48:31+00:00",
+     "visto_em": "2026-12-29T16:00:07-03:00",
+     "evidencia": "A Prefeitura notificou formalmente a concessionária e abriu um procedimento administrativo para investigar possíveis falhas na prestação do serviço."
+    }
+   ]
+  },
+  {
+   "id": "592d01234a83",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Vazamentos em adutoras deixam 12 municípios de Sergipe sem água",
+   "resumo": "Vazamentos nas adutoras Semiárido e da região de Graccho Cardoso interromperam o abastecimento em 12 municípios sergipanos, segundo a Iguá Sergipe. A retomada está prevista a partir da 1h de 30/12 na Adutora Semiárido e das 12h de 31/12 em Graccho Cardoso.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Graccho Cardoso",
+   "uf": "SE",
+   "cod_ibge": "2802601",
+   "lat": -10.2226,
+   "lon": -37.2188,
+   "localizacao": "município",
+   "corpo_hidrico": "Adutora Semiárido",
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T07:00:06-03:00",
+   "atualizado_em": "2026-12-30T07:07:03-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Vazamentos Em Adutoras Deixam 12 Municipios De Sergipe Sem Agua",
+     "veiculo": "Isto é Aracaju",
+     "url": "https://istoearacaju.com.br/vazamentos-em-adutoras-deixam-12-municipios-de-sergipe-sem-agua/",
+     "publicado_rss": "2026-12-30T06:17:44+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "Moradores de 12 municípios sergipanos tiveram o abastecimento de água interrompido nesta terça-feira, 29 de dezembro de 2026, em razão de vazamentos em adutoras."
+    }
+   ]
+  },
+  {
+   "id": "bda3aab8a321",
+   "secao": "desastres",
+   "tipo_evento": "outro",
+   "titulo": "Chuvas destroem ponte e isolam Aldeia Pirakuá, em Bela Vista (MS)",
+   "resumo": "Fortes chuvas destruíram a ponte de acesso à Aldeia Pirakuá, em Bela Vista, e isolaram a comunidade Guarani Kaiowá. Em 29/12, o Governo de MS levou por helicóptero mais de uma tonelada de donativos, após tentativas de chegada por terra sem êxito.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Bela Vista",
+   "uf": "MS",
+   "cod_ibge": "5002100",
+   "lat": -21.9346,
+   "lon": -56.5384,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-29T19:00:08-03:00",
+   "atualizado_em": "2026-12-30T07:06:33-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Governo do Estado envia suprimentos por helicóptero a indígenas isolados em Bela Vista",
+     "veiculo": "Jornal Imagem",
+     "url": "https://jornalimagem.com.br/governo-do-estado-envia-suprimentos-por-helicoptero-a-indigenas-isolados-em-bela-vista/",
+     "publicado_rss": "2026-12-30T01:06:07+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "A necessidade do envio aéreo surgiu porque as fortes chuvas na região destruíram a ponte que dá acesso à aldeia."
+    },
+    {
+     "titulo": "Helicóptero leva doações à Aldeia Pirakuá após destruição de ponte",
+     "veiculo": "Folha MS",
+     "url": "https://folhams.com.br/2026/12/29/helicoptero-leva-doacoes-a-aldeia-pirakua-apos-destruicao-de-ponte/",
+     "publicado_rss": "2026-12-29T21:40:03+00:00",
+     "visto_em": "2026-12-29T19:00:08-03:00",
+     "evidencia": "A comunidade ficou isolada após fortes chuvas destruírem a ponte de acesso, e tentativas de chegada por terra não tiveram sucesso."
+    }
+   ]
+  },
+  {
+   "id": "e7e8305ac0f2",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuvas interditam 8 trechos de rodovias no Noroeste do Paraná",
+   "resumo": "Segundo o BPRv, as fortes chuvas provocaram erosões, deslizamentos, rompimentos de aterros e danos em pontes, e 8 trechos de rodovias estão totalmente interditados, com outros 7 sob restrição, sobretudo no Noroeste do Paraná. O boletim não informa previsão de liberação dos trechos interditados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Umuarama",
+   "uf": "PR",
+   "cod_ibge": "4128104",
+   "lat": -23.6798,
+   "lon": -53.4141,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio do Tigre; Rio Tapiracuí; Rio Paracaí; Córrego do 215; Ribeirão da Garoa",
+   "data_evento": "2026-12-28",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-28T14:00:07-03:00",
+   "atualizado_em": "2026-12-29T22:07:00-03:00",
+   "outros_locais": [
+    "Rio Branco do Ivaí"
+   ],
+   "n_fontes": 4,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Chuvas abrem crateras em rodovias do Paraná e DER prepara 15 contratações emergenciais para atender 22 ocorrências no Noroeste",
+     "veiculo": "CPG Click Petróleo e Gás",
+     "url": "https://clickpetroleoegas.com.br/chuvas-abrem-crateras-em-rodovias-do-parana-e-der-prepara-15-contratacoes-emergenciais-para-atender-22-ocorrencias-no-noroeste-nmb91/",
+     "publicado_rss": "2026-12-30T00:09:00+00:00",
+     "visto_em": "2026-12-29T22:00:08-03:00",
+     "evidencia": "No dia seguinte, a ponte cedeu."
+    },
+    {
+     "titulo": "Paraná tem 15 pontos de interdição em rodovias após chuvas",
+     "veiculo": "Portal Alto Piquiri",
+     "url": "https://www.portalaltopiquiri.com.br/noticia/45961/parana-tem-15-pontos-de-interdicao-em-rodovias-apos-chuvas",
+     "publicado_rss": "2026-12-28T19:20:00+00:00",
+     "visto_em": "2026-12-28T17:00:07-03:00",
+     "evidencia": "São sete trechos com bloqueios parciais e oito com interdição total, principalmente em razão de erosões, deslizamentos de terra, rompimentos de aterros e danos em pontes provocados pelas chuvas."
+    },
+    {
+     "titulo": "Rodovias do Noroeste do Paraná ainda tem 15 pontos com restrições; veja os trechos",
+     "veiculo": "Maringa FM",
+     "url": "https://maringafm.com.br/noticia/rodovias-do-noroeste-do-parana-ainda-tem-15-pontos-com-restricoes-veja-os-trechos",
+     "publicado_rss": "2026-12-28T17:20:03+00:00",
+     "visto_em": "2026-12-28T15:00:08-03:00",
+     "evidencia": "As fortes chuvas provocaram erosões, deslizamentos de terra, rompimentos de aterros, danos nas cabeceiras de pontes e alagamentos."
+    },
+    {
+     "titulo": "Rodovias no Noroeste do Paraná seguem com 15 trechos com restrições nesta segunda-feira",
+     "veiculo": "OBemdito",
+     "url": "https://obemdito.com.br/noticia/483983/interdicoes-nas-rodovias-parana-noroeste",
+     "publicado_rss": "2026-12-28T15:25:00+00:00",
+     "visto_em": "2026-12-28T14:00:07-03:00",
+     "evidencia": "As fortes chuvas provocaram erosões, deslizamentos de terra, rompimentos de aterros, danos nas cabeceiras de pontes e alagamentos."
     }
    ]
   },
@@ -17415,53 +17668,6 @@
      "publicado_rss": "2026-12-29T19:04:00+00:00",
      "visto_em": "2026-12-29T16:30:06-03:00",
      "evidencia": "Moradores do município de Jacaré dos Homens bloquearam um trecho dos dois sentidos da rodovia AL-220."
-    }
-   ]
-  },
-  {
-   "id": "30fe3f5e1851",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água em bairros de Gravataí (RS) leva Prefeitura a notificar a Corsan",
-   "resumo": "Gravataí registrou falta de água e oscilações no abastecimento entre 23 e 28 de dezembro, com reclamações em bairros como Monte Belo, Tom Jobim e Morada do Vale III. A Prefeitura notificou a Corsan, abriu procedimento administrativo e cobra o restabelecimento nos locais que seguem sem água.\"",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Gravataí",
-   "uf": "RS",
-   "cod_ibge": "4309209",
-   "lat": -29.8895,
-   "lon": -50.947,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-23",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-29T16:00:07-03:00",
-   "atualizado_em": "2026-12-29T16:04:02-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Prefeitura notifica Corsan por falta de água durante o Natal e apura possíveis falhas no abastecimento em Gravataí",
-     "veiculo": "Real News",
-     "url": "https://realnews.com.br/prefeitura-notifica-corsan-por-falta-de-agua-durante-o-natal-e-apura-possiveis-falhas-no-abastecimento-em-gravatai/",
-     "publicado_rss": "2026-12-29T18:48:31+00:00",
-     "visto_em": "2026-12-29T16:00:07-03:00",
-     "evidencia": "A Prefeitura notificou formalmente a concessionária e abriu um procedimento administrativo para investigar possíveis falhas na prestação do serviço."
     }
    ]
   },
@@ -19787,53 +19993,6 @@
    ]
   },
   {
-   "id": "5d635d1eb90c",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água intermitente atinge bairros de Pedro Leopoldo (MG)",
-   "resumo": "Moradores de alguns bairros de Pedro Leopoldo relatam torneiras sem água em 28/12, com abastecimento que volta e some. A Copasa atribui as intermitências ao aumento do consumo pelo calor intenso e mantém 57 caminhões-pipa na Grande BH.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Pedro Leopoldo",
-   "uf": "MG",
-   "cod_ibge": "3149309",
-   "lat": -19.6399,
-   "lon": -44.0527,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-28",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-28T14:30:06-03:00",
-   "atualizado_em": "2026-12-28T14:34:39-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Torneira seca em alguns bairros de Pedro Leopoldo: moradores reclamam da falta de água nesta segunda-feira",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/torneira-seca-bairros-pedro-leopoldo-falta-agua-segunda/",
-     "publicado_rss": "2026-12-28T17:04:00+00:00",
-     "visto_em": "2026-12-28T14:30:06-03:00",
-     "evidencia": "Moradores de alguns bairros de Pedro Leopoldo mostraram nas redes sociais, nesta segunda-feira (28), as torneiras de casa sem sair água e cobraram providências urgentes para que o abastecimento seja retomado."
-    }
-   ]
-  },
-  {
    "id": "9533a1c71430",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -21018,53 +21177,6 @@
    ]
   },
   {
-   "id": "3a8d79713c3a",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água fecha comércio do Centro de Arapiraca (AL)",
-   "resumo": "Comerciantes do Centro de Arapiraca fecharam as portas após dias seguidos sem abastecimento de água em dezembro. A prefeitura busca cerca de R$ 50 milhões em recursos emergenciais para o saneamento.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Arapiraca",
-   "uf": "AL",
-   "cod_ibge": "2700300",
-   "lat": -9.7493,
-   "lon": -36.641,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-28T07:00:08-03:00",
-   "atualizado_em": "2026-12-28T07:06:21-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Com shows milionários e gasto social no fim da fila, gestão Barbosa enfrenta grave crise hídrica que preocupa técnicos e governo",
-     "veiculo": "Repórter Nordeste",
-     "url": "https://reporternordeste.com.br/com-shows-milionarios-e-gasto-social-no-fim-da-fila-arapiraca-enfrenta-grave-crise-hidrica-que-preocupa-tecnicos-e-governo/",
-     "publicado_rss": "2026-12-28T09:00:00+00:00",
-     "visto_em": "2026-12-28T07:00:08-03:00",
-     "evidencia": "comerciantes do Centro da cidade precisaram fechar as portas após enfrentarem dias seguidos sem abastecimento"
-    }
-   ]
-  },
-  {
    "id": "0e7fc2a8c0f5",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -21808,14 +21920,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-22T17:30:07-03:00",
-   "atualizado_em": "2026-12-30T07:06:24-03:00",
+   "atualizado_em": "2026-12-30T07:35:13-03:00",
    "outros_locais": [],
-   "n_fontes": 77,
+   "n_fontes": 79,
    "n_veiculos": 15,
    "fonte_unica": false,
-   "com_evidencia": 76,
-   "com_texto": 76,
+   "com_evidencia": 78,
+   "com_texto": 78,
    "fontes": [
+    {
+     "titulo": "Mais de 2 mil pessoas seguem fora de casa devido a inundações no RS e podem passar o Ano Novo em abrigos",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/30/inundacoes-fronteira-oeste-pessoas-fora-casa-abrigos.ghtml",
+     "publicado_rss": "2026-12-30T09:57:44+00:00",
+     "visto_em": "2026-12-30T07:30:07-03:00",
+     "evidencia": "Mais de duas mil pessoas precisaram deixar suas casas na Fronteira Oeste do Rio Grande do Sul devido às inundações que atingem a região."
+    },
     {
      "titulo": "Enchente tira mil moradores de casa no RS antes de o ciclone chegar",
      "veiculo": "O Cafezinho",
@@ -21847,6 +21967,14 @@
      "publicado_rss": "2026-12-30T07:34:21+00:00",
      "visto_em": "2026-12-30T07:00:06-03:00",
      "evidencia": "O nível do rio permanece em torno de 13,13 metros, conforme os dados divulgados pela Defesa Civil, mantendo-se acima da cota de inundação, estabelecida em 9,70 metros."
+    },
+    {
+     "titulo": "Incomum| Alegrete mantém quatro Decretos de Situação de Emergência ao mesmo tempo",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/incomum-alegrete-mantem-quatro-decretos-de-situacao-de-emergencia-ao-mesmo-tempo/",
+     "publicado_rss": "2026-12-30T07:40:29+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "devido à enchente que desabriga mais de mil pessoas na cidade"
     },
     {
      "titulo": "Solidariedade sobre rodas: oficinas e guincheiros se unem para ajudar famílias atingidas pela enchente",
@@ -22463,13 +22591,13 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-23T17:30:07-03:00",
-   "atualizado_em": "2026-12-30T07:06:03-03:00",
+   "atualizado_em": "2026-12-30T07:35:09-03:00",
    "outros_locais": null,
-   "n_fontes": 31,
-   "n_veiculos": 22,
+   "n_fontes": 35,
+   "n_veiculos": 24,
    "fonte_unica": false,
-   "com_evidencia": 31,
-   "com_texto": 30,
+   "com_evidencia": 35,
+   "com_texto": 34,
    "fontes": [
     {
      "titulo": "Fim do ano vira um tormento no Rio de Janeiro, com falta de luz e calor escaldante",
@@ -22478,6 +22606,38 @@
      "publicado_rss": "2026-12-30T01:23:12+00:00",
      "visto_em": "2026-12-30T07:00:06-03:00",
      "evidencia": "Fim do ano vira um tormento no Rio de Janeiro, com falta de luz e calor escaldante"
+    },
+    {
+     "titulo": "Comissão de Defesa do Consumidor da CMRJ cobra light por apagão no Rio:renovou a concessão por 30 anos e não tem plano de contingência?",
+     "veiculo": "Ultima Hora Online",
+     "url": "https://www.ultimahoraonline.com.br/noticia/comissao-de-defesa-do-consumidor-da-cmrj-cobra-light-por-apagao-no-riorenovou-a-concessao-por-30-anos-e-nao-tem-plano-de-contingencia",
+     "publicado_rss": "2026-12-30T05:00:44+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "cerca de 36.748 unidades estão sem energia na Capital"
+    },
+    {
+     "titulo": "Apagão no Rio: Especialistas dizem que planejamento da Light foi inadequado",
+     "veiculo": "O GLOBO",
+     "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/apagao-no-rio-especialistas-dizem-que-planejamento-da-light-foi-inadequado.ghtml",
+     "publicado_rss": "2026-12-30T07:30:00+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "Especialistas ouvidos pelo GLOBO sobre o apagão que atinge milhares de clientes na cidade nesta semana apontam falhas no planejamento da Light para enfrentar efeitos da onda de calor provocada pelo Super El Niño."
+    },
+    {
+     "titulo": "Apagão afeta mais de 38 mil clientes no Rio de Janeiro",
+     "veiculo": "Correio Braziliense",
+     "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7561044-apagao-afeta-mais-de-38-mil-clientes-no-rio-de-janeiro.html",
+     "publicado_rss": "2026-12-30T06:55:00+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "Milhares de moradores do Rio de Janeiro seguiram sem energia, ontem, em meio à onda de calor que atinge o país."
+    },
+    {
+     "titulo": "Apagão no Rio: energia volta no Leme, mas 73 bairros seguem afetados",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovo-al.com.br/noticia/2026/12/30/apagao-no-rio-energia-volta-no-leme-mas-73-bairros-seguem-afetados",
+     "publicado_rss": "2026-12-30T06:21:04+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "O monitoramento da Light ainda apontava ocorrências em pelo menos 73 bairros da cidade."
     },
     {
      "titulo": "Clima extremo coloca Brasil em alerta com falta de luz, regiões sem água e cheias no RS",
@@ -22718,6 +22878,61 @@
      "publicado_rss": "2026-12-23T20:26:00+00:00",
      "visto_em": "2026-12-23T17:30:07-03:00",
      "evidencia": "A rede foi danificada pelo temporal de sábado (19), que derrubou árvores e postes."
+    }
+   ]
+  },
+  {
+   "id": "5d635d1eb90c",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água intermitente atinge bairros de Pedro Leopoldo (MG)",
+   "resumo": "Moradores de alguns bairros de Pedro Leopoldo relatam torneiras secas e abastecimento que vai e volta desde antes de 28/12, em meio à onda de calor. A Copasa atribui o problema ao aumento do consumo e, em nota, diz que o abastecimento está normal; um comerciante afirma estar há mais de 10 dias sem água.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Pedro Leopoldo",
+   "uf": "MG",
+   "cod_ibge": "3149309",
+   "lat": -19.6399,
+   "lon": -44.0527,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-28",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-28T14:30:06-03:00",
+   "atualizado_em": "2026-12-30T07:34:46-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "VÍDEO: \"Mais de 10 dias sem água\": comerciante de Pedro Leopoldo desabafa e cobra a Copasa",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/video-comerciante-pedro-leopoldo-10-dias-sem-agua-copasa/",
+     "publicado_rss": "2026-12-30T06:40:00+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "está há mais de 10 dias sofrendo com o desabastecimento de água no estabelecimento dele"
+    },
+    {
+     "titulo": "Torneira seca em alguns bairros de Pedro Leopoldo: moradores reclamam da falta de água nesta segunda-feira",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/torneira-seca-bairros-pedro-leopoldo-falta-agua-segunda/",
+     "publicado_rss": "2026-12-28T17:04:00+00:00",
+     "visto_em": "2026-12-28T14:30:06-03:00",
+     "evidencia": "Moradores de alguns bairros de Pedro Leopoldo mostraram nas redes sociais, nesta segunda-feira (28), as torneiras de casa sem sair água e cobraram providências urgentes para que o abastecimento seja retomado."
     }
    ]
   },
@@ -24506,6 +24721,12 @@
       "veiculo": "diariodigital.com.br",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVVMcWZKZTlyTVpnUVFFOTIzQUlhUnhWcEZhRHNjWmQ0djRpOGV6cmhsbUVRaUpuZ0pNd3ZfQm5QUndLdWxWN0VWSkNFWjUtZmdxbnRqMFhtTTlVdUFaMlNrRUR5SUpCSWVnaElJclRXeTJmY3FKclVOTmZjZ2FhQzN1TEJPRnFCNWh1Nzk0R3UwU2dkYkZOeVVSQ3p5X3pC0gGgAUFVX3lxTE13Mnk5VjFua2hVc2xBUVRKMlA4MzExU2tfTDg3TmcxWGcxeUpZeVhCcG9pNmtuYXliVmRySGpGNEpYY0tQcjlBTDVLc2FCR1luMGRpOThsSDFIbTNnbC00WTBJRGdMMEpuNlFVMjlMWTZzQjhRZy1mLTRid3NmdmlVWmdtclRnNzN4ZDNIandpa0o0UGZuTDhMMmllLU54ZWc?oc=5",
       "visto_em": "2026-12-29T19:00:08-03:00"
+     },
+     {
+      "titulo": "MS garante condição para ter acesso a recursos de saneamento",
+      "veiculo": "Enfoque MS",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMF9RR01Rd2VpT0ViaDdxcnhhLXJENVVHUG1WZGNURm5tWHlnY3I1SUZUZW81ZUxMLUJXRUVIeTd1cUVDS0JiTUJnX0lubkRRY1dncGJLSU1VN25pSGtGMjZGajE5STZxbUFMUk5lZEFCN0ZZUGF5WHo3TjEwVUlsYi02ZDVpVm0wMjNSbTJSVUtjRDhL?oc=5",
+      "visto_em": "2026-12-30T07:30:07-03:00"
      }
     ]
    },
@@ -27117,46 +27338,46 @@
   ]
  },
  "contagem": {
-  "publicados": 157,
+  "publicados": 159,
   "em_acompanhamento": 24,
-  "aguardando": 35
+  "aguardando": 36
  },
  "rodada": {
-  "ultima_rodada": "2026-12-30T07:00:06-03:00",
-  "janela_horas": 9,
+  "ultima_rodada": "2026-12-30T07:30:07-03:00",
+  "janela_horas": 2,
   "coleta": {
-   "janela_horas": 9,
+   "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 118,
-   "itens_unicos": 90,
+   "itens_brutos": 44,
+   "itens_unicos": 42,
    "completa": true,
-   "novos": 62,
-   "descartes_filtro": 8
+   "novos": 21,
+   "descartes_filtro": 4
   },
   "triagem": {
    "executada": true,
    "na_fila": 40,
-   "passaram_passo1": 17,
-   "lidas_passo2": 17,
-   "eventos_extraidos": 14,
+   "passaram_passo1": 24,
+   "lidas_passo2": 24,
+   "eventos_extraidos": 22,
    "eventos_decididos": 6,
-   "fora_do_lote": 0,
-   "espera_lote_s": 105,
-   "pendentes": 22,
-   "ana_na_midia": 1,
+   "fora_do_lote": 3,
+   "espera_lote_s": 624,
+   "pendentes": 3,
+   "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.036117,
-   "chamadas": 24,
+   "custo_rodada_usd": 0.057554,
+   "chamadas": 31,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.012026,
-    "claude-sonnet-5-5": 0.024091
+    "claude-haiku-5-5": 0.015528,
+    "claude-sonnet-5-5": 0.042026
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.0361,
-  "mes_usd": 28.3554,
+  "hoje_usd": 0.0937,
+  "mes_usd": 28.413,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
