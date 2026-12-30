@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T08:44:04-03:00",
+ "gerado_em": "2026-12-30T09:08:29-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-25T12:30:07-03:00",
-   "atualizado_em": "2026-12-30T08:05:40-03:00",
+   "atualizado_em": "2026-12-30T09:05:29-03:00",
    "outros_locais": [],
-   "n_fontes": 85,
-   "n_veiculos": 55,
+   "n_fontes": 86,
+   "n_veiculos": 56,
    "fonte_unica": false,
-   "com_evidencia": 84,
-   "com_texto": 82,
+   "com_evidencia": 85,
+   "com_texto": 83,
    "fontes": [
+    {
+     "titulo": "Enchentes no Rio Grande do Sul deixam milhares de famílias desalojadas no fim de Ano",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/30/milhares-de-gauchos-comecarao-2027-com-as-casas-inundadas/",
+     "publicado_rss": "2026-12-30T11:36:30+00:00",
+     "visto_em": "2026-12-30T09:00:09-03:00",
+     "evidencia": "O Rio Santa Maria superou a marca de 6,70 metros e manteve trajetória de elevação, o que levou a administração local a decretar situação de emergência."
+    },
     {
      "titulo": "Milhares de gaúchos começarão 2027 com as casas inundadas",
      "veiculo": "MetSul Meteorologia",
@@ -15146,6 +15154,53 @@
    ]
   },
   {
+   "id": "ea297d50b90d",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "Caruaru (PE) decreta situação de emergência por estiagem por 180 dias",
+   "resumo": "Caruaru decretou situação de emergência por estiagem em todo o município, zonas urbana e rural, com validade de 180 dias (Decreto nº 112, de 29/12/2026). O decreto cita chuvas abaixo da normal climatológica e redução das reservas hídricas de superfície, e a Defesa Civil coordenará as ações.",
+   "gravidade": 4,
+   "urgencia": "acompanhamento",
+   "municipio": "Caruaru",
+   "uf": "PE",
+   "cod_ibge": "2604106",
+   "lat": -8.1805,
+   "lon": -36.0166,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T09:00:09-03:00",
+   "atualizado_em": "2026-12-30T09:05:46-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "CARUARU DECRETA SITUAÇÃO DE EMERGÊNCIA POR ESTIAGEM PELO PRAZO DE 180 DIAS",
+     "veiculo": "Metropolitana FM Caruaru",
+     "url": "https://metropolitanafmcaruaru.com.br/caruaru-decreta-situacao-de-emergencia-por-estiagem-pelo-prazo-de-180-dias/",
+     "publicado_rss": "2026-12-30T11:56:00+00:00",
+     "visto_em": "2026-12-30T09:00:09-03:00",
+     "evidencia": "Caruaru teve situação de emergência por estiagem decretada em todo o município, abrangendo as zonas urbana e rural."
+    }
+   ]
+  },
+  {
    "id": "c50933f14bc4",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -15607,6 +15662,179 @@
      "publicado_rss": "2026-12-28T12:02:42+00:00",
      "visto_em": "2026-12-28T09:30:07-03:00",
      "evidencia": "O Governo Federal reconheceu a situação de emergência no município de Ibipitanga, em razão da estiagem que atinge a região."
+    }
+   ]
+  },
+  {
+   "id": "64fd9704d722",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Bairro de Esmeraldas (MG) está há cerca de 9 dias sem água e moradores protestam",
+   "resumo": "Moradores do bairro Santa Cecília, em Esmeraldas, protestaram em 29/12 após cerca de 9 dias de desabastecimento em meio à onda de calor. No Taquaril, em Belo Horizonte, a Copasa diz que reparou uma intervenção irregular no Reservatório Castanheiras e que o abastecimento volta de forma gradativa.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Esmeraldas",
+   "uf": "MG",
+   "cod_ibge": "3124104",
+   "lat": -19.733,
+   "lon": -44.3075,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-29T13:30:07-03:00",
+   "atualizado_em": "2026-12-30T09:05:52-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Grande BH tem protesto após 10 dias sem água",
+     "veiculo": "Portal Terra da Luz",
+     "url": "https://portalterradaluz.com.br/noticias/clima-grande-bh-tem-protesto-apos-10-dias-sem-agua/",
+     "publicado_rss": "2026-12-30T11:07:25+00:00",
+     "visto_em": "2026-12-30T09:00:09-03:00",
+     "evidencia": "Moradores do bairro Santa Cecília, em Esmeraldas, na Região Metropolitana de Belo Horizonte, protestaram na manhã desta terça-feira (29) após cerca de 10 dias sem água, em meio à onda de calor que atinge Minas Gerais."
+    },
+    {
+     "titulo": "Protestos marcam falta de água em cidades da Grande BH nesta semana",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/ao-menos-4-cidades-da-grande-bh-ficam-sem-agua-em-meio-a-onda-de-calor-e-moradores-protestam/",
+     "publicado_rss": "2026-12-30T09:03:41+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "No bairro Santa Cecília, a comunidade relata que enfrenta falta de água há cerca de dez dias."
+    },
+    {
+     "titulo": "Falta de água leva moradores a protestar e organizar vaquinha para comprar caminhão-pipa na Grande BH",
+     "veiculo": "Rede 98",
+     "url": "https://rede98.com.br/98/falta-de-agua-leva-moradores-a-protestar-e-organizar-vaquinha-para-comprar-caminhao-pipa-na-grande-bh/",
+     "publicado_rss": "2026-12-29T23:31:00+00:00",
+     "visto_em": "2026-12-29T21:00:08-03:00",
+     "evidencia": "Em Esmeraldas, moradores do bairro Santa Cecília ficaram 8 dias sem água e chegaram a realizar um protesto nesta terça-feira (29/12)."
+    },
+    {
+     "titulo": "Arsae aperta fiscalização da Copasa após falta de água na Grande BH",
+     "veiculo": "Jornal Diário de Contagem",
+     "url": "https://www.diariodecontagem.com.br/Materia/21282/3/arsae-aperta-fiscalizacao-da-copasa-apos-falta-de-agua-na-grande-bh/",
+     "publicado_rss": "2026-12-29T19:15:00+00:00",
+     "visto_em": "2026-12-29T16:30:06-03:00",
+     "evidencia": "Moradores de Esmeraldas relatam interrupção prolongada do abastecimento em bairros da cidade."
+    },
+    {
+     "titulo": "Cidades da Grande BH seguem sem água em meio a onda de calor, e moradores protestam",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/29/cidades-da-grande-bh-seguem-sem-agua-em-meio-a-onda-de-calor-e-moradores-protestam.ghtml",
+     "publicado_rss": "2026-12-29T16:17:24+00:00",
+     "visto_em": "2026-12-29T13:30:07-03:00",
+     "evidencia": "A comunidade relata que enfrenta desabastecimento de água há cerca de 9 dias."
+    }
+   ]
+  },
+  {
+   "id": "8fc50755be44",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal no RS deixa 15 afetados, com alagamentos em Veranópolis",
+   "resumo": "Segundo balanço da Defesa Civil estadual, temporais desde 28/12 causaram alagamentos, inundações e deslizamentos no RS, com 15 pessoas afetadas, uma desalojada e quatro casas alagadas. Veranópolis é o município com mais afetados (nove), e a previsão indica instabilidade também em 30/12.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Veranópolis",
+   "uf": "RS",
+   "cod_ibge": "4322806",
+   "lat": -28.9634,
+   "lon": -51.5516,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 1,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-30T09:00:09-03:00",
+   "atualizado_em": "2026-12-30T09:05:41-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "\"Nuvem prateleira\" cobre cidades do Rio Grande do Sul em meio a temporal; veja imagens",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/nuvem-prateleira-cobre-cidades-do-rio-grande-do-sul-em-meio-a-temporal-veja-imagens/",
+     "publicado_rss": "2026-12-30T11:35:13+00:00",
+     "visto_em": "2026-12-30T09:00:09-03:00",
+     "evidencia": "Ainda de acordo com a Defesa Civil estadual, 15 pessoas foram afetadas no total, sendo que uma ficou desalojada, uma casa foi danificada e quatro casas ficaram alagadas."
+    }
+   ]
+  },
+  {
+   "id": "61eafd66f095",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva de 50 mm em meia hora alaga ruas de Frederico Westphalen (RS)",
+   "resumo": "Chuva estimada em 50 mm em menos de meia hora na tarde de 29/12 provocou alagamentos em pelo menos três pontos da área urbana de Frederico Westphalen. A Defesa Civil mantém aviso de tempestades, com risco de novos alagamentos, até 31/12.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Frederico Westphalen",
+   "uf": "RS",
+   "cod_ibge": "4308508",
+   "lat": -27.3405,
+   "lon": -53.3599,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-30T09:00:09-03:00",
+   "atualizado_em": "2026-12-30T09:05:24-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Chuva de 50 milímetros em menos de meia hora provoca alagamentos em Frederico Westphalen",
+     "veiculo": "O Alto Uruguai",
+     "url": "https://www.oaltouruguai.com.br/noticia/chuva-de-50-milimetros-em-menos-de-meia-hora-provoca-alagamentos-em-frederico-westphalen/",
+     "publicado_rss": "2026-12-30T11:24:00+00:00",
+     "visto_em": "2026-12-30T09:00:09-03:00",
+     "evidencia": "Em menos de meia hora, Frederico Westphalen registrou uma média estimada de 50 milímetros de chuva na tarde de terça-feira, 29."
     }
    ]
   },
@@ -16411,77 +16639,6 @@
      "publicado_rss": "2026-12-30T08:47:46+00:00",
      "visto_em": "2026-12-30T07:30:07-03:00",
      "evidencia": "O abastecimento de água em 30 municípios do Rio Grande do Norte atendidos pela Adutora Monsenhor Expedito está em processo de recuperação após uma série de problemas que comprometeram o funcionamento do sistema na última semana."
-    }
-   ]
-  },
-  {
-   "id": "64fd9704d722",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Bairro de Esmeraldas (MG) está há cerca de 9 dias sem água e moradores protestam",
-   "resumo": "Moradores do bairro Santa Cecília, em Esmeraldas, protestaram em 29/12 após cerca de 9 dias de desabastecimento em meio à onda de calor. No Taquaril, em Belo Horizonte, a Copasa diz que reparou uma intervenção irregular no Reservatório Castanheiras e que o abastecimento volta de forma gradativa.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Esmeraldas",
-   "uf": "MG",
-   "cod_ibge": "3124104",
-   "lat": -19.733,
-   "lon": -44.3075,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-29",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-29T13:30:07-03:00",
-   "atualizado_em": "2026-12-30T07:34:24-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Protestos marcam falta de água em cidades da Grande BH nesta semana",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/ao-menos-4-cidades-da-grande-bh-ficam-sem-agua-em-meio-a-onda-de-calor-e-moradores-protestam/",
-     "publicado_rss": "2026-12-30T09:03:41+00:00",
-     "visto_em": "2026-12-30T07:00:06-03:00",
-     "evidencia": "No bairro Santa Cecília, a comunidade relata que enfrenta falta de água há cerca de dez dias."
-    },
-    {
-     "titulo": "Falta de água leva moradores a protestar e organizar vaquinha para comprar caminhão-pipa na Grande BH",
-     "veiculo": "Rede 98",
-     "url": "https://rede98.com.br/98/falta-de-agua-leva-moradores-a-protestar-e-organizar-vaquinha-para-comprar-caminhao-pipa-na-grande-bh/",
-     "publicado_rss": "2026-12-29T23:31:00+00:00",
-     "visto_em": "2026-12-29T21:00:08-03:00",
-     "evidencia": "Em Esmeraldas, moradores do bairro Santa Cecília ficaram 8 dias sem água e chegaram a realizar um protesto nesta terça-feira (29/12)."
-    },
-    {
-     "titulo": "Arsae aperta fiscalização da Copasa após falta de água na Grande BH",
-     "veiculo": "Jornal Diário de Contagem",
-     "url": "https://www.diariodecontagem.com.br/Materia/21282/3/arsae-aperta-fiscalizacao-da-copasa-apos-falta-de-agua-na-grande-bh/",
-     "publicado_rss": "2026-12-29T19:15:00+00:00",
-     "visto_em": "2026-12-29T16:30:06-03:00",
-     "evidencia": "Moradores de Esmeraldas relatam interrupção prolongada do abastecimento em bairros da cidade."
-    },
-    {
-     "titulo": "Cidades da Grande BH seguem sem água em meio a onda de calor, e moradores protestam",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/29/cidades-da-grande-bh-seguem-sem-agua-em-meio-a-onda-de-calor-e-moradores-protestam.ghtml",
-     "publicado_rss": "2026-12-29T16:17:24+00:00",
-     "visto_em": "2026-12-29T13:30:07-03:00",
-     "evidencia": "A comunidade relata que enfrenta desabastecimento de água há cerca de 9 dias."
     }
    ]
   },
@@ -22003,69 +22160,6 @@
    ]
   },
   {
-   "id": "f0f84ccba202",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Dezenas de bairros de Cuiabá (MT) ficam sem água em meio a calor extremo",
-   "resumo": "Veículos locais relatam falta de água em dezenas de bairros de Cuiabá, em meio a calor extremo. O problema foi noticiado desde a véspera de Natal e seguia em 27/12.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Cuiabá",
-   "uf": "MT",
-   "cod_ibge": "5103403",
-   "lat": -15.5056,
-   "lon": -55.8792,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-24",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-24T13:30:08-03:00",
-   "atualizado_em": "2026-12-27T08:33:47-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 0,
-   "fontes": [
-    {
-     "titulo": "Em meio ao calor extremo, Cuiabá tem dezenas de bairros sem água",
-     "veiculo": "Diario de Cuiabá",
-     "url": "https://www.diariodecuiaba.com.br/cidades/em-meio-ao-calor-extremo-cuiaba-tem-dezenas-de-bairros-sem-agua/769429",
-     "publicado_rss": "2026-12-27T10:00:00+00:00",
-     "visto_em": "2026-12-27T08:30:06-03:00",
-     "evidencia": "Em meio ao calor extremo, Cuiabá tem dezenas de bairros sem água"
-    },
-    {
-     "titulo": "Cuiabá enfrenta calor extremo com dezenas de bairros sem água",
-     "veiculo": "Diario de Cuiabá",
-     "url": "https://www.diariodecuiaba.com.br/cidades/cuiaba-enfrenta-calor-extremo-com-dezenas-de-bairros-sem-agua/769429",
-     "publicado_rss": "2026-12-27T03:00:00+00:00",
-     "visto_em": "2026-12-27T07:00:07-03:00",
-     "evidencia": "Cuiabá enfrenta calor extremo com dezenas de bairros sem água"
-    },
-    {
-     "titulo": "Moradores de Cuiabá enfrentam falta de água na véspera de Natal",
-     "veiculo": "VG Notícias",
-     "url": "https://www.vgnoticias.com.br/cidades/moradores-de-cuiaba-enfrentam-falta-de-agua-na-vespera-de-natal/157025",
-     "publicado_rss": "2026-12-24T16:11:00+00:00",
-     "visto_em": "2026-12-24T13:30:08-03:00",
-     "evidencia": "Moradores de Cuiabá enfrentam falta de água na véspera de Natal"
-    }
-   ]
-  },
-  {
    "id": "7223bb1499d8",
    "secao": "desastres",
    "tipo_evento": "outro",
@@ -25541,19 +25635,6 @@
       "visto_em": "2026-12-23T09:30:05-03:00"
      }
     ]
-   },
-   {
-    "data": "2026-12-23T12:01:07+00:00",
-    "titulo": "ANA aprova agenda regulatória 2027-2028 com temas de recursos hídricos, barragens e saneamento",
-    "resumo": "A ANA aprovou a Agenda Regulatória 2027-2028 por meio da Resolução ANA nº 321, com temas sobre recursos hídricos, barragens e saneamento.",
-    "fontes": [
-     {
-      "titulo": "ANA aprova agenda regulatória 2027-2028 com temas de recursos hídricos, barragens e saneamento",
-      "veiculo": "atlaspublico.com.br",
-      "url": "https://atlaspublico.com.br/noticias/ana-aprova-agenda-regulatoria-2027-2028-com-temas-de-114400",
-      "visto_em": "2026-12-23T09:30:05-03:00"
-     }
-    ]
    }
   ]
  },
@@ -27452,46 +27533,46 @@
   ]
  },
  "contagem": {
-  "publicados": 160,
-  "em_acompanhamento": 23,
+  "publicados": 162,
+  "em_acompanhamento": 22,
   "aguardando": 36
  },
  "rodada": {
-  "ultima_rodada": "2026-12-30T08:30:08-03:00",
+  "ultima_rodada": "2026-12-30T09:00:09-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 74,
-   "itens_unicos": 60,
+   "itens_brutos": 90,
+   "itens_unicos": 70,
    "completa": true,
-   "novos": 23,
+   "novos": 22,
    "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 23,
-   "passaram_passo1": 6,
-   "lidas_passo2": 6,
+   "na_fila": 22,
+   "passaram_passo1": 8,
+   "lidas_passo2": 8,
    "eventos_extraidos": 6,
-   "eventos_decididos": 3,
-   "fora_do_lote": 1,
-   "espera_lote_s": 615,
+   "eventos_decididos": 4,
+   "fora_do_lote": 0,
+   "espera_lote_s": 148,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.024468,
-   "chamadas": 12,
+   "custo_rodada_usd": 0.022855,
+   "chamadas": 14,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.003501,
-    "claude-sonnet-5-5": 0.020967
+    "claude-haiku-5-5": 0.004513,
+    "claude-sonnet-5-5": 0.018342
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.1236,
-  "mes_usd": 28.4429,
+  "hoje_usd": 0.1465,
+  "mes_usd": 28.4658,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
