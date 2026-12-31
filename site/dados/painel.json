@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T11:08:49-03:00",
+ "gerado_em": "2026-12-31T11:37:36-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,116 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "6938c10dc267",
+   "secao": "desastres",
+   "tipo_evento": "outro",
+   "titulo": "Ciclone deixa dois mortos e causa estragos no RS, com 127 ocorrências em Porto Alegre",
+   "resumo": "Ciclone atingiu o RS em 30/12 e deixou duas mortes, destelhamentos, quedas de árvores e danos à rede elétrica; a CPFL informou 20 municípios totalmente sem energia. Em Porto Alegre, 22 estações do Dmae ficaram sem energia, 30 bairros poderiam ficar sem água e o Réveillon foi cancelado.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Porto Alegre",
+   "uf": "RS",
+   "cod_ibge": "4314902",
+   "lat": -30.0953,
+   "lon": -51.1644,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-31",
+   "indicadores": {
+    "mortes": 2,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-31T11:00:07-03:00",
+   "atualizado_em": "2026-12-31T11:34:45-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Ciclone deixa dois mortos e provoca estragos no Rio Grande do Sul",
+     "veiculo": "Correio Braziliense",
+     "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7561764-ciclone-deixa-dois-mortos-e-provoca-estragos-no-rio-grande-do-sul.html",
+     "publicado_rss": "2026-12-31T13:52:00+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "Duas pessoas morreram em decorrência de um ciclone que atingiu o Rio Grande do Sul nesta quarta-feira (30/12)."
+    },
+    {
+     "titulo": "Tempestade Ciclone causa duas mortes, falta de luz e cancela Réveillon de Porto Alegre",
+     "veiculo": "Rdnews",
+     "url": "https://www.rdnews.com.br/nacional/tempestade-ciclone-causa-duas-mortes-falta-de-luz-e-cancela-reveillon-de-porto-alegre/254341",
+     "publicado_rss": "2026-12-31T12:25:00+00:00",
+     "visto_em": "2026-12-31T11:00:07-03:00",
+     "evidencia": "Tempestade Ciclone causa duas mortes, falta de luz e cancela Réveillon de Porto Alegre"
+    }
+   ]
+  },
+  {
+   "id": "1f1b69068fe8",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Ciclone e temporais no RS deixam dois mortos e 195 mil afetados em 165 municípios",
+   "resumo": "Balanço da Defesa Civil de 31/12 aponta duas mortes (Cachoeira do Sul e Erechim), 16 feridos, mais de 195 mil afetados em 165 municípios e 208 desabrigados ou desalojados. Mais de 420 mil imóveis seguiam sem energia e há risco alto de inundação nos rios Jacuí, Quaraí, Santa Maria e Ibicuí.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Porto Alegre",
+   "uf": "RS",
+   "cod_ibge": "4314902",
+   "lat": -30.0953,
+   "lon": -51.1644,
+   "localizacao": "município",
+   "corpo_hidrico": "Barragem Canapé; rios Jacuí, Quaraí, Santa Maria e Ibicuí",
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 2,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 208,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-31T11:30:06-03:00",
+   "atualizado_em": "2026-12-31T11:34:07-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Temporais no Rio Grande do Sul deixam dois mortos e 16 feridos",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/cotidiano/temporais-no-rio-grande-do-sul-deixam-dois-mortos-e-16-feridos-1186483",
+     "publicado_rss": "2026-12-31T14:01:00+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "Temporais que atingiram o Rio Grande do Sul deixaram duas pessoas mortas e 16 feridas desde o dia 28, de acordo com balanço divulgado pela Defesa Civil gaúcha nesta quinta-feira, 31."
+    },
+    {
+     "titulo": "Ciclone atinge RS, mata duas pessoas e provoca apagão em 1 milhão de imóveis",
+     "veiculo": "Expresso222",
+     "url": "https://expresso222.com.br/expresso-mais/ciclone-dois-mortos-sem-luz-cancela-reveillon-porto-alegre/",
+     "publicado_rss": "2026-12-31T14:16:18+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "Um ciclone extratropical deixou duas pessoas mortas, provocou falta de energia em mais de 1,2 milhão de imóveis e levou Porto Alegre a cancelar a festa de Réveillon após a queda de parte da estrutura preparada para o evento."
+    }
+   ]
+  },
   {
    "id": "c67243405043",
    "secao": "abastecimento_energia",
@@ -7840,6 +7950,275 @@
    ]
   },
   {
+   "id": "87757142816d",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Laguna (SC) decreta situação de emergência após vendaval",
+   "resumo": "A Prefeitura de Laguna decretou situação de emergência, com validade de 180 dias, após vendaval na noite de 30/12 que derrubou cerca de 60 postes nas regiões do Farol de Santa Marta e do Mar Grosso. Mais de 2,9 mil imóveis ficaram sem energia na região do Farol.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Laguna",
+   "uf": "SC",
+   "cod_ibge": "4209409",
+   "lat": -28.4864,
+   "lon": -48.826,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-31T09:30:07-03:00",
+   "atualizado_em": "2026-12-31T11:36:01-03:00",
+   "outros_locais": [],
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Paraíso turístico do Sul de SC é devastado por temporais e decreta emergência às vésperas da virada",
+     "veiculo": "NSC Total",
+     "url": "https://www.nsctotal.com.br/tempo/paraiso-turistico-do-sul-de-sc-e-devastado-por-temporais-e-decreta-emergencia-as-vesperas-da-virada",
+     "publicado_rss": "2026-12-31T14:18:22+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "O balanço inicial aponta aproximadamente 50 postes danificados."
+    },
+    {
+     "titulo": "Laguna decreta situação de emergência após vendaval",
+     "veiculo": "SCC10",
+     "url": "https://scc10.com.br/cotidiano/tempo/casas-destelhadas-arvores-arrancadas-e-moradores-desalojados-laguna-decreta-situacao-de-emergencia-apos-vendaval-atingir-cerca-de-5-mil-familias/",
+     "publicado_rss": "2026-12-31T14:27:56+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "Segundo o levantamento preliminar do município, cerca de 5 mil famílias foram afetadas direta e indiretamente."
+    },
+    {
+     "titulo": "Possível tornado em Laguna: vento arranca posto de guarda-vidas, derruba 53 postes e cidade decreta emergência",
+     "veiculo": "CLICSC",
+     "url": "https://clicsc.com.br/possivel-tornado-laguna-defesa-civil-analisa-estragos-emergencia/",
+     "publicado_rss": "2026-12-31T14:02:49+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "Conforme a Celesc, 53 postes foram derrubados: 43 na região do Farol de Santa Marta e dez em Campos Verdes."
+    },
+    {
+     "titulo": "Laguna decreta situação de emergência após vendaval que atingiu cerca de 5 mil famílias",
+     "veiculo": "Hora Hiper",
+     "url": "https://horahiper.com.br/seguranca/laguna-decreta-situacao-de-emergencia-apos-vendaval-que-atingiu-cerca-de-5-mil-familias-202419",
+     "publicado_rss": "2026-12-31T14:00:00+00:00",
+     "visto_em": "2026-12-31T11:00:07-03:00",
+     "evidencia": "A Prefeitura de Laguna decretou nesta quinta-feira (31) situação de emergência nas áreas atingidas pelo temporal que chegou ao município no início da noite de quarta-feira (30)."
+    },
+    {
+     "titulo": "Laguna decreta situação de emergência após vendaval derrubar cerca de 60 postes",
+     "veiculo": "Linha Verdade",
+     "url": "https://linhaverdade.com.br/laguna-decreta-situacao-de-emergencia-apos-vendaval-derrubar-cerca-de-60-postes/",
+     "publicado_rss": "2026-12-31T12:00:00+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "A Prefeitura de Laguna decretou situação de emergência após os estragos provocados pelo forte temporal que atingiu o município na noite desta quarta-feira (30)."
+    }
+   ]
+  },
+  {
+   "id": "117bbfbf4dfa",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "energia",
+   "titulo": "Temporal deixa consumidores sem energia em Foz do Iguaçu (PR)",
+   "resumo": "Após vendaval na terça (29), novo temporal na quarta (30) derrubou árvores e postes e destelhou estruturas em Foz do Iguaçu. A prefeitura informa cerca de 80 mil consumidores sem energia e estuda decretar calamidade pública; não há feridos confirmados.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Foz do Iguaçu",
+   "uf": "PR",
+   "cod_ibge": "4108304",
+   "lat": -25.468,
+   "lon": -54.4832,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T11:30:07-03:00",
+   "atualizado_em": "2026-12-31T11:34:36-03:00",
+   "outros_locais": [],
+   "n_fontes": 13,
+   "n_veiculos": 13,
+   "fonte_unica": false,
+   "com_evidencia": 13,
+   "com_texto": 13,
+   "fontes": [
+    {
+     "titulo": "Temporal deixa rastro de destruição e mais de 62 mil sem luz em Foz do Iguaçu",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/parana/temporal-deixa-rastro-de-destruicao-e-mais-de-62-mil-sem-luz-em-foz-do-iguacu-1186459",
+     "publicado_rss": "2026-12-31T13:01:51+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "A administração municipal prepara um decreto de situação de emergência e não descarta decretar estado de calamidade pública"
+    },
+    {
+     "titulo": "(VÍDEO) Foz do Iguaçu amanhece com rastro de estragos após temporal",
+     "veiculo": "Portal TN Sul",
+     "url": "https://tnsul.com/2026/12/31/video-foz-do-iguacu-amanhece-com-rastro-de-estragos-apos-temporal/",
+     "publicado_rss": "2026-12-31T13:48:07+00:00",
+     "visto_em": "2026-12-31T11:00:07-03:00",
+     "evidencia": "Cerca de 70% da cidade ficou sem energia elétrica."
+    },
+    {
+     "titulo": "Temporal deixa rastro de destruição e mais de 62 mil sem luz em Foz do Iguaçu - aRede",
+     "veiculo": "aRede",
+     "url": "https://arede.info/cotidiano/702364/temporal-deixa-rastro-de-destruicao-e-mais-de-62-mil-sem-luz-em-foz-do-iguacu",
+     "publicado_rss": "2026-12-31T12:29:04+00:00",
+     "visto_em": "2026-12-31T11:00:07-03:00",
+     "evidencia": "Foz do Iguaçu amanheceu nesta quinta-feira (31) sob forte impacto de um temporal que atingiu o município no fim da tarde de quarta-feira (30), deixando dezenas de milhares de imóveis sem energia elétrica, vias bloqueadas e danos em estruturas públicas."
+    },
+    {
+     "titulo": "Temporal e rajadas de vento deixam rastro de destruição em Foz; cobertura da aduana da Ponte da Amizade foi arrancada",
+     "veiculo": "Banda B",
+     "url": "https://www.bandab.com.br/noticias-parana/temporal-e-rajadas-de-vento-deixam-rastro-de-destruicao-em-foz-cobertura-da-aduana-da-ponte-da-amizade-foi-arrancada/",
+     "publicado_rss": "2026-12-31T13:11:00+00:00",
+     "visto_em": "2026-12-31T11:00:07-03:00",
+     "evidencia": "aproximadamente 70% do município chegou a ficar sem energia elétrica em decorrência dos danos provocados pelas tempestades na rede de distribuição"
+    },
+    {
+     "titulo": "Temporal causa destruição em Foz do Iguaçu e deixa mais de 62 mil imóveis sem energia",
+     "veiculo": "MZ Notícia",
+     "url": "https://mznoticia.com.br/temporal-causa-destruicao-em-foz-do-iguacu-e-deixa-mais-de-62-mil-imoveis-sem-energia/",
+     "publicado_rss": "2026-12-31T12:42:15+00:00",
+     "visto_em": "2026-12-31T10:00:07-03:00",
+     "evidencia": "Segundo a Companhia Paranaense de Energia (Copel), 62.545 unidades consumidoras permaneciam sem fornecimento de energia na manhã desta quinta-feira."
+    },
+    {
+     "titulo": "FOZ DO IGUAÇU AMANHECE COM ÁRVORES CAÍDAS E MAIS DE 62 MIL IMÓVEIS SEM ENERGIA APÓS TEMPORAL",
+     "veiculo": "RRMAIS",
+     "url": "https://www.rrmais.com.br/noticia/noticias/parana/foz-do-iguacu-amanhece-com-arvores-caidas-e-mais-de-62-mil-imoveis-sem-energia-apos-temporal",
+     "publicado_rss": "2026-12-31T11:52:00+00:00",
+     "visto_em": "2026-12-31T09:00:06-03:00",
+     "evidencia": "Diante da dimensão dos estragos, a Prefeitura prepara um decreto de situação de emergência e não descarta decretar estado de calamidade pública, dependendo do relatório da Defesa Civil."
+    },
+    {
+     "titulo": "Foz do Iguaçu amanhece com um rastro de estragos após temporal",
+     "veiculo": "Band News FM Curitiba",
+     "url": "https://bandnewsfmcuritiba.com/foz-do-iguacu-amanhece-com-um-rastro-de-estragos-apos-temporal/",
+     "publicado_rss": "2026-12-31T11:33:41+00:00",
+     "visto_em": "2026-12-31T09:00:06-03:00",
+     "evidencia": "Cerca de 70% da cidade ficou sem energia elétrica."
+    },
+    {
+     "titulo": "Temporais provocam destruição e deixam 80 mil imóveis sem energia em Foz do Iguaçu",
+     "veiculo": "Portal Notícia da Região",
+     "url": "https://www.portalnoticiadaregiao.com.br/temporais-provocam-destruicao-e-deixam-80-mil-imoveis-sem-energia-em-foz-do-iguacu/",
+     "publicado_rss": "2026-12-31T11:38:06+00:00",
+     "visto_em": "2026-12-31T09:00:06-03:00",
+     "evidencia": "Segundo a Prefeitura, aproximadamente 80 mil unidades consumidoras ficaram sem fornecimento de energia elétrica."
+    },
+    {
+     "titulo": "Prefeitura de Foz avalia decretar calamidade pública após dois dias de temporais",
+     "veiculo": "GDia",
+     "url": "https://gdia.com.br/noticia/7635/prefeitura-de-foz-avalia-decretar-calamidade-publica-apos-dois-dias-de-temporais",
+     "publicado_rss": "2026-12-31T09:50:00+00:00",
+     "visto_em": "2026-12-31T07:00:05-03:00",
+     "evidencia": "Cerca de 80 mil consumidores ficaram sem energia elétrica."
+    },
+    {
+     "titulo": "Foz avalia estado de calamidade pública após novos temporais",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/31/apos-novo-temporal-prefeitura-de-foz-do-iguacu-avalia-decretar-estado-de-calamidade-publica/",
+     "publicado_rss": "2026-12-31T09:15:46+00:00",
+     "visto_em": "2026-12-31T07:00:05-03:00",
+     "evidencia": "Cerca de 80 mil unidades consumidoras ficaram sem fornecimento de energia elétrica após galhos e troncos atingirem a rede de alta tensão."
+    },
+    {
+     "titulo": "VÍDEOS: Temporal em Foz do Iguaçu causa destruição e deixa 80 mil sem energia",
+     "veiculo": "A Gazeta Web",
+     "url": "https://agazetaweb.com/noticia/62446/videos-temporal-em-foz-do-iguacu-causa-destruicao-e-deixa-80-mil-sem-energia",
+     "publicado_rss": "2026-12-31T02:25:00+00:00",
+     "visto_em": "2026-12-30T23:30:07-03:00",
+     "evidencia": "Segundo a Prefeitura de Foz do Iguaçu, cerca de 80 mil consumidores ficaram sem energia elétrica e a administração municipal estuda decretar calamidade pública."
+    },
+    {
+     "titulo": "Prefeitura de Foz do Iguaçu avalia decretar calamidade após temporais",
+     "veiculo": "Ubiratã Online Notícias",
+     "url": "https://ubirataonline.com.br/prefeitura-de-foz-do-iguacu-avalia-decretar-calamidade-apos-temporais/",
+     "publicado_rss": "2026-12-31T00:56:17+00:00",
+     "visto_em": "2026-12-30T22:00:06-03:00",
+     "evidencia": "O impacto na rede elétrica foi significativo, deixando cerca de 80 mil consumidores sem energia."
+    },
+    {
+     "titulo": "Rajadas de 82 km/h derrubam árvores e deixam milhares sem luz em Foz do Iguaçu",
+     "veiculo": "Ric.com.br",
+     "url": "https://ric.com.br/cotidiano/vendaval-deixa-milhares-sem-luz-em-foz-do-iguacu/",
+     "publicado_rss": "2026-12-30T13:45:15+00:00",
+     "visto_em": "2026-12-30T11:30:07-03:00",
+     "evidencia": "Mais de 2 mil imóveis continuam sem energia elétrica em Foz do Iguaçu, no Oeste do Paraná, na manhã desta quarta-feira (30), após o temporal que atingiu o município no fim da tarde de terça-feira (29)."
+    }
+   ]
+  },
+  {
+   "id": "19b6b11c913f",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Encruzilhada do Sul (RS) segue sem água após temporais derrubarem a energia",
+   "resumo": "A cidade permanece desabastecida devido à interrupção no fornecimento de energia após os temporais de 30/12. A Corsan prevê instalar geradores na captação e na ETA, e no estado há 74 ocorrências em aberto, 72 delas ligadas à energia.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Encruzilhada do Sul",
+   "uf": "RS",
+   "cod_ibge": "4306908",
+   "lat": -30.63,
+   "lon": -52.6722,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-31T11:30:06-03:00",
+   "atualizado_em": "2026-12-31T11:34:31-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Abastecimento de água é normalizado em parte do Vale do Rio Pardo após temporais",
+     "veiculo": "Portal Arauto",
+     "url": "https://portalarauto.com.br/31-12-2026/abastecimento-de-agua-e-normalizado-em-parte-do-vale-do-rio-pardo-apos-temporais/",
+     "publicado_rss": "2026-12-31T14:01:00+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "Em Encruzilhada do Sul, a cidade permanece desabastecida devido à interrupção no fornecimento de energia."
+    }
+   ]
+  },
+  {
    "id": "e941eed3c0f4",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -7970,196 +8349,6 @@
      "publicado_rss": "2026-12-31T13:56:48+00:00",
      "visto_em": "2026-12-31T11:00:07-03:00",
      "evidencia": "A Prefeitura de Caçapava decretou situação de emergência hídrica nas áreas do município afetadas pela falta de abastecimento de água potável."
-    }
-   ]
-  },
-  {
-   "id": "117bbfbf4dfa",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "energia",
-   "titulo": "Temporal deixa consumidores sem energia em Foz do Iguaçu (PR)",
-   "resumo": "Após vendaval na terça (29), novo temporal na quarta (30) derrubou árvores e postes e destelhou estruturas em Foz do Iguaçu. A prefeitura informa cerca de 80 mil consumidores sem energia e estuda decretar calamidade pública; não há feridos confirmados.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Foz do Iguaçu",
-   "uf": "PR",
-   "cod_ibge": "4108304",
-   "lat": -25.468,
-   "lon": -54.4832,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-29",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T11:30:07-03:00",
-   "atualizado_em": "2026-12-31T11:06:40-03:00",
-   "outros_locais": [],
-   "n_fontes": 12,
-   "n_veiculos": 12,
-   "fonte_unica": false,
-   "com_evidencia": 12,
-   "com_texto": 12,
-   "fontes": [
-    {
-     "titulo": "(VÍDEO) Foz do Iguaçu amanhece com rastro de estragos após temporal",
-     "veiculo": "Portal TN Sul",
-     "url": "https://tnsul.com/2026/12/31/video-foz-do-iguacu-amanhece-com-rastro-de-estragos-apos-temporal/",
-     "publicado_rss": "2026-12-31T13:48:07+00:00",
-     "visto_em": "2026-12-31T11:00:07-03:00",
-     "evidencia": "Cerca de 70% da cidade ficou sem energia elétrica."
-    },
-    {
-     "titulo": "Temporal deixa rastro de destruição e mais de 62 mil sem luz em Foz do Iguaçu - aRede",
-     "veiculo": "aRede",
-     "url": "https://arede.info/cotidiano/702364/temporal-deixa-rastro-de-destruicao-e-mais-de-62-mil-sem-luz-em-foz-do-iguacu",
-     "publicado_rss": "2026-12-31T12:29:04+00:00",
-     "visto_em": "2026-12-31T11:00:07-03:00",
-     "evidencia": "Foz do Iguaçu amanheceu nesta quinta-feira (31) sob forte impacto de um temporal que atingiu o município no fim da tarde de quarta-feira (30), deixando dezenas de milhares de imóveis sem energia elétrica, vias bloqueadas e danos em estruturas públicas."
-    },
-    {
-     "titulo": "Temporal e rajadas de vento deixam rastro de destruição em Foz; cobertura da aduana da Ponte da Amizade foi arrancada",
-     "veiculo": "Banda B",
-     "url": "https://www.bandab.com.br/noticias-parana/temporal-e-rajadas-de-vento-deixam-rastro-de-destruicao-em-foz-cobertura-da-aduana-da-ponte-da-amizade-foi-arrancada/",
-     "publicado_rss": "2026-12-31T13:11:00+00:00",
-     "visto_em": "2026-12-31T11:00:07-03:00",
-     "evidencia": "aproximadamente 70% do município chegou a ficar sem energia elétrica em decorrência dos danos provocados pelas tempestades na rede de distribuição"
-    },
-    {
-     "titulo": "Temporal causa destruição em Foz do Iguaçu e deixa mais de 62 mil imóveis sem energia",
-     "veiculo": "MZ Notícia",
-     "url": "https://mznoticia.com.br/temporal-causa-destruicao-em-foz-do-iguacu-e-deixa-mais-de-62-mil-imoveis-sem-energia/",
-     "publicado_rss": "2026-12-31T12:42:15+00:00",
-     "visto_em": "2026-12-31T10:00:07-03:00",
-     "evidencia": "Segundo a Companhia Paranaense de Energia (Copel), 62.545 unidades consumidoras permaneciam sem fornecimento de energia na manhã desta quinta-feira."
-    },
-    {
-     "titulo": "FOZ DO IGUAÇU AMANHECE COM ÁRVORES CAÍDAS E MAIS DE 62 MIL IMÓVEIS SEM ENERGIA APÓS TEMPORAL",
-     "veiculo": "RRMAIS",
-     "url": "https://www.rrmais.com.br/noticia/noticias/parana/foz-do-iguacu-amanhece-com-arvores-caidas-e-mais-de-62-mil-imoveis-sem-energia-apos-temporal",
-     "publicado_rss": "2026-12-31T11:52:00+00:00",
-     "visto_em": "2026-12-31T09:00:06-03:00",
-     "evidencia": "Diante da dimensão dos estragos, a Prefeitura prepara um decreto de situação de emergência e não descarta decretar estado de calamidade pública, dependendo do relatório da Defesa Civil."
-    },
-    {
-     "titulo": "Foz do Iguaçu amanhece com um rastro de estragos após temporal",
-     "veiculo": "Band News FM Curitiba",
-     "url": "https://bandnewsfmcuritiba.com/foz-do-iguacu-amanhece-com-um-rastro-de-estragos-apos-temporal/",
-     "publicado_rss": "2026-12-31T11:33:41+00:00",
-     "visto_em": "2026-12-31T09:00:06-03:00",
-     "evidencia": "Cerca de 70% da cidade ficou sem energia elétrica."
-    },
-    {
-     "titulo": "Temporais provocam destruição e deixam 80 mil imóveis sem energia em Foz do Iguaçu",
-     "veiculo": "Portal Notícia da Região",
-     "url": "https://www.portalnoticiadaregiao.com.br/temporais-provocam-destruicao-e-deixam-80-mil-imoveis-sem-energia-em-foz-do-iguacu/",
-     "publicado_rss": "2026-12-31T11:38:06+00:00",
-     "visto_em": "2026-12-31T09:00:06-03:00",
-     "evidencia": "Segundo a Prefeitura, aproximadamente 80 mil unidades consumidoras ficaram sem fornecimento de energia elétrica."
-    },
-    {
-     "titulo": "Prefeitura de Foz avalia decretar calamidade pública após dois dias de temporais",
-     "veiculo": "GDia",
-     "url": "https://gdia.com.br/noticia/7635/prefeitura-de-foz-avalia-decretar-calamidade-publica-apos-dois-dias-de-temporais",
-     "publicado_rss": "2026-12-31T09:50:00+00:00",
-     "visto_em": "2026-12-31T07:00:05-03:00",
-     "evidencia": "Cerca de 80 mil consumidores ficaram sem energia elétrica."
-    },
-    {
-     "titulo": "Foz avalia estado de calamidade pública após novos temporais",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/31/apos-novo-temporal-prefeitura-de-foz-do-iguacu-avalia-decretar-estado-de-calamidade-publica/",
-     "publicado_rss": "2026-12-31T09:15:46+00:00",
-     "visto_em": "2026-12-31T07:00:05-03:00",
-     "evidencia": "Cerca de 80 mil unidades consumidoras ficaram sem fornecimento de energia elétrica após galhos e troncos atingirem a rede de alta tensão."
-    },
-    {
-     "titulo": "VÍDEOS: Temporal em Foz do Iguaçu causa destruição e deixa 80 mil sem energia",
-     "veiculo": "A Gazeta Web",
-     "url": "https://agazetaweb.com/noticia/62446/videos-temporal-em-foz-do-iguacu-causa-destruicao-e-deixa-80-mil-sem-energia",
-     "publicado_rss": "2026-12-31T02:25:00+00:00",
-     "visto_em": "2026-12-30T23:30:07-03:00",
-     "evidencia": "Segundo a Prefeitura de Foz do Iguaçu, cerca de 80 mil consumidores ficaram sem energia elétrica e a administração municipal estuda decretar calamidade pública."
-    },
-    {
-     "titulo": "Prefeitura de Foz do Iguaçu avalia decretar calamidade após temporais",
-     "veiculo": "Ubiratã Online Notícias",
-     "url": "https://ubirataonline.com.br/prefeitura-de-foz-do-iguacu-avalia-decretar-calamidade-apos-temporais/",
-     "publicado_rss": "2026-12-31T00:56:17+00:00",
-     "visto_em": "2026-12-30T22:00:06-03:00",
-     "evidencia": "O impacto na rede elétrica foi significativo, deixando cerca de 80 mil consumidores sem energia."
-    },
-    {
-     "titulo": "Rajadas de 82 km/h derrubam árvores e deixam milhares sem luz em Foz do Iguaçu",
-     "veiculo": "Ric.com.br",
-     "url": "https://ric.com.br/cotidiano/vendaval-deixa-milhares-sem-luz-em-foz-do-iguacu/",
-     "publicado_rss": "2026-12-30T13:45:15+00:00",
-     "visto_em": "2026-12-30T11:30:07-03:00",
-     "evidencia": "Mais de 2 mil imóveis continuam sem energia elétrica em Foz do Iguaçu, no Oeste do Paraná, na manhã desta quarta-feira (30), após o temporal que atingiu o município no fim da tarde de terça-feira (29)."
-    }
-   ]
-  },
-  {
-   "id": "87757142816d",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Laguna (SC) decreta situação de emergência após vendaval",
-   "resumo": "A Prefeitura de Laguna decretou situação de emergência, com validade de 180 dias, após vendaval na noite de 30/12 que derrubou cerca de 60 postes nas regiões do Farol de Santa Marta e do Mar Grosso. Mais de 2,9 mil imóveis ficaram sem energia na região do Farol.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Laguna",
-   "uf": "SC",
-   "cod_ibge": "4209409",
-   "lat": -28.4864,
-   "lon": -48.826,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-31T09:30:07-03:00",
-   "atualizado_em": "2026-12-31T11:06:19-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Laguna decreta situação de emergência após vendaval que atingiu cerca de 5 mil famílias",
-     "veiculo": "Hora Hiper",
-     "url": "https://horahiper.com.br/seguranca/laguna-decreta-situacao-de-emergencia-apos-vendaval-que-atingiu-cerca-de-5-mil-familias-202419",
-     "publicado_rss": "2026-12-31T14:00:00+00:00",
-     "visto_em": "2026-12-31T11:00:07-03:00",
-     "evidencia": "A Prefeitura de Laguna decretou nesta quinta-feira (31) situação de emergência nas áreas atingidas pelo temporal que chegou ao município no início da noite de quarta-feira (30)."
-    },
-    {
-     "titulo": "Laguna decreta situação de emergência após vendaval derrubar cerca de 60 postes",
-     "veiculo": "Linha Verdade",
-     "url": "https://linhaverdade.com.br/laguna-decreta-situacao-de-emergencia-apos-vendaval-derrubar-cerca-de-60-postes/",
-     "publicado_rss": "2026-12-31T12:00:00+00:00",
-     "visto_em": "2026-12-31T09:30:07-03:00",
-     "evidencia": "A Prefeitura de Laguna decretou situação de emergência após os estragos provocados pelo forte temporal que atingiu o município na noite desta quarta-feira (30)."
     }
    ]
   },
@@ -15446,53 +15635,6 @@
    ]
   },
   {
-   "id": "54766ed81a7e",
-   "secao": "agua_barragens",
-   "tipo_evento": "outro",
-   "titulo": "Captação na Barragem Sub-Álvea, em Cubatão (SP), é interrompida após afogamento de dois e afeta Baixada Santista",
-   "resumo": "Um adolescente de 17 anos e uma criança de 8 morreram afogados na Barragem Sub-Álvea, em Cubatão, em 26/12. A captação foi interrompida durante as buscas, comprometendo o abastecimento em Cubatão, Santos, São Vicente e Guarujá, e a regularização da distribuição poderia levar ao menos 48 horas.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Cubatão",
-   "uf": "SP",
-   "cod_ibge": "3513504",
-   "lat": -23.8659,
-   "lon": -46.4082,
-   "localizacao": "município",
-   "corpo_hidrico": "Barragem Sub-Álvea, Rio Pilões",
-   "data_evento": "2026-12-26",
-   "indicadores": {
-    "mortes": 2,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-28T11:00:07-03:00",
-   "atualizado_em": "2026-12-28T11:05:16-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Barragem de Cubatão (SP): adolescente morre ao tentar salvar amigo de 8 anos",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/28/adolescente-morre-tentar-amigo-barragem/",
-     "publicado_rss": "2026-12-28T13:46:12+00:00",
-     "visto_em": "2026-12-28T11:00:07-03:00",
-     "evidencia": "João Victor entrou na água ao perceber que seu filho estava se afogando."
-    }
-   ]
-  },
-  {
    "id": "d5570c4c7945",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -15646,173 +15788,6 @@
      "publicado_rss": "2026-12-31T12:40:49+00:00",
      "visto_em": "2026-12-31T10:00:07-03:00",
      "evidencia": "A Prefeitura Municipal de Tapes publicou o Decreto Municipal nº 128, de 30 de dezembro de 2026, que declara Situação de Emergência nas áreas do município afetadas pela tempestade e vendaval registrados no dia 24 de dezembro."
-    }
-   ]
-  },
-  {
-   "id": "516b590acca5",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Bagé (RS) decreta situação de emergência após enxurrada de 25/12",
-   "resumo": "A Prefeitura de Bagé publicou em 29/12 o decreto de situação de emergência, válido por 180 dias e com efeitos retroativos a 25/12, por causa da enxurrada que causou danos à infraestrutura pública e privada e prejuízos econômicos. A Defesa Civil classificou o evento como enxurrada de média intensidade e o município buscará apoio estadual e federal.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Bagé",
-   "uf": "RS",
-   "cod_ibge": "4301602",
-   "lat": -31.2365,
-   "lon": -54.0166,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-25",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-29T19:30:07-03:00",
-   "atualizado_em": "2026-12-31T09:04:51-03:00",
-   "outros_locais": [],
-   "n_fontes": 16,
-   "n_veiculos": 9,
-   "fonte_unica": false,
-   "com_evidencia": 16,
-   "com_texto": 14,
-   "fontes": [
-    {
-     "titulo": "Ciclone deixa dois mortos, mais de 1,2 milhão sem luz e cancela Réveillon de Porto Alegre",
-     "veiculo": "Farol de Notícias",
-     "url": "https://faroldenoticias.com.br/ciclone-deixa-dois-mortos-mais-de-12-milhao-sem-luz-e-cancela-reveillon-de-porto-alegre/",
-     "publicado_rss": "2026-12-31T11:50:44+00:00",
-     "visto_em": "2026-12-31T09:00:06-03:00",
-     "evidencia": "Duas mortes foram registradas."
-    },
-    {
-     "titulo": "Prefeitura de Bagé decreta situação de emergência em razão dos impactos causados pela chuva",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/prefeitura-de-bage-decreta-situacao-de-emergencia-em-razao-dos-impactos-causados-pela-chuva-1.1776762",
-     "publicado_rss": "2026-12-30T12:15:15+00:00",
-     "visto_em": "2026-12-30T09:30:07-03:00",
-     "evidencia": "A prefeitura de Bagé decretou situação de emergência em razão dos impactos causados pelo evento climático registrado em todo o município no dia 25 de dezembro."
-    },
-    {
-     "titulo": "Chuvas expõem limitações da drenagem urbana da cidade",
-     "veiculo": "Jornal Minuano",
-     "url": "https://www.jornalminuano.com.br/noticia/2026/12/30/chuvas-expoem-limitacoes-da-drenagem-urbananda-cidade",
-     "publicado_rss": "2026-12-30T12:20:00+00:00",
-     "visto_em": "2026-12-30T09:30:07-03:00",
-     "evidencia": "Os alagamentos registrados durante as chuvas recentes voltaram a chamar atenção para as condições da infraestrutura urbana e a capacidade de drenagem do município."
-    },
-    {
-     "titulo": "Prefeitura de Bagé decreta situação de emergência",
-     "veiculo": "Jornal Minuano",
-     "url": "https://www.jornalminuano.com.br/noticia/2026/12/29/prefeitura-de-bage-decreta-situacao-de-emergencia",
-     "publicado_rss": "2026-12-29T22:06:00+00:00",
-     "visto_em": "2026-12-29T19:30:07-03:00",
-     "evidencia": "Foi publicado nesta terça-feira, dia 29, pela Prefeitura de Bagé o Decreto de Situação de Emergência, em razão do evento climático registrado em todo o município, no dia 25 de dezembro."
-    },
-    {
-     "titulo": "Prefeitura de Bagé inicia Operação Limpeza após enchente que afetou cerca de 4 mil moradores no Natal",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/prefeitura-de-bage-inicia-operacao-limpeza-apos-enchente-que-afetou-cerca-de-4-mil-moradores-no-natal-1.1776186",
-     "publicado_rss": "2026-12-28T12:45:15+00:00",
-     "visto_em": "2026-12-28T10:30:07-03:00",
-     "evidencia": "A estimativa é que cerca de 4 mil moradores tenham sido afetados pela enxurrada que tomou conta da cidade."
-    },
-    {
-     "titulo": "Daeb registra mais de 70 ocorrências em um único dia",
-     "veiculo": "Jornal Minuano",
-     "url": "https://www.jornalminuano.com.br/noticia/2026/12/26/daeb-registra-mais-de-70-ocorrencias-em-um-unico-dia",
-     "publicado_rss": "2026-12-26T18:15:00+00:00",
-     "visto_em": "2026-12-26T16:30:06-03:00",
-     "evidencia": "Somente ontem, as equipes realizaram mais de 70 atendimentos relacionados aos impactos da precipitação."
-    },
-    {
-     "titulo": "Chuva e alagamentos em Bagé",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-rbs-noticias/video/chuva-e-alagamentos-em-bage-15364009.ghtml",
-     "publicado_rss": "2026-12-25T23:08:25+00:00",
-     "visto_em": "2026-12-25T21:30:06-03:00",
-     "evidencia": "Chuva e alagamentos em Bagé G1"
-    },
-    {
-     "titulo": "\"A água estava na minha cintura\": moradores relatam perdas após alagamentos em Bagé",
-     "veiculo": "GZH",
-     "url": "https://gauchazh.clicrbs.com.br/zona-sul/geral/noticia/2026/12/a-agua-estava-na-minha-cintura-moradores-relatam-perdas-apos-alagamentos-em-bage-cmy3ivq4k01it012vg284lrwc.html",
-     "publicado_rss": "2026-12-25T21:50:48+00:00",
-     "visto_em": "2026-12-25T19:00:08-03:00",
-     "evidencia": "O temporal provocou alagamentos em praticamente todos os bairros de Bagé e afetou aproximadamente 4 mil pessoas, segundo estimativa do coordenador da Defesa Civil municipal, Hector Bastide."
-    },
-    {
-     "titulo": "Após a água baixar, moradores encontram cenário de destruição e sujeira em Bagé",
-     "veiculo": "Jornal Minuano",
-     "url": "https://www.jornalminuano.com.br/noticia/2026/12/25/apos-a-agua-baixar-moradores-encontram-cenario-de-destruicao-e-sujeira-em-bage",
-     "publicado_rss": "2026-12-25T21:06:00+00:00",
-     "visto_em": "2026-12-25T18:30:06-03:00",
-     "evidencia": "Casas foram atingidas pela enchente e famílias agora trabalham para retirar o barro e recuperar o que restou."
-    },
-    {
-     "titulo": "Temporal deixa ruas alagadas e casas destelhadas; Veja vídeo",
-     "veiculo": "O Matogrossense",
-     "url": "https://omatogrossense.com/temporal-deixa-ruas-alagadas-e-casas-destelhadas-veja-video/",
-     "publicado_rss": "2026-12-25T19:10:01+00:00",
-     "visto_em": "2026-12-25T16:30:10-03:00",
-     "evidencia": "A chuva registrada na véspera de Natal provocou alagamentos em vias públicas e destelhamentos de residências em diferentes pontos do município."
-    },
-    {
-     "titulo": "Chuva forte causa alagamentos em Bagé",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-jornal-do-almoco/video/chuva-forte-causa-alagamentos-em-bage-15363184.ghtml",
-     "publicado_rss": "2026-12-25T16:31:41+00:00",
-     "visto_em": "2026-12-25T15:30:08-03:00",
-     "evidencia": "Chuva forte causa alagamentos em Bagé G1"
-    },
-    {
-     "titulo": "Chuva passa de 150mm e alaga muitas cidades no Natal",
-     "veiculo": "NP Expresso",
-     "url": "https://npexpresso.com.br/estado/chuva-passa-de-150mm-e-alaga-muitas-cidades-no-natal",
-     "publicado_rss": "2026-12-25T17:58:08+00:00",
-     "visto_em": "2026-12-25T15:30:08-03:00",
-     "evidencia": "Em Bagé, o Arroio Bagé transbordou e atingiu casas no bairro Castro Alves."
-    },
-    {
-     "titulo": "\"Não tenho histórico de alagamento dessa forma\": Defesa Civil estima 4 mil pessoas afetadas por temporal em Bagé",
-     "veiculo": "GZH",
-     "url": "https://gauchazh.clicrbs.com.br/zona-sul/geral/noticia/2026/12/nao-tenho-historico-de-alagamento-dessa-forma-defesa-civil-estima-4-mil-pessoas-afetadas-por-temporal-em-bage-cmy396f3n01fv012v05hh0jqg.html",
-     "publicado_rss": "2026-12-25T17:25:45+00:00",
-     "visto_em": "2026-12-25T14:30:06-03:00",
-     "evidencia": "Os alagamentos provocados pela chuva em Bagé atingiram todos os bairros do município e afetaram aproximadamente 4 mil pessoas, segundo estimativa da Defesa Civil Municipal."
-    },
-    {
-     "titulo": "Chuva de até 150 mm em horas alaga cidades no dia de Natal",
-     "veiculo": "MetSul Meteorologia",
-     "url": "https://metsul.com/2026-12-25-chuva-rs-alagamentos/",
-     "publicado_rss": "2026-12-25T16:42:11+00:00",
-     "visto_em": "2026-12-25T14:00:06-03:00",
-     "evidencia": "Em Bagé, o transbordamento do Arroio Bagé provocou inundações no bairro Castro Alves, onde diversas casas foram atingidas."
-    },
-    {
-     "titulo": "Chuva acumula 152 milímetros em 48 horas e provoca alagamentos e danos em Bagé",
-     "veiculo": "GZH",
-     "url": "https://gauchazh.clicrbs.com.br/zona-sul/geral/noticia/2026/12/chuva-acumula-152-milimetros-em-48-horas-e-provoca-alagamentos-e-danos-em-bage-cmy36j9b401el017ml5br1uq8.html",
-     "publicado_rss": "2026-12-25T16:09:45+00:00",
-     "visto_em": "2026-12-25T13:30:08-03:00",
-     "evidencia": "A chuva registrada entre quinta-feira (24) e esta sexta-feira (25) provocou alagamentos, danos em estruturas e mobilizou equipes da prefeitura em Bagé, na Campanha gaúcha."
-    },
-    {
-     "titulo": "Chuva torrencial provoca alagamentos, interdita pontes e derruba parte de muro de museu em Bagé",
-     "veiculo": "Portal de Camaquã",
-     "url": "https://www.portaldecamaqua.com.br/noticias/115697/chuva-torrencial-provoca-alagamentos-interdita-pontes-e-derruba-parte-de-muro-de-museu-em-bage.html",
-     "publicado_rss": "2026-12-25T13:50:14+00:00",
-     "visto_em": "2026-12-25T11:00:08-03:00",
-     "evidencia": "Em alguns pontos do município, o volume de água também dificultou a circulação de moradores, com a utilização de um barco para permitir o acesso a determinadas áreas."
     }
    ]
   },
@@ -17129,6 +17104,289 @@
    ]
   },
   {
+   "id": "eb7fb81462ac",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Sanepar mantém operação especial de abastecimento, semelhante a rodízio, no Litoral do Paraná",
+   "resumo": "A Sanepar mantém até domingo (3) a Operação Especial de Abastecimento, que na prática se assemelha a um rodízio, em Matinhos, Pontal do Paraná e Guaratuba. A companhia reforçou o sistema com duas estações móveis de tratamento, de até 100 litros por segundo, e com o novo reservatório de Matinhos, em operação desde 31/12.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Matinhos",
+   "uf": "PR",
+   "cod_ibge": "4115705",
+   "lat": -25.7617,
+   "lon": -48.5548,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-31",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-31T11:30:06-03:00",
+   "atualizado_em": "2026-12-31T11:34:52-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Estações móveis da Sanepar reforçam abastecimento no Litoral com 100 litros de água por segundo",
+     "veiculo": "Banda B",
+     "url": "https://www.bandab.com.br/litoral/estacoes-moveis-da-sanepar-reforcam-abastecimento-no-litoral-com-100-litros-de-agua-por-segundo/",
+     "publicado_rss": "2026-12-31T13:53:00+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "A Operação Especial de Abastecimento, que na prática se assemelha a um rodízio, segue até o próximo domingo (3)."
+    }
+   ]
+  },
+  {
+   "id": "589a95d22990",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água atinge bairros de São Leopoldo (RS) após temporal e queda de energia",
+   "resumo": "Após forte temporal, cerca de 8 mil residências de São Leopoldo seguem sem luz e moradores de vários bairros relatam falta de água. O Semae informa que reservatórios como Parque Campestre, Lago São Borja e Vila Verde ainda estão sem energia, e a normalização do abastecimento será gradual.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "São Leopoldo",
+   "uf": "RS",
+   "cod_ibge": "4318705",
+   "lat": -29.7553,
+   "lon": -51.1449,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-31",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-31T11:30:06-03:00",
+   "atualizado_em": "2026-12-31T11:34:41-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Além de quase 8 mil residências sem luz, moradores de São Leopoldo começam a relatar falta de água",
+     "veiculo": "Berlinda News",
+     "url": "https://berlinda.com.br/destaques/alem-de-quase-8-mil-residencias-sem-luz-moradores-de-sao-leopoldo-comecam-a-relatar-falta-de-agua",
+     "publicado_rss": "2026-12-31T13:40:09+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "Além de 12 horas sem luz, retornando às 2 da madrugada, agora estamos sem água"
+    }
+   ]
+  },
+  {
+   "id": "571fe6cbf0ab",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Temporal causa estragos na Costa Doce (RS) e Tapes decreta emergência",
+   "resumo": "Temporal em 30/12 causou alagamentos e destelhamentos em Camaquã, vendaval em Arambaré e falta de energia em Dom Feliciano. Tapes decretou estado de emergência, com 20 residências danificadas e 40 pessoas afetadas, e o Balneário de Cristal segue sem acesso pela cheia do Rio Camaquã.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Camaquã",
+   "uf": "RS",
+   "cod_ibge": "4303509",
+   "lat": -30.9227,
+   "lon": -51.7885,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Camaquã",
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-31T11:30:06-03:00",
+   "atualizado_em": "2026-12-31T11:34:12-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Temporal atinge a Costa Doce, provoca estragos em toda região e mantém atenção sobre o Rio Camaquã",
+     "veiculo": "Cristal Web Rádio",
+     "url": "https://www.cristalwebradio.com.br/temporal-atinge-a-costa-doce-provoca-estragos-em-toda-regiao-e-mantem-atencao-sobre-o-rio-camaqua.html",
+     "publicado_rss": "2026-12-31T14:13:00+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "A cidade de Tapes decretou estado de emergência após a passagem do temporal."
+    }
+   ]
+  },
+  {
+   "id": "058a725fc671",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Vacacaí sobe e atinge casas no Passo do Verde, em Santa Maria (RS)",
+   "resumo": "O Rio Vacacaí chegou a 40,30 metros e segue subindo cerca de 2,5 cm por hora, com água em algumas casas do Balneário Passo do Verde, em alerta laranja para inundação. A Defesa Civil orienta moradores, fez a remoção de uma idosa acamada e mantém uma capela de sobreaviso como abrigo.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Santa Maria",
+   "uf": "RS",
+   "cod_ibge": "4316907",
+   "lat": -29.7849,
+   "lon": -53.825,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Vacacaí",
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "alerta",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-29T17:30:06-03:00",
+   "atualizado_em": "2026-12-31T11:33:50-03:00",
+   "outros_locais": null,
+   "n_fontes": 7,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 7,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Prefeitura presta auxílio a mais de 320 pessoas atingidas por vendaval e cheia do Rio Vacacaí em Santa Maria",
+     "veiculo": "Real News",
+     "url": "https://realnews.com.br/prefeitura-presta-auxilio-a-mais-de-320-pessoas-atingidas-por-vendaval-e-cheia-do-rio-vacacai-em-santa-maria/",
+     "publicado_rss": "2026-12-31T14:07:47+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "A cheia atingiu 206 pessoas e 202 animais."
+    },
+    {
+     "titulo": "Prefeitura de Santa Maria intensifica ações preventivas diante da cheia do Rio Vacacaí.",
+     "veiculo": "Jornal do Garcia",
+     "url": "https://jornaldogarcia.com.br/prefeitura-de-santa-maria-intensifica-acoes-preventivas-diante-da-cheia-do-rio-vacacai/",
+     "publicado_rss": "2026-12-31T03:01:47+00:00",
+     "visto_em": "2026-12-31T07:00:05-03:00",
+     "evidencia": "Parte dos moradores já ergueu móveis por precaução porque a água chegou a algumas casas."
+    },
+    {
+     "titulo": "Santa Maria: Passo do Verde em alerta por cheia",
+     "veiculo": "Real News",
+     "url": "https://realnews.com.br/webstories/santa-maria-passo-do-verde-em-alerta-por-cheia/",
+     "publicado_rss": "2026-12-30T17:55:32+00:00",
+     "visto_em": "2026-12-30T15:00:07-03:00",
+     "evidencia": "A água já alcançou algumas residências e o município mantém alerta laranja de inundação na localidade."
+    },
+    {
+     "titulo": "Chuva forte passa de 100 mm, tira famílias de casa e mantém Santa Maria em alerta de perigo",
+     "veiculo": "Paralelo 29",
+     "url": "https://paralelo29.com.br/2026/12/30/chuva-forte-passa-de-100-mm-tira-familias-de-casa-e-mantem-santa-maria-em-alerta-de-perigo/",
+     "publicado_rss": "2026-12-30T17:32:00+00:00",
+     "visto_em": "2026-12-30T15:00:07-03:00",
+     "evidencia": "Por conta dos riscos, seis famílias precisaram deixar suas casas e foram para abrigos provisórios ou casa de parentes."
+    },
+    {
+     "titulo": "\"A população passa a ser a primeira resposta\": secretário rebate percepção de ausência do poder público no Passo do Verde",
+     "veiculo": "Bei Notícias",
+     "url": "http://bei.net.br/plantao/-a-populacao-passa-a-ser-a-primeira-resposta--secretario-rebate-percepcao-de-ausencia-do-poder-publico-no-passo-do-verde.30901990",
+     "publicado_rss": "2026-12-30T14:29:00+00:00",
+     "visto_em": "2026-12-30T12:00:07-03:00",
+     "evidencia": "A gente tem acompanhado o Passo do Verde, tem ido diariamente."
+    },
+    {
+     "titulo": "Idosa acamada é retirada de casa devido a cheia do Rio Vacacaí no Passo do Verde, em Santa Maria",
+     "veiculo": "Diário de Santa Maria",
+     "url": "https://diariosm.com.br/noticias/geral/idosa-acamada-e-retirada-de-casa-devido-a-cheia-do-rio-vacacai-no-passo-do-verde-em-santa-maria.30901942",
+     "publicado_rss": "2026-12-29T20:11:00+00:00",
+     "visto_em": "2026-12-29T18:00:06-03:00",
+     "evidencia": "Uma idosa acamada precisou ser retirada de casa e encaminhada para a residência de familiares após a elevação do nível do Rio Vacacaí, no Balneário Passo do Verde, em Santa Maria."
+    },
+    {
+     "titulo": "Prefeitura intensifica ações preventivas e orienta moradores no Passo do Verde diante da cheia do Rio Vacacaí",
+     "veiculo": "Real News",
+     "url": "https://realnews.com.br/prefeitura-intensifica-acoes-preventivas-e-orienta-moradores-no-passo-do-verde-diante-da-cheia-do-rio-vacacai/",
+     "publicado_rss": "2026-12-29T20:13:16+00:00",
+     "visto_em": "2026-12-29T17:30:06-03:00",
+     "evidencia": "Parte dos moradores já ergueu móveis por precaução porque a água chegou a algumas casas."
+    }
+   ]
+  },
+  {
+   "id": "76b5b7504f26",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Chuva forte causa alagamentos em bairros de Imperatriz (MA)",
+   "resumo": "Temporal entre a noite de quarta (30) e a madrugada de quinta (31) alagou ruas em bairros como Vila Redenção, Nova Imperatriz e Canto da Serra, e derrubou uma árvore no Centro. A Defesa Civil Municipal registrou 45 mm até a meia-noite e mais 21 mm depois, e monitora riachos e áreas vulneráveis.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Imperatriz",
+   "uf": "MA",
+   "cod_ibge": "2105302",
+   "lat": -5.3398,
+   "lon": -47.5752,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-31T11:30:06-03:00",
+   "atualizado_em": "2026-12-31T11:33:23-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Chuva forte provoca alagamentos, derruba árvore e impede pouso de avião com paciente em Imperatriz",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/ma/maranhao/noticia/2026/12/31/chuva-forte-provoca-alagamentos-derruba-arvore-e-impede-pouso-de-aviao-com-paciente-em-imperatriz.ghtml",
+     "publicado_rss": "2026-12-31T14:05:14+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "Uma forte chuva provocou alagamentos, queda de árvore e transtornos em Imperatriz, na região sudoeste do Maranhão."
+    }
+   ]
+  },
+  {
    "id": "815c708a88c5",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -18250,93 +18508,6 @@
      "publicado_rss": "2026-12-31T09:48:29+00:00",
      "visto_em": "2026-12-31T07:00:05-03:00",
      "evidencia": "A Prefeitura de Cotiporã confirmou a interdição da travessia."
-    }
-   ]
-  },
-  {
-   "id": "058a725fc671",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Vacacaí sobe e atinge casas no Passo do Verde, em Santa Maria (RS)",
-   "resumo": "O Rio Vacacaí chegou a 40,30 metros e segue subindo cerca de 2,5 cm por hora, com água em algumas casas do Balneário Passo do Verde, em alerta laranja para inundação. A Defesa Civil orienta moradores, fez a remoção de uma idosa acamada e mantém uma capela de sobreaviso como abrigo.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Santa Maria",
-   "uf": "RS",
-   "cod_ibge": "4316907",
-   "lat": -29.7849,
-   "lon": -53.825,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Vacacaí",
-   "data_evento": "2026-12-29",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "alerta",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-29T17:30:06-03:00",
-   "atualizado_em": "2026-12-31T07:04:37-03:00",
-   "outros_locais": null,
-   "n_fontes": 6,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Prefeitura de Santa Maria intensifica ações preventivas diante da cheia do Rio Vacacaí.",
-     "veiculo": "Jornal do Garcia",
-     "url": "https://jornaldogarcia.com.br/prefeitura-de-santa-maria-intensifica-acoes-preventivas-diante-da-cheia-do-rio-vacacai/",
-     "publicado_rss": "2026-12-31T03:01:47+00:00",
-     "visto_em": "2026-12-31T07:00:05-03:00",
-     "evidencia": "Parte dos moradores já ergueu móveis por precaução porque a água chegou a algumas casas."
-    },
-    {
-     "titulo": "Santa Maria: Passo do Verde em alerta por cheia",
-     "veiculo": "Real News",
-     "url": "https://realnews.com.br/webstories/santa-maria-passo-do-verde-em-alerta-por-cheia/",
-     "publicado_rss": "2026-12-30T17:55:32+00:00",
-     "visto_em": "2026-12-30T15:00:07-03:00",
-     "evidencia": "A água já alcançou algumas residências e o município mantém alerta laranja de inundação na localidade."
-    },
-    {
-     "titulo": "Chuva forte passa de 100 mm, tira famílias de casa e mantém Santa Maria em alerta de perigo",
-     "veiculo": "Paralelo 29",
-     "url": "https://paralelo29.com.br/2026/12/30/chuva-forte-passa-de-100-mm-tira-familias-de-casa-e-mantem-santa-maria-em-alerta-de-perigo/",
-     "publicado_rss": "2026-12-30T17:32:00+00:00",
-     "visto_em": "2026-12-30T15:00:07-03:00",
-     "evidencia": "Por conta dos riscos, seis famílias precisaram deixar suas casas e foram para abrigos provisórios ou casa de parentes."
-    },
-    {
-     "titulo": "\"A população passa a ser a primeira resposta\": secretário rebate percepção de ausência do poder público no Passo do Verde",
-     "veiculo": "Bei Notícias",
-     "url": "http://bei.net.br/plantao/-a-populacao-passa-a-ser-a-primeira-resposta--secretario-rebate-percepcao-de-ausencia-do-poder-publico-no-passo-do-verde.30901990",
-     "publicado_rss": "2026-12-30T14:29:00+00:00",
-     "visto_em": "2026-12-30T12:00:07-03:00",
-     "evidencia": "A gente tem acompanhado o Passo do Verde, tem ido diariamente."
-    },
-    {
-     "titulo": "Idosa acamada é retirada de casa devido a cheia do Rio Vacacaí no Passo do Verde, em Santa Maria",
-     "veiculo": "Diário de Santa Maria",
-     "url": "https://diariosm.com.br/noticias/geral/idosa-acamada-e-retirada-de-casa-devido-a-cheia-do-rio-vacacai-no-passo-do-verde-em-santa-maria.30901942",
-     "publicado_rss": "2026-12-29T20:11:00+00:00",
-     "visto_em": "2026-12-29T18:00:06-03:00",
-     "evidencia": "Uma idosa acamada precisou ser retirada de casa e encaminhada para a residência de familiares após a elevação do nível do Rio Vacacaí, no Balneário Passo do Verde, em Santa Maria."
-    },
-    {
-     "titulo": "Prefeitura intensifica ações preventivas e orienta moradores no Passo do Verde diante da cheia do Rio Vacacaí",
-     "veiculo": "Real News",
-     "url": "https://realnews.com.br/prefeitura-intensifica-acoes-preventivas-e-orienta-moradores-no-passo-do-verde-diante-da-cheia-do-rio-vacacai/",
-     "publicado_rss": "2026-12-29T20:13:16+00:00",
-     "visto_em": "2026-12-29T17:30:06-03:00",
-     "evidencia": "Parte dos moradores já ergueu móveis por precaução porque a água chegou a algumas casas."
     }
    ]
   },
@@ -24274,14 +24445,30 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-22T17:30:07-03:00",
-   "atualizado_em": "2026-12-31T10:33:33-03:00",
+   "atualizado_em": "2026-12-31T11:33:32-03:00",
    "outros_locais": [],
-   "n_fontes": 114,
+   "n_fontes": 116,
    "n_veiculos": 27,
    "fonte_unica": false,
-   "com_evidencia": 112,
-   "com_texto": 113,
+   "com_evidencia": 114,
+   "com_texto": 115,
    "fontes": [
+    {
+     "titulo": "Polícia Civil acompanha situação das cheias do Rio Ibirapuitã e prioriza ocorrências relacionadas à enchente em Alegrete",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/policia-civil-acompanha-situacao-das-cheias-do-rio-ibirapuita-e-prioriza-ocorrencias-relacionadas-a-enchente-em-alegrete/",
+     "publicado_rss": "2026-12-31T14:24:29+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "Conforme o boletim, são 1.216 pessoas que precisaram deixar suas residências, entre desabrigados e desalojados."
+    },
+    {
+     "titulo": "Enquanto Ibirapuitã recua lentamente, outros rios agravam cenário na Fronteira Oeste",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/enquanto-ibirapuita-recua-lentamente-outros-rios-agravam-cenario-na-fronteira-oeste/",
+     "publicado_rss": "2026-12-31T14:02:40+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "Às 8h desta quinta-feira, o rio atingiu 9,91 metros, registrando uma elevação de 2,59 metros em apenas 24 horas."
+    },
     {
      "titulo": "Conselho Tutelar visita abrigos de Alegrete e verifica condições de atendimento às crianças e adolescentes atingidos pela enchente",
      "veiculo": "Portal Alegrete Tudo",
@@ -27316,6 +27503,181 @@
    ]
   },
   {
+   "id": "516b590acca5",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Chuva de 152 mm alaga bairros e interdita pontes em Bagé (RS)",
+   "resumo": "A chuva chegou a 152 mm em cerca de 48 horas em Bagé, com alagamentos, transbordamento do Arroio Bagé no bairro Castro Alves, pontes interditadas e queda de muros. A prefeitura abriu abrigo emergencial e ainda contabilizava as pessoas atingidas.",
+   "gravidade": 3,
+   "urgencia": "acompanhamento",
+   "municipio": "Bagé",
+   "uf": "RS",
+   "cod_ibge": "4301602",
+   "lat": -31.2365,
+   "lon": -54.0166,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-25",
+   "indicadores": {
+    "mortes": 2,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 2000,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "inundacao",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-29T19:30:07-03:00",
+   "atualizado_em": "2026-12-31T11:34:02-03:00",
+   "outros_locais": [],
+   "n_fontes": 17,
+   "n_veiculos": 10,
+   "fonte_unica": false,
+   "com_evidencia": 17,
+   "com_texto": 15,
+   "fontes": [
+    {
+     "titulo": "PASSAGEM DE CICLONE DEIXA DOIS MORTOS, MAIS DE 1 MILHÃO IMÓVEIS SEM LUZ NO RS",
+     "veiculo": "Bahia Econômica",
+     "url": "https://bahiaeconomica.com.br/destaque-do-dia/passagem-de-ciclone-deixa-dois-mortos-mais-de-1-milhao-imoveis-sem-luz-no-rs-215537",
+     "publicado_rss": "2026-12-31T14:00:00+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "Os temporais que atingiram o estado de forma generalizada na quarta-feira (30) causaram duas mortes, deixaram mais de 1,2 milhão de imóveis sem luz e até provocaram o cancelamento da festa de Réveillon na capital Porto Alegre."
+    },
+    {
+     "titulo": "Ciclone deixa dois mortos, mais de 1,2 milhão sem luz e cancela Réveillon de Porto Alegre",
+     "veiculo": "Farol de Notícias",
+     "url": "https://faroldenoticias.com.br/ciclone-deixa-dois-mortos-mais-de-12-milhao-sem-luz-e-cancela-reveillon-de-porto-alegre/",
+     "publicado_rss": "2026-12-31T11:50:44+00:00",
+     "visto_em": "2026-12-31T09:00:06-03:00",
+     "evidencia": "Duas mortes foram registradas."
+    },
+    {
+     "titulo": "Prefeitura de Bagé decreta situação de emergência em razão dos impactos causados pela chuva",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/prefeitura-de-bage-decreta-situacao-de-emergencia-em-razao-dos-impactos-causados-pela-chuva-1.1776762",
+     "publicado_rss": "2026-12-30T12:15:15+00:00",
+     "visto_em": "2026-12-30T09:30:07-03:00",
+     "evidencia": "A prefeitura de Bagé decretou situação de emergência em razão dos impactos causados pelo evento climático registrado em todo o município no dia 25 de dezembro."
+    },
+    {
+     "titulo": "Chuvas expõem limitações da drenagem urbana da cidade",
+     "veiculo": "Jornal Minuano",
+     "url": "https://www.jornalminuano.com.br/noticia/2026/12/30/chuvas-expoem-limitacoes-da-drenagem-urbananda-cidade",
+     "publicado_rss": "2026-12-30T12:20:00+00:00",
+     "visto_em": "2026-12-30T09:30:07-03:00",
+     "evidencia": "Os alagamentos registrados durante as chuvas recentes voltaram a chamar atenção para as condições da infraestrutura urbana e a capacidade de drenagem do município."
+    },
+    {
+     "titulo": "Prefeitura de Bagé decreta situação de emergência",
+     "veiculo": "Jornal Minuano",
+     "url": "https://www.jornalminuano.com.br/noticia/2026/12/29/prefeitura-de-bage-decreta-situacao-de-emergencia",
+     "publicado_rss": "2026-12-29T22:06:00+00:00",
+     "visto_em": "2026-12-29T19:30:07-03:00",
+     "evidencia": "Foi publicado nesta terça-feira, dia 29, pela Prefeitura de Bagé o Decreto de Situação de Emergência, em razão do evento climático registrado em todo o município, no dia 25 de dezembro."
+    },
+    {
+     "titulo": "Prefeitura de Bagé inicia Operação Limpeza após enchente que afetou cerca de 4 mil moradores no Natal",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/prefeitura-de-bage-inicia-operacao-limpeza-apos-enchente-que-afetou-cerca-de-4-mil-moradores-no-natal-1.1776186",
+     "publicado_rss": "2026-12-28T12:45:15+00:00",
+     "visto_em": "2026-12-28T10:30:07-03:00",
+     "evidencia": "A estimativa é que cerca de 4 mil moradores tenham sido afetados pela enxurrada que tomou conta da cidade."
+    },
+    {
+     "titulo": "Daeb registra mais de 70 ocorrências em um único dia",
+     "veiculo": "Jornal Minuano",
+     "url": "https://www.jornalminuano.com.br/noticia/2026/12/26/daeb-registra-mais-de-70-ocorrencias-em-um-unico-dia",
+     "publicado_rss": "2026-12-26T18:15:00+00:00",
+     "visto_em": "2026-12-26T16:30:06-03:00",
+     "evidencia": "Somente ontem, as equipes realizaram mais de 70 atendimentos relacionados aos impactos da precipitação."
+    },
+    {
+     "titulo": "Chuva e alagamentos em Bagé",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-rbs-noticias/video/chuva-e-alagamentos-em-bage-15364009.ghtml",
+     "publicado_rss": "2026-12-25T23:08:25+00:00",
+     "visto_em": "2026-12-25T21:30:06-03:00",
+     "evidencia": "Chuva e alagamentos em Bagé G1"
+    },
+    {
+     "titulo": "\"A água estava na minha cintura\": moradores relatam perdas após alagamentos em Bagé",
+     "veiculo": "GZH",
+     "url": "https://gauchazh.clicrbs.com.br/zona-sul/geral/noticia/2026/12/a-agua-estava-na-minha-cintura-moradores-relatam-perdas-apos-alagamentos-em-bage-cmy3ivq4k01it012vg284lrwc.html",
+     "publicado_rss": "2026-12-25T21:50:48+00:00",
+     "visto_em": "2026-12-25T19:00:08-03:00",
+     "evidencia": "O temporal provocou alagamentos em praticamente todos os bairros de Bagé e afetou aproximadamente 4 mil pessoas, segundo estimativa do coordenador da Defesa Civil municipal, Hector Bastide."
+    },
+    {
+     "titulo": "Após a água baixar, moradores encontram cenário de destruição e sujeira em Bagé",
+     "veiculo": "Jornal Minuano",
+     "url": "https://www.jornalminuano.com.br/noticia/2026/12/25/apos-a-agua-baixar-moradores-encontram-cenario-de-destruicao-e-sujeira-em-bage",
+     "publicado_rss": "2026-12-25T21:06:00+00:00",
+     "visto_em": "2026-12-25T18:30:06-03:00",
+     "evidencia": "Casas foram atingidas pela enchente e famílias agora trabalham para retirar o barro e recuperar o que restou."
+    },
+    {
+     "titulo": "Temporal deixa ruas alagadas e casas destelhadas; Veja vídeo",
+     "veiculo": "O Matogrossense",
+     "url": "https://omatogrossense.com/temporal-deixa-ruas-alagadas-e-casas-destelhadas-veja-video/",
+     "publicado_rss": "2026-12-25T19:10:01+00:00",
+     "visto_em": "2026-12-25T16:30:10-03:00",
+     "evidencia": "A chuva registrada na véspera de Natal provocou alagamentos em vias públicas e destelhamentos de residências em diferentes pontos do município."
+    },
+    {
+     "titulo": "Chuva forte causa alagamentos em Bagé",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-jornal-do-almoco/video/chuva-forte-causa-alagamentos-em-bage-15363184.ghtml",
+     "publicado_rss": "2026-12-25T16:31:41+00:00",
+     "visto_em": "2026-12-25T15:30:08-03:00",
+     "evidencia": "Chuva forte causa alagamentos em Bagé G1"
+    },
+    {
+     "titulo": "Chuva passa de 150mm e alaga muitas cidades no Natal",
+     "veiculo": "NP Expresso",
+     "url": "https://npexpresso.com.br/estado/chuva-passa-de-150mm-e-alaga-muitas-cidades-no-natal",
+     "publicado_rss": "2026-12-25T17:58:08+00:00",
+     "visto_em": "2026-12-25T15:30:08-03:00",
+     "evidencia": "Em Bagé, o Arroio Bagé transbordou e atingiu casas no bairro Castro Alves."
+    },
+    {
+     "titulo": "\"Não tenho histórico de alagamento dessa forma\": Defesa Civil estima 4 mil pessoas afetadas por temporal em Bagé",
+     "veiculo": "GZH",
+     "url": "https://gauchazh.clicrbs.com.br/zona-sul/geral/noticia/2026/12/nao-tenho-historico-de-alagamento-dessa-forma-defesa-civil-estima-4-mil-pessoas-afetadas-por-temporal-em-bage-cmy396f3n01fv012v05hh0jqg.html",
+     "publicado_rss": "2026-12-25T17:25:45+00:00",
+     "visto_em": "2026-12-25T14:30:06-03:00",
+     "evidencia": "Os alagamentos provocados pela chuva em Bagé atingiram todos os bairros do município e afetaram aproximadamente 4 mil pessoas, segundo estimativa da Defesa Civil Municipal."
+    },
+    {
+     "titulo": "Chuva de até 150 mm em horas alaga cidades no dia de Natal",
+     "veiculo": "MetSul Meteorologia",
+     "url": "https://metsul.com/2026-12-25-chuva-rs-alagamentos/",
+     "publicado_rss": "2026-12-25T16:42:11+00:00",
+     "visto_em": "2026-12-25T14:00:06-03:00",
+     "evidencia": "Em Bagé, o transbordamento do Arroio Bagé provocou inundações no bairro Castro Alves, onde diversas casas foram atingidas."
+    },
+    {
+     "titulo": "Chuva acumula 152 milímetros em 48 horas e provoca alagamentos e danos em Bagé",
+     "veiculo": "GZH",
+     "url": "https://gauchazh.clicrbs.com.br/zona-sul/geral/noticia/2026/12/chuva-acumula-152-milimetros-em-48-horas-e-provoca-alagamentos-e-danos-em-bage-cmy36j9b401el017ml5br1uq8.html",
+     "publicado_rss": "2026-12-25T16:09:45+00:00",
+     "visto_em": "2026-12-25T13:30:08-03:00",
+     "evidencia": "A chuva registrada entre quinta-feira (24) e esta sexta-feira (25) provocou alagamentos, danos em estruturas e mobilizou equipes da prefeitura em Bagé, na Campanha gaúcha."
+    },
+    {
+     "titulo": "Chuva torrencial provoca alagamentos, interdita pontes e derruba parte de muro de museu em Bagé",
+     "veiculo": "Portal de Camaquã",
+     "url": "https://www.portaldecamaqua.com.br/noticias/115697/chuva-torrencial-provoca-alagamentos-interdita-pontes-e-derruba-parte-de-muro-de-museu-em-bage.html",
+     "publicado_rss": "2026-12-25T13:50:14+00:00",
+     "visto_em": "2026-12-25T11:00:08-03:00",
+     "evidencia": "Em alguns pontos do município, o volume de água também dificultou a circulação de moradores, com a utilização de um barco para permitir o acesso a determinadas áreas."
+    }
+   ]
+  },
+  {
    "id": "40367e0b7bb9",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -30168,46 +30530,46 @@
   ]
  },
  "contagem": {
-  "publicados": 194,
+  "publicados": 200,
   "em_acompanhamento": 24,
-  "aguardando": 34
+  "aguardando": 33
  },
  "rodada": {
-  "ultima_rodada": "2026-12-31T11:00:07-03:00",
+  "ultima_rodada": "2026-12-31T11:30:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 110,
-   "itens_unicos": 92,
+   "itens_brutos": 106,
+   "itens_unicos": 85,
    "completa": true,
-   "novos": 20,
-   "descartes_filtro": 2
+   "novos": 21,
+   "descartes_filtro": 5
   },
   "triagem": {
    "executada": true,
-   "na_fila": 20,
-   "passaram_passo1": 17,
-   "lidas_passo2": 17,
-   "eventos_extraidos": 16,
-   "eventos_decididos": 4,
-   "fora_do_lote": 1,
-   "espera_lote_s": 115,
+   "na_fila": 21,
+   "passaram_passo1": 19,
+   "lidas_passo2": 19,
+   "eventos_extraidos": 18,
+   "eventos_decididos": 9,
+   "fora_do_lote": 4,
+   "espera_lote_s": 138,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.023419,
-   "chamadas": 21,
+   "custo_rodada_usd": 0.092532,
+   "chamadas": 30,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.009532,
-    "claude-sonnet-5-5": 0.013887
+    "claude-haiku-5-5": 0.00986,
+    "claude-sonnet-5-5": 0.082672
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.3355,
-  "mes_usd": 29.4319,
+  "hoje_usd": 0.4281,
+  "mes_usd": 29.5244,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
