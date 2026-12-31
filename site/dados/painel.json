@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T09:05:34-03:00",
+ "gerado_em": "2026-12-31T09:37:39-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,61 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "c67243405043",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "energia",
+   "titulo": "Ciclone deixa mais de 1,2 milhão de clientes sem luz no RS e duas mortes",
+   "resumo": "Temporal ligado a ciclone extratropical em 30/12 deixou 1.215.286 clientes sem energia no RS, entre RGE e CEEE Equatorial, e causou duas mortes, em Erechim e Cachoeira do Sul. A CEEE Equatorial mobiliza 530 equipes e não tem previsão de restabelecimento.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": null,
+   "uf": "RS",
+   "cod_ibge": null,
+   "lat": -28.957,
+   "lon": -52.6127,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 2,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T20:30:08-03:00",
+   "atualizado_em": "2026-12-31T09:35:41-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Temporal deixa mais de 1,2 milhão de pontos sem luz e dois mortos no Rio Grande do Sul",
+     "veiculo": "Surgiu",
+     "url": "https://surgiu.com.br/2026/12/31/temporal-rio-grande-do-sul-sem-luz-mortos/",
+     "publicado_rss": "2026-12-31T11:00:00+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "O temporal no Rio Grande do Sul deixou duas mulheres mortas e um rastro de destruição na quarta-feira (30)."
+    },
+    {
+     "titulo": "Ciclone deixa mais de 1,2 milhão de clientes sem luz no RS, maior número desde 2024",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/30/temporal-clientes-sem-luz-rs.ghtml",
+     "publicado_rss": "2026-12-30T22:54:27+00:00",
+     "visto_em": "2026-12-30T20:30:08-03:00",
+     "evidencia": "Duas mortes foram registradas nesta antevéspera de ano novo: uma em Erechim e outra em Cachoeira do Sul."
+    }
+   ]
+  },
   {
    "id": "204e040cecc5",
    "secao": "desastres",
@@ -1009,53 +1064,6 @@
      "publicado_rss": "2026-12-31T00:32:19+00:00",
      "visto_em": "2026-12-30T22:30:06-03:00",
      "evidencia": "As fatalidades foram registradas nos municípios de Gaurama e Cachoeira do Sul."
-    }
-   ]
-  },
-  {
-   "id": "c67243405043",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "energia",
-   "titulo": "Ciclone deixa mais de 1,2 milhão de clientes sem luz no RS e duas mortes",
-   "resumo": "Temporal ligado a ciclone extratropical em 30/12 deixou 1.215.286 clientes sem energia no RS, entre RGE e CEEE Equatorial, e causou duas mortes, em Erechim e Cachoeira do Sul. A CEEE Equatorial mobiliza 530 equipes e não tem previsão de restabelecimento.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": null,
-   "uf": "RS",
-   "cod_ibge": null,
-   "lat": -28.957,
-   "lon": -52.6127,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 2,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T20:30:08-03:00",
-   "atualizado_em": "2026-12-30T20:33:23-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Ciclone deixa mais de 1,2 milhão de clientes sem luz no RS, maior número desde 2024",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/30/temporal-clientes-sem-luz-rs.ghtml",
-     "publicado_rss": "2026-12-30T22:54:27+00:00",
-     "visto_em": "2026-12-30T20:30:08-03:00",
-     "evidencia": "Duas mortes foram registradas nesta antevéspera de ano novo: uma em Erechim e outra em Cachoeira do Sul."
     }
    ]
   },
@@ -7714,6 +7722,148 @@
    ]
   },
   {
+   "id": "731150ef5302",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Caçapava (SP) decreta emergência hídrica por 180 dias após falta de água",
+   "resumo": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 por 180 dias, em decreto publicado em 30/12, devido à falha no abastecimento da Sabesp e às altas temperaturas. Moradores de bairros como Reserva do Vale e Residencial Alta Vista relatam dias sem água, e a Sabesp diz ter trocado a bomba do sistema que atende quatro bairros, com normalização gradual prevista para o fim do dia.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Caçapava",
+   "uf": "SP",
+   "cod_ibge": "3508504",
+   "lat": -23.1037,
+   "lon": -45.7133,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T21:00:08-03:00",
+   "atualizado_em": "2026-12-31T09:35:11-03:00",
+   "outros_locais": null,
+   "n_fontes": 7,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 7,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Falta de água e calor levam Caçapava a decretar emergência hídrica",
+     "veiculo": "spriomais",
+     "url": "https://spriomais.com.br/2026/12/31/falta-de-agua-e-calor-levam-cacapava-a-decretar-emergencia-hidrica/",
+     "publicado_rss": "2026-12-31T12:22:58+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "A Prefeitura de Caçapava decretou situação de emergência hídrica nível 1 nas áreas do município afetadas por problemas no abastecimento de água."
+    },
+    {
+     "titulo": "Caçapava decreta emergência hídrica por 180 dias após falhas no abastecimento de água",
+     "veiculo": "AgoraVale",
+     "url": "https://agoravale.com.br/noticias/cidades/cacapava-decreta-emergencia-hidrica-por-180-dias-apos-falhas-no-abastecimento-de-agua",
+     "publicado_rss": "2026-12-31T11:08:29+00:00",
+     "visto_em": "2026-12-31T08:30:06-03:00",
+     "evidencia": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 nas áreas da cidade afetadas pela falta de água."
+    },
+    {
+     "titulo": "Caçapava decreta emergência hídrica por 180 dias",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovo-al.com.br/noticia/2026/12/31/cacapava-decreta-emergencia-hidrica-por-180-dias",
+     "publicado_rss": "2026-12-31T06:13:03+00:00",
+     "visto_em": "2026-12-31T07:00:05-03:00",
+     "evidencia": "A falta de água potável e as altas temperaturas levaram a Prefeitura de Caçapava a decretar situação de emergência hídrica de nível 1 nas áreas afetadas."
+    },
+    {
+     "titulo": "Falta de água em Caçapava: emergência hídrica e ação contra a Sabesp",
+     "veiculo": "Metrovale Notícias",
+     "url": "https://metrovalenoticias.com.br/noticias/cacapava-emergencia-hidrica-justica-sabesp-3012/",
+     "publicado_rss": "2026-12-31T01:42:57+00:00",
+     "visto_em": "2026-12-30T23:00:06-03:00",
+     "evidencia": "A Prefeitura de Caçapava decretou emergência hídrica nas áreas atingidas pela falta de água e entrou na Justiça contra a Sabesp na noite desta quarta-feira (30)."
+    },
+    {
+     "titulo": "Prefeito de Caçapava decreta emergência hídrica e entra na Justiça contra a Sabesp por falta de água",
+     "veiculo": "Metrovale Notícias",
+     "url": "https://metrovalenoticias.com.br/noticias/prefeito-cacapava-emergencia-hidrica-acao-justica-sabesp-falta-de-agua/",
+     "publicado_rss": "2026-12-31T01:07:07+00:00",
+     "visto_em": "2026-12-30T22:30:06-03:00",
+     "evidencia": "O prefeito de Caçapava, Yan Lopes, decretou nesta quarta-feira (30) situação de emergência hídrica na cidade e anunciou uma ação judicial contra a Sabesp por causa da falta de água em bairros do município."
+    },
+    {
+     "titulo": "Falta de água e altas temperaturas fazem Caçapava decretar emergência hídrica por 180 dias",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/30/falta-de-agua-e-altas-temperaturas-fazem-cacapava-decretar-emergencia-hidrica-por-180-dias.ghtml",
+     "publicado_rss": "2026-12-31T00:44:51+00:00",
+     "visto_em": "2026-12-30T22:00:06-03:00",
+     "evidencia": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 nas áreas afetadas pela falta de abastecimento de água potável da Sabesp."
+    },
+    {
+     "titulo": "Falta de água em Caçapava: moradores da Reserva do Vale ficam dias sem abastecimento",
+     "veiculo": "Metrovale Notícias",
+     "url": "https://metrovalenoticias.com.br/noticias/falta-de-agua-cacapava-reserva-do-vale-sabesp-3012/",
+     "publicado_rss": "2026-12-30T23:41:12+00:00",
+     "visto_em": "2026-12-30T21:00:08-03:00",
+     "evidencia": "No bairro Reserva do Vale, uma moradora relatou dois dias sem abastecimento regular, segundo o Vale 360 News, e outros bairros da cidade enfrentam o problema em dias alternados."
+    }
+   ]
+  },
+  {
+   "id": "87757142816d",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Laguna (SC) decreta situação de emergência após vendaval",
+   "resumo": "A Prefeitura de Laguna decretou situação de emergência, com validade de 180 dias, após vendaval na noite de 30/12 que derrubou cerca de 60 postes nas regiões do Farol de Santa Marta e do Mar Grosso. Mais de 2,9 mil imóveis ficaram sem energia na região do Farol.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Laguna",
+   "uf": "SC",
+   "cod_ibge": "4209409",
+   "lat": -28.4864,
+   "lon": -48.826,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-31T09:30:07-03:00",
+   "atualizado_em": "2026-12-31T09:35:05-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Laguna decreta situação de emergência após vendaval derrubar cerca de 60 postes",
+     "veiculo": "Linha Verdade",
+     "url": "https://linhaverdade.com.br/laguna-decreta-situacao-de-emergencia-apos-vendaval-derrubar-cerca-de-60-postes/",
+     "publicado_rss": "2026-12-31T12:00:00+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "A Prefeitura de Laguna decretou situação de emergência após os estragos provocados pelo forte temporal que atingiu o município na noite desta quarta-feira (30)."
+    }
+   ]
+  },
+  {
    "id": "117bbfbf4dfa",
    "secao": "abastecimento_energia",
    "tipo_evento": "energia",
@@ -9326,93 +9476,6 @@
      "publicado_rss": "2026-12-25T17:32:16+00:00",
      "visto_em": "2026-12-25T15:00:07-03:00",
      "evidencia": "Segundo a Defesa Civil, ao menos 200 pessoas foram forçadas a abandonar suas residências."
-    }
-   ]
-  },
-  {
-   "id": "731150ef5302",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Caçapava (SP) decreta emergência hídrica por 180 dias após falta de água",
-   "resumo": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 por 180 dias, em decreto publicado em 30/12, devido à falha no abastecimento da Sabesp e às altas temperaturas. Moradores de bairros como Reserva do Vale e Residencial Alta Vista relatam dias sem água, e a Sabesp diz ter trocado a bomba do sistema que atende quatro bairros, com normalização gradual prevista para o fim do dia.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Caçapava",
-   "uf": "SP",
-   "cod_ibge": "3508504",
-   "lat": -23.1037,
-   "lon": -45.7133,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T21:00:08-03:00",
-   "atualizado_em": "2026-12-31T08:35:16-03:00",
-   "outros_locais": null,
-   "n_fontes": 6,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Caçapava decreta emergência hídrica por 180 dias após falhas no abastecimento de água",
-     "veiculo": "AgoraVale",
-     "url": "https://agoravale.com.br/noticias/cidades/cacapava-decreta-emergencia-hidrica-por-180-dias-apos-falhas-no-abastecimento-de-agua",
-     "publicado_rss": "2026-12-31T11:08:29+00:00",
-     "visto_em": "2026-12-31T08:30:06-03:00",
-     "evidencia": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 nas áreas da cidade afetadas pela falta de água."
-    },
-    {
-     "titulo": "Caçapava decreta emergência hídrica por 180 dias",
-     "veiculo": "Correio do Povo Penedo",
-     "url": "https://correiodopovo-al.com.br/noticia/2026/12/31/cacapava-decreta-emergencia-hidrica-por-180-dias",
-     "publicado_rss": "2026-12-31T06:13:03+00:00",
-     "visto_em": "2026-12-31T07:00:05-03:00",
-     "evidencia": "A falta de água potável e as altas temperaturas levaram a Prefeitura de Caçapava a decretar situação de emergência hídrica de nível 1 nas áreas afetadas."
-    },
-    {
-     "titulo": "Falta de água em Caçapava: emergência hídrica e ação contra a Sabesp",
-     "veiculo": "Metrovale Notícias",
-     "url": "https://metrovalenoticias.com.br/noticias/cacapava-emergencia-hidrica-justica-sabesp-3012/",
-     "publicado_rss": "2026-12-31T01:42:57+00:00",
-     "visto_em": "2026-12-30T23:00:06-03:00",
-     "evidencia": "A Prefeitura de Caçapava decretou emergência hídrica nas áreas atingidas pela falta de água e entrou na Justiça contra a Sabesp na noite desta quarta-feira (30)."
-    },
-    {
-     "titulo": "Prefeito de Caçapava decreta emergência hídrica e entra na Justiça contra a Sabesp por falta de água",
-     "veiculo": "Metrovale Notícias",
-     "url": "https://metrovalenoticias.com.br/noticias/prefeito-cacapava-emergencia-hidrica-acao-justica-sabesp-falta-de-agua/",
-     "publicado_rss": "2026-12-31T01:07:07+00:00",
-     "visto_em": "2026-12-30T22:30:06-03:00",
-     "evidencia": "O prefeito de Caçapava, Yan Lopes, decretou nesta quarta-feira (30) situação de emergência hídrica na cidade e anunciou uma ação judicial contra a Sabesp por causa da falta de água em bairros do município."
-    },
-    {
-     "titulo": "Falta de água e altas temperaturas fazem Caçapava decretar emergência hídrica por 180 dias",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/30/falta-de-agua-e-altas-temperaturas-fazem-cacapava-decretar-emergencia-hidrica-por-180-dias.ghtml",
-     "publicado_rss": "2026-12-31T00:44:51+00:00",
-     "visto_em": "2026-12-30T22:00:06-03:00",
-     "evidencia": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 nas áreas afetadas pela falta de abastecimento de água potável da Sabesp."
-    },
-    {
-     "titulo": "Falta de água em Caçapava: moradores da Reserva do Vale ficam dias sem abastecimento",
-     "veiculo": "Metrovale Notícias",
-     "url": "https://metrovalenoticias.com.br/noticias/falta-de-agua-cacapava-reserva-do-vale-sabesp-3012/",
-     "publicado_rss": "2026-12-30T23:41:12+00:00",
-     "visto_em": "2026-12-30T21:00:08-03:00",
-     "evidencia": "No bairro Reserva do Vale, uma moradora relatou dois dias sem abastecimento regular, segundo o Vale 360 News, e outros bairros da cidade enfrentam o problema em dias alternados."
     }
    ]
   },
@@ -15998,53 +16061,6 @@
    ]
   },
   {
-   "id": "afec5b1fbc08",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Aquidauana (MS) tem situação de emergência por chuvas reconhecida pelo Governo Federal",
-   "resumo": "O decreto municipal 173/2026, assinado em 22/12 e válido por 180 dias, teve a emergência reconhecida pelo Governo Federal. Os estragos atingem sobretudo estradas vicinais, pontes e erosões na área rural, e houve alagamentos em bairros da cidade.",
-   "gravidade": 4,
-   "urgencia": "dias",
-   "municipio": "Aquidauana",
-   "uf": "MS",
-   "cod_ibge": "5001102",
-   "lat": -19.7462,
-   "lon": -55.877,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-22",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-28T09:00:06-03:00",
-   "atualizado_em": "2026-12-28T09:06:34-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "União reconhece emergência em Aquidauana",
-     "veiculo": "O Pantaneiro",
-     "url": "https://www.opantaneiro.com.br/2026/12/28/uniao-reconhece-emergencia-em-aquidauana.html",
-     "publicado_rss": "2026-12-28T10:31:00+00:00",
-     "visto_em": "2026-12-28T09:00:06-03:00",
-     "evidencia": "Aquidauana está entre as 19 cidades de Mato Grosso do Sul com a emergência causada pelas chuvas já reconhecida pelo Governo Federal, conforme relatório da Defesa Civil estadual do dia 24."
-    }
-   ]
-  },
-  {
    "id": "c291cca9dd2e",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -16794,6 +16810,164 @@
      "publicado_rss": "2026-12-28T12:02:42+00:00",
      "visto_em": "2026-12-28T09:30:07-03:00",
      "evidencia": "O Governo Federal reconheceu a situação de emergência no município de Ibipitanga, em razão da estiagem que atinge a região."
+    }
+   ]
+  },
+  {
+   "id": "74993ff85504",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Vazamento em adutora em Cotia (SP) ameaça abastecimento de sete municípios",
+   "resumo": "Vazamento em adutora do Sistema São Lourenço, em Cotia, coloca sob risco de desabastecimento sete municípios da Grande São Paulo, com cerca de 1,5 milhão de habitantes. A Sabesp prevê concluir o reparo até o fim de quarta (30), mas a normalização leva ao menos 48 horas; 20 caminhões-pipa foram mobilizados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Cotia",
+   "uf": "SP",
+   "cod_ibge": "3513009",
+   "lat": -23.6752,
+   "lon": -46.9605,
+   "localizacao": "município",
+   "corpo_hidrico": "Sistema São Lourenço",
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T14:00:07-03:00",
+   "atualizado_em": "2026-12-31T09:35:19-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "É o Tarcísio: Sabesp privatizada presenteia a população com falta de água e lixo acumulado em Réveillon de calor extremo – Acre in Foco – Cobertura das Últimas Notícias do Acre",
+     "veiculo": "Acre in Foco",
+     "url": "https://acreinfoco.com/2026/12/e-o-tarcisio-sabesp-privatizada-presenteia-a-populacao-com-falta-de-agua-e-lixo-acumulado-em-reveillon-de-calor-extremo/",
+     "publicado_rss": "2026-12-31T12:07:55+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "A Sabesp identificou o vazamento na terça-feira (29) e suspendeu temporariamente a operação da tubulação para executar o reparo."
+    },
+    {
+     "titulo": "Falta de água ameaça Réveillon em Carapicuíba, Cotia, Itapevi e mais 4 cidades",
+     "veiculo": "Giro S/A",
+     "url": "https://girosa.com.br/falta-de-agua-ameaca-reveillon-carapicuiba-e-outras/",
+     "publicado_rss": "2026-12-30T17:09:11+00:00",
+     "visto_em": "2026-12-30T14:30:08-03:00",
+     "evidencia": "A Sabesp informou que os reparos na adutora de grande porte do Sistema São Lourenço, em Cotia, devem ser concluídos até a noite desta quarta-feira (30)."
+    },
+    {
+     "titulo": "Mananciais da Grande SP recebem 79% mais água que a média de dezembro, mas moradores enfrentam desabastecimento",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/30/mananciais-da-grande-sp-recebem-79percent-mais-agua-que-a-media-de-dezembro-mas-moradores-enfrentam-desabastecimento.ghtml",
+     "publicado_rss": "2026-12-30T16:51:27+00:00",
+     "visto_em": "2026-12-30T14:00:07-03:00",
+     "evidencia": "Um vazamento em uma adutora do Sistema São Lourenço, em Cotia, pode afetar o fornecimento em Carapicuíba, Jandira e Itapevi e, parcialmente, em Cotia, Barueri, Santana de Parnaíba e Pirapora do Bom Jesus."
+    }
+   ]
+  },
+  {
+   "id": "f359ea5c0e5a",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Jacuí atinge cota de inundação e Cachoeira do Sul recebe alerta vermelho",
+   "resumo": "O Rio Jacuí atingiu a cota de inundação de 7 m no Passo São Lourenço, em Cachoeira do Sul, e seguia em elevação. A Defesa Civil estadual emitiu alerta vermelho, com risco muito alto de inundação, válido até as 10h30 de 31/12.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Cachoeira do Sul",
+   "uf": "RS",
+   "cod_ibge": "4303004",
+   "lat": -30.2062,
+   "lon": -52.9865,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Jacuí",
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T12:00:07-03:00",
+   "atualizado_em": "2026-12-31T09:34:53-03:00",
+   "outros_locais": null,
+   "n_fontes": 7,
+   "n_veiculos": 6,
+   "fonte_unica": false,
+   "com_evidencia": 7,
+   "com_texto": 7,
+   "fontes": [
+    {
+     "titulo": "Ciclone extratropical provoca temporais, deixa dois mortos e afeta mais de 20 mil pessoas no RS",
+     "veiculo": "MZ Notícia",
+     "url": "https://mznoticia.com.br/ciclone-extratropical-provoca-temporais-deixa-dois-mortos-e-afeta-mais-de-20-mil-pessoas-no-rs/",
+     "publicado_rss": "2026-12-31T11:43:17+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "Os temporais que atingiram o Rio Grande do Sul nesta quarta-feira (30) deixaram duas pessoas mortas, quatro feridas e mais de 20 mil afetadas."
+    },
+    {
+     "titulo": "Temporal no RS mata duas mulheres e derruba palco do Réveillon",
+     "veiculo": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/rs/rio-grande-do-sul/infra/noticia/2026/12/30/temporal-no-rs-mata-duas-mulheres-derruba-palco-reveillon",
+     "publicado_rss": "2026-12-31T02:34:00+00:00",
+     "visto_em": "2026-12-31T07:00:05-03:00",
+     "evidencia": "Temporais atingem o Rio Grande do Sul desde a segunda-feira (28 de dezembro) e já deixaram duas mortes e quatro feridos, segundo a Defesa Civil."
+    },
+    {
+     "titulo": "Temporais deixam dois mortos e quatro feridos no Rio Grande do Sul",
+     "veiculo": "Sul 21",
+     "url": "https://sul21.com.br/noticias/geral/2026/12/temporais-deixam-dois-mortos-e-quatro-feridos-no-rio-grande-do-sul/",
+     "publicado_rss": "2026-12-30T22:23:00+00:00",
+     "visto_em": "2026-12-30T19:30:07-03:00",
+     "evidencia": "Os óbitos foram registrados nos municípios de Cachoeira do Sul, onde três pessoas também ficaram feridas, e Gaurama, que contabilizou um ferido."
+    },
+    {
+     "titulo": "Mulher morre após queda da cobertura de galpão em Cachoeira do Sul",
+     "veiculo": "Agora RS",
+     "url": "https://agorars.com/rs/central/mulher-morre-queda-cobertura-galpao-cachoeira-do-sul/",
+     "publicado_rss": "2026-12-30T21:25:26+00:00",
+     "visto_em": "2026-12-30T19:00:08-03:00",
+     "evidencia": "Uma mulher de 46 anos morreu e três irmãs ficaram feridas após a cobertura de um galpão cair sobre elas nesta quarta-feira (30), em Cachoeira do Sul, na região Central do RS."
+    },
+    {
+     "titulo": "Defesa Civil emite alerta vermelho para inundação do Rio Jacuí em Cachoeira do Sul",
+     "veiculo": "- Portal OCorreio",
+     "url": "https://ocorreio.com.br/defesa-civil-emite-alerta-vermelho-para-inundacao-do-rio-jacui-em-cachoeira-do-sul/",
+     "publicado_rss": "2026-12-30T17:58:11+00:00",
+     "visto_em": "2026-12-30T15:30:06-03:00",
+     "evidencia": "A Defesa Civil recomenda atenção redobrada aos moradores de áreas ribeirinhas e de locais historicamente atingidos por inundações."
+    },
+    {
+     "titulo": "Rio Jacuí extrapola no Passo São Lourenço em Cachoeira do Sul",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/rio-jacui-extrapola-no-passo-sao-lourenco-em-cachoeira-do-sul-1.1776825",
+     "publicado_rss": "2026-12-30T15:23:36+00:00",
+     "visto_em": "2026-12-30T12:30:06-03:00",
+     "evidencia": "A meia-noite ele media 6.68 m e às 9h30min atingiu a cota de inundação, que é 7 m."
+    },
+    {
+     "titulo": "Rio Jacuí está a 70 centímetros da cota de inundação em Cachoeira",
+     "veiculo": "- Portal OCorreio",
+     "url": "https://ocorreio.com.br/rio-jacui-esta-a-70-centimetros-da-cota-de-inundacao-em-cachoeira/",
+     "publicado_rss": "2026-12-30T14:38:52+00:00",
+     "visto_em": "2026-12-30T12:00:07-03:00",
+     "evidencia": "Com o atual patamar, faltam apenas 70 centímetros para que o Jacuí alcance a cota de inundação no município, estabelecida em 21 metros acima do nível do mar."
     }
    ]
   },
@@ -17668,93 +17842,6 @@
      "publicado_rss": "2026-12-27T22:08:00+00:00",
      "visto_em": "2026-12-27T19:30:07-03:00",
      "evidencia": "Transbordamento do Ribeirão dos Pombos provoca alagamentos no centro da cidade e atinge pista da Rodovia Presidente Dutra, próximo ao Posto Arco-Íris."
-    }
-   ]
-  },
-  {
-   "id": "f359ea5c0e5a",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Jacuí atinge cota de inundação e Cachoeira do Sul recebe alerta vermelho",
-   "resumo": "O Rio Jacuí atingiu a cota de inundação de 7 m no Passo São Lourenço, em Cachoeira do Sul, e seguia em elevação. A Defesa Civil estadual emitiu alerta vermelho, com risco muito alto de inundação, válido até as 10h30 de 31/12.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Cachoeira do Sul",
-   "uf": "RS",
-   "cod_ibge": "4303004",
-   "lat": -30.2062,
-   "lon": -52.9865,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Jacuí",
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T12:00:07-03:00",
-   "atualizado_em": "2026-12-31T07:03:40-03:00",
-   "outros_locais": null,
-   "n_fontes": 6,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 6,
-   "com_texto": 6,
-   "fontes": [
-    {
-     "titulo": "Temporal no RS mata duas mulheres e derruba palco do Réveillon",
-     "veiculo": "TV Sim Brasil",
-     "url": "https://tvsimbrasil.com.br/rs/rio-grande-do-sul/infra/noticia/2026/12/30/temporal-no-rs-mata-duas-mulheres-derruba-palco-reveillon",
-     "publicado_rss": "2026-12-31T02:34:00+00:00",
-     "visto_em": "2026-12-31T07:00:05-03:00",
-     "evidencia": "Temporais atingem o Rio Grande do Sul desde a segunda-feira (28 de dezembro) e já deixaram duas mortes e quatro feridos, segundo a Defesa Civil."
-    },
-    {
-     "titulo": "Temporais deixam dois mortos e quatro feridos no Rio Grande do Sul",
-     "veiculo": "Sul 21",
-     "url": "https://sul21.com.br/noticias/geral/2026/12/temporais-deixam-dois-mortos-e-quatro-feridos-no-rio-grande-do-sul/",
-     "publicado_rss": "2026-12-30T22:23:00+00:00",
-     "visto_em": "2026-12-30T19:30:07-03:00",
-     "evidencia": "Os óbitos foram registrados nos municípios de Cachoeira do Sul, onde três pessoas também ficaram feridas, e Gaurama, que contabilizou um ferido."
-    },
-    {
-     "titulo": "Mulher morre após queda da cobertura de galpão em Cachoeira do Sul",
-     "veiculo": "Agora RS",
-     "url": "https://agorars.com/rs/central/mulher-morre-queda-cobertura-galpao-cachoeira-do-sul/",
-     "publicado_rss": "2026-12-30T21:25:26+00:00",
-     "visto_em": "2026-12-30T19:00:08-03:00",
-     "evidencia": "Uma mulher de 46 anos morreu e três irmãs ficaram feridas após a cobertura de um galpão cair sobre elas nesta quarta-feira (30), em Cachoeira do Sul, na região Central do RS."
-    },
-    {
-     "titulo": "Defesa Civil emite alerta vermelho para inundação do Rio Jacuí em Cachoeira do Sul",
-     "veiculo": "- Portal OCorreio",
-     "url": "https://ocorreio.com.br/defesa-civil-emite-alerta-vermelho-para-inundacao-do-rio-jacui-em-cachoeira-do-sul/",
-     "publicado_rss": "2026-12-30T17:58:11+00:00",
-     "visto_em": "2026-12-30T15:30:06-03:00",
-     "evidencia": "A Defesa Civil recomenda atenção redobrada aos moradores de áreas ribeirinhas e de locais historicamente atingidos por inundações."
-    },
-    {
-     "titulo": "Rio Jacuí extrapola no Passo São Lourenço em Cachoeira do Sul",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/rio-jacui-extrapola-no-passo-sao-lourenco-em-cachoeira-do-sul-1.1776825",
-     "publicado_rss": "2026-12-30T15:23:36+00:00",
-     "visto_em": "2026-12-30T12:30:06-03:00",
-     "evidencia": "A meia-noite ele media 6.68 m e às 9h30min atingiu a cota de inundação, que é 7 m."
-    },
-    {
-     "titulo": "Rio Jacuí está a 70 centímetros da cota de inundação em Cachoeira",
-     "veiculo": "- Portal OCorreio",
-     "url": "https://ocorreio.com.br/rio-jacui-esta-a-70-centimetros-da-cota-de-inundacao-em-cachoeira/",
-     "publicado_rss": "2026-12-30T14:38:52+00:00",
-     "visto_em": "2026-12-30T12:00:07-03:00",
-     "evidencia": "Com o atual patamar, faltam apenas 70 centímetros para que o Jacuí alcance a cota de inundação no município, estabelecida em 21 metros acima do nível do mar."
     }
    ]
   },
@@ -19776,61 +19863,6 @@
      "publicado_rss": "2026-12-30T17:30:20+00:00",
      "visto_em": "2026-12-30T15:00:07-03:00",
      "evidencia": "O objetivo é atender principalmente os bairros mais afetados pela falta de água."
-    }
-   ]
-  },
-  {
-   "id": "74993ff85504",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Vazamento em adutora em Cotia (SP) ameaça abastecimento de sete municípios",
-   "resumo": "Vazamento em adutora do Sistema São Lourenço, em Cotia, coloca sob risco de desabastecimento sete municípios da Grande São Paulo, com cerca de 1,5 milhão de habitantes. A Sabesp prevê concluir o reparo até o fim de quarta (30), mas a normalização leva ao menos 48 horas; 20 caminhões-pipa foram mobilizados.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Cotia",
-   "uf": "SP",
-   "cod_ibge": "3513009",
-   "lat": -23.6752,
-   "lon": -46.9605,
-   "localizacao": "município",
-   "corpo_hidrico": "Sistema São Lourenço",
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T14:00:07-03:00",
-   "atualizado_em": "2026-12-30T14:34:05-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Falta de água ameaça Réveillon em Carapicuíba, Cotia, Itapevi e mais 4 cidades",
-     "veiculo": "Giro S/A",
-     "url": "https://girosa.com.br/falta-de-agua-ameaca-reveillon-carapicuiba-e-outras/",
-     "publicado_rss": "2026-12-30T17:09:11+00:00",
-     "visto_em": "2026-12-30T14:30:08-03:00",
-     "evidencia": "A Sabesp informou que os reparos na adutora de grande porte do Sistema São Lourenço, em Cotia, devem ser concluídos até a noite desta quarta-feira (30)."
-    },
-    {
-     "titulo": "Mananciais da Grande SP recebem 79% mais água que a média de dezembro, mas moradores enfrentam desabastecimento",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/30/mananciais-da-grande-sp-recebem-79percent-mais-agua-que-a-media-de-dezembro-mas-moradores-enfrentam-desabastecimento.ghtml",
-     "publicado_rss": "2026-12-30T16:51:27+00:00",
-     "visto_em": "2026-12-30T14:00:07-03:00",
-     "evidencia": "Um vazamento em uma adutora do Sistema São Lourenço, em Cotia, pode afetar o fornecimento em Carapicuíba, Jandira e Itapevi e, parcialmente, em Cotia, Barueri, Santana de Parnaíba e Pirapora do Bom Jesus."
     }
    ]
   },
@@ -23846,108 +23878,6 @@
    ]
   },
   {
-   "id": "5e5be4274a83",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água atinge bairros de Timóteo, Coronel Fabriciano, Ipatinga e Santana do Paraíso (MG)",
-   "resumo": "A Copasa fez reparos de vazamentos e manobras operacionais em 27/12 para reduzir intermitências e falta de água em bairros dos quatro municípios do Vale do Aço, em meio a calor intenso e consumo elevado. A companhia diz que o abastecimento volta de forma gradativa, conforme a pressurização da rede.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Timóteo, Coronel Fabriciano, Ipatinga e Santana do Paraíso",
-   "uf": "MG",
-   "cod_ibge": null,
-   "lat": -19.5814,
-   "lon": -44.1033,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-27",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-28T09:00:06-03:00",
-   "atualizado_em": "2026-12-28T09:06:51-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Copasa realiza reparos e manobras no domingo (27) para estabilizar abastecimento de água no Vale do Aço",
-     "veiculo": "radioeducadoramg.com.br",
-     "url": "https://radioeducadoramg.com.br/copasa-realiza-reparos-e-manobras-no-domingo-27-para-estabilizar-abastecimento-de-agua-no-vale-do-aco/",
-     "publicado_rss": "2026-12-28T11:54:12+00:00",
-     "visto_em": "2026-12-28T09:00:06-03:00",
-     "evidencia": "A Copasa manteve equipes em campo nesse domingo (27) para corrigir vazamentos, executar manobras operacionais e reduzir intermitências no abastecimento de água em municípios do Vale do Aço."
-    }
-   ]
-  },
-  {
-   "id": "dc97b1b68729",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal causa enxurrada e granizo em Apucarana (PR)",
-   "resumo": "Temporal no fim da tarde de 26/12 provocou enxurrada na Rua Carlos Santini Neto, no Jardim Veneza, e queda de granizo em Apucarana. Os bombeiros atenderam uma queda de árvore e não havia registro de vítimas nem de outros estragos de maior proporção.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Apucarana",
-   "uf": "PR",
-   "cod_ibge": "4101408",
-   "lat": -23.572,
-   "lon": -51.446,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-26",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-26T21:00:07-03:00",
-   "atualizado_em": "2026-12-28T09:06:42-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Pancada de chuva provoca enxurrada e queda de árvore em Apucarana",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/pr/parana/videos-bom-dia-parana/video/pancada-de-chuva-provoca-enxurrada-e-queda-de-arvore-em-apucarana-15366556.ghtml",
-     "publicado_rss": "2026-12-28T11:24:32+00:00",
-     "visto_em": "2026-12-28T09:00:06-03:00",
-     "evidencia": "Pancada de chuva provoca enxurrada e queda de árvore em Apucarana G1"
-    },
-    {
-     "titulo": "Câmera flagra rua virando \"rio\" durante temporal em Apucarana (PR); veja vídeo",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/apucarana/camera-flagra-rua-virando-rio-durante-temporal-em-apucarana-pr-veja-video-1185296",
-     "publicado_rss": "2026-12-26T23:23:40+00:00",
-     "visto_em": "2026-12-26T21:00:07-03:00",
-     "evidencia": "Uma enxurrada chamou a atenção de moradores do Jardim Veneza, em Apucarana, durante o temporal que atingiu o município no fim da tarde deste sábado (26)."
-    }
-   ]
-  },
-  {
    "id": "b3ae110e2c10",
    "secao": "abastecimento_energia",
    "tipo_evento": "energia",
@@ -23976,14 +23906,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-23T17:30:07-03:00",
-   "atualizado_em": "2026-12-31T09:04:36-03:00",
+   "atualizado_em": "2026-12-31T09:35:37-03:00",
    "outros_locais": null,
-   "n_fontes": 49,
+   "n_fontes": 50,
    "n_veiculos": 31,
    "fonte_unica": false,
-   "com_evidencia": 49,
-   "com_texto": 48,
+   "com_evidencia": 50,
+   "com_texto": 49,
    "fontes": [
+    {
+     "titulo": "Apagão no Rio: milhares passam a virada de ano sem luz sob calor de 40°C",
+     "veiculo": "Plantão Brasil",
+     "url": "https://www.plantaobrasil.net/noticias/172088-apagao-no-rio-milhares-passam-a-virada-de-ano-sem-luz-sob-calor-de-40-c",
+     "publicado_rss": "2026-12-31T12:19:39+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "Na manhã desta quinta-feira, 31 de dezembro, o sistema de monitoramento da Light indicava que 36.277 unidades consumidoras permaneciam desabastecidas."
+    },
     {
      "titulo": "Rio de Janeiro corre risco de apagão geral na noite de Réveillon? Entenda",
      "veiculo": "Alô Alô Bahia",
@@ -24379,57 +24317,65 @@
    ]
   },
   {
-   "id": "c0ecb1bb9853",
-   "secao": "agua_barragens",
-   "tipo_evento": "barragem",
-   "titulo": "Justiça cobra medidas sobre barragem sob risco em assentamento de Sidrolândia (MS)",
-   "resumo": "A Justiça Federal deu cinco dias ao Incra e ao Imasul para esclarecerem a situação de três barragens do Assentamento Eldorado II, em Sidrolândia, após chuvas intensas. A barragem nº 4 é alvo de alertas da Defesa Civil, e o município deve reforçar o monitoramento e comunicar qualquer agravamento ou necessidade de evacuação.",
+   "id": "743f23d0eb3c",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Itabuna (BA) adota rodízio de água e amplia captação no Rio Almada em meio à estiagem",
+   "resumo": "A EMASA instalou nova balsa e motobomba no Rio Almada, em Castelo Novo, adotou rodízio de abastecimento em Itabuna e usa quatro caminhões-pipa nas áreas mais altas. Uma interrupção de energia de quase 12 horas em 28/12 prejudicou a operação das estações.",
    "gravidade": 3,
    "urgencia": "dias",
-   "municipio": "Sidrolândia",
-   "uf": "MS",
-   "cod_ibge": "5007901",
-   "lat": -21.0939,
-   "lon": -54.9421,
+   "municipio": "Itabuna",
+   "uf": "BA",
+   "cod_ibge": "2914802",
+   "lat": -14.8516,
+   "lon": -39.3128,
    "localizacao": "município",
-   "corpo_hidrico": "barragem nº 4 do Assentamento Eldorado II",
-   "data_evento": "2026-12-31",
+   "corpo_hidrico": "Rio Almada",
+   "data_evento": "2026-12-28",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
     "desabrigados_ou_desalojados": 0,
     "decreto": "nenhum",
     "rompimento_de_barragem": false,
-    "risco_de_rompimento": true,
+    "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-31T07:30:07-03:00",
-   "atualizado_em": "2026-12-31T09:04:01-03:00",
+   "primeiro_visto_em": "2026-12-29T20:30:06-03:00",
+   "atualizado_em": "2026-12-31T09:35:32-03:00",
    "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 2,
-   "com_texto": 2,
+   "n_fontes": 3,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
    "fontes": [
     {
-     "titulo": "Com as chuvas, Justiça cobra medidas para barragem sob risco há 7 anos",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/meio-ambiente/com-as-chuvas-justica-cobra-medidas-para-barragem-sob-risco-ha-7-anos",
-     "publicado_rss": "2026-12-31T10:24:00+00:00",
-     "visto_em": "2026-12-31T09:00:06-03:00",
-     "evidencia": "A preocupação envolve principalmente a barragem nº 4, cuja situação motivou alertas da Defesa Civil de Sidrolândia."
+     "titulo": "Falta de energia interrompe novamente captação de água que abastece Itabuna",
+     "veiculo": "O Trombone",
+     "url": "https://otrombone.com.br/falta-de-energia-interrompe-novamente-captacao-de-agua-que-abastece-itabuna/",
+     "publicado_rss": "2026-12-31T12:16:54+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "A captação de água bruta destinada ao abastecimento de Itabuna foi interrompida novamente por falta de energia elétrica na Unidade Integrada de Castelo Novo, em Ilhéus."
     },
     {
-     "titulo": "Com chuvas intensas, Justiça cobra medidas sobre barragem sob risco há 7 anos",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/meio-ambiente/com-chuvas-intensas-justica-cobra-medidas-sobre-barragem-sob-risco-ha-7-anos",
-     "publicado_rss": "2026-12-31T10:20:00+00:00",
-     "visto_em": "2026-12-31T07:30:07-03:00",
-     "evidencia": "A preocupação envolve principalmente a barragem nº 4, cuja situação motivou alertas da Defesa Civil de Sidrolândia."
+     "titulo": "Emasa instala nova bomba em Castelo Novo para reforçar abastecimento de água em Itabuna",
+     "veiculo": "O Trombone",
+     "url": "https://otrombone.com.br/emasa-instala-nova-bomba-em-castelo-novo-para-reforcar-abastecimento-de-agua-em-itabuna/",
+     "publicado_rss": "2026-12-30T01:16:28+00:00",
+     "visto_em": "2026-12-29T22:30:08-03:00",
+     "evidencia": "O reforço nas duas unidades permite manter o abastecimento dos bairros por meio de um sistema de rodízio."
+    },
+    {
+     "titulo": "CAPTAÇÃO EM CASTELO NOVO É AMPLIADA PARA ATENDER BAIRROS DE ITABUNA",
+     "veiculo": "ILHÉUS 24H",
+     "url": "https://ilheus24h.com.br/captacao-em-castelo-novo-e-ampliada-para-atender-bairros-de-itabuna/",
+     "publicado_rss": "2026-12-29T23:12:06+00:00",
+     "visto_em": "2026-12-29T20:30:06-03:00",
+     "evidencia": "A EMASA também reforçou a captação em Nova Ferradas e adotou um cronograma de abastecimento em sistema de rodízio."
     }
    ]
   },
@@ -24462,14 +24408,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-30T20:00:06-03:00",
-   "atualizado_em": "2026-12-31T08:06:26-03:00",
+   "atualizado_em": "2026-12-31T09:35:26-03:00",
    "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
+   "n_fontes": 3,
+   "n_veiculos": 3,
    "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
+   "com_evidencia": 3,
+   "com_texto": 3,
    "fontes": [
+    {
+     "titulo": "Falta d'água: Viana aciona Justiça contra Cesan após quase 500 registros de desabastecimento",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/31/falta-dagua-viana-aciona-justica-contra-cesan-apos-registros-de-desabastecimento.ghtml",
+     "publicado_rss": "2026-12-31T12:09:37+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "dados da própria Cesan apontam pelo menos 468 registros de falta de água em 22 localidades de Viana entre os dias 1º e 23 de dezembro."
+    },
     {
      "titulo": "Viana aciona Justiça contra Cesan por falta de água em 22 localidades",
      "veiculo": "Vitória News",
@@ -24485,6 +24439,53 @@
      "publicado_rss": "2026-12-30T22:37:24+00:00",
      "visto_em": "2026-12-30T20:00:06-03:00",
      "evidencia": "Os dados que corroboram com a ação são da própria Cesan e apontam 468 registros de falta de água em 22 localidades do município, somente entre os dias 1º e 23 de dezembro."
+    }
+   ]
+  },
+  {
+   "id": "b1014dc96c6f",
+   "secao": "desastres",
+   "tipo_evento": "outro",
+   "titulo": "Temporal com ventos de 122 km/h destelha casas e causa apagões na Costa Doce (RS)",
+   "resumo": "Temporal na quarta-feira (30) atingiu Cerro Grande do Sul, Camaquã, Arambaré e outros municípios da Costa Doce, com destelhamentos, alagamentos, quedas de árvores e interrupções de energia. Não há balanço oficial dos prejuízos nem confirmação de feridos.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Cerro Grande do Sul",
+   "uf": "RS",
+   "cod_ibge": "4305173",
+   "lat": -30.5839,
+   "lon": -51.7602,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-31T09:30:07-03:00",
+   "atualizado_em": "2026-12-31T09:34:30-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Temporal severo com ventos de 122 km/h deixa rastro de destruição e falta de luz na Costa Doce",
+     "veiculo": "Portal ClicR",
+     "url": "https://clicr.com.br/temporal-severo-com-ventos-de-122-km-h-deixa-rastro-de-destruicao-e-falta-de-luz-na-costa-doce/",
+     "publicado_rss": "2026-12-31T12:16:09+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "deixou um rastro de destelhamentos, estruturas danificadas, alagamentos e interrupções no fornecimento de energia elétrica em cidades como Cerro Grande do Sul"
     }
    ]
   },
@@ -24517,14 +24518,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-22T17:30:07-03:00",
-   "atualizado_em": "2026-12-31T08:06:19-03:00",
+   "atualizado_em": "2026-12-31T09:34:20-03:00",
    "outros_locais": [],
-   "n_fontes": 111,
+   "n_fontes": 112,
    "n_veiculos": 27,
    "fonte_unica": false,
-   "com_evidencia": 109,
-   "com_texto": 110,
+   "com_evidencia": 110,
+   "com_texto": 111,
    "fontes": [
+    {
+     "titulo": "Em meio à enchente, Nativa FM incentiva doações para a proteção animal em Alegrete",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/em-meio-a-enchente-nativa-fm-incentiva-doacoes-para-a-protecao-animal-em-alegrete/",
+     "publicado_rss": "2026-12-31T12:10:45+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "Em meio à inundação do Rio Ibirapuitã e às dificuldades enfrentadas por centenas de famílias, a emissora decidiu substituir o tradicional “Brinde com a Nativa” por uma iniciativa especial: o “Brinde à Solidariedade”."
+    },
     {
      "titulo": "Rio Ibirapuitã recua e apresenta queda de 0,7 centímetro por hora em Alegrete",
      "veiculo": "Portal Alegrete Tudo",
@@ -25416,6 +25425,61 @@
    ]
   },
   {
+   "id": "c0ecb1bb9853",
+   "secao": "agua_barragens",
+   "tipo_evento": "barragem",
+   "titulo": "Justiça cobra medidas sobre barragem sob risco em assentamento de Sidrolândia (MS)",
+   "resumo": "A Justiça Federal deu cinco dias ao Incra e ao Imasul para esclarecerem a situação de três barragens do Assentamento Eldorado II, em Sidrolândia, após chuvas intensas. A barragem nº 4 é alvo de alertas da Defesa Civil, e o município deve reforçar o monitoramento e comunicar qualquer agravamento ou necessidade de evacuação.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Sidrolândia",
+   "uf": "MS",
+   "cod_ibge": "5007901",
+   "lat": -21.0939,
+   "lon": -54.9421,
+   "localizacao": "município",
+   "corpo_hidrico": "barragem nº 4 do Assentamento Eldorado II",
+   "data_evento": "2026-12-31",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": true,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-31T07:30:07-03:00",
+   "atualizado_em": "2026-12-31T09:04:01-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Com as chuvas, Justiça cobra medidas para barragem sob risco há 7 anos",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/meio-ambiente/com-as-chuvas-justica-cobra-medidas-para-barragem-sob-risco-ha-7-anos",
+     "publicado_rss": "2026-12-31T10:24:00+00:00",
+     "visto_em": "2026-12-31T09:00:06-03:00",
+     "evidencia": "A preocupação envolve principalmente a barragem nº 4, cuja situação motivou alertas da Defesa Civil de Sidrolândia."
+    },
+    {
+     "titulo": "Com chuvas intensas, Justiça cobra medidas sobre barragem sob risco há 7 anos",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/meio-ambiente/com-chuvas-intensas-justica-cobra-medidas-sobre-barragem-sob-risco-ha-7-anos",
+     "publicado_rss": "2026-12-31T10:20:00+00:00",
+     "visto_em": "2026-12-31T07:30:07-03:00",
+     "evidencia": "A preocupação envolve principalmente a barragem nº 4, cuja situação motivou alertas da Defesa Civil de Sidrolândia."
+    }
+   ]
+  },
+  {
    "id": "d6e7e6629e04",
    "secao": "desastres",
    "tipo_evento": "outro",
@@ -25930,61 +25994,6 @@
      "publicado_rss": "2026-12-30T12:01:00+00:00",
      "visto_em": "2026-12-30T09:30:07-03:00",
      "evidencia": "Moradores de Confresa enfrentaram problemas no abastecimento de água durante toda a terça-feira (29)."
-    }
-   ]
-  },
-  {
-   "id": "743f23d0eb3c",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Itabuna (BA) adota rodízio de água e amplia captação no Rio Almada em meio à estiagem",
-   "resumo": "A EMASA instalou nova balsa e motobomba no Rio Almada, em Castelo Novo, adotou rodízio de abastecimento em Itabuna e usa quatro caminhões-pipa nas áreas mais altas. Uma interrupção de energia de quase 12 horas em 28/12 prejudicou a operação das estações.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Itabuna",
-   "uf": "BA",
-   "cod_ibge": "2914802",
-   "lat": -14.8516,
-   "lon": -39.3128,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Almada",
-   "data_evento": "2026-12-28",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-29T20:30:06-03:00",
-   "atualizado_em": "2026-12-29T22:33:40-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Emasa instala nova bomba em Castelo Novo para reforçar abastecimento de água em Itabuna",
-     "veiculo": "O Trombone",
-     "url": "https://otrombone.com.br/emasa-instala-nova-bomba-em-castelo-novo-para-reforcar-abastecimento-de-agua-em-itabuna/",
-     "publicado_rss": "2026-12-30T01:16:28+00:00",
-     "visto_em": "2026-12-29T22:30:08-03:00",
-     "evidencia": "O reforço nas duas unidades permite manter o abastecimento dos bairros por meio de um sistema de rodízio."
-    },
-    {
-     "titulo": "CAPTAÇÃO EM CASTELO NOVO É AMPLIADA PARA ATENDER BAIRROS DE ITABUNA",
-     "veiculo": "ILHÉUS 24H",
-     "url": "https://ilheus24h.com.br/captacao-em-castelo-novo-e-ampliada-para-atender-bairros-de-itabuna/",
-     "publicado_rss": "2026-12-29T23:12:06+00:00",
-     "visto_em": "2026-12-29T20:30:06-03:00",
-     "evidencia": "A EMASA também reforçou a captação em Nova Ferradas e adotou um cronograma de abastecimento em sistema de rodízio."
     }
    ]
   },
@@ -26962,53 +26971,6 @@
    ]
   },
   {
-   "id": "ecbc78b1ba7e",
-   "secao": "agua_barragens",
-   "tipo_evento": "usina_hidreletrica",
-   "titulo": "Vertedouro de Itaipu opera com vazão de 21,7 milhões de litros por segundo em Foz do Iguaçu (PR)",
-   "resumo": "A Itaipu opera duas calhas do vertedouro com vazão de 21,7 milhões de litros por segundo, em meio à cheia prolongada do rio Paraná. A usina programou redução preventiva do nível do reservatório e informa que a geração de energia segue normal.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Foz do Iguaçu",
-   "uf": "PR",
-   "cod_ibge": "4108304",
-   "lat": -25.468,
-   "lon": -54.4832,
-   "localizacao": "município",
-   "corpo_hidrico": "rio Paraná",
-   "data_evento": "2026-12-27",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-28T09:00:06-03:00",
-   "atualizado_em": "2026-12-28T09:05:52-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Vertedouro de Itaipu libera volume equivalente a quase 15 Cataratas do Iguaçu",
-     "veiculo": "GDia",
-     "url": "https://gdia.com.br/noticia/7595/vertedouro-de-itaipu-libera-volume-equivalente-a-quase-15-cataratas-do-iguacu",
-     "publicado_rss": "2026-12-28T11:33:00+00:00",
-     "visto_em": "2026-12-28T09:00:06-03:00",
-     "evidencia": "O volume de água que passa pelo vertedouro da Usina de Itaipu chegou a 21,7 milhões de litros por segundo, segundo informações divulgadas neste domingo (27)."
-    }
-   ]
-  },
-  {
    "id": "a9ff986f4124",
    "secao": "agua_barragens",
    "tipo_evento": "seca_estiagem",
@@ -27935,19 +27897,6 @@
       "veiculo": "Ecos da Notícia",
       "url": "https://ecosdanoticia.net/2026/12/rio-jurua-volta-a-subir-e-chega-a-712-metros-em-cruzeiro-do-sul/",
       "visto_em": "2026-12-24T11:30:07-03:00"
-     }
-    ]
-   },
-   {
-    "data": "2026-12-24T12:18:50+00:00",
-    "titulo": "Rio Juruá volta a subir e chega a 7,12 metros na véspera de Natal em Cruzeiro do Sul",
-    "resumo": "A ANA monitora o nível do Rio Juruá em Cruzeiro do Sul, que atingiu 7,12 metros, com vazão de 660 metros cúbicos por segundo e 4,2 milímetros de chuva.",
-    "fontes": [
-     {
-      "titulo": "Rio Juruá volta a subir e chega a 7,12 metros na véspera de Natal em Cruzeiro do Sul",
-      "veiculo": "ac24horas",
-      "url": "https://ac24horas.com/2026/12/24/rio-jurua-volta-a-subir-e-chega-a-712-metros-na-vespera-de-natal-em-cruzeiro-do-sul/",
-      "visto_em": "2026-12-24T09:30:08-03:00"
      }
     ]
    }
@@ -29848,46 +29797,46 @@
   ]
  },
  "contagem": {
-  "publicados": 191,
-  "em_acompanhamento": 26,
-  "aguardando": 39
+  "publicados": 189,
+  "em_acompanhamento": 25,
+  "aguardando": 38
  },
  "rodada": {
-  "ultima_rodada": "2026-12-31T09:00:06-03:00",
+  "ultima_rodada": "2026-12-31T09:30:07-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 75,
-   "itens_unicos": 62,
+   "itens_brutos": 91,
+   "itens_unicos": 77,
    "completa": true,
-   "novos": 24,
-   "descartes_filtro": 1
+   "novos": 29,
+   "descartes_filtro": 3
   },
   "triagem": {
    "executada": true,
-   "na_fila": 24,
-   "passaram_passo1": 12,
-   "lidas_passo2": 12,
-   "eventos_extraidos": 12,
-   "eventos_decididos": 2,
-   "fora_do_lote": 1,
-   "espera_lote_s": 43,
+   "na_fila": 29,
+   "passaram_passo1": 14,
+   "lidas_passo2": 14,
+   "eventos_extraidos": 14,
+   "eventos_decididos": 3,
+   "fora_do_lote": 0,
+   "espera_lote_s": 117,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.032529,
-   "chamadas": 17,
+   "custo_rodada_usd": 0.024195,
+   "chamadas": 19,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.007535,
-    "claude-sonnet-5-5": 0.024994
+    "claude-haiku-5-5": 0.008615,
+    "claude-sonnet-5-5": 0.01558
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.1854,
-  "mes_usd": 29.2818,
+  "hoje_usd": 0.2096,
+  "mes_usd": 29.306,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
