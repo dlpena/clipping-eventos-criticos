@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T22:37:48-03:00",
+ "gerado_em": "2026-12-30T23:04:36-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,53 +7,6 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
-  {
-   "id": "cdc9d3bddc94",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Vendavais deixam dois mortos e 1,16 milhão de unidades sem luz no RS",
-   "resumo": "Vendavais com rajadas de até 134 km/h em 30/12 mataram duas mulheres, em Gaurama e Cachoeira do Sul, e causaram apagão que deixou 1,16 milhão de unidades consumidoras sem energia no RS. Em Caxias do Sul, a falta de energia comprometeu o bombeamento de água das barragens e ameaça o abastecimento em mais de 90% do município.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Gaurama",
-   "uf": "RS",
-   "cod_ibge": "4308706",
-   "lat": -27.5987,
-   "lon": -52.1155,
-   "localizacao": "município",
-   "corpo_hidrico": "Barragem do Capané",
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 2,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T22:30:06-03:00",
-   "atualizado_em": "2026-12-30T22:33:18-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Vendavais de até 134 km/h causam mortes e blecaute no RS",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/30/vendavais-de-134-km-h-varrem-estado-causam-mortes-e-deixam-milhoes-sem-luz/",
-     "publicado_rss": "2026-12-31T00:32:19+00:00",
-     "visto_em": "2026-12-30T22:30:06-03:00",
-     "evidencia": "As fatalidades foram registradas nos municípios de Gaurama e Cachoeira do Sul."
-    }
-   ]
-  },
   {
    "id": "a371b5cab038",
    "secao": "desastres",
@@ -83,14 +36,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-25T12:30:07-03:00",
-   "atualizado_em": "2026-12-30T20:33:27-03:00",
+   "atualizado_em": "2026-12-30T23:03:19-03:00",
    "outros_locais": [],
-   "n_fontes": 93,
-   "n_veiculos": 59,
+   "n_fontes": 94,
+   "n_veiculos": 60,
    "fonte_unica": false,
-   "com_evidencia": 92,
-   "com_texto": 89,
+   "com_evidencia": 93,
+   "com_texto": 90,
    "fontes": [
+    {
+     "titulo": "RS tem alerta de temporais e cheias até 1º de janeiro",
+     "veiculo": "Real News",
+     "url": "https://realnews.com.br/webstories/rs-tem-alerta-de-temporais-e-cheias-ate-1o-de-janeiro/",
+     "publicado_rss": "2026-12-31T01:45:33+00:00",
+     "visto_em": "2026-12-30T23:00:06-03:00",
+     "evidencia": "Três rios já superaram a cota de inundação"
+    },
     {
      "titulo": "Chuva causa alagamentos em Rosário do Sul",
      "veiculo": "G1",
@@ -834,6 +795,53 @@
      "publicado_rss": "2026-12-25T15:09:56+00:00",
      "visto_em": "2026-12-25T12:30:07-03:00",
      "evidencia": "Em Rosário do Sul, a BR-158 está totalmente interditada no km 475 por causa da chuva."
+    }
+   ]
+  },
+  {
+   "id": "cdc9d3bddc94",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Vendavais deixam dois mortos e 1,16 milhão de unidades sem luz no RS",
+   "resumo": "Vendavais com rajadas de até 134 km/h em 30/12 mataram duas mulheres, em Gaurama e Cachoeira do Sul, e causaram apagão que deixou 1,16 milhão de unidades consumidoras sem energia no RS. Em Caxias do Sul, a falta de energia comprometeu o bombeamento de água das barragens e ameaça o abastecimento em mais de 90% do município.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Gaurama",
+   "uf": "RS",
+   "cod_ibge": "4308706",
+   "lat": -27.5987,
+   "lon": -52.1155,
+   "localizacao": "município",
+   "corpo_hidrico": "Barragem do Capané",
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 2,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T22:30:06-03:00",
+   "atualizado_em": "2026-12-30T22:33:18-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Vendavais de até 134 km/h causam mortes e blecaute no RS",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/30/vendavais-de-134-km-h-varrem-estado-causam-mortes-e-deixam-milhoes-sem-luz/",
+     "publicado_rss": "2026-12-31T00:32:19+00:00",
+     "visto_em": "2026-12-30T22:30:06-03:00",
+     "evidencia": "As fatalidades foram registradas nos municípios de Gaurama e Cachoeira do Sul."
     }
    ]
   },
@@ -7596,6 +7604,77 @@
    ]
   },
   {
+   "id": "731150ef5302",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Caçapava (SP) decreta emergência hídrica por 180 dias após falta de água",
+   "resumo": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 por 180 dias, em decreto publicado em 30/12, devido à falha no abastecimento da Sabesp e às altas temperaturas. Moradores de bairros como Reserva do Vale e Residencial Alta Vista relatam dias sem água, e a Sabesp diz ter trocado a bomba do sistema que atende quatro bairros, com normalização gradual prevista para o fim do dia.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Caçapava",
+   "uf": "SP",
+   "cod_ibge": "3508504",
+   "lat": -23.1037,
+   "lon": -45.7133,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T21:00:08-03:00",
+   "atualizado_em": "2026-12-30T23:03:33-03:00",
+   "outros_locais": null,
+   "n_fontes": 4,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Falta de água em Caçapava: emergência hídrica e ação contra a Sabesp",
+     "veiculo": "Metrovale Notícias",
+     "url": "https://metrovalenoticias.com.br/noticias/cacapava-emergencia-hidrica-justica-sabesp-3012/",
+     "publicado_rss": "2026-12-31T01:42:57+00:00",
+     "visto_em": "2026-12-30T23:00:06-03:00",
+     "evidencia": "A Prefeitura de Caçapava decretou emergência hídrica nas áreas atingidas pela falta de água e entrou na Justiça contra a Sabesp na noite desta quarta-feira (30)."
+    },
+    {
+     "titulo": "Prefeito de Caçapava decreta emergência hídrica e entra na Justiça contra a Sabesp por falta de água",
+     "veiculo": "Metrovale Notícias",
+     "url": "https://metrovalenoticias.com.br/noticias/prefeito-cacapava-emergencia-hidrica-acao-justica-sabesp-falta-de-agua/",
+     "publicado_rss": "2026-12-31T01:07:07+00:00",
+     "visto_em": "2026-12-30T22:30:06-03:00",
+     "evidencia": "O prefeito de Caçapava, Yan Lopes, decretou nesta quarta-feira (30) situação de emergência hídrica na cidade e anunciou uma ação judicial contra a Sabesp por causa da falta de água em bairros do município."
+    },
+    {
+     "titulo": "Falta de água e altas temperaturas fazem Caçapava decretar emergência hídrica por 180 dias",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/30/falta-de-agua-e-altas-temperaturas-fazem-cacapava-decretar-emergencia-hidrica-por-180-dias.ghtml",
+     "publicado_rss": "2026-12-31T00:44:51+00:00",
+     "visto_em": "2026-12-30T22:00:06-03:00",
+     "evidencia": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 nas áreas afetadas pela falta de abastecimento de água potável da Sabesp."
+    },
+    {
+     "titulo": "Falta de água em Caçapava: moradores da Reserva do Vale ficam dias sem abastecimento",
+     "veiculo": "Metrovale Notícias",
+     "url": "https://metrovalenoticias.com.br/noticias/falta-de-agua-cacapava-reserva-do-vale-sabesp-3012/",
+     "publicado_rss": "2026-12-30T23:41:12+00:00",
+     "visto_em": "2026-12-30T21:00:08-03:00",
+     "evidencia": "No bairro Reserva do Vale, uma moradora relatou dois dias sem abastecimento regular, segundo o Vale 360 News, e outros bairros da cidade enfrentam o problema em dias alternados."
+    }
+   ]
+  },
+  {
    "id": "e1329d856563",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -7696,69 +7775,6 @@
      "publicado_rss": "2026-12-31T00:58:49+00:00",
      "visto_em": "2026-12-30T22:30:06-03:00",
      "evidencia": "Segundo a autarquia, a interrupção de energia em unidades de bombeamento compromete o abastecimento em mais de 90% da cidade."
-    }
-   ]
-  },
-  {
-   "id": "731150ef5302",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Caçapava (SP) decreta emergência hídrica por 180 dias após falta de água",
-   "resumo": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 por 180 dias, em decreto publicado em 30/12, devido à falha no abastecimento da Sabesp e às altas temperaturas. Moradores de bairros como Reserva do Vale e Residencial Alta Vista relatam dias sem água, e a Sabesp diz ter trocado a bomba do sistema que atende quatro bairros, com normalização gradual prevista para o fim do dia.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Caçapava",
-   "uf": "SP",
-   "cod_ibge": "3508504",
-   "lat": -23.1037,
-   "lon": -45.7133,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T21:00:08-03:00",
-   "atualizado_em": "2026-12-30T22:33:27-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Prefeito de Caçapava decreta emergência hídrica e entra na Justiça contra a Sabesp por falta de água",
-     "veiculo": "Metrovale Notícias",
-     "url": "https://metrovalenoticias.com.br/noticias/prefeito-cacapava-emergencia-hidrica-acao-justica-sabesp-falta-de-agua/",
-     "publicado_rss": "2026-12-31T01:07:07+00:00",
-     "visto_em": "2026-12-30T22:30:06-03:00",
-     "evidencia": "O prefeito de Caçapava, Yan Lopes, decretou nesta quarta-feira (30) situação de emergência hídrica na cidade e anunciou uma ação judicial contra a Sabesp por causa da falta de água em bairros do município."
-    },
-    {
-     "titulo": "Falta de água e altas temperaturas fazem Caçapava decretar emergência hídrica por 180 dias",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/30/falta-de-agua-e-altas-temperaturas-fazem-cacapava-decretar-emergencia-hidrica-por-180-dias.ghtml",
-     "publicado_rss": "2026-12-31T00:44:51+00:00",
-     "visto_em": "2026-12-30T22:00:06-03:00",
-     "evidencia": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 nas áreas afetadas pela falta de abastecimento de água potável da Sabesp."
-    },
-    {
-     "titulo": "Falta de água em Caçapava: moradores da Reserva do Vale ficam dias sem abastecimento",
-     "veiculo": "Metrovale Notícias",
-     "url": "https://metrovalenoticias.com.br/noticias/falta-de-agua-cacapava-reserva-do-vale-sabesp-3012/",
-     "publicado_rss": "2026-12-30T23:41:12+00:00",
-     "visto_em": "2026-12-30T21:00:08-03:00",
-     "evidencia": "No bairro Reserva do Vale, uma moradora relatou dois dias sem abastecimento regular, segundo o Vale 360 News, e outros bairros da cidade enfrentam o problema em dias alternados."
     }
    ]
   },
@@ -14818,6 +14834,53 @@
      "publicado_rss": "2026-12-25T18:07:51+00:00",
      "visto_em": "2026-12-25T15:30:08-03:00",
      "evidencia": "Em Guarulhos, outra situação crítica. A queda de um muro sobre uma adutora da Sabesp comprometeu o abastecimento de aproximadamente 80 mil imóveis."
+    }
+   ]
+  },
+  {
+   "id": "33ac80f83c04",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Governo federal reconhece situação de emergência em Apiacá (ES) por chuvas intensas",
+   "resumo": "O MIDR, por meio da Sedec, reconheceu em 30/12 a situação de emergência em Apiacá (ES), afetada por chuvas intensas. Com a portaria publicada no DOU, a prefeitura pode solicitar recursos federais para ações de defesa civil.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Apiacá",
+   "uf": "ES",
+   "cod_ibge": "3200508",
+   "lat": -21.0721,
+   "lon": -41.5541,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T23:00:06-03:00",
+   "atualizado_em": "2026-12-30T23:03:27-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Reconhecida a situação de emergência em Apiacá, no Espírito Santo",
+     "veiculo": "MINUTO MT",
+     "url": "https://minutomt.com.br/geral/reconhecida-a-situacao-de-emergencia-em-apiaca-no-espirito-santo/",
+     "publicado_rss": "2026-12-31T01:36:53+00:00",
+     "visto_em": "2026-12-30T23:00:06-03:00",
+     "evidencia": "reconheceu, nesta quarta-feira (30), a situação de emergência na cidade de Apiacá, no Espírito Santo, afetada por chuvas intensas."
     }
    ]
   },
@@ -23449,116 +23512,6 @@
    ]
   },
   {
-   "id": "1e90fb54ad3f",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva forte provoca alagamentos no centro de Mirim Doce (SC)",
-   "resumo": "Forte chuva no início da noite de domingo (27) alagou diversas ruas da região central de Mirim Doce e dificultou a circulação de veículos e pedestres. Moradores e comerciantes temem que a água atinja estabelecimentos e residências.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Mirim Doce",
-   "uf": "SC",
-   "cod_ibge": "4210852",
-   "lat": -27.1856,
-   "lon": -50.1751,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-27",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-27T22:30:06-03:00",
-   "atualizado_em": "2026-12-27T22:34:31-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Centro de Mirim Doce registra diversos pontos de alagamento após chuvas",
-     "veiculo": "Rádio Educadora",
-     "url": "https://www.portaleducadora.com/noticia/centro-de-mirim-doce-registra-diversos-pontos-de-alagamento-apos-chuvas/",
-     "publicado_rss": "2026-12-28T01:27:11+00:00",
-     "visto_em": "2026-12-27T22:30:06-03:00",
-     "evidencia": "Uma forte chuva atingiu o município de Mirim Doce no início da noite deste domingo (27) e provocou alagamentos em diversas ruas da região central da cidade."
-    }
-   ]
-  },
-  {
-   "id": "e6b118b1fc94",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva forte causa alagamentos e inunda casas em Taió (SC)",
-   "resumo": "A forte chuva provocou alagamentos em Taió e inundou residências na Rua José Novotni. O alagamento interrompeu a ligação entre os bairros Padre Eduardo, Francisco Tomazoni, São José e João Paulo II e o Centro.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Taió",
-   "uf": "SC",
-   "cod_ibge": "4217808",
-   "lat": -27.0785,
-   "lon": -50.0924,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-27",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-27T20:00:07-03:00",
-   "atualizado_em": "2026-12-27T22:34:27-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Grande acumulado de chuvas causa alagamentos, invade residências e interrompe ligação entre bairros em Taió",
-     "veiculo": "www.portaleducadora.com",
-     "url": "https://www.portaleducadora.com/noticia/grande-acumulado-de-chuvas-causa-alagamentos-invade-residencias-e-interrompe-ligacao-entre-bairros-em-taio/",
-     "publicado_rss": "2026-12-28T01:27:59+00:00",
-     "visto_em": "2026-12-27T22:30:06-03:00",
-     "evidencia": "O alagamento neste trecho interrompeu a ligação entre importantes localidades do município, deixando moradores dos bairros Padre Eduardo e dos loteamentos São José e João Paulo II sem condições de acessar o Centro de Taió por aquele trajeto."
-    },
-    {
-     "titulo": "Temporal provoca alagamentos e enxurradas em Taió, Braço do Trombudo e Ituporanga neste domingo",
-     "veiculo": "RWTV",
-     "url": "https://rwtv.com.br/altovale/temporal-provoca-alagamentos-e-enxurradas-em-taio-braco-do-trombudo-e-ituporanga-neste-domingo/",
-     "publicado_rss": "2026-12-27T23:26:22+00:00",
-     "visto_em": "2026-12-27T22:00:08-03:00",
-     "evidencia": "Água invadiu escola em Braço do Trombudo e poste explodiu em Taió."
-    },
-    {
-     "titulo": "Forte chuva provoca alagamentos, invade residências e interrompe ligação entre bairros em Taió",
-     "veiculo": "Rádio Educadora",
-     "url": "https://www.portaleducadora.com/noticia/forte-chuva-provoca-alagamentos-invade-residencias-e-interrompe-ligacao-entre-bairros-em-taio/",
-     "publicado_rss": "2026-12-27T22:31:44+00:00",
-     "visto_em": "2026-12-27T20:00:07-03:00",
-     "evidencia": "A forte chuva que atingiu Taió provocou alagamentos e transtornos em diferentes pontos do município."
-    }
-   ]
-  },
-  {
    "id": "b3ae110e2c10",
    "secao": "abastecimento_energia",
    "tipo_evento": "energia",
@@ -29381,46 +29334,46 @@
   ]
  },
  "contagem": {
-  "publicados": 188,
+  "publicados": 187,
   "em_acompanhamento": 27,
   "aguardando": 39
  },
  "rodada": {
-  "ultima_rodada": "2026-12-30T22:30:06-03:00",
+  "ultima_rodada": "2026-12-30T23:00:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 44,
+   "itens_brutos": 46,
    "itens_unicos": 36,
    "completa": true,
-   "novos": 9,
-   "descartes_filtro": 2
+   "novos": 8,
+   "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 9,
-   "passaram_passo1": 8,
-   "lidas_passo2": 8,
-   "eventos_extraidos": 7,
-   "eventos_decididos": 3,
-   "fora_do_lote": 1,
-   "espera_lote_s": 229,
+   "na_fila": 8,
+   "passaram_passo1": 3,
+   "lidas_passo2": 3,
+   "eventos_extraidos": 3,
+   "eventos_decididos": 1,
+   "fora_do_lote": 0,
+   "espera_lote_s": 63,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.039324,
-   "chamadas": 12,
+   "custo_rodada_usd": 0.006317,
+   "chamadas": 5,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.004066,
-    "claude-sonnet-5-5": 0.035258
+    "claude-haiku-5-5": 0.002198,
+    "claude-sonnet-5-5": 0.004119
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.7456,
-  "mes_usd": 29.0649,
+  "hoje_usd": 0.7519,
+  "mes_usd": 29.0712,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
