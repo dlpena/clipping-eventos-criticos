@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T12:04:27-03:00",
+ "gerado_em": "2026-12-31T12:36:06-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,61 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "64b9e7dddbab",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "energia",
+   "titulo": "Ciclone deixa dois mortos e centenas de milhares sem energia no Rio Grande do Sul",
+   "resumo": "O ciclone extratropical de 30/12 causou duas mortes, em Erechim e Cachoeira do Sul, e deixou mais de 1 milhão de imóveis sem luz no pico; na manhã de 31/12 ainda eram cerca de 420 mil clientes sem energia. Ao menos 9 pessoas ficaram desabrigadas e 199 desalojadas, e o governo estadual pediu apoio do Exército.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Porto Alegre",
+   "uf": "RS",
+   "cod_ibge": "4314902",
+   "lat": -30.0953,
+   "lon": -51.1644,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 2,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 208,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T17:30:07-03:00",
+   "atualizado_em": "2026-12-31T12:33:58-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Ciclone deixa dois mortos e centenas de milhares de imóveis sem luz no Rio Grande do Sul; veja vídeos",
+     "veiculo": "Revista Fórum",
+     "url": "https://revistaforum.com.br/brasil/ciclone-grande-do-sul-videos/",
+     "publicado_rss": "2026-12-31T15:08:03+00:00",
+     "visto_em": "2026-12-31T12:30:08-03:00",
+     "evidencia": "Temporais provocaram duas mortes em Erechim e Cachoeira do Sul, deixaram mais de 400 mil clientes sem energia elétrica e levaram ao cancelamento das comemorações de Ano-Novo em Porto Alegre."
+    },
+    {
+     "titulo": "Defesa Civil emite alerta Cell Broadcast para Porto Alegre e outros 23 municípios por ventos acima de 100 km/h",
+     "veiculo": "Agora RS",
+     "url": "https://agorars.com/agora-no-tempo/defesa-civil-alerta-cell-broadcast-porto-alegre-vento-100-km-h/",
+     "publicado_rss": "2026-12-30T18:51:38+00:00",
+     "visto_em": "2026-12-30T17:30:07-03:00",
+     "evidencia": "Quase 800 mil clientes estão sem energia elétrica no Rio Grande do Sul no fim da tarde desta quarta-feira (30), após um temporal com rajada de vento de 107 km/h em Porto Alegre."
+    }
+   ]
+  },
   {
    "id": "1f1b69068fe8",
    "secao": "desastres",
@@ -7829,6 +7884,93 @@
    ]
   },
   {
+   "id": "87757142816d",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Laguna (SC) decreta situação de emergência após vendaval",
+   "resumo": "A Prefeitura de Laguna decretou situação de emergência, com validade de 180 dias, após vendaval na noite de 30/12 que derrubou cerca de 60 postes nas regiões do Farol de Santa Marta e do Mar Grosso. Mais de 2,9 mil imóveis ficaram sem energia na região do Farol.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Laguna",
+   "uf": "SC",
+   "cod_ibge": "4209409",
+   "lat": -28.4864,
+   "lon": -48.826,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-31T09:30:07-03:00",
+   "atualizado_em": "2026-12-31T12:34:23-03:00",
+   "outros_locais": [],
+   "n_fontes": 6,
+   "n_veiculos": 6,
+   "fonte_unica": false,
+   "com_evidencia": 6,
+   "com_texto": 6,
+   "fontes": [
+    {
+     "titulo": "Às vésperas do Ano-Novo, cidade turística de SC decreta emergência após vendaval afetar 5 mil famílias",
+     "veiculo": "ND Mais",
+     "url": "https://ndmais.com.br/tempo/vendaval-afeta-5-mil-familias-e-leva-cidade-turistica-de-sc-a-decretar-emergencia/",
+     "publicado_rss": "2026-12-31T15:05:39+00:00",
+     "visto_em": "2026-12-31T12:30:08-03:00",
+     "evidencia": "A prefeitura de Laguna decretou situação de emergência após um forte vendaval atingir todos os bairros na noite de quarta-feira (30) e afetar aproximadamente 5 mil famílias."
+    },
+    {
+     "titulo": "Paraíso turístico do Sul de SC é devastado por temporais e decreta emergência às vésperas da virada",
+     "veiculo": "NSC Total",
+     "url": "https://www.nsctotal.com.br/tempo/paraiso-turistico-do-sul-de-sc-e-devastado-por-temporais-e-decreta-emergencia-as-vesperas-da-virada",
+     "publicado_rss": "2026-12-31T14:18:22+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "O balanço inicial aponta aproximadamente 50 postes danificados."
+    },
+    {
+     "titulo": "Laguna decreta situação de emergência após vendaval",
+     "veiculo": "SCC10",
+     "url": "https://scc10.com.br/cotidiano/tempo/casas-destelhadas-arvores-arrancadas-e-moradores-desalojados-laguna-decreta-situacao-de-emergencia-apos-vendaval-atingir-cerca-de-5-mil-familias/",
+     "publicado_rss": "2026-12-31T14:27:56+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "Segundo o levantamento preliminar do município, cerca de 5 mil famílias foram afetadas direta e indiretamente."
+    },
+    {
+     "titulo": "Possível tornado em Laguna: vento arranca posto de guarda-vidas, derruba 53 postes e cidade decreta emergência",
+     "veiculo": "CLICSC",
+     "url": "https://clicsc.com.br/possivel-tornado-laguna-defesa-civil-analisa-estragos-emergencia/",
+     "publicado_rss": "2026-12-31T14:02:49+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "Conforme a Celesc, 53 postes foram derrubados: 43 na região do Farol de Santa Marta e dez em Campos Verdes."
+    },
+    {
+     "titulo": "Laguna decreta situação de emergência após vendaval que atingiu cerca de 5 mil famílias",
+     "veiculo": "Hora Hiper",
+     "url": "https://horahiper.com.br/seguranca/laguna-decreta-situacao-de-emergencia-apos-vendaval-que-atingiu-cerca-de-5-mil-familias-202419",
+     "publicado_rss": "2026-12-31T14:00:00+00:00",
+     "visto_em": "2026-12-31T11:00:07-03:00",
+     "evidencia": "A Prefeitura de Laguna decretou nesta quinta-feira (31) situação de emergência nas áreas atingidas pelo temporal que chegou ao município no início da noite de quarta-feira (30)."
+    },
+    {
+     "titulo": "Laguna decreta situação de emergência após vendaval derrubar cerca de 60 postes",
+     "veiculo": "Linha Verdade",
+     "url": "https://linhaverdade.com.br/laguna-decreta-situacao-de-emergencia-apos-vendaval-derrubar-cerca-de-60-postes/",
+     "publicado_rss": "2026-12-31T12:00:00+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "A Prefeitura de Laguna decretou situação de emergência após os estragos provocados pelo forte temporal que atingiu o município na noite desta quarta-feira (30)."
+    }
+   ]
+  },
+  {
    "id": "a69b19702113",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -10063,85 +10205,6 @@
      "publicado_rss": "2026-12-14T13:16:43+00:00",
      "visto_em": "2026-12-14T10:30:06-03:00",
      "evidencia": "Segundo o boletim da Sala de Situação do Instituto de Meio Ambiente de Mato Grosso do Sul (Imasul), divulgado na sexta-feira (11), o Rio Dourados atingiu 4,19 metros, ultrapassando a cota de emergência, estabelecida em 4 metros."
-    }
-   ]
-  },
-  {
-   "id": "87757142816d",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Laguna (SC) decreta situação de emergência após vendaval",
-   "resumo": "A Prefeitura de Laguna decretou situação de emergência, com validade de 180 dias, após vendaval na noite de 30/12 que derrubou cerca de 60 postes nas regiões do Farol de Santa Marta e do Mar Grosso. Mais de 2,9 mil imóveis ficaram sem energia na região do Farol.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Laguna",
-   "uf": "SC",
-   "cod_ibge": "4209409",
-   "lat": -28.4864,
-   "lon": -48.826,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-31T09:30:07-03:00",
-   "atualizado_em": "2026-12-31T11:36:01-03:00",
-   "outros_locais": [],
-   "n_fontes": 5,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "Paraíso turístico do Sul de SC é devastado por temporais e decreta emergência às vésperas da virada",
-     "veiculo": "NSC Total",
-     "url": "https://www.nsctotal.com.br/tempo/paraiso-turistico-do-sul-de-sc-e-devastado-por-temporais-e-decreta-emergencia-as-vesperas-da-virada",
-     "publicado_rss": "2026-12-31T14:18:22+00:00",
-     "visto_em": "2026-12-31T11:30:06-03:00",
-     "evidencia": "O balanço inicial aponta aproximadamente 50 postes danificados."
-    },
-    {
-     "titulo": "Laguna decreta situação de emergência após vendaval",
-     "veiculo": "SCC10",
-     "url": "https://scc10.com.br/cotidiano/tempo/casas-destelhadas-arvores-arrancadas-e-moradores-desalojados-laguna-decreta-situacao-de-emergencia-apos-vendaval-atingir-cerca-de-5-mil-familias/",
-     "publicado_rss": "2026-12-31T14:27:56+00:00",
-     "visto_em": "2026-12-31T11:30:06-03:00",
-     "evidencia": "Segundo o levantamento preliminar do município, cerca de 5 mil famílias foram afetadas direta e indiretamente."
-    },
-    {
-     "titulo": "Possível tornado em Laguna: vento arranca posto de guarda-vidas, derruba 53 postes e cidade decreta emergência",
-     "veiculo": "CLICSC",
-     "url": "https://clicsc.com.br/possivel-tornado-laguna-defesa-civil-analisa-estragos-emergencia/",
-     "publicado_rss": "2026-12-31T14:02:49+00:00",
-     "visto_em": "2026-12-31T11:30:06-03:00",
-     "evidencia": "Conforme a Celesc, 53 postes foram derrubados: 43 na região do Farol de Santa Marta e dez em Campos Verdes."
-    },
-    {
-     "titulo": "Laguna decreta situação de emergência após vendaval que atingiu cerca de 5 mil famílias",
-     "veiculo": "Hora Hiper",
-     "url": "https://horahiper.com.br/seguranca/laguna-decreta-situacao-de-emergencia-apos-vendaval-que-atingiu-cerca-de-5-mil-familias-202419",
-     "publicado_rss": "2026-12-31T14:00:00+00:00",
-     "visto_em": "2026-12-31T11:00:07-03:00",
-     "evidencia": "A Prefeitura de Laguna decretou nesta quinta-feira (31) situação de emergência nas áreas atingidas pelo temporal que chegou ao município no início da noite de quarta-feira (30)."
-    },
-    {
-     "titulo": "Laguna decreta situação de emergência após vendaval derrubar cerca de 60 postes",
-     "veiculo": "Linha Verdade",
-     "url": "https://linhaverdade.com.br/laguna-decreta-situacao-de-emergencia-apos-vendaval-derrubar-cerca-de-60-postes/",
-     "publicado_rss": "2026-12-31T12:00:00+00:00",
-     "visto_em": "2026-12-31T09:30:07-03:00",
-     "evidencia": "A Prefeitura de Laguna decretou situação de emergência após os estragos provocados pelo forte temporal que atingiu o município na noite desta quarta-feira (30)."
     }
    ]
   },
@@ -14741,53 +14804,6 @@
    ]
   },
   {
-   "id": "64b9e7dddbab",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "energia",
-   "titulo": "Temporal deixa cerca de 792 mil clientes sem energia no RS",
-   "resumo": "Temporal com rajada de 107 km/h em Porto Alegre deixou 792.227 clientes sem luz no RS no fim da tarde de 30/12, sendo 577 mil na RGE e 215 mil na CEEE Equatorial, com 71 mil na capital. A CEEE Equatorial classifica a operação como nível 3, crítico, e a Defesa Civil de Porto Alegre registrou 35 atendimentos, a maioria por danos em telhados.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Porto Alegre",
-   "uf": "RS",
-   "cod_ibge": "4314902",
-   "lat": -30.0953,
-   "lon": -51.1644,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-30T17:30:07-03:00",
-   "atualizado_em": "2026-12-30T17:33:34-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Defesa Civil emite alerta Cell Broadcast para Porto Alegre e outros 23 municípios por ventos acima de 100 km/h",
-     "veiculo": "Agora RS",
-     "url": "https://agorars.com/agora-no-tempo/defesa-civil-alerta-cell-broadcast-porto-alegre-vento-100-km-h/",
-     "publicado_rss": "2026-12-30T18:51:38+00:00",
-     "visto_em": "2026-12-30T17:30:07-03:00",
-     "evidencia": "Quase 800 mil clientes estão sem energia elétrica no Rio Grande do Sul no fim da tarde desta quarta-feira (30), após um temporal com rajada de vento de 107 km/h em Porto Alegre."
-    }
-   ]
-  },
-  {
    "id": "64ff54946c9e",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -16960,6 +16976,283 @@
    ]
   },
   {
+   "id": "9b47f3268c70",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Moradores de Santa Luzia (MG) relatam oito dias de falta de água",
+   "resumo": "Moradores de Santa Luzia, na Grande BH, relatam oito dias com abastecimento intermitente. A Copasa atribui o problema ao consumo elevado na onda de calor, não deu prazo para normalizar e diz que usa caminhões-pipa; há relatos também em Ribeirão das Neves, Pedro Leopoldo, Lagoa Santa, Capim Branco, Betim e Belo Horizonte.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Santa Luzia",
+   "uf": "MG",
+   "cod_ibge": "3157807",
+   "lat": -19.7448,
+   "lon": -43.8366,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-28",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-28T07:00:08-03:00",
+   "atualizado_em": "2026-12-31T12:34:37-03:00",
+   "outros_locais": null,
+   "n_fontes": 8,
+   "n_veiculos": 6,
+   "fonte_unica": false,
+   "com_evidencia": 8,
+   "com_texto": 8,
+   "fontes": [
+    {
+     "titulo": "Prefeitura de Santa Luzia aciona MP por falta de água em 25 bairros",
+     "veiculo": "Por Dentro de Minas",
+     "url": "https://pordentrodeminas.com.br/noticias/gerais/2026/12/prefeitura-de-santa-luzia-aciona-mp-por-falta-de-agua-em-25-bairros/",
+     "publicado_rss": "2026-12-31T15:05:19+00:00",
+     "visto_em": "2026-12-31T12:30:08-03:00",
+     "evidencia": "Segundo a administração municipal, em algumas localidades, o desabastecimento já dura mais de oito dias."
+    },
+    {
+     "titulo": "Prefeitura de Santa Luzia aciona o MP contra a Copasa após oito dias de falta de água",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/7-dias-sem-agua-copasa-promete-resolver-hoje-em-santa-luzia/",
+     "publicado_rss": "2026-12-31T09:03:00+00:00",
+     "visto_em": "2026-12-31T07:00:05-03:00",
+     "evidencia": "a falta de água que já dura mais de oito dias em alguns bairros da cidade"
+    },
+    {
+     "titulo": "Após falta d’água por mais de 8 dias, Prefeitura de Santa Luzia aciona Copasa no MP",
+     "veiculo": "BH 24 Horas",
+     "url": "https://bh24horas.com.br/grande-bh/apos-falta-dagua-por-mais-de-8-dias-prefeitura-de-santa-luzia-aciona-copasa-no-mp/",
+     "publicado_rss": "2026-12-30T18:27:25+00:00",
+     "visto_em": "2026-12-30T16:30:07-03:00",
+     "evidencia": "A representação foi protocolada pelo prefeito na segunda-feira (28)."
+    },
+    {
+     "titulo": "Prefeitura de Santa Luzia aciona MP contra Copasa após oito dias de falta de água",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/30/prefeitura-de-santa-luzia-aciona-mp-contra-copasa-apos-oito-dias-de-falta-de-agua.ghtml",
+     "publicado_rss": "2026-12-30T14:43:37+00:00",
+     "visto_em": "2026-12-30T13:30:06-03:00",
+     "evidencia": "A falta de água que já dura mais de oito dias em alguns bairros da cidade."
+    },
+    {
+     "titulo": "Prefeitura de Santa Luzia aciona MP contra Copasa por falta de água",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/prefeitura-de-santa-luzia-aciona-mp-contra-copasa-apos-oito-dias-de-falta-de-agua/",
+     "publicado_rss": "2026-12-30T15:08:58+00:00",
+     "visto_em": "2026-12-30T12:30:06-03:00",
+     "evidencia": "devido à falta de água que persiste por mais de oito dias em diversos bairros da cidade"
+    },
+    {
+     "titulo": "Técnicos da Arsae MG cobram da Copasa solução para desabastecimento de água",
+     "veiculo": "R7",
+     "url": "https://www.r7.com/minas-gerais/balanco-geral-mg/video/tecnicos-da-arsae-mg-cobram-da-copasa-solucao-para-desabastecimento-de-agua-29122026/",
+     "publicado_rss": "2026-12-29T18:52:04+00:00",
+     "visto_em": "2026-12-29T16:00:07-03:00",
+     "evidencia": "Moradores de vários bairros da Grande Belo Horizonte estão enfrentando problemas de abastecimento de água."
+    },
+    {
+     "titulo": "Prefeito de Santa Luzia denuncia Copasa por falta de água",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/prefeito-paulo-bigodinho-denuncia-copasa-no-ministerio-publico-por-falta-de-agua/",
+     "publicado_rss": "2026-12-29T03:12:08+00:00",
+     "visto_em": "2026-12-29T07:00:08-03:00",
+     "evidencia": "falta de abastecimento de água em vários bairros da cidade"
+    },
+    {
+     "titulo": "Moradores de Santa Luzia enfrentam falta de água há oito dias",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/morador-de-santa-luzia-passa-oito-dias-sem-agua-e-copasa-nao-da-prazo-para-normalizar/",
+     "publicado_rss": "2026-12-28T03:09:09+00:00",
+     "visto_em": "2026-12-28T07:00:08-03:00",
+     "evidencia": "Um morador de Santa Luzia, na Região Metropolitana de Belo Horizonte, viveu a experiência de passar oito dias sem água em casa, chegando ao Natal em meio a essa dificuldade."
+    }
+   ]
+  },
+  {
+   "id": "a3457772ac96",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água em Juatuba, Mateus Leme e Betim (MG) leva comitê de bacia a cobrar a Copasa",
+   "resumo": "O Comitê da Bacia do Rio Paraopeba enviou ofício à Copasa cobrando retorno imediato do abastecimento em Juatuba, Mateus Leme e Betim, que vivem situação crítica. A Copasa atribui a intermitência ao consumo cerca de 50% acima do normal na onda de calor e diz que os reservatórios estão em níveis elevados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Juatuba, Mateus Leme e Betim",
+   "uf": "MG",
+   "cod_ibge": null,
+   "lat": -19.5814,
+   "lon": -44.1033,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": "Rio Paraopeba",
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T18:30:06-03:00",
+   "atualizado_em": "2026-12-31T12:34:27-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Com reservatórios cheios, comitê cobra Copasa por falta de água em cidades da Grande BH",
+     "veiculo": "BHAZ",
+     "url": "https://bhaz.com.br/noticias/bh/com-reservatorios-cheios-comite-cobra-copasa-por-falta-de-agua-em-cidades-da-grande-bh/",
+     "publicado_rss": "2026-12-31T15:11:24+00:00",
+     "visto_em": "2026-12-31T12:30:08-03:00",
+     "evidencia": "Moradores de Juatuba, Mateus Leme e Betim, na Região Metropolitana de Belo Horizonte, enfrentam falta de água em meio à onda de calor."
+    },
+    {
+     "titulo": "Comitê pede retorno imediato de água em cidades da Bacia do Rio Paraopeba",
+     "veiculo": "Estado de Minas",
+     "url": "https://www.em.com.br/gerais/2026/12/7561554-comite-pede-retorno-imediato-de-agua-em-cidades-da-bacia-do-rio-paraopeba.html",
+     "publicado_rss": "2026-12-30T21:24:00+00:00",
+     "visto_em": "2026-12-30T18:30:06-03:00",
+     "evidencia": "Em decorrência da falta de água em cidades da Grande Belo Horizonte (BH), o Comitê da Bacia Hidrográfica do Rio Paraopeba encaminhou um ofício à Companhia de Saneamento de Minas Gerais (Copasa)"
+    }
+   ]
+  },
+  {
+   "id": "f359ea5c0e5a",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio Jacuí atinge cota de inundação e Cachoeira do Sul recebe alerta vermelho",
+   "resumo": "O Rio Jacuí atingiu a cota de inundação de 7 m no Passo São Lourenço, em Cachoeira do Sul, e seguia em elevação. A Defesa Civil estadual emitiu alerta vermelho, com risco muito alto de inundação, válido até as 10h30 de 31/12.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Cachoeira do Sul",
+   "uf": "RS",
+   "cod_ibge": "4303004",
+   "lat": -30.2062,
+   "lon": -52.9865,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Jacuí",
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T12:00:07-03:00",
+   "atualizado_em": "2026-12-31T12:34:18-03:00",
+   "outros_locais": null,
+   "n_fontes": 10,
+   "n_veiculos": 8,
+   "fonte_unica": false,
+   "com_evidencia": 10,
+   "com_texto": 9,
+   "fontes": [
+    {
+     "titulo": "Chuvas no Rio Grande do Sul causam duas mortes e deixam 16 feridos",
+     "veiculo": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos",
+     "publicado_rss": "2026-12-31T15:06:00+00:00",
+     "visto_em": "2026-12-31T12:30:08-03:00",
+     "evidencia": "As fortes chuvas que atingiram o Rio Grande do Sul nesta quarta-feira (30) deixaram dois mortos e 16 feridos."
+    },
+    {
+     "titulo": "Temporais no RS deixam 2 mortos e 16 feridos; 195 mil afetados",
+     "veiculo": "viva.com.br",
+     "url": "https://viva.com.br/noticias/temporais-no-rs-deixam-2-mortos-e-16-feridos-195-mil-afetados.html",
+     "publicado_rss": "2026-12-31T15:20:00+00:00",
+     "visto_em": "2026-12-31T12:30:08-03:00",
+     "evidencia": "Temporais que atingiram o Rio Grande do Sul deixaram duas pessoas mortas e 16 feridas desde o dia 28, de acordo com balanço divulgado pela Defesa Civil gaúcha nesta quinta-feira, 31."
+    },
+    {
+     "titulo": "Rio Jacuí está a apenas dez centímetros da cota de inundação em Cachoeira do Sul",
+     "veiculo": "- Portal OCorreio",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZDZsNUYxdU1jVkJvaDFRZTZpOGtLclBDWDNvMGtnTkVQckxObVpXVndQNmFXSEhKdWhJaVdWS1lFcUhqMHBWYTVwOE9Cc1NZWDFfMjVfSzJOU1ZlV0o5RDZKT29ldEI0a1dHcjBwRHhRV3FlU1BMRmc3SDRDQmEycEtmd1dsUE00T3htV1RTMHJEYlBnalBodEd2MWc1ZXNUbXFoV1N5SG8?oc=5",
+     "publicado_rss": "2026-12-31T13:54:55+00:00",
+     "visto_em": "2026-12-31T11:00:07-03:00",
+     "evidencia": "Rio Jacuí está a apenas dez centímetros da cota de inundação em Cachoeira do Sul"
+    },
+    {
+     "titulo": "Ciclone extratropical provoca temporais, deixa dois mortos e afeta mais de 20 mil pessoas no RS",
+     "veiculo": "MZ Notícia",
+     "url": "https://mznoticia.com.br/ciclone-extratropical-provoca-temporais-deixa-dois-mortos-e-afeta-mais-de-20-mil-pessoas-no-rs/",
+     "publicado_rss": "2026-12-31T11:43:17+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "Os temporais que atingiram o Rio Grande do Sul nesta quarta-feira (30) deixaram duas pessoas mortas, quatro feridas e mais de 20 mil afetadas."
+    },
+    {
+     "titulo": "Temporal no RS mata duas mulheres e derruba palco do Réveillon",
+     "veiculo": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/rs/rio-grande-do-sul/infra/noticia/2026/12/30/temporal-no-rs-mata-duas-mulheres-derruba-palco-reveillon",
+     "publicado_rss": "2026-12-31T02:34:00+00:00",
+     "visto_em": "2026-12-31T07:00:05-03:00",
+     "evidencia": "Temporais atingem o Rio Grande do Sul desde a segunda-feira (28 de dezembro) e já deixaram duas mortes e quatro feridos, segundo a Defesa Civil."
+    },
+    {
+     "titulo": "Temporais deixam dois mortos e quatro feridos no Rio Grande do Sul",
+     "veiculo": "Sul 21",
+     "url": "https://sul21.com.br/noticias/geral/2026/12/temporais-deixam-dois-mortos-e-quatro-feridos-no-rio-grande-do-sul/",
+     "publicado_rss": "2026-12-30T22:23:00+00:00",
+     "visto_em": "2026-12-30T19:30:07-03:00",
+     "evidencia": "Os óbitos foram registrados nos municípios de Cachoeira do Sul, onde três pessoas também ficaram feridas, e Gaurama, que contabilizou um ferido."
+    },
+    {
+     "titulo": "Mulher morre após queda da cobertura de galpão em Cachoeira do Sul",
+     "veiculo": "Agora RS",
+     "url": "https://agorars.com/rs/central/mulher-morre-queda-cobertura-galpao-cachoeira-do-sul/",
+     "publicado_rss": "2026-12-30T21:25:26+00:00",
+     "visto_em": "2026-12-30T19:00:08-03:00",
+     "evidencia": "Uma mulher de 46 anos morreu e três irmãs ficaram feridas após a cobertura de um galpão cair sobre elas nesta quarta-feira (30), em Cachoeira do Sul, na região Central do RS."
+    },
+    {
+     "titulo": "Defesa Civil emite alerta vermelho para inundação do Rio Jacuí em Cachoeira do Sul",
+     "veiculo": "- Portal OCorreio",
+     "url": "https://ocorreio.com.br/defesa-civil-emite-alerta-vermelho-para-inundacao-do-rio-jacui-em-cachoeira-do-sul/",
+     "publicado_rss": "2026-12-30T17:58:11+00:00",
+     "visto_em": "2026-12-30T15:30:06-03:00",
+     "evidencia": "A Defesa Civil recomenda atenção redobrada aos moradores de áreas ribeirinhas e de locais historicamente atingidos por inundações."
+    },
+    {
+     "titulo": "Rio Jacuí extrapola no Passo São Lourenço em Cachoeira do Sul",
+     "veiculo": "Correio do Povo",
+     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/rio-jacui-extrapola-no-passo-sao-lourenco-em-cachoeira-do-sul-1.1776825",
+     "publicado_rss": "2026-12-30T15:23:36+00:00",
+     "visto_em": "2026-12-30T12:30:06-03:00",
+     "evidencia": "A meia-noite ele media 6.68 m e às 9h30min atingiu a cota de inundação, que é 7 m."
+    },
+    {
+     "titulo": "Rio Jacuí está a 70 centímetros da cota de inundação em Cachoeira",
+     "veiculo": "- Portal OCorreio",
+     "url": "https://ocorreio.com.br/rio-jacui-esta-a-70-centimetros-da-cota-de-inundacao-em-cachoeira/",
+     "publicado_rss": "2026-12-30T14:38:52+00:00",
+     "visto_em": "2026-12-30T12:00:07-03:00",
+     "evidencia": "Com o atual patamar, faltam apenas 70 centímetros para que o Jacuí alcance a cota de inundação no município, estabelecida em 21 metros acima do nível do mar."
+    }
+   ]
+  },
+  {
    "id": "058a725fc671",
    "secao": "agua_barragens",
    "tipo_evento": "cheia_inundacao",
@@ -16988,14 +17281,22 @@
     "alerta": "risco_localizado"
    },
    "primeiro_visto_em": "2026-12-29T17:30:06-03:00",
-   "atualizado_em": "2026-12-31T12:03:50-03:00",
+   "atualizado_em": "2026-12-31T12:33:23-03:00",
    "outros_locais": null,
-   "n_fontes": 8,
-   "n_veiculos": 5,
+   "n_fontes": 9,
+   "n_veiculos": 6,
    "fonte_unica": false,
-   "com_evidencia": 8,
-   "com_texto": 8,
+   "com_evidencia": 9,
+   "com_texto": 9,
    "fontes": [
+    {
+     "titulo": "Vendaval e enchente provocaram transtornos para mais de 320 pessoas em Santa Maria",
+     "veiculo": "Rádio Guaíba",
+     "url": "https://guaiba.com.br/vendaval-e-enchente-provocaram-transtornos-para-mais-de-320-pessoas-em-santa-maria/",
+     "publicado_rss": "2026-12-31T15:10:00+00:00",
+     "visto_em": "2026-12-31T12:30:08-03:00",
+     "evidencia": "Às 7h desta quinta-feira, o marcador apontou 41 metros, com sinal de estabilização."
+    },
     {
      "titulo": "Cheia do Rio Vacacaí atinge 243 imóveis e afeta mais de 200 pessoas no Passo do Verde em Santa Maria",
      "veiculo": "Bei Notícias",
@@ -17294,109 +17595,6 @@
      "publicado_rss": "2026-12-31T13:58:43+00:00",
      "visto_em": "2026-12-31T11:00:07-03:00",
      "evidencia": "Moradores de oito bairros enfrentam falta de água em Canoas após a interrupção no fornecimento de energia elétrica em duas unidades da Corsan"
-    }
-   ]
-  },
-  {
-   "id": "f359ea5c0e5a",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Jacuí atinge cota de inundação e Cachoeira do Sul recebe alerta vermelho",
-   "resumo": "O Rio Jacuí atingiu a cota de inundação de 7 m no Passo São Lourenço, em Cachoeira do Sul, e seguia em elevação. A Defesa Civil estadual emitiu alerta vermelho, com risco muito alto de inundação, válido até as 10h30 de 31/12.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Cachoeira do Sul",
-   "uf": "RS",
-   "cod_ibge": "4303004",
-   "lat": -30.2062,
-   "lon": -52.9865,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Jacuí",
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T12:00:07-03:00",
-   "atualizado_em": "2026-12-31T11:06:08-03:00",
-   "outros_locais": null,
-   "n_fontes": 8,
-   "n_veiculos": 6,
-   "fonte_unica": false,
-   "com_evidencia": 8,
-   "com_texto": 7,
-   "fontes": [
-    {
-     "titulo": "Rio Jacuí está a apenas dez centímetros da cota de inundação em Cachoeira do Sul",
-     "veiculo": "- Portal OCorreio",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZDZsNUYxdU1jVkJvaDFRZTZpOGtLclBDWDNvMGtnTkVQckxObVpXVndQNmFXSEhKdWhJaVdWS1lFcUhqMHBWYTVwOE9Cc1NZWDFfMjVfSzJOU1ZlV0o5RDZKT29ldEI0a1dHcjBwRHhRV3FlU1BMRmc3SDRDQmEycEtmd1dsUE00T3htV1RTMHJEYlBnalBodEd2MWc1ZXNUbXFoV1N5SG8?oc=5",
-     "publicado_rss": "2026-12-31T13:54:55+00:00",
-     "visto_em": "2026-12-31T11:00:07-03:00",
-     "evidencia": "Rio Jacuí está a apenas dez centímetros da cota de inundação em Cachoeira do Sul"
-    },
-    {
-     "titulo": "Ciclone extratropical provoca temporais, deixa dois mortos e afeta mais de 20 mil pessoas no RS",
-     "veiculo": "MZ Notícia",
-     "url": "https://mznoticia.com.br/ciclone-extratropical-provoca-temporais-deixa-dois-mortos-e-afeta-mais-de-20-mil-pessoas-no-rs/",
-     "publicado_rss": "2026-12-31T11:43:17+00:00",
-     "visto_em": "2026-12-31T09:30:07-03:00",
-     "evidencia": "Os temporais que atingiram o Rio Grande do Sul nesta quarta-feira (30) deixaram duas pessoas mortas, quatro feridas e mais de 20 mil afetadas."
-    },
-    {
-     "titulo": "Temporal no RS mata duas mulheres e derruba palco do Réveillon",
-     "veiculo": "TV Sim Brasil",
-     "url": "https://tvsimbrasil.com.br/rs/rio-grande-do-sul/infra/noticia/2026/12/30/temporal-no-rs-mata-duas-mulheres-derruba-palco-reveillon",
-     "publicado_rss": "2026-12-31T02:34:00+00:00",
-     "visto_em": "2026-12-31T07:00:05-03:00",
-     "evidencia": "Temporais atingem o Rio Grande do Sul desde a segunda-feira (28 de dezembro) e já deixaram duas mortes e quatro feridos, segundo a Defesa Civil."
-    },
-    {
-     "titulo": "Temporais deixam dois mortos e quatro feridos no Rio Grande do Sul",
-     "veiculo": "Sul 21",
-     "url": "https://sul21.com.br/noticias/geral/2026/12/temporais-deixam-dois-mortos-e-quatro-feridos-no-rio-grande-do-sul/",
-     "publicado_rss": "2026-12-30T22:23:00+00:00",
-     "visto_em": "2026-12-30T19:30:07-03:00",
-     "evidencia": "Os óbitos foram registrados nos municípios de Cachoeira do Sul, onde três pessoas também ficaram feridas, e Gaurama, que contabilizou um ferido."
-    },
-    {
-     "titulo": "Mulher morre após queda da cobertura de galpão em Cachoeira do Sul",
-     "veiculo": "Agora RS",
-     "url": "https://agorars.com/rs/central/mulher-morre-queda-cobertura-galpao-cachoeira-do-sul/",
-     "publicado_rss": "2026-12-30T21:25:26+00:00",
-     "visto_em": "2026-12-30T19:00:08-03:00",
-     "evidencia": "Uma mulher de 46 anos morreu e três irmãs ficaram feridas após a cobertura de um galpão cair sobre elas nesta quarta-feira (30), em Cachoeira do Sul, na região Central do RS."
-    },
-    {
-     "titulo": "Defesa Civil emite alerta vermelho para inundação do Rio Jacuí em Cachoeira do Sul",
-     "veiculo": "- Portal OCorreio",
-     "url": "https://ocorreio.com.br/defesa-civil-emite-alerta-vermelho-para-inundacao-do-rio-jacui-em-cachoeira-do-sul/",
-     "publicado_rss": "2026-12-30T17:58:11+00:00",
-     "visto_em": "2026-12-30T15:30:06-03:00",
-     "evidencia": "A Defesa Civil recomenda atenção redobrada aos moradores de áreas ribeirinhas e de locais historicamente atingidos por inundações."
-    },
-    {
-     "titulo": "Rio Jacuí extrapola no Passo São Lourenço em Cachoeira do Sul",
-     "veiculo": "Correio do Povo",
-     "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/rio-jacui-extrapola-no-passo-sao-lourenco-em-cachoeira-do-sul-1.1776825",
-     "publicado_rss": "2026-12-30T15:23:36+00:00",
-     "visto_em": "2026-12-30T12:30:06-03:00",
-     "evidencia": "A meia-noite ele media 6.68 m e às 9h30min atingiu a cota de inundação, que é 7 m."
-    },
-    {
-     "titulo": "Rio Jacuí está a 70 centímetros da cota de inundação em Cachoeira",
-     "veiculo": "- Portal OCorreio",
-     "url": "https://ocorreio.com.br/rio-jacui-esta-a-70-centimetros-da-cota-de-inundacao-em-cachoeira/",
-     "publicado_rss": "2026-12-30T14:38:52+00:00",
-     "visto_em": "2026-12-30T12:00:07-03:00",
-     "evidencia": "Com o atual patamar, faltam apenas 70 centímetros para que o Jacuí alcance a cota de inundação no município, estabelecida em 21 metros acima do nível do mar."
     }
    ]
   },
@@ -17712,101 +17910,6 @@
      "publicado_rss": "2026-12-30T16:51:27+00:00",
      "visto_em": "2026-12-30T14:00:07-03:00",
      "evidencia": "Um vazamento em uma adutora do Sistema São Lourenço, em Cotia, pode afetar o fornecimento em Carapicuíba, Jandira e Itapevi e, parcialmente, em Cotia, Barueri, Santana de Parnaíba e Pirapora do Bom Jesus."
-    }
-   ]
-  },
-  {
-   "id": "9b47f3268c70",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Moradores de Santa Luzia (MG) relatam oito dias de falta de água",
-   "resumo": "Moradores de Santa Luzia, na Grande BH, relatam oito dias com abastecimento intermitente. A Copasa atribui o problema ao consumo elevado na onda de calor, não deu prazo para normalizar e diz que usa caminhões-pipa; há relatos também em Ribeirão das Neves, Pedro Leopoldo, Lagoa Santa, Capim Branco, Betim e Belo Horizonte.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Santa Luzia",
-   "uf": "MG",
-   "cod_ibge": "3157807",
-   "lat": -19.7448,
-   "lon": -43.8366,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-28",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-28T07:00:08-03:00",
-   "atualizado_em": "2026-12-31T07:34:16-03:00",
-   "outros_locais": null,
-   "n_fontes": 7,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 7,
-   "com_texto": 7,
-   "fontes": [
-    {
-     "titulo": "Prefeitura de Santa Luzia aciona o MP contra a Copasa após oito dias de falta de água",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/7-dias-sem-agua-copasa-promete-resolver-hoje-em-santa-luzia/",
-     "publicado_rss": "2026-12-31T09:03:00+00:00",
-     "visto_em": "2026-12-31T07:00:05-03:00",
-     "evidencia": "a falta de água que já dura mais de oito dias em alguns bairros da cidade"
-    },
-    {
-     "titulo": "Após falta d’água por mais de 8 dias, Prefeitura de Santa Luzia aciona Copasa no MP",
-     "veiculo": "BH 24 Horas",
-     "url": "https://bh24horas.com.br/grande-bh/apos-falta-dagua-por-mais-de-8-dias-prefeitura-de-santa-luzia-aciona-copasa-no-mp/",
-     "publicado_rss": "2026-12-30T18:27:25+00:00",
-     "visto_em": "2026-12-30T16:30:07-03:00",
-     "evidencia": "A representação foi protocolada pelo prefeito na segunda-feira (28)."
-    },
-    {
-     "titulo": "Prefeitura de Santa Luzia aciona MP contra Copasa após oito dias de falta de água",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/30/prefeitura-de-santa-luzia-aciona-mp-contra-copasa-apos-oito-dias-de-falta-de-agua.ghtml",
-     "publicado_rss": "2026-12-30T14:43:37+00:00",
-     "visto_em": "2026-12-30T13:30:06-03:00",
-     "evidencia": "A falta de água que já dura mais de oito dias em alguns bairros da cidade."
-    },
-    {
-     "titulo": "Prefeitura de Santa Luzia aciona MP contra Copasa por falta de água",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/prefeitura-de-santa-luzia-aciona-mp-contra-copasa-apos-oito-dias-de-falta-de-agua/",
-     "publicado_rss": "2026-12-30T15:08:58+00:00",
-     "visto_em": "2026-12-30T12:30:06-03:00",
-     "evidencia": "devido à falta de água que persiste por mais de oito dias em diversos bairros da cidade"
-    },
-    {
-     "titulo": "Técnicos da Arsae MG cobram da Copasa solução para desabastecimento de água",
-     "veiculo": "R7",
-     "url": "https://www.r7.com/minas-gerais/balanco-geral-mg/video/tecnicos-da-arsae-mg-cobram-da-copasa-solucao-para-desabastecimento-de-agua-29122026/",
-     "publicado_rss": "2026-12-29T18:52:04+00:00",
-     "visto_em": "2026-12-29T16:00:07-03:00",
-     "evidencia": "Moradores de vários bairros da Grande Belo Horizonte estão enfrentando problemas de abastecimento de água."
-    },
-    {
-     "titulo": "Prefeito de Santa Luzia denuncia Copasa por falta de água",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/prefeito-paulo-bigodinho-denuncia-copasa-no-ministerio-publico-por-falta-de-agua/",
-     "publicado_rss": "2026-12-29T03:12:08+00:00",
-     "visto_em": "2026-12-29T07:00:08-03:00",
-     "evidencia": "falta de abastecimento de água em vários bairros da cidade"
-    },
-    {
-     "titulo": "Moradores de Santa Luzia enfrentam falta de água há oito dias",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/morador-de-santa-luzia-passa-oito-dias-sem-agua-e-copasa-nao-da-prazo-para-normalizar/",
-     "publicado_rss": "2026-12-28T03:09:09+00:00",
-     "visto_em": "2026-12-28T07:00:08-03:00",
-     "evidencia": "Um morador de Santa Luzia, na Região Metropolitana de Belo Horizonte, viveu a experiência de passar oito dias sem água em casa, chegando ao Natal em meio a essa dificuldade."
     }
    ]
   },
@@ -19524,53 +19627,6 @@
      "publicado_rss": "2026-12-30T21:28:14+00:00",
      "visto_em": "2026-12-30T19:00:08-03:00",
      "evidencia": "Com isso, moradores atendidos pela companhia devem enfrentar problemas no abastecimento de água nas próximas horas."
-    }
-   ]
-  },
-  {
-   "id": "a3457772ac96",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água em Juatuba, Mateus Leme e Betim (MG) leva comitê de bacia a cobrar a Copasa",
-   "resumo": "O Comitê da Bacia do Rio Paraopeba enviou ofício à Copasa cobrando retorno imediato do abastecimento em Juatuba, Mateus Leme e Betim, que vivem situação crítica. A Copasa atribui a intermitência ao consumo cerca de 50% acima do normal na onda de calor e diz que os reservatórios estão em níveis elevados.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Juatuba, Mateus Leme e Betim",
-   "uf": "MG",
-   "cod_ibge": null,
-   "lat": -19.5814,
-   "lon": -44.1033,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": "Rio Paraopeba",
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T18:30:06-03:00",
-   "atualizado_em": "2026-12-30T18:33:57-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Comitê pede retorno imediato de água em cidades da Bacia do Rio Paraopeba",
-     "veiculo": "Estado de Minas",
-     "url": "https://www.em.com.br/gerais/2026/12/7561554-comite-pede-retorno-imediato-de-agua-em-cidades-da-bacia-do-rio-paraopeba.html",
-     "publicado_rss": "2026-12-30T21:24:00+00:00",
-     "visto_em": "2026-12-30T18:30:06-03:00",
-     "evidencia": "Em decorrência da falta de água em cidades da Grande Belo Horizonte (BH), o Comitê da Bacia Hidrográfica do Rio Paraopeba encaminhou um ofício à Companhia de Saneamento de Minas Gerais (Copasa)"
     }
    ]
   },
@@ -24246,14 +24302,30 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-22T17:30:07-03:00",
-   "atualizado_em": "2026-12-31T12:03:41-03:00",
+   "atualizado_em": "2026-12-31T12:33:53-03:00",
    "outros_locais": [],
-   "n_fontes": 117,
+   "n_fontes": 119,
    "n_veiculos": 27,
    "fonte_unica": false,
-   "com_evidencia": 115,
-   "com_texto": 116,
+   "com_evidencia": 117,
+   "com_texto": 118,
    "fontes": [
+    {
+     "titulo": "À espera da vazante: 473 famílias seguem longe de casa no último dia de 2026",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/a-espera-da-vazante-473-familias-seguem-longe-de-casa-no-ultimo-dia-de-2026/",
+     "publicado_rss": "2026-12-31T15:19:50+00:00",
+     "visto_em": "2026-12-31T12:30:08-03:00",
+     "evidencia": "Ao todo, 473 famílias, que somam 1.216 pessoas, estão fora de suas casas em decorrência da enchente."
+    },
+    {
+     "titulo": "Ponte Borges de Medeiros é reaberta ao tráfego neste último dia do ano em Alegrete",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/ponte-borges-de-medeiros-e-reaberta-ao-trafego-neste-ultimo-dia-do-ano-em-alegrete/",
+     "publicado_rss": "2026-12-31T15:13:39+00:00",
+     "visto_em": "2026-12-31T12:30:08-03:00",
+     "evidencia": "A estrutura foi interditada na tarde de segunda-feira (28), quando o Ibirapuitã atingiu 12,94 metros."
+    },
     {
      "titulo": "Para além do resgate: forças de segurança reforçam atuação durante a enchente",
      "veiculo": "Portal Alegrete Tudo",
@@ -27245,69 +27317,6 @@
      "publicado_rss": "2026-12-28T16:55:37+00:00",
      "visto_em": "2026-12-28T14:00:07-03:00",
      "evidencia": "deixou alagada a estrada de acesso à Comunidade das Botas, na zona rural do município."
-    }
-   ]
-  },
-  {
-   "id": "48f93be228b5",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal derruba quase 100 árvores e destelha casas na região de Itapetininga (SP)",
-   "resumo": "Chuva e rajadas de vento em 27/12 causaram quase 100 quedas de árvores, destelhamentos e pontos de alagamento em Tatuí, Taquarituba, Avaré e Laranjal Paulista. Não houve registro de feridos, desabrigados ou desalojados.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Tatuí",
-   "uf": "SP",
-   "cod_ibge": "3554003",
-   "lat": -23.3621,
-   "lon": -47.8695,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-27",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-28T09:30:07-03:00",
-   "atualizado_em": "2026-12-28T12:04:21-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 3,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Chuvas provocam quedas de árvores, alagamentos e danos em cidades da região",
-     "veiculo": "TVS+ SBT",
-     "url": "https://www.tvsmais.com.br/chuvas-provocam-quedas-de-arvores-alagamentos-e-danos-em-cidades-da-regiao/",
-     "publicado_rss": "2026-12-28T14:48:45+00:00",
-     "visto_em": "2026-12-28T12:00:06-03:00",
-     "evidencia": "As fortes chuvas que atingiram a região no sábado (27) provocaram quedas de árvores, alagamentos e danos em imóveis em Tatuí, Laranjal Paulista e Cesário Lange."
-    },
-    {
-     "titulo": "Mais de 50 árvores caem em Tatuí durante forte chuva",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/mais-de-50-arvores-caem-em",
-     "publicado_rss": "2026-12-28T12:37:57+00:00",
-     "visto_em": "2026-12-28T10:00:06-03:00",
-     "evidencia": "Em Tatuí (SP), uma forte chuva e rajadas de vento provocaram a queda de mais de 50 árvores na área urbana, na tarde do domingo (27/12)."
-    },
-    {
-     "titulo": "Chuva causa quase 100 quedas de árvores e destelhamentos no interior de SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/28/chuva-causa-quase-100-quedas-de-arvores-e-destelhamentos-no-interior-de-sp.ghtml",
-     "publicado_rss": "2026-12-28T12:17:25+00:00",
-     "visto_em": "2026-12-28T09:30:07-03:00",
-     "evidencia": "Cidades da região de Itapetininga (SP) registraram quase 100 quedas de árvores, além de destelhamentos, pontos de alagamento e outros danos provocados pela chuva e pelas rajadas de vento de domingo (27)."
     }
    ]
   },
@@ -30339,45 +30348,46 @@
   ]
  },
  "contagem": {
-  "publicados": 197,
+  "publicados": 196,
   "em_acompanhamento": 25,
-  "aguardando": 34
+  "aguardando": 35
  },
  "rodada": {
-  "ultima_rodada": "2026-12-31T12:00:10-03:00",
+  "ultima_rodada": "2026-12-31T12:30:08-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 106,
-   "itens_unicos": 81,
+   "itens_brutos": 98,
+   "itens_unicos": 74,
    "completa": true,
-   "novos": 17,
+   "novos": 23,
    "descartes_filtro": 5
   },
   "triagem": {
    "executada": true,
-   "na_fila": 17,
-   "passaram_passo1": 11,
-   "lidas_passo2": 11,
-   "eventos_extraidos": 11,
-   "eventos_decididos": 2,
-   "fora_do_lote": 0,
-   "espera_lote_s": 0,
+   "na_fila": 23,
+   "passaram_passo1": 15,
+   "lidas_passo2": 15,
+   "eventos_extraidos": 13,
+   "eventos_decididos": 5,
+   "fora_do_lote": 2,
+   "espera_lote_s": 84,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.006157,
-   "chamadas": 12,
+   "custo_rodada_usd": 0.032218,
+   "chamadas": 20,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.006157
+    "claude-haiku-5-5": 0.007919,
+    "claude-sonnet-5-5": 0.024299
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.4342,
-  "mes_usd": 29.5306,
+  "hoje_usd": 0.4664,
+  "mes_usd": 29.5628,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
