@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T10:08:06-03:00",
+ "gerado_em": "2026-12-31T10:37:48-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -8,90 +8,35 @@
  },
  "eventos": [
   {
-   "id": "c67243405043",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "energia",
-   "titulo": "Ciclone deixa mais de 1,2 milhão de clientes sem luz no RS e duas mortes",
-   "resumo": "Temporal ligado a ciclone extratropical em 30/12 deixou 1.215.286 clientes sem energia no RS, entre RGE e CEEE Equatorial, e causou duas mortes, em Erechim e Cachoeira do Sul. A CEEE Equatorial mobiliza 530 equipes e não tem previsão de restabelecimento.",
+   "id": "7798ff23b9a2",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Ciclone extratropical deixa dois mortos e mais de 1 milhão de imóveis sem luz no RS",
+   "resumo": "Temporais do ciclone extratropical em 30/12 causaram duas mortes, uma delas em Erechim por queda de árvore, e levaram a pico de 1,2 milhão de imóveis sem energia; mais de 420 mil seguiam sem luz na manhã de 31/12. Cheias na Fronteira Oeste deixaram mais de duas mil pessoas fora de casa e a festa de Réveillon de Porto Alegre foi cancelada.",
    "gravidade": 5,
    "urgencia": "imediata",
-   "municipio": null,
+   "municipio": "Erechim",
    "uf": "RS",
-   "cod_ibge": null,
-   "lat": -28.957,
-   "lon": -52.6127,
-   "localizacao": "aproximada (UF)",
+   "cod_ibge": "4307005",
+   "lat": -27.6432,
+   "lon": -52.2575,
+   "localizacao": "município",
    "corpo_hidrico": null,
    "data_evento": "2026-12-30",
    "indicadores": {
     "mortes": 2,
     "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T20:30:08-03:00",
-   "atualizado_em": "2026-12-31T09:35:41-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Temporal deixa mais de 1,2 milhão de pontos sem luz e dois mortos no Rio Grande do Sul",
-     "veiculo": "Surgiu",
-     "url": "https://surgiu.com.br/2026/12/31/temporal-rio-grande-do-sul-sem-luz-mortos/",
-     "publicado_rss": "2026-12-31T11:00:00+00:00",
-     "visto_em": "2026-12-31T09:30:07-03:00",
-     "evidencia": "O temporal no Rio Grande do Sul deixou duas mulheres mortas e um rastro de destruição na quarta-feira (30)."
-    },
-    {
-     "titulo": "Ciclone deixa mais de 1,2 milhão de clientes sem luz no RS, maior número desde 2024",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/30/temporal-clientes-sem-luz-rs.ghtml",
-     "publicado_rss": "2026-12-30T22:54:27+00:00",
-     "visto_em": "2026-12-30T20:30:08-03:00",
-     "evidencia": "Duas mortes foram registradas nesta antevéspera de ano novo: uma em Erechim e outra em Cachoeira do Sul."
-    }
-   ]
-  },
-  {
-   "id": "204e040cecc5",
-   "secao": "desastres",
-   "tipo_evento": "decreto_emergencia_calamidade",
-   "titulo": "Vendaval mata mulher e Cachoeira do Sul (RS) decreta situação de emergência",
-   "resumo": "A Prefeitura de Cachoeira do Sul decretou situação de emergência por 180 dias após o vendaval de 30/12, que deixou uma mulher de 46 anos morta, três menores feridas e uma pessoa desalojada. Foram 45 ocorrências até as 22h41, em sua maioria queda de árvores e destelhamentos.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Cachoeira do Sul",
-   "uf": "RS",
-   "cod_ibge": "4303004",
-   "lat": -30.2062,
-   "lon": -52.9865,
-   "localizacao": "município",
-   "corpo_hidrico": "Barragem do Capané",
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 1,
+    "desabrigados_ou_desalojados": 2000,
     "decreto": "situacao_de_emergencia",
     "rompimento_de_barragem": false,
     "risco_de_rompimento": false,
     "evacuacao": false,
     "cota": "nao_informada",
     "abastecimento_interrompido": false,
-    "alerta": "nenhum"
+    "alerta": "aviso_meteorologico"
    },
-   "primeiro_visto_em": "2026-12-31T08:30:06-03:00",
-   "atualizado_em": "2026-12-31T08:34:56-03:00",
+   "primeiro_visto_em": "2026-12-31T10:30:08-03:00",
+   "atualizado_em": "2026-12-31T10:34:06-03:00",
    "outros_locais": null,
    "n_fontes": 1,
    "n_veiculos": 1,
@@ -100,12 +45,12 @@
    "com_texto": 1,
    "fontes": [
     {
-     "titulo": "Cachoeira do Sul decreta Situação de Emergência após vendaval que deixou uma mulher morta",
-     "veiculo": "Portal Arauto",
-     "url": "https://portalarauto.com.br/31-12-2026/cachoeira-do-sul-decreta-situacao-de-emergencia-apos-vendaval-que-deixou-uma-mulher-morta/",
-     "publicado_rss": "2026-12-31T11:19:00+00:00",
-     "visto_em": "2026-12-31T08:30:06-03:00",
-     "evidencia": "Entre as consequências está a morte de uma mulher de 46 anos, além de pessoas feridas, famílias desalojadas e prejuízos em imóveis e na infraestrutura pública e privada."
+     "titulo": "Passagem de ciclone deixa dois mortos, mais de 1 milhão imóveis sem luz no RS e cancela Réveillon de Porto Alegre",
+     "veiculo": "Blog de Assis Ramalho",
+     "url": "https://www.assisramalho.com.br/2026/12/passagem-de-ciclone-deixa-dois-mortos.html",
+     "publicado_rss": "2026-12-31T13:10:00+00:00",
+     "visto_em": "2026-12-31T10:30:08-03:00",
+     "evidencia": "Os temporais que atingiram o estado de forma generalizada na quarta-feira (30) causaram duas mortes, deixaram mais de 1,2 milhão de imóveis sem luz e até provocaram o cancelamento da festa de Réveillon na capital Porto Alegre."
     }
    ]
   },
@@ -138,14 +83,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-25T12:30:07-03:00",
-   "atualizado_em": "2026-12-31T08:34:29-03:00",
+   "atualizado_em": "2026-12-31T10:34:00-03:00",
    "outros_locais": [],
-   "n_fontes": 95,
+   "n_fontes": 96,
    "n_veiculos": 61,
    "fonte_unica": false,
-   "com_evidencia": 94,
+   "com_evidencia": 95,
    "com_texto": 91,
    "fontes": [
+    {
+     "titulo": "Exército é acionado para apoiar limpeza após temporal, diz coordenador da Defesa Civil do RS: \"Para dar mais velocidade\"",
+     "veiculo": "GZH",
+     "url": "https://gauchazh.clicrbs.com.br/geral/noticia/2026/12/exercito-e-acionado-para-apoiar-limpeza-apos-temporal-diz-coordenador-da-defesa-civil-do-rs-para-dar-mais-velocidade-cmybkv6wo0172015r2q54hfxi.html",
+     "publicado_rss": "2026-12-31T13:10:14+00:00",
+     "visto_em": "2026-12-31T10:30:08-03:00",
+     "evidencia": "Exército é acionado para apoiar limpeza após temporal, diz coordenador da Defesa Civil do RS: \"Para dar mais velocidade\""
+    },
     {
      "titulo": "Alerta vermelho: rio Santa Maria inunda Rosário do Sul",
      "veiculo": "NB Notícias",
@@ -905,6 +858,155 @@
      "publicado_rss": "2026-12-25T15:09:56+00:00",
      "visto_em": "2026-12-25T12:30:07-03:00",
      "evidencia": "Em Rosário do Sul, a BR-158 está totalmente interditada no km 475 por causa da chuva."
+    }
+   ]
+  },
+  {
+   "id": "bd61d70b3811",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporais no RS deixam 2 mortos e 195 mil afetados; 457 mil clientes sem luz",
+   "resumo": "Balanço preliminar da Defesa Civil de 31/12 aponta 195.605 pessoas afetadas, 16 feridos e duas mortes (Erechim e Cachoeira do Sul) em temporais desde 28/12. Mais de 457 mil clientes seguiam sem energia e os rios Quaraí e Ibicuí passaram da cota de inundação.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Guaíba",
+   "uf": "RS",
+   "cod_ibge": "4309308",
+   "lat": -30.1773,
+   "lon": -51.4342,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Quaraí; Rio Ibicuí",
+   "data_evento": "2026-12-31",
+   "indicadores": {
+    "mortes": 2,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 208,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "inundacao",
+    "abastecimento_interrompido": false,
+    "alerta": "aviso_meteorologico"
+   },
+   "primeiro_visto_em": "2026-12-31T10:30:08-03:00",
+   "atualizado_em": "2026-12-31T10:33:37-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Sobe para 195 mil o número de afetados por temporais no RS; feridos são 16",
+     "veiculo": "Agora RS",
+     "url": "https://agorars.com/agora-no-tempo/temporais-rs-195-mil-afetados-16-feridos/",
+     "publicado_rss": "2026-12-31T13:11:46+00:00",
+     "visto_em": "2026-12-31T10:30:08-03:00",
+     "evidencia": "Subiu para 195.605 o número de pessoas afetadas pelos temporais que atingem o Rio Grande do Sul desde segunda-feira (28), e o de feridos chegou a 16."
+    }
+   ]
+  },
+  {
+   "id": "c67243405043",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "energia",
+   "titulo": "Ciclone deixa mais de 1,2 milhão de clientes sem luz no RS e duas mortes",
+   "resumo": "Temporal ligado a ciclone extratropical em 30/12 deixou 1.215.286 clientes sem energia no RS, entre RGE e CEEE Equatorial, e causou duas mortes, em Erechim e Cachoeira do Sul. A CEEE Equatorial mobiliza 530 equipes e não tem previsão de restabelecimento.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": null,
+   "uf": "RS",
+   "cod_ibge": null,
+   "lat": -28.957,
+   "lon": -52.6127,
+   "localizacao": "aproximada (UF)",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 2,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T20:30:08-03:00",
+   "atualizado_em": "2026-12-31T09:35:41-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Temporal deixa mais de 1,2 milhão de pontos sem luz e dois mortos no Rio Grande do Sul",
+     "veiculo": "Surgiu",
+     "url": "https://surgiu.com.br/2026/12/31/temporal-rio-grande-do-sul-sem-luz-mortos/",
+     "publicado_rss": "2026-12-31T11:00:00+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "O temporal no Rio Grande do Sul deixou duas mulheres mortas e um rastro de destruição na quarta-feira (30)."
+    },
+    {
+     "titulo": "Ciclone deixa mais de 1,2 milhão de clientes sem luz no RS, maior número desde 2024",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/30/temporal-clientes-sem-luz-rs.ghtml",
+     "publicado_rss": "2026-12-30T22:54:27+00:00",
+     "visto_em": "2026-12-30T20:30:08-03:00",
+     "evidencia": "Duas mortes foram registradas nesta antevéspera de ano novo: uma em Erechim e outra em Cachoeira do Sul."
+    }
+   ]
+  },
+  {
+   "id": "204e040cecc5",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Vendaval mata mulher e Cachoeira do Sul (RS) decreta situação de emergência",
+   "resumo": "A Prefeitura de Cachoeira do Sul decretou situação de emergência por 180 dias após o vendaval de 30/12, que deixou uma mulher de 46 anos morta, três menores feridas e uma pessoa desalojada. Foram 45 ocorrências até as 22h41, em sua maioria queda de árvores e destelhamentos.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Cachoeira do Sul",
+   "uf": "RS",
+   "cod_ibge": "4303004",
+   "lat": -30.2062,
+   "lon": -52.9865,
+   "localizacao": "município",
+   "corpo_hidrico": "Barragem do Capané",
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 1,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-31T08:30:06-03:00",
+   "atualizado_em": "2026-12-31T08:34:56-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Cachoeira do Sul decreta Situação de Emergência após vendaval que deixou uma mulher morta",
+     "veiculo": "Portal Arauto",
+     "url": "https://portalarauto.com.br/31-12-2026/cachoeira-do-sul-decreta-situacao-de-emergencia-apos-vendaval-que-deixou-uma-mulher-morta/",
+     "publicado_rss": "2026-12-31T11:19:00+00:00",
+     "visto_em": "2026-12-31T08:30:06-03:00",
+     "evidencia": "Entre as consequências está a morte de uma mulher de 46 anos, além de pessoas feridas, famílias desalojadas e prejuízos em imóveis e na infraestrutura pública e privada."
     }
    ]
   },
@@ -7722,196 +7824,6 @@
    ]
   },
   {
-   "id": "e941eed3c0f4",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Novo rompimento em adutora do Sistema Tapacurá deixa 124 bairros do Recife, Camaragibe e Jaboatão sem água",
-   "resumo": "A Compesa registrou novo rompimento na adutora do Sistema Tapacurá na madrugada de quarta (30), e o abastecimento está suspenso em 124 bairros de Recife, Camaragibe e Jaboatão dos Guararapes. Equipes foram enviadas para o reparo, e a distribuição será retomada de forma progressiva depois dele.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Recife",
-   "uf": "PE",
-   "cod_ibge": "2611606",
-   "lat": -8.0393,
-   "lon": -34.9331,
-   "localizacao": "município",
-   "corpo_hidrico": "Sistema Tapacurá",
-   "data_evento": "2026-12-29",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-29T10:30:08-03:00",
-   "atualizado_em": "2026-12-31T10:05:02-03:00",
-   "outros_locais": null,
-   "n_fontes": 5,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "Novo vazamento em Tapacurá deixa bairros do Grande Recife em rodízio de água na virada",
-     "veiculo": "Portal NN1",
-     "url": "https://nn1.com.br/2026/12/31/novo-vazamento-em-tapacura-deixa-bairros-do-grande-recife-em-rodizio-de-agua-na-virada",
-     "publicado_rss": "2026-12-31T12:40:00+00:00",
-     "visto_em": "2026-12-31T10:00:07-03:00",
-     "evidencia": "Um novo vazamento na adutora do Sistema Tapacurá, registrado na madrugada da quarta-feira (30), voltou a afetar o abastecimento de água no Grande Recife às vésperas do réveillon."
-    },
-    {
-     "titulo": "Moradores protestam por falta de água na Avenida Caxangá, na Zona Oeste do Recife",
-     "veiculo": "Diario de Pernambuco",
-     "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11732798-moradores-protestam-por-falta-de-agua-na-avenida-caxanga-na-zona-oeste-do-recife.html",
-     "publicado_rss": "2026-12-30T23:21:25+00:00",
-     "visto_em": "2026-12-30T20:30:08-03:00",
-     "evidencia": "Um protesto por falta de água provocou a interdição de uma das vias da Avenida Caxangá, na Zona Oeste do Recife, na noite desta quarta-feira (30)."
-    },
-    {
-     "titulo": "Compesa mobiliza equipes para reparar novo vazamento na adutora de Tapacurá",
-     "veiculo": "Diario de Pernambuco",
-     "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11732792-compesa-mobiliza-equipes-para-reparar-novo-vazamento-na-adutora-de-tapacura.html",
-     "publicado_rss": "2026-12-30T21:59:59+00:00",
-     "visto_em": "2026-12-30T19:30:07-03:00",
-     "evidencia": "equipes técnicas da Compesa estão em campo no local do novo vazamento da adutora do Sistema Tapacurá"
-    },
-    {
-     "titulo": "Outro rompimento na adutora Tapacurá deixa 124 bairros do Recife, Camaragibe e Jaboatão sem água nesta quarta (30); veja quais",
-     "veiculo": "Portal de Prefeitura",
-     "url": "https://portaldeprefeitura.com.br/pernambuco/2026/12/30/outro-rompimento-na-adutora-tapacura-deixa-124-bairros-do-recife-camaragibe-e-jaboatao-sem-agua-nesta-quarta-30-veja-quais.html",
-     "publicado_rss": "2026-12-30T17:55:00+00:00",
-     "visto_em": "2026-12-30T15:30:06-03:00",
-     "evidencia": "Um novo rompimento na adutora do Sistema Tapacurá foi registrado pela Companhia Pernambucana de Saneamento (Compesa) na madrugada desta quarta-feira (30)."
-    },
-    {
-     "titulo": "Compesa suspende abastecimento de água no Recife, Camaragibe e Jaboatão nesta terça (29)",
-     "veiculo": "Pernambuco Notícias",
-     "url": "https://pernambuconoticias.com.br/compesa-suspende-abastecimento-de-agua-no-recife-camaragibe-e-jaboatao-nesta-terca-29/",
-     "publicado_rss": "2026-12-29T13:20:00+00:00",
-     "visto_em": "2026-12-29T10:30:08-03:00",
-     "evidencia": "Vazamento de grandes proporções no Sistema Tapacurá exige manutenção emergencial."
-    }
-   ]
-  },
-  {
-   "id": "117bbfbf4dfa",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "energia",
-   "titulo": "Temporal deixa consumidores sem energia em Foz do Iguaçu (PR)",
-   "resumo": "Após vendaval na terça (29), novo temporal na quarta (30) derrubou árvores e postes e destelhou estruturas em Foz do Iguaçu. A prefeitura informa cerca de 80 mil consumidores sem energia e estuda decretar calamidade pública; não há feridos confirmados.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Foz do Iguaçu",
-   "uf": "PR",
-   "cod_ibge": "4108304",
-   "lat": -25.468,
-   "lon": -54.4832,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-29",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T11:30:07-03:00",
-   "atualizado_em": "2026-12-31T10:04:53-03:00",
-   "outros_locais": [],
-   "n_fontes": 9,
-   "n_veiculos": 9,
-   "fonte_unica": false,
-   "com_evidencia": 9,
-   "com_texto": 9,
-   "fontes": [
-    {
-     "titulo": "Temporal causa destruição em Foz do Iguaçu e deixa mais de 62 mil imóveis sem energia",
-     "veiculo": "MZ Notícia",
-     "url": "https://mznoticia.com.br/temporal-causa-destruicao-em-foz-do-iguacu-e-deixa-mais-de-62-mil-imoveis-sem-energia/",
-     "publicado_rss": "2026-12-31T12:42:15+00:00",
-     "visto_em": "2026-12-31T10:00:07-03:00",
-     "evidencia": "Segundo a Companhia Paranaense de Energia (Copel), 62.545 unidades consumidoras permaneciam sem fornecimento de energia na manhã desta quinta-feira."
-    },
-    {
-     "titulo": "FOZ DO IGUAÇU AMANHECE COM ÁRVORES CAÍDAS E MAIS DE 62 MIL IMÓVEIS SEM ENERGIA APÓS TEMPORAL",
-     "veiculo": "RRMAIS",
-     "url": "https://www.rrmais.com.br/noticia/noticias/parana/foz-do-iguacu-amanhece-com-arvores-caidas-e-mais-de-62-mil-imoveis-sem-energia-apos-temporal",
-     "publicado_rss": "2026-12-31T11:52:00+00:00",
-     "visto_em": "2026-12-31T09:00:06-03:00",
-     "evidencia": "Diante da dimensão dos estragos, a Prefeitura prepara um decreto de situação de emergência e não descarta decretar estado de calamidade pública, dependendo do relatório da Defesa Civil."
-    },
-    {
-     "titulo": "Foz do Iguaçu amanhece com um rastro de estragos após temporal",
-     "veiculo": "Band News FM Curitiba",
-     "url": "https://bandnewsfmcuritiba.com/foz-do-iguacu-amanhece-com-um-rastro-de-estragos-apos-temporal/",
-     "publicado_rss": "2026-12-31T11:33:41+00:00",
-     "visto_em": "2026-12-31T09:00:06-03:00",
-     "evidencia": "Cerca de 70% da cidade ficou sem energia elétrica."
-    },
-    {
-     "titulo": "Temporais provocam destruição e deixam 80 mil imóveis sem energia em Foz do Iguaçu",
-     "veiculo": "Portal Notícia da Região",
-     "url": "https://www.portalnoticiadaregiao.com.br/temporais-provocam-destruicao-e-deixam-80-mil-imoveis-sem-energia-em-foz-do-iguacu/",
-     "publicado_rss": "2026-12-31T11:38:06+00:00",
-     "visto_em": "2026-12-31T09:00:06-03:00",
-     "evidencia": "Segundo a Prefeitura, aproximadamente 80 mil unidades consumidoras ficaram sem fornecimento de energia elétrica."
-    },
-    {
-     "titulo": "Prefeitura de Foz avalia decretar calamidade pública após dois dias de temporais",
-     "veiculo": "GDia",
-     "url": "https://gdia.com.br/noticia/7635/prefeitura-de-foz-avalia-decretar-calamidade-publica-apos-dois-dias-de-temporais",
-     "publicado_rss": "2026-12-31T09:50:00+00:00",
-     "visto_em": "2026-12-31T07:00:05-03:00",
-     "evidencia": "Cerca de 80 mil consumidores ficaram sem energia elétrica."
-    },
-    {
-     "titulo": "Foz avalia estado de calamidade pública após novos temporais",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/31/apos-novo-temporal-prefeitura-de-foz-do-iguacu-avalia-decretar-estado-de-calamidade-publica/",
-     "publicado_rss": "2026-12-31T09:15:46+00:00",
-     "visto_em": "2026-12-31T07:00:05-03:00",
-     "evidencia": "Cerca de 80 mil unidades consumidoras ficaram sem fornecimento de energia elétrica após galhos e troncos atingirem a rede de alta tensão."
-    },
-    {
-     "titulo": "VÍDEOS: Temporal em Foz do Iguaçu causa destruição e deixa 80 mil sem energia",
-     "veiculo": "A Gazeta Web",
-     "url": "https://agazetaweb.com/noticia/62446/videos-temporal-em-foz-do-iguacu-causa-destruicao-e-deixa-80-mil-sem-energia",
-     "publicado_rss": "2026-12-31T02:25:00+00:00",
-     "visto_em": "2026-12-30T23:30:07-03:00",
-     "evidencia": "Segundo a Prefeitura de Foz do Iguaçu, cerca de 80 mil consumidores ficaram sem energia elétrica e a administração municipal estuda decretar calamidade pública."
-    },
-    {
-     "titulo": "Prefeitura de Foz do Iguaçu avalia decretar calamidade após temporais",
-     "veiculo": "Ubiratã Online Notícias",
-     "url": "https://ubirataonline.com.br/prefeitura-de-foz-do-iguacu-avalia-decretar-calamidade-apos-temporais/",
-     "publicado_rss": "2026-12-31T00:56:17+00:00",
-     "visto_em": "2026-12-30T22:00:06-03:00",
-     "evidencia": "O impacto na rede elétrica foi significativo, deixando cerca de 80 mil consumidores sem energia."
-    },
-    {
-     "titulo": "Rajadas de 82 km/h derrubam árvores e deixam milhares sem luz em Foz do Iguaçu",
-     "veiculo": "Ric.com.br",
-     "url": "https://ric.com.br/cotidiano/vendaval-deixa-milhares-sem-luz-em-foz-do-iguacu/",
-     "publicado_rss": "2026-12-30T13:45:15+00:00",
-     "visto_em": "2026-12-30T11:30:07-03:00",
-     "evidencia": "Mais de 2 mil imóveis continuam sem energia elétrica em Foz do Iguaçu, no Oeste do Paraná, na manhã desta quarta-feira (30), após o temporal que atingiu o município no fim da tarde de terça-feira (29)."
-    }
-   ]
-  },
-  {
    "id": "65c83ddb2784",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -7940,16 +7852,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2026-12-31T10:04:43-03:00",
+   "atualizado_em": "2026-12-31T10:33:47-03:00",
    "outros_locais": [
     "Caarapó"
    ],
-   "n_fontes": 267,
-   "n_veiculos": 90,
+   "n_fontes": 268,
+   "n_veiculos": 91,
    "fonte_unica": false,
-   "com_evidencia": 267,
-   "com_texto": 168,
+   "com_evidencia": 268,
+   "com_texto": 169,
    "fontes": [
+    {
+     "titulo": "MS pede R$ 65 milhões ao Ministério da Saúde para 43 cidades em emergência pelas chuvas",
+     "veiculo": "www.ojacare.com.br",
+     "url": "https://www.ojacare.com.br/2026/12/31/ms-pede-r-65-milhoes-ao-ministerio-da-saude-para-43-cidades-em-emergencia-pelas-chuvas/",
+     "publicado_rss": "2026-12-31T13:16:00+00:00",
+     "visto_em": "2026-12-31T10:30:08-03:00",
+     "evidencia": "O pedido ao governo federal tem como base o decreto estadual de 14 de dezembro, que estabeleceu Situação de Emergência nas áreas urbanas e rurais de MS por 180 dias."
+    },
     {
      "titulo": "Campanha mobiliza doações para famílias atingidas pelas chuvas",
      "veiculo": "Douranews",
@@ -10085,6 +10005,196 @@
      "publicado_rss": "2026-12-09T11:25:00+00:00",
      "visto_em": "2026-12-09T11:00:07-03:00",
      "evidencia": "Mato Grosso do Sul chega a 19 municípios em emergência ou calamidade após temporais"
+    }
+   ]
+  },
+  {
+   "id": "e941eed3c0f4",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Novo rompimento em adutora do Sistema Tapacurá deixa 124 bairros do Recife, Camaragibe e Jaboatão sem água",
+   "resumo": "A Compesa registrou novo rompimento na adutora do Sistema Tapacurá na madrugada de quarta (30), e o abastecimento está suspenso em 124 bairros de Recife, Camaragibe e Jaboatão dos Guararapes. Equipes foram enviadas para o reparo, e a distribuição será retomada de forma progressiva depois dele.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Recife",
+   "uf": "PE",
+   "cod_ibge": "2611606",
+   "lat": -8.0393,
+   "lon": -34.9331,
+   "localizacao": "município",
+   "corpo_hidrico": "Sistema Tapacurá",
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-29T10:30:08-03:00",
+   "atualizado_em": "2026-12-31T10:05:02-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 4,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Novo vazamento em Tapacurá deixa bairros do Grande Recife em rodízio de água na virada",
+     "veiculo": "Portal NN1",
+     "url": "https://nn1.com.br/2026/12/31/novo-vazamento-em-tapacura-deixa-bairros-do-grande-recife-em-rodizio-de-agua-na-virada",
+     "publicado_rss": "2026-12-31T12:40:00+00:00",
+     "visto_em": "2026-12-31T10:00:07-03:00",
+     "evidencia": "Um novo vazamento na adutora do Sistema Tapacurá, registrado na madrugada da quarta-feira (30), voltou a afetar o abastecimento de água no Grande Recife às vésperas do réveillon."
+    },
+    {
+     "titulo": "Moradores protestam por falta de água na Avenida Caxangá, na Zona Oeste do Recife",
+     "veiculo": "Diario de Pernambuco",
+     "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11732798-moradores-protestam-por-falta-de-agua-na-avenida-caxanga-na-zona-oeste-do-recife.html",
+     "publicado_rss": "2026-12-30T23:21:25+00:00",
+     "visto_em": "2026-12-30T20:30:08-03:00",
+     "evidencia": "Um protesto por falta de água provocou a interdição de uma das vias da Avenida Caxangá, na Zona Oeste do Recife, na noite desta quarta-feira (30)."
+    },
+    {
+     "titulo": "Compesa mobiliza equipes para reparar novo vazamento na adutora de Tapacurá",
+     "veiculo": "Diario de Pernambuco",
+     "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11732792-compesa-mobiliza-equipes-para-reparar-novo-vazamento-na-adutora-de-tapacura.html",
+     "publicado_rss": "2026-12-30T21:59:59+00:00",
+     "visto_em": "2026-12-30T19:30:07-03:00",
+     "evidencia": "equipes técnicas da Compesa estão em campo no local do novo vazamento da adutora do Sistema Tapacurá"
+    },
+    {
+     "titulo": "Outro rompimento na adutora Tapacurá deixa 124 bairros do Recife, Camaragibe e Jaboatão sem água nesta quarta (30); veja quais",
+     "veiculo": "Portal de Prefeitura",
+     "url": "https://portaldeprefeitura.com.br/pernambuco/2026/12/30/outro-rompimento-na-adutora-tapacura-deixa-124-bairros-do-recife-camaragibe-e-jaboatao-sem-agua-nesta-quarta-30-veja-quais.html",
+     "publicado_rss": "2026-12-30T17:55:00+00:00",
+     "visto_em": "2026-12-30T15:30:06-03:00",
+     "evidencia": "Um novo rompimento na adutora do Sistema Tapacurá foi registrado pela Companhia Pernambucana de Saneamento (Compesa) na madrugada desta quarta-feira (30)."
+    },
+    {
+     "titulo": "Compesa suspende abastecimento de água no Recife, Camaragibe e Jaboatão nesta terça (29)",
+     "veiculo": "Pernambuco Notícias",
+     "url": "https://pernambuconoticias.com.br/compesa-suspende-abastecimento-de-agua-no-recife-camaragibe-e-jaboatao-nesta-terca-29/",
+     "publicado_rss": "2026-12-29T13:20:00+00:00",
+     "visto_em": "2026-12-29T10:30:08-03:00",
+     "evidencia": "Vazamento de grandes proporções no Sistema Tapacurá exige manutenção emergencial."
+    }
+   ]
+  },
+  {
+   "id": "117bbfbf4dfa",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "energia",
+   "titulo": "Temporal deixa consumidores sem energia em Foz do Iguaçu (PR)",
+   "resumo": "Após vendaval na terça (29), novo temporal na quarta (30) derrubou árvores e postes e destelhou estruturas em Foz do Iguaçu. A prefeitura informa cerca de 80 mil consumidores sem energia e estuda decretar calamidade pública; não há feridos confirmados.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Foz do Iguaçu",
+   "uf": "PR",
+   "cod_ibge": "4108304",
+   "lat": -25.468,
+   "lon": -54.4832,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T11:30:07-03:00",
+   "atualizado_em": "2026-12-31T10:04:53-03:00",
+   "outros_locais": [],
+   "n_fontes": 9,
+   "n_veiculos": 9,
+   "fonte_unica": false,
+   "com_evidencia": 9,
+   "com_texto": 9,
+   "fontes": [
+    {
+     "titulo": "Temporal causa destruição em Foz do Iguaçu e deixa mais de 62 mil imóveis sem energia",
+     "veiculo": "MZ Notícia",
+     "url": "https://mznoticia.com.br/temporal-causa-destruicao-em-foz-do-iguacu-e-deixa-mais-de-62-mil-imoveis-sem-energia/",
+     "publicado_rss": "2026-12-31T12:42:15+00:00",
+     "visto_em": "2026-12-31T10:00:07-03:00",
+     "evidencia": "Segundo a Companhia Paranaense de Energia (Copel), 62.545 unidades consumidoras permaneciam sem fornecimento de energia na manhã desta quinta-feira."
+    },
+    {
+     "titulo": "FOZ DO IGUAÇU AMANHECE COM ÁRVORES CAÍDAS E MAIS DE 62 MIL IMÓVEIS SEM ENERGIA APÓS TEMPORAL",
+     "veiculo": "RRMAIS",
+     "url": "https://www.rrmais.com.br/noticia/noticias/parana/foz-do-iguacu-amanhece-com-arvores-caidas-e-mais-de-62-mil-imoveis-sem-energia-apos-temporal",
+     "publicado_rss": "2026-12-31T11:52:00+00:00",
+     "visto_em": "2026-12-31T09:00:06-03:00",
+     "evidencia": "Diante da dimensão dos estragos, a Prefeitura prepara um decreto de situação de emergência e não descarta decretar estado de calamidade pública, dependendo do relatório da Defesa Civil."
+    },
+    {
+     "titulo": "Foz do Iguaçu amanhece com um rastro de estragos após temporal",
+     "veiculo": "Band News FM Curitiba",
+     "url": "https://bandnewsfmcuritiba.com/foz-do-iguacu-amanhece-com-um-rastro-de-estragos-apos-temporal/",
+     "publicado_rss": "2026-12-31T11:33:41+00:00",
+     "visto_em": "2026-12-31T09:00:06-03:00",
+     "evidencia": "Cerca de 70% da cidade ficou sem energia elétrica."
+    },
+    {
+     "titulo": "Temporais provocam destruição e deixam 80 mil imóveis sem energia em Foz do Iguaçu",
+     "veiculo": "Portal Notícia da Região",
+     "url": "https://www.portalnoticiadaregiao.com.br/temporais-provocam-destruicao-e-deixam-80-mil-imoveis-sem-energia-em-foz-do-iguacu/",
+     "publicado_rss": "2026-12-31T11:38:06+00:00",
+     "visto_em": "2026-12-31T09:00:06-03:00",
+     "evidencia": "Segundo a Prefeitura, aproximadamente 80 mil unidades consumidoras ficaram sem fornecimento de energia elétrica."
+    },
+    {
+     "titulo": "Prefeitura de Foz avalia decretar calamidade pública após dois dias de temporais",
+     "veiculo": "GDia",
+     "url": "https://gdia.com.br/noticia/7635/prefeitura-de-foz-avalia-decretar-calamidade-publica-apos-dois-dias-de-temporais",
+     "publicado_rss": "2026-12-31T09:50:00+00:00",
+     "visto_em": "2026-12-31T07:00:05-03:00",
+     "evidencia": "Cerca de 80 mil consumidores ficaram sem energia elétrica."
+    },
+    {
+     "titulo": "Foz avalia estado de calamidade pública após novos temporais",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/31/apos-novo-temporal-prefeitura-de-foz-do-iguacu-avalia-decretar-estado-de-calamidade-publica/",
+     "publicado_rss": "2026-12-31T09:15:46+00:00",
+     "visto_em": "2026-12-31T07:00:05-03:00",
+     "evidencia": "Cerca de 80 mil unidades consumidoras ficaram sem fornecimento de energia elétrica após galhos e troncos atingirem a rede de alta tensão."
+    },
+    {
+     "titulo": "VÍDEOS: Temporal em Foz do Iguaçu causa destruição e deixa 80 mil sem energia",
+     "veiculo": "A Gazeta Web",
+     "url": "https://agazetaweb.com/noticia/62446/videos-temporal-em-foz-do-iguacu-causa-destruicao-e-deixa-80-mil-sem-energia",
+     "publicado_rss": "2026-12-31T02:25:00+00:00",
+     "visto_em": "2026-12-30T23:30:07-03:00",
+     "evidencia": "Segundo a Prefeitura de Foz do Iguaçu, cerca de 80 mil consumidores ficaram sem energia elétrica e a administração municipal estuda decretar calamidade pública."
+    },
+    {
+     "titulo": "Prefeitura de Foz do Iguaçu avalia decretar calamidade após temporais",
+     "veiculo": "Ubiratã Online Notícias",
+     "url": "https://ubirataonline.com.br/prefeitura-de-foz-do-iguacu-avalia-decretar-calamidade-apos-temporais/",
+     "publicado_rss": "2026-12-31T00:56:17+00:00",
+     "visto_em": "2026-12-30T22:00:06-03:00",
+     "evidencia": "O impacto na rede elétrica foi significativo, deixando cerca de 80 mil consumidores sem energia."
+    },
+    {
+     "titulo": "Rajadas de 82 km/h derrubam árvores e deixam milhares sem luz em Foz do Iguaçu",
+     "veiculo": "Ric.com.br",
+     "url": "https://ric.com.br/cotidiano/vendaval-deixa-milhares-sem-luz-em-foz-do-iguacu/",
+     "publicado_rss": "2026-12-30T13:45:15+00:00",
+     "visto_em": "2026-12-30T11:30:07-03:00",
+     "evidencia": "Mais de 2 mil imóveis continuam sem energia elétrica em Foz do Iguaçu, no Oeste do Paraná, na manhã desta quarta-feira (30), após o temporal que atingiu o município no fim da tarde de terça-feira (29)."
     }
    ]
   },
@@ -15375,6 +15485,108 @@
    ]
   },
   {
+   "id": "d5570c4c7945",
+   "secao": "desastres",
+   "tipo_evento": "decreto_emergencia_calamidade",
+   "titulo": "Governo do Paraná homologa emergência em dez municípios, entre eles Ivaiporã, por chuvas e enxurradas",
+   "resumo": "O governo do Paraná homologou, em decretos publicados em 30/12, as situações de emergência declaradas por dez municípios, entre eles Ivaiporã, Peabiru, Faxinal e Nova Olímpia, por chuvas intensas, enxurradas e inundações. Os atos valem por 180 dias e autorizam apoio suplementar da Defesa Civil estadual; não informam número de pessoas atingidas.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Ivaiporã",
+   "uf": "PR",
+   "cod_ibge": "4111506",
+   "lat": -24.2835,
+   "lon": -51.6293,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-31T10:30:08-03:00",
+   "atualizado_em": "2026-12-31T10:34:31-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Governo do Paraná homologa emergência em dez municípios atingidos por chuva e enxurrada",
+     "veiculo": "Jornal Plural",
+     "url": "https://www.plural.jor.br/parana-homologa-emergencia-dez-municipios-chuva-enxurrada/",
+     "publicado_rss": "2026-12-31T13:00:00+00:00",
+     "visto_em": "2026-12-31T10:30:08-03:00",
+     "evidencia": "O governador Carlos Massa Ratinho Junior homologou, em decretos publicados no Diário Oficial do Estado de 30 de dezembro, as situações de emergência declaradas por dez municípios do Paraná em razão de chuvas intensas, enxurradas e inundações."
+    }
+   ]
+  },
+  {
+   "id": "68098a233450",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Mogi das Cruzes (SP) decreta emergência após transbordamento do Rio Tietê",
+   "resumo": "Mogi das Cruzes declarou estado de emergência após fortes chuvas e o transbordamento do rio Tietê, com cerca de 100 famílias afetadas por alagamentos. Equipes do Governo do Estado iniciaram em 28/12 a limpeza e desobstrução do rio, e a prefeitura recebeu doações para as famílias.",
+   "gravidade": 4,
+   "urgencia": "dias",
+   "municipio": "Mogi das Cruzes",
+   "uf": "SP",
+   "cod_ibge": "3530607",
+   "lat": -23.5696,
+   "lon": -46.1861,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Tietê",
+   "data_evento": "2026-12-28",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-28T22:00:06-03:00",
+   "atualizado_em": "2026-12-31T10:33:55-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Suzano S/A doa 2 mil rolos papel higiênico para famílias atingidas pelas chuvas em Mogi das Cruzes",
+     "veiculo": "Hoje Diário",
+     "url": "https://hojediario.com/2026/12/31/suzano-s-a-doa-2-mil-rolos-papel-higienico-para-familias-atingidas-pelas-chuvas-em-mogi-das-cruzes/",
+     "publicado_rss": "2026-12-31T13:23:39+00:00",
+     "visto_em": "2026-12-31T10:30:08-03:00",
+     "evidencia": "O município declarou estado de emergência após as fortes chuvas e o transbordamento do rio Tietê."
+    },
+    {
+     "titulo": "Equipes do Governo do Estado iniciaram nesta segunda-feira (28) a limpeza e a desobstrução do Rio Tietê em Mogi das Cruzes. No primeiro dia, foi removida uma obstrução perto do Mogilar e da Ponte Grande, áreas mais atingidas pela inundação de deze",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/p/Dhg1j4oPHZy/",
+     "publicado_rss": "2026-12-29T00:54:35+00:00",
+     "visto_em": "2026-12-28T22:00:06-03:00",
+     "evidencia": "Equipes do Governo do Estado iniciaram nesta segunda-feira (28) a limpeza e a desobstrução do Rio Tietê em Mogi das Cruzes."
+    }
+   ]
+  },
+  {
    "id": "df344a060733",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -16905,6 +17117,108 @@
      "publicado_rss": "2026-12-28T12:02:42+00:00",
      "visto_em": "2026-12-28T09:30:07-03:00",
      "evidencia": "O Governo Federal reconheceu a situação de emergência no município de Ibipitanga, em razão da estiagem que atinge a região."
+    }
+   ]
+  },
+  {
+   "id": "37dae98bd77b",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Temporal deixa 22 estações do Dmae sem energia e 30 bairros de Porto Alegre sob risco de desabastecimento",
+   "resumo": "Temporais na quarta-feira (30) geraram 127 ocorrências em Porto Alegre, e 22 estações do Dmae, incluindo a ETA Tristeza, seguiam sem energia na manhã de 31/12. Trinta bairros podem enfrentar desabastecimento de água.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Porto Alegre",
+   "uf": "RS",
+   "cod_ibge": "4314902",
+   "lat": -30.0953,
+   "lon": -51.1644,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": null,
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T18:00:07-03:00",
+   "atualizado_em": "2026-12-31T10:34:45-03:00",
+   "outros_locais": null,
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Porto Alegre: Defesa Civil registrou mais de 120 ocorrências após temporais",
+     "veiculo": "Agora RS",
+     "url": "https://agorars.com/agora-no-tempo/porto-alegre-defesa-civil-registrou-mais-de-120-ocorrencias-apos-temporais/",
+     "publicado_rss": "2026-12-31T13:20:04+00:00",
+     "visto_em": "2026-12-31T10:30:08-03:00",
+     "evidencia": "Ao todo, 22 estações do Dmae permanecem sem energia elétrica, incluindo a ETA (Estação de Tratamento de Água) Tristeza e 20 Ebats (Estações de Bombeamento de Água Tratada)."
+    },
+    {
+     "titulo": "Moradores sofrem com falta de água em Porto Alegre",
+     "veiculo": "R7",
+     "url": "https://noticias.r7.com/rio-grande-do-sul/cidade-alerta-rs/moradores-sofrem-com-falta-de-agua-em-porto-alegre-30122026/",
+     "publicado_rss": "2026-12-30T20:27:27+00:00",
+     "visto_em": "2026-12-30T18:00:07-03:00",
+     "evidencia": "Os residentes do bairro Rubem Berta, localizado na Zona Norte de Porto Alegre, enfrentam um período de escassez de água há duas semanas."
+    }
+   ]
+  },
+  {
+   "id": "17bbf7d764f0",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Rio das Antas submerge ponte entre Bento Gonçalves e Cotiporã (RS)",
+   "resumo": "O Rio das Antas cobriu a ponte que liga Bento Gonçalves a Cotiporã entre a noite de 30/12 e a madrugada, durante temporal na Serra Gaúcha. A travessia foi liberada na manhã de 31/12, mas o rio segue com volume elevado e a ponte pode ser bloqueada de novo se o nível subir.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Bento Gonçalves",
+   "uf": "RS",
+   "cod_ibge": "4302105",
+   "lat": -29.1253,
+   "lon": -51.5515,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio das Antas",
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-31T10:30:08-03:00",
+   "atualizado_em": "2026-12-31T10:34:13-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Ponte Bento-Cotiporã: Rio das Antas baixa e travessia é liberada",
+     "veiculo": "NB Notícias",
+     "url": "https://www.nbnoticias.com.br/noticia/134190/ponte-bento-cotipora-rio-baixa-e-travessia-e-liberada",
+     "publicado_rss": "2026-12-31T13:03:20+00:00",
+     "visto_em": "2026-12-31T10:30:08-03:00",
+     "evidencia": "A estrutura havia ficado submersa e bloqueada entre a noite de quarta-feira (30) e o começo da madrugada, durante o temporal que atingiu a Serra Gaúcha."
     }
    ]
   },
@@ -19356,53 +19670,6 @@
      "publicado_rss": "2026-12-30T20:29:56+00:00",
      "visto_em": "2026-12-30T18:00:07-03:00",
      "evidencia": "A falta de energia registrada nesta quarta-feira (30) em Cachoeira do Sul provoca o desabastecimento em 17 bairros localizado na zona norte da cidade."
-    }
-   ]
-  },
-  {
-   "id": "37dae98bd77b",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água há duas semanas no bairro Rubem Berta, em Porto Alegre (RS)",
-   "resumo": "Moradores do bairro Rubem Berta, na Zona Norte de Porto Alegre, enfrentam há duas semanas falta de água nas torneiras. A baixa pressão impede que a água chegue às caixas d'água dos condomínios.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Porto Alegre",
-   "uf": "RS",
-   "cod_ibge": "4314902",
-   "lat": -30.0953,
-   "lon": -51.1644,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T18:00:07-03:00",
-   "atualizado_em": "2026-12-30T18:04:03-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Moradores sofrem com falta de água em Porto Alegre",
-     "veiculo": "R7",
-     "url": "https://noticias.r7.com/rio-grande-do-sul/cidade-alerta-rs/moradores-sofrem-com-falta-de-agua-em-porto-alegre-30122026/",
-     "publicado_rss": "2026-12-30T20:27:27+00:00",
-     "visto_em": "2026-12-30T18:00:07-03:00",
-     "evidencia": "Os residentes do bairro Rubem Berta, localizado na Zona Norte de Porto Alegre, enfrentam um período de escassez de água há duas semanas."
     }
    ]
   },
@@ -23916,675 +24183,6 @@
    ]
   },
   {
-   "id": "a2f40adbc8f3",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Chuva forte causa alagamentos e enxurradas em Rio Negro e Mafra (PR)",
-   "resumo": "Tempestade na tarde de 27/12 provocou alagamentos e enxurradas em ruas de Rio Negro e Mafra, com 43,2 mm de chuva em uma hora segundo a Copel. Segundo o título da notícia, a água invadiu residências, e moradores relatam dificuldade de circulação.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Rio Negro e Mafra",
-   "uf": "PR",
-   "cod_ibge": null,
-   "lat": -24.3857,
-   "lon": -51.8747,
-   "localizacao": "aproximada (UF)",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-27",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "aviso_meteorologico"
-   },
-   "primeiro_visto_em": "2026-12-28T07:00:08-03:00",
-   "atualizado_em": "2026-12-28T10:07:18-03:00",
-   "outros_locais": [
-    "Mafra"
-   ],
-   "n_fontes": 2,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Temporal alaga ruas, derruba muros e mobiliza Defesas Civis em Rio Negro e Mafra",
-     "veiculo": "Riomafra Mix",
-     "url": "https://www.riomaframix.com.br/noticia/temporal-alaga-ruas-derruba-muros-e-mobiliza-defesas-civis-em-rio-negro-e-mafra/120922",
-     "publicado_rss": "2026-12-28T12:31:05+00:00",
-     "visto_em": "2026-12-28T10:00:06-03:00",
-     "evidencia": "Chuva intensa provocou enxurradas em Rio Negro e Mafra no domingo (27); em Mafra, o sistema de drenagem não suportou o volume de água e houve queda de muros em imóveis particulares."
-    },
-    {
-     "titulo": "Forte chuva provoca alagamentos, invade residências e mobiliza famílias",
-     "veiculo": "Riomafra Mix",
-     "url": "https://www.riomaframix.com.br/noticia/forte-chuva-provoca-alagamentos-invade-residencias-e-mobiliza-familias/120919",
-     "publicado_rss": "2026-12-28T03:26:05+00:00",
-     "visto_em": "2026-12-28T07:00:08-03:00",
-     "evidencia": "A forte tempestade que atingiu Rio Negro e Mafra na tarde deste domingo (27) provocou alagamentos e enxurradas em diferentes pontos dos dois municípios."
-    }
-   ]
-  },
-  {
-   "id": "61b860be88ba",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água em Osasco, Araçariguama e São Roque (SP) leva Arsesp a cobrar a Sabesp",
-   "resumo": "Osasco, Araçariguama e São Roque (SP) enfrentam falta de água desde 24/12, e a Sabesp admite que o restabelecimento pode demorar mais. A Arsesp determinou reforço de equipes, caminhões-pipa em áreas críticas e antecipação dos prazos de normalização.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Osasco",
-   "uf": "SP",
-   "cod_ibge": "3534401",
-   "lat": -23.5287,
-   "lon": -46.7893,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-24",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-27T15:00:06-03:00",
-   "atualizado_em": "2026-12-28T10:05:33-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Cantareira sobe a 76,4% após Natal com falta de água",
-     "veiculo": "Giro S/A",
-     "url": "https://girosa.com.br/cantareira-sobe-764-apos-natal-falta-de-agua/",
-     "publicado_rss": "2026-12-28T12:46:38+00:00",
-     "visto_em": "2026-12-28T10:00:06-03:00",
-     "evidencia": "Desde a véspera de Natal (24), a Arsesp acompanha ocorrências de desabastecimento em municípios atendidos pela Sabesp."
-    },
-    {
-     "titulo": "Arsesp cobra medidas da Sabesp para normalizar abastecimento de água",
-     "veiculo": "planetaosasco.com",
-     "url": "https://planetaosasco.com/osasco/904764-arsesp-cobra-medidas-da-sabesp-para-normalizar-abastecimento-de-agua",
-     "publicado_rss": "2026-12-27T16:55:37+00:00",
-     "visto_em": "2026-12-27T15:00:06-03:00",
-     "evidencia": "Desde o dia 24 de dezembro, a Arsesp tem monitorado as ocorrências de desabastecimento em diversos municípios, incluindo Osasco, Araçariguama e São Roque, que são algumas das cidades mais afetadas."
-    }
-   ]
-  },
-  {
-   "id": "b3ae110e2c10",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "energia",
-   "titulo": "Pontos do Rio e da Baixada seguem sem energia quatro dias após temporal",
-   "resumo": "Após o temporal de 19/12, pontos da capital e de municípios como Nova Iguaçu, Duque de Caxias e Queimados seguem sem energia. A Light diz ter restabelecido 99% dos clientes afetados até 21/12 e que os casos restantes exigem reparos mais complexos na rede; a Enel não deu prazo para concluir os reparos mais difíceis.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Rio de Janeiro",
-   "uf": "RJ",
-   "cod_ibge": "3304557",
-   "lat": -22.9255,
-   "lon": -43.458,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-19",
-   "indicadores": {
-    "mortes": 1,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-23T17:30:07-03:00",
-   "atualizado_em": "2026-12-31T10:05:07-03:00",
-   "outros_locais": null,
-   "n_fontes": 51,
-   "n_veiculos": 32,
-   "fonte_unica": false,
-   "com_evidencia": 51,
-   "com_texto": 50,
-   "fontes": [
-    {
-     "titulo": "Apagão deixa 37 mil imóveis sem luz em meio a onda de calor no RJ",
-     "veiculo": "SBT News",
-     "url": "https://sbtnews.sbt.com.br/noticia/brasil/apagao-deixa-37-mil-imoveis-sem-luz-em-meio-a-onda-de-calor-no-rj",
-     "publicado_rss": "2026-12-31T12:47:47+00:00",
-     "visto_em": "2026-12-31T10:00:07-03:00",
-     "evidencia": "Mais de 37 mil imóveis continuam sem energia elétrica no estado do Rio de Janeiro nesta quinta-feira (31)."
-    },
-    {
-     "titulo": "Apagão no Rio: milhares passam a virada de ano sem luz sob calor de 40°C",
-     "veiculo": "Plantão Brasil",
-     "url": "https://www.plantaobrasil.net/noticias/172088-apagao-no-rio-milhares-passam-a-virada-de-ano-sem-luz-sob-calor-de-40-c",
-     "publicado_rss": "2026-12-31T12:19:39+00:00",
-     "visto_em": "2026-12-31T09:30:07-03:00",
-     "evidencia": "Na manhã desta quinta-feira, 31 de dezembro, o sistema de monitoramento da Light indicava que 36.277 unidades consumidoras permaneciam desabastecidas."
-    },
-    {
-     "titulo": "Rio de Janeiro corre risco de apagão geral na noite de Réveillon? Entenda",
-     "veiculo": "Alô Alô Bahia",
-     "url": "https://aloalobahia.com/noticias/2026/12/31/rio-de-janeiro-corre-risco-de-apagao-geral-na-noite-de-reveillon-entenda/",
-     "publicado_rss": "2026-12-31T11:40:56+00:00",
-     "visto_em": "2026-12-31T09:00:06-03:00",
-     "evidencia": "Na madrugada desta quinta-feira (31), 36.277 unidades consumidoras estavam sem energia elétrica na capital fluminense, segundo dados do painel de monitoramento da concessionária."
-    },
-    {
-     "titulo": "Rio chega à véspera do Réveillon com 36 mil clientes sem energia elétrica",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/31/rio-chega-a/",
-     "publicado_rss": "2026-12-31T10:43:50+00:00",
-     "visto_em": "2026-12-31T08:00:06-03:00",
-     "evidencia": "Mais de 36 mil unidades consumidoras estavam sem energia elétrica no Rio de Janeiro na madrugada desta quinta-feira (31), último dia de 2026."
-    },
-    {
-     "titulo": "Rio chega à véspera do Ano-Novo com calor de 40°C e milhares de imóveis sem luz",
-     "veiculo": "Tribuna do Sertão",
-     "url": "https://www.tribunadosertao.com.br/rj-em-foco/2026/12/31/1056771-rio-chega-a-vespera-do-ano-novo-com-calor-de-40c-e-milhares-de-imoveis-sem-luz",
-     "publicado_rss": "2026-12-31T10:30:00+00:00",
-     "visto_em": "2026-12-31T07:30:07-03:00",
-     "evidencia": "Ontem, em mais um dia de calor intenso — com os termômetros chegando a 40°C —, mais de 28 mil consumidores de 117 bairros da capital estavam sem luz, a menos de 30 horas da chegada de 2027."
-    },
-    {
-     "titulo": "Rio chega ao último dia do ano sob calor de 40°C e com milhares de imóveis sem luz",
-     "veiculo": "O GLOBO",
-     "url": "https://oglobo.globo.com/rio/noticia/2026/12/31/rio-chega-ao-ultimo-dia-do-ano-sob-calor-de-40c-e-com-milhares-de-imoveis-sem-luz.ghtml",
-     "publicado_rss": "2026-12-31T07:30:00+00:00",
-     "visto_em": "2026-12-31T07:00:05-03:00",
-     "evidencia": "mais de 28 mil consumidores, em 117 bairros da capital, estavam às escuras a menos de 30 horas da chegada de 2027"
-    },
-    {
-     "titulo": "Ipanema lidera falta de luz no Rio antes do réveillon",
-     "veiculo": "Expresso222",
-     "url": "https://expresso222.com.br/expresso-mais/ipanema-falta-luz-rio-vespera-reveillon/",
-     "publicado_rss": "2026-12-30T23:44:39+00:00",
-     "visto_em": "2026-12-30T22:30:06-03:00",
-     "evidencia": "Ipanema liderava a falta de energia no Rio de Janeiro na véspera do réveillon, com 9.184 unidades consumidoras sem luz às 12h desta quarta-feira (30)."
-    },
-    {
-     "titulo": "Apagões no Rio deixam moradores sem luz e água em meio ao calor extremo; Aneel investiga falhas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/30/apagoes-no-rio-deixam-moradores-sem-luz-e-agua-em-meio-ao-calor-extremo-aneel-investiga-falhas.ghtml",
-     "publicado_rss": "2026-12-30T23:56:13+00:00",
-     "visto_em": "2026-12-30T21:00:08-03:00",
-     "evidencia": "Nesta quarta-feira (30), o painel da Light chegou a mostrar mais de 37 mil unidades sem fornecimento de energia na cidade do Rio."
-    },
-    {
-     "titulo": "Às vésperas do Réveillon, milhares de cariocas continuam sem luz",
-     "veiculo": "correiodobrasil.com.br",
-     "url": "https://correiodobrasil.com.br/a/vesperas-reveillon-milhares-cariocas-continuam-luz",
-     "publicado_rss": "2026-12-30T20:54:55+00:00",
-     "visto_em": "2026-12-30T18:00:07-03:00",
-     "evidencia": "Às vésperas do Réveillon de 2027, uma das festas mais marcantes do mundo, mais de 30 mil cariocas permanecem no escuro."
-    },
-    {
-     "titulo": "Fecomércio espera solução para falta de energia no Rio",
-     "veiculo": "Tá No Site",
-     "url": "https://www.portaltanosite.com/noticia/239585/fecomercio-espera-solucao-para-falta-de-energia-no-rio",
-     "publicado_rss": "2026-12-30T17:40:05+00:00",
-     "visto_em": "2026-12-30T15:00:07-03:00",
-     "evidencia": "A Prefeitura do Rio obteve, nessa terça-feira (29), decisão judicial que determina à Light o restabelecimento do fornecimento de energia em unidades municipais de saúde, semáforos, trechos de iluminação pública e imóveis afetados pelas interrupções na cidade."
-    },
-    {
-     "titulo": "Réveillon com luz para uns e apagão para outros! Light instala 100 geradores em Copacabana e Ipanema enquanto milhares seguem sem energia no RJ",
-     "veiculo": "Jornal Destaque Baixada",
-     "url": "https://www.jornaldestaquebaixada.com/2026/12/reveillon-com-luz-para-uns-e-apagao.html",
-     "publicado_rss": "2026-12-30T15:31:00+00:00",
-     "visto_em": "2026-12-30T13:00:06-03:00",
-     "evidencia": "mais de 38 mil clientes seguem sem energia elétrica no estado do Rio de Janeiro nesta terça-feira (29)"
-    },
-    {
-     "titulo": "Justiça aperta o cerco contra a Light após apagão deixar milhares no escuro no Rio",
-     "veiculo": "www.plantaobrasil.net",
-     "url": "https://www.plantaobrasil.net/noticias/171899-justica-aperta-o-cerco-contra-a-light-apos-apagao-deixar-milhares-no-escuro-no-rio",
-     "publicado_rss": "2026-12-30T15:39:41+00:00",
-     "visto_em": "2026-12-30T13:00:06-03:00",
-     "evidencia": "Mais de 37 mil clientes seguem sem energia no Rio de Janeiro."
-    },
-    {
-     "titulo": "Caos no Rio: apagões deixam milhares sem luz há 12 horas",
-     "veiculo": "Radio Shiga",
-     "url": "https://wp.radioshiga.com/2026/12/caos-no-rio-apagoes-deixam-milhares-sem-luz-ha-12-horas/",
-     "publicado_rss": "2026-12-30T13:08:46+00:00",
-     "visto_em": "2026-12-30T10:30:07-03:00",
-     "evidencia": "O Rio de Janeiro vive um cenário de caos com apagões que, em plena onda de calor após o Natal, deixam dezenas de milhares de pessoas sem luz há mais de 12 horas"
-    },
-    {
-     "titulo": "Calor extremo, apagões e falta d'água colocam Brasil em alerta na virada do ano",
-     "veiculo": "bra1.com.br",
-     "url": "https://www.bra1.com.br/geral/id-763290/calor_extremo_apagoes_e_falta_d_agua_colocam_brasil_em_alerta_na_virada_do_ano",
-     "publicado_rss": "2026-12-30T11:40:14+00:00",
-     "visto_em": "2026-12-30T10:00:06-03:00",
-     "evidencia": "Desde a semana passada, milhões de cariocas enfrentam falhas no fornecimento de luz."
-    },
-    {
-     "titulo": "Clima extremo coloca Brasil em alerta próximo da virada de ano",
-     "veiculo": "Notícias ao Minuto Brasil",
-     "url": "https://www.noticiasaominuto.com.br/brasil/2440277/clima-extremo-coloca-brasil-em-alerta-proximo-da-virada-de-ano",
-     "publicado_rss": "2026-12-30T11:16:28+00:00",
-     "visto_em": "2026-12-30T08:30:08-03:00",
-     "evidencia": "Desde a semana passada, milhões de cariocas enfrentam falhas no fornecimento de luz."
-    },
-    {
-     "titulo": "Apagão no Rio expõe falhas no planejamento da Light, dizem especialistas",
-     "veiculo": "Tribuna do Sertão",
-     "url": "https://www.tribunadosertao.com.br/rj-em-foco/2026/12/30/1055883-apagao-no-rio-expoe-falhas-no-planejamento-da-light-dizem-especialistas",
-     "publicado_rss": "2026-12-30T10:30:00+00:00",
-     "visto_em": "2026-12-30T07:30:07-03:00",
-     "evidencia": "o apagão que atinge milhares de clientes no Rio nesta semana"
-    },
-    {
-     "titulo": "Fim do ano vira um tormento no Rio de Janeiro, com falta de luz e calor escaldante",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/jornal-nacional/video/fim-do-ano-vira-um-tormento-no-rio-de-janeiro-com-falta-de-luz-e-calor-escaldante-15371457.ghtml",
-     "publicado_rss": "2026-12-30T01:23:12+00:00",
-     "visto_em": "2026-12-30T07:00:06-03:00",
-     "evidencia": "Fim do ano vira um tormento no Rio de Janeiro, com falta de luz e calor escaldante"
-    },
-    {
-     "titulo": "Comissão de Defesa do Consumidor da CMRJ cobra light por apagão no Rio:renovou a concessão por 30 anos e não tem plano de contingência?",
-     "veiculo": "Ultima Hora Online",
-     "url": "https://www.ultimahoraonline.com.br/noticia/comissao-de-defesa-do-consumidor-da-cmrj-cobra-light-por-apagao-no-riorenovou-a-concessao-por-30-anos-e-nao-tem-plano-de-contingencia",
-     "publicado_rss": "2026-12-30T05:00:44+00:00",
-     "visto_em": "2026-12-30T07:00:06-03:00",
-     "evidencia": "cerca de 36.748 unidades estão sem energia na Capital"
-    },
-    {
-     "titulo": "Apagão no Rio: Especialistas dizem que planejamento da Light foi inadequado",
-     "veiculo": "O GLOBO",
-     "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/apagao-no-rio-especialistas-dizem-que-planejamento-da-light-foi-inadequado.ghtml",
-     "publicado_rss": "2026-12-30T07:30:00+00:00",
-     "visto_em": "2026-12-30T07:00:06-03:00",
-     "evidencia": "Especialistas ouvidos pelo GLOBO sobre o apagão que atinge milhares de clientes na cidade nesta semana apontam falhas no planejamento da Light para enfrentar efeitos da onda de calor provocada pelo Super El Niño."
-    },
-    {
-     "titulo": "Apagão afeta mais de 38 mil clientes no Rio de Janeiro",
-     "veiculo": "Correio Braziliense",
-     "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7561044-apagao-afeta-mais-de-38-mil-clientes-no-rio-de-janeiro.html",
-     "publicado_rss": "2026-12-30T06:55:00+00:00",
-     "visto_em": "2026-12-30T07:00:06-03:00",
-     "evidencia": "Milhares de moradores do Rio de Janeiro seguiram sem energia, ontem, em meio à onda de calor que atinge o país."
-    },
-    {
-     "titulo": "Apagão no Rio: energia volta no Leme, mas 73 bairros seguem afetados",
-     "veiculo": "Correio do Povo Penedo",
-     "url": "https://correiodopovo-al.com.br/noticia/2026/12/30/apagao-no-rio-energia-volta-no-leme-mas-73-bairros-seguem-afetados",
-     "publicado_rss": "2026-12-30T06:21:04+00:00",
-     "visto_em": "2026-12-30T07:00:06-03:00",
-     "evidencia": "O monitoramento da Light ainda apontava ocorrências em pelo menos 73 bairros da cidade."
-    },
-    {
-     "titulo": "Clima extremo coloca Brasil em alerta com falta de luz, regiões sem água e cheias no RS",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/clima-extremo-brasil-em-alerta.ghtml",
-     "publicado_rss": "2026-12-30T00:08:14+00:00",
-     "visto_em": "2026-12-29T21:30:08-03:00",
-     "evidencia": "Desde a semana passada, milhões de cariocas têm enfrentado muito calor e passado bastante sufoco por causa de problemas no fornecimento de energia elétrica."
-    },
-    {
-     "titulo": "Apagão atinge 26 mil imóveis no Rio em meio à onda de calor; Justiça cobra retomada do serviço",
-     "veiculo": "Tribuna do Sertão",
-     "url": "https://www.tribunadosertao.com.br/geral/2026/12/29/1055771-apagao-atinge-26-mil-imoveis-no-rio-em-meio-a-onda-de-calor-justica-cobra-retomada-do-servico",
-     "publicado_rss": "2026-12-30T00:19:00+00:00",
-     "visto_em": "2026-12-29T21:30:08-03:00",
-     "evidencia": "A falta de energia afeta diversas regiões do Rio de Janeiro, incluindo bairros turísticos como Ipanema, Leme e Copacabana, onde a interrupção do serviço ultrapassou 48 horas."
-    },
-    {
-     "titulo": "Energia volta no Leme, mas pelo menos 61 bairros ainda seguem sem luz nos últimos dias do ano",
-     "veiculo": "O GLOBO",
-     "url": "https://oglobo.globo.com/rio/noticia/2026/12/29/energia-volta-no-leme-mas-pelo-menos-61-bairros-ainda-seguem-sem-luz-nos-ultimos-dias-do-ano.ghtml",
-     "publicado_rss": "2026-12-29T22:42:12+00:00",
-     "visto_em": "2026-12-29T21:30:08-03:00",
-     "evidencia": "Apesar da retomada no bairro, a crise no fornecimento ainda afetava mais de 24 mil clientes na capital, segundo balanço divulgado da própria Light, com a maior concentração de ocorrências na Zona Sul."
-    },
-    {
-     "titulo": "Light admite que não se preparou para o calor extremo que deixou milhares sem luz no Rio",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/29/light-admite-falha-preparacao-calor/",
-     "publicado_rss": "2026-12-29T22:34:11+00:00",
-     "visto_em": "2026-12-29T21:00:08-03:00",
-     "evidencia": "O Rio chegou a registrar mais de 38 mil unidades consumidoras sem eletricidade na manhã desta terça-feira (29)."
-    },
-    {
-     "titulo": "Rio de Janeiro sofre com apagão e Light confirma sobrecarga",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/29/cidade-do-rio-vive-mais-um-dia-sem-luz-light-admite-falha/",
-     "publicado_rss": "2026-12-29T23:17:14+00:00",
-     "visto_em": "2026-12-29T20:30:06-03:00",
-     "evidencia": "A cidade do Rio de Janeiro permanece com ao menos 26 mil unidades sem energia elétrica"
-    },
-    {
-     "titulo": "Moradores da Praça Seca protestam contra falta de água e luz no Rio",
-     "veiculo": "www.bra1.com.br",
-     "url": "https://www.bra1.com.br/geral/id-762445/moradores_da_praca_seca_protestam_contra_falta_de_agua_e_luz_no_rio",
-     "publicado_rss": "2026-12-29T22:00:51+00:00",
-     "visto_em": "2026-12-29T19:30:07-03:00",
-     "evidencia": "Eles afirmam que passaram o Natal sem luz e que os picos são constantes desde o último dia 23 de dezembro, o que tem causado problemas como a queima de eletrodomésticos."
-    },
-    {
-     "titulo": "Após ter luz restabelecida, Ipanema sofre novo apagão e 9 mil clientes ficam sem energia",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/apos-ter-luz-restabelecida-ipanema-sofre-novo-apagao.ghtml",
-     "publicado_rss": "2026-12-29T21:19:58+00:00",
-     "visto_em": "2026-12-29T19:30:07-03:00",
-     "evidencia": "Cerca de 9 mil clientes voltaram a ficar sem luz em Ipanema, na Zona Sul do Rio, no fim da tarde desta terça-feira (29)."
-    },
-    {
-     "titulo": "Apagão no Rio: Vereadora Alana Passos aciona o MP contra a Light",
-     "veiculo": "Pleno.News",
-     "url": "https://pleno.news/brasil/cidades/apagao-no-rio-vereadora-alana-passos-aciona-o-mp-contra-a-light.html",
-     "publicado_rss": "2026-12-29T18:01:00+00:00",
-     "visto_em": "2026-12-29T16:00:07-03:00",
-     "evidencia": "Às 9h08 desta terça-feira (29), o painel da Light apontava 38.680 clientes sem energia na cidade do Rio."
-    },
-    {
-     "titulo": "Comissão de Defesa do Consumidor da Câmara do Rio cobra explicações da Light após apagões que deixaram mais de 44 mil sem luz",
-     "veiculo": "Tempo Real",
-     "url": "https://temporealrj.com/comissao-consumidor-camara-rio-cobra-light-apagoes/",
-     "publicado_rss": "2026-12-29T18:00:59+00:00",
-     "visto_em": "2026-12-29T16:00:07-03:00",
-     "evidencia": "Na noite do dia 24, mais de 44 mil residências ficaram sem energia."
-    },
-    {
-     "titulo": "Acredite se quiser: Plano da Light define 43 mil sem luz como normalidade",
-     "veiculo": "Diário Carioca",
-     "url": "https://www.diariocarioca.com/2026/12/29/brasil/plano-light-normalidade-apagao/",
-     "publicado_rss": "2026-12-29T18:50:38+00:00",
-     "visto_em": "2026-12-29T16:00:07-03:00",
-     "evidencia": "Mais de 36 mil unidades consumidoras estavam sem energia no início da tarde desta terça-feira."
-    },
-    {
-     "titulo": "Mais de 38 mil clientes seguem sem luz após onda de calor agravar apagão no Rio",
-     "veiculo": "Itamaraju Notícias",
-     "url": "https://itamarajunoticias.com.br/editorial/entretenimento/rio-onda-de-calor-agrava-apagao-e-mais-de-38-mil-clientes-seguem-sem-luz/",
-     "publicado_rss": "2026-12-29T16:33:28+00:00",
-     "visto_em": "2026-12-29T14:00:06-03:00",
-     "evidencia": "Rio de Janeiro tinha mais de 38 mil clientes da Light sem energia elétrica na manhã de terça-feira (29/12), durante uma onda de calor."
-    },
-    {
-     "titulo": "Rio: onda de calor agrava apagão e mais de 38 mil clientes seguem sem luz",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/rio-onda-de-calor-agrava-apagao-e-mais-de-38-mil-clientes-seguem-sem-luz",
-     "publicado_rss": "2026-12-29T16:18:00+00:00",
-     "visto_em": "2026-12-29T13:30:07-03:00",
-     "evidencia": "Mais de 38 mil clientes da Light estavam sem energia elétrica no Rio de Janeiro na manhã desta terça-feira (29/12), em meio à forte onda de calor que atinge o país."
-    },
-    {
-     "titulo": "Apagão deixa milhares sem luz no Rio às vésperas do Réveillon",
-     "veiculo": "LSM Notícias",
-     "url": "https://lsmnoticias.com.br/cidades/rio-de-janeiro/noticias-de-rio-de-janeiro/apagao-atinge-bairros-do-rio-e-deixa-milhares-de-moradores-sem-energia/",
-     "publicado_rss": "2026-12-29T14:02:24+00:00",
-     "visto_em": "2026-12-29T11:30:06-03:00",
-     "evidencia": "Segundo dados do painel de ocorrências da Light, aproximadamente 38,5 mil clientes estavam sem energia elétrica na manhã desta terça-feira."
-    },
-    {
-     "titulo": "Rio tem mais de 37 mil clientes sem luz nesta terça-feira; pelo menos mil estão há pelo menos 48 horas sem energia",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/rio-falta-luz-terca.ghtml",
-     "publicado_rss": "2026-12-29T10:43:15+00:00",
-     "visto_em": "2026-12-29T10:30:08-03:00",
-     "evidencia": "A cidade do Rio de Janeiro começou a manhã desta terça-feira (29) com 38.509 clientes sem energia elétrica, segundo dados do painel de ocorrências da Light."
-    },
-    {
-     "titulo": "Em meio ao calor extremo, Rio de Janeiro tem mais de 47 mil clientes sem luz nesta terça-feira",
-     "veiculo": "Terra",
-     "url": "https://www.terra.com.br/noticias/brasil/cidades/em-meio-ao-calor-extremo-rio-de-janeiro-tem-mais-de-47-mil-clientes-sem-luz-nesta-terca-feira,7a42de147dae6a0786be92a0b4b76183eifwcz05.html",
-     "publicado_rss": "2026-12-29T12:55:00+00:00",
-     "visto_em": "2026-12-29T10:00:06-03:00",
-     "evidencia": "O Estado do Rio de Janeiro já registra 47.846 clientes sem energia elétrica nesta terça-feira, 29, de acordo com o painel de ocorrências da Light."
-    },
-    {
-     "titulo": "Light diz que ocorrências ficam 140% acima da média com calor no Rio",
-     "veiculo": "PIRANOT",
-     "url": "https://www.piranot.com.br/2026/12/28/noticias/brasil/apagao-rio-light-35-mil-imoveis/",
-     "publicado_rss": "2026-12-29T02:36:00+00:00",
-     "visto_em": "2026-12-29T07:00:08-03:00",
-     "evidencia": "O apagão que acompanha a onda de calor deixava 35.175 imóveis sem luz na capital do Rio na noite de segunda-feira (28), segundo o painel da Light, e o número ainda muda."
-    },
-    {
-     "titulo": "Cariocas Enfrentam Falta De Luz E água Durante Onda De Calor Extremo",
-     "veiculo": "Portal & TV Gurupi",
-     "url": "https://portalgurupi.com.br/cariocas-enfrentam-falta-de-luz-e-agua-durante-onda-de-calor-extremo/",
-     "publicado_rss": "2026-12-29T06:01:59+00:00",
-     "visto_em": "2026-12-29T07:00:08-03:00",
-     "evidencia": "Os cariocas estão vivenciando falta de energia elétrica e interrupções no fornecimento de água enquanto a cidade atravessa uma das ondas de calor mais intensas dos últimos anos."
-    },
-    {
-     "titulo": "Um ano depois, apagão se repete em Copacabana; no 10º andar, idosa de 97 anos enfrenta calor sem ventilação no Leme",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/um-ano-depois-falta-de-energia-se-repete-em-copacabana-no-10o-andar-idosa-de-97-anos-enfrenta-calor-sem-ventilacao-no-leme.ghtml",
-     "publicado_rss": "2026-12-29T03:00:00+00:00",
-     "visto_em": "2026-12-29T07:00:08-03:00",
-     "evidencia": "Até as 21h, eram cerca de 46 mil pontos sem fornecimento."
-    },
-    {
-     "titulo": "Onda de calor provoca apagão para 48 mil pessoas no Rio",
-     "veiculo": "primeira página sc",
-     "url": "https://www.primeirapaginasc.com/em-meio-a-onda-de-calor-42-mil-pessoas-ficam-sem-energia-eletrica-no-rio/",
-     "publicado_rss": "2026-12-29T05:19:52+00:00",
-     "visto_em": "2026-12-29T07:00:08-03:00",
-     "evidencia": "Até o período da noite desta segunda-feira (28/12), cerca de 48 mil pessoas enfrentavam o desabastecimento em diferentes regiões do estado do Rio de Janeiro, sendo a capital a área com o maior volume de ocorrências registradas."
-    },
-    {
-     "titulo": "Crise energética no Rio: moradores sofrem com apagão prolongado sob calor escaldante",
-     "veiculo": "www.plantaobrasil.net",
-     "url": "https://www.plantaobrasil.net/noticias/171373-crise-energetica-no-rio-moradores-sofrem-com-apagao-prolongado-sob-calor-escaldante",
-     "publicado_rss": "2026-12-27T16:44:34+00:00",
-     "visto_em": "2026-12-27T14:00:07-03:00",
-     "evidencia": "Pelo quinto dia seguido, uma parcela significativa da população enfrenta a falta de energia elétrica em meio a uma onda de calor que mantém a cidade sob alerta máximo."
-    },
-    {
-     "titulo": "Milhares de cariocas sofrem quinto dia de calor extremo sem energia",
-     "veiculo": "Impacto News",
-     "url": "https://www.impactonews.com.br/noticia/65807/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia",
-     "publicado_rss": "2026-12-27T16:07:04+00:00",
-     "visto_em": "2026-12-27T13:30:06-03:00",
-     "evidencia": "Segundo o painel de ocorrências da concessionária Light, 25.799 unidades consumidoras de energia estavam sem o fornecimento às 11h37 deste domingo (27) na capital"
-    },
-    {
-     "titulo": "Após Natal sem luz e calor extremo, Justiça manda Light restabelecer energia no Rio em 24 horas",
-     "veiculo": "Diário do Rio",
-     "url": "https://diariodorio.com/rio-de-janeiro/2026/12/26/apos-natal-sem-luz-e-calor-extremo-justica-manda-light-restabelecer-energia-no-rio-em-24-horas.html",
-     "publicado_rss": "2026-12-26T15:40:00+00:00",
-     "visto_em": "2026-12-26T13:00:05-03:00",
-     "evidencia": "Na manhã deste sábado (26/12), cerca de 11 mil imóveis ainda estavam sem energia elétrica em toda a área de concessão da Light, segundo o painel de ocorrências da empresa."
-    },
-    {
-     "titulo": "Justiça manda restabelecer energia a consumidores no Rio",
-     "veiculo": "Impacto News",
-     "url": "https://www.impactonews.com.br/noticia/65791/justica-manda-restabelecer-energia-a-consumidores-no-rio",
-     "publicado_rss": "2026-12-26T14:18:04+00:00",
-     "visto_em": "2026-12-26T11:30:07-03:00",
-     "evidencia": "Na manhã de sexta-feira, 22.074 consumidores ainda estavam sem o serviço na capital."
-    },
-    {
-     "titulo": "Falta de luz e água atinge o Rio durante o Natal",
-     "veiculo": "Diário Carioca",
-     "url": "https://www.diariocarioca.com/2026/12/25/brasil/falta-de-agua-e-luz-no-rio-durante-o-natal/",
-     "publicado_rss": "2026-12-25T22:59:33+00:00",
-     "visto_em": "2026-12-25T20:30:07-03:00",
-     "evidencia": "Um prédio residencial situado no Centro completou sete dias ininterruptos com torneiras secas nesta sexta-feira (25), após o corte iniciado na última sexta-feira (18)."
-    },
-    {
-     "titulo": "Rio tem Natal sem água e luz em meio a calor extremo nível 5",
-     "veiculo": "bra1.com.br",
-     "url": "https://www.bra1.com.br/geral/id-759425/rio_tem_natal_sem_agua_e_luz_em_meio_a_calor_extremo_nivel_5",
-     "publicado_rss": "2026-12-25T18:32:11+00:00",
-     "visto_em": "2026-12-25T16:00:09-03:00",
-     "evidencia": "Moradores do Rio de Janeiro e da Região Metropolitana passaram o Natal com falta de água e de energia elétrica."
-    },
-    {
-     "titulo": "Moradores do Rio e da Região Metropolitana enfrentam falta de água e luz no Natal",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/sudeste/rj/moradores-do-rio-e-da-regiao-metropolitana-enfrentam-falta-de-agua-e-luz-no-natal/",
-     "publicado_rss": "2026-12-25T17:46:05+00:00",
-     "visto_em": "2026-12-25T15:00:07-03:00",
-     "evidencia": "No Catete, moradores relataram que as falhas atingem casas, prédios e comércios de várias ruas do bairro há pelo menos 2 semanas."
-    },
-    {
-     "titulo": "Falta de água e luz afeta moradores do Rio e da Região Metropolitana durante o Natal",
-     "veiculo": "Diário do Rio",
-     "url": "https://diariodorio.com/rio-de-janeiro/2026/12/25/falta-de-agua-e-luz-afeta-moradores-do-rio-e-da-regiao-metropolitana-durante-o-natal.html",
-     "publicado_rss": "2026-12-25T17:11:27+00:00",
-     "visto_em": "2026-12-25T14:30:06-03:00",
-     "evidencia": "Já em Niterói, moradores de um condomínio no Centro completam uma semana sem água nesta sexta-feira (25)."
-    },
-    {
-     "titulo": "Falta de água e energia afeta moradores do RJ no Natal em meio à onda de calor nível 5",
-     "veiculo": "Jovem Pan",
-     "url": "https://jovempan.com.br/brasil/falta-de-agua-e-energia-afeta-moradores-do-rj-no-natal-em-meio-a-onda-de-calor-nivel-5/",
-     "publicado_rss": "2026-12-25T16:05:07+00:00",
-     "visto_em": "2026-12-25T13:30:08-03:00",
-     "evidencia": "Os problemas afetaram as celebrações de fim de ano e obrigaram famílias a recorrer à compra de água mineral, à contratação de carros-pipa e à mudança dos locais previstos para as confraternizações."
-    },
-    {
-     "titulo": "Rio tem 41 mil imóveis sem luz sob calor extremo",
-     "veiculo": "Correio do Povo Penedo",
-     "url": "https://correiodopovo-al.com.br/noticia/2026/12/25/rio-tem-41-mil-imoveis-sem-luz-sob-calor-extremo",
-     "publicado_rss": "2026-12-25T06:46:03+00:00",
-     "visto_em": "2026-12-25T07:00:08-03:00",
-     "evidencia": "Mais de 41 mil unidades consumidoras amanheceram sem energia elétrica no Rio de Janeiro na véspera de Natal, enquanto a capital enfrentava uma onda de calor extremo."
-    },
-    {
-     "titulo": "Rio e região metropolitana têm pontos sem energia há quatro dias, em pleno calor de nível 4",
-     "veiculo": "PIRANOT",
-     "url": "https://www.piranot.com.br/2026/12/23/noticias/brasil/rio-regiao-metropolitana-pontos-sem-energia/",
-     "publicado_rss": "2026-12-23T20:26:00+00:00",
-     "visto_em": "2026-12-23T17:30:07-03:00",
-     "evidencia": "A rede foi danificada pelo temporal de sábado (19), que derrubou árvores e postes."
-    }
-   ]
-  },
-  {
-   "id": "c0ecb1bb9853",
-   "secao": "agua_barragens",
-   "tipo_evento": "barragem",
-   "titulo": "Justiça cobra medidas sobre barragem sob risco em assentamento de Sidrolândia (MS)",
-   "resumo": "A Justiça Federal deu cinco dias ao Incra e ao Imasul para esclarecerem a situação de três barragens do Assentamento Eldorado II, em Sidrolândia, após chuvas intensas. A barragem nº 4 é alvo de alertas da Defesa Civil, e o município deve reforçar o monitoramento e comunicar qualquer agravamento ou necessidade de evacuação.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Sidrolândia",
-   "uf": "MS",
-   "cod_ibge": "5007901",
-   "lat": -21.0939,
-   "lon": -54.9421,
-   "localizacao": "município",
-   "corpo_hidrico": "barragem nº 4 do Assentamento Eldorado II",
-   "data_evento": "2026-12-31",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": true,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-31T07:30:07-03:00",
-   "atualizado_em": "2026-12-31T10:04:23-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Juiz dá prazo de cinco dias para Incra e Imasul explicarem situação de barragens no Eldorado II",
-     "veiculo": "Região News",
-     "url": "https://www.regiaonews.com.br/sidrolandia-ms/juiz-da-prazo-de-cinco-dias-para-incra-e-imasul-explicarem-situacao-de-barragens-no-eldorado-ii",
-     "publicado_rss": "2026-12-31T12:24:00+00:00",
-     "visto_em": "2026-12-31T10:00:07-03:00",
-     "evidencia": "A maior preocupação envolve a barragem nº 4, que já motivou alertas da Defesa Civil de Sidrolândia."
-    },
-    {
-     "titulo": "Com as chuvas, Justiça cobra medidas para barragem sob risco há 7 anos",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/meio-ambiente/com-as-chuvas-justica-cobra-medidas-para-barragem-sob-risco-ha-7-anos",
-     "publicado_rss": "2026-12-31T10:24:00+00:00",
-     "visto_em": "2026-12-31T09:00:06-03:00",
-     "evidencia": "A preocupação envolve principalmente a barragem nº 4, cuja situação motivou alertas da Defesa Civil de Sidrolândia."
-    },
-    {
-     "titulo": "Com chuvas intensas, Justiça cobra medidas sobre barragem sob risco há 7 anos",
-     "veiculo": "Campo Grande News",
-     "url": "https://www.campograndenews.com.br/meio-ambiente/com-chuvas-intensas-justica-cobra-medidas-sobre-barragem-sob-risco-ha-7-anos",
-     "publicado_rss": "2026-12-31T10:20:00+00:00",
-     "visto_em": "2026-12-31T07:30:07-03:00",
-     "evidencia": "A preocupação envolve principalmente a barragem nº 4, cuja situação motivou alertas da Defesa Civil de Sidrolândia."
-    }
-   ]
-  },
-  {
-   "id": "1997af2065b4",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cheia do Rio Amambai destrói cabeceira de ponte da BR-487 em Itaquiraí (MS)",
-   "resumo": "A BR-487, no km 42,6 em Itaquiraí, está totalmente interditada desde 15/12, quando a correnteza da cheia do Rio Amambai destruiu a cabeceira da ponte. O Dnit informa que o projeto de reparo ainda não foi elaborado e não há previsão de liberação, o que impede a passagem de moradores de sítios, fazendas e assentamentos.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Itaquiraí",
-   "uf": "MS",
-   "cod_ibge": "5004601",
-   "lat": -23.3416,
-   "lon": -54.1192,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Amambai",
-   "data_evento": "2026-12-15",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-31T10:00:07-03:00",
-   "atualizado_em": "2026-12-31T10:03:47-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Estrada levada pela chuva não tem previsão de conserto",
-     "veiculo": "Correio do Estado",
-     "url": "https://correiodoestado.com.br/cidades/2026/12/31/estrada-levada-pela-chuva-nao-tem-previsao-de-conserto.html",
-     "publicado_rss": "2026-12-31T12:30:00+00:00",
-     "visto_em": "2026-12-31T10:00:07-03:00",
-     "evidencia": "a força da correnteza destruiu a cabeceira de uma das pontes após a cheia do Rio Amambai"
-    }
-   ]
-  },
-  {
    "id": "7223bb1499d8",
    "secao": "desastres",
    "tipo_evento": "outro",
@@ -24613,14 +24211,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-22T17:30:07-03:00",
-   "atualizado_em": "2026-12-31T10:03:33-03:00",
+   "atualizado_em": "2026-12-31T10:33:33-03:00",
    "outros_locais": [],
-   "n_fontes": 113,
+   "n_fontes": 114,
    "n_veiculos": 27,
    "fonte_unica": false,
-   "com_evidencia": 111,
-   "com_texto": 112,
+   "com_evidencia": 112,
+   "com_texto": 113,
    "fontes": [
+    {
+     "titulo": "Conselho Tutelar visita abrigos de Alegrete e verifica condições de atendimento às crianças e adolescentes atingidos pela enchente",
+     "veiculo": "Portal Alegrete Tudo",
+     "url": "https://www.alegretetudo.com.br/conselho-tutelar-visita-abrigos-de-alegrete-e-verifica-condicoes-de-atendimento-as-criancas-e-adolescentes-atingidos-pela-enchente/",
+     "publicado_rss": "2026-12-31T13:11:18+00:00",
+     "visto_em": "2026-12-31T10:30:08-03:00",
+     "evidencia": "Conforme o último boletim da Defesa Civil utilizado para este levantamento, Alegrete contabilizava 71 famílias desabrigadas, totalizando 230 pessoas que precisaram deixar suas residências e estão recebendo acolhimento."
+    },
     {
      "titulo": "Acesso pela Borges de Medeiros será liberado ao meio-dia deste dia 31 de dezembro",
      "veiculo": "Portal Alegrete Tudo",
@@ -25524,6 +25130,563 @@
      "publicado_rss": "2026-12-22T20:15:24+00:00",
      "visto_em": "2026-12-22T17:30:07-03:00",
      "evidencia": "mais de 300 residências foram destelhadas"
+    }
+   ]
+  },
+  {
+   "id": "b3ae110e2c10",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "energia",
+   "titulo": "Pontos do Rio e da Baixada seguem sem energia quatro dias após temporal",
+   "resumo": "Após o temporal de 19/12, pontos da capital e de municípios como Nova Iguaçu, Duque de Caxias e Queimados seguem sem energia. A Light diz ter restabelecido 99% dos clientes afetados até 21/12 e que os casos restantes exigem reparos mais complexos na rede; a Enel não deu prazo para concluir os reparos mais difíceis.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Rio de Janeiro",
+   "uf": "RJ",
+   "cod_ibge": "3304557",
+   "lat": -22.9255,
+   "lon": -43.458,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-19",
+   "indicadores": {
+    "mortes": 1,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-23T17:30:07-03:00",
+   "atualizado_em": "2026-12-31T10:05:07-03:00",
+   "outros_locais": null,
+   "n_fontes": 51,
+   "n_veiculos": 32,
+   "fonte_unica": false,
+   "com_evidencia": 51,
+   "com_texto": 50,
+   "fontes": [
+    {
+     "titulo": "Apagão deixa 37 mil imóveis sem luz em meio a onda de calor no RJ",
+     "veiculo": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/apagao-deixa-37-mil-imoveis-sem-luz-em-meio-a-onda-de-calor-no-rj",
+     "publicado_rss": "2026-12-31T12:47:47+00:00",
+     "visto_em": "2026-12-31T10:00:07-03:00",
+     "evidencia": "Mais de 37 mil imóveis continuam sem energia elétrica no estado do Rio de Janeiro nesta quinta-feira (31)."
+    },
+    {
+     "titulo": "Apagão no Rio: milhares passam a virada de ano sem luz sob calor de 40°C",
+     "veiculo": "Plantão Brasil",
+     "url": "https://www.plantaobrasil.net/noticias/172088-apagao-no-rio-milhares-passam-a-virada-de-ano-sem-luz-sob-calor-de-40-c",
+     "publicado_rss": "2026-12-31T12:19:39+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "Na manhã desta quinta-feira, 31 de dezembro, o sistema de monitoramento da Light indicava que 36.277 unidades consumidoras permaneciam desabastecidas."
+    },
+    {
+     "titulo": "Rio de Janeiro corre risco de apagão geral na noite de Réveillon? Entenda",
+     "veiculo": "Alô Alô Bahia",
+     "url": "https://aloalobahia.com/noticias/2026/12/31/rio-de-janeiro-corre-risco-de-apagao-geral-na-noite-de-reveillon-entenda/",
+     "publicado_rss": "2026-12-31T11:40:56+00:00",
+     "visto_em": "2026-12-31T09:00:06-03:00",
+     "evidencia": "Na madrugada desta quinta-feira (31), 36.277 unidades consumidoras estavam sem energia elétrica na capital fluminense, segundo dados do painel de monitoramento da concessionária."
+    },
+    {
+     "titulo": "Rio chega à véspera do Réveillon com 36 mil clientes sem energia elétrica",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/31/rio-chega-a/",
+     "publicado_rss": "2026-12-31T10:43:50+00:00",
+     "visto_em": "2026-12-31T08:00:06-03:00",
+     "evidencia": "Mais de 36 mil unidades consumidoras estavam sem energia elétrica no Rio de Janeiro na madrugada desta quinta-feira (31), último dia de 2026."
+    },
+    {
+     "titulo": "Rio chega à véspera do Ano-Novo com calor de 40°C e milhares de imóveis sem luz",
+     "veiculo": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/rj-em-foco/2026/12/31/1056771-rio-chega-a-vespera-do-ano-novo-com-calor-de-40c-e-milhares-de-imoveis-sem-luz",
+     "publicado_rss": "2026-12-31T10:30:00+00:00",
+     "visto_em": "2026-12-31T07:30:07-03:00",
+     "evidencia": "Ontem, em mais um dia de calor intenso — com os termômetros chegando a 40°C —, mais de 28 mil consumidores de 117 bairros da capital estavam sem luz, a menos de 30 horas da chegada de 2027."
+    },
+    {
+     "titulo": "Rio chega ao último dia do ano sob calor de 40°C e com milhares de imóveis sem luz",
+     "veiculo": "O GLOBO",
+     "url": "https://oglobo.globo.com/rio/noticia/2026/12/31/rio-chega-ao-ultimo-dia-do-ano-sob-calor-de-40c-e-com-milhares-de-imoveis-sem-luz.ghtml",
+     "publicado_rss": "2026-12-31T07:30:00+00:00",
+     "visto_em": "2026-12-31T07:00:05-03:00",
+     "evidencia": "mais de 28 mil consumidores, em 117 bairros da capital, estavam às escuras a menos de 30 horas da chegada de 2027"
+    },
+    {
+     "titulo": "Ipanema lidera falta de luz no Rio antes do réveillon",
+     "veiculo": "Expresso222",
+     "url": "https://expresso222.com.br/expresso-mais/ipanema-falta-luz-rio-vespera-reveillon/",
+     "publicado_rss": "2026-12-30T23:44:39+00:00",
+     "visto_em": "2026-12-30T22:30:06-03:00",
+     "evidencia": "Ipanema liderava a falta de energia no Rio de Janeiro na véspera do réveillon, com 9.184 unidades consumidoras sem luz às 12h desta quarta-feira (30)."
+    },
+    {
+     "titulo": "Apagões no Rio deixam moradores sem luz e água em meio ao calor extremo; Aneel investiga falhas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/30/apagoes-no-rio-deixam-moradores-sem-luz-e-agua-em-meio-ao-calor-extremo-aneel-investiga-falhas.ghtml",
+     "publicado_rss": "2026-12-30T23:56:13+00:00",
+     "visto_em": "2026-12-30T21:00:08-03:00",
+     "evidencia": "Nesta quarta-feira (30), o painel da Light chegou a mostrar mais de 37 mil unidades sem fornecimento de energia na cidade do Rio."
+    },
+    {
+     "titulo": "Às vésperas do Réveillon, milhares de cariocas continuam sem luz",
+     "veiculo": "correiodobrasil.com.br",
+     "url": "https://correiodobrasil.com.br/a/vesperas-reveillon-milhares-cariocas-continuam-luz",
+     "publicado_rss": "2026-12-30T20:54:55+00:00",
+     "visto_em": "2026-12-30T18:00:07-03:00",
+     "evidencia": "Às vésperas do Réveillon de 2027, uma das festas mais marcantes do mundo, mais de 30 mil cariocas permanecem no escuro."
+    },
+    {
+     "titulo": "Fecomércio espera solução para falta de energia no Rio",
+     "veiculo": "Tá No Site",
+     "url": "https://www.portaltanosite.com/noticia/239585/fecomercio-espera-solucao-para-falta-de-energia-no-rio",
+     "publicado_rss": "2026-12-30T17:40:05+00:00",
+     "visto_em": "2026-12-30T15:00:07-03:00",
+     "evidencia": "A Prefeitura do Rio obteve, nessa terça-feira (29), decisão judicial que determina à Light o restabelecimento do fornecimento de energia em unidades municipais de saúde, semáforos, trechos de iluminação pública e imóveis afetados pelas interrupções na cidade."
+    },
+    {
+     "titulo": "Réveillon com luz para uns e apagão para outros! Light instala 100 geradores em Copacabana e Ipanema enquanto milhares seguem sem energia no RJ",
+     "veiculo": "Jornal Destaque Baixada",
+     "url": "https://www.jornaldestaquebaixada.com/2026/12/reveillon-com-luz-para-uns-e-apagao.html",
+     "publicado_rss": "2026-12-30T15:31:00+00:00",
+     "visto_em": "2026-12-30T13:00:06-03:00",
+     "evidencia": "mais de 38 mil clientes seguem sem energia elétrica no estado do Rio de Janeiro nesta terça-feira (29)"
+    },
+    {
+     "titulo": "Justiça aperta o cerco contra a Light após apagão deixar milhares no escuro no Rio",
+     "veiculo": "www.plantaobrasil.net",
+     "url": "https://www.plantaobrasil.net/noticias/171899-justica-aperta-o-cerco-contra-a-light-apos-apagao-deixar-milhares-no-escuro-no-rio",
+     "publicado_rss": "2026-12-30T15:39:41+00:00",
+     "visto_em": "2026-12-30T13:00:06-03:00",
+     "evidencia": "Mais de 37 mil clientes seguem sem energia no Rio de Janeiro."
+    },
+    {
+     "titulo": "Caos no Rio: apagões deixam milhares sem luz há 12 horas",
+     "veiculo": "Radio Shiga",
+     "url": "https://wp.radioshiga.com/2026/12/caos-no-rio-apagoes-deixam-milhares-sem-luz-ha-12-horas/",
+     "publicado_rss": "2026-12-30T13:08:46+00:00",
+     "visto_em": "2026-12-30T10:30:07-03:00",
+     "evidencia": "O Rio de Janeiro vive um cenário de caos com apagões que, em plena onda de calor após o Natal, deixam dezenas de milhares de pessoas sem luz há mais de 12 horas"
+    },
+    {
+     "titulo": "Calor extremo, apagões e falta d'água colocam Brasil em alerta na virada do ano",
+     "veiculo": "bra1.com.br",
+     "url": "https://www.bra1.com.br/geral/id-763290/calor_extremo_apagoes_e_falta_d_agua_colocam_brasil_em_alerta_na_virada_do_ano",
+     "publicado_rss": "2026-12-30T11:40:14+00:00",
+     "visto_em": "2026-12-30T10:00:06-03:00",
+     "evidencia": "Desde a semana passada, milhões de cariocas enfrentam falhas no fornecimento de luz."
+    },
+    {
+     "titulo": "Clima extremo coloca Brasil em alerta próximo da virada de ano",
+     "veiculo": "Notícias ao Minuto Brasil",
+     "url": "https://www.noticiasaominuto.com.br/brasil/2440277/clima-extremo-coloca-brasil-em-alerta-proximo-da-virada-de-ano",
+     "publicado_rss": "2026-12-30T11:16:28+00:00",
+     "visto_em": "2026-12-30T08:30:08-03:00",
+     "evidencia": "Desde a semana passada, milhões de cariocas enfrentam falhas no fornecimento de luz."
+    },
+    {
+     "titulo": "Apagão no Rio expõe falhas no planejamento da Light, dizem especialistas",
+     "veiculo": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/rj-em-foco/2026/12/30/1055883-apagao-no-rio-expoe-falhas-no-planejamento-da-light-dizem-especialistas",
+     "publicado_rss": "2026-12-30T10:30:00+00:00",
+     "visto_em": "2026-12-30T07:30:07-03:00",
+     "evidencia": "o apagão que atinge milhares de clientes no Rio nesta semana"
+    },
+    {
+     "titulo": "Fim do ano vira um tormento no Rio de Janeiro, com falta de luz e calor escaldante",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/jornal-nacional/video/fim-do-ano-vira-um-tormento-no-rio-de-janeiro-com-falta-de-luz-e-calor-escaldante-15371457.ghtml",
+     "publicado_rss": "2026-12-30T01:23:12+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "Fim do ano vira um tormento no Rio de Janeiro, com falta de luz e calor escaldante"
+    },
+    {
+     "titulo": "Comissão de Defesa do Consumidor da CMRJ cobra light por apagão no Rio:renovou a concessão por 30 anos e não tem plano de contingência?",
+     "veiculo": "Ultima Hora Online",
+     "url": "https://www.ultimahoraonline.com.br/noticia/comissao-de-defesa-do-consumidor-da-cmrj-cobra-light-por-apagao-no-riorenovou-a-concessao-por-30-anos-e-nao-tem-plano-de-contingencia",
+     "publicado_rss": "2026-12-30T05:00:44+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "cerca de 36.748 unidades estão sem energia na Capital"
+    },
+    {
+     "titulo": "Apagão no Rio: Especialistas dizem que planejamento da Light foi inadequado",
+     "veiculo": "O GLOBO",
+     "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/apagao-no-rio-especialistas-dizem-que-planejamento-da-light-foi-inadequado.ghtml",
+     "publicado_rss": "2026-12-30T07:30:00+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "Especialistas ouvidos pelo GLOBO sobre o apagão que atinge milhares de clientes na cidade nesta semana apontam falhas no planejamento da Light para enfrentar efeitos da onda de calor provocada pelo Super El Niño."
+    },
+    {
+     "titulo": "Apagão afeta mais de 38 mil clientes no Rio de Janeiro",
+     "veiculo": "Correio Braziliense",
+     "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7561044-apagao-afeta-mais-de-38-mil-clientes-no-rio-de-janeiro.html",
+     "publicado_rss": "2026-12-30T06:55:00+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "Milhares de moradores do Rio de Janeiro seguiram sem energia, ontem, em meio à onda de calor que atinge o país."
+    },
+    {
+     "titulo": "Apagão no Rio: energia volta no Leme, mas 73 bairros seguem afetados",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovo-al.com.br/noticia/2026/12/30/apagao-no-rio-energia-volta-no-leme-mas-73-bairros-seguem-afetados",
+     "publicado_rss": "2026-12-30T06:21:04+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "O monitoramento da Light ainda apontava ocorrências em pelo menos 73 bairros da cidade."
+    },
+    {
+     "titulo": "Clima extremo coloca Brasil em alerta com falta de luz, regiões sem água e cheias no RS",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/clima-extremo-brasil-em-alerta.ghtml",
+     "publicado_rss": "2026-12-30T00:08:14+00:00",
+     "visto_em": "2026-12-29T21:30:08-03:00",
+     "evidencia": "Desde a semana passada, milhões de cariocas têm enfrentado muito calor e passado bastante sufoco por causa de problemas no fornecimento de energia elétrica."
+    },
+    {
+     "titulo": "Apagão atinge 26 mil imóveis no Rio em meio à onda de calor; Justiça cobra retomada do serviço",
+     "veiculo": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/geral/2026/12/29/1055771-apagao-atinge-26-mil-imoveis-no-rio-em-meio-a-onda-de-calor-justica-cobra-retomada-do-servico",
+     "publicado_rss": "2026-12-30T00:19:00+00:00",
+     "visto_em": "2026-12-29T21:30:08-03:00",
+     "evidencia": "A falta de energia afeta diversas regiões do Rio de Janeiro, incluindo bairros turísticos como Ipanema, Leme e Copacabana, onde a interrupção do serviço ultrapassou 48 horas."
+    },
+    {
+     "titulo": "Energia volta no Leme, mas pelo menos 61 bairros ainda seguem sem luz nos últimos dias do ano",
+     "veiculo": "O GLOBO",
+     "url": "https://oglobo.globo.com/rio/noticia/2026/12/29/energia-volta-no-leme-mas-pelo-menos-61-bairros-ainda-seguem-sem-luz-nos-ultimos-dias-do-ano.ghtml",
+     "publicado_rss": "2026-12-29T22:42:12+00:00",
+     "visto_em": "2026-12-29T21:30:08-03:00",
+     "evidencia": "Apesar da retomada no bairro, a crise no fornecimento ainda afetava mais de 24 mil clientes na capital, segundo balanço divulgado da própria Light, com a maior concentração de ocorrências na Zona Sul."
+    },
+    {
+     "titulo": "Light admite que não se preparou para o calor extremo que deixou milhares sem luz no Rio",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/29/light-admite-falha-preparacao-calor/",
+     "publicado_rss": "2026-12-29T22:34:11+00:00",
+     "visto_em": "2026-12-29T21:00:08-03:00",
+     "evidencia": "O Rio chegou a registrar mais de 38 mil unidades consumidoras sem eletricidade na manhã desta terça-feira (29)."
+    },
+    {
+     "titulo": "Rio de Janeiro sofre com apagão e Light confirma sobrecarga",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/29/cidade-do-rio-vive-mais-um-dia-sem-luz-light-admite-falha/",
+     "publicado_rss": "2026-12-29T23:17:14+00:00",
+     "visto_em": "2026-12-29T20:30:06-03:00",
+     "evidencia": "A cidade do Rio de Janeiro permanece com ao menos 26 mil unidades sem energia elétrica"
+    },
+    {
+     "titulo": "Moradores da Praça Seca protestam contra falta de água e luz no Rio",
+     "veiculo": "www.bra1.com.br",
+     "url": "https://www.bra1.com.br/geral/id-762445/moradores_da_praca_seca_protestam_contra_falta_de_agua_e_luz_no_rio",
+     "publicado_rss": "2026-12-29T22:00:51+00:00",
+     "visto_em": "2026-12-29T19:30:07-03:00",
+     "evidencia": "Eles afirmam que passaram o Natal sem luz e que os picos são constantes desde o último dia 23 de dezembro, o que tem causado problemas como a queima de eletrodomésticos."
+    },
+    {
+     "titulo": "Após ter luz restabelecida, Ipanema sofre novo apagão e 9 mil clientes ficam sem energia",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/apos-ter-luz-restabelecida-ipanema-sofre-novo-apagao.ghtml",
+     "publicado_rss": "2026-12-29T21:19:58+00:00",
+     "visto_em": "2026-12-29T19:30:07-03:00",
+     "evidencia": "Cerca de 9 mil clientes voltaram a ficar sem luz em Ipanema, na Zona Sul do Rio, no fim da tarde desta terça-feira (29)."
+    },
+    {
+     "titulo": "Apagão no Rio: Vereadora Alana Passos aciona o MP contra a Light",
+     "veiculo": "Pleno.News",
+     "url": "https://pleno.news/brasil/cidades/apagao-no-rio-vereadora-alana-passos-aciona-o-mp-contra-a-light.html",
+     "publicado_rss": "2026-12-29T18:01:00+00:00",
+     "visto_em": "2026-12-29T16:00:07-03:00",
+     "evidencia": "Às 9h08 desta terça-feira (29), o painel da Light apontava 38.680 clientes sem energia na cidade do Rio."
+    },
+    {
+     "titulo": "Comissão de Defesa do Consumidor da Câmara do Rio cobra explicações da Light após apagões que deixaram mais de 44 mil sem luz",
+     "veiculo": "Tempo Real",
+     "url": "https://temporealrj.com/comissao-consumidor-camara-rio-cobra-light-apagoes/",
+     "publicado_rss": "2026-12-29T18:00:59+00:00",
+     "visto_em": "2026-12-29T16:00:07-03:00",
+     "evidencia": "Na noite do dia 24, mais de 44 mil residências ficaram sem energia."
+    },
+    {
+     "titulo": "Acredite se quiser: Plano da Light define 43 mil sem luz como normalidade",
+     "veiculo": "Diário Carioca",
+     "url": "https://www.diariocarioca.com/2026/12/29/brasil/plano-light-normalidade-apagao/",
+     "publicado_rss": "2026-12-29T18:50:38+00:00",
+     "visto_em": "2026-12-29T16:00:07-03:00",
+     "evidencia": "Mais de 36 mil unidades consumidoras estavam sem energia no início da tarde desta terça-feira."
+    },
+    {
+     "titulo": "Mais de 38 mil clientes seguem sem luz após onda de calor agravar apagão no Rio",
+     "veiculo": "Itamaraju Notícias",
+     "url": "https://itamarajunoticias.com.br/editorial/entretenimento/rio-onda-de-calor-agrava-apagao-e-mais-de-38-mil-clientes-seguem-sem-luz/",
+     "publicado_rss": "2026-12-29T16:33:28+00:00",
+     "visto_em": "2026-12-29T14:00:06-03:00",
+     "evidencia": "Rio de Janeiro tinha mais de 38 mil clientes da Light sem energia elétrica na manhã de terça-feira (29/12), durante uma onda de calor."
+    },
+    {
+     "titulo": "Rio: onda de calor agrava apagão e mais de 38 mil clientes seguem sem luz",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/rio-onda-de-calor-agrava-apagao-e-mais-de-38-mil-clientes-seguem-sem-luz",
+     "publicado_rss": "2026-12-29T16:18:00+00:00",
+     "visto_em": "2026-12-29T13:30:07-03:00",
+     "evidencia": "Mais de 38 mil clientes da Light estavam sem energia elétrica no Rio de Janeiro na manhã desta terça-feira (29/12), em meio à forte onda de calor que atinge o país."
+    },
+    {
+     "titulo": "Apagão deixa milhares sem luz no Rio às vésperas do Réveillon",
+     "veiculo": "LSM Notícias",
+     "url": "https://lsmnoticias.com.br/cidades/rio-de-janeiro/noticias-de-rio-de-janeiro/apagao-atinge-bairros-do-rio-e-deixa-milhares-de-moradores-sem-energia/",
+     "publicado_rss": "2026-12-29T14:02:24+00:00",
+     "visto_em": "2026-12-29T11:30:06-03:00",
+     "evidencia": "Segundo dados do painel de ocorrências da Light, aproximadamente 38,5 mil clientes estavam sem energia elétrica na manhã desta terça-feira."
+    },
+    {
+     "titulo": "Rio tem mais de 37 mil clientes sem luz nesta terça-feira; pelo menos mil estão há pelo menos 48 horas sem energia",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/rio-falta-luz-terca.ghtml",
+     "publicado_rss": "2026-12-29T10:43:15+00:00",
+     "visto_em": "2026-12-29T10:30:08-03:00",
+     "evidencia": "A cidade do Rio de Janeiro começou a manhã desta terça-feira (29) com 38.509 clientes sem energia elétrica, segundo dados do painel de ocorrências da Light."
+    },
+    {
+     "titulo": "Em meio ao calor extremo, Rio de Janeiro tem mais de 47 mil clientes sem luz nesta terça-feira",
+     "veiculo": "Terra",
+     "url": "https://www.terra.com.br/noticias/brasil/cidades/em-meio-ao-calor-extremo-rio-de-janeiro-tem-mais-de-47-mil-clientes-sem-luz-nesta-terca-feira,7a42de147dae6a0786be92a0b4b76183eifwcz05.html",
+     "publicado_rss": "2026-12-29T12:55:00+00:00",
+     "visto_em": "2026-12-29T10:00:06-03:00",
+     "evidencia": "O Estado do Rio de Janeiro já registra 47.846 clientes sem energia elétrica nesta terça-feira, 29, de acordo com o painel de ocorrências da Light."
+    },
+    {
+     "titulo": "Light diz que ocorrências ficam 140% acima da média com calor no Rio",
+     "veiculo": "PIRANOT",
+     "url": "https://www.piranot.com.br/2026/12/28/noticias/brasil/apagao-rio-light-35-mil-imoveis/",
+     "publicado_rss": "2026-12-29T02:36:00+00:00",
+     "visto_em": "2026-12-29T07:00:08-03:00",
+     "evidencia": "O apagão que acompanha a onda de calor deixava 35.175 imóveis sem luz na capital do Rio na noite de segunda-feira (28), segundo o painel da Light, e o número ainda muda."
+    },
+    {
+     "titulo": "Cariocas Enfrentam Falta De Luz E água Durante Onda De Calor Extremo",
+     "veiculo": "Portal & TV Gurupi",
+     "url": "https://portalgurupi.com.br/cariocas-enfrentam-falta-de-luz-e-agua-durante-onda-de-calor-extremo/",
+     "publicado_rss": "2026-12-29T06:01:59+00:00",
+     "visto_em": "2026-12-29T07:00:08-03:00",
+     "evidencia": "Os cariocas estão vivenciando falta de energia elétrica e interrupções no fornecimento de água enquanto a cidade atravessa uma das ondas de calor mais intensas dos últimos anos."
+    },
+    {
+     "titulo": "Um ano depois, apagão se repete em Copacabana; no 10º andar, idosa de 97 anos enfrenta calor sem ventilação no Leme",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/um-ano-depois-falta-de-energia-se-repete-em-copacabana-no-10o-andar-idosa-de-97-anos-enfrenta-calor-sem-ventilacao-no-leme.ghtml",
+     "publicado_rss": "2026-12-29T03:00:00+00:00",
+     "visto_em": "2026-12-29T07:00:08-03:00",
+     "evidencia": "Até as 21h, eram cerca de 46 mil pontos sem fornecimento."
+    },
+    {
+     "titulo": "Onda de calor provoca apagão para 48 mil pessoas no Rio",
+     "veiculo": "primeira página sc",
+     "url": "https://www.primeirapaginasc.com/em-meio-a-onda-de-calor-42-mil-pessoas-ficam-sem-energia-eletrica-no-rio/",
+     "publicado_rss": "2026-12-29T05:19:52+00:00",
+     "visto_em": "2026-12-29T07:00:08-03:00",
+     "evidencia": "Até o período da noite desta segunda-feira (28/12), cerca de 48 mil pessoas enfrentavam o desabastecimento em diferentes regiões do estado do Rio de Janeiro, sendo a capital a área com o maior volume de ocorrências registradas."
+    },
+    {
+     "titulo": "Crise energética no Rio: moradores sofrem com apagão prolongado sob calor escaldante",
+     "veiculo": "www.plantaobrasil.net",
+     "url": "https://www.plantaobrasil.net/noticias/171373-crise-energetica-no-rio-moradores-sofrem-com-apagao-prolongado-sob-calor-escaldante",
+     "publicado_rss": "2026-12-27T16:44:34+00:00",
+     "visto_em": "2026-12-27T14:00:07-03:00",
+     "evidencia": "Pelo quinto dia seguido, uma parcela significativa da população enfrenta a falta de energia elétrica em meio a uma onda de calor que mantém a cidade sob alerta máximo."
+    },
+    {
+     "titulo": "Milhares de cariocas sofrem quinto dia de calor extremo sem energia",
+     "veiculo": "Impacto News",
+     "url": "https://www.impactonews.com.br/noticia/65807/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia",
+     "publicado_rss": "2026-12-27T16:07:04+00:00",
+     "visto_em": "2026-12-27T13:30:06-03:00",
+     "evidencia": "Segundo o painel de ocorrências da concessionária Light, 25.799 unidades consumidoras de energia estavam sem o fornecimento às 11h37 deste domingo (27) na capital"
+    },
+    {
+     "titulo": "Após Natal sem luz e calor extremo, Justiça manda Light restabelecer energia no Rio em 24 horas",
+     "veiculo": "Diário do Rio",
+     "url": "https://diariodorio.com/rio-de-janeiro/2026/12/26/apos-natal-sem-luz-e-calor-extremo-justica-manda-light-restabelecer-energia-no-rio-em-24-horas.html",
+     "publicado_rss": "2026-12-26T15:40:00+00:00",
+     "visto_em": "2026-12-26T13:00:05-03:00",
+     "evidencia": "Na manhã deste sábado (26/12), cerca de 11 mil imóveis ainda estavam sem energia elétrica em toda a área de concessão da Light, segundo o painel de ocorrências da empresa."
+    },
+    {
+     "titulo": "Justiça manda restabelecer energia a consumidores no Rio",
+     "veiculo": "Impacto News",
+     "url": "https://www.impactonews.com.br/noticia/65791/justica-manda-restabelecer-energia-a-consumidores-no-rio",
+     "publicado_rss": "2026-12-26T14:18:04+00:00",
+     "visto_em": "2026-12-26T11:30:07-03:00",
+     "evidencia": "Na manhã de sexta-feira, 22.074 consumidores ainda estavam sem o serviço na capital."
+    },
+    {
+     "titulo": "Falta de luz e água atinge o Rio durante o Natal",
+     "veiculo": "Diário Carioca",
+     "url": "https://www.diariocarioca.com/2026/12/25/brasil/falta-de-agua-e-luz-no-rio-durante-o-natal/",
+     "publicado_rss": "2026-12-25T22:59:33+00:00",
+     "visto_em": "2026-12-25T20:30:07-03:00",
+     "evidencia": "Um prédio residencial situado no Centro completou sete dias ininterruptos com torneiras secas nesta sexta-feira (25), após o corte iniciado na última sexta-feira (18)."
+    },
+    {
+     "titulo": "Rio tem Natal sem água e luz em meio a calor extremo nível 5",
+     "veiculo": "bra1.com.br",
+     "url": "https://www.bra1.com.br/geral/id-759425/rio_tem_natal_sem_agua_e_luz_em_meio_a_calor_extremo_nivel_5",
+     "publicado_rss": "2026-12-25T18:32:11+00:00",
+     "visto_em": "2026-12-25T16:00:09-03:00",
+     "evidencia": "Moradores do Rio de Janeiro e da Região Metropolitana passaram o Natal com falta de água e de energia elétrica."
+    },
+    {
+     "titulo": "Moradores do Rio e da Região Metropolitana enfrentam falta de água e luz no Natal",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/rj/moradores-do-rio-e-da-regiao-metropolitana-enfrentam-falta-de-agua-e-luz-no-natal/",
+     "publicado_rss": "2026-12-25T17:46:05+00:00",
+     "visto_em": "2026-12-25T15:00:07-03:00",
+     "evidencia": "No Catete, moradores relataram que as falhas atingem casas, prédios e comércios de várias ruas do bairro há pelo menos 2 semanas."
+    },
+    {
+     "titulo": "Falta de água e luz afeta moradores do Rio e da Região Metropolitana durante o Natal",
+     "veiculo": "Diário do Rio",
+     "url": "https://diariodorio.com/rio-de-janeiro/2026/12/25/falta-de-agua-e-luz-afeta-moradores-do-rio-e-da-regiao-metropolitana-durante-o-natal.html",
+     "publicado_rss": "2026-12-25T17:11:27+00:00",
+     "visto_em": "2026-12-25T14:30:06-03:00",
+     "evidencia": "Já em Niterói, moradores de um condomínio no Centro completam uma semana sem água nesta sexta-feira (25)."
+    },
+    {
+     "titulo": "Falta de água e energia afeta moradores do RJ no Natal em meio à onda de calor nível 5",
+     "veiculo": "Jovem Pan",
+     "url": "https://jovempan.com.br/brasil/falta-de-agua-e-energia-afeta-moradores-do-rj-no-natal-em-meio-a-onda-de-calor-nivel-5/",
+     "publicado_rss": "2026-12-25T16:05:07+00:00",
+     "visto_em": "2026-12-25T13:30:08-03:00",
+     "evidencia": "Os problemas afetaram as celebrações de fim de ano e obrigaram famílias a recorrer à compra de água mineral, à contratação de carros-pipa e à mudança dos locais previstos para as confraternizações."
+    },
+    {
+     "titulo": "Rio tem 41 mil imóveis sem luz sob calor extremo",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovo-al.com.br/noticia/2026/12/25/rio-tem-41-mil-imoveis-sem-luz-sob-calor-extremo",
+     "publicado_rss": "2026-12-25T06:46:03+00:00",
+     "visto_em": "2026-12-25T07:00:08-03:00",
+     "evidencia": "Mais de 41 mil unidades consumidoras amanheceram sem energia elétrica no Rio de Janeiro na véspera de Natal, enquanto a capital enfrentava uma onda de calor extremo."
+    },
+    {
+     "titulo": "Rio e região metropolitana têm pontos sem energia há quatro dias, em pleno calor de nível 4",
+     "veiculo": "PIRANOT",
+     "url": "https://www.piranot.com.br/2026/12/23/noticias/brasil/rio-regiao-metropolitana-pontos-sem-energia/",
+     "publicado_rss": "2026-12-23T20:26:00+00:00",
+     "visto_em": "2026-12-23T17:30:07-03:00",
+     "evidencia": "A rede foi danificada pelo temporal de sábado (19), que derrubou árvores e postes."
+    }
+   ]
+  },
+  {
+   "id": "c0ecb1bb9853",
+   "secao": "agua_barragens",
+   "tipo_evento": "barragem",
+   "titulo": "Justiça cobra medidas sobre barragem sob risco em assentamento de Sidrolândia (MS)",
+   "resumo": "A Justiça Federal deu cinco dias ao Incra e ao Imasul para esclarecerem a situação de três barragens do Assentamento Eldorado II, em Sidrolândia, após chuvas intensas. A barragem nº 4 é alvo de alertas da Defesa Civil, e o município deve reforçar o monitoramento e comunicar qualquer agravamento ou necessidade de evacuação.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Sidrolândia",
+   "uf": "MS",
+   "cod_ibge": "5007901",
+   "lat": -21.0939,
+   "lon": -54.9421,
+   "localizacao": "município",
+   "corpo_hidrico": "barragem nº 4 do Assentamento Eldorado II",
+   "data_evento": "2026-12-31",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": true,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "risco_localizado"
+   },
+   "primeiro_visto_em": "2026-12-31T07:30:07-03:00",
+   "atualizado_em": "2026-12-31T10:04:23-03:00",
+   "outros_locais": null,
+   "n_fontes": 3,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
+   "fontes": [
+    {
+     "titulo": "Juiz dá prazo de cinco dias para Incra e Imasul explicarem situação de barragens no Eldorado II",
+     "veiculo": "Região News",
+     "url": "https://www.regiaonews.com.br/sidrolandia-ms/juiz-da-prazo-de-cinco-dias-para-incra-e-imasul-explicarem-situacao-de-barragens-no-eldorado-ii",
+     "publicado_rss": "2026-12-31T12:24:00+00:00",
+     "visto_em": "2026-12-31T10:00:07-03:00",
+     "evidencia": "A maior preocupação envolve a barragem nº 4, que já motivou alertas da Defesa Civil de Sidrolândia."
+    },
+    {
+     "titulo": "Com as chuvas, Justiça cobra medidas para barragem sob risco há 7 anos",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/meio-ambiente/com-as-chuvas-justica-cobra-medidas-para-barragem-sob-risco-ha-7-anos",
+     "publicado_rss": "2026-12-31T10:24:00+00:00",
+     "visto_em": "2026-12-31T09:00:06-03:00",
+     "evidencia": "A preocupação envolve principalmente a barragem nº 4, cuja situação motivou alertas da Defesa Civil de Sidrolândia."
+    },
+    {
+     "titulo": "Com chuvas intensas, Justiça cobra medidas sobre barragem sob risco há 7 anos",
+     "veiculo": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/meio-ambiente/com-chuvas-intensas-justica-cobra-medidas-sobre-barragem-sob-risco-ha-7-anos",
+     "publicado_rss": "2026-12-31T10:20:00+00:00",
+     "visto_em": "2026-12-31T07:30:07-03:00",
+     "evidencia": "A preocupação envolve principalmente a barragem nº 4, cuja situação motivou alertas da Defesa Civil de Sidrolândia."
+    }
+   ]
+  },
+  {
+   "id": "1997af2065b4",
+   "secao": "agua_barragens",
+   "tipo_evento": "cheia_inundacao",
+   "titulo": "Cheia do Rio Amambai destrói cabeceira de ponte da BR-487 em Itaquiraí (MS)",
+   "resumo": "A BR-487, no km 42,6 em Itaquiraí, está totalmente interditada desde 15/12, quando a correnteza da cheia do Rio Amambai destruiu a cabeceira da ponte. O Dnit informa que o projeto de reparo ainda não foi elaborado e não há previsão de liberação, o que impede a passagem de moradores de sítios, fazendas e assentamentos.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Itaquiraí",
+   "uf": "MS",
+   "cod_ibge": "5004601",
+   "lat": -23.3416,
+   "lon": -54.1192,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Amambai",
+   "data_evento": "2026-12-15",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-31T10:00:07-03:00",
+   "atualizado_em": "2026-12-31T10:03:47-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Estrada levada pela chuva não tem previsão de conserto",
+     "veiculo": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/31/estrada-levada-pela-chuva-nao-tem-previsao-de-conserto.html",
+     "publicado_rss": "2026-12-31T12:30:00+00:00",
+     "visto_em": "2026-12-31T10:00:07-03:00",
+     "evidencia": "a força da correnteza destruiu a cabeceira de uma das pontes após a cheia do Rio Amambai"
     }
    ]
   },
@@ -27378,59 +27541,38 @@
      "evidencia": "Pernambuco chega à última semana de 2026 com 32 reservatórios em situação de colapso e outros 18 em condições de pré-colapso ou alerta"
     }
    ]
-  },
-  {
-   "id": "9694e7fd1c14",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Rio Brilhante tem maior enchente da história em condomínio de pesca de Itaporã (MS)",
-   "resumo": "As chuvas de fim de ano causaram a maior enchente já vista no Rio Brilhante, no condomínio de pesca Buriti, distrito de Santa Terezinha, em Itaporã. A água entrou nas casas e o rio já baixou cerca de 1,5 a 2 metros, segundo relato em vídeo.",
-   "gravidade": 3,
-   "urgencia": "acompanhamento",
-   "municipio": "Itaporã",
-   "uf": "MS",
-   "cod_ibge": "5004502",
-   "lat": -22.0054,
-   "lon": -54.8735,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Brilhante",
-   "data_evento": null,
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-28T10:00:06-03:00",
-   "atualizado_em": "2026-12-28T10:04:16-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Marcas na parede atualizam maior enchente em condomínio de pesca em Itaporã",
-     "veiculo": "msnews.com.br",
-     "url": "https://www.msnews.com.br/noticia/175627/marcas-na-parede-atualizam-maior-enchente-em-condom-iacute-nio-de-pesca-em-itapor-atilde",
-     "publicado_rss": "2026-12-28T11:39:00+00:00",
-     "visto_em": "2026-12-28T10:00:06-03:00",
-     "evidencia": "são a prova de que as chuvas deste fim de ano causaram a maior enchente na região."
-    }
-   ]
   }
  ],
  "ana": {
   "nome": "ANA na mídia",
   "dias": 7,
   "itens": [
+   {
+    "data": "2026-12-31T13:25:48+00:00",
+    "titulo": "Retrospectiva 2026: crimes chocantes, eleições, perdas e destaques que marcaram o Acre",
+    "resumo": "A ANA declarou situação crítica de escassez quantitativa nos rios Acre, Iaco, Purus e Juruá, com validade até fevereiro de 2027.",
+    "fontes": [
+     {
+      "titulo": "Retrospectiva 2026: crimes chocantes, eleições, perdas e destaques que marcaram o Acre",
+      "veiculo": "ContilNet Notícias",
+      "url": "https://contilnetnoticias.com.br/noticia/retrospectiva-2026-crimes-chocantes-eleicoes-perdas-e-destaques-que-marcaram-o-acre/",
+      "visto_em": "2026-12-31T10:30:08-03:00"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-31T13:00:00+00:00",
+    "titulo": "El Niño tem 81% de chance de permanecer forte ou muito forte até março de 2027 e preocupa Nordeste",
+    "resumo": "A ANA participou do boletim climático, divulgado com Inmet e Inpe, que projeta 81% de chance de El Niño forte ou muito forte até março de 2027.",
+    "fontes": [
+     {
+      "titulo": "El Niño tem 81% de chance de permanecer forte ou muito forte até março de 2027 e preocupa Nordeste",
+      "veiculo": "Pernambuco Notícias",
+      "url": "https://pernambuconoticias.com.br/el-nino-tem-81-de-chance-de-permanecer-forte-ou-muito-forte-ate-marco-de-2027-e-preocupa-nordeste/",
+      "visto_em": "2026-12-31T10:30:08-03:00"
+     }
+    ]
+   },
    {
     "data": "2026-12-31T12:51:53+00:00",
     "titulo": "Rio Quaraí volta a ultrapassar cota de inundação e mais de 1,1 mil pessoas estão fora de casa",
@@ -28118,19 +28260,6 @@
       "veiculo": "portalgurupi.com.br",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN2NHQ3ZqLTNyQWdtN0ZGbzhaTVB0U25vSTFyZG1yTDNZLTVuZlpSOEp6LW9xSWJZMG40U05VZFZFbWdncm1FMzlhTUh2OE5qLU1hcHJKZzZoN296RG9CS1NsRnFObi13SGRNZllncjl4SFB3TTZiaGxFLTNiMlN2bVItZE01VFJhVExMUDNUUjlkZloxMmc?oc=5",
       "visto_em": "2026-12-24T16:00:08-03:00"
-     }
-    ]
-   },
-   {
-    "data": "2026-12-24T13:18:26+00:00",
-    "titulo": "Rio Juruá volta a subir e chega a 7,12 metros em Cruzeiro do Sul",
-    "resumo": "A ANA monitora o Rio Juruá, cujo nível atingiu 7,12 metros em Cruzeiro do Sul, com registro de 4,2 milímetros de chuva e vazão de 660 metros cúbicos por segundo.",
-    "fontes": [
-     {
-      "titulo": "Rio Juruá volta a subir e chega a 7,12 metros em Cruzeiro do Sul",
-      "veiculo": "Ecos da Notícia",
-      "url": "https://ecosdanoticia.net/2026/12/rio-jurua-volta-a-subir-e-chega-a-712-metros-em-cruzeiro-do-sul/",
-      "visto_em": "2026-12-24T11:30:07-03:00"
      }
     ]
    }
@@ -30031,46 +30160,46 @@
   ]
  },
  "contagem": {
-  "publicados": 192,
+  "publicados": 194,
   "em_acompanhamento": 25,
-  "aguardando": 37
+  "aguardando": 34
  },
  "rodada": {
-  "ultima_rodada": "2026-12-31T10:00:07-03:00",
+  "ultima_rodada": "2026-12-31T10:30:08-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 108,
-   "itens_unicos": 90,
+   "itens_brutos": 119,
+   "itens_unicos": 97,
    "completa": true,
-   "novos": 28,
+   "novos": 25,
    "descartes_filtro": 4
   },
   "triagem": {
    "executada": true,
-   "na_fila": 28,
-   "passaram_passo1": 18,
-   "lidas_passo2": 18,
-   "eventos_extraidos": 15,
-   "eventos_decididos": 3,
-   "fora_do_lote": 0,
-   "espera_lote_s": 179,
+   "na_fila": 25,
+   "passaram_passo1": 15,
+   "lidas_passo2": 15,
+   "eventos_extraidos": 11,
+   "eventos_decididos": 8,
+   "fora_do_lote": 3,
+   "espera_lote_s": 160,
    "pendentes": 0,
-   "ana_na_midia": 1,
+   "ana_na_midia": 2,
    "caso": 0,
-   "custo_rodada_usd": 0.028597,
-   "chamadas": 24,
+   "custo_rodada_usd": 0.073892,
+   "chamadas": 25,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.010847,
-    "claude-sonnet-5-5": 0.01775
+    "claude-haiku-5-5": 0.009493,
+    "claude-sonnet-5-5": 0.064399
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.2382,
-  "mes_usd": 29.3346,
+  "hoje_usd": 0.3121,
+  "mes_usd": 29.4085,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
