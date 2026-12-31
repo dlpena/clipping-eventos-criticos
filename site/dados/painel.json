@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T22:07:59-03:00",
+ "gerado_em": "2026-12-30T22:37:48-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,53 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "cdc9d3bddc94",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Vendavais deixam dois mortos e 1,16 milhão de unidades sem luz no RS",
+   "resumo": "Vendavais com rajadas de até 134 km/h em 30/12 mataram duas mulheres, em Gaurama e Cachoeira do Sul, e causaram apagão que deixou 1,16 milhão de unidades consumidoras sem energia no RS. Em Caxias do Sul, a falta de energia comprometeu o bombeamento de água das barragens e ameaça o abastecimento em mais de 90% do município.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Gaurama",
+   "uf": "RS",
+   "cod_ibge": "4308706",
+   "lat": -27.5987,
+   "lon": -52.1155,
+   "localizacao": "município",
+   "corpo_hidrico": "Barragem do Capané",
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 2,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T22:30:06-03:00",
+   "atualizado_em": "2026-12-30T22:33:18-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Vendavais de até 134 km/h causam mortes e blecaute no RS",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/30/vendavais-de-134-km-h-varrem-estado-causam-mortes-e-deixam-milhoes-sem-luz/",
+     "publicado_rss": "2026-12-31T00:32:19+00:00",
+     "visto_em": "2026-12-30T22:30:06-03:00",
+     "evidencia": "As fatalidades foram registradas nos municípios de Gaurama e Cachoeira do Sul."
+    }
+   ]
+  },
   {
    "id": "a371b5cab038",
    "secao": "desastres",
@@ -7549,6 +7596,110 @@
    ]
   },
   {
+   "id": "e1329d856563",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Rompimento de adutora da Sanepar causa falta de água em Curitiba e Fazenda Rio Grande (PR)",
+   "resumo": "Adutora rompida entre os reservatórios Campo do Santana, em Curitiba, e Fazenda Rio Grande deixa moradores sem água, com reparo desde a tarde de 29/12. A Sanepar prevê normalização gradual até a manhã de quinta-feira (31) e usará caminhões-pipa em hospitais e postos de saúde.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Curitiba",
+   "uf": "PR",
+   "cod_ibge": "4106902",
+   "lat": -25.4779,
+   "lon": -49.2882,
+   "localizacao": "município",
+   "corpo_hidrico": "adutora Campo do Santana - Fazenda Rio Grande",
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-29T19:00:08-03:00",
+   "atualizado_em": "2026-12-30T22:37:48-03:00",
+   "outros_locais": [
+    "Fazenda Rio Grande"
+   ],
+   "n_fontes": 2,
+   "n_veiculos": 2,
+   "fonte_unica": false,
+   "com_evidencia": 2,
+   "com_texto": 2,
+   "fontes": [
+    {
+     "titulo": "Adutora rompe de novo e corta água em Fazenda Rio Grande até dia 31",
+     "veiculo": "Blog do Esmael",
+     "url": "https://www.esmaelmorais.com.br/adutora-rompe-fazenda-rio-grande-sem-agua-31-dezembro/",
+     "publicado_rss": "2026-12-31T01:03:21+00:00",
+     "visto_em": "2026-12-30T22:30:06-03:00",
+     "evidencia": "Uma adutora que leva água de Curitiba a Fazenda Rio Grande rompeu, e parte da cidade da Região Metropolitana pode chegar à véspera do Ano-Novo com a torneira seca."
+    },
+    {
+     "titulo": "Adutora rompe e moradores da RMC podem ficar sem água até o Réveillon",
+     "veiculo": "Tribuna do Paraná",
+     "url": "https://www.tribunapr.com.br/noticias/parana/adutora-rompe-e-moradores-da-rmc-podem-ficar-sem-agua-ate-o-reveillon/",
+     "publicado_rss": "2026-12-29T21:39:00+00:00",
+     "visto_em": "2026-12-29T19:00:08-03:00",
+     "evidencia": "A Companhia de Saneamento do Paraná (Sanepar) trabalha no conserto de uma adutora rompida entre os dois municípios"
+    }
+   ]
+  },
+  {
+   "id": "5b0e166e4b55",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de energia compromete abastecimento de água em mais de 90% de Caxias do Sul (RS)",
+   "resumo": "O Samae informou que a interrupção de energia nas estações de bombeamento das barragens do Faxinal, Maestra e Marrecas, e em outras unidades, compromete o abastecimento em mais de 90% da cidade. A RGE trabalhava para restabelecer a energia, e a distribuição deve normalizar aos poucos conforme as bombas voltarem a operar.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Caxias do Sul",
+   "uf": "RS",
+   "cod_ibge": "4305108",
+   "lat": -29.1022,
+   "lon": -51.0237,
+   "localizacao": "município",
+   "corpo_hidrico": "barragens do Faxinal, Maestra e Marrecas",
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T22:30:06-03:00",
+   "atualizado_em": "2026-12-30T22:33:45-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Falta de energia compromete abastecimento de água em mais de 90% de Caxias do Sul, alerta Samae",
+     "veiculo": "Studio TV",
+     "url": "https://www.studio.tv.br/2026/12/falta-de-energia-compromete-abastecimento-de-agua-em-mais-de-90-de-caxias-do-sul-alerta-samae/",
+     "publicado_rss": "2026-12-31T00:58:49+00:00",
+     "visto_em": "2026-12-30T22:30:06-03:00",
+     "evidencia": "Segundo a autarquia, a interrupção de energia em unidades de bombeamento compromete o abastecimento em mais de 90% da cidade."
+    }
+   ]
+  },
+  {
    "id": "731150ef5302",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -7577,14 +7728,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-30T21:00:08-03:00",
-   "atualizado_em": "2026-12-30T22:06:39-03:00",
+   "atualizado_em": "2026-12-30T22:33:27-03:00",
    "outros_locais": null,
-   "n_fontes": 2,
+   "n_fontes": 3,
    "n_veiculos": 2,
    "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
+   "com_evidencia": 3,
+   "com_texto": 3,
    "fontes": [
+    {
+     "titulo": "Prefeito de Caçapava decreta emergência hídrica e entra na Justiça contra a Sabesp por falta de água",
+     "veiculo": "Metrovale Notícias",
+     "url": "https://metrovalenoticias.com.br/noticias/prefeito-cacapava-emergencia-hidrica-acao-justica-sabesp-falta-de-agua/",
+     "publicado_rss": "2026-12-31T01:07:07+00:00",
+     "visto_em": "2026-12-30T22:30:06-03:00",
+     "evidencia": "O prefeito de Caçapava, Yan Lopes, decretou nesta quarta-feira (30) situação de emergência hídrica na cidade e anunciou uma ação judicial contra a Sabesp por causa da falta de água em bairros do município."
+    },
     {
      "titulo": "Falta de água e altas temperaturas fazem Caçapava decretar emergência hídrica por 180 dias",
      "veiculo": "G1",
@@ -13773,53 +13932,6 @@
    ]
   },
   {
-   "id": "e1329d856563",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Rompimento de adutora da Sanepar causa falta de água em Curitiba e Fazenda Rio Grande (PR)",
-   "resumo": "Adutora rompida entre os reservatórios Campo do Santana, em Curitiba, e Fazenda Rio Grande deixa moradores sem água, com reparo desde a tarde de 29/12. A Sanepar prevê normalização gradual até a manhã de quinta-feira (31) e usará caminhões-pipa em hospitais e postos de saúde.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Curitiba",
-   "uf": "PR",
-   "cod_ibge": "4106902",
-   "lat": -25.4779,
-   "lon": -49.2882,
-   "localizacao": "município",
-   "corpo_hidrico": "adutora Campo do Santana - Fazenda Rio Grande",
-   "data_evento": "2026-12-29",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-29T19:00:08-03:00",
-   "atualizado_em": "2026-12-29T19:06:00-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Adutora rompe e moradores da RMC podem ficar sem água até o Réveillon",
-     "veiculo": "Tribuna do Paraná",
-     "url": "https://www.tribunapr.com.br/noticias/parana/adutora-rompe-e-moradores-da-rmc-podem-ficar-sem-agua-ate-o-reveillon/",
-     "publicado_rss": "2026-12-29T21:39:00+00:00",
-     "visto_em": "2026-12-29T19:00:08-03:00",
-     "evidencia": "A Companhia de Saneamento do Paraná (Sanepar) trabalha no conserto de uma adutora rompida entre os dois municípios"
-    }
-   ]
-  },
-  {
    "id": "95524a7f1712",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -16002,6 +16114,351 @@
      "publicado_rss": "2026-12-28T12:02:42+00:00",
      "visto_em": "2026-12-28T09:30:07-03:00",
      "evidencia": "O Governo Federal reconheceu a situação de emergência no município de Ibipitanga, em razão da estiagem que atinge a região."
+    }
+   ]
+  },
+  {
+   "id": "f6ae982566a9",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água atinge mais de 130 bairros da Grande BH por furto de cabos e vazamento em adutora",
+   "resumo": "A Copasa informa que duas ocorrências, um furto de cabos que parou uma unidade de bombeamento em BH e um vazamento em adutora do Sistema Várzea das Flores em Contagem, interrompem ou afetam o abastecimento em mais de 130 bairros de BH, Betim, Contagem e Esmeraldas. A normalização está prevista até as 6h (Região Metropolitana) e as 10h (BH) de segunda-feira (21).",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Belo Horizonte",
+   "uf": "MG",
+   "cod_ibge": "3106200",
+   "lat": -19.9027,
+   "lon": -43.96,
+   "localizacao": "município",
+   "corpo_hidrico": "Sistema Várzea das Flores",
+   "data_evento": "2026-12-20",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-20T20:00:11-03:00",
+   "atualizado_em": "2026-12-30T22:33:40-03:00",
+   "outros_locais": [
+    "Ribeirão das Neves"
+   ],
+   "n_fontes": 38,
+   "n_veiculos": 19,
+   "fonte_unica": false,
+   "com_evidencia": 38,
+   "com_texto": 37,
+   "fontes": [
+    {
+     "titulo": "Consumo de água sobe 50% na Grande BH, e mesmo com reservatórios cheios falta água em Sabará, Neves e Santa Luzia",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/consumo-agua-sobe-50-grande-bh-reservatorios-cheios-intermitencia/",
+     "publicado_rss": "2026-12-31T00:25:00+00:00",
+     "visto_em": "2026-12-30T22:30:06-03:00",
+     "evidencia": "bairros da capital e cidades vizinhas, como Sabará, Ribeirão das Neves e Santa Luzia, enfrentam intermitência no abastecimento."
+    },
+    {
+     "titulo": "Quatro cidades da Grande BH ficam sem água no calorão e moradores protestam",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/quatro-cidades-da-grande-bh-ficam-sem-agua-no-calorao-e-moradores-protestam/",
+     "publicado_rss": "2026-12-30T14:04:00+00:00",
+     "visto_em": "2026-12-30T11:30:07-03:00",
+     "evidencia": "Em Juatuba, manifestantes fecharam a BR-262 por cerca de duas horas."
+    },
+    {
+     "titulo": "Copasa enfrenta crise no abastecimento da Grande BH",
+     "veiculo": "www.n3news.com.br",
+     "url": "https://www.n3news.com.br/2026/12/copasa-enfrenta-crise-no-abastecimento-da-grande-bh",
+     "publicado_rss": "2026-12-30T13:36:00+00:00",
+     "visto_em": "2026-12-30T11:00:07-03:00",
+     "evidencia": "A falta de água tem gerado reclamações e protestos de moradores de Belo Horizonte e de cidades da Região Metropolitana."
+    },
+    {
+     "titulo": "Copasa diz que onda de calor e consumo elevado dificultam abastecimento na Grande BH",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/30/copasa-diz-que-onda-de-calor-e-consumo-elevado-dificultam-abastecimento-na-grande-bh.ghtml",
+     "publicado_rss": "2026-12-30T12:35:04+00:00",
+     "visto_em": "2026-12-30T10:00:06-03:00",
+     "evidencia": "A falta de água tem provocado reclamações e protestos de moradores de Belo Horizonte e cidades da Região Metropolitana."
+    },
+    {
+     "titulo": "Falta de água na Grande BH: como denunciar falha no abastecimento?",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/30/falta-de-agua-na-grande-bh-como-denunciar-falha-no-abastecimento",
+     "publicado_rss": "2026-12-30T12:14:02+00:00",
+     "visto_em": "2026-12-30T09:30:07-03:00",
+     "evidencia": "vêm relatando abastecimento irregular, com protestos registrados em Esmeraldas, Juatuba e Mateus Leme nos últimos dias"
+    },
+    {
+     "titulo": "Falta de água no calorão: Arsae aperta a fiscalização sobre a Copasa em Minas",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/falta-de-agua-no-calorao-arsae-aperta-a-fiscalizacao-sobre-a-copasa-em-minas/",
+     "publicado_rss": "2026-12-30T10:20:00+00:00",
+     "visto_em": "2026-12-30T07:30:07-03:00",
+     "evidencia": "A agência reguladora do abastecimento de água em Minas Gerais anunciou, nesta segunda-feira (28), que intensificou a fiscalização sobre a Copasa depois de relatos de desabastecimento em várias regiões do estado durante a onda de calor."
+    },
+    {
+     "titulo": "Calor em BH: consumo de água dispara quase 50% e moradores sofrem com torneiras secas",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/calor-bh-consumo-agua-dispara-50-falta-agua-copasa-otempo/",
+     "publicado_rss": "2026-12-30T10:00:00+00:00",
+     "visto_em": "2026-12-30T07:30:07-03:00",
+     "evidencia": "Os transtornos persistiram nesta segunda-feira (28), com relatos de torneiras secas durante várias horas do dia."
+    },
+    {
+     "titulo": "Falta de água atinge Grande BH em onda de calor",
+     "veiculo": "Diário Carioca",
+     "url": "https://www.diariocarioca.com/2026/12/29/brasil/falta-de-agua-grande-bh-calor/",
+     "publicado_rss": "2026-12-30T00:56:26+00:00",
+     "visto_em": "2026-12-29T22:00:08-03:00",
+     "evidencia": "O corte no serviço atinge diversas localidades há mais de uma semana, gerando protestos e reclamações em comunidades periféricas e cidades vizinhas."
+    },
+    {
+     "titulo": "Moradores da Grande BH sofrem com desabastecimento de água em plena onda de calor",
+     "veiculo": "Brasil 247",
+     "url": "https://www.brasil247.com/brasil/moradores-da-grande-bh-sofrem-com-desabastecimento-de-agua-em-plena-onda-de-calor/",
+     "publicado_rss": "2026-12-29T22:29:37+00:00",
+     "visto_em": "2026-12-29T19:30:07-03:00",
+     "evidencia": "Moradores de Belo Horizonte e de municípios da Região Metropolitana enfrentam graves interrupções no fornecimento de água nesta terça-feira (29)"
+    },
+    {
+     "titulo": "Diversos bairros em BH relatam falta d'água há dias em meio à onda de calor",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/mg/diversos-bairros-em-bh-relatam-falta-dagua-ha-dias-em-meio-a-onda-de-calor",
+     "publicado_rss": "2026-12-29T18:41:40+00:00",
+     "visto_em": "2026-12-29T17:30:06-03:00",
+     "evidencia": "Moradores de diferentes bairros de Belo Horizonte e da Região Metropolitana seguem enfrentando problemas com a falta de água nesta terça-feira (29)."
+    },
+    {
+     "titulo": "Calor em Minas Gerais causa falta de água em municípios diversos",
+     "veiculo": "Diário do Estado",
+     "url": "https://diariodoestadogo.com.br/calor-em-minas-gerais-causa-falta-de-agua-em-municipios-diversos/",
+     "publicado_rss": "2026-12-29T15:22:18+00:00",
+     "visto_em": "2026-12-29T12:30:06-03:00",
+     "evidencia": "Em Juatuba, os moradores do Francelinos, Samambaia 3, Satélite, Nova 2, Canaã, Eldorado e Boa Vista informaram que o fornecimento de água está interrompido desde a última quarta-feira (23)."
+    },
+    {
+     "titulo": "Moradores da Grande BH relatam falta de água durante onda de calor",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/moradores-da-grande-bh-relatam-falta-de-agua-durante-onda-de-calor/",
+     "publicado_rss": "2026-12-29T11:16:07+00:00",
+     "visto_em": "2026-12-29T08:30:06-03:00",
+     "evidencia": "Em Juatuba, moradores afirmam que o abastecimento está interrompido desde a última quarta-feira (23) em bairros como Francelinos, Samambaia 3, Satélite, Nova 2, Canaã, Eldorado e Boa Vista."
+    },
+    {
+     "titulo": "Arsae intensifica fiscalização da Copasa após falta de água em MG",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/arsae-aumenta-fiscalizacao-da-copasa-apos-relatos-de-falta-de-agua-durante-calorao/",
+     "publicado_rss": "2026-12-29T11:10:00+00:00",
+     "visto_em": "2026-12-29T08:30:06-03:00",
+     "evidencia": "após relatos de desabastecimento em várias regiões do estado durante a onda de calor"
+    },
+    {
+     "titulo": "Onda de calor eleva consumo de água em quase 50% na Grande BH; Copasa pede economia",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/onda-de-calor-eleva-consumo-de-agua-em-quase-50-na-grande-bh-copasa-pede-economia/",
+     "publicado_rss": "2026-12-29T10:45:17+00:00",
+     "visto_em": "2026-12-29T08:00:07-03:00",
+     "evidencia": "a frota de caminhões-pipa foi ampliada de 30 para 57 veículos nos dias 26 e 27 de dezembro"
+    },
+    {
+     "titulo": "Arsae aumenta fiscalização da Copasa após relatos de falta de água durante calorão",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/29/arsae-aumenta-fiscalizacao-da-copasa-apos-relatos-de-falta-de-agua-durante-calorao",
+     "publicado_rss": "2026-12-29T10:02:38+00:00",
+     "visto_em": "2026-12-29T07:30:05-03:00",
+     "evidencia": "após relatos de problemas no abastecimento em diferentes regiões do estado durante a onda de calor"
+    },
+    {
+     "titulo": "Falta de água na Grande BH é resultado do consumo excessivo",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/copasa-diz-que-falta-de-agua-em-meio-a-onda-de-calor-se-deve-ao-consumo-excessivo-e-atinge-regioes-mais-altas-da-grande-bh/",
+     "publicado_rss": "2026-12-29T02:10:13+00:00",
+     "visto_em": "2026-12-28T23:30:09-03:00",
+     "evidencia": "Moradores de Belo Horizonte e cidades da região metropolitana enfrentam falta de água em meio à onda de calor que atinge Minas Gerais."
+    },
+    {
+     "titulo": "Calor em BH faz consumo de água disparar e provoca desabastecimento",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/calor-em-bh-consumo-de-agua-dispara-quase-50-e-moradores-sofrem-com-desabastecimento/",
+     "publicado_rss": "2026-12-29T01:55:10+00:00",
+     "visto_em": "2026-12-28T23:00:08-03:00",
+     "evidencia": "Segundo a Companhia de Saneamento de Minas Gerais (Copasa), o consumo de água chegou a ficar quase 50% acima do habitual em momentos de pico, pressionando o sistema de abastecimento que já opera na capacidade máxima."
+    },
+    {
+     "titulo": "Copasa diz que falta de água em meio à onda de calor se deve ao consumo excessivo e atinge regiões mais altas da Grande BH",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/28/copasa-diz-que-falta-de-agua-em-meio-a-onda-de-calor-se-deve-ao-consumo-excessivo-e-atinge-regioes-mais-altas-da-grande-bh.ghtml",
+     "publicado_rss": "2026-12-28T18:10:11+00:00",
+     "visto_em": "2026-12-28T15:30:09-03:00",
+     "evidencia": "Moradores de Belo Horizonte e de cidades da região metropolitana enfrentam falta de água em meio à onda de calor que atinge Minas Gerais."
+    },
+    {
+     "titulo": "Moradores da Grande BH relatam falta de água durante festas de fim de ano e onda de calor",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/moradores-da-grande-bh-relatam-falta-de-agua-durante-festas-de-fim-de-ano-e-onda-de-calor/",
+     "publicado_rss": "2026-12-28T16:46:16+00:00",
+     "visto_em": "2026-12-28T14:00:07-03:00",
+     "evidencia": "Moradores de diferentes cidades da Região Metropolitana de Belo Horizonte (RMBH) relatam dificuldades no abastecimento de água há vários dias."
+    },
+    {
+     "titulo": "Falta de água atinge cidades da Grande BH; Copasa mantém 57 caminhões-pipa em operação",
+     "veiculo": "Impactto News",
+     "url": "https://portalimpactto.com.br/noticia/20532/falta-de-agua-atinge-cidades-da-grande-bh-copasa-mantem-57-caminhoes-pipa-em-operacao",
+     "publicado_rss": "2026-12-28T15:13:45+00:00",
+     "visto_em": "2026-12-28T12:30:07-03:00",
+     "evidencia": "A falta de água continua sendo motivo de reclamação em diferentes municípios da Região Metropolitana de Belo Horizonte (RMBH)."
+    },
+    {
+     "titulo": "Moradores da Grande BH enfrentam falta de água em meio a onda de calor; Copasa mantém 57 caminhões-pipa",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/28/moradores-da-grande-bh-enfrentam-falta-de-agua-em-meio-a-onda-de-calor-copasa-mantem-57-caminhoes-pipa.ghtml",
+     "publicado_rss": "2026-12-28T12:21:50+00:00",
+     "visto_em": "2026-12-28T09:30:07-03:00",
+     "evidencia": "Moradores de cidades da Região Metropolitana de Belo Horizonte enfrentam problemas no abastecimento de água em meio à onda de calor que atinge Minas Gerais."
+    },
+    {
+     "titulo": "Após sete dias sem água em Ribeirão das Neves, Cleitinho e deputado cobram a Copasa",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/sete-dias-sem-agua-em-ribeirao-das-neves-governador-eleito-cobra-a-copasa/",
+     "publicado_rss": "2026-12-27T13:00:00+00:00",
+     "visto_em": "2026-12-27T11:30:06-03:00",
+     "evidencia": "Moradores de diversos bairros de Ribeirão das Neves, na Região Metropolitana de Belo Horizonte, enfrentam falta de água há até sete dias."
+    },
+    {
+     "titulo": "Bairros de Ribeirão das Neves passam até sete dias sem água na onda de calor",
+     "veiculo": "PIRANOT",
+     "url": "https://www.piranot.com.br/2026/12/27/noticias/brasil/falta-agua-santa-luzia-ribeirao-neves/",
+     "publicado_rss": "2026-12-27T12:00:13+00:00",
+     "visto_em": "2026-12-27T09:00:07-03:00",
+     "evidencia": "bairros ficaram até sete dias sem água."
+    },
+    {
+     "titulo": "Moradores de Ribeirão das Neves enfrentam falta de água há sete dias",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/apos-sete-dias-sem-agua-em-ribeirao-das-neves-cleitinho-e-deputado-cobram-copasa-por-solucao/",
+     "publicado_rss": "2026-12-27T00:24:12+00:00",
+     "visto_em": "2026-12-26T21:30:07-03:00",
+     "evidencia": "tem bairros aqui que chegou há sete dias sem água, governador, e a gente não tem mais quem recorrer"
+    },
+    {
+     "titulo": "MG: Cleitinho cobra Copasa após 7 dias sem água em Ribeirão das Neves",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/minas-gerais/mg-cleitinho-cobra-copasa-apos-7-dias-sem-agua-em-ribeirao-das-neves",
+     "publicado_rss": "2026-12-26T23:38:00+00:00",
+     "visto_em": "2026-12-26T21:00:07-03:00",
+     "evidencia": "a população está sem água há uma semana e pediu providências"
+    },
+    {
+     "titulo": "Falta de água atinge moradores de Ribeirão das Neves no Natal",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/em-meio-a-onda-de-calor-moradores-de-ribeirao-das-neves-enfrentam-falta-de-agua-ha-uma-semana/",
+     "publicado_rss": "2026-12-25T18:03:07+00:00",
+     "visto_em": "2026-12-25T15:30:08-03:00",
+     "evidencia": "Famílias em Ribeirão das Neves, na Região Metropolitana de Belo Horizonte, estão passando o Natal sem água nas torneiras, enfrentando um desabastecimento que já dura uma semana."
+    },
+    {
+     "titulo": "Em meio à onda de calor, moradores de Ribeirão das Neves enfrentam falta de água há uma semana",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/25/em-meio-a-onda-de-calor-moradores-de-ribeirao-das-neves-enfrentam-falta-de-agua.ghtml",
+     "publicado_rss": "2026-12-25T16:38:47+00:00",
+     "visto_em": "2026-12-25T14:00:06-03:00",
+     "evidencia": "Em alguns imóveis, as torneiras estão secas há uma semana."
+    },
+    {
+     "titulo": "Falta de água atinge BH e Ribeirão das Neves no Natal; saiba quais",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/25/falta-de-agua-atinge-bh-e-ribeirao-das-neves-no-natal-saiba-quais",
+     "publicado_rss": "2026-12-25T14:31:33+00:00",
+     "visto_em": "2026-12-25T12:00:10-03:00",
+     "evidencia": "Moradores de bairros de Belo Horizonte e Ribeirão das Neves, na Região Metropolitana, enfrentam falta de água nesta sexta-feira (25/12), feriado de Natal."
+    },
+    {
+     "titulo": "Falta de água: rompimento de adutora afeta 52 bairros em MG",
+     "veiculo": "Capital Política",
+     "url": "https://capitalpolitica.com.br/rompimento-adutora-agua-bh-nova-lima/",
+     "publicado_rss": "2026-12-23T22:08:41+00:00",
+     "visto_em": "2026-12-23T20:00:08-03:00",
+     "evidencia": "Um rompimento em uma adutora de grande porte na Região Metropolitana de Belo Horizonte deixou dezenas de localidades sem o fornecimento regular de água nesta quarta-feira (23)."
+    },
+    {
+     "titulo": "Rompimento de adutora prolonga falta de água em BH e Nova Lima",
+     "veiculo": "n3news.com.br",
+     "url": "https://www.n3news.com.br/2026/12/santa-efigenia-entre-bairros-sem-agua-no-natal",
+     "publicado_rss": "2026-12-23T18:26:00+00:00",
+     "visto_em": "2026-12-23T16:00:06-03:00",
+     "evidencia": "O rompimento de uma adutora que abastece a Estação de Tratamento de Água (ETA) de São Sebastião das Águas Claras, em Nova Lima, está prolongando a falta de água em dezenas de bairros de Belo Horizonte e da cidade vizinha."
+    },
+    {
+     "titulo": "Santa Efigênia, Vila da Serra e outros 49 bairros: rompimento de adutora prolonga falta de água",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/23/santa-efigenia-vila-da-serra-e-outros-49-bairros-rompimento-de-adutora-prolonga-falta-de-agua",
+     "publicado_rss": "2026-12-23T17:39:36+00:00",
+     "visto_em": "2026-12-23T15:00:06-03:00",
+     "evidencia": "O rompimento de uma adutora que abastece a Estação de Tratamento de Água (ETA) de São Sebastião das Águas Claras, em Nova Lima, prolongará a falta de água em bairros de Belo Horizonte e da cidade vizinha até esta quinta-feira (24/12)."
+    },
+    {
+     "titulo": "Nova previsão, velho problema: falta de água continua em mais de 50 bairros de BH e Nova Lima",
+     "veiculo": "Hoje em Dia",
+     "url": "https://www.hojeemdia.com.br/minas/nova-previs-o-velho-problema-falta-de-agua-continua-em-mais-de-50-bairros-de-bh-e-nova-lima-1.1145604",
+     "publicado_rss": "2026-12-23T11:40:00+00:00",
+     "visto_em": "2026-12-23T10:30:06-03:00",
+     "evidencia": "A instabilidade no abastecimento foi anunciada pela companhia nessa terça-feira (22) devido à necessidade de uma manutenção operacional emergencial."
+    },
+    {
+     "titulo": "Falta de água afeta mais de 50 bairros em BH e Nova Lima",
+     "veiculo": "Conexão 424",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ2FGdjlVaXFob3VxbEJuSlBnRHlXNEFoaF9NQzcxYkpyQVdFZ19tMjNfLWpwODdncU1HMmlzVnJfT1AzR21vdTJ3WFZDSFVkaG1tOFhOZ2lIcVhqMXNVbm1BVzA5TDJjVWxNak1YbmJ1RmEyNjZtZkZmMDNHalhfbHZ5a3RuSVZVQnYzZFJCSUZvcUt4SG5wYzR0WkhVMFU5RlJKbnBMMGs?oc=5",
+     "publicado_rss": "2026-12-23T00:25:01+00:00",
+     "visto_em": "2026-12-22T21:30:06-03:00",
+     "evidencia": "Falta de água afeta mais de 50 bairros em BH e Nova Lima"
+    },
+    {
+     "titulo": "Falta de água atinge mais de 50 bairros de BH e Nova Lima às vésperas do Natal",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/22/falta-de-agua-atinge-mais-de-50-bairros-de-bh-e-nova-lima-as-vesperas-do-natal",
+     "publicado_rss": "2026-12-22T23:36:20+00:00",
+     "visto_em": "2026-12-22T21:00:07-03:00",
+     "evidencia": "Segundo a Copasa, uma manutenção operacional emergencial pode provocar intermitências no fornecimento."
+    },
+    {
+     "titulo": "Bairros de Ribeirão das Neves podem registrar falta de água nesta segunda-feira",
+     "veiculo": "RibeiraoDasNeves.net",
+     "url": "https://ribeiraodasneves.net/35-noticias/cidade/12602-bairros-de-ribeirao-das-neves-podem-registrar-falta-de-agua-nesta-segunda-feira",
+     "publicado_rss": "2026-12-21T12:31:50+00:00",
+     "visto_em": "2026-12-21T10:00:07-03:00",
+     "evidencia": "Intermitências no abastecimento atingem Alterosa, Jardim Verona e Veneza após manutenção emergencial da Copasa na Região Metropolitana."
+    },
+    {
+     "titulo": "Falta de água pode afetar mais de 130 bairros de BH e região; veja bairros",
+     "veiculo": "Por Dentro de Minas",
+     "url": "https://pordentrodeminas.com.br/noticias/gerais/2026/12/falta-de-agua-pode-afetar-mais-de-130-bairros-de-bh-e-regiao-veja-bairros/",
+     "publicado_rss": "2026-12-20T23:26:49+00:00",
+     "visto_em": "2026-12-20T20:30:07-03:00",
+     "evidencia": "Um vazamento em uma adutora e o furto de cabos de energia elétrica provocam problemas no abastecimento de água em Belo Horizonte e outras quatro cidades da Região Metropolitana neste domingo (20)."
+    },
+    {
+     "titulo": "Mais de 130 bairros da Grande BH podem ficar sem água até segunda-feira",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/20/mais-de-130-bairros-da-grande-bh-podem-ficar-sem-agua-ate-segunda-feira.ghtml",
+     "publicado_rss": "2026-12-20T22:53:47+00:00",
+     "visto_em": "2026-12-20T20:00:11-03:00",
+     "evidencia": "A Copasa informou que mais de 130 bairro da Grande BH podem ficar sem água até a manhã desta segunda-feira."
+    },
+    {
+     "titulo": "Duas ocorrências da Copasa podem afetar abastecimento em mais de 140 bairros neste domingo",
+     "veiculo": "BH 24 Horas",
+     "url": "https://bh24horas.com.br/minas-gerais/duas-ocorrencias-da-copasa-podem-afetar-abastecimento-em-mais-de-140-bairros-neste-domingo/",
+     "publicado_rss": "2026-12-20T22:39:01+00:00",
+     "visto_em": "2026-12-20T20:00:11-03:00",
+     "evidencia": "Moradores de mais de 140 bairros de Belo Horizonte e de quatro cidades da Região Metropolitana podem enfrentar falta de água ou oscilações no abastecimento neste domingo (20)."
     }
    ]
   },
@@ -18700,343 +19157,6 @@
      "publicado_rss": "2026-12-30T14:36:00+00:00",
      "visto_em": "2026-12-30T12:00:07-03:00",
      "evidencia": "Falhas elétricas nos equipamentos de bombeamento da Corsan comprometeram o abastecimento de água em Frederico Westphalen e Caiçara na madrugada desta quarta-feira, 30."
-    }
-   ]
-  },
-  {
-   "id": "f6ae982566a9",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água atinge mais de 130 bairros da Grande BH por furto de cabos e vazamento em adutora",
-   "resumo": "A Copasa informa que duas ocorrências, um furto de cabos que parou uma unidade de bombeamento em BH e um vazamento em adutora do Sistema Várzea das Flores em Contagem, interrompem ou afetam o abastecimento em mais de 130 bairros de BH, Betim, Contagem e Esmeraldas. A normalização está prevista até as 6h (Região Metropolitana) e as 10h (BH) de segunda-feira (21).",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Belo Horizonte",
-   "uf": "MG",
-   "cod_ibge": "3106200",
-   "lat": -19.9027,
-   "lon": -43.96,
-   "localizacao": "município",
-   "corpo_hidrico": "Sistema Várzea das Flores",
-   "data_evento": "2026-12-20",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-20T20:00:11-03:00",
-   "atualizado_em": "2026-12-30T11:35:08-03:00",
-   "outros_locais": [
-    "Ribeirão das Neves"
-   ],
-   "n_fontes": 37,
-   "n_veiculos": 19,
-   "fonte_unica": false,
-   "com_evidencia": 37,
-   "com_texto": 36,
-   "fontes": [
-    {
-     "titulo": "Quatro cidades da Grande BH ficam sem água no calorão e moradores protestam",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/quatro-cidades-da-grande-bh-ficam-sem-agua-no-calorao-e-moradores-protestam/",
-     "publicado_rss": "2026-12-30T14:04:00+00:00",
-     "visto_em": "2026-12-30T11:30:07-03:00",
-     "evidencia": "Em Juatuba, manifestantes fecharam a BR-262 por cerca de duas horas."
-    },
-    {
-     "titulo": "Copasa enfrenta crise no abastecimento da Grande BH",
-     "veiculo": "www.n3news.com.br",
-     "url": "https://www.n3news.com.br/2026/12/copasa-enfrenta-crise-no-abastecimento-da-grande-bh",
-     "publicado_rss": "2026-12-30T13:36:00+00:00",
-     "visto_em": "2026-12-30T11:00:07-03:00",
-     "evidencia": "A falta de água tem gerado reclamações e protestos de moradores de Belo Horizonte e de cidades da Região Metropolitana."
-    },
-    {
-     "titulo": "Copasa diz que onda de calor e consumo elevado dificultam abastecimento na Grande BH",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/30/copasa-diz-que-onda-de-calor-e-consumo-elevado-dificultam-abastecimento-na-grande-bh.ghtml",
-     "publicado_rss": "2026-12-30T12:35:04+00:00",
-     "visto_em": "2026-12-30T10:00:06-03:00",
-     "evidencia": "A falta de água tem provocado reclamações e protestos de moradores de Belo Horizonte e cidades da Região Metropolitana."
-    },
-    {
-     "titulo": "Falta de água na Grande BH: como denunciar falha no abastecimento?",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/30/falta-de-agua-na-grande-bh-como-denunciar-falha-no-abastecimento",
-     "publicado_rss": "2026-12-30T12:14:02+00:00",
-     "visto_em": "2026-12-30T09:30:07-03:00",
-     "evidencia": "vêm relatando abastecimento irregular, com protestos registrados em Esmeraldas, Juatuba e Mateus Leme nos últimos dias"
-    },
-    {
-     "titulo": "Falta de água no calorão: Arsae aperta a fiscalização sobre a Copasa em Minas",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/falta-de-agua-no-calorao-arsae-aperta-a-fiscalizacao-sobre-a-copasa-em-minas/",
-     "publicado_rss": "2026-12-30T10:20:00+00:00",
-     "visto_em": "2026-12-30T07:30:07-03:00",
-     "evidencia": "A agência reguladora do abastecimento de água em Minas Gerais anunciou, nesta segunda-feira (28), que intensificou a fiscalização sobre a Copasa depois de relatos de desabastecimento em várias regiões do estado durante a onda de calor."
-    },
-    {
-     "titulo": "Calor em BH: consumo de água dispara quase 50% e moradores sofrem com torneiras secas",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/calor-bh-consumo-agua-dispara-50-falta-agua-copasa-otempo/",
-     "publicado_rss": "2026-12-30T10:00:00+00:00",
-     "visto_em": "2026-12-30T07:30:07-03:00",
-     "evidencia": "Os transtornos persistiram nesta segunda-feira (28), com relatos de torneiras secas durante várias horas do dia."
-    },
-    {
-     "titulo": "Falta de água atinge Grande BH em onda de calor",
-     "veiculo": "Diário Carioca",
-     "url": "https://www.diariocarioca.com/2026/12/29/brasil/falta-de-agua-grande-bh-calor/",
-     "publicado_rss": "2026-12-30T00:56:26+00:00",
-     "visto_em": "2026-12-29T22:00:08-03:00",
-     "evidencia": "O corte no serviço atinge diversas localidades há mais de uma semana, gerando protestos e reclamações em comunidades periféricas e cidades vizinhas."
-    },
-    {
-     "titulo": "Moradores da Grande BH sofrem com desabastecimento de água em plena onda de calor",
-     "veiculo": "Brasil 247",
-     "url": "https://www.brasil247.com/brasil/moradores-da-grande-bh-sofrem-com-desabastecimento-de-agua-em-plena-onda-de-calor/",
-     "publicado_rss": "2026-12-29T22:29:37+00:00",
-     "visto_em": "2026-12-29T19:30:07-03:00",
-     "evidencia": "Moradores de Belo Horizonte e de municípios da Região Metropolitana enfrentam graves interrupções no fornecimento de água nesta terça-feira (29)"
-    },
-    {
-     "titulo": "Diversos bairros em BH relatam falta d'água há dias em meio à onda de calor",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/mg/diversos-bairros-em-bh-relatam-falta-dagua-ha-dias-em-meio-a-onda-de-calor",
-     "publicado_rss": "2026-12-29T18:41:40+00:00",
-     "visto_em": "2026-12-29T17:30:06-03:00",
-     "evidencia": "Moradores de diferentes bairros de Belo Horizonte e da Região Metropolitana seguem enfrentando problemas com a falta de água nesta terça-feira (29)."
-    },
-    {
-     "titulo": "Calor em Minas Gerais causa falta de água em municípios diversos",
-     "veiculo": "Diário do Estado",
-     "url": "https://diariodoestadogo.com.br/calor-em-minas-gerais-causa-falta-de-agua-em-municipios-diversos/",
-     "publicado_rss": "2026-12-29T15:22:18+00:00",
-     "visto_em": "2026-12-29T12:30:06-03:00",
-     "evidencia": "Em Juatuba, os moradores do Francelinos, Samambaia 3, Satélite, Nova 2, Canaã, Eldorado e Boa Vista informaram que o fornecimento de água está interrompido desde a última quarta-feira (23)."
-    },
-    {
-     "titulo": "Moradores da Grande BH relatam falta de água durante onda de calor",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/moradores-da-grande-bh-relatam-falta-de-agua-durante-onda-de-calor/",
-     "publicado_rss": "2026-12-29T11:16:07+00:00",
-     "visto_em": "2026-12-29T08:30:06-03:00",
-     "evidencia": "Em Juatuba, moradores afirmam que o abastecimento está interrompido desde a última quarta-feira (23) em bairros como Francelinos, Samambaia 3, Satélite, Nova 2, Canaã, Eldorado e Boa Vista."
-    },
-    {
-     "titulo": "Arsae intensifica fiscalização da Copasa após falta de água em MG",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/arsae-aumenta-fiscalizacao-da-copasa-apos-relatos-de-falta-de-agua-durante-calorao/",
-     "publicado_rss": "2026-12-29T11:10:00+00:00",
-     "visto_em": "2026-12-29T08:30:06-03:00",
-     "evidencia": "após relatos de desabastecimento em várias regiões do estado durante a onda de calor"
-    },
-    {
-     "titulo": "Onda de calor eleva consumo de água em quase 50% na Grande BH; Copasa pede economia",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/onda-de-calor-eleva-consumo-de-agua-em-quase-50-na-grande-bh-copasa-pede-economia/",
-     "publicado_rss": "2026-12-29T10:45:17+00:00",
-     "visto_em": "2026-12-29T08:00:07-03:00",
-     "evidencia": "a frota de caminhões-pipa foi ampliada de 30 para 57 veículos nos dias 26 e 27 de dezembro"
-    },
-    {
-     "titulo": "Arsae aumenta fiscalização da Copasa após relatos de falta de água durante calorão",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/29/arsae-aumenta-fiscalizacao-da-copasa-apos-relatos-de-falta-de-agua-durante-calorao",
-     "publicado_rss": "2026-12-29T10:02:38+00:00",
-     "visto_em": "2026-12-29T07:30:05-03:00",
-     "evidencia": "após relatos de problemas no abastecimento em diferentes regiões do estado durante a onda de calor"
-    },
-    {
-     "titulo": "Falta de água na Grande BH é resultado do consumo excessivo",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/copasa-diz-que-falta-de-agua-em-meio-a-onda-de-calor-se-deve-ao-consumo-excessivo-e-atinge-regioes-mais-altas-da-grande-bh/",
-     "publicado_rss": "2026-12-29T02:10:13+00:00",
-     "visto_em": "2026-12-28T23:30:09-03:00",
-     "evidencia": "Moradores de Belo Horizonte e cidades da região metropolitana enfrentam falta de água em meio à onda de calor que atinge Minas Gerais."
-    },
-    {
-     "titulo": "Calor em BH faz consumo de água disparar e provoca desabastecimento",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/calor-em-bh-consumo-de-agua-dispara-quase-50-e-moradores-sofrem-com-desabastecimento/",
-     "publicado_rss": "2026-12-29T01:55:10+00:00",
-     "visto_em": "2026-12-28T23:00:08-03:00",
-     "evidencia": "Segundo a Companhia de Saneamento de Minas Gerais (Copasa), o consumo de água chegou a ficar quase 50% acima do habitual em momentos de pico, pressionando o sistema de abastecimento que já opera na capacidade máxima."
-    },
-    {
-     "titulo": "Copasa diz que falta de água em meio à onda de calor se deve ao consumo excessivo e atinge regiões mais altas da Grande BH",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/28/copasa-diz-que-falta-de-agua-em-meio-a-onda-de-calor-se-deve-ao-consumo-excessivo-e-atinge-regioes-mais-altas-da-grande-bh.ghtml",
-     "publicado_rss": "2026-12-28T18:10:11+00:00",
-     "visto_em": "2026-12-28T15:30:09-03:00",
-     "evidencia": "Moradores de Belo Horizonte e de cidades da região metropolitana enfrentam falta de água em meio à onda de calor que atinge Minas Gerais."
-    },
-    {
-     "titulo": "Moradores da Grande BH relatam falta de água durante festas de fim de ano e onda de calor",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/moradores-da-grande-bh-relatam-falta-de-agua-durante-festas-de-fim-de-ano-e-onda-de-calor/",
-     "publicado_rss": "2026-12-28T16:46:16+00:00",
-     "visto_em": "2026-12-28T14:00:07-03:00",
-     "evidencia": "Moradores de diferentes cidades da Região Metropolitana de Belo Horizonte (RMBH) relatam dificuldades no abastecimento de água há vários dias."
-    },
-    {
-     "titulo": "Falta de água atinge cidades da Grande BH; Copasa mantém 57 caminhões-pipa em operação",
-     "veiculo": "Impactto News",
-     "url": "https://portalimpactto.com.br/noticia/20532/falta-de-agua-atinge-cidades-da-grande-bh-copasa-mantem-57-caminhoes-pipa-em-operacao",
-     "publicado_rss": "2026-12-28T15:13:45+00:00",
-     "visto_em": "2026-12-28T12:30:07-03:00",
-     "evidencia": "A falta de água continua sendo motivo de reclamação em diferentes municípios da Região Metropolitana de Belo Horizonte (RMBH)."
-    },
-    {
-     "titulo": "Moradores da Grande BH enfrentam falta de água em meio a onda de calor; Copasa mantém 57 caminhões-pipa",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/28/moradores-da-grande-bh-enfrentam-falta-de-agua-em-meio-a-onda-de-calor-copasa-mantem-57-caminhoes-pipa.ghtml",
-     "publicado_rss": "2026-12-28T12:21:50+00:00",
-     "visto_em": "2026-12-28T09:30:07-03:00",
-     "evidencia": "Moradores de cidades da Região Metropolitana de Belo Horizonte enfrentam problemas no abastecimento de água em meio à onda de calor que atinge Minas Gerais."
-    },
-    {
-     "titulo": "Após sete dias sem água em Ribeirão das Neves, Cleitinho e deputado cobram a Copasa",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/sete-dias-sem-agua-em-ribeirao-das-neves-governador-eleito-cobra-a-copasa/",
-     "publicado_rss": "2026-12-27T13:00:00+00:00",
-     "visto_em": "2026-12-27T11:30:06-03:00",
-     "evidencia": "Moradores de diversos bairros de Ribeirão das Neves, na Região Metropolitana de Belo Horizonte, enfrentam falta de água há até sete dias."
-    },
-    {
-     "titulo": "Bairros de Ribeirão das Neves passam até sete dias sem água na onda de calor",
-     "veiculo": "PIRANOT",
-     "url": "https://www.piranot.com.br/2026/12/27/noticias/brasil/falta-agua-santa-luzia-ribeirao-neves/",
-     "publicado_rss": "2026-12-27T12:00:13+00:00",
-     "visto_em": "2026-12-27T09:00:07-03:00",
-     "evidencia": "bairros ficaram até sete dias sem água."
-    },
-    {
-     "titulo": "Moradores de Ribeirão das Neves enfrentam falta de água há sete dias",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/apos-sete-dias-sem-agua-em-ribeirao-das-neves-cleitinho-e-deputado-cobram-copasa-por-solucao/",
-     "publicado_rss": "2026-12-27T00:24:12+00:00",
-     "visto_em": "2026-12-26T21:30:07-03:00",
-     "evidencia": "tem bairros aqui que chegou há sete dias sem água, governador, e a gente não tem mais quem recorrer"
-    },
-    {
-     "titulo": "MG: Cleitinho cobra Copasa após 7 dias sem água em Ribeirão das Neves",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/minas-gerais/mg-cleitinho-cobra-copasa-apos-7-dias-sem-agua-em-ribeirao-das-neves",
-     "publicado_rss": "2026-12-26T23:38:00+00:00",
-     "visto_em": "2026-12-26T21:00:07-03:00",
-     "evidencia": "a população está sem água há uma semana e pediu providências"
-    },
-    {
-     "titulo": "Falta de água atinge moradores de Ribeirão das Neves no Natal",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/em-meio-a-onda-de-calor-moradores-de-ribeirao-das-neves-enfrentam-falta-de-agua-ha-uma-semana/",
-     "publicado_rss": "2026-12-25T18:03:07+00:00",
-     "visto_em": "2026-12-25T15:30:08-03:00",
-     "evidencia": "Famílias em Ribeirão das Neves, na Região Metropolitana de Belo Horizonte, estão passando o Natal sem água nas torneiras, enfrentando um desabastecimento que já dura uma semana."
-    },
-    {
-     "titulo": "Em meio à onda de calor, moradores de Ribeirão das Neves enfrentam falta de água há uma semana",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/25/em-meio-a-onda-de-calor-moradores-de-ribeirao-das-neves-enfrentam-falta-de-agua.ghtml",
-     "publicado_rss": "2026-12-25T16:38:47+00:00",
-     "visto_em": "2026-12-25T14:00:06-03:00",
-     "evidencia": "Em alguns imóveis, as torneiras estão secas há uma semana."
-    },
-    {
-     "titulo": "Falta de água atinge BH e Ribeirão das Neves no Natal; saiba quais",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/25/falta-de-agua-atinge-bh-e-ribeirao-das-neves-no-natal-saiba-quais",
-     "publicado_rss": "2026-12-25T14:31:33+00:00",
-     "visto_em": "2026-12-25T12:00:10-03:00",
-     "evidencia": "Moradores de bairros de Belo Horizonte e Ribeirão das Neves, na Região Metropolitana, enfrentam falta de água nesta sexta-feira (25/12), feriado de Natal."
-    },
-    {
-     "titulo": "Falta de água: rompimento de adutora afeta 52 bairros em MG",
-     "veiculo": "Capital Política",
-     "url": "https://capitalpolitica.com.br/rompimento-adutora-agua-bh-nova-lima/",
-     "publicado_rss": "2026-12-23T22:08:41+00:00",
-     "visto_em": "2026-12-23T20:00:08-03:00",
-     "evidencia": "Um rompimento em uma adutora de grande porte na Região Metropolitana de Belo Horizonte deixou dezenas de localidades sem o fornecimento regular de água nesta quarta-feira (23)."
-    },
-    {
-     "titulo": "Rompimento de adutora prolonga falta de água em BH e Nova Lima",
-     "veiculo": "n3news.com.br",
-     "url": "https://www.n3news.com.br/2026/12/santa-efigenia-entre-bairros-sem-agua-no-natal",
-     "publicado_rss": "2026-12-23T18:26:00+00:00",
-     "visto_em": "2026-12-23T16:00:06-03:00",
-     "evidencia": "O rompimento de uma adutora que abastece a Estação de Tratamento de Água (ETA) de São Sebastião das Águas Claras, em Nova Lima, está prolongando a falta de água em dezenas de bairros de Belo Horizonte e da cidade vizinha."
-    },
-    {
-     "titulo": "Santa Efigênia, Vila da Serra e outros 49 bairros: rompimento de adutora prolonga falta de água",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/23/santa-efigenia-vila-da-serra-e-outros-49-bairros-rompimento-de-adutora-prolonga-falta-de-agua",
-     "publicado_rss": "2026-12-23T17:39:36+00:00",
-     "visto_em": "2026-12-23T15:00:06-03:00",
-     "evidencia": "O rompimento de uma adutora que abastece a Estação de Tratamento de Água (ETA) de São Sebastião das Águas Claras, em Nova Lima, prolongará a falta de água em bairros de Belo Horizonte e da cidade vizinha até esta quinta-feira (24/12)."
-    },
-    {
-     "titulo": "Nova previsão, velho problema: falta de água continua em mais de 50 bairros de BH e Nova Lima",
-     "veiculo": "Hoje em Dia",
-     "url": "https://www.hojeemdia.com.br/minas/nova-previs-o-velho-problema-falta-de-agua-continua-em-mais-de-50-bairros-de-bh-e-nova-lima-1.1145604",
-     "publicado_rss": "2026-12-23T11:40:00+00:00",
-     "visto_em": "2026-12-23T10:30:06-03:00",
-     "evidencia": "A instabilidade no abastecimento foi anunciada pela companhia nessa terça-feira (22) devido à necessidade de uma manutenção operacional emergencial."
-    },
-    {
-     "titulo": "Falta de água afeta mais de 50 bairros em BH e Nova Lima",
-     "veiculo": "Conexão 424",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ2FGdjlVaXFob3VxbEJuSlBnRHlXNEFoaF9NQzcxYkpyQVdFZ19tMjNfLWpwODdncU1HMmlzVnJfT1AzR21vdTJ3WFZDSFVkaG1tOFhOZ2lIcVhqMXNVbm1BVzA5TDJjVWxNak1YbmJ1RmEyNjZtZkZmMDNHalhfbHZ5a3RuSVZVQnYzZFJCSUZvcUt4SG5wYzR0WkhVMFU5RlJKbnBMMGs?oc=5",
-     "publicado_rss": "2026-12-23T00:25:01+00:00",
-     "visto_em": "2026-12-22T21:30:06-03:00",
-     "evidencia": "Falta de água afeta mais de 50 bairros em BH e Nova Lima"
-    },
-    {
-     "titulo": "Falta de água atinge mais de 50 bairros de BH e Nova Lima às vésperas do Natal",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/22/falta-de-agua-atinge-mais-de-50-bairros-de-bh-e-nova-lima-as-vesperas-do-natal",
-     "publicado_rss": "2026-12-22T23:36:20+00:00",
-     "visto_em": "2026-12-22T21:00:07-03:00",
-     "evidencia": "Segundo a Copasa, uma manutenção operacional emergencial pode provocar intermitências no fornecimento."
-    },
-    {
-     "titulo": "Bairros de Ribeirão das Neves podem registrar falta de água nesta segunda-feira",
-     "veiculo": "RibeiraoDasNeves.net",
-     "url": "https://ribeiraodasneves.net/35-noticias/cidade/12602-bairros-de-ribeirao-das-neves-podem-registrar-falta-de-agua-nesta-segunda-feira",
-     "publicado_rss": "2026-12-21T12:31:50+00:00",
-     "visto_em": "2026-12-21T10:00:07-03:00",
-     "evidencia": "Intermitências no abastecimento atingem Alterosa, Jardim Verona e Veneza após manutenção emergencial da Copasa na Região Metropolitana."
-    },
-    {
-     "titulo": "Falta de água pode afetar mais de 130 bairros de BH e região; veja bairros",
-     "veiculo": "Por Dentro de Minas",
-     "url": "https://pordentrodeminas.com.br/noticias/gerais/2026/12/falta-de-agua-pode-afetar-mais-de-130-bairros-de-bh-e-regiao-veja-bairros/",
-     "publicado_rss": "2026-12-20T23:26:49+00:00",
-     "visto_em": "2026-12-20T20:30:07-03:00",
-     "evidencia": "Um vazamento em uma adutora e o furto de cabos de energia elétrica provocam problemas no abastecimento de água em Belo Horizonte e outras quatro cidades da Região Metropolitana neste domingo (20)."
-    },
-    {
-     "titulo": "Mais de 130 bairros da Grande BH podem ficar sem água até segunda-feira",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/20/mais-de-130-bairros-da-grande-bh-podem-ficar-sem-agua-ate-segunda-feira.ghtml",
-     "publicado_rss": "2026-12-20T22:53:47+00:00",
-     "visto_em": "2026-12-20T20:00:11-03:00",
-     "evidencia": "A Copasa informou que mais de 130 bairro da Grande BH podem ficar sem água até a manhã desta segunda-feira."
-    },
-    {
-     "titulo": "Duas ocorrências da Copasa podem afetar abastecimento em mais de 140 bairros neste domingo",
-     "veiculo": "BH 24 Horas",
-     "url": "https://bh24horas.com.br/minas-gerais/duas-ocorrencias-da-copasa-podem-afetar-abastecimento-em-mais-de-140-bairros-neste-domingo/",
-     "publicado_rss": "2026-12-20T22:39:01+00:00",
-     "visto_em": "2026-12-20T20:00:11-03:00",
-     "evidencia": "Moradores de mais de 140 bairros de Belo Horizonte e de quatro cidades da Região Metropolitana podem enfrentar falta de água ou oscilações no abastecimento neste domingo (20)."
     }
    ]
   },
@@ -23439,53 +23559,6 @@
    ]
   },
   {
-   "id": "0d07c3e14fad",
-   "secao": "desastres",
-   "tipo_evento": "outro",
-   "titulo": "Temporal destelha cerca de 50 casas em Encantado (RS)",
-   "resumo": "Temporal na tarde de 30/12 em Encantado teve rajada de 96,6 km/h, destelhou cerca de 50 casas, derrubou árvores e interditou vias, que já foram liberadas. As equipes municipais seguem prestando auxílio à população em 31/12.",
-   "gravidade": 3,
-   "urgencia": "dias",
-   "municipio": "Encantado",
-   "uf": "RS",
-   "cod_ibge": "4306809",
-   "lat": -29.213,
-   "lon": -51.9218,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T21:30:07-03:00",
-   "atualizado_em": "2026-12-30T21:35:18-03:00",
-   "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
-   "fontes": [
-    {
-     "titulo": "Equipes seguirão nas ruas na véspera de Ano-Novo, determina prefeito de Encantado",
-     "veiculo": "força do vale",
-     "url": "https://jornalforcadovale.com.br/enchentes/equipes-seguirao-nas-ruas-na-vespera-de-ano-novo-determina-prefeito-de-encantado/",
-     "publicado_rss": "2026-12-31T00:04:50+00:00",
-     "visto_em": "2026-12-30T21:30:07-03:00",
-     "evidencia": "o temporal que atingiu o município na tarde desta quarta-feira (30)"
-    }
-   ]
-  },
-  {
    "id": "b3ae110e2c10",
    "secao": "abastecimento_energia",
    "tipo_evento": "energia",
@@ -23514,14 +23587,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-23T17:30:07-03:00",
-   "atualizado_em": "2026-12-30T21:05:32-03:00",
+   "atualizado_em": "2026-12-30T22:33:51-03:00",
    "outros_locais": null,
-   "n_fontes": 44,
-   "n_veiculos": 29,
+   "n_fontes": 45,
+   "n_veiculos": 30,
    "fonte_unica": false,
-   "com_evidencia": 44,
-   "com_texto": 43,
+   "com_evidencia": 45,
+   "com_texto": 44,
    "fontes": [
+    {
+     "titulo": "Ipanema lidera falta de luz no Rio antes do réveillon",
+     "veiculo": "Expresso222",
+     "url": "https://expresso222.com.br/expresso-mais/ipanema-falta-luz-rio-vespera-reveillon/",
+     "publicado_rss": "2026-12-30T23:44:39+00:00",
+     "visto_em": "2026-12-30T22:30:06-03:00",
+     "evidencia": "Ipanema liderava a falta de energia no Rio de Janeiro na véspera do réveillon, com 9.184 unidades consumidoras sem luz às 12h desta quarta-feira (30)."
+    },
     {
      "titulo": "Apagões no Rio deixam moradores sem luz e água em meio ao calor extremo; Aneel investiga falhas",
      "veiculo": "G1",
@@ -23873,6 +23954,53 @@
      "publicado_rss": "2026-12-23T20:26:00+00:00",
      "visto_em": "2026-12-23T17:30:07-03:00",
      "evidencia": "A rede foi danificada pelo temporal de sábado (19), que derrubou árvores e postes."
+    }
+   ]
+  },
+  {
+   "id": "0d07c3e14fad",
+   "secao": "desastres",
+   "tipo_evento": "outro",
+   "titulo": "Temporal destelha cerca de 50 casas em Encantado (RS)",
+   "resumo": "Temporal na tarde de 30/12 em Encantado teve rajada de 96,6 km/h, destelhou cerca de 50 casas, derrubou árvores e interditou vias, que já foram liberadas. As equipes municipais seguem prestando auxílio à população em 31/12.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Encantado",
+   "uf": "RS",
+   "cod_ibge": "4306809",
+   "lat": -29.213,
+   "lon": -51.9218,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T21:30:07-03:00",
+   "atualizado_em": "2026-12-30T21:35:18-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Equipes seguirão nas ruas na véspera de Ano-Novo, determina prefeito de Encantado",
+     "veiculo": "força do vale",
+     "url": "https://jornalforcadovale.com.br/enchentes/equipes-seguirao-nas-ruas-na-vespera-de-ano-novo-determina-prefeito-de-encantado/",
+     "publicado_rss": "2026-12-31T00:04:50+00:00",
+     "visto_em": "2026-12-30T21:30:07-03:00",
+     "evidencia": "o temporal que atingiu o município na tarde desta quarta-feira (30)"
     }
    ]
   },
@@ -29253,46 +29381,46 @@
   ]
  },
  "contagem": {
-  "publicados": 186,
+  "publicados": 188,
   "em_acompanhamento": 27,
   "aguardando": 39
  },
  "rodada": {
-  "ultima_rodada": "2026-12-30T22:00:06-03:00",
+  "ultima_rodada": "2026-12-30T22:30:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 45,
-   "itens_unicos": 40,
+   "itens_brutos": 44,
+   "itens_unicos": 36,
    "completa": true,
-   "novos": 11,
-   "descartes_filtro": 0
+   "novos": 9,
+   "descartes_filtro": 2
   },
   "triagem": {
    "executada": true,
-   "na_fila": 11,
-   "passaram_passo1": 6,
-   "lidas_passo2": 6,
-   "eventos_extraidos": 5,
-   "eventos_decididos": 4,
-   "fora_do_lote": 0,
-   "espera_lote_s": 75,
+   "na_fila": 9,
+   "passaram_passo1": 8,
+   "lidas_passo2": 8,
+   "eventos_extraidos": 7,
+   "eventos_decididos": 3,
+   "fora_do_lote": 1,
+   "espera_lote_s": 229,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.015297,
-   "chamadas": 9,
+   "custo_rodada_usd": 0.039324,
+   "chamadas": 12,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.003224,
-    "claude-sonnet-5-5": 0.012073
+    "claude-haiku-5-5": 0.004066,
+    "claude-sonnet-5-5": 0.035258
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.7063,
-  "mes_usd": 29.0256,
+  "hoje_usd": 0.7456,
+  "mes_usd": 29.0649,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }

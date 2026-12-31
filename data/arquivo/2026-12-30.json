@@ -2555,7 +2555,7 @@
   "resumo": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 por 180 dias, em decreto publicado em 30/12, devido à falha no abastecimento da Sabesp e às altas temperaturas. Moradores de bairros como Reserva do Vale e Residencial Alta Vista relatam dias sem água, e a Sabesp diz ter trocado a bomba do sistema que atende quatro bairros, com normalização gradual prevista para o fim do dia.",
   "titulo": "Caçapava (SP) decreta emergência hídrica por 180 dias após falta de água",
   "primeiro_visto_em": "2026-12-30T21:00:08-03:00",
-  "atualizado_em": "2026-12-30T22:06:39-03:00",
+  "atualizado_em": "2026-12-30T22:33:27-03:00",
   "fontes": [
    {
     "id": "d668789912fe",
@@ -2577,6 +2577,17 @@
     "publicado_rss": "2026-12-31T00:44:51+00:00",
     "visto_em": "2026-12-30T22:00:06-03:00",
     "evidencia": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 nas áreas afetadas pela falta de abastecimento de água potável da Sabesp.",
+    "tem_texto": true
+   },
+   {
+    "id": "b25f54eb6124",
+    "titulo": "Prefeito de Caçapava decreta emergência hídrica e entra na Justiça contra a Sabesp por falta de água",
+    "veiculo": "Metrovale Notícias",
+    "site": "https://metrovalenoticias.com.br",
+    "url": "https://metrovalenoticias.com.br/noticias/prefeito-cacapava-emergencia-hidrica-acao-justica-sabesp-falta-de-agua/",
+    "publicado_rss": "2026-12-31T01:07:07+00:00",
+    "visto_em": "2026-12-30T22:30:06-03:00",
+    "evidencia": "O prefeito de Caçapava, Yan Lopes, decretou nesta quarta-feira (30) situação de emergência hídrica na cidade e anunciou uma ação judicial contra a Sabesp por causa da falta de água em bairros do município.",
     "tem_texto": true
    }
   ],
@@ -2638,6 +2649,110 @@
    "publicar": true,
    "motivo": "O texto relata fato ocorrido na tarde de 30/12 em Encantado (RS): temporal com rajada de 96,6 km/h, cerca de 50 casas destelhadas, queda de árvores e interdições de vias. É desastre com impacto local, sem vítimas nem decreto, o que corresponde à gravidade 3. Não é o mesmo evento de nenhum dos publicados, que tratam de outros municípios e dias.",
    "gravidade_primeiro_leitor": 3
+  }
+ },
+ {
+  "id": "cdc9d3bddc94",
+  "chave": "cheia|4308706",
+  "secao": "desastres",
+  "tipo_evento": "enxurrada_alagamento",
+  "municipio": "Gaurama",
+  "uf": "RS",
+  "cod_ibge": "4308706",
+  "lat": -27.5987,
+  "lon": -52.1155,
+  "localizacao": "município",
+  "corpo_hidrico": "Barragem do Capané",
+  "data_evento": "2026-12-30",
+  "indicadores": {
+   "mortes": 2,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 5,
+  "urgencia": "imediata",
+  "resumo": "Vendavais com rajadas de até 134 km/h em 30/12 mataram duas mulheres, em Gaurama e Cachoeira do Sul, e causaram apagão que deixou 1,16 milhão de unidades consumidoras sem energia no RS. Em Caxias do Sul, a falta de energia comprometeu o bombeamento de água das barragens e ameaça o abastecimento em mais de 90% do município.",
+  "titulo": "Vendavais deixam dois mortos e 1,16 milhão de unidades sem luz no RS",
+  "primeiro_visto_em": "2026-12-30T22:30:06-03:00",
+  "atualizado_em": "2026-12-30T22:33:18-03:00",
+  "fontes": [
+   {
+    "id": "f4bd009f90ad",
+    "titulo": "Vendavais de até 134 km/h causam mortes e blecaute no RS",
+    "veiculo": "Agora Litoral",
+    "site": "https://agoralitoral.com.br",
+    "url": "https://agoralitoral.com.br/2026/12/30/vendavais-de-134-km-h-varrem-estado-causam-mortes-e-deixam-milhoes-sem-luz/",
+    "publicado_rss": "2026-12-31T00:32:19+00:00",
+    "visto_em": "2026-12-30T22:30:06-03:00",
+    "evidencia": "As fatalidades foram registradas nos municípios de Gaurama e Cachoeira do Sul.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-30T22:33:59-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta evento real, no Brasil e do dia (30/12): vendavais com duas mortes (Gaurama e Cachoeira do Sul), apagão de 1,16 milhão de unidades consumidoras no RS e ameaça ao abastecimento de água em Caxias do Sul por falta de energia no bombeamento. Cabe em abastecimento_energia (apagão de grande alcance) e desastres. Não coincide com nenhum evento publicado, que tratam de enchentes e alagamentos anteriores.",
+   "gravidade_primeiro_leitor": 5
+  }
+ },
+ {
+  "id": "5b0e166e4b55",
+  "chave": "agua|4305108",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Caxias do Sul",
+  "uf": "RS",
+  "cod_ibge": "4305108",
+  "lat": -29.1022,
+  "lon": -51.0237,
+  "localizacao": "município",
+  "corpo_hidrico": "barragens do Faxinal, Maestra e Marrecas",
+  "data_evento": "2026-12-30",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 4,
+  "urgencia": "imediata",
+  "resumo": "O Samae informou que a interrupção de energia nas estações de bombeamento das barragens do Faxinal, Maestra e Marrecas, e em outras unidades, compromete o abastecimento em mais de 90% da cidade. A RGE trabalhava para restabelecer a energia, e a distribuição deve normalizar aos poucos conforme as bombas voltarem a operar.",
+  "titulo": "Falta de energia compromete abastecimento de água em mais de 90% de Caxias do Sul (RS)",
+  "primeiro_visto_em": "2026-12-30T22:30:06-03:00",
+  "atualizado_em": "2026-12-30T22:33:45-03:00",
+  "fontes": [
+   {
+    "id": "6ae3d9da2a3b",
+    "titulo": "Falta de energia compromete abastecimento de água em mais de 90% de Caxias do Sul, alerta Samae",
+    "veiculo": "Studio TV",
+    "site": "https://www.studio.tv.br",
+    "url": "https://www.studio.tv.br/2026/12/falta-de-energia-compromete-abastecimento-de-agua-em-mais-de-90-de-caxias-do-sul-alerta-samae/",
+    "publicado_rss": "2026-12-31T00:58:49+00:00",
+    "visto_em": "2026-12-30T22:30:06-03:00",
+    "evidencia": "Segundo a autarquia, a interrupção de energia em unidades de bombeamento compromete o abastecimento em mais de 90% da cidade.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-30T22:37:48-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato real, em curso na noite de 30/12/2026, no Brasil: a falta de energia nas estações de bombeamento compromete o abastecimento em mais de 90% de Caxias do Sul, segundo o Samae. Cabe na rubrica de falta de água para uma cidade inteira. O evento é distinto dos já publicados, pois o alagamento de 28/12 em Caxias é outro fato. A gravidade fica em 4 porque o texto diz 'compromete' e 'risco de falta de água', sem confirmar colapso total nem decreto.",
+   "gravidade_primeiro_leitor": 4
   }
  }
 ]
