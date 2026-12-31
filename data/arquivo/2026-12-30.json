@@ -835,12 +835,12 @@
    "abastecimento_interrompido": false,
    "alerta": "nenhum"
   },
-  "gravidade": 3,
+  "gravidade": 4,
   "urgencia": "imediata",
-  "resumo": "Temporal com rajadas de 82,5 km/h em 29/12 derrubou mais de 40 árvores e danificou telhados e a rede elétrica em Foz do Iguaçu. Segundo a Copel, 2.042 unidades seguiam sem luz na manhã de 30/12, e não há registro de feridos ou desabrigados.",
-  "titulo": "Temporal derruba árvores e deixa mais de 2 mil imóveis sem energia em Foz do Iguaçu (PR)",
+  "resumo": "Após vendaval na terça (29), novo temporal na quarta (30) derrubou árvores e postes e destelhou estruturas em Foz do Iguaçu. A prefeitura informa cerca de 80 mil consumidores sem energia e estuda decretar calamidade pública; não há feridos confirmados.",
+  "titulo": "Temporal deixa consumidores sem energia em Foz do Iguaçu (PR)",
   "primeiro_visto_em": "2026-12-30T11:30:07-03:00",
-  "atualizado_em": "2026-12-30T22:07:59-03:00",
+  "atualizado_em": "2026-12-30T23:33:40-03:00",
   "fontes": [
    {
     "id": "8e5c022df5d9",
@@ -863,14 +863,25 @@
     "visto_em": "2026-12-30T22:00:06-03:00",
     "evidencia": "O impacto na rede elétrica foi significativo, deixando cerca de 80 mil consumidores sem energia.",
     "tem_texto": true
+   },
+   {
+    "id": "b6b7a4d0928d",
+    "titulo": "VÍDEOS: Temporal em Foz do Iguaçu causa destruição e deixa 80 mil sem energia",
+    "veiculo": "A Gazeta Web",
+    "site": "https://agazetaweb.com",
+    "url": "https://agazetaweb.com/noticia/62446/videos-temporal-em-foz-do-iguacu-causa-destruicao-e-deixa-80-mil-sem-energia",
+    "publicado_rss": "2026-12-31T02:25:00+00:00",
+    "visto_em": "2026-12-30T23:30:07-03:00",
+    "evidencia": "Segundo a Prefeitura de Foz do Iguaçu, cerca de 80 mil consumidores ficaram sem energia elétrica e a administração municipal estuda decretar calamidade pública.",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
   "confirmacao": {
-   "em": "2026-12-30T11:36:32-03:00",
+   "em": "2026-12-30T23:34:48-03:00",
    "publicar": true,
-   "motivo": "Temporal ocorrido em 29/12 em Foz do Iguaçu (PR), com 2.042 imóveis ainda sem energia em 30/12, mais de 40 quedas de árvores e dezenas de telhados danificados. É fato real, recente e com impacto local. O apagão não é de grande alcance, então gravidade 3. Não é o mesmo evento de nenhum publicado: o item 1 é falta de água e o item 4 é o vertedouro de Itaipu.",
-   "gravidade_primeiro_leitor": 3
+   "motivo": "Os textos sustentam um fato real e recente (temporais de 29 e 30/12) em Foz do Iguaçu (PR), com apagão de grande alcance e calamidade em avaliação. Não há decreto nem feridos, e os números de consumidores sem energia variam entre as fontes (5 mil, 80 mil), o que limita a gravidade. Não coincide com nenhum evento já publicado (o 1 é falta de água de 24/12 e o 4 é o vertedouro de Itaipu).",
+   "gravidade_primeiro_leitor": 4
   },
   "chaves_extras": [
    "decreto|4108304"
@@ -2816,6 +2827,58 @@
    "publicar": true,
    "motivo": "O reconhecimento federal de situação de emergência em Apiacá (ES), por chuvas intensas, foi publicado no DOU em 30/12/2026, dentro das 72 horas. É decreto por causa natural previsto na rubrica (gravidade 4). O texto não descreve impactos concretos, como desabrigados ou mortes, nem a data das chuvas. Não coincide com nenhum evento já publicado, todos ligados a falta de água e estiagem.",
    "gravidade_primeiro_leitor": 4
+  }
+ },
+ {
+  "id": "5c45795d0ed1",
+  "chave": "barragem|5006606",
+  "secao": "agua_barragens",
+  "tipo_evento": "barragem",
+  "municipio": "Ponta Porã",
+  "uf": "MS",
+  "cod_ibge": "5006606",
+  "lat": -22.2023,
+  "lon": -55.5836,
+  "localizacao": "município",
+  "corpo_hidrico": "córrego São João; Rio Dourados",
+  "data_evento": null,
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "situacao_de_emergencia",
+   "rompimento_de_barragem": true,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": false,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "Vistoria do MPMS em 29/12 constatou rompimento parcial de barragens de pequeno porte em Ponta Porã, com danos pontuais à vegetação ciliar. Cheia do Rio Dourados destruiu cerca de cinco a sete casas em assentamento, sem relação direta com as barragens segundo avaliação inicial.",
+  "titulo": "Barragens de pequeno porte rompem parcialmente em Ponta Porã (MS) e cheia destrói casas em assentamento",
+  "primeiro_visto_em": "2026-12-30T23:30:07-03:00",
+  "atualizado_em": "2026-12-30T23:33:26-03:00",
+  "fontes": [
+   {
+    "id": "64a9cbc96697",
+    "titulo": "MPMS faz balanço das ações diante das enchentes em Mato Grosso do Sul",
+    "veiculo": "MPMS",
+    "site": "https://www.mpms.mp.br",
+    "url": "https://www.mpms.mp.br/noticias/2026/12/mpms-faz-balanco-das-acoes-diante-das-enchentes-em-mato-grosso-do-sul",
+    "publicado_rss": "2026-12-31T00:49:17+00:00",
+    "visto_em": "2026-12-30T23:30:07-03:00",
+    "evidencia": "Conforme as informações levantadas em campo, as barragens envolvidas são de pequeno porte e apresentaram rompimento parcial.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-30T23:33:44-03:00",
+   "publicar": true,
+   "motivo": "O texto relata fato real e atual no Brasil: vistoria em 29/12 confirmou rompimento parcial de barragens de pequeno porte em Ponta Porã e destruição de cinco a sete casas em assentamento na cheia do Rio Dourados, no contexto das enchentes em MS. A gravidade 5 do primeiro leitor é exagerada, pois os danos das barragens foram pontuais, sem mortes, e o texto descarta relação direta com a inundação do assentamento. Não é o mesmo evento de nenhum publicado, que tratam de outros municípios ou do balanço estadual.",
+   "gravidade_primeiro_leitor": 5
   }
  }
 ]
