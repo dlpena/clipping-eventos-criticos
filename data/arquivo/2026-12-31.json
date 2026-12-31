@@ -1472,7 +1472,7 @@
   "resumo": "Balanço da Defesa Civil de 31/12 aponta duas mortes (Cachoeira do Sul e Erechim), 16 feridos, mais de 195 mil afetados em 165 municípios e 208 desabrigados ou desalojados. Mais de 420 mil imóveis seguiam sem energia e há risco alto de inundação nos rios Jacuí, Quaraí, Santa Maria e Ibicuí.",
   "titulo": "Ciclone e temporais no RS deixam dois mortos e 195 mil afetados em 165 municípios",
   "primeiro_visto_em": "2026-12-31T11:30:06-03:00",
-  "atualizado_em": "2026-12-31T14:34:22-03:00",
+  "atualizado_em": "2026-12-31T15:03:58-03:00",
   "fontes": [
    {
     "id": "2aab9048a55e",
@@ -1550,6 +1550,17 @@
     "visto_em": "2026-12-31T14:30:06-03:00",
     "evidencia": "Porto Alegre decreta situação de emergência após temporal",
     "tem_texto": false
+   },
+   {
+    "id": "828da4c3a361",
+    "titulo": "Porto Alegre decreta situação de emergência após temporal com ventos superiores a 100 km/h",
+    "veiculo": "Agora RS",
+    "site": "https://agorars.com",
+    "url": "https://agorars.com/agora-no-tempo/porto-alegre-decreta-situacao-de-emergencia-apos-temporal-com-ventos-superiores-a-100-km-h/",
+    "publicado_rss": "2026-12-31T17:56:38+00:00",
+    "visto_em": "2026-12-31T15:00:06-03:00",
+    "evidencia": "A Prefeitura de Porto Alegre decretou situação de emergência, nível II, em todo o território do município, em razão do vendaval que atingiu a Capital na quarta-feira (30).",
+    "tem_texto": true
    }
   ],
   "status": "publicado",
@@ -2141,6 +2152,58 @@
    "publicar": true,
    "motivo": "O texto sustenta um evento real, recente (30/12) e no Brasil: temporais no RS com duas mortes, 16 feridos, 199 desalojados e 9 desabrigados, e cerca de 500 mil estabelecimentos sem energia, segundo a Defesa Civil e o governador. É um acontecimento novo, diferente dos já publicados (temporais anteriores a 29/12). O item 15 cobre balanço parcial de 28-29/12, com números bem menores, então não é o mesmo evento. Gravidade 5 pelas mortes.",
    "gravidade_primeiro_leitor": 5
+  }
+ },
+ {
+  "id": "04accced7f16",
+  "chave": "agua|4114906",
+  "secao": "abastecimento_energia",
+  "tipo_evento": "falta_de_agua",
+  "municipio": "Marilândia do Sul",
+  "uf": "PR",
+  "cod_ibge": "4114906",
+  "lat": -23.7733,
+  "lon": -51.2836,
+  "localizacao": "município",
+  "corpo_hidrico": null,
+  "data_evento": "2026-12-31",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "imediata",
+  "resumo": "A população de Marilândia do Sul está há vários dias com falta de água, segundo a Sanepar, porque um temporal cortou a energia das bombas dos poços. A produção foi retomada em 30/12, a normalização é gradual e caminhões-pipa estão sendo providenciados, priorizando unidades de saúde.",
+  "titulo": "Falta de água em Marilândia do Sul (PR) após temporal deixar poços sem energia",
+  "primeiro_visto_em": "2026-12-31T15:00:06-03:00",
+  "atualizado_em": "2026-12-31T15:04:12-03:00",
+  "fontes": [
+   {
+    "id": "9a6f44eb5ee6",
+    "titulo": "Moradores de Marilândia do Sul enfrentam falta de água na véspera de Ano-Novo",
+    "veiculo": "Canal 38",
+    "site": "https://canal38.com.br",
+    "url": "https://canal38.com.br/moradores-de-marilandia-do-sul-enfrentam-falta-de-agua-na-vespera-de-ano-novo/",
+    "publicado_rss": "2026-12-31T17:43:39+00:00",
+    "visto_em": "2026-12-31T15:00:06-03:00",
+    "evidencia": "A falta de água, que afeta a população há vários dias, tornou ainda mais difícil a rotina das famílias nesta quinta-feira (31), véspera de Ano-Novo.",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-31T15:05:53-03:00",
+   "publicar": true,
+   "motivo": "Falta de água em curso em Marilândia do Sul (PR), relatada como ocorrida há vários dias e ainda presente em 31/12, causada por queda de energia nas bombas dos poços após temporal. Atinge a população do município, não é pontual. Município pequeno, produção já retomada e normalização gradual prevista; por isso gravidade 3. É um evento distinto dos publicados (Apucarana/Grandes Rios é outro município).",
+   "gravidade_primeiro_leitor": 4
   }
  }
 ]
