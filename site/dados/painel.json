@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T14:35:13-03:00",
+ "gerado_em": "2027-01-01T15:03:39-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7,6 +7,77 @@
   "abastecimento_energia": "Abastecimento e energia"
  },
  "eventos": [
+  {
+   "id": "64b9e7dddbab",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "energia",
+   "titulo": "Ciclone deixa dois mortos e centenas de milhares sem energia no Rio Grande do Sul",
+   "resumo": "O ciclone extratropical de 30/12 causou duas mortes, em Erechim e Cachoeira do Sul, e deixou mais de 1 milhão de imóveis sem luz no pico; na manhã de 31/12 ainda eram cerca de 420 mil clientes sem energia. Ao menos 9 pessoas ficaram desabrigadas e 199 desalojadas, e o governo estadual pediu apoio do Exército.",
+   "gravidade": 5,
+   "urgencia": "imediata",
+   "municipio": "Porto Alegre",
+   "uf": "RS",
+   "cod_ibge": "4314902",
+   "lat": -30.0953,
+   "lon": -51.1644,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 2,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 208,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T17:30:07-03:00",
+   "atualizado_em": "2027-01-01T15:03:39-03:00",
+   "outros_locais": null,
+   "n_fontes": 4,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 4,
+   "com_texto": 4,
+   "fontes": [
+    {
+     "titulo": "Apagão no RS: 58,1 mil imóveis seguem sem luz no Ano Novo",
+     "veiculo": "NB Notícias",
+     "url": "https://www.nbnoticias.com.br/noticia/134310/apagao-no-rs-58-1-mil-imoveis-seguem-sem-luz-no-ano-novo",
+     "publicado_rss": "2027-01-01T17:00:33+00:00",
+     "visto_em": "2027-01-01T15:00:09-03:00",
+     "evidencia": "A prefeitura da capital decretou situação de emergência de nível II na quinta-feira (31)"
+    },
+    {
+     "titulo": "Mais de 134 mil clientes começam 2027 sem luz no RS",
+     "veiculo": "Agora RS",
+     "url": "https://agorars.com/agora-no-tempo/falta-de-luz-rs-134-mil-clientes-1-janeiro-2027/",
+     "publicado_rss": "2027-01-01T11:45:04+00:00",
+     "visto_em": "2027-01-01T09:30:07-03:00",
+     "evidencia": "Mais de 134 mil clientes começaram 2027 sem energia elétrica no Rio Grande do Sul."
+    },
+    {
+     "titulo": "Ciclone deixa dois mortos e centenas de milhares de imóveis sem luz no Rio Grande do Sul; veja vídeos",
+     "veiculo": "Revista Fórum",
+     "url": "https://revistaforum.com.br/brasil/ciclone-grande-do-sul-videos/",
+     "publicado_rss": "2026-12-31T15:08:03+00:00",
+     "visto_em": "2026-12-31T12:30:08-03:00",
+     "evidencia": "Temporais provocaram duas mortes em Erechim e Cachoeira do Sul, deixaram mais de 400 mil clientes sem energia elétrica e levaram ao cancelamento das comemorações de Ano-Novo em Porto Alegre."
+    },
+    {
+     "titulo": "Defesa Civil emite alerta Cell Broadcast para Porto Alegre e outros 23 municípios por ventos acima de 100 km/h",
+     "veiculo": "Agora RS",
+     "url": "https://agorars.com/agora-no-tempo/defesa-civil-alerta-cell-broadcast-porto-alegre-vento-100-km-h/",
+     "publicado_rss": "2026-12-30T18:51:38+00:00",
+     "visto_em": "2026-12-30T17:30:07-03:00",
+     "evidencia": "Quase 800 mil clientes estão sem energia elétrica no Rio Grande do Sul no fim da tarde desta quarta-feira (30), após um temporal com rajada de vento de 107 km/h em Porto Alegre."
+    }
+   ]
+  },
   {
    "id": "8d7482396d2a",
    "secao": "desastres",
@@ -189,69 +260,6 @@
      "publicado_rss": "2026-12-28T13:43:25+00:00",
      "visto_em": "2026-12-28T11:00:07-03:00",
      "evidencia": "A Defesa Civil registrou 34.502 pessoas afetadas pelas tempestades e mapeou 93 ocorrências em 78 municípios."
-    }
-   ]
-  },
-  {
-   "id": "64b9e7dddbab",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "energia",
-   "titulo": "Ciclone deixa dois mortos e centenas de milhares sem energia no Rio Grande do Sul",
-   "resumo": "O ciclone extratropical de 30/12 causou duas mortes, em Erechim e Cachoeira do Sul, e deixou mais de 1 milhão de imóveis sem luz no pico; na manhã de 31/12 ainda eram cerca de 420 mil clientes sem energia. Ao menos 9 pessoas ficaram desabrigadas e 199 desalojadas, e o governo estadual pediu apoio do Exército.",
-   "gravidade": 5,
-   "urgencia": "imediata",
-   "municipio": "Porto Alegre",
-   "uf": "RS",
-   "cod_ibge": "4314902",
-   "lat": -30.0953,
-   "lon": -51.1644,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 2,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 208,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T17:30:07-03:00",
-   "atualizado_em": "2027-01-01T09:33:27-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Mais de 134 mil clientes começam 2027 sem luz no RS",
-     "veiculo": "Agora RS",
-     "url": "https://agorars.com/agora-no-tempo/falta-de-luz-rs-134-mil-clientes-1-janeiro-2027/",
-     "publicado_rss": "2027-01-01T11:45:04+00:00",
-     "visto_em": "2027-01-01T09:30:07-03:00",
-     "evidencia": "Mais de 134 mil clientes começaram 2027 sem energia elétrica no Rio Grande do Sul."
-    },
-    {
-     "titulo": "Ciclone deixa dois mortos e centenas de milhares de imóveis sem luz no Rio Grande do Sul; veja vídeos",
-     "veiculo": "Revista Fórum",
-     "url": "https://revistaforum.com.br/brasil/ciclone-grande-do-sul-videos/",
-     "publicado_rss": "2026-12-31T15:08:03+00:00",
-     "visto_em": "2026-12-31T12:30:08-03:00",
-     "evidencia": "Temporais provocaram duas mortes em Erechim e Cachoeira do Sul, deixaram mais de 400 mil clientes sem energia elétrica e levaram ao cancelamento das comemorações de Ano-Novo em Porto Alegre."
-    },
-    {
-     "titulo": "Defesa Civil emite alerta Cell Broadcast para Porto Alegre e outros 23 municípios por ventos acima de 100 km/h",
-     "veiculo": "Agora RS",
-     "url": "https://agorars.com/agora-no-tempo/defesa-civil-alerta-cell-broadcast-porto-alegre-vento-100-km-h/",
-     "publicado_rss": "2026-12-30T18:51:38+00:00",
-     "visto_em": "2026-12-30T17:30:07-03:00",
-     "evidencia": "Quase 800 mil clientes estão sem energia elétrica no Rio Grande do Sul no fim da tarde desta quarta-feira (30), após um temporal com rajada de vento de 107 km/h em Porto Alegre."
     }
    ]
   },
@@ -7788,6 +7796,109 @@
    ]
   },
   {
+   "id": "731150ef5302",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Caçapava (SP) decreta emergência hídrica por 180 dias após falta de água",
+   "resumo": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 por 180 dias, em decreto publicado em 30/12, devido à falha no abastecimento da Sabesp e às altas temperaturas. Moradores de bairros como Reserva do Vale e Residencial Alta Vista relatam dias sem água, e a Sabesp diz ter trocado a bomba do sistema que atende quatro bairros, com normalização gradual prevista para o fim do dia.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Caçapava",
+   "uf": "SP",
+   "cod_ibge": "3508504",
+   "lat": -23.1037,
+   "lon": -45.7133,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T21:00:08-03:00",
+   "atualizado_em": "2027-01-01T15:03:33-03:00",
+   "outros_locais": null,
+   "n_fontes": 8,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 8,
+   "com_texto": 8,
+   "fontes": [
+    {
+     "titulo": "Falta de água em Caçapava: Justiça dá 24 horas para Sabesp normalizar",
+     "veiculo": "Metrovale Notícias",
+     "url": "https://metrovalenoticias.com.br/noticias/atualizacao-justica-24-horas-sabesp-agua-cacapava-multa-50-mil-0101/",
+     "publicado_rss": "2027-01-01T18:01:42+00:00",
+     "visto_em": "2027-01-01T15:00:09-03:00",
+     "evidencia": "Um parecer da Defesa Civil de Caçapava, de 29 de dezembro, apontou 14 localidades com falta ou indício de problema no abastecimento."
+    },
+    {
+     "titulo": "Falta de água e calor levam Caçapava a decretar emergência hídrica",
+     "veiculo": "spriomais",
+     "url": "https://spriomais.com.br/2026/12/31/falta-de-agua-e-calor-levam-cacapava-a-decretar-emergencia-hidrica/",
+     "publicado_rss": "2026-12-31T12:22:58+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "A Prefeitura de Caçapava decretou situação de emergência hídrica nível 1 nas áreas do município afetadas por problemas no abastecimento de água."
+    },
+    {
+     "titulo": "Caçapava decreta emergência hídrica por 180 dias após falhas no abastecimento de água",
+     "veiculo": "AgoraVale",
+     "url": "https://agoravale.com.br/noticias/cidades/cacapava-decreta-emergencia-hidrica-por-180-dias-apos-falhas-no-abastecimento-de-agua",
+     "publicado_rss": "2026-12-31T11:08:29+00:00",
+     "visto_em": "2026-12-31T08:30:06-03:00",
+     "evidencia": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 nas áreas da cidade afetadas pela falta de água."
+    },
+    {
+     "titulo": "Caçapava decreta emergência hídrica por 180 dias",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovo-al.com.br/noticia/2026/12/31/cacapava-decreta-emergencia-hidrica-por-180-dias",
+     "publicado_rss": "2026-12-31T06:13:03+00:00",
+     "visto_em": "2026-12-31T07:00:05-03:00",
+     "evidencia": "A falta de água potável e as altas temperaturas levaram a Prefeitura de Caçapava a decretar situação de emergência hídrica de nível 1 nas áreas afetadas."
+    },
+    {
+     "titulo": "Falta de água em Caçapava: emergência hídrica e ação contra a Sabesp",
+     "veiculo": "Metrovale Notícias",
+     "url": "https://metrovalenoticias.com.br/noticias/cacapava-emergencia-hidrica-justica-sabesp-3012/",
+     "publicado_rss": "2026-12-31T01:42:57+00:00",
+     "visto_em": "2026-12-30T23:00:06-03:00",
+     "evidencia": "A Prefeitura de Caçapava decretou emergência hídrica nas áreas atingidas pela falta de água e entrou na Justiça contra a Sabesp na noite desta quarta-feira (30)."
+    },
+    {
+     "titulo": "Prefeito de Caçapava decreta emergência hídrica e entra na Justiça contra a Sabesp por falta de água",
+     "veiculo": "Metrovale Notícias",
+     "url": "https://metrovalenoticias.com.br/noticias/prefeito-cacapava-emergencia-hidrica-acao-justica-sabesp-falta-de-agua/",
+     "publicado_rss": "2026-12-31T01:07:07+00:00",
+     "visto_em": "2026-12-30T22:30:06-03:00",
+     "evidencia": "O prefeito de Caçapava, Yan Lopes, decretou nesta quarta-feira (30) situação de emergência hídrica na cidade e anunciou uma ação judicial contra a Sabesp por causa da falta de água em bairros do município."
+    },
+    {
+     "titulo": "Falta de água e altas temperaturas fazem Caçapava decretar emergência hídrica por 180 dias",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/30/falta-de-agua-e-altas-temperaturas-fazem-cacapava-decretar-emergencia-hidrica-por-180-dias.ghtml",
+     "publicado_rss": "2026-12-31T00:44:51+00:00",
+     "visto_em": "2026-12-30T22:00:06-03:00",
+     "evidencia": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 nas áreas afetadas pela falta de abastecimento de água potável da Sabesp."
+    },
+    {
+     "titulo": "Falta de água em Caçapava: moradores da Reserva do Vale ficam dias sem abastecimento",
+     "veiculo": "Metrovale Notícias",
+     "url": "https://metrovalenoticias.com.br/noticias/falta-de-agua-cacapava-reserva-do-vale-sabesp-3012/",
+     "publicado_rss": "2026-12-30T23:41:12+00:00",
+     "visto_em": "2026-12-30T21:00:08-03:00",
+     "evidencia": "No bairro Reserva do Vale, uma moradora relatou dois dias sem abastecimento regular, segundo o Vale 360 News, e outros bairros da cidade enfrentam o problema em dias alternados."
+    }
+   ]
+  },
+  {
    "id": "e941eed3c0f4",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -13913,101 +14024,6 @@
    ]
   },
   {
-   "id": "731150ef5302",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Caçapava (SP) decreta emergência hídrica por 180 dias após falta de água",
-   "resumo": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 por 180 dias, em decreto publicado em 30/12, devido à falha no abastecimento da Sabesp e às altas temperaturas. Moradores de bairros como Reserva do Vale e Residencial Alta Vista relatam dias sem água, e a Sabesp diz ter trocado a bomba do sistema que atende quatro bairros, com normalização gradual prevista para o fim do dia.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Caçapava",
-   "uf": "SP",
-   "cod_ibge": "3508504",
-   "lat": -23.1037,
-   "lon": -45.7133,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T21:00:08-03:00",
-   "atualizado_em": "2026-12-31T09:35:11-03:00",
-   "outros_locais": null,
-   "n_fontes": 7,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 7,
-   "com_texto": 7,
-   "fontes": [
-    {
-     "titulo": "Falta de água e calor levam Caçapava a decretar emergência hídrica",
-     "veiculo": "spriomais",
-     "url": "https://spriomais.com.br/2026/12/31/falta-de-agua-e-calor-levam-cacapava-a-decretar-emergencia-hidrica/",
-     "publicado_rss": "2026-12-31T12:22:58+00:00",
-     "visto_em": "2026-12-31T09:30:07-03:00",
-     "evidencia": "A Prefeitura de Caçapava decretou situação de emergência hídrica nível 1 nas áreas do município afetadas por problemas no abastecimento de água."
-    },
-    {
-     "titulo": "Caçapava decreta emergência hídrica por 180 dias após falhas no abastecimento de água",
-     "veiculo": "AgoraVale",
-     "url": "https://agoravale.com.br/noticias/cidades/cacapava-decreta-emergencia-hidrica-por-180-dias-apos-falhas-no-abastecimento-de-agua",
-     "publicado_rss": "2026-12-31T11:08:29+00:00",
-     "visto_em": "2026-12-31T08:30:06-03:00",
-     "evidencia": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 nas áreas da cidade afetadas pela falta de água."
-    },
-    {
-     "titulo": "Caçapava decreta emergência hídrica por 180 dias",
-     "veiculo": "Correio do Povo Penedo",
-     "url": "https://correiodopovo-al.com.br/noticia/2026/12/31/cacapava-decreta-emergencia-hidrica-por-180-dias",
-     "publicado_rss": "2026-12-31T06:13:03+00:00",
-     "visto_em": "2026-12-31T07:00:05-03:00",
-     "evidencia": "A falta de água potável e as altas temperaturas levaram a Prefeitura de Caçapava a decretar situação de emergência hídrica de nível 1 nas áreas afetadas."
-    },
-    {
-     "titulo": "Falta de água em Caçapava: emergência hídrica e ação contra a Sabesp",
-     "veiculo": "Metrovale Notícias",
-     "url": "https://metrovalenoticias.com.br/noticias/cacapava-emergencia-hidrica-justica-sabesp-3012/",
-     "publicado_rss": "2026-12-31T01:42:57+00:00",
-     "visto_em": "2026-12-30T23:00:06-03:00",
-     "evidencia": "A Prefeitura de Caçapava decretou emergência hídrica nas áreas atingidas pela falta de água e entrou na Justiça contra a Sabesp na noite desta quarta-feira (30)."
-    },
-    {
-     "titulo": "Prefeito de Caçapava decreta emergência hídrica e entra na Justiça contra a Sabesp por falta de água",
-     "veiculo": "Metrovale Notícias",
-     "url": "https://metrovalenoticias.com.br/noticias/prefeito-cacapava-emergencia-hidrica-acao-justica-sabesp-falta-de-agua/",
-     "publicado_rss": "2026-12-31T01:07:07+00:00",
-     "visto_em": "2026-12-30T22:30:06-03:00",
-     "evidencia": "O prefeito de Caçapava, Yan Lopes, decretou nesta quarta-feira (30) situação de emergência hídrica na cidade e anunciou uma ação judicial contra a Sabesp por causa da falta de água em bairros do município."
-    },
-    {
-     "titulo": "Falta de água e altas temperaturas fazem Caçapava decretar emergência hídrica por 180 dias",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/30/falta-de-agua-e-altas-temperaturas-fazem-cacapava-decretar-emergencia-hidrica-por-180-dias.ghtml",
-     "publicado_rss": "2026-12-31T00:44:51+00:00",
-     "visto_em": "2026-12-30T22:00:06-03:00",
-     "evidencia": "A Prefeitura de Caçapava decretou situação de emergência hídrica de nível 1 nas áreas afetadas pela falta de abastecimento de água potável da Sabesp."
-    },
-    {
-     "titulo": "Falta de água em Caçapava: moradores da Reserva do Vale ficam dias sem abastecimento",
-     "veiculo": "Metrovale Notícias",
-     "url": "https://metrovalenoticias.com.br/noticias/falta-de-agua-cacapava-reserva-do-vale-sabesp-3012/",
-     "publicado_rss": "2026-12-30T23:41:12+00:00",
-     "visto_em": "2026-12-30T21:00:08-03:00",
-     "evidencia": "No bairro Reserva do Vale, uma moradora relatou dois dias sem abastecimento regular, segundo o Vale 360 News, e outros bairros da cidade enfrentam o problema em dias alternados."
-    }
-   ]
-  },
-  {
    "id": "afaee451524c",
    "secao": "desastres",
    "tipo_evento": "decreto_emergencia_calamidade",
@@ -16920,69 +16936,6 @@
      "publicado_rss": "2026-12-27T00:37:38+00:00",
      "visto_em": "2026-12-26T22:00:06-03:00",
      "evidencia": "Pelo menos 55 dos 62 municípios do estado estão em situação de emergência, enquanto outros sete permanecem em alerta por causa dos impactos da estiagem e das queimadas."
-    }
-   ]
-  },
-  {
-   "id": "5eec89857b0e",
-   "secao": "agua_barragens",
-   "tipo_evento": "seca_estiagem",
-   "titulo": "Governo Federal reconhece situação de emergência por estiagem em Ibipitanga (BA)",
-   "resumo": "Portaria da Defesa Civil Nacional publicada no DOU em 24/12 reconheceu a situação de emergência em Ibipitanga por causa da estiagem. A prefeitura pode agora solicitar recursos da União pelo S2iD.",
-   "gravidade": 4,
-   "urgencia": "acompanhamento",
-   "municipio": "Ibipitanga",
-   "uf": "BA",
-   "cod_ibge": "2912509",
-   "lat": -12.8593,
-   "lon": -42.3597,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-24",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-28T09:30:07-03:00",
-   "atualizado_em": "2026-12-29T14:34:45-03:00",
-   "outros_locais": null,
-   "n_fontes": 3,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 3,
-   "com_texto": 3,
-   "fontes": [
-    {
-     "titulo": "Com estiagem e previsão de chuvas irregulares na Bahia, União reconhece situação de emergência em município …",
-     "veiculo": "Bnews",
-     "url": "https://www.bnews.com.br/noticias/politica/com-estiagem-e-previsao-de-chuvas-irregulares-na-bahia-uniao-reconhece-situacao-de-emergencia-em-municipio-baiano.html",
-     "publicado_rss": "2026-12-29T17:05:00+00:00",
-     "visto_em": "2026-12-29T14:30:07-03:00",
-     "evidencia": "O município de Ibipitanga, no sudoeste da Bahia, teve a situação de emergência reconhecida pelo governo federal em decorrência da estiagem que atinge a região."
-    },
-    {
-     "titulo": "Imprimir - Estiagem leva Governo Federal a decretar situação de emergência em Ibipitanga",
-     "veiculo": "Achei Sudoeste",
-     "url": "https://www.acheisudoeste.com.br/noticias/ibipitanga/estiagem-leva-governo-federal-a-decretar-situacao-de-emergencia-em-ibipitanga/imprimir",
-     "publicado_rss": "2026-12-28T12:03:59+00:00",
-     "visto_em": "2026-12-28T10:00:06-03:00",
-     "evidencia": "O Governo Federal reconheceu a situação de emergência no município de Ibipitanga, em razão da estiagem que atinge a região."
-    },
-    {
-     "titulo": "Estiagem leva Governo Federal a decretar situação de emergência em Ibipitanga",
-     "veiculo": "Achei Sudoeste",
-     "url": "https://www.acheisudoeste.com.br/noticias/ibipitanga/estiagem-leva-governo-federal-a-decretar-situacao-de-emergencia-em-ibipitanga",
-     "publicado_rss": "2026-12-28T12:02:42+00:00",
-     "visto_em": "2026-12-28T09:30:07-03:00",
-     "evidencia": "O Governo Federal reconheceu a situação de emergência no município de Ibipitanga, em razão da estiagem que atinge a região."
     }
    ]
   },
@@ -29015,48 +28968,45 @@
   ]
  },
  "contagem": {
-  "publicados": 170,
+  "publicados": 169,
   "em_acompanhamento": 23,
-  "aguardando": 25
+  "aguardando": 26
  },
  "rodada": {
-  "ultima_rodada": "2027-01-01T14:30:07-03:00",
-  "janela_horas": 2,
+  "ultima_rodada": "2027-01-01T15:00:09-03:00",
+  "janela_horas": 3,
   "coleta": {
-   "janela_horas": 2,
-   "buscas": 38,
-   "itens_brutos": 53,
-   "itens_unicos": 44,
-   "completa": false,
-   "novos": 16,
-   "descartes_filtro": 2
+   "janela_horas": 3,
+   "buscas": 39,
+   "itens_brutos": 67,
+   "itens_unicos": 56,
+   "completa": true,
+   "novos": 4,
+   "descartes_filtro": 0
   },
   "triagem": {
    "executada": true,
-   "na_fila": 16,
-   "passaram_passo1": 8,
-   "lidas_passo2": 8,
-   "eventos_extraidos": 6,
-   "eventos_decididos": 2,
+   "na_fila": 4,
+   "passaram_passo1": 4,
+   "lidas_passo2": 4,
+   "eventos_extraidos": 3,
+   "eventos_decididos": 1,
    "fora_do_lote": 0,
-   "espera_lote_s": 63,
+   "espera_lote_s": 0,
    "pendentes": 0,
-   "ana_na_midia": 1,
+   "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.01044,
-   "chamadas": 11,
+   "custo_rodada_usd": 0.002075,
+   "chamadas": 5,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.005066,
-    "claude-sonnet-5-5": 0.005374
+    "claude-haiku-5-5": 0.002075
    }
   },
-  "avisos": [
-   "busca 'vertimento usina hidrelétrica': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
-  ]
+  "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.1984,
-  "mes_usd": 0.1984,
+  "hoje_usd": 0.2005,
+  "mes_usd": 0.2005,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
