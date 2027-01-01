@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T18:35:03-03:00",
+ "gerado_em": "2027-01-01T19:05:21-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7820,21 +7820,21 @@
    ]
   },
   {
-   "id": "117bbfbf4dfa",
+   "id": "5b0e166e4b55",
    "secao": "abastecimento_energia",
-   "tipo_evento": "energia",
-   "titulo": "Temporais deixam 80 mil consumidores sem energia em Foz do Iguaçu (PR)",
-   "resumo": "Vendaval em 29/12 e novo temporal em 30/12 derrubaram árvores e postes e destelharam imóveis em Foz do Iguaçu; segundo a prefeitura, cerca de 80 mil consumidores ficaram sem energia. A prefeitura estuda decretar calamidade pública e não há registro de feridos até o momento.",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de energia compromete abastecimento de água em mais de 90% de Caxias do Sul (RS)",
+   "resumo": "O Samae informou que a interrupção de energia nas estações de bombeamento das barragens do Faxinal, Maestra e Marrecas, e em outras unidades, compromete o abastecimento em mais de 90% da cidade. A RGE trabalhava para restabelecer a energia, e a distribuição deve normalizar aos poucos conforme as bombas voltarem a operar.",
    "gravidade": 4,
    "urgencia": "imediata",
-   "municipio": "Foz do Iguaçu",
-   "uf": "PR",
-   "cod_ibge": "4108304",
-   "lat": -25.468,
-   "lon": -54.4832,
+   "municipio": "Caxias do Sul",
+   "uf": "RS",
+   "cod_ibge": "4305108",
+   "lat": -29.1022,
+   "lon": -51.0237,
    "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-29",
+   "corpo_hidrico": "barragens do Faxinal, Maestra e Marrecas",
+   "data_evento": "2026-12-30",
    "indicadores": {
     "mortes": 0,
     "desaparecidos": 0,
@@ -7847,365 +7847,38 @@
     "abastecimento_interrompido": true,
     "alerta": "nenhum"
    },
-   "primeiro_visto_em": "2026-12-30T11:30:07-03:00",
-   "atualizado_em": "2027-01-01T18:33:49-03:00",
-   "outros_locais": [],
-   "n_fontes": 38,
-   "n_veiculos": 26,
-   "fonte_unica": false,
-   "com_evidencia": 38,
-   "com_texto": 34,
-   "fontes": [
-    {
-     "titulo": "Mais de 50 mil imóveis seguem sem luz no Paraná nesta sexta-feira (1º), aponta Aneel",
-     "veiculo": "ND Mais",
-     "url": "https://ndmais.com.br/infraestrutura/falta-de-luz-no-parana-50-mil-imoveis-sem-energia/",
-     "publicado_rss": "2027-01-01T21:18:46+00:00",
-     "visto_em": "2027-01-01T18:30:08-03:00",
-     "evidencia": "Mais de 50 mil unidades consumidoras seguem sem energia eletrica em 139 cidades do Parana nesta sexta-feira (1º), de acordo com a Aneel."
-    },
-    {
-     "titulo": "Foz do Iguaçu decreta Situação de Emergência após temporal com vento de 122 km/h",
-     "veiculo": "A Gazeta Web",
-     "url": "https://agazetaweb.com/noticia/62461/foz-do-iguacu-decreta-situacao-de-emergencia-apos-temporal-com-vento-de-122-km-h",
-     "publicado_rss": "2027-01-01T20:25:00+00:00",
-     "visto_em": "2027-01-01T17:30:07-03:00",
-     "evidencia": "A Prefeitura de Foz do Iguaçu decretou situação de emergência na quinta-feira (31), depois dos estragos dos temporais de terça-feira (29) e quarta-feira (30)."
-    },
-    {
-     "titulo": "Foz enfrenta sequência de eventos climáticos em 40 dias",
-     "veiculo": "GDia",
-     "url": "https://gdia.com.br/noticia/7642/foz-enfrenta-sequencia-de-eventos-climaticos-em-40-dias",
-     "publicado_rss": "2027-01-01T17:52:00+00:00",
-     "visto_em": "2027-01-01T15:30:07-03:00",
-     "evidencia": "a Prefeitura decretou situação de emergência por 180 dias"
-    },
-    {
-     "titulo": "Simepar identifica fenômeno com ventos de 120 km/h após destruição em Foz do Iguaçu; cidade decreta emergência",
-     "veiculo": "Banda B",
-     "url": "https://www.bandab.com.br/noticias-parana/simepar-identifica-fenomeno-ventos-120-km-h-apos-destruicao-foz-do-iguacu-cidade-decreta-emergencia/",
-     "publicado_rss": "2027-01-01T14:43:00+00:00",
-     "visto_em": "2027-01-01T12:30:06-03:00",
-     "evidencia": "a administração municipal decretou situação de emergência em Foz do Iguaçu na quinta-feira (31), com validade de 180 dias."
-    },
-    {
-     "titulo": "Enxurrada arrasta destroços contra veículos e motoristas ficam em pânico; veja vídeo",
-     "veiculo": "Perrengue Mato Grosso",
-     "url": "https://perrenguematogrosso.com/noticia/78363/enxurrada-arrasta-destrocos-contra-veiculos-e-motoristas-ficam-em-panico-veja-video",
-     "publicado_rss": "2027-01-01T12:35:00+00:00",
-     "visto_em": "2027-01-01T10:00:06-03:00",
-     "evidencia": "A tempestade provocou queda de árvores, danos em estruturas e deixou aproximadamente 92 mil imóveis sem energia elétrica."
-    },
-    {
-     "titulo": "Temporal em Foz é classificado como downburst pelo Simepar",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2027/01/01/temporal-que-deixou-estragos-em-foz-do-iguacu-e-classificado-como-downburst-com-ventos-de-cerca-de-120-km-h/",
-     "publicado_rss": "2027-01-01T09:35:19+00:00",
-     "visto_em": "2027-01-01T08:00:06-03:00",
-     "evidencia": "a Prefeitura de Foz do Iguaçu publicou um decreto de situação de emergência na tarde desta quinta-feira (31)"
-    },
-    {
-     "titulo": "Foz do Iguaçu decreta emergência após temporais com ventos de 122 km por hora",
-     "veiculo": "paranahoje.com.br",
-     "url": "https://paranahoje.com.br/foz-do-iguacu-decreta-emergencia-apos-temporais-com-ventos-de-122-km-por-hora/",
-     "publicado_rss": "2027-01-01T08:47:10+00:00",
-     "visto_em": "2027-01-01T07:00:05-03:00",
-     "evidencia": "A Prefeitura de Foz do Iguaçu decretou situação de emergência em todo o município após fortes temporais atingirem a região oeste do Paraná entre a terça e a quarta-feira."
-    },
-    {
-     "titulo": "Foz do Iguaçu decreta situação de emergência por 180 dias após temporais",
-     "veiculo": "Tribuna do Sertão",
-     "url": "https://www.tribunadosertao.com.br/cidades/2026/12/31/1057371-foz-do-iguacu-decreta-situacao-de-emergencia-por-180-dias-apos-temporais",
-     "publicado_rss": "2027-01-01T00:10:16+00:00",
-     "visto_em": "2026-12-31T21:30:06-03:00",
-     "evidencia": "A Prefeitura de Foz do Iguaçu (PR) declarou situação de emergência nesta quinta-feira (31), após os temporais que atingiram o município nos dias 29 e 30 de dezembro."
-    },
-    {
-     "titulo": "Temporal que deixou estragos em Foz do Iguaçu é classificado como 'downburst', com ventos de cerca de 120 km/h",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/31/temporal-foz-do-iguacu-downburst-ventos-120-kmh.ghtml",
-     "publicado_rss": "2026-12-31T22:49:56+00:00",
-     "visto_em": "2026-12-31T21:30:06-03:00",
-     "evidencia": "A Prefeitura de Foz do Iguaçu, no Oeste do Paraná, decretou situação de emergência após fortes chuvas e ventos atingirem a cidade entre os dias 29 e 30 de dezembro."
-    },
-    {
-     "titulo": "Últimas notícias | Fenômeno com ventos de 122 km/h é classificado como downburst, em Foz do Iguaçu",
-     "veiculo": "Band News FM Curitiba",
-     "url": "https://bandnewsfmcuritiba.com/fenomeno-com-ventos-de-122-km-h-e-classificado-como-downburst-em-foz-do-iguacu/",
-     "publicado_rss": "2027-01-01T00:09:13+00:00",
-     "visto_em": "2026-12-31T21:30:06-03:00",
-     "evidencia": "Nesta quinta-feira (31), a prefeitura de Foz do Iguaçu decretou situação de emergência por causa dos estragos causados pelos temporais."
-    },
-    {
-     "titulo": "Com mais de 50 mil sem energia no Paraná, Moro cobra concessionárias e diz que 'o cliente sempre tem razão'",
-     "veiculo": "ND Mais",
-     "url": "https://ndmais.com.br/infraestrutura/com-mais-de-50-mil-sem-energia-no-parana-moro-cobra-concessionarias-e-diz-que-o-cliente-sempre-tem-razao/",
-     "publicado_rss": "2027-01-01T00:09:15+00:00",
-     "visto_em": "2026-12-31T21:30:06-03:00",
-     "evidencia": "Com 52.459 unidades consumidoras sem energia elétrica no Paraná na noite desta quinta-feira (31), segundo dados do painel de monitoramento da Aneel"
-    },
-    {
-     "titulo": "Vídeo: Temporal deixa 70% da cidade de Foz do Iguaçu às escuras | Jornal Hoje",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/jornal-hoje/video/temporal-deixa-70-da-cidade-de-foz-do-iguacu-as-escuras-15375975.ghtml",
-     "publicado_rss": "2026-12-31T22:55:32+00:00",
-     "visto_em": "2026-12-31T21:00:06-03:00",
-     "evidencia": "Temporal deixa 70% da cidade de Foz do Iguaçu às escuras"
-    },
-    {
-     "titulo": "Vendaval de 112 km/h provoca destruição em Foz do Iguaçu e deixa mais de 90 mil imóveis sem luz",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/31/vendaval-de-112-kmh-provoca-destruicao-em-foz-do-iguacu-e-deixa-mais-de-90-mil-imoveis-sem-luz.ghtml",
-     "publicado_rss": "2026-12-31T23:55:35+00:00",
-     "visto_em": "2026-12-31T21:00:06-03:00",
-     "evidencia": "Mais de noventa mil pessoas ficaram sem luz."
-    },
-    {
-     "titulo": "Temporal deixa 70% da cidade de Foz do Iguaçu às escuras",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/jornal-hoje/video/temporal-deixa-70-da-cidade-de-foz-do-iguacu-as-escuras-15375975.ghtml",
-     "publicado_rss": "2026-12-31T22:55:32+00:00",
-     "visto_em": "2026-12-31T20:30:07-03:00",
-     "evidencia": "Temporal deixa 70% da cidade de Foz do Iguaçu às escuras"
-    },
-    {
-     "titulo": "Após tempestades e ventos de 86 km/h, Foz do Iguaçu decreta situação de emergência",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/31/situacao-de-emergencia-foz-do-iguacu.ghtml",
-     "publicado_rss": "2026-12-31T21:28:37+00:00",
-     "visto_em": "2026-12-31T20:00:06-03:00",
-     "evidencia": "A Prefeitura de Foz do Iguaçu, no Oeste do Paraná, decretou situação de emergência após fortes chuvas e ventos atingirem a cidade entre os dias 29 e 30 de dezembro."
-    },
-    {
-     "titulo": "Prefeitura de Foz do Iguaçu decreta situação de emergência",
-     "veiculo": "Portal iG",
-     "url": "https://ultimosegundo.ig.com.br/2026-12-31/prefeitura-de-foz-do-iguacu-decreta-situacao-de-emergencia.html",
-     "publicado_rss": "2026-12-31T22:38:00+00:00",
-     "visto_em": "2026-12-31T20:00:06-03:00",
-     "evidencia": "Na tarde de quarta-feira (30), o temporal deixou cerca de 70% de Foz do Iguaçu sem energia elétrica, com 48.906 imóveis ainda sem luz na manhã desta quinta (31), segundo a Copel."
-    },
-    {
-     "titulo": "Foz do Iguaçu decreta situação de emergência após temporais com ventos de 122 km/h",
-     "veiculo": "O Presente",
-     "url": "https://www.opresente.com.br/municipios/foz-do-iguacu-decreta-situacao-de-emergencia-apos-temporais-com-ventos-de-122-km-h/",
-     "publicado_rss": "2026-12-31T22:19:41+00:00",
-     "visto_em": "2026-12-31T20:00:06-03:00",
-     "evidencia": "Foz do Iguaçu decreta situação de emergência após temporais com ventos de 122 km/h"
-    },
-    {
-     "titulo": "Foz do Iguaçu decreta situação de emergência após temporais",
-     "veiculo": "O Presente",
-     "url": "https://www.opresente.com.br/municipios/foz-iguacu-decreta-situacao-emergencia-temporais/",
-     "publicado_rss": "2026-12-31T22:19:41+00:00",
-     "visto_em": "2026-12-31T19:30:06-03:00",
-     "evidencia": "Foz do Iguaçu decreta situação de emergência após temporais"
-    },
-    {
-     "titulo": "Prefeitura de Foz do Iguaçu decreta situação de emergência após temporais causarem estragos em todo o município",
-     "veiculo": "Prefeitura Municipal de Foz do Iguaçu",
-     "url": "https://www.foz.pr.gov.br/prefeitura-de-foz-do-iguacu-decreta-situacao-de-emergencia-apos-temporais-causarem-estragos-em-todo-o-municipio/",
-     "publicado_rss": "2026-12-31T20:46:28+00:00",
-     "visto_em": "2026-12-31T18:30:07-03:00",
-     "evidencia": "A Prefeitura de Foz do Iguaçu decretou situação de emergência em razão dos estragos causados pelos temporais que atingiram o município na terça (29) e quarta-feira (30)."
-    },
-    {
-     "titulo": "Foz do Iguaçu está em estado de emergência, decreta Prefeitura após temporal com ventos de mais de 120 km/h",
-     "veiculo": "CGN",
-     "url": "https://cgn.inf.br/noticia/2266694/foz-do-iguacu-esta-em-estado-de-emergencia-decreta-prefeitura-apos-temporal-com-ventos-de-mais-de-120-km-h",
-     "publicado_rss": "2026-12-31T21:15:00+00:00",
-     "visto_em": "2026-12-31T18:30:07-03:00",
-     "evidencia": "Foz do Iguaçu entrou em situação de emergência nesta quinta-feira (31), após dois dias de temporais provocarem estragos em diferentes regiões do município."
-    },
-    {
-     "titulo": "Sergio Moro cobra Copel e Sanepar após falta de água e luz no Paraná",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/politica/sergio-moro-cobra-copel-e-sanepar-apos-falta-de-agua-e-luz-no-parana",
-     "publicado_rss": "2026-12-31T20:39:09+00:00",
-     "visto_em": "2026-12-31T18:00:07-03:00",
-     "evidencia": "Na manhã desta quinta-feira (31), mais de 62 mil unidades consumidoras estavam sem eletricidade."
-    },
-    {
-     "titulo": "Temporal deixa mais de 62 mil imóveis sem luz em Foz do Iguaçu - aRede",
-     "veiculo": "aRede",
-     "url": "https://arede.info/cotidiano/702384/temporal-deixa-mais-de-62-mil-imoveis-sem-luz-em-foz-do-iguacu",
-     "publicado_rss": "2026-12-31T19:18:04+00:00",
-     "visto_em": "2026-12-31T17:00:07-03:00",
-     "evidencia": "Na manhã desta quinta-feira, 62.545 unidades consumidoras ainda estavam sem energia, segundo a Copel."
-    },
-    {
-     "titulo": "Mais detalhes do temporal que provocou destruição em Foz do Iguaçu",
-     "veiculo": "blog do berimbau",
-     "url": "https://blogdoberimbau.com/mais-detalhes-do-temporal-que-provocou-destruicao-em-foz-do-iguacu/",
-     "publicado_rss": "2026-12-31T18:48:47+00:00",
-     "visto_em": "2026-12-31T16:00:08-03:00",
-     "evidencia": "Aproximadamente 70% da cidade ficou sem energia elétrica."
-    },
-    {
-     "titulo": "Galho despenca de árvore e atinge motociclista durante temporal; veja vídeo",
-     "veiculo": "O Matogrossense",
-     "url": "https://omatogrossense.com/galho-despenca-de-arvore-e-atinge-motociclista-durante-temporal-veja-video/",
-     "publicado_rss": "2026-12-31T16:21:42+00:00",
-     "visto_em": "2026-12-31T14:00:08-03:00",
-     "evidencia": "Um motociclista foi atingido por um galho de árvore que caiu durante um temporal na quarta-feira (30), em Foz do Iguaçu, no Paraná."
-    },
-    {
-     "titulo": "Foz do Iguaçu prepara decreto de emergência após temporais",
-     "veiculo": "Gazeta do Paraná",
-     "url": "https://gazetadoparana.com.br/publico/foz-do-iguacu-prepara-decreto-de-emergencia-apos-temporais",
-     "publicado_rss": "2026-12-31T16:00:00+00:00",
-     "visto_em": "2026-12-31T13:00:08-03:00",
-     "evidencia": "Dois temporais em dias seguidos deixaram cerca de 80 mil consumidores sem energia e danificaram estruturas públicas; calamidade ainda é avaliada"
-    },
-    {
-     "titulo": "Temporal deixa rastro de destruição e mais de 62 mil sem luz em Foz do Iguaçu",
-     "veiculo": "TNOnline",
-     "url": "https://tnonline.uol.com.br/noticias/parana/temporal-deixa-rastro-de-destruicao-e-mais-de-62-mil-sem-luz-em-foz-do-iguacu-1186459",
-     "publicado_rss": "2026-12-31T13:01:51+00:00",
-     "visto_em": "2026-12-31T11:30:06-03:00",
-     "evidencia": "A administração municipal prepara um decreto de situação de emergência e não descarta decretar estado de calamidade pública"
-    },
-    {
-     "titulo": "(VÍDEO) Foz do Iguaçu amanhece com rastro de estragos após temporal",
-     "veiculo": "Portal TN Sul",
-     "url": "https://tnsul.com/2026/12/31/video-foz-do-iguacu-amanhece-com-rastro-de-estragos-apos-temporal/",
-     "publicado_rss": "2026-12-31T13:48:07+00:00",
-     "visto_em": "2026-12-31T11:00:07-03:00",
-     "evidencia": "Cerca de 70% da cidade ficou sem energia elétrica."
-    },
-    {
-     "titulo": "Temporal deixa rastro de destruição e mais de 62 mil sem luz em Foz do Iguaçu - aRede",
-     "veiculo": "aRede",
-     "url": "https://arede.info/cotidiano/702364/temporal-deixa-rastro-de-destruicao-e-mais-de-62-mil-sem-luz-em-foz-do-iguacu",
-     "publicado_rss": "2026-12-31T12:29:04+00:00",
-     "visto_em": "2026-12-31T11:00:07-03:00",
-     "evidencia": "Foz do Iguaçu amanheceu nesta quinta-feira (31) sob forte impacto de um temporal que atingiu o município no fim da tarde de quarta-feira (30), deixando dezenas de milhares de imóveis sem energia elétrica, vias bloqueadas e danos em estruturas públicas."
-    },
-    {
-     "titulo": "Temporal e rajadas de vento deixam rastro de destruição em Foz; cobertura da aduana da Ponte da Amizade foi arrancada",
-     "veiculo": "Banda B",
-     "url": "https://www.bandab.com.br/noticias-parana/temporal-e-rajadas-de-vento-deixam-rastro-de-destruicao-em-foz-cobertura-da-aduana-da-ponte-da-amizade-foi-arrancada/",
-     "publicado_rss": "2026-12-31T13:11:00+00:00",
-     "visto_em": "2026-12-31T11:00:07-03:00",
-     "evidencia": "aproximadamente 70% do município chegou a ficar sem energia elétrica em decorrência dos danos provocados pelas tempestades na rede de distribuição"
-    },
-    {
-     "titulo": "Temporal causa destruição em Foz do Iguaçu e deixa mais de 62 mil imóveis sem energia",
-     "veiculo": "MZ Notícia",
-     "url": "https://mznoticia.com.br/temporal-causa-destruicao-em-foz-do-iguacu-e-deixa-mais-de-62-mil-imoveis-sem-energia/",
-     "publicado_rss": "2026-12-31T12:42:15+00:00",
-     "visto_em": "2026-12-31T10:00:07-03:00",
-     "evidencia": "Segundo a Companhia Paranaense de Energia (Copel), 62.545 unidades consumidoras permaneciam sem fornecimento de energia na manhã desta quinta-feira."
-    },
-    {
-     "titulo": "FOZ DO IGUAÇU AMANHECE COM ÁRVORES CAÍDAS E MAIS DE 62 MIL IMÓVEIS SEM ENERGIA APÓS TEMPORAL",
-     "veiculo": "RRMAIS",
-     "url": "https://www.rrmais.com.br/noticia/noticias/parana/foz-do-iguacu-amanhece-com-arvores-caidas-e-mais-de-62-mil-imoveis-sem-energia-apos-temporal",
-     "publicado_rss": "2026-12-31T11:52:00+00:00",
-     "visto_em": "2026-12-31T09:00:06-03:00",
-     "evidencia": "Diante da dimensão dos estragos, a Prefeitura prepara um decreto de situação de emergência e não descarta decretar estado de calamidade pública, dependendo do relatório da Defesa Civil."
-    },
-    {
-     "titulo": "Foz do Iguaçu amanhece com um rastro de estragos após temporal",
-     "veiculo": "Band News FM Curitiba",
-     "url": "https://bandnewsfmcuritiba.com/foz-do-iguacu-amanhece-com-um-rastro-de-estragos-apos-temporal/",
-     "publicado_rss": "2026-12-31T11:33:41+00:00",
-     "visto_em": "2026-12-31T09:00:06-03:00",
-     "evidencia": "Cerca de 70% da cidade ficou sem energia elétrica."
-    },
-    {
-     "titulo": "Temporais provocam destruição e deixam 80 mil imóveis sem energia em Foz do Iguaçu",
-     "veiculo": "Portal Notícia da Região",
-     "url": "https://www.portalnoticiadaregiao.com.br/temporais-provocam-destruicao-e-deixam-80-mil-imoveis-sem-energia-em-foz-do-iguacu/",
-     "publicado_rss": "2026-12-31T11:38:06+00:00",
-     "visto_em": "2026-12-31T09:00:06-03:00",
-     "evidencia": "Segundo a Prefeitura, aproximadamente 80 mil unidades consumidoras ficaram sem fornecimento de energia elétrica."
-    },
-    {
-     "titulo": "Prefeitura de Foz avalia decretar calamidade pública após dois dias de temporais",
-     "veiculo": "GDia",
-     "url": "https://gdia.com.br/noticia/7635/prefeitura-de-foz-avalia-decretar-calamidade-publica-apos-dois-dias-de-temporais",
-     "publicado_rss": "2026-12-31T09:50:00+00:00",
-     "visto_em": "2026-12-31T07:00:05-03:00",
-     "evidencia": "Cerca de 80 mil consumidores ficaram sem energia elétrica."
-    },
-    {
-     "titulo": "Foz avalia estado de calamidade pública após novos temporais",
-     "veiculo": "Agora Litoral",
-     "url": "https://agoralitoral.com.br/2026/12/31/apos-novo-temporal-prefeitura-de-foz-do-iguacu-avalia-decretar-estado-de-calamidade-publica/",
-     "publicado_rss": "2026-12-31T09:15:46+00:00",
-     "visto_em": "2026-12-31T07:00:05-03:00",
-     "evidencia": "Cerca de 80 mil unidades consumidoras ficaram sem fornecimento de energia elétrica após galhos e troncos atingirem a rede de alta tensão."
-    },
-    {
-     "titulo": "VÍDEOS: Temporal em Foz do Iguaçu causa destruição e deixa 80 mil sem energia",
-     "veiculo": "A Gazeta Web",
-     "url": "https://agazetaweb.com/noticia/62446/videos-temporal-em-foz-do-iguacu-causa-destruicao-e-deixa-80-mil-sem-energia",
-     "publicado_rss": "2026-12-31T02:25:00+00:00",
-     "visto_em": "2026-12-30T23:30:07-03:00",
-     "evidencia": "Segundo a Prefeitura de Foz do Iguaçu, cerca de 80 mil consumidores ficaram sem energia elétrica e a administração municipal estuda decretar calamidade pública."
-    },
-    {
-     "titulo": "Prefeitura de Foz do Iguaçu avalia decretar calamidade após temporais",
-     "veiculo": "Ubiratã Online Notícias",
-     "url": "https://ubirataonline.com.br/prefeitura-de-foz-do-iguacu-avalia-decretar-calamidade-apos-temporais/",
-     "publicado_rss": "2026-12-31T00:56:17+00:00",
-     "visto_em": "2026-12-30T22:00:06-03:00",
-     "evidencia": "O impacto na rede elétrica foi significativo, deixando cerca de 80 mil consumidores sem energia."
-    },
-    {
-     "titulo": "Rajadas de 82 km/h derrubam árvores e deixam milhares sem luz em Foz do Iguaçu",
-     "veiculo": "Ric.com.br",
-     "url": "https://ric.com.br/cotidiano/vendaval-deixa-milhares-sem-luz-em-foz-do-iguacu/",
-     "publicado_rss": "2026-12-30T13:45:15+00:00",
-     "visto_em": "2026-12-30T11:30:07-03:00",
-     "evidencia": "Mais de 2 mil imóveis continuam sem energia elétrica em Foz do Iguaçu, no Oeste do Paraná, na manhã desta quarta-feira (30), após o temporal que atingiu o município no fim da tarde de terça-feira (29)."
-    }
-   ]
-  },
-  {
-   "id": "dc98ce114381",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "energia",
-   "titulo": "Maquiné (RS) sem luz e sem água encanada após temporal; 119 mil clientes sem energia no estado",
-   "resumo": "Após o temporal de 30/12, 119 mil clientes seguiam sem energia no RS às 16h de 01/01, com protestos e bloqueios de rodovia. Em Maquiné, 80% do município está sem luz e sem água encanada, pois os poços dependem de energia, e a prefeitura decretou situação de emergência.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Maquiné",
-   "uf": "RS",
-   "cod_ibge": "4311775",
-   "lat": -29.6356,
-   "lon": -50.2084,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2027-01-01T18:30:08-03:00",
-   "atualizado_em": "2027-01-01T18:33:24-03:00",
+   "primeiro_visto_em": "2026-12-30T22:30:06-03:00",
+   "atualizado_em": "2027-01-01T19:04:02-03:00",
    "outros_locais": null,
-   "n_fontes": 1,
-   "n_veiculos": 1,
-   "fonte_unica": true,
-   "com_evidencia": 1,
-   "com_texto": 1,
+   "n_fontes": 3,
+   "n_veiculos": 3,
+   "fonte_unica": false,
+   "com_evidencia": 3,
+   "com_texto": 3,
    "fontes": [
     {
-     "titulo": "RS tem 119 mil sem luz dois dias após temporal, e moradores protestam",
-     "veiculo": "TV Sim Brasil",
-     "url": "https://tvsimbrasil.com.br/rs/rio-grande-do-sul/infra/noticia/2027/01/01/rs-tem-119-mil-sem-luz-dois-dias-apos-temporal-moradores-protestam",
-     "publicado_rss": "2027-01-01T20:16:34+00:00",
-     "visto_em": "2027-01-01T18:30:08-03:00",
-     "evidencia": "Sem luz, Maquiné também ficou sem água encanada, porque o abastecimento depende de poços artesianos elétricos, e por isso a prefeitura decretou situação de emergência."
+     "titulo": "Energia retorna ao Sistema Marrecas e abastecimento de água deve ser normalizado até domingo em Caxias",
+     "veiculo": "GZH",
+     "url": "https://gauchazh.clicrbs.com.br/pioneiro/geral/noticia/2027/01/energia-retorna-ao-sistema-marrecas-e-abastecimento-de-agua-deve-ser-normalizado-ate-domingo-em-caxias-cmydasxx601b9017uc4ccvkkt.html",
+     "publicado_rss": "2027-01-01T20:45:55+00:00",
+     "visto_em": "2027-01-01T19:00:08-03:00",
+     "evidencia": "O fornecimento foi comprometido após o temporal que atingiu a região na quarta-feira (30)."
+    },
+    {
+     "titulo": "Abastecimento de água começa a ser normalizado em bairros de Caxias do Sul",
+     "veiculo": "Leouve",
+     "url": "https://leouve.com.br/cidades/abastecimento-de-agua-comeca-a-ser-normalizado-em-bairros-de-caxias-do-sul/",
+     "publicado_rss": "2027-01-01T13:05:58+00:00",
+     "visto_em": "2027-01-01T11:00:06-03:00",
+     "evidencia": "Já o Sistema Marrecas, responsável por aproximadamente 27% do abastecimento de Caxias do Sul, permanece sem energia elétrica."
+    },
+    {
+     "titulo": "Falta de energia compromete abastecimento de água em mais de 90% de Caxias do Sul, alerta Samae",
+     "veiculo": "Studio TV",
+     "url": "https://www.studio.tv.br/2026/12/falta-de-energia-compromete-abastecimento-de-agua-em-mais-de-90-de-caxias-do-sul-alerta-samae/",
+     "publicado_rss": "2026-12-31T00:58:49+00:00",
+     "visto_em": "2026-12-30T22:30:06-03:00",
+     "evidencia": "Segundo a autarquia, a interrupção de energia em unidades de bombeamento compromete o abastecimento em mais de 90% da cidade."
     }
    ]
   },
@@ -8238,16 +7911,24 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-09T11:00:07-03:00",
-   "atualizado_em": "2027-01-01T17:33:24-03:00",
+   "atualizado_em": "2027-01-01T19:03:46-03:00",
    "outros_locais": [
     "Caarapó"
    ],
-   "n_fontes": 270,
+   "n_fontes": 271,
    "n_veiculos": 91,
    "fonte_unica": false,
-   "com_evidencia": 270,
+   "com_evidencia": 271,
    "com_texto": 169,
    "fontes": [
+    {
+     "titulo": "Artistas mobilizam 35 mil pessoas em socorro às vítimas das enchentes em Mato Grosso do Sul",
+     "veiculo": "Capital News",
+     "url": "https://www.capitalnews.com.br/retrospectiva/2026/artistas-mobilizam-35-mil-pessoas-em-socorro-as-vitimas-das-enchentes-em-mato-grosso-do-sul/452624",
+     "publicado_rss": "2027-01-01T21:54:00+00:00",
+     "visto_em": "2027-01-01T19:00:08-03:00",
+     "evidencia": "Artistas mobilizam 35 mil pessoas em socorro às vítimas das enchentes em Mato Grosso do Sul"
+    },
     {
      "titulo": "Entre o calor e as enchentes, Mato Grosso do Sul enfrenta um ano de extremos climáticos",
      "veiculo": "Capital News",
@@ -10407,6 +10088,396 @@
      "publicado_rss": "2026-12-09T11:25:00+00:00",
      "visto_em": "2026-12-09T11:00:07-03:00",
      "evidencia": "Mato Grosso do Sul chega a 19 municípios em emergência ou calamidade após temporais"
+    }
+   ]
+  },
+  {
+   "id": "117bbfbf4dfa",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "energia",
+   "titulo": "Temporais deixam 80 mil consumidores sem energia em Foz do Iguaçu (PR)",
+   "resumo": "Vendaval em 29/12 e novo temporal em 30/12 derrubaram árvores e postes e destelharam imóveis em Foz do Iguaçu; segundo a prefeitura, cerca de 80 mil consumidores ficaram sem energia. A prefeitura estuda decretar calamidade pública e não há registro de feridos até o momento.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Foz do Iguaçu",
+   "uf": "PR",
+   "cod_ibge": "4108304",
+   "lat": -25.468,
+   "lon": -54.4832,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T11:30:07-03:00",
+   "atualizado_em": "2027-01-01T18:33:49-03:00",
+   "outros_locais": [],
+   "n_fontes": 38,
+   "n_veiculos": 26,
+   "fonte_unica": false,
+   "com_evidencia": 38,
+   "com_texto": 34,
+   "fontes": [
+    {
+     "titulo": "Mais de 50 mil imóveis seguem sem luz no Paraná nesta sexta-feira (1º), aponta Aneel",
+     "veiculo": "ND Mais",
+     "url": "https://ndmais.com.br/infraestrutura/falta-de-luz-no-parana-50-mil-imoveis-sem-energia/",
+     "publicado_rss": "2027-01-01T21:18:46+00:00",
+     "visto_em": "2027-01-01T18:30:08-03:00",
+     "evidencia": "Mais de 50 mil unidades consumidoras seguem sem energia eletrica em 139 cidades do Parana nesta sexta-feira (1º), de acordo com a Aneel."
+    },
+    {
+     "titulo": "Foz do Iguaçu decreta Situação de Emergência após temporal com vento de 122 km/h",
+     "veiculo": "A Gazeta Web",
+     "url": "https://agazetaweb.com/noticia/62461/foz-do-iguacu-decreta-situacao-de-emergencia-apos-temporal-com-vento-de-122-km-h",
+     "publicado_rss": "2027-01-01T20:25:00+00:00",
+     "visto_em": "2027-01-01T17:30:07-03:00",
+     "evidencia": "A Prefeitura de Foz do Iguaçu decretou situação de emergência na quinta-feira (31), depois dos estragos dos temporais de terça-feira (29) e quarta-feira (30)."
+    },
+    {
+     "titulo": "Foz enfrenta sequência de eventos climáticos em 40 dias",
+     "veiculo": "GDia",
+     "url": "https://gdia.com.br/noticia/7642/foz-enfrenta-sequencia-de-eventos-climaticos-em-40-dias",
+     "publicado_rss": "2027-01-01T17:52:00+00:00",
+     "visto_em": "2027-01-01T15:30:07-03:00",
+     "evidencia": "a Prefeitura decretou situação de emergência por 180 dias"
+    },
+    {
+     "titulo": "Simepar identifica fenômeno com ventos de 120 km/h após destruição em Foz do Iguaçu; cidade decreta emergência",
+     "veiculo": "Banda B",
+     "url": "https://www.bandab.com.br/noticias-parana/simepar-identifica-fenomeno-ventos-120-km-h-apos-destruicao-foz-do-iguacu-cidade-decreta-emergencia/",
+     "publicado_rss": "2027-01-01T14:43:00+00:00",
+     "visto_em": "2027-01-01T12:30:06-03:00",
+     "evidencia": "a administração municipal decretou situação de emergência em Foz do Iguaçu na quinta-feira (31), com validade de 180 dias."
+    },
+    {
+     "titulo": "Enxurrada arrasta destroços contra veículos e motoristas ficam em pânico; veja vídeo",
+     "veiculo": "Perrengue Mato Grosso",
+     "url": "https://perrenguematogrosso.com/noticia/78363/enxurrada-arrasta-destrocos-contra-veiculos-e-motoristas-ficam-em-panico-veja-video",
+     "publicado_rss": "2027-01-01T12:35:00+00:00",
+     "visto_em": "2027-01-01T10:00:06-03:00",
+     "evidencia": "A tempestade provocou queda de árvores, danos em estruturas e deixou aproximadamente 92 mil imóveis sem energia elétrica."
+    },
+    {
+     "titulo": "Temporal em Foz é classificado como downburst pelo Simepar",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2027/01/01/temporal-que-deixou-estragos-em-foz-do-iguacu-e-classificado-como-downburst-com-ventos-de-cerca-de-120-km-h/",
+     "publicado_rss": "2027-01-01T09:35:19+00:00",
+     "visto_em": "2027-01-01T08:00:06-03:00",
+     "evidencia": "a Prefeitura de Foz do Iguaçu publicou um decreto de situação de emergência na tarde desta quinta-feira (31)"
+    },
+    {
+     "titulo": "Foz do Iguaçu decreta emergência após temporais com ventos de 122 km por hora",
+     "veiculo": "paranahoje.com.br",
+     "url": "https://paranahoje.com.br/foz-do-iguacu-decreta-emergencia-apos-temporais-com-ventos-de-122-km-por-hora/",
+     "publicado_rss": "2027-01-01T08:47:10+00:00",
+     "visto_em": "2027-01-01T07:00:05-03:00",
+     "evidencia": "A Prefeitura de Foz do Iguaçu decretou situação de emergência em todo o município após fortes temporais atingirem a região oeste do Paraná entre a terça e a quarta-feira."
+    },
+    {
+     "titulo": "Foz do Iguaçu decreta situação de emergência por 180 dias após temporais",
+     "veiculo": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/cidades/2026/12/31/1057371-foz-do-iguacu-decreta-situacao-de-emergencia-por-180-dias-apos-temporais",
+     "publicado_rss": "2027-01-01T00:10:16+00:00",
+     "visto_em": "2026-12-31T21:30:06-03:00",
+     "evidencia": "A Prefeitura de Foz do Iguaçu (PR) declarou situação de emergência nesta quinta-feira (31), após os temporais que atingiram o município nos dias 29 e 30 de dezembro."
+    },
+    {
+     "titulo": "Temporal que deixou estragos em Foz do Iguaçu é classificado como 'downburst', com ventos de cerca de 120 km/h",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/31/temporal-foz-do-iguacu-downburst-ventos-120-kmh.ghtml",
+     "publicado_rss": "2026-12-31T22:49:56+00:00",
+     "visto_em": "2026-12-31T21:30:06-03:00",
+     "evidencia": "A Prefeitura de Foz do Iguaçu, no Oeste do Paraná, decretou situação de emergência após fortes chuvas e ventos atingirem a cidade entre os dias 29 e 30 de dezembro."
+    },
+    {
+     "titulo": "Últimas notícias | Fenômeno com ventos de 122 km/h é classificado como downburst, em Foz do Iguaçu",
+     "veiculo": "Band News FM Curitiba",
+     "url": "https://bandnewsfmcuritiba.com/fenomeno-com-ventos-de-122-km-h-e-classificado-como-downburst-em-foz-do-iguacu/",
+     "publicado_rss": "2027-01-01T00:09:13+00:00",
+     "visto_em": "2026-12-31T21:30:06-03:00",
+     "evidencia": "Nesta quinta-feira (31), a prefeitura de Foz do Iguaçu decretou situação de emergência por causa dos estragos causados pelos temporais."
+    },
+    {
+     "titulo": "Com mais de 50 mil sem energia no Paraná, Moro cobra concessionárias e diz que 'o cliente sempre tem razão'",
+     "veiculo": "ND Mais",
+     "url": "https://ndmais.com.br/infraestrutura/com-mais-de-50-mil-sem-energia-no-parana-moro-cobra-concessionarias-e-diz-que-o-cliente-sempre-tem-razao/",
+     "publicado_rss": "2027-01-01T00:09:15+00:00",
+     "visto_em": "2026-12-31T21:30:06-03:00",
+     "evidencia": "Com 52.459 unidades consumidoras sem energia elétrica no Paraná na noite desta quinta-feira (31), segundo dados do painel de monitoramento da Aneel"
+    },
+    {
+     "titulo": "Vídeo: Temporal deixa 70% da cidade de Foz do Iguaçu às escuras | Jornal Hoje",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/jornal-hoje/video/temporal-deixa-70-da-cidade-de-foz-do-iguacu-as-escuras-15375975.ghtml",
+     "publicado_rss": "2026-12-31T22:55:32+00:00",
+     "visto_em": "2026-12-31T21:00:06-03:00",
+     "evidencia": "Temporal deixa 70% da cidade de Foz do Iguaçu às escuras"
+    },
+    {
+     "titulo": "Vendaval de 112 km/h provoca destruição em Foz do Iguaçu e deixa mais de 90 mil imóveis sem luz",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/31/vendaval-de-112-kmh-provoca-destruicao-em-foz-do-iguacu-e-deixa-mais-de-90-mil-imoveis-sem-luz.ghtml",
+     "publicado_rss": "2026-12-31T23:55:35+00:00",
+     "visto_em": "2026-12-31T21:00:06-03:00",
+     "evidencia": "Mais de noventa mil pessoas ficaram sem luz."
+    },
+    {
+     "titulo": "Temporal deixa 70% da cidade de Foz do Iguaçu às escuras",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/jornal-hoje/video/temporal-deixa-70-da-cidade-de-foz-do-iguacu-as-escuras-15375975.ghtml",
+     "publicado_rss": "2026-12-31T22:55:32+00:00",
+     "visto_em": "2026-12-31T20:30:07-03:00",
+     "evidencia": "Temporal deixa 70% da cidade de Foz do Iguaçu às escuras"
+    },
+    {
+     "titulo": "Após tempestades e ventos de 86 km/h, Foz do Iguaçu decreta situação de emergência",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/31/situacao-de-emergencia-foz-do-iguacu.ghtml",
+     "publicado_rss": "2026-12-31T21:28:37+00:00",
+     "visto_em": "2026-12-31T20:00:06-03:00",
+     "evidencia": "A Prefeitura de Foz do Iguaçu, no Oeste do Paraná, decretou situação de emergência após fortes chuvas e ventos atingirem a cidade entre os dias 29 e 30 de dezembro."
+    },
+    {
+     "titulo": "Prefeitura de Foz do Iguaçu decreta situação de emergência",
+     "veiculo": "Portal iG",
+     "url": "https://ultimosegundo.ig.com.br/2026-12-31/prefeitura-de-foz-do-iguacu-decreta-situacao-de-emergencia.html",
+     "publicado_rss": "2026-12-31T22:38:00+00:00",
+     "visto_em": "2026-12-31T20:00:06-03:00",
+     "evidencia": "Na tarde de quarta-feira (30), o temporal deixou cerca de 70% de Foz do Iguaçu sem energia elétrica, com 48.906 imóveis ainda sem luz na manhã desta quinta (31), segundo a Copel."
+    },
+    {
+     "titulo": "Foz do Iguaçu decreta situação de emergência após temporais com ventos de 122 km/h",
+     "veiculo": "O Presente",
+     "url": "https://www.opresente.com.br/municipios/foz-do-iguacu-decreta-situacao-de-emergencia-apos-temporais-com-ventos-de-122-km-h/",
+     "publicado_rss": "2026-12-31T22:19:41+00:00",
+     "visto_em": "2026-12-31T20:00:06-03:00",
+     "evidencia": "Foz do Iguaçu decreta situação de emergência após temporais com ventos de 122 km/h"
+    },
+    {
+     "titulo": "Foz do Iguaçu decreta situação de emergência após temporais",
+     "veiculo": "O Presente",
+     "url": "https://www.opresente.com.br/municipios/foz-iguacu-decreta-situacao-emergencia-temporais/",
+     "publicado_rss": "2026-12-31T22:19:41+00:00",
+     "visto_em": "2026-12-31T19:30:06-03:00",
+     "evidencia": "Foz do Iguaçu decreta situação de emergência após temporais"
+    },
+    {
+     "titulo": "Prefeitura de Foz do Iguaçu decreta situação de emergência após temporais causarem estragos em todo o município",
+     "veiculo": "Prefeitura Municipal de Foz do Iguaçu",
+     "url": "https://www.foz.pr.gov.br/prefeitura-de-foz-do-iguacu-decreta-situacao-de-emergencia-apos-temporais-causarem-estragos-em-todo-o-municipio/",
+     "publicado_rss": "2026-12-31T20:46:28+00:00",
+     "visto_em": "2026-12-31T18:30:07-03:00",
+     "evidencia": "A Prefeitura de Foz do Iguaçu decretou situação de emergência em razão dos estragos causados pelos temporais que atingiram o município na terça (29) e quarta-feira (30)."
+    },
+    {
+     "titulo": "Foz do Iguaçu está em estado de emergência, decreta Prefeitura após temporal com ventos de mais de 120 km/h",
+     "veiculo": "CGN",
+     "url": "https://cgn.inf.br/noticia/2266694/foz-do-iguacu-esta-em-estado-de-emergencia-decreta-prefeitura-apos-temporal-com-ventos-de-mais-de-120-km-h",
+     "publicado_rss": "2026-12-31T21:15:00+00:00",
+     "visto_em": "2026-12-31T18:30:07-03:00",
+     "evidencia": "Foz do Iguaçu entrou em situação de emergência nesta quinta-feira (31), após dois dias de temporais provocarem estragos em diferentes regiões do município."
+    },
+    {
+     "titulo": "Sergio Moro cobra Copel e Sanepar após falta de água e luz no Paraná",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/politica/sergio-moro-cobra-copel-e-sanepar-apos-falta-de-agua-e-luz-no-parana",
+     "publicado_rss": "2026-12-31T20:39:09+00:00",
+     "visto_em": "2026-12-31T18:00:07-03:00",
+     "evidencia": "Na manhã desta quinta-feira (31), mais de 62 mil unidades consumidoras estavam sem eletricidade."
+    },
+    {
+     "titulo": "Temporal deixa mais de 62 mil imóveis sem luz em Foz do Iguaçu - aRede",
+     "veiculo": "aRede",
+     "url": "https://arede.info/cotidiano/702384/temporal-deixa-mais-de-62-mil-imoveis-sem-luz-em-foz-do-iguacu",
+     "publicado_rss": "2026-12-31T19:18:04+00:00",
+     "visto_em": "2026-12-31T17:00:07-03:00",
+     "evidencia": "Na manhã desta quinta-feira, 62.545 unidades consumidoras ainda estavam sem energia, segundo a Copel."
+    },
+    {
+     "titulo": "Mais detalhes do temporal que provocou destruição em Foz do Iguaçu",
+     "veiculo": "blog do berimbau",
+     "url": "https://blogdoberimbau.com/mais-detalhes-do-temporal-que-provocou-destruicao-em-foz-do-iguacu/",
+     "publicado_rss": "2026-12-31T18:48:47+00:00",
+     "visto_em": "2026-12-31T16:00:08-03:00",
+     "evidencia": "Aproximadamente 70% da cidade ficou sem energia elétrica."
+    },
+    {
+     "titulo": "Galho despenca de árvore e atinge motociclista durante temporal; veja vídeo",
+     "veiculo": "O Matogrossense",
+     "url": "https://omatogrossense.com/galho-despenca-de-arvore-e-atinge-motociclista-durante-temporal-veja-video/",
+     "publicado_rss": "2026-12-31T16:21:42+00:00",
+     "visto_em": "2026-12-31T14:00:08-03:00",
+     "evidencia": "Um motociclista foi atingido por um galho de árvore que caiu durante um temporal na quarta-feira (30), em Foz do Iguaçu, no Paraná."
+    },
+    {
+     "titulo": "Foz do Iguaçu prepara decreto de emergência após temporais",
+     "veiculo": "Gazeta do Paraná",
+     "url": "https://gazetadoparana.com.br/publico/foz-do-iguacu-prepara-decreto-de-emergencia-apos-temporais",
+     "publicado_rss": "2026-12-31T16:00:00+00:00",
+     "visto_em": "2026-12-31T13:00:08-03:00",
+     "evidencia": "Dois temporais em dias seguidos deixaram cerca de 80 mil consumidores sem energia e danificaram estruturas públicas; calamidade ainda é avaliada"
+    },
+    {
+     "titulo": "Temporal deixa rastro de destruição e mais de 62 mil sem luz em Foz do Iguaçu",
+     "veiculo": "TNOnline",
+     "url": "https://tnonline.uol.com.br/noticias/parana/temporal-deixa-rastro-de-destruicao-e-mais-de-62-mil-sem-luz-em-foz-do-iguacu-1186459",
+     "publicado_rss": "2026-12-31T13:01:51+00:00",
+     "visto_em": "2026-12-31T11:30:06-03:00",
+     "evidencia": "A administração municipal prepara um decreto de situação de emergência e não descarta decretar estado de calamidade pública"
+    },
+    {
+     "titulo": "(VÍDEO) Foz do Iguaçu amanhece com rastro de estragos após temporal",
+     "veiculo": "Portal TN Sul",
+     "url": "https://tnsul.com/2026/12/31/video-foz-do-iguacu-amanhece-com-rastro-de-estragos-apos-temporal/",
+     "publicado_rss": "2026-12-31T13:48:07+00:00",
+     "visto_em": "2026-12-31T11:00:07-03:00",
+     "evidencia": "Cerca de 70% da cidade ficou sem energia elétrica."
+    },
+    {
+     "titulo": "Temporal deixa rastro de destruição e mais de 62 mil sem luz em Foz do Iguaçu - aRede",
+     "veiculo": "aRede",
+     "url": "https://arede.info/cotidiano/702364/temporal-deixa-rastro-de-destruicao-e-mais-de-62-mil-sem-luz-em-foz-do-iguacu",
+     "publicado_rss": "2026-12-31T12:29:04+00:00",
+     "visto_em": "2026-12-31T11:00:07-03:00",
+     "evidencia": "Foz do Iguaçu amanheceu nesta quinta-feira (31) sob forte impacto de um temporal que atingiu o município no fim da tarde de quarta-feira (30), deixando dezenas de milhares de imóveis sem energia elétrica, vias bloqueadas e danos em estruturas públicas."
+    },
+    {
+     "titulo": "Temporal e rajadas de vento deixam rastro de destruição em Foz; cobertura da aduana da Ponte da Amizade foi arrancada",
+     "veiculo": "Banda B",
+     "url": "https://www.bandab.com.br/noticias-parana/temporal-e-rajadas-de-vento-deixam-rastro-de-destruicao-em-foz-cobertura-da-aduana-da-ponte-da-amizade-foi-arrancada/",
+     "publicado_rss": "2026-12-31T13:11:00+00:00",
+     "visto_em": "2026-12-31T11:00:07-03:00",
+     "evidencia": "aproximadamente 70% do município chegou a ficar sem energia elétrica em decorrência dos danos provocados pelas tempestades na rede de distribuição"
+    },
+    {
+     "titulo": "Temporal causa destruição em Foz do Iguaçu e deixa mais de 62 mil imóveis sem energia",
+     "veiculo": "MZ Notícia",
+     "url": "https://mznoticia.com.br/temporal-causa-destruicao-em-foz-do-iguacu-e-deixa-mais-de-62-mil-imoveis-sem-energia/",
+     "publicado_rss": "2026-12-31T12:42:15+00:00",
+     "visto_em": "2026-12-31T10:00:07-03:00",
+     "evidencia": "Segundo a Companhia Paranaense de Energia (Copel), 62.545 unidades consumidoras permaneciam sem fornecimento de energia na manhã desta quinta-feira."
+    },
+    {
+     "titulo": "FOZ DO IGUAÇU AMANHECE COM ÁRVORES CAÍDAS E MAIS DE 62 MIL IMÓVEIS SEM ENERGIA APÓS TEMPORAL",
+     "veiculo": "RRMAIS",
+     "url": "https://www.rrmais.com.br/noticia/noticias/parana/foz-do-iguacu-amanhece-com-arvores-caidas-e-mais-de-62-mil-imoveis-sem-energia-apos-temporal",
+     "publicado_rss": "2026-12-31T11:52:00+00:00",
+     "visto_em": "2026-12-31T09:00:06-03:00",
+     "evidencia": "Diante da dimensão dos estragos, a Prefeitura prepara um decreto de situação de emergência e não descarta decretar estado de calamidade pública, dependendo do relatório da Defesa Civil."
+    },
+    {
+     "titulo": "Foz do Iguaçu amanhece com um rastro de estragos após temporal",
+     "veiculo": "Band News FM Curitiba",
+     "url": "https://bandnewsfmcuritiba.com/foz-do-iguacu-amanhece-com-um-rastro-de-estragos-apos-temporal/",
+     "publicado_rss": "2026-12-31T11:33:41+00:00",
+     "visto_em": "2026-12-31T09:00:06-03:00",
+     "evidencia": "Cerca de 70% da cidade ficou sem energia elétrica."
+    },
+    {
+     "titulo": "Temporais provocam destruição e deixam 80 mil imóveis sem energia em Foz do Iguaçu",
+     "veiculo": "Portal Notícia da Região",
+     "url": "https://www.portalnoticiadaregiao.com.br/temporais-provocam-destruicao-e-deixam-80-mil-imoveis-sem-energia-em-foz-do-iguacu/",
+     "publicado_rss": "2026-12-31T11:38:06+00:00",
+     "visto_em": "2026-12-31T09:00:06-03:00",
+     "evidencia": "Segundo a Prefeitura, aproximadamente 80 mil unidades consumidoras ficaram sem fornecimento de energia elétrica."
+    },
+    {
+     "titulo": "Prefeitura de Foz avalia decretar calamidade pública após dois dias de temporais",
+     "veiculo": "GDia",
+     "url": "https://gdia.com.br/noticia/7635/prefeitura-de-foz-avalia-decretar-calamidade-publica-apos-dois-dias-de-temporais",
+     "publicado_rss": "2026-12-31T09:50:00+00:00",
+     "visto_em": "2026-12-31T07:00:05-03:00",
+     "evidencia": "Cerca de 80 mil consumidores ficaram sem energia elétrica."
+    },
+    {
+     "titulo": "Foz avalia estado de calamidade pública após novos temporais",
+     "veiculo": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/31/apos-novo-temporal-prefeitura-de-foz-do-iguacu-avalia-decretar-estado-de-calamidade-publica/",
+     "publicado_rss": "2026-12-31T09:15:46+00:00",
+     "visto_em": "2026-12-31T07:00:05-03:00",
+     "evidencia": "Cerca de 80 mil unidades consumidoras ficaram sem fornecimento de energia elétrica após galhos e troncos atingirem a rede de alta tensão."
+    },
+    {
+     "titulo": "VÍDEOS: Temporal em Foz do Iguaçu causa destruição e deixa 80 mil sem energia",
+     "veiculo": "A Gazeta Web",
+     "url": "https://agazetaweb.com/noticia/62446/videos-temporal-em-foz-do-iguacu-causa-destruicao-e-deixa-80-mil-sem-energia",
+     "publicado_rss": "2026-12-31T02:25:00+00:00",
+     "visto_em": "2026-12-30T23:30:07-03:00",
+     "evidencia": "Segundo a Prefeitura de Foz do Iguaçu, cerca de 80 mil consumidores ficaram sem energia elétrica e a administração municipal estuda decretar calamidade pública."
+    },
+    {
+     "titulo": "Prefeitura de Foz do Iguaçu avalia decretar calamidade após temporais",
+     "veiculo": "Ubiratã Online Notícias",
+     "url": "https://ubirataonline.com.br/prefeitura-de-foz-do-iguacu-avalia-decretar-calamidade-apos-temporais/",
+     "publicado_rss": "2026-12-31T00:56:17+00:00",
+     "visto_em": "2026-12-30T22:00:06-03:00",
+     "evidencia": "O impacto na rede elétrica foi significativo, deixando cerca de 80 mil consumidores sem energia."
+    },
+    {
+     "titulo": "Rajadas de 82 km/h derrubam árvores e deixam milhares sem luz em Foz do Iguaçu",
+     "veiculo": "Ric.com.br",
+     "url": "https://ric.com.br/cotidiano/vendaval-deixa-milhares-sem-luz-em-foz-do-iguacu/",
+     "publicado_rss": "2026-12-30T13:45:15+00:00",
+     "visto_em": "2026-12-30T11:30:07-03:00",
+     "evidencia": "Mais de 2 mil imóveis continuam sem energia elétrica em Foz do Iguaçu, no Oeste do Paraná, na manhã desta quarta-feira (30), após o temporal que atingiu o município no fim da tarde de terça-feira (29)."
+    }
+   ]
+  },
+  {
+   "id": "dc98ce114381",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "energia",
+   "titulo": "Maquiné (RS) sem luz e sem água encanada após temporal; 119 mil clientes sem energia no estado",
+   "resumo": "Após o temporal de 30/12, 119 mil clientes seguiam sem energia no RS às 16h de 01/01, com protestos e bloqueios de rodovia. Em Maquiné, 80% do município está sem luz e sem água encanada, pois os poços dependem de energia, e a prefeitura decretou situação de emergência.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Maquiné",
+   "uf": "RS",
+   "cod_ibge": "4311775",
+   "lat": -29.6356,
+   "lon": -50.2084,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2027-01-01T18:30:08-03:00",
+   "atualizado_em": "2027-01-01T18:33:24-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "RS tem 119 mil sem luz dois dias após temporal, e moradores protestam",
+     "veiculo": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/rs/rio-grande-do-sul/infra/noticia/2027/01/01/rs-tem-119-mil-sem-luz-dois-dias-apos-temporal-moradores-protestam",
+     "publicado_rss": "2027-01-01T20:16:34+00:00",
+     "visto_em": "2027-01-01T18:30:08-03:00",
+     "evidencia": "Sem luz, Maquiné também ficou sem água encanada, porque o abastecimento depende de poços artesianos elétricos, e por isso a prefeitura decretou situação de emergência."
     }
    ]
   },
@@ -13219,61 +13290,6 @@
      "publicado_rss": "2026-12-14T13:16:43+00:00",
      "visto_em": "2026-12-14T10:30:06-03:00",
      "evidencia": "Segundo o boletim da Sala de Situação do Instituto de Meio Ambiente de Mato Grosso do Sul (Imasul), divulgado na sexta-feira (11), o Rio Dourados atingiu 4,19 metros, ultrapassando a cota de emergência, estabelecida em 4 metros."
-    }
-   ]
-  },
-  {
-   "id": "5b0e166e4b55",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de energia compromete abastecimento de água em mais de 90% de Caxias do Sul (RS)",
-   "resumo": "O Samae informou que a interrupção de energia nas estações de bombeamento das barragens do Faxinal, Maestra e Marrecas, e em outras unidades, compromete o abastecimento em mais de 90% da cidade. A RGE trabalhava para restabelecer a energia, e a distribuição deve normalizar aos poucos conforme as bombas voltarem a operar.",
-   "gravidade": 4,
-   "urgencia": "imediata",
-   "municipio": "Caxias do Sul",
-   "uf": "RS",
-   "cod_ibge": "4305108",
-   "lat": -29.1022,
-   "lon": -51.0237,
-   "localizacao": "município",
-   "corpo_hidrico": "barragens do Faxinal, Maestra e Marrecas",
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T22:30:06-03:00",
-   "atualizado_em": "2027-01-01T11:04:29-03:00",
-   "outros_locais": null,
-   "n_fontes": 2,
-   "n_veiculos": 2,
-   "fonte_unica": false,
-   "com_evidencia": 2,
-   "com_texto": 2,
-   "fontes": [
-    {
-     "titulo": "Abastecimento de água começa a ser normalizado em bairros de Caxias do Sul",
-     "veiculo": "Leouve",
-     "url": "https://leouve.com.br/cidades/abastecimento-de-agua-comeca-a-ser-normalizado-em-bairros-de-caxias-do-sul/",
-     "publicado_rss": "2027-01-01T13:05:58+00:00",
-     "visto_em": "2027-01-01T11:00:06-03:00",
-     "evidencia": "Já o Sistema Marrecas, responsável por aproximadamente 27% do abastecimento de Caxias do Sul, permanece sem energia elétrica."
-    },
-    {
-     "titulo": "Falta de energia compromete abastecimento de água em mais de 90% de Caxias do Sul, alerta Samae",
-     "veiculo": "Studio TV",
-     "url": "https://www.studio.tv.br/2026/12/falta-de-energia-compromete-abastecimento-de-agua-em-mais-de-90-de-caxias-do-sul-alerta-samae/",
-     "publicado_rss": "2026-12-31T00:58:49+00:00",
-     "visto_em": "2026-12-30T22:30:06-03:00",
-     "evidencia": "Segundo a autarquia, a interrupção de energia em unidades de bombeamento compromete o abastecimento em mais de 90% da cidade."
     }
    ]
   },
@@ -17098,6 +17114,989 @@
    ]
   },
   {
+   "id": "f6ae982566a9",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Falta de água atinge mais de 130 bairros da Grande BH por furto de cabos e vazamento em adutora",
+   "resumo": "A Copasa informa que duas ocorrências, um furto de cabos que parou uma unidade de bombeamento em BH e um vazamento em adutora do Sistema Várzea das Flores em Contagem, interrompem ou afetam o abastecimento em mais de 130 bairros de BH, Betim, Contagem e Esmeraldas. A normalização está prevista até as 6h (Região Metropolitana) e as 10h (BH) de segunda-feira (21).",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Belo Horizonte",
+   "uf": "MG",
+   "cod_ibge": "3106200",
+   "lat": -19.9027,
+   "lon": -43.96,
+   "localizacao": "município",
+   "corpo_hidrico": "Sistema Várzea das Flores",
+   "data_evento": "2026-12-20",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-20T20:00:11-03:00",
+   "atualizado_em": "2027-01-01T19:03:54-03:00",
+   "outros_locais": [
+    "Ribeirão das Neves"
+   ],
+   "n_fontes": 43,
+   "n_veiculos": 20,
+   "fonte_unica": false,
+   "com_evidencia": 43,
+   "com_texto": 42,
+   "fontes": [
+    {
+     "titulo": "Copasa é multada em R$ 2,94 milhões após deixar mais de 20 bairros sem água em Patos de Minas",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2027/1/1/copasa-e-multada-em-r-2-94-milhoes-apos-deixar-mais-de-20-bairros-sem-agua-em-patos-de-minas",
+     "publicado_rss": "2027-01-01T21:40:18+00:00",
+     "visto_em": "2027-01-01T19:00:08-03:00",
+     "evidencia": "Nesta sexta-feira (1º/1), a Copasa reconheceu dificuldades no abastecimento em Esmeraldas, Ribeirão das Neves, Santa Luzia, Vespasiano e Pedro Leopoldo."
+    },
+    {
+     "titulo": "Falta de água atinge bairros de BH e cidades da região metropolitana",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/moradores-relatam-falta-de-agua-em-bh-e-em-cidades-da-regiao-metropolitana-em-plena-onda-de-calor/",
+     "publicado_rss": "2027-01-01T19:38:59+00:00",
+     "visto_em": "2027-01-01T17:00:07-03:00",
+     "evidencia": "A situação é ainda mais crítica nas cidades vizinhas, onde a falta de abastecimento persiste há semanas."
+    },
+    {
+     "titulo": "Moradores relatam falta de água em BH e em cidades da região metropolitana em plena onda de calor",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/moradores-da-grande-bh-relatam-falta-de-agua-nesta-sexta-feira-1o-apos-festas-de-fim-de-ano/",
+     "publicado_rss": "2027-01-01T17:19:36+00:00",
+     "visto_em": "2027-01-01T14:30:07-03:00",
+     "evidencia": "A situação é mais grave nas outras cidades, já que a falta de abastecimento ocorre há semanas."
+    },
+    {
+     "titulo": "Como falta de água afeta cidades da Grande BH; veja balanço do abastecimento",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/31/como-falta-de-agua-afeta-cidades-da-grande-bh-veja-balanco-do-abastecimento.ghtml",
+     "publicado_rss": "2026-12-31T07:00:00+00:00",
+     "visto_em": "2026-12-31T07:00:05-03:00",
+     "evidencia": "Em alguns endereços, moradores relatam estar há mais de dez dias sem abastecimento regular."
+    },
+    {
+     "titulo": "Falta de água afeta cidades da Grande BH; veja situação",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovo-al.com.br/noticia/2026/12/31/falta-de-agua-afeta-cidades-da-grande-bh-veja-situacao",
+     "publicado_rss": "2026-12-31T08:15:04+00:00",
+     "visto_em": "2026-12-31T07:00:05-03:00",
+     "evidencia": "A falta de água tem afetado moradores de Belo Horizonte e de diferentes cidades da Região Metropolitana em meio à onda de calor em Minas Gerais."
+    },
+    {
+     "titulo": "Consumo de água sobe 50% na Grande BH, e mesmo com reservatórios cheios falta água em Sabará, Neves e Santa Luzia",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/consumo-agua-sobe-50-grande-bh-reservatorios-cheios-intermitencia/",
+     "publicado_rss": "2026-12-31T00:25:00+00:00",
+     "visto_em": "2026-12-30T22:30:06-03:00",
+     "evidencia": "bairros da capital e cidades vizinhas, como Sabará, Ribeirão das Neves e Santa Luzia, enfrentam intermitência no abastecimento."
+    },
+    {
+     "titulo": "Quatro cidades da Grande BH ficam sem água no calorão e moradores protestam",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/quatro-cidades-da-grande-bh-ficam-sem-agua-no-calorao-e-moradores-protestam/",
+     "publicado_rss": "2026-12-30T14:04:00+00:00",
+     "visto_em": "2026-12-30T11:30:07-03:00",
+     "evidencia": "Em Juatuba, manifestantes fecharam a BR-262 por cerca de duas horas."
+    },
+    {
+     "titulo": "Copasa enfrenta crise no abastecimento da Grande BH",
+     "veiculo": "www.n3news.com.br",
+     "url": "https://www.n3news.com.br/2026/12/copasa-enfrenta-crise-no-abastecimento-da-grande-bh",
+     "publicado_rss": "2026-12-30T13:36:00+00:00",
+     "visto_em": "2026-12-30T11:00:07-03:00",
+     "evidencia": "A falta de água tem gerado reclamações e protestos de moradores de Belo Horizonte e de cidades da Região Metropolitana."
+    },
+    {
+     "titulo": "Copasa diz que onda de calor e consumo elevado dificultam abastecimento na Grande BH",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/30/copasa-diz-que-onda-de-calor-e-consumo-elevado-dificultam-abastecimento-na-grande-bh.ghtml",
+     "publicado_rss": "2026-12-30T12:35:04+00:00",
+     "visto_em": "2026-12-30T10:00:06-03:00",
+     "evidencia": "A falta de água tem provocado reclamações e protestos de moradores de Belo Horizonte e cidades da Região Metropolitana."
+    },
+    {
+     "titulo": "Falta de água na Grande BH: como denunciar falha no abastecimento?",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/30/falta-de-agua-na-grande-bh-como-denunciar-falha-no-abastecimento",
+     "publicado_rss": "2026-12-30T12:14:02+00:00",
+     "visto_em": "2026-12-30T09:30:07-03:00",
+     "evidencia": "vêm relatando abastecimento irregular, com protestos registrados em Esmeraldas, Juatuba e Mateus Leme nos últimos dias"
+    },
+    {
+     "titulo": "Falta de água no calorão: Arsae aperta a fiscalização sobre a Copasa em Minas",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/falta-de-agua-no-calorao-arsae-aperta-a-fiscalizacao-sobre-a-copasa-em-minas/",
+     "publicado_rss": "2026-12-30T10:20:00+00:00",
+     "visto_em": "2026-12-30T07:30:07-03:00",
+     "evidencia": "A agência reguladora do abastecimento de água em Minas Gerais anunciou, nesta segunda-feira (28), que intensificou a fiscalização sobre a Copasa depois de relatos de desabastecimento em várias regiões do estado durante a onda de calor."
+    },
+    {
+     "titulo": "Calor em BH: consumo de água dispara quase 50% e moradores sofrem com torneiras secas",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/calor-bh-consumo-agua-dispara-50-falta-agua-copasa-otempo/",
+     "publicado_rss": "2026-12-30T10:00:00+00:00",
+     "visto_em": "2026-12-30T07:30:07-03:00",
+     "evidencia": "Os transtornos persistiram nesta segunda-feira (28), com relatos de torneiras secas durante várias horas do dia."
+    },
+    {
+     "titulo": "Falta de água atinge Grande BH em onda de calor",
+     "veiculo": "Diário Carioca",
+     "url": "https://www.diariocarioca.com/2026/12/29/brasil/falta-de-agua-grande-bh-calor/",
+     "publicado_rss": "2026-12-30T00:56:26+00:00",
+     "visto_em": "2026-12-29T22:00:08-03:00",
+     "evidencia": "O corte no serviço atinge diversas localidades há mais de uma semana, gerando protestos e reclamações em comunidades periféricas e cidades vizinhas."
+    },
+    {
+     "titulo": "Moradores da Grande BH sofrem com desabastecimento de água em plena onda de calor",
+     "veiculo": "Brasil 247",
+     "url": "https://www.brasil247.com/brasil/moradores-da-grande-bh-sofrem-com-desabastecimento-de-agua-em-plena-onda-de-calor/",
+     "publicado_rss": "2026-12-29T22:29:37+00:00",
+     "visto_em": "2026-12-29T19:30:07-03:00",
+     "evidencia": "Moradores de Belo Horizonte e de municípios da Região Metropolitana enfrentam graves interrupções no fornecimento de água nesta terça-feira (29)"
+    },
+    {
+     "titulo": "Diversos bairros em BH relatam falta d'água há dias em meio à onda de calor",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/mg/diversos-bairros-em-bh-relatam-falta-dagua-ha-dias-em-meio-a-onda-de-calor",
+     "publicado_rss": "2026-12-29T18:41:40+00:00",
+     "visto_em": "2026-12-29T17:30:06-03:00",
+     "evidencia": "Moradores de diferentes bairros de Belo Horizonte e da Região Metropolitana seguem enfrentando problemas com a falta de água nesta terça-feira (29)."
+    },
+    {
+     "titulo": "Calor em Minas Gerais causa falta de água em municípios diversos",
+     "veiculo": "Diário do Estado",
+     "url": "https://diariodoestadogo.com.br/calor-em-minas-gerais-causa-falta-de-agua-em-municipios-diversos/",
+     "publicado_rss": "2026-12-29T15:22:18+00:00",
+     "visto_em": "2026-12-29T12:30:06-03:00",
+     "evidencia": "Em Juatuba, os moradores do Francelinos, Samambaia 3, Satélite, Nova 2, Canaã, Eldorado e Boa Vista informaram que o fornecimento de água está interrompido desde a última quarta-feira (23)."
+    },
+    {
+     "titulo": "Moradores da Grande BH relatam falta de água durante onda de calor",
+     "veiculo": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/moradores-da-grande-bh-relatam-falta-de-agua-durante-onda-de-calor/",
+     "publicado_rss": "2026-12-29T11:16:07+00:00",
+     "visto_em": "2026-12-29T08:30:06-03:00",
+     "evidencia": "Em Juatuba, moradores afirmam que o abastecimento está interrompido desde a última quarta-feira (23) em bairros como Francelinos, Samambaia 3, Satélite, Nova 2, Canaã, Eldorado e Boa Vista."
+    },
+    {
+     "titulo": "Arsae intensifica fiscalização da Copasa após falta de água em MG",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/arsae-aumenta-fiscalizacao-da-copasa-apos-relatos-de-falta-de-agua-durante-calorao/",
+     "publicado_rss": "2026-12-29T11:10:00+00:00",
+     "visto_em": "2026-12-29T08:30:06-03:00",
+     "evidencia": "após relatos de desabastecimento em várias regiões do estado durante a onda de calor"
+    },
+    {
+     "titulo": "Onda de calor eleva consumo de água em quase 50% na Grande BH; Copasa pede economia",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/onda-de-calor-eleva-consumo-de-agua-em-quase-50-na-grande-bh-copasa-pede-economia/",
+     "publicado_rss": "2026-12-29T10:45:17+00:00",
+     "visto_em": "2026-12-29T08:00:07-03:00",
+     "evidencia": "a frota de caminhões-pipa foi ampliada de 30 para 57 veículos nos dias 26 e 27 de dezembro"
+    },
+    {
+     "titulo": "Arsae aumenta fiscalização da Copasa após relatos de falta de água durante calorão",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/29/arsae-aumenta-fiscalizacao-da-copasa-apos-relatos-de-falta-de-agua-durante-calorao",
+     "publicado_rss": "2026-12-29T10:02:38+00:00",
+     "visto_em": "2026-12-29T07:30:05-03:00",
+     "evidencia": "após relatos de problemas no abastecimento em diferentes regiões do estado durante a onda de calor"
+    },
+    {
+     "titulo": "Falta de água na Grande BH é resultado do consumo excessivo",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/copasa-diz-que-falta-de-agua-em-meio-a-onda-de-calor-se-deve-ao-consumo-excessivo-e-atinge-regioes-mais-altas-da-grande-bh/",
+     "publicado_rss": "2026-12-29T02:10:13+00:00",
+     "visto_em": "2026-12-28T23:30:09-03:00",
+     "evidencia": "Moradores de Belo Horizonte e cidades da região metropolitana enfrentam falta de água em meio à onda de calor que atinge Minas Gerais."
+    },
+    {
+     "titulo": "Calor em BH faz consumo de água disparar e provoca desabastecimento",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/calor-em-bh-consumo-de-agua-dispara-quase-50-e-moradores-sofrem-com-desabastecimento/",
+     "publicado_rss": "2026-12-29T01:55:10+00:00",
+     "visto_em": "2026-12-28T23:00:08-03:00",
+     "evidencia": "Segundo a Companhia de Saneamento de Minas Gerais (Copasa), o consumo de água chegou a ficar quase 50% acima do habitual em momentos de pico, pressionando o sistema de abastecimento que já opera na capacidade máxima."
+    },
+    {
+     "titulo": "Copasa diz que falta de água em meio à onda de calor se deve ao consumo excessivo e atinge regiões mais altas da Grande BH",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/28/copasa-diz-que-falta-de-agua-em-meio-a-onda-de-calor-se-deve-ao-consumo-excessivo-e-atinge-regioes-mais-altas-da-grande-bh.ghtml",
+     "publicado_rss": "2026-12-28T18:10:11+00:00",
+     "visto_em": "2026-12-28T15:30:09-03:00",
+     "evidencia": "Moradores de Belo Horizonte e de cidades da região metropolitana enfrentam falta de água em meio à onda de calor que atinge Minas Gerais."
+    },
+    {
+     "titulo": "Moradores da Grande BH relatam falta de água durante festas de fim de ano e onda de calor",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/moradores-da-grande-bh-relatam-falta-de-agua-durante-festas-de-fim-de-ano-e-onda-de-calor/",
+     "publicado_rss": "2026-12-28T16:46:16+00:00",
+     "visto_em": "2026-12-28T14:00:07-03:00",
+     "evidencia": "Moradores de diferentes cidades da Região Metropolitana de Belo Horizonte (RMBH) relatam dificuldades no abastecimento de água há vários dias."
+    },
+    {
+     "titulo": "Falta de água atinge cidades da Grande BH; Copasa mantém 57 caminhões-pipa em operação",
+     "veiculo": "Impactto News",
+     "url": "https://portalimpactto.com.br/noticia/20532/falta-de-agua-atinge-cidades-da-grande-bh-copasa-mantem-57-caminhoes-pipa-em-operacao",
+     "publicado_rss": "2026-12-28T15:13:45+00:00",
+     "visto_em": "2026-12-28T12:30:07-03:00",
+     "evidencia": "A falta de água continua sendo motivo de reclamação em diferentes municípios da Região Metropolitana de Belo Horizonte (RMBH)."
+    },
+    {
+     "titulo": "Moradores da Grande BH enfrentam falta de água em meio a onda de calor; Copasa mantém 57 caminhões-pipa",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/28/moradores-da-grande-bh-enfrentam-falta-de-agua-em-meio-a-onda-de-calor-copasa-mantem-57-caminhoes-pipa.ghtml",
+     "publicado_rss": "2026-12-28T12:21:50+00:00",
+     "visto_em": "2026-12-28T09:30:07-03:00",
+     "evidencia": "Moradores de cidades da Região Metropolitana de Belo Horizonte enfrentam problemas no abastecimento de água em meio à onda de calor que atinge Minas Gerais."
+    },
+    {
+     "titulo": "Após sete dias sem água em Ribeirão das Neves, Cleitinho e deputado cobram a Copasa",
+     "veiculo": "Por Dentro de Tudo",
+     "url": "https://pordentrodetudo.com.br/sete-dias-sem-agua-em-ribeirao-das-neves-governador-eleito-cobra-a-copasa/",
+     "publicado_rss": "2026-12-27T13:00:00+00:00",
+     "visto_em": "2026-12-27T11:30:06-03:00",
+     "evidencia": "Moradores de diversos bairros de Ribeirão das Neves, na Região Metropolitana de Belo Horizonte, enfrentam falta de água há até sete dias."
+    },
+    {
+     "titulo": "Bairros de Ribeirão das Neves passam até sete dias sem água na onda de calor",
+     "veiculo": "PIRANOT",
+     "url": "https://www.piranot.com.br/2026/12/27/noticias/brasil/falta-agua-santa-luzia-ribeirao-neves/",
+     "publicado_rss": "2026-12-27T12:00:13+00:00",
+     "visto_em": "2026-12-27T09:00:07-03:00",
+     "evidencia": "bairros ficaram até sete dias sem água."
+    },
+    {
+     "titulo": "Moradores de Ribeirão das Neves enfrentam falta de água há sete dias",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/apos-sete-dias-sem-agua-em-ribeirao-das-neves-cleitinho-e-deputado-cobram-copasa-por-solucao/",
+     "publicado_rss": "2026-12-27T00:24:12+00:00",
+     "visto_em": "2026-12-26T21:30:07-03:00",
+     "evidencia": "tem bairros aqui que chegou há sete dias sem água, governador, e a gente não tem mais quem recorrer"
+    },
+    {
+     "titulo": "MG: Cleitinho cobra Copasa após 7 dias sem água em Ribeirão das Neves",
+     "veiculo": "Metrópoles",
+     "url": "https://www.metropoles.com/minas-gerais/mg-cleitinho-cobra-copasa-apos-7-dias-sem-agua-em-ribeirao-das-neves",
+     "publicado_rss": "2026-12-26T23:38:00+00:00",
+     "visto_em": "2026-12-26T21:00:07-03:00",
+     "evidencia": "a população está sem água há uma semana e pediu providências"
+    },
+    {
+     "titulo": "Falta de água atinge moradores de Ribeirão das Neves no Natal",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/em-meio-a-onda-de-calor-moradores-de-ribeirao-das-neves-enfrentam-falta-de-agua-ha-uma-semana/",
+     "publicado_rss": "2026-12-25T18:03:07+00:00",
+     "visto_em": "2026-12-25T15:30:08-03:00",
+     "evidencia": "Famílias em Ribeirão das Neves, na Região Metropolitana de Belo Horizonte, estão passando o Natal sem água nas torneiras, enfrentando um desabastecimento que já dura uma semana."
+    },
+    {
+     "titulo": "Em meio à onda de calor, moradores de Ribeirão das Neves enfrentam falta de água há uma semana",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/25/em-meio-a-onda-de-calor-moradores-de-ribeirao-das-neves-enfrentam-falta-de-agua.ghtml",
+     "publicado_rss": "2026-12-25T16:38:47+00:00",
+     "visto_em": "2026-12-25T14:00:06-03:00",
+     "evidencia": "Em alguns imóveis, as torneiras estão secas há uma semana."
+    },
+    {
+     "titulo": "Falta de água atinge BH e Ribeirão das Neves no Natal; saiba quais",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/25/falta-de-agua-atinge-bh-e-ribeirao-das-neves-no-natal-saiba-quais",
+     "publicado_rss": "2026-12-25T14:31:33+00:00",
+     "visto_em": "2026-12-25T12:00:10-03:00",
+     "evidencia": "Moradores de bairros de Belo Horizonte e Ribeirão das Neves, na Região Metropolitana, enfrentam falta de água nesta sexta-feira (25/12), feriado de Natal."
+    },
+    {
+     "titulo": "Falta de água: rompimento de adutora afeta 52 bairros em MG",
+     "veiculo": "Capital Política",
+     "url": "https://capitalpolitica.com.br/rompimento-adutora-agua-bh-nova-lima/",
+     "publicado_rss": "2026-12-23T22:08:41+00:00",
+     "visto_em": "2026-12-23T20:00:08-03:00",
+     "evidencia": "Um rompimento em uma adutora de grande porte na Região Metropolitana de Belo Horizonte deixou dezenas de localidades sem o fornecimento regular de água nesta quarta-feira (23)."
+    },
+    {
+     "titulo": "Rompimento de adutora prolonga falta de água em BH e Nova Lima",
+     "veiculo": "n3news.com.br",
+     "url": "https://www.n3news.com.br/2026/12/santa-efigenia-entre-bairros-sem-agua-no-natal",
+     "publicado_rss": "2026-12-23T18:26:00+00:00",
+     "visto_em": "2026-12-23T16:00:06-03:00",
+     "evidencia": "O rompimento de uma adutora que abastece a Estação de Tratamento de Água (ETA) de São Sebastião das Águas Claras, em Nova Lima, está prolongando a falta de água em dezenas de bairros de Belo Horizonte e da cidade vizinha."
+    },
+    {
+     "titulo": "Santa Efigênia, Vila da Serra e outros 49 bairros: rompimento de adutora prolonga falta de água",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/23/santa-efigenia-vila-da-serra-e-outros-49-bairros-rompimento-de-adutora-prolonga-falta-de-agua",
+     "publicado_rss": "2026-12-23T17:39:36+00:00",
+     "visto_em": "2026-12-23T15:00:06-03:00",
+     "evidencia": "O rompimento de uma adutora que abastece a Estação de Tratamento de Água (ETA) de São Sebastião das Águas Claras, em Nova Lima, prolongará a falta de água em bairros de Belo Horizonte e da cidade vizinha até esta quinta-feira (24/12)."
+    },
+    {
+     "titulo": "Nova previsão, velho problema: falta de água continua em mais de 50 bairros de BH e Nova Lima",
+     "veiculo": "Hoje em Dia",
+     "url": "https://www.hojeemdia.com.br/minas/nova-previs-o-velho-problema-falta-de-agua-continua-em-mais-de-50-bairros-de-bh-e-nova-lima-1.1145604",
+     "publicado_rss": "2026-12-23T11:40:00+00:00",
+     "visto_em": "2026-12-23T10:30:06-03:00",
+     "evidencia": "A instabilidade no abastecimento foi anunciada pela companhia nessa terça-feira (22) devido à necessidade de uma manutenção operacional emergencial."
+    },
+    {
+     "titulo": "Falta de água afeta mais de 50 bairros em BH e Nova Lima",
+     "veiculo": "Conexão 424",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ2FGdjlVaXFob3VxbEJuSlBnRHlXNEFoaF9NQzcxYkpyQVdFZ19tMjNfLWpwODdncU1HMmlzVnJfT1AzR21vdTJ3WFZDSFVkaG1tOFhOZ2lIcVhqMXNVbm1BVzA5TDJjVWxNak1YbmJ1RmEyNjZtZkZmMDNHalhfbHZ5a3RuSVZVQnYzZFJCSUZvcUt4SG5wYzR0WkhVMFU5RlJKbnBMMGs?oc=5",
+     "publicado_rss": "2026-12-23T00:25:01+00:00",
+     "visto_em": "2026-12-22T21:30:06-03:00",
+     "evidencia": "Falta de água afeta mais de 50 bairros em BH e Nova Lima"
+    },
+    {
+     "titulo": "Falta de água atinge mais de 50 bairros de BH e Nova Lima às vésperas do Natal",
+     "veiculo": "O Tempo",
+     "url": "https://www.otempo.com.br/cidades/2026/12/22/falta-de-agua-atinge-mais-de-50-bairros-de-bh-e-nova-lima-as-vesperas-do-natal",
+     "publicado_rss": "2026-12-22T23:36:20+00:00",
+     "visto_em": "2026-12-22T21:00:07-03:00",
+     "evidencia": "Segundo a Copasa, uma manutenção operacional emergencial pode provocar intermitências no fornecimento."
+    },
+    {
+     "titulo": "Bairros de Ribeirão das Neves podem registrar falta de água nesta segunda-feira",
+     "veiculo": "RibeiraoDasNeves.net",
+     "url": "https://ribeiraodasneves.net/35-noticias/cidade/12602-bairros-de-ribeirao-das-neves-podem-registrar-falta-de-agua-nesta-segunda-feira",
+     "publicado_rss": "2026-12-21T12:31:50+00:00",
+     "visto_em": "2026-12-21T10:00:07-03:00",
+     "evidencia": "Intermitências no abastecimento atingem Alterosa, Jardim Verona e Veneza após manutenção emergencial da Copasa na Região Metropolitana."
+    },
+    {
+     "titulo": "Falta de água pode afetar mais de 130 bairros de BH e região; veja bairros",
+     "veiculo": "Por Dentro de Minas",
+     "url": "https://pordentrodeminas.com.br/noticias/gerais/2026/12/falta-de-agua-pode-afetar-mais-de-130-bairros-de-bh-e-regiao-veja-bairros/",
+     "publicado_rss": "2026-12-20T23:26:49+00:00",
+     "visto_em": "2026-12-20T20:30:07-03:00",
+     "evidencia": "Um vazamento em uma adutora e o furto de cabos de energia elétrica provocam problemas no abastecimento de água em Belo Horizonte e outras quatro cidades da Região Metropolitana neste domingo (20)."
+    },
+    {
+     "titulo": "Mais de 130 bairros da Grande BH podem ficar sem água até segunda-feira",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/20/mais-de-130-bairros-da-grande-bh-podem-ficar-sem-agua-ate-segunda-feira.ghtml",
+     "publicado_rss": "2026-12-20T22:53:47+00:00",
+     "visto_em": "2026-12-20T20:00:11-03:00",
+     "evidencia": "A Copasa informou que mais de 130 bairro da Grande BH podem ficar sem água até a manhã desta segunda-feira."
+    },
+    {
+     "titulo": "Duas ocorrências da Copasa podem afetar abastecimento em mais de 140 bairros neste domingo",
+     "veiculo": "BH 24 Horas",
+     "url": "https://bh24horas.com.br/minas-gerais/duas-ocorrencias-da-copasa-podem-afetar-abastecimento-em-mais-de-140-bairros-neste-domingo/",
+     "publicado_rss": "2026-12-20T22:39:01+00:00",
+     "visto_em": "2026-12-20T20:00:11-03:00",
+     "evidencia": "Moradores de mais de 140 bairros de Belo Horizonte e de quatro cidades da Região Metropolitana podem enfrentar falta de água ou oscilações no abastecimento neste domingo (20)."
+    }
+   ]
+  },
+  {
+   "id": "9b6b322d0687",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal alaga vias e deixa ônibus ilhado em Campinas (SP)",
+   "resumo": "Temporal na tarde e noite de 25/12 em Campinas teve 46 mm em menos de 1h, com 12 pontos de alagamento monitorados pela Emdec, carro submerso e ônibus ilhado com três passageiros. A Defesa Civil não registrou feridos, desalojados nem desabrigados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Campinas",
+   "uf": "SP",
+   "cod_ibge": "3509502",
+   "lat": -22.8838,
+   "lon": -47.0438,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-25",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-25T20:30:07-03:00",
+   "atualizado_em": "2027-01-01T19:03:39-03:00",
+   "outros_locais": null,
+   "n_fontes": 40,
+   "n_veiculos": 14,
+   "fonte_unica": false,
+   "com_evidencia": 40,
+   "com_texto": 39,
+   "fontes": [
+    {
+     "titulo": "2027 começa com transtornos relacionados à chuva em Campinas",
+     "veiculo": "Hora Campinas",
+     "url": "https://horacampinas.com.br/2027-comeca-com-transtornos-relacionados-a-chuva-em-campinas/",
+     "publicado_rss": "2027-01-01T21:30:26+00:00",
+     "visto_em": "2027-01-01T19:00:08-03:00",
+     "evidencia": "A cidade teve ao todo 21 ocorrências relacionadas ao temporal, conforme balanço parcial das 18h."
+    },
+    {
+     "titulo": "Temporal derruba árvores, destelha imóveis e provoca deslizamento em Campinas",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/temporal-derruba-arvores-destelha-imoveis-e-provoca-deslizamento-em-campinas",
+     "publicado_rss": "2027-01-01T21:44:12+00:00",
+     "visto_em": "2027-01-01T19:00:08-03:00",
+     "evidencia": "A Defesa Civil de Campinas (SP) registrou 20 ocorrências relacionadas à chuva na tarde desta sexta-feira (1º), após chuva acompanhada de vento forte e granizo."
+    },
+    {
+     "titulo": "Corrente humana salva mulheres de enxurrada em Campinas; VEJA VÍDEO!",
+     "veiculo": "alfinetei.com.br",
+     "url": "https://alfinetei.com.br/noticias-gerais/corrente-humana-salva-mulheres-de-enxurrada-em-campinas-veja-video/",
+     "publicado_rss": "2026-12-30T22:36:00+00:00",
+     "visto_em": "2026-12-30T20:00:06-03:00",
+     "evidencia": "Um vídeo registrado durante o intenso temporal na tarde deste domingo (27) captura o instante em que transeuntes se unem em uma corrente humana para salvar duas mulheres levadas pela enxurrada na Avenida Orosimbo Maia, em Campinas (SP)."
+    },
+    {
+     "titulo": "Cordão humano em Campinas salva mulheres de enxurrada após forte temporal",
+     "veiculo": "vtvnews.com.br",
+     "url": "https://vtvnews.com.br/campinas-e-regiao/cordao-humano-salva-mulheres-temporal-campinas-bb/",
+     "publicado_rss": "2026-12-29T19:30:00+00:00",
+     "visto_em": "2026-12-29T17:00:07-03:00",
+     "evidencia": "Um cordão humano em Campinas evitou uma tragédia e salvou duas mulheres da força da enxurrada na tarde de domingo (27)."
+    },
+    {
+     "titulo": "Após novos alagamentos, Prefeitura diz que piscinões vão reduzir enchentes em até 90%",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/apos-novos-alagamentos-prefeitura-diz-que-piscinoes-vao-reduzir-enchentes-em-ate-90/",
+     "publicado_rss": "2026-12-28T21:55:35+00:00",
+     "visto_em": "2026-12-28T19:30:08-03:00",
+     "evidencia": "Elas foram socorridas com a ajuda de uma corrente humana, que impediu que fossem arrastadas pela correnteza."
+    },
+    {
+     "titulo": "Temporais dos últimos dias provocam alagamentos, derrubam árvores e afetam serviços em Campinas",
+     "veiculo": "portalporque.com.br",
+     "url": "https://www.portalporque.com.br/campinas/temporais-dos-ultimos-dias-provocam-alagamentos-derrubam-arvores-e-afetam-servicos-em-campinas/",
+     "publicado_rss": "2026-12-28T18:19:17+00:00",
+     "visto_em": "2026-12-28T15:30:09-03:00",
+     "evidencia": "O temporal que atingiu Campinas na tarde deste domingo (27) provocou alagamentos em imóveis, quedas de árvores e muros, deslizamento de terra e danos à pavimentação de ruas e avenidas."
+    },
+    {
+     "titulo": "Campinas mobiliza ao menos 650 para reparar danos da chuva",
+     "veiculo": "Portal Hortolândia",
+     "url": "https://portalhortolandia.com.br/noticias/campinas/campinas-mobiliza-ao-menos-650-para-reparar-danos-da-chuva-251466/",
+     "publicado_rss": "2026-12-28T14:45:35+00:00",
+     "visto_em": "2026-12-28T14:30:06-03:00",
+     "evidencia": "A equipe constatou que a força da enxurrada deslocou o asfalto e os paralelepípedos, mas não danificou a galeria de águas pluviais."
+    },
+    {
+     "titulo": "“Queria mostrar o heroísmo”, diz enfermeira que filmou resgate na Orosimbo Maia",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/queria-mostrar-o-heroismo-diz-enfermeira-que-filmou-resgate-na-orosimbo-maia/",
+     "publicado_rss": "2026-12-28T16:35:01+00:00",
+     "visto_em": "2026-12-28T14:00:07-03:00",
+     "evidencia": "O resgate de duas mulheres durante o temporal que atingiu Campinas neste domingo (27) chamou a atenção nas redes sociais"
+    },
+    {
+     "titulo": "Sampi Campinas: Enxurrada arranca asfalto e mobiliza equipes em Campinas",
+     "veiculo": "sampi.net.br",
+     "url": "https://sampi.net.br/campinas/noticias/3028002/campinas/2026/12/enxurrada-arranca-asfalto-e-mobiliza-equipes-em-campinas",
+     "publicado_rss": "2026-12-28T14:39:47+00:00",
+     "visto_em": "2026-12-28T13:30:06-03:00",
+     "evidencia": "Enxurrada arrancou pavimento no Centro"
+    },
+    {
+     "titulo": "Chuvas em Campinas provocam remanejamento de vacinação em 10 centros de saúde",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/94255/chuvas-em-campinas-provocam-remanejamento-de-vacinacao-em-10-centros-de-saude",
+     "publicado_rss": "2026-12-28T15:46:05+00:00",
+     "visto_em": "2026-12-28T13:00:06-03:00",
+     "evidencia": "A Defesa Civil registrou 56 ocorrências relacionadas à chuva entre a tarde de domingo (27) e a manhã de segunda-feira (28), incluindo quedas de árvores, alagamentos em imóveis e quedas de muros."
+    },
+    {
+     "titulo": "Erosão, destruição e tensão: as cenas que se repetem a cada chuva forte em Campinas",
+     "veiculo": "Hora Campinas",
+     "url": "https://horacampinas.com.br/erosao-destruicao-e-tensao-as-cenas-que-se-repetem-a-cada-chuva-forte-em-campinas/",
+     "publicado_rss": "2026-12-28T15:11:15+00:00",
+     "visto_em": "2026-12-28T12:30:07-03:00",
+     "evidencia": "A Defesa Civil da cidade registrou 56 ocorrências relacionadas ao temporal entre a tarde de domingo (27) e a manhã desta segunda-feira (28)."
+    },
+    {
+     "titulo": "“Já tomei muito prejuízo” diz morador da Vila Industrial sobre alagamentos",
+     "veiculo": "www.band.com.br",
+     "url": "https://www.band.com.br/nacional/sp/ja-tomei-muito-prejuizo-diz-morador-da-vila-industrial-sobre-alagamentos",
+     "publicado_rss": "2026-12-28T13:48:56+00:00",
+     "visto_em": "2026-12-28T11:00:07-03:00",
+     "evidencia": "Após as chuvas desta sexta-feira (25), alguns moradores precisaram lavar as casas e as calçadas."
+    },
+    {
+     "titulo": "Chuva fecha sete parques na região Sul de Campinas",
+     "veiculo": "Zatum",
+     "url": "https://www.zatum.com.br/noticia/44615/chuva-fecha-sete-parques-na-regiao-sul-de-campinas",
+     "publicado_rss": "2026-12-28T13:29:28+00:00",
+     "visto_em": "2026-12-28T11:00:07-03:00",
+     "evidencia": "A Prefeitura de Campinas fechou nesta segunda-feira (28) sete parques da região Sul da cidade depois dos temporais que atingiram a cidade no domingo (27)."
+    },
+    {
+     "titulo": "Temporal causa quedas de árvore e pontos de alagamento em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/videos-bom-dia-cidade-campinas-e-piracicaba/video/temporal-causa-quedas-de-arvore-e-pontos-de-alagamento-em-campinas-15366776.ghtml",
+     "publicado_rss": "2026-12-28T12:31:17+00:00",
+     "visto_em": "2026-12-28T10:00:06-03:00",
+     "evidencia": "Temporal causa quedas de árvore e pontos de alagamento em Campinas"
+    },
+    {
+     "titulo": "Campinas fecha sete parques da região Sul após temporais",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/94206/campinas-fecha-sete-parques-da-regiao-sul-apos-temporais",
+     "publicado_rss": "2026-12-28T11:51:17+00:00",
+     "visto_em": "2026-12-28T09:00:06-03:00",
+     "evidencia": "A Defesa Civil registrou 56 ocorrências relacionadas à chuva entre a tarde de domingo (27) e a manhã desta segunda-feira (28)."
+    },
+    {
+     "titulo": "Campinas fecha sete parques após temporal; veja locais e estragos da chuva",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/28/campinas-fecha-sete-parques-apos-temporal-veja-locais-e-estragos-da-chuva.ghtml",
+     "publicado_rss": "2026-12-28T11:32:12+00:00",
+     "visto_em": "2026-12-28T09:00:06-03:00",
+     "evidencia": "Campinas (SP) fechou sete parques da região Sul nesta segunda-feira (28), após o volume de chuva acumulado chegar a 91,8 milímetros em 72 horas."
+    },
+    {
+     "titulo": "Grupo forma cordão humano para resgatar mulheres de alagamento",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/grupo-forma-cordao-humano-para-resgatar-mulheres-de-alagamento/",
+     "publicado_rss": "2026-12-28T00:08:22+00:00",
+     "visto_em": "2026-12-27T21:30:08-03:00",
+     "evidencia": "Duas mulheres foram resgatadas de uma área alagada na Avenida Orosimbo Maia, em frente à Maternidade de Campinas, durante o temporal que atingiu a cidade neste domingo (27)."
+    },
+    {
+     "titulo": "Chuva deixa 28 ocorrências e 11 pontos de alagamento em Campinas",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/campinas/chuva-deixa-28-ocorrencias-e-11-pontos-de-alagamento-em-campinas/",
+     "publicado_rss": "2026-12-27T23:36:32+00:00",
+     "visto_em": "2026-12-27T21:00:09-03:00",
+     "evidencia": "A Defesa Civil de Campinas registrou 28 ocorrências relacionadas à chuva na tarde deste domingo (27)."
+    },
+    {
+     "titulo": "Corrente humana resgata mulheres durante alagamento em Campinas",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/94152/corrente-humana-resgata-mulheres-durante-alagamento-em-campinas",
+     "publicado_rss": "2026-12-27T22:58:07+00:00",
+     "visto_em": "2026-12-27T20:30:10-03:00",
+     "evidencia": "Uma corrente humana salvou duas mulheres de serem levadas pela enxurrada na Avenida Orosimbo Maia, em Campinas (SP), durante fortes chuvas no domingo (27)."
+    },
+    {
+     "titulo": "Defesa Civil de Campinas registra 28 ocorrências após chuvas deste domingo",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/defesa-civil-de-campinas-registra-28-ocorrencias-apos-chuvas-deste-domingo",
+     "publicado_rss": "2026-12-27T23:14:00+00:00",
+     "visto_em": "2026-12-27T20:30:10-03:00",
+     "evidencia": "A Defesa Civil de Campinas (SP) registrou, até o momento, 28 ocorrências relacionadas à chuva na tarde deste domingo (27), após a forte chuva com vento."
+    },
+    {
+     "titulo": "Ônibus tem motor danificado após ficar ilhado em enchente e precisa ser substituído em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/onibus-tem-motor-danificado-apos-ficar-ilhado-em-enchente-e-precisa-ser-substituido-em-campinas.ghtml",
+     "publicado_rss": "2026-12-27T21:58:49+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "A Prefeitura de Campinas divulgou balanço de 28 ocorrências relacionadas à forte chuva, sendo 19 de quedas de árvores e de galhos e outras 9 de alagamentos em imóveis e quedas de muro."
+    },
+    {
+     "titulo": "Temporal provoca alagamentos, queda de árvore e deixa ônibus ilhado",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-provoca-alagamentos-queda-de-arvore-e-deixa-onibus-ilhado/",
+     "publicado_rss": "2026-12-27T21:50:00+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "Temporal provocou 28 ocorrências em Campinas, entre alagamentos, quedas de árvores e de muros"
+    },
+    {
+     "titulo": "Ônibus tem motor danificado após ficar ilhado em enchente em Campinas",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/94149/onibus-tem-motor-danificado-apos-ficar-ilhado-em-enchente-em-campinas",
+     "publicado_rss": "2026-12-27T22:21:03+00:00",
+     "visto_em": "2026-12-27T19:30:07-03:00",
+     "evidencia": "A Prefeitura de Campinas divulgou um balanço de 28 ocorrências relacionadas à chuva, sendo 19 de quedas de árvores e galhos, e 9 de alagamentos em imóveis e quedas de muro."
+    },
+    {
+     "titulo": "Enchentes afetam casas durante forte chuva em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/enchentes-afetam-casas-durante-forte-chuva-em-campinas.ghtml",
+     "publicado_rss": "2026-12-27T21:31:59+00:00",
+     "visto_em": "2026-12-27T19:00:09-03:00",
+     "evidencia": "A forte chuva deste domingo (27), em Campinas (SP), causou enchentes que afetaram casas nos bairros Vila Satúrnia, Vila Industrial e Jardim Eulina."
+    },
+    {
+     "titulo": "Forte chuva volta a causar alagamentos em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/forte-chuva-volta-a-causar-alagamentos-campinas.ghtml",
+     "publicado_rss": "2026-12-27T20:43:14+00:00",
+     "visto_em": "2026-12-27T18:00:05-03:00",
+     "evidencia": "Dois dias depois de viver uma noite caótica devido a um temporal, Campinas (SP) voltou a registrar pontos de alagamento neste domingo (27) após uma forte chuva, que teve início às 16h50."
+    },
+    {
+     "titulo": "Temporal: Campinas tem 117 quedas de árvores",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-campinas-tem-117-quedas-de-arvores/",
+     "publicado_rss": "2026-12-26T22:58:49+00:00",
+     "visto_em": "2026-12-26T20:30:06-03:00",
+     "evidencia": "Não houve feridos, desalojados ou desabrigados."
+    },
+    {
+     "titulo": "Temporal de Natal deixa rastros de destruição na região",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-de-natal-deixa-rastros-de-destruicao-na-regiao/",
+     "publicado_rss": "2026-12-26T16:30:35+00:00",
+     "visto_em": "2026-12-26T14:30:08-03:00",
+     "evidencia": "Campinas registrou 78 ocorrências relacionadas à chuva desde o fim da tarde de sexta-feira (25) até a manhã deste sábado (26)"
+    },
+    {
+     "titulo": "Enxurrada em Campinas causa alagamentos, danos a veículos e interrupção de energia",
+     "veiculo": "Portal VV8",
+     "url": "https://portalvv8.com.br/noticia/94019/enxurrada-em-campinas-causa-alagamentos-danos-a-veiculos-e-interrupcao-de-energia",
+     "publicado_rss": "2026-12-26T16:20:58+00:00",
+     "visto_em": "2026-12-26T13:30:06-03:00",
+     "evidencia": "O temporal também afetou o fornecimento de energia, com a CPFL informando que aproximadamente 57 mil clientes tiveram o serviço interrompido."
+    },
+    {
+     "titulo": "Mulheres ficam ilhadas sobre carro durante enxurrada no interior de SP",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/mulheres-ficam-ilhadas-sobre-carro-durante-enxurrada-no-interior-de-sp.ghtml",
+     "publicado_rss": "2026-12-26T16:02:26+00:00",
+     "visto_em": "2026-12-26T13:30:06-03:00",
+     "evidencia": "Duas mulheres ficaram ilhadas em cima de um carro durante a enxurrada que atingiu Campinas (SP) na noite de sexta-feira (25)."
+    },
+    {
+     "titulo": "Campinas registra 78 ocorrências e mobiliza equipes após chuva",
+     "veiculo": "Hora Campinas",
+     "url": "https://horacampinas.com.br/campinas-registra-78-ocorrencias-e-mobiliza-equipes-apos-chuva/",
+     "publicado_rss": "2026-12-26T14:44:19+00:00",
+     "visto_em": "2026-12-26T12:30:07-03:00",
+     "evidencia": "A Defesa Civil de Campinas registrou 78 ocorrências relacionadas à chuva desde o fim da tarde de sexta-feira de Natal até a manhã deste sábado (26)."
+    },
+    {
+     "titulo": "Temporal provoca alagamentos e deixa 51 ocorrências em Campinas",
+     "veiculo": "www.noveen.com.br",
+     "url": "https://www.noveen.com.br/brasil/temporal-provoca-alagamentos-e-deixa-51-ocorrencias-em-campinas/50638",
+     "publicado_rss": "2026-12-26T14:41:00+00:00",
+     "visto_em": "2026-12-26T12:00:06-03:00",
+     "evidencia": "A Defesa Civil contabilizou 51 ocorrências relacionadas à chuva."
+    },
+    {
+     "titulo": "Campinas atualiza balanço da chuva para 78 ocorrências e mantém bloqueio em avenida neste sábado",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/campinas/campinas-atualiza-balanco-da-chuva-para-78-ocorrencias-e-mantem-bloqueio-em-avenida/",
+     "publicado_rss": "2026-12-26T13:45:54+00:00",
+     "visto_em": "2026-12-26T11:00:06-03:00",
+     "evidencia": "A chuva que atingiu Campinas na noite de sexta-feira (25), feriado de Natal, provocou 78 ocorrências atendidas pela Defesa Civil até a manhã deste sábado (26)."
+    },
+    {
+     "titulo": "Temporal derruba muro e destrói sala de casa em Campinas",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovo-al.com.br/noticia/2026/12/26/temporal-derruba-muro-e-destroi-sala-de-casa-em-campinas",
+     "publicado_rss": "2026-12-26T08:34:04+00:00",
+     "visto_em": "2026-12-26T07:00:07-03:00",
+     "evidencia": "Um temporal registrado no fim da tarde e no início da noite desta sexta-feira (25) derrubou um muro de aproximadamente 10 metros no Jardim Leonor, em Campinas, no interior de São Paulo."
+    },
+    {
+     "titulo": "Tempestade de Natal em Campinas deixa 51 ocorrências e alagamentos",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/tempestade-de-natal-em-campinas-deixa-51-ocorrencias-e-alagamentos",
+     "publicado_rss": "2026-12-26T09:29:39+00:00",
+     "visto_em": "2026-12-26T07:00:07-03:00",
+     "evidencia": "Campinas (SP) registrou 51 ocorrências provocadas pela chuva forte com granizo desta sexta-feira (25), feriado de Natal, segundo atualização da Defesa Civil das 22h47."
+    },
+    {
+     "titulo": "Temporal deixa 57 mil pontos sem energia elétrica em Campinas",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-deixa-57-mil-pontos-sem-energia-eletrica-em-campinas/",
+     "publicado_rss": "2026-12-26T00:38:44+00:00",
+     "visto_em": "2026-12-25T23:30:06-03:00",
+     "evidencia": "O forte temporal que caiu sobre Campinas no início da noite desta sexta-feira (25) deixou 57 mil clientes da CPFL Paulista sem energia elétrica na cidade."
+    },
+    {
+     "titulo": "Temporal derruba muro e arrasta moto e carro em Campinas; veja vídeo",
+     "veiculo": "ACidade ON",
+     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-derruba-muro-e-arrasta-moto-e-carro-em-campinas-veja-video/",
+     "publicado_rss": "2026-12-26T01:51:35+00:00",
+     "visto_em": "2026-12-25T23:00:06-03:00",
+     "evidencia": "O temporal que atingiu ano início da noite desta sexta-feira (25) derrubou um muro, arrastou uma motocicleta e um carro pela enxurrada e provocou alagamentos."
+    },
+    {
+     "titulo": "VÍDEO: motociclista enfrenta água e carro é arrastado por enxurrada durante temporal em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/motociclista-enfrenta-agua-carro-arrastado-enxurrada-durante-temporal-campinas.ghtml",
+     "publicado_rss": "2026-12-26T01:12:52+00:00",
+     "visto_em": "2026-12-25T22:30:06-03:00",
+     "evidencia": "Choveu 46 mm em menos de 1h na região central e a maior rajada de vento chegou a 63,4 km/h às 18h50."
+    },
+    {
+     "titulo": "Chuva de Natal causa alagamentos em Campinas e deixa bairros sem energia em Piracicaba",
+     "veiculo": "TODODIA",
+     "url": "https://tododia.com.br/cidades/campinas/chuva-de-natal-causa-alagamentos-em-campinas-e-deixa-bairros-sem-energia-em-piracicaba/",
+     "publicado_rss": "2026-12-25T23:32:38+00:00",
+     "visto_em": "2026-12-25T21:00:07-03:00",
+     "evidencia": "Em Campinas, a Defesa Civil registrou 11 ocorrências relacionadas à chuva."
+    },
+    {
+     "titulo": "Chuva forte com granizo atinge região de Campinas no Natal",
+     "veiculo": "Band",
+     "url": "https://www.band.com.br/nacional/sp/chuva-forte-com-granizo-atinge-regiao-de-campinas-no-natal",
+     "publicado_rss": "2026-12-25T23:26:08+00:00",
+     "visto_em": "2026-12-25T21:00:07-03:00",
+     "evidencia": "Apesar do impacto e dos alagamentos no Centro, a Defesa Civil confirmou que não há registro de feridos, desalojados ou desabrigados."
+    },
+    {
+     "titulo": "Temporal causa alagamentos e deixa ônibus com passageiros ilhado em Campinas",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/temporal-causa-alagamentos-e-deixa-onibus-ilhado-com-passageiros-em-campinas.ghtml",
+     "publicado_rss": "2026-12-25T22:53:27+00:00",
+     "visto_em": "2026-12-25T20:30:07-03:00",
+     "evidencia": "Um temporal que atingiu Campinas (SP) e região entre o fim da tarde e o início da noite desta sexta-feira (25) causou alagamentos e deixou um ônibus com passagerios ilhado."
+    }
+   ]
+  },
+  {
+   "id": "e821d0376c9d",
+   "secao": "desastres",
+   "tipo_evento": "enxurrada_alagamento",
+   "titulo": "Temporal causa alagamentos e enxurradas em Cuiabá (MT)",
+   "resumo": "A forte chuva da tarde de segunda-feira (28) alagou a Avenida das Flores, no Jardim Cuiabá, e provocou enxurradas no Distrito da Guia, deixando veículos parcialmente submersos. O Corpo de Bombeiros atende diversas ocorrências, e ainda não há balanço de feridos nem de prejuízos.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Cuiabá",
+   "uf": "MT",
+   "cod_ibge": "5103403",
+   "lat": -15.5056,
+   "lon": -55.8792,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-28",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-28T19:00:08-03:00",
+   "atualizado_em": "2027-01-01T19:03:22-03:00",
+   "outros_locais": null,
+   "n_fontes": 25,
+   "n_veiculos": 20,
+   "fonte_unica": false,
+   "com_evidencia": 24,
+   "com_texto": 17,
+   "fontes": [
+    {
+     "titulo": "Após chuva de 90 mm em uma hora, Prefeitura de Cuiabá resolve impactos dos alagamentos",
+     "veiculo": "Única News",
+     "url": "https://www.unicanews.com.br/cidades/apos-chuva-de-90-mm-em-uma-hora-prefeitura-de-cuiaba-resolve-impactos-dos-alagamentos/145286",
+     "publicado_rss": "2027-01-01T21:20:00+00:00",
+     "visto_em": "2027-01-01T19:00:08-03:00",
+     "evidencia": "Após chuva de 90 mm em uma hora, Prefeitura de Cuiabá resolve impactos dos alagamentos"
+    },
+    {
+     "titulo": "Árvore de grande porte cai durante temporal e derruba fiação elétrica em Cuiabá",
+     "veiculo": "Olhar Direto",
+     "url": "http://www.olhardireto.com.br/noticias/arvore-de-grande-porte-cai-durante-temporal-e-derruba-fiacao-eletrica-em-cuiaba",
+     "publicado_rss": "2027-01-01T14:54:00+00:00",
+     "visto_em": "2027-01-01T13:00:06-03:00",
+     "evidencia": "um motociclista que foi arrastado por uma forte correnteza que se formou na Avenida Prainha"
+    },
+    {
+     "titulo": "Temporal provoca alagamentos em hospitais, shopping, supermercado e residências em Cuiabá",
+     "veiculo": "Caldeirão Político",
+     "url": "https://www.caldeiraopolitico.com.br/noticia/87431/temporal-provoca-alagamentos-em-hospitais-shopping-supermercado-e-residencias-em-cuiaba",
+     "publicado_rss": "2027-01-01T10:26:00+00:00",
+     "visto_em": "2027-01-01T08:00:06-03:00",
+     "evidencia": "A forte chuva que atingiu Cuiabá nesta quinta-feira (31), último dia de 2026, provocou alagamentos em residências, prédios públicos e estabelecimentos comerciais."
+    },
+    {
+     "titulo": "Chuva causa alagamentos em casas e prédios de Cuiabá",
+     "veiculo": "Correio do Povo Penedo",
+     "url": "https://correiodopovo-al.com.br/noticia/2027/01/01/chuva-causa-alagamentos-em-casas-e-predios-de-cuiaba",
+     "publicado_rss": "2027-01-01T06:06:05+00:00",
+     "visto_em": "2027-01-01T07:00:05-03:00",
+     "evidencia": "Registros feitos por moradores mostram água barrenta em diferentes pontos, incluindo uma residência no bairro São Mateus, o antigo Hospital e Pronto-Socorro Municipal e o Pantanal Shopping."
+    },
+    {
+     "titulo": "Abilio afirma que UPAs estão vazias e que Cuiabá não registrou vítimas após temporal; veja vídeo",
+     "veiculo": "O Matogrossense",
+     "url": "https://omatogrossense.com/abilio-afirma-que-upas-estao-vazias-e-que-cuiaba-nao-registrou-vitimas-apos-temporal-veja-video/",
+     "publicado_rss": "2027-01-01T01:38:51+00:00",
+     "visto_em": "2026-12-31T23:00:05-03:00",
+     "evidencia": "Segundo o gestor, não houve registro de vítimas em decorrência da chuva, apesar dos alagamentos e estragos em diferentes regiões da cidade."
+    },
+    {
+     "titulo": "Temporal provoca alagamentos, transforma avenidas em rios e trava trânsito em Cuiabá",
+     "veiculo": "Fatos de Nobres",
+     "url": "https://fatosdenobres.com.br/temporal-provoca-alagamentos-transforma-avenidas-em-rios-e-trava-transito-em-cuiaba/",
+     "publicado_rss": "2026-12-31T22:40:00+00:00",
+     "visto_em": "2026-12-31T21:00:06-03:00",
+     "evidencia": "Imagens compartilhadas nas redes sociais mostram avenidas completamente tomadas pela água e pontos de trânsito praticamente paralisados."
+    },
+    {
+     "titulo": "Chuva intensa provoca alagamentos em Cuiabá e Várzea Grande",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mt/mato-grosso/video/chuva-intensa-provoca-alagamentos-em-cuiaba-e-varzea-grande-15375754.ghtml",
+     "publicado_rss": "2026-12-31T21:03:24+00:00",
+     "visto_em": "2026-12-31T20:00:06-03:00",
+     "evidencia": "Chuva intensa provoca alagamentos em Cuiabá e Várzea Grande"
+    },
+    {
+     "titulo": "Temporal arrasta geladeira, deixa carros ilhados e alaga shopping center em Cuiabá; veja vídeo CAOS NA CAPITAL 📲 Matéria completa no link da bio — odocumento.com.br #cidades #cuiaba #matogrosso #noticias #odocumento",
+     "veiculo": "Instagram",
+     "url": "https://www.instagram.com/p/DhoWUAOkb4w/",
+     "publicado_rss": "2026-12-31T22:55:21+00:00",
+     "visto_em": "2026-12-31T20:00:06-03:00",
+     "evidencia": "Temporal arrasta geladeira, deixa carros ilhados e alaga shopping center em Cuiabá"
+    },
+    {
+     "titulo": "Temporal provoca alagamentos em ruas e invade hospital em Cuiabá; veja",
+     "veiculo": "NOTÍCIAS NOBRE",
+     "url": "https://noticiasnobre.com.br/cidades/cuiaba/temporal-provoca-alagamentos-em-ruas-e-invade-hospital-em-cuiaba-veja/",
+     "publicado_rss": "2026-12-31T22:56:44+00:00",
+     "visto_em": "2026-12-31T20:00:06-03:00",
+     "evidencia": "O grande volume de água tomou ruas e avenidas, invadiu estabelecimentos comerciais e também atingiu áreas internas do antigo Pronto-Socorro."
+    },
+    {
+     "titulo": "Temporal na véspera de Ano Novo causa alagamentos em diversos pontos em Cuiabá",
+     "veiculo": "Rdnews",
+     "url": "https://www.rdnews.com.br/cidades/temporal-na-vespera-de-ano-novo-causa-alagamentos-em-diversospontos-em-cuiaba/254374",
+     "publicado_rss": "2026-12-31T20:39:00+00:00",
+     "visto_em": "2026-12-31T18:30:07-03:00",
+     "evidencia": "Temporal na véspera de Ano Novo causa alagamentos em diversos pontos em Cuiabá"
+    },
+    {
+     "titulo": "Temporal provoca alagamentos em ruas e invade hospital; veja",
+     "veiculo": "Gazeta Digital",
+     "url": "https://www.gazetadigital.com.br/editorias/cidades/temporal-provoca-alagamentos-em-ruas-e-invade-hospital-veja/869626",
+     "publicado_rss": "2026-12-31T19:38:00+00:00",
+     "visto_em": "2026-12-31T18:00:07-03:00",
+     "evidencia": null
+    },
+    {
+     "titulo": "Vídeo mostra Avenida da Prainha completamente alagada e tomada por enxurrada",
+     "veiculo": "Repórter MT",
+     "url": "https://www.reportermt.com.br/noticias/video-mostra-avenida-da-prainha-completamente-alagada-e-tomada-por-enxurrada",
+     "publicado_rss": "2026-12-31T20:32:00+00:00",
+     "visto_em": "2026-12-31T18:00:07-03:00",
+     "evidencia": "Imagens mostram a via completamente inundada; outros pontos de alagamento foram registrados na Capital."
+    },
+    {
+     "titulo": "Em poucos minutos, chuva causa alagamentos em diversos pontos da capital e danifica barraca de festa da Prefeitura; veja",
+     "veiculo": "Olhar Direto",
+     "url": "https://www.olhardireto.com.br/noticias/em-poucos-minutos-chuva-causa-alagamentos-em-diversos-pontos-da-capital-e-danifica-barraca-de-festa-da-prefeitura-veja",
+     "publicado_rss": "2026-12-31T20:13:00+00:00",
+     "visto_em": "2026-12-31T18:00:07-03:00",
+     "evidencia": "Várias avenidas ficaram alagadas, houve danos na estrutura montada para a virada no Parque das Águas e ventos fortes chegaram a derrubar o letreiro de um restaurante."
+    },
+    {
+     "titulo": "Temporal alaga Cuiabá e Várzea Grande e causa estragos na véspera de Ano-Novo",
+     "veiculo": "PHD News",
+     "url": "https://phdnews.com.br/destaques/temporal-alaga-cuiaba-e-varzea-grande-e-causa-estragos-na-vespera-de-ano-novo/",
+     "publicado_rss": "2026-12-31T20:51:17+00:00",
+     "visto_em": "2026-12-31T18:00:07-03:00",
+     "evidencia": "Uma forte chuva na tarde desta quinta-feira (31) alagou ruas e avenidas de Cuiabá e Várzea Grande, a poucas horas da virada de ano."
+    },
+    {
+     "titulo": "Motociclista é arrastado por enxurrada e recebe ajuda de pedestre durante temporal em Cuiabá; veja vídeo",
+     "veiculo": "O Matogrossense",
+     "url": "https://omatogrossense.com/motociclista-e-arrastado-por-enxurrada-e-recebe-ajuda-de-pedestre-durante-temporal-em-cuiaba-veja-vi/",
+     "publicado_rss": "2026-12-31T20:42:45+00:00",
+     "visto_em": "2026-12-31T18:00:07-03:00",
+     "evidencia": "Um motociclista foi arrastado pela enxurrada na Avenida CPA, em Cuiabá, durante a forte chuva que atingiu a capital mato-grossense nesta quinta-feira (31)."
+    },
+    {
+     "titulo": "Temporal provoca alagamentos em shoppings, pronto-socorro e ruas de Cuiabá; veja vídeos",
+     "veiculo": "Única News",
+     "url": "https://www.unicanews.com.br/cidades/temporal-provoca-alagamentos-em-shoppings-pronto-socorro-e-ruas-de-cuiaba-veja-videos/145264",
+     "publicado_rss": "2026-12-31T20:05:00+00:00",
+     "visto_em": "2026-12-31T17:30:06-03:00",
+     "evidencia": "Temporal provoca alagamentos em shoppings, pronto-socorro e ruas de Cuiabá; veja vídeos"
+    },
+    {
+     "titulo": "Temporal provoca alagamentos, atinge shopping e deixa Cuiabá e VG com pontos de energia instáveis",
+     "veiculo": "en.com.br",
+     "url": "https://en.com.br/temporal-provoca-alagamentos-atinge-shopping-e-deixa-cuiaba-e-vg-com-pontos-de-energia-instaveis/",
+     "publicado_rss": "2026-12-31T19:10:00+00:00",
+     "visto_em": "2026-12-31T17:30:06-03:00",
+     "evidencia": "O térreo do empreendimento ficou tomado pela água, conforme imagens divulgadas nas redes sociais e encaminhadas à imprensa."
+    },
+    {
+     "titulo": "Enchente no Aguaçu: Cuiabá paga primeiro lote de R$ 5 mil a 22 famílias; mais de 100 ainda aguardam…",
+     "veiculo": "CenárioMT",
+     "url": "https://cenariomt.com.br/mato-grosso/enchente-no-aguacu-cuiaba-paga-primeiro-lote-de-r-5-mil-a-22-familias-mais-de-100-ainda-aguardam-analise/",
+     "publicado_rss": "2026-12-30T21:00:12+00:00",
+     "visto_em": "2026-12-30T18:30:06-03:00",
+     "evidencia": "Segundo o levantamento oficial, 228 residências foram atingidas pelas inundações"
+    },
+    {
+     "titulo": "Cuiabá libera primeiro lote de auxílio para vítimas da enchente no Aguaçu",
+     "veiculo": "24 horas mt",
+     "url": "https://24horasmt.com.br/cidades/cuiaba-libera-primeiro-lote-de-auxilio-para-vitimas-da-enchente-no-aguacu/",
+     "publicado_rss": "2026-12-30T12:50:00+00:00",
+     "visto_em": "2026-12-30T11:00:07-03:00",
+     "evidencia": "Ao todo, 228 residências foram atingidas pelas inundações, dentro de um universo de 534 imóveis localizados na área de influência do alagamento."
+    },
+    {
+     "titulo": "Transtorno na capital",
+     "veiculo": "Olhar Direto",
+     "url": "https://www.olhardireto.com.br/noticias/transtorno-na-capital555",
+     "publicado_rss": "2026-12-28T21:26:00+00:00",
+     "visto_em": "2026-12-28T19:30:08-03:00",
+     "evidencia": "A forte chuva que caiu na tarde desta segunda-feira (28) causou diversos pontos de alagamento em Cuiabá."
+    },
+    {
+     "titulo": "Chuva forte alaga avenida em Cuiabá, derruba árvore e transforma rua em rio | HiperNotícias - Você bem informado",
+     "veiculo": "HiperNotícias - Você bem informado",
+     "url": "https://www.hnt.com.br/cidades/chuva-forte-alaga-avenida-em-cuiaba-derruba-arvore-e-transforma-rua-em-rio/594267",
+     "publicado_rss": "2026-12-28T21:33:00+00:00",
+     "visto_em": "2026-12-28T19:00:08-03:00",
+     "evidencia": "Chuva forte alaga avenida em Cuiabá, derruba árvore e transforma rua em rio"
+    },
+    {
+     "titulo": "Chuva provoca alagamentos, queda de árvores e transtornos em Cuiabá e região; veja vídeos",
+     "veiculo": "Única News",
+     "url": "https://www.unicanews.com.br/cidades/chuva-provoca-alagamentos-queda-de-arvores-e-transtornos-em-cuiaba-e-regiao-veja-videos/145163",
+     "publicado_rss": "2026-12-28T21:27:00+00:00",
+     "visto_em": "2026-12-28T19:00:08-03:00",
+     "evidencia": "Chuva provoca alagamentos, queda de árvores e transtornos em Cuiabá e região; veja vídeos"
+    },
+    {
+     "titulo": "Temporal provoca alagamentos e enxurradas em Cuiabá; veja vídeos",
+     "veiculo": "Repórter MT",
+     "url": "https://www.reportermt.com.br/noticias/temporal-provoca-alagamentos-e-enxurradas-em-cuiaba-veja-videos",
+     "publicado_rss": "2026-12-28T21:32:00+00:00",
+     "visto_em": "2026-12-28T19:00:08-03:00",
+     "evidencia": "Forte chuva alagou a Avenida das Flores, provocou enxurradas no Distrito da Guia e mobilizou equipes do Corpo de Bombeiros."
+    },
+    {
+     "titulo": "Chuva provoca alagamentos em Cuiabá e arrasta lixo pelas ruas; veículos ficam parcialmente submersos",
+     "veiculo": "folha de mato grosso",
+     "url": "https://folhadematogrosso.com.br/cuiaba/chuva-provoca-alagamentos-em-cuiaba-e-arrasta-lixo-pelas-ruas-veiculos-ficam-parcialmente-submersos/",
+     "publicado_rss": "2026-12-28T21:44:00+00:00",
+     "visto_em": "2026-12-28T19:00:08-03:00",
+     "evidencia": "A forte chuva que atingiu Cuiabá na tarde desta segunda-feira (28) provocou alagamentos em diferentes regiões da capital e deixou motoristas em situação de dificuldade."
+    },
+    {
+     "titulo": "Chuva forte alaga avenidas em Cuiabá e derruba árvore que bloqueou a estrada para Chapada dos Guimarães; VEJA VÍDEO",
+     "veiculo": "Infoverus",
+     "url": "https://www.infoverus.com.br/geral/chuva-forte-alaga-avenidas-em-cuiaba-e-derruba-arvore-que-bloqueou-a-estrada-para-chapada-dos-guimaraes-veja-video/40760",
+     "publicado_rss": "2026-12-28T21:10:00+00:00",
+     "visto_em": "2026-12-28T19:00:08-03:00",
+     "evidencia": "Chuva forte alaga avenidas em Cuiabá e derruba árvore que bloqueou a estrada para Chapada dos Guimarães"
+    }
+   ]
+  },
+  {
    "id": "64fd9704d722",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -17550,383 +18549,6 @@
    ]
   },
   {
-   "id": "f6ae982566a9",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água atinge mais de 130 bairros da Grande BH por furto de cabos e vazamento em adutora",
-   "resumo": "A Copasa informa que duas ocorrências, um furto de cabos que parou uma unidade de bombeamento em BH e um vazamento em adutora do Sistema Várzea das Flores em Contagem, interrompem ou afetam o abastecimento em mais de 130 bairros de BH, Betim, Contagem e Esmeraldas. A normalização está prevista até as 6h (Região Metropolitana) e as 10h (BH) de segunda-feira (21).",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Belo Horizonte",
-   "uf": "MG",
-   "cod_ibge": "3106200",
-   "lat": -19.9027,
-   "lon": -43.96,
-   "localizacao": "município",
-   "corpo_hidrico": "Sistema Várzea das Flores",
-   "data_evento": "2026-12-20",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-20T20:00:11-03:00",
-   "atualizado_em": "2027-01-01T17:03:27-03:00",
-   "outros_locais": [
-    "Ribeirão das Neves"
-   ],
-   "n_fontes": 42,
-   "n_veiculos": 20,
-   "fonte_unica": false,
-   "com_evidencia": 42,
-   "com_texto": 41,
-   "fontes": [
-    {
-     "titulo": "Falta de água atinge bairros de BH e cidades da região metropolitana",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/moradores-relatam-falta-de-agua-em-bh-e-em-cidades-da-regiao-metropolitana-em-plena-onda-de-calor/",
-     "publicado_rss": "2027-01-01T19:38:59+00:00",
-     "visto_em": "2027-01-01T17:00:07-03:00",
-     "evidencia": "A situação é ainda mais crítica nas cidades vizinhas, onde a falta de abastecimento persiste há semanas."
-    },
-    {
-     "titulo": "Moradores relatam falta de água em BH e em cidades da região metropolitana em plena onda de calor",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/moradores-da-grande-bh-relatam-falta-de-agua-nesta-sexta-feira-1o-apos-festas-de-fim-de-ano/",
-     "publicado_rss": "2027-01-01T17:19:36+00:00",
-     "visto_em": "2027-01-01T14:30:07-03:00",
-     "evidencia": "A situação é mais grave nas outras cidades, já que a falta de abastecimento ocorre há semanas."
-    },
-    {
-     "titulo": "Como falta de água afeta cidades da Grande BH; veja balanço do abastecimento",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/31/como-falta-de-agua-afeta-cidades-da-grande-bh-veja-balanco-do-abastecimento.ghtml",
-     "publicado_rss": "2026-12-31T07:00:00+00:00",
-     "visto_em": "2026-12-31T07:00:05-03:00",
-     "evidencia": "Em alguns endereços, moradores relatam estar há mais de dez dias sem abastecimento regular."
-    },
-    {
-     "titulo": "Falta de água afeta cidades da Grande BH; veja situação",
-     "veiculo": "Correio do Povo Penedo",
-     "url": "https://correiodopovo-al.com.br/noticia/2026/12/31/falta-de-agua-afeta-cidades-da-grande-bh-veja-situacao",
-     "publicado_rss": "2026-12-31T08:15:04+00:00",
-     "visto_em": "2026-12-31T07:00:05-03:00",
-     "evidencia": "A falta de água tem afetado moradores de Belo Horizonte e de diferentes cidades da Região Metropolitana em meio à onda de calor em Minas Gerais."
-    },
-    {
-     "titulo": "Consumo de água sobe 50% na Grande BH, e mesmo com reservatórios cheios falta água em Sabará, Neves e Santa Luzia",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/consumo-agua-sobe-50-grande-bh-reservatorios-cheios-intermitencia/",
-     "publicado_rss": "2026-12-31T00:25:00+00:00",
-     "visto_em": "2026-12-30T22:30:06-03:00",
-     "evidencia": "bairros da capital e cidades vizinhas, como Sabará, Ribeirão das Neves e Santa Luzia, enfrentam intermitência no abastecimento."
-    },
-    {
-     "titulo": "Quatro cidades da Grande BH ficam sem água no calorão e moradores protestam",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/quatro-cidades-da-grande-bh-ficam-sem-agua-no-calorao-e-moradores-protestam/",
-     "publicado_rss": "2026-12-30T14:04:00+00:00",
-     "visto_em": "2026-12-30T11:30:07-03:00",
-     "evidencia": "Em Juatuba, manifestantes fecharam a BR-262 por cerca de duas horas."
-    },
-    {
-     "titulo": "Copasa enfrenta crise no abastecimento da Grande BH",
-     "veiculo": "www.n3news.com.br",
-     "url": "https://www.n3news.com.br/2026/12/copasa-enfrenta-crise-no-abastecimento-da-grande-bh",
-     "publicado_rss": "2026-12-30T13:36:00+00:00",
-     "visto_em": "2026-12-30T11:00:07-03:00",
-     "evidencia": "A falta de água tem gerado reclamações e protestos de moradores de Belo Horizonte e de cidades da Região Metropolitana."
-    },
-    {
-     "titulo": "Copasa diz que onda de calor e consumo elevado dificultam abastecimento na Grande BH",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/30/copasa-diz-que-onda-de-calor-e-consumo-elevado-dificultam-abastecimento-na-grande-bh.ghtml",
-     "publicado_rss": "2026-12-30T12:35:04+00:00",
-     "visto_em": "2026-12-30T10:00:06-03:00",
-     "evidencia": "A falta de água tem provocado reclamações e protestos de moradores de Belo Horizonte e cidades da Região Metropolitana."
-    },
-    {
-     "titulo": "Falta de água na Grande BH: como denunciar falha no abastecimento?",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/30/falta-de-agua-na-grande-bh-como-denunciar-falha-no-abastecimento",
-     "publicado_rss": "2026-12-30T12:14:02+00:00",
-     "visto_em": "2026-12-30T09:30:07-03:00",
-     "evidencia": "vêm relatando abastecimento irregular, com protestos registrados em Esmeraldas, Juatuba e Mateus Leme nos últimos dias"
-    },
-    {
-     "titulo": "Falta de água no calorão: Arsae aperta a fiscalização sobre a Copasa em Minas",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/falta-de-agua-no-calorao-arsae-aperta-a-fiscalizacao-sobre-a-copasa-em-minas/",
-     "publicado_rss": "2026-12-30T10:20:00+00:00",
-     "visto_em": "2026-12-30T07:30:07-03:00",
-     "evidencia": "A agência reguladora do abastecimento de água em Minas Gerais anunciou, nesta segunda-feira (28), que intensificou a fiscalização sobre a Copasa depois de relatos de desabastecimento em várias regiões do estado durante a onda de calor."
-    },
-    {
-     "titulo": "Calor em BH: consumo de água dispara quase 50% e moradores sofrem com torneiras secas",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/calor-bh-consumo-agua-dispara-50-falta-agua-copasa-otempo/",
-     "publicado_rss": "2026-12-30T10:00:00+00:00",
-     "visto_em": "2026-12-30T07:30:07-03:00",
-     "evidencia": "Os transtornos persistiram nesta segunda-feira (28), com relatos de torneiras secas durante várias horas do dia."
-    },
-    {
-     "titulo": "Falta de água atinge Grande BH em onda de calor",
-     "veiculo": "Diário Carioca",
-     "url": "https://www.diariocarioca.com/2026/12/29/brasil/falta-de-agua-grande-bh-calor/",
-     "publicado_rss": "2026-12-30T00:56:26+00:00",
-     "visto_em": "2026-12-29T22:00:08-03:00",
-     "evidencia": "O corte no serviço atinge diversas localidades há mais de uma semana, gerando protestos e reclamações em comunidades periféricas e cidades vizinhas."
-    },
-    {
-     "titulo": "Moradores da Grande BH sofrem com desabastecimento de água em plena onda de calor",
-     "veiculo": "Brasil 247",
-     "url": "https://www.brasil247.com/brasil/moradores-da-grande-bh-sofrem-com-desabastecimento-de-agua-em-plena-onda-de-calor/",
-     "publicado_rss": "2026-12-29T22:29:37+00:00",
-     "visto_em": "2026-12-29T19:30:07-03:00",
-     "evidencia": "Moradores de Belo Horizonte e de municípios da Região Metropolitana enfrentam graves interrupções no fornecimento de água nesta terça-feira (29)"
-    },
-    {
-     "titulo": "Diversos bairros em BH relatam falta d'água há dias em meio à onda de calor",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/mg/diversos-bairros-em-bh-relatam-falta-dagua-ha-dias-em-meio-a-onda-de-calor",
-     "publicado_rss": "2026-12-29T18:41:40+00:00",
-     "visto_em": "2026-12-29T17:30:06-03:00",
-     "evidencia": "Moradores de diferentes bairros de Belo Horizonte e da Região Metropolitana seguem enfrentando problemas com a falta de água nesta terça-feira (29)."
-    },
-    {
-     "titulo": "Calor em Minas Gerais causa falta de água em municípios diversos",
-     "veiculo": "Diário do Estado",
-     "url": "https://diariodoestadogo.com.br/calor-em-minas-gerais-causa-falta-de-agua-em-municipios-diversos/",
-     "publicado_rss": "2026-12-29T15:22:18+00:00",
-     "visto_em": "2026-12-29T12:30:06-03:00",
-     "evidencia": "Em Juatuba, os moradores do Francelinos, Samambaia 3, Satélite, Nova 2, Canaã, Eldorado e Boa Vista informaram que o fornecimento de água está interrompido desde a última quarta-feira (23)."
-    },
-    {
-     "titulo": "Moradores da Grande BH relatam falta de água durante onda de calor",
-     "veiculo": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/moradores-da-grande-bh-relatam-falta-de-agua-durante-onda-de-calor/",
-     "publicado_rss": "2026-12-29T11:16:07+00:00",
-     "visto_em": "2026-12-29T08:30:06-03:00",
-     "evidencia": "Em Juatuba, moradores afirmam que o abastecimento está interrompido desde a última quarta-feira (23) em bairros como Francelinos, Samambaia 3, Satélite, Nova 2, Canaã, Eldorado e Boa Vista."
-    },
-    {
-     "titulo": "Arsae intensifica fiscalização da Copasa após falta de água em MG",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/arsae-aumenta-fiscalizacao-da-copasa-apos-relatos-de-falta-de-agua-durante-calorao/",
-     "publicado_rss": "2026-12-29T11:10:00+00:00",
-     "visto_em": "2026-12-29T08:30:06-03:00",
-     "evidencia": "após relatos de desabastecimento em várias regiões do estado durante a onda de calor"
-    },
-    {
-     "titulo": "Onda de calor eleva consumo de água em quase 50% na Grande BH; Copasa pede economia",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/onda-de-calor-eleva-consumo-de-agua-em-quase-50-na-grande-bh-copasa-pede-economia/",
-     "publicado_rss": "2026-12-29T10:45:17+00:00",
-     "visto_em": "2026-12-29T08:00:07-03:00",
-     "evidencia": "a frota de caminhões-pipa foi ampliada de 30 para 57 veículos nos dias 26 e 27 de dezembro"
-    },
-    {
-     "titulo": "Arsae aumenta fiscalização da Copasa após relatos de falta de água durante calorão",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/29/arsae-aumenta-fiscalizacao-da-copasa-apos-relatos-de-falta-de-agua-durante-calorao",
-     "publicado_rss": "2026-12-29T10:02:38+00:00",
-     "visto_em": "2026-12-29T07:30:05-03:00",
-     "evidencia": "após relatos de problemas no abastecimento em diferentes regiões do estado durante a onda de calor"
-    },
-    {
-     "titulo": "Falta de água na Grande BH é resultado do consumo excessivo",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/copasa-diz-que-falta-de-agua-em-meio-a-onda-de-calor-se-deve-ao-consumo-excessivo-e-atinge-regioes-mais-altas-da-grande-bh/",
-     "publicado_rss": "2026-12-29T02:10:13+00:00",
-     "visto_em": "2026-12-28T23:30:09-03:00",
-     "evidencia": "Moradores de Belo Horizonte e cidades da região metropolitana enfrentam falta de água em meio à onda de calor que atinge Minas Gerais."
-    },
-    {
-     "titulo": "Calor em BH faz consumo de água disparar e provoca desabastecimento",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/calor-em-bh-consumo-de-agua-dispara-quase-50-e-moradores-sofrem-com-desabastecimento/",
-     "publicado_rss": "2026-12-29T01:55:10+00:00",
-     "visto_em": "2026-12-28T23:00:08-03:00",
-     "evidencia": "Segundo a Companhia de Saneamento de Minas Gerais (Copasa), o consumo de água chegou a ficar quase 50% acima do habitual em momentos de pico, pressionando o sistema de abastecimento que já opera na capacidade máxima."
-    },
-    {
-     "titulo": "Copasa diz que falta de água em meio à onda de calor se deve ao consumo excessivo e atinge regiões mais altas da Grande BH",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/28/copasa-diz-que-falta-de-agua-em-meio-a-onda-de-calor-se-deve-ao-consumo-excessivo-e-atinge-regioes-mais-altas-da-grande-bh.ghtml",
-     "publicado_rss": "2026-12-28T18:10:11+00:00",
-     "visto_em": "2026-12-28T15:30:09-03:00",
-     "evidencia": "Moradores de Belo Horizonte e de cidades da região metropolitana enfrentam falta de água em meio à onda de calor que atinge Minas Gerais."
-    },
-    {
-     "titulo": "Moradores da Grande BH relatam falta de água durante festas de fim de ano e onda de calor",
-     "veiculo": "Rádio Itatiaia",
-     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/moradores-da-grande-bh-relatam-falta-de-agua-durante-festas-de-fim-de-ano-e-onda-de-calor/",
-     "publicado_rss": "2026-12-28T16:46:16+00:00",
-     "visto_em": "2026-12-28T14:00:07-03:00",
-     "evidencia": "Moradores de diferentes cidades da Região Metropolitana de Belo Horizonte (RMBH) relatam dificuldades no abastecimento de água há vários dias."
-    },
-    {
-     "titulo": "Falta de água atinge cidades da Grande BH; Copasa mantém 57 caminhões-pipa em operação",
-     "veiculo": "Impactto News",
-     "url": "https://portalimpactto.com.br/noticia/20532/falta-de-agua-atinge-cidades-da-grande-bh-copasa-mantem-57-caminhoes-pipa-em-operacao",
-     "publicado_rss": "2026-12-28T15:13:45+00:00",
-     "visto_em": "2026-12-28T12:30:07-03:00",
-     "evidencia": "A falta de água continua sendo motivo de reclamação em diferentes municípios da Região Metropolitana de Belo Horizonte (RMBH)."
-    },
-    {
-     "titulo": "Moradores da Grande BH enfrentam falta de água em meio a onda de calor; Copasa mantém 57 caminhões-pipa",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/28/moradores-da-grande-bh-enfrentam-falta-de-agua-em-meio-a-onda-de-calor-copasa-mantem-57-caminhoes-pipa.ghtml",
-     "publicado_rss": "2026-12-28T12:21:50+00:00",
-     "visto_em": "2026-12-28T09:30:07-03:00",
-     "evidencia": "Moradores de cidades da Região Metropolitana de Belo Horizonte enfrentam problemas no abastecimento de água em meio à onda de calor que atinge Minas Gerais."
-    },
-    {
-     "titulo": "Após sete dias sem água em Ribeirão das Neves, Cleitinho e deputado cobram a Copasa",
-     "veiculo": "Por Dentro de Tudo",
-     "url": "https://pordentrodetudo.com.br/sete-dias-sem-agua-em-ribeirao-das-neves-governador-eleito-cobra-a-copasa/",
-     "publicado_rss": "2026-12-27T13:00:00+00:00",
-     "visto_em": "2026-12-27T11:30:06-03:00",
-     "evidencia": "Moradores de diversos bairros de Ribeirão das Neves, na Região Metropolitana de Belo Horizonte, enfrentam falta de água há até sete dias."
-    },
-    {
-     "titulo": "Bairros de Ribeirão das Neves passam até sete dias sem água na onda de calor",
-     "veiculo": "PIRANOT",
-     "url": "https://www.piranot.com.br/2026/12/27/noticias/brasil/falta-agua-santa-luzia-ribeirao-neves/",
-     "publicado_rss": "2026-12-27T12:00:13+00:00",
-     "visto_em": "2026-12-27T09:00:07-03:00",
-     "evidencia": "bairros ficaram até sete dias sem água."
-    },
-    {
-     "titulo": "Moradores de Ribeirão das Neves enfrentam falta de água há sete dias",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/apos-sete-dias-sem-agua-em-ribeirao-das-neves-cleitinho-e-deputado-cobram-copasa-por-solucao/",
-     "publicado_rss": "2026-12-27T00:24:12+00:00",
-     "visto_em": "2026-12-26T21:30:07-03:00",
-     "evidencia": "tem bairros aqui que chegou há sete dias sem água, governador, e a gente não tem mais quem recorrer"
-    },
-    {
-     "titulo": "MG: Cleitinho cobra Copasa após 7 dias sem água em Ribeirão das Neves",
-     "veiculo": "Metrópoles",
-     "url": "https://www.metropoles.com/minas-gerais/mg-cleitinho-cobra-copasa-apos-7-dias-sem-agua-em-ribeirao-das-neves",
-     "publicado_rss": "2026-12-26T23:38:00+00:00",
-     "visto_em": "2026-12-26T21:00:07-03:00",
-     "evidencia": "a população está sem água há uma semana e pediu providências"
-    },
-    {
-     "titulo": "Falta de água atinge moradores de Ribeirão das Neves no Natal",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/em-meio-a-onda-de-calor-moradores-de-ribeirao-das-neves-enfrentam-falta-de-agua-ha-uma-semana/",
-     "publicado_rss": "2026-12-25T18:03:07+00:00",
-     "visto_em": "2026-12-25T15:30:08-03:00",
-     "evidencia": "Famílias em Ribeirão das Neves, na Região Metropolitana de Belo Horizonte, estão passando o Natal sem água nas torneiras, enfrentando um desabastecimento que já dura uma semana."
-    },
-    {
-     "titulo": "Em meio à onda de calor, moradores de Ribeirão das Neves enfrentam falta de água há uma semana",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/25/em-meio-a-onda-de-calor-moradores-de-ribeirao-das-neves-enfrentam-falta-de-agua.ghtml",
-     "publicado_rss": "2026-12-25T16:38:47+00:00",
-     "visto_em": "2026-12-25T14:00:06-03:00",
-     "evidencia": "Em alguns imóveis, as torneiras estão secas há uma semana."
-    },
-    {
-     "titulo": "Falta de água atinge BH e Ribeirão das Neves no Natal; saiba quais",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/25/falta-de-agua-atinge-bh-e-ribeirao-das-neves-no-natal-saiba-quais",
-     "publicado_rss": "2026-12-25T14:31:33+00:00",
-     "visto_em": "2026-12-25T12:00:10-03:00",
-     "evidencia": "Moradores de bairros de Belo Horizonte e Ribeirão das Neves, na Região Metropolitana, enfrentam falta de água nesta sexta-feira (25/12), feriado de Natal."
-    },
-    {
-     "titulo": "Falta de água: rompimento de adutora afeta 52 bairros em MG",
-     "veiculo": "Capital Política",
-     "url": "https://capitalpolitica.com.br/rompimento-adutora-agua-bh-nova-lima/",
-     "publicado_rss": "2026-12-23T22:08:41+00:00",
-     "visto_em": "2026-12-23T20:00:08-03:00",
-     "evidencia": "Um rompimento em uma adutora de grande porte na Região Metropolitana de Belo Horizonte deixou dezenas de localidades sem o fornecimento regular de água nesta quarta-feira (23)."
-    },
-    {
-     "titulo": "Rompimento de adutora prolonga falta de água em BH e Nova Lima",
-     "veiculo": "n3news.com.br",
-     "url": "https://www.n3news.com.br/2026/12/santa-efigenia-entre-bairros-sem-agua-no-natal",
-     "publicado_rss": "2026-12-23T18:26:00+00:00",
-     "visto_em": "2026-12-23T16:00:06-03:00",
-     "evidencia": "O rompimento de uma adutora que abastece a Estação de Tratamento de Água (ETA) de São Sebastião das Águas Claras, em Nova Lima, está prolongando a falta de água em dezenas de bairros de Belo Horizonte e da cidade vizinha."
-    },
-    {
-     "titulo": "Santa Efigênia, Vila da Serra e outros 49 bairros: rompimento de adutora prolonga falta de água",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/23/santa-efigenia-vila-da-serra-e-outros-49-bairros-rompimento-de-adutora-prolonga-falta-de-agua",
-     "publicado_rss": "2026-12-23T17:39:36+00:00",
-     "visto_em": "2026-12-23T15:00:06-03:00",
-     "evidencia": "O rompimento de uma adutora que abastece a Estação de Tratamento de Água (ETA) de São Sebastião das Águas Claras, em Nova Lima, prolongará a falta de água em bairros de Belo Horizonte e da cidade vizinha até esta quinta-feira (24/12)."
-    },
-    {
-     "titulo": "Nova previsão, velho problema: falta de água continua em mais de 50 bairros de BH e Nova Lima",
-     "veiculo": "Hoje em Dia",
-     "url": "https://www.hojeemdia.com.br/minas/nova-previs-o-velho-problema-falta-de-agua-continua-em-mais-de-50-bairros-de-bh-e-nova-lima-1.1145604",
-     "publicado_rss": "2026-12-23T11:40:00+00:00",
-     "visto_em": "2026-12-23T10:30:06-03:00",
-     "evidencia": "A instabilidade no abastecimento foi anunciada pela companhia nessa terça-feira (22) devido à necessidade de uma manutenção operacional emergencial."
-    },
-    {
-     "titulo": "Falta de água afeta mais de 50 bairros em BH e Nova Lima",
-     "veiculo": "Conexão 424",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ2FGdjlVaXFob3VxbEJuSlBnRHlXNEFoaF9NQzcxYkpyQVdFZ19tMjNfLWpwODdncU1HMmlzVnJfT1AzR21vdTJ3WFZDSFVkaG1tOFhOZ2lIcVhqMXNVbm1BVzA5TDJjVWxNak1YbmJ1RmEyNjZtZkZmMDNHalhfbHZ5a3RuSVZVQnYzZFJCSUZvcUt4SG5wYzR0WkhVMFU5RlJKbnBMMGs?oc=5",
-     "publicado_rss": "2026-12-23T00:25:01+00:00",
-     "visto_em": "2026-12-22T21:30:06-03:00",
-     "evidencia": "Falta de água afeta mais de 50 bairros em BH e Nova Lima"
-    },
-    {
-     "titulo": "Falta de água atinge mais de 50 bairros de BH e Nova Lima às vésperas do Natal",
-     "veiculo": "O Tempo",
-     "url": "https://www.otempo.com.br/cidades/2026/12/22/falta-de-agua-atinge-mais-de-50-bairros-de-bh-e-nova-lima-as-vesperas-do-natal",
-     "publicado_rss": "2026-12-22T23:36:20+00:00",
-     "visto_em": "2026-12-22T21:00:07-03:00",
-     "evidencia": "Segundo a Copasa, uma manutenção operacional emergencial pode provocar intermitências no fornecimento."
-    },
-    {
-     "titulo": "Bairros de Ribeirão das Neves podem registrar falta de água nesta segunda-feira",
-     "veiculo": "RibeiraoDasNeves.net",
-     "url": "https://ribeiraodasneves.net/35-noticias/cidade/12602-bairros-de-ribeirao-das-neves-podem-registrar-falta-de-agua-nesta-segunda-feira",
-     "publicado_rss": "2026-12-21T12:31:50+00:00",
-     "visto_em": "2026-12-21T10:00:07-03:00",
-     "evidencia": "Intermitências no abastecimento atingem Alterosa, Jardim Verona e Veneza após manutenção emergencial da Copasa na Região Metropolitana."
-    },
-    {
-     "titulo": "Falta de água pode afetar mais de 130 bairros de BH e região; veja bairros",
-     "veiculo": "Por Dentro de Minas",
-     "url": "https://pordentrodeminas.com.br/noticias/gerais/2026/12/falta-de-agua-pode-afetar-mais-de-130-bairros-de-bh-e-regiao-veja-bairros/",
-     "publicado_rss": "2026-12-20T23:26:49+00:00",
-     "visto_em": "2026-12-20T20:30:07-03:00",
-     "evidencia": "Um vazamento em uma adutora e o furto de cabos de energia elétrica provocam problemas no abastecimento de água em Belo Horizonte e outras quatro cidades da Região Metropolitana neste domingo (20)."
-    },
-    {
-     "titulo": "Mais de 130 bairros da Grande BH podem ficar sem água até segunda-feira",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/20/mais-de-130-bairros-da-grande-bh-podem-ficar-sem-agua-ate-segunda-feira.ghtml",
-     "publicado_rss": "2026-12-20T22:53:47+00:00",
-     "visto_em": "2026-12-20T20:00:11-03:00",
-     "evidencia": "A Copasa informou que mais de 130 bairro da Grande BH podem ficar sem água até a manhã desta segunda-feira."
-    },
-    {
-     "titulo": "Duas ocorrências da Copasa podem afetar abastecimento em mais de 140 bairros neste domingo",
-     "veiculo": "BH 24 Horas",
-     "url": "https://bh24horas.com.br/minas-gerais/duas-ocorrencias-da-copasa-podem-afetar-abastecimento-em-mais-de-140-bairros-neste-domingo/",
-     "publicado_rss": "2026-12-20T22:39:01+00:00",
-     "visto_em": "2026-12-20T20:00:11-03:00",
-     "evidencia": "Moradores de mais de 140 bairros de Belo Horizonte e de quatro cidades da Região Metropolitana podem enfrentar falta de água ou oscilações no abastecimento neste domingo (20)."
-    }
-   ]
-  },
-  {
    "id": "3891eb018d15",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -18373,237 +18995,6 @@
      "publicado_rss": "2026-12-31T15:51:00+00:00",
      "visto_em": "2026-12-31T13:00:08-03:00",
      "evidencia": "Moradores de Apucarana e Grandes Rios enfrentam falta de água após as chuvas registradas na região nos últimos dias."
-    }
-   ]
-  },
-  {
-   "id": "e821d0376c9d",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal causa alagamentos e enxurradas em Cuiabá (MT)",
-   "resumo": "A forte chuva da tarde de segunda-feira (28) alagou a Avenida das Flores, no Jardim Cuiabá, e provocou enxurradas no Distrito da Guia, deixando veículos parcialmente submersos. O Corpo de Bombeiros atende diversas ocorrências, e ainda não há balanço de feridos nem de prejuízos.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Cuiabá",
-   "uf": "MT",
-   "cod_ibge": "5103403",
-   "lat": -15.5056,
-   "lon": -55.8792,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-28",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "situacao_de_emergencia",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-28T19:00:08-03:00",
-   "atualizado_em": "2027-01-01T13:03:32-03:00",
-   "outros_locais": null,
-   "n_fontes": 24,
-   "n_veiculos": 20,
-   "fonte_unica": false,
-   "com_evidencia": 23,
-   "com_texto": 17,
-   "fontes": [
-    {
-     "titulo": "Árvore de grande porte cai durante temporal e derruba fiação elétrica em Cuiabá",
-     "veiculo": "Olhar Direto",
-     "url": "http://www.olhardireto.com.br/noticias/arvore-de-grande-porte-cai-durante-temporal-e-derruba-fiacao-eletrica-em-cuiaba",
-     "publicado_rss": "2027-01-01T14:54:00+00:00",
-     "visto_em": "2027-01-01T13:00:06-03:00",
-     "evidencia": "um motociclista que foi arrastado por uma forte correnteza que se formou na Avenida Prainha"
-    },
-    {
-     "titulo": "Temporal provoca alagamentos em hospitais, shopping, supermercado e residências em Cuiabá",
-     "veiculo": "Caldeirão Político",
-     "url": "https://www.caldeiraopolitico.com.br/noticia/87431/temporal-provoca-alagamentos-em-hospitais-shopping-supermercado-e-residencias-em-cuiaba",
-     "publicado_rss": "2027-01-01T10:26:00+00:00",
-     "visto_em": "2027-01-01T08:00:06-03:00",
-     "evidencia": "A forte chuva que atingiu Cuiabá nesta quinta-feira (31), último dia de 2026, provocou alagamentos em residências, prédios públicos e estabelecimentos comerciais."
-    },
-    {
-     "titulo": "Chuva causa alagamentos em casas e prédios de Cuiabá",
-     "veiculo": "Correio do Povo Penedo",
-     "url": "https://correiodopovo-al.com.br/noticia/2027/01/01/chuva-causa-alagamentos-em-casas-e-predios-de-cuiaba",
-     "publicado_rss": "2027-01-01T06:06:05+00:00",
-     "visto_em": "2027-01-01T07:00:05-03:00",
-     "evidencia": "Registros feitos por moradores mostram água barrenta em diferentes pontos, incluindo uma residência no bairro São Mateus, o antigo Hospital e Pronto-Socorro Municipal e o Pantanal Shopping."
-    },
-    {
-     "titulo": "Abilio afirma que UPAs estão vazias e que Cuiabá não registrou vítimas após temporal; veja vídeo",
-     "veiculo": "O Matogrossense",
-     "url": "https://omatogrossense.com/abilio-afirma-que-upas-estao-vazias-e-que-cuiaba-nao-registrou-vitimas-apos-temporal-veja-video/",
-     "publicado_rss": "2027-01-01T01:38:51+00:00",
-     "visto_em": "2026-12-31T23:00:05-03:00",
-     "evidencia": "Segundo o gestor, não houve registro de vítimas em decorrência da chuva, apesar dos alagamentos e estragos em diferentes regiões da cidade."
-    },
-    {
-     "titulo": "Temporal provoca alagamentos, transforma avenidas em rios e trava trânsito em Cuiabá",
-     "veiculo": "Fatos de Nobres",
-     "url": "https://fatosdenobres.com.br/temporal-provoca-alagamentos-transforma-avenidas-em-rios-e-trava-transito-em-cuiaba/",
-     "publicado_rss": "2026-12-31T22:40:00+00:00",
-     "visto_em": "2026-12-31T21:00:06-03:00",
-     "evidencia": "Imagens compartilhadas nas redes sociais mostram avenidas completamente tomadas pela água e pontos de trânsito praticamente paralisados."
-    },
-    {
-     "titulo": "Chuva intensa provoca alagamentos em Cuiabá e Várzea Grande",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mt/mato-grosso/video/chuva-intensa-provoca-alagamentos-em-cuiaba-e-varzea-grande-15375754.ghtml",
-     "publicado_rss": "2026-12-31T21:03:24+00:00",
-     "visto_em": "2026-12-31T20:00:06-03:00",
-     "evidencia": "Chuva intensa provoca alagamentos em Cuiabá e Várzea Grande"
-    },
-    {
-     "titulo": "Temporal arrasta geladeira, deixa carros ilhados e alaga shopping center em Cuiabá; veja vídeo CAOS NA CAPITAL 📲 Matéria completa no link da bio — odocumento.com.br #cidades #cuiaba #matogrosso #noticias #odocumento",
-     "veiculo": "Instagram",
-     "url": "https://www.instagram.com/p/DhoWUAOkb4w/",
-     "publicado_rss": "2026-12-31T22:55:21+00:00",
-     "visto_em": "2026-12-31T20:00:06-03:00",
-     "evidencia": "Temporal arrasta geladeira, deixa carros ilhados e alaga shopping center em Cuiabá"
-    },
-    {
-     "titulo": "Temporal provoca alagamentos em ruas e invade hospital em Cuiabá; veja",
-     "veiculo": "NOTÍCIAS NOBRE",
-     "url": "https://noticiasnobre.com.br/cidades/cuiaba/temporal-provoca-alagamentos-em-ruas-e-invade-hospital-em-cuiaba-veja/",
-     "publicado_rss": "2026-12-31T22:56:44+00:00",
-     "visto_em": "2026-12-31T20:00:06-03:00",
-     "evidencia": "O grande volume de água tomou ruas e avenidas, invadiu estabelecimentos comerciais e também atingiu áreas internas do antigo Pronto-Socorro."
-    },
-    {
-     "titulo": "Temporal na véspera de Ano Novo causa alagamentos em diversos pontos em Cuiabá",
-     "veiculo": "Rdnews",
-     "url": "https://www.rdnews.com.br/cidades/temporal-na-vespera-de-ano-novo-causa-alagamentos-em-diversospontos-em-cuiaba/254374",
-     "publicado_rss": "2026-12-31T20:39:00+00:00",
-     "visto_em": "2026-12-31T18:30:07-03:00",
-     "evidencia": "Temporal na véspera de Ano Novo causa alagamentos em diversos pontos em Cuiabá"
-    },
-    {
-     "titulo": "Temporal provoca alagamentos em ruas e invade hospital; veja",
-     "veiculo": "Gazeta Digital",
-     "url": "https://www.gazetadigital.com.br/editorias/cidades/temporal-provoca-alagamentos-em-ruas-e-invade-hospital-veja/869626",
-     "publicado_rss": "2026-12-31T19:38:00+00:00",
-     "visto_em": "2026-12-31T18:00:07-03:00",
-     "evidencia": null
-    },
-    {
-     "titulo": "Vídeo mostra Avenida da Prainha completamente alagada e tomada por enxurrada",
-     "veiculo": "Repórter MT",
-     "url": "https://www.reportermt.com.br/noticias/video-mostra-avenida-da-prainha-completamente-alagada-e-tomada-por-enxurrada",
-     "publicado_rss": "2026-12-31T20:32:00+00:00",
-     "visto_em": "2026-12-31T18:00:07-03:00",
-     "evidencia": "Imagens mostram a via completamente inundada; outros pontos de alagamento foram registrados na Capital."
-    },
-    {
-     "titulo": "Em poucos minutos, chuva causa alagamentos em diversos pontos da capital e danifica barraca de festa da Prefeitura; veja",
-     "veiculo": "Olhar Direto",
-     "url": "https://www.olhardireto.com.br/noticias/em-poucos-minutos-chuva-causa-alagamentos-em-diversos-pontos-da-capital-e-danifica-barraca-de-festa-da-prefeitura-veja",
-     "publicado_rss": "2026-12-31T20:13:00+00:00",
-     "visto_em": "2026-12-31T18:00:07-03:00",
-     "evidencia": "Várias avenidas ficaram alagadas, houve danos na estrutura montada para a virada no Parque das Águas e ventos fortes chegaram a derrubar o letreiro de um restaurante."
-    },
-    {
-     "titulo": "Temporal alaga Cuiabá e Várzea Grande e causa estragos na véspera de Ano-Novo",
-     "veiculo": "PHD News",
-     "url": "https://phdnews.com.br/destaques/temporal-alaga-cuiaba-e-varzea-grande-e-causa-estragos-na-vespera-de-ano-novo/",
-     "publicado_rss": "2026-12-31T20:51:17+00:00",
-     "visto_em": "2026-12-31T18:00:07-03:00",
-     "evidencia": "Uma forte chuva na tarde desta quinta-feira (31) alagou ruas e avenidas de Cuiabá e Várzea Grande, a poucas horas da virada de ano."
-    },
-    {
-     "titulo": "Motociclista é arrastado por enxurrada e recebe ajuda de pedestre durante temporal em Cuiabá; veja vídeo",
-     "veiculo": "O Matogrossense",
-     "url": "https://omatogrossense.com/motociclista-e-arrastado-por-enxurrada-e-recebe-ajuda-de-pedestre-durante-temporal-em-cuiaba-veja-vi/",
-     "publicado_rss": "2026-12-31T20:42:45+00:00",
-     "visto_em": "2026-12-31T18:00:07-03:00",
-     "evidencia": "Um motociclista foi arrastado pela enxurrada na Avenida CPA, em Cuiabá, durante a forte chuva que atingiu a capital mato-grossense nesta quinta-feira (31)."
-    },
-    {
-     "titulo": "Temporal provoca alagamentos em shoppings, pronto-socorro e ruas de Cuiabá; veja vídeos",
-     "veiculo": "Única News",
-     "url": "https://www.unicanews.com.br/cidades/temporal-provoca-alagamentos-em-shoppings-pronto-socorro-e-ruas-de-cuiaba-veja-videos/145264",
-     "publicado_rss": "2026-12-31T20:05:00+00:00",
-     "visto_em": "2026-12-31T17:30:06-03:00",
-     "evidencia": "Temporal provoca alagamentos em shoppings, pronto-socorro e ruas de Cuiabá; veja vídeos"
-    },
-    {
-     "titulo": "Temporal provoca alagamentos, atinge shopping e deixa Cuiabá e VG com pontos de energia instáveis",
-     "veiculo": "en.com.br",
-     "url": "https://en.com.br/temporal-provoca-alagamentos-atinge-shopping-e-deixa-cuiaba-e-vg-com-pontos-de-energia-instaveis/",
-     "publicado_rss": "2026-12-31T19:10:00+00:00",
-     "visto_em": "2026-12-31T17:30:06-03:00",
-     "evidencia": "O térreo do empreendimento ficou tomado pela água, conforme imagens divulgadas nas redes sociais e encaminhadas à imprensa."
-    },
-    {
-     "titulo": "Enchente no Aguaçu: Cuiabá paga primeiro lote de R$ 5 mil a 22 famílias; mais de 100 ainda aguardam…",
-     "veiculo": "CenárioMT",
-     "url": "https://cenariomt.com.br/mato-grosso/enchente-no-aguacu-cuiaba-paga-primeiro-lote-de-r-5-mil-a-22-familias-mais-de-100-ainda-aguardam-analise/",
-     "publicado_rss": "2026-12-30T21:00:12+00:00",
-     "visto_em": "2026-12-30T18:30:06-03:00",
-     "evidencia": "Segundo o levantamento oficial, 228 residências foram atingidas pelas inundações"
-    },
-    {
-     "titulo": "Cuiabá libera primeiro lote de auxílio para vítimas da enchente no Aguaçu",
-     "veiculo": "24 horas mt",
-     "url": "https://24horasmt.com.br/cidades/cuiaba-libera-primeiro-lote-de-auxilio-para-vitimas-da-enchente-no-aguacu/",
-     "publicado_rss": "2026-12-30T12:50:00+00:00",
-     "visto_em": "2026-12-30T11:00:07-03:00",
-     "evidencia": "Ao todo, 228 residências foram atingidas pelas inundações, dentro de um universo de 534 imóveis localizados na área de influência do alagamento."
-    },
-    {
-     "titulo": "Transtorno na capital",
-     "veiculo": "Olhar Direto",
-     "url": "https://www.olhardireto.com.br/noticias/transtorno-na-capital555",
-     "publicado_rss": "2026-12-28T21:26:00+00:00",
-     "visto_em": "2026-12-28T19:30:08-03:00",
-     "evidencia": "A forte chuva que caiu na tarde desta segunda-feira (28) causou diversos pontos de alagamento em Cuiabá."
-    },
-    {
-     "titulo": "Chuva forte alaga avenida em Cuiabá, derruba árvore e transforma rua em rio | HiperNotícias - Você bem informado",
-     "veiculo": "HiperNotícias - Você bem informado",
-     "url": "https://www.hnt.com.br/cidades/chuva-forte-alaga-avenida-em-cuiaba-derruba-arvore-e-transforma-rua-em-rio/594267",
-     "publicado_rss": "2026-12-28T21:33:00+00:00",
-     "visto_em": "2026-12-28T19:00:08-03:00",
-     "evidencia": "Chuva forte alaga avenida em Cuiabá, derruba árvore e transforma rua em rio"
-    },
-    {
-     "titulo": "Chuva provoca alagamentos, queda de árvores e transtornos em Cuiabá e região; veja vídeos",
-     "veiculo": "Única News",
-     "url": "https://www.unicanews.com.br/cidades/chuva-provoca-alagamentos-queda-de-arvores-e-transtornos-em-cuiaba-e-regiao-veja-videos/145163",
-     "publicado_rss": "2026-12-28T21:27:00+00:00",
-     "visto_em": "2026-12-28T19:00:08-03:00",
-     "evidencia": "Chuva provoca alagamentos, queda de árvores e transtornos em Cuiabá e região; veja vídeos"
-    },
-    {
-     "titulo": "Temporal provoca alagamentos e enxurradas em Cuiabá; veja vídeos",
-     "veiculo": "Repórter MT",
-     "url": "https://www.reportermt.com.br/noticias/temporal-provoca-alagamentos-e-enxurradas-em-cuiaba-veja-videos",
-     "publicado_rss": "2026-12-28T21:32:00+00:00",
-     "visto_em": "2026-12-28T19:00:08-03:00",
-     "evidencia": "Forte chuva alagou a Avenida das Flores, provocou enxurradas no Distrito da Guia e mobilizou equipes do Corpo de Bombeiros."
-    },
-    {
-     "titulo": "Chuva provoca alagamentos em Cuiabá e arrasta lixo pelas ruas; veículos ficam parcialmente submersos",
-     "veiculo": "folha de mato grosso",
-     "url": "https://folhadematogrosso.com.br/cuiaba/chuva-provoca-alagamentos-em-cuiaba-e-arrasta-lixo-pelas-ruas-veiculos-ficam-parcialmente-submersos/",
-     "publicado_rss": "2026-12-28T21:44:00+00:00",
-     "visto_em": "2026-12-28T19:00:08-03:00",
-     "evidencia": "A forte chuva que atingiu Cuiabá na tarde desta segunda-feira (28) provocou alagamentos em diferentes regiões da capital e deixou motoristas em situação de dificuldade."
-    },
-    {
-     "titulo": "Chuva forte alaga avenidas em Cuiabá e derruba árvore que bloqueou a estrada para Chapada dos Guimarães; VEJA VÍDEO",
-     "veiculo": "Infoverus",
-     "url": "https://www.infoverus.com.br/geral/chuva-forte-alaga-avenidas-em-cuiaba-e-derruba-arvore-que-bloqueou-a-estrada-para-chapada-dos-guimaraes-veja-video/40760",
-     "publicado_rss": "2026-12-28T21:10:00+00:00",
-     "visto_em": "2026-12-28T19:00:08-03:00",
-     "evidencia": "Chuva forte alaga avenidas em Cuiabá e derruba árvore que bloqueou a estrada para Chapada dos Guimarães"
     }
    ]
   },
@@ -20860,349 +21251,6 @@
    ]
   },
   {
-   "id": "9b6b322d0687",
-   "secao": "desastres",
-   "tipo_evento": "enxurrada_alagamento",
-   "titulo": "Temporal alaga vias e deixa ônibus ilhado em Campinas (SP)",
-   "resumo": "Temporal na tarde e noite de 25/12 em Campinas teve 46 mm em menos de 1h, com 12 pontos de alagamento monitorados pela Emdec, carro submerso e ônibus ilhado com três passageiros. A Defesa Civil não registrou feridos, desalojados nem desabrigados.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Campinas",
-   "uf": "SP",
-   "cod_ibge": "3509502",
-   "lat": -22.8838,
-   "lon": -47.0438,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-25",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": false,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-25T20:30:07-03:00",
-   "atualizado_em": "2026-12-30T20:05:31-03:00",
-   "outros_locais": null,
-   "n_fontes": 38,
-   "n_veiculos": 14,
-   "fonte_unica": false,
-   "com_evidencia": 38,
-   "com_texto": 37,
-   "fontes": [
-    {
-     "titulo": "Corrente humana salva mulheres de enxurrada em Campinas; VEJA VÍDEO!",
-     "veiculo": "alfinetei.com.br",
-     "url": "https://alfinetei.com.br/noticias-gerais/corrente-humana-salva-mulheres-de-enxurrada-em-campinas-veja-video/",
-     "publicado_rss": "2026-12-30T22:36:00+00:00",
-     "visto_em": "2026-12-30T20:00:06-03:00",
-     "evidencia": "Um vídeo registrado durante o intenso temporal na tarde deste domingo (27) captura o instante em que transeuntes se unem em uma corrente humana para salvar duas mulheres levadas pela enxurrada na Avenida Orosimbo Maia, em Campinas (SP)."
-    },
-    {
-     "titulo": "Cordão humano em Campinas salva mulheres de enxurrada após forte temporal",
-     "veiculo": "vtvnews.com.br",
-     "url": "https://vtvnews.com.br/campinas-e-regiao/cordao-humano-salva-mulheres-temporal-campinas-bb/",
-     "publicado_rss": "2026-12-29T19:30:00+00:00",
-     "visto_em": "2026-12-29T17:00:07-03:00",
-     "evidencia": "Um cordão humano em Campinas evitou uma tragédia e salvou duas mulheres da força da enxurrada na tarde de domingo (27)."
-    },
-    {
-     "titulo": "Após novos alagamentos, Prefeitura diz que piscinões vão reduzir enchentes em até 90%",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/apos-novos-alagamentos-prefeitura-diz-que-piscinoes-vao-reduzir-enchentes-em-ate-90/",
-     "publicado_rss": "2026-12-28T21:55:35+00:00",
-     "visto_em": "2026-12-28T19:30:08-03:00",
-     "evidencia": "Elas foram socorridas com a ajuda de uma corrente humana, que impediu que fossem arrastadas pela correnteza."
-    },
-    {
-     "titulo": "Temporais dos últimos dias provocam alagamentos, derrubam árvores e afetam serviços em Campinas",
-     "veiculo": "portalporque.com.br",
-     "url": "https://www.portalporque.com.br/campinas/temporais-dos-ultimos-dias-provocam-alagamentos-derrubam-arvores-e-afetam-servicos-em-campinas/",
-     "publicado_rss": "2026-12-28T18:19:17+00:00",
-     "visto_em": "2026-12-28T15:30:09-03:00",
-     "evidencia": "O temporal que atingiu Campinas na tarde deste domingo (27) provocou alagamentos em imóveis, quedas de árvores e muros, deslizamento de terra e danos à pavimentação de ruas e avenidas."
-    },
-    {
-     "titulo": "Campinas mobiliza ao menos 650 para reparar danos da chuva",
-     "veiculo": "Portal Hortolândia",
-     "url": "https://portalhortolandia.com.br/noticias/campinas/campinas-mobiliza-ao-menos-650-para-reparar-danos-da-chuva-251466/",
-     "publicado_rss": "2026-12-28T14:45:35+00:00",
-     "visto_em": "2026-12-28T14:30:06-03:00",
-     "evidencia": "A equipe constatou que a força da enxurrada deslocou o asfalto e os paralelepípedos, mas não danificou a galeria de águas pluviais."
-    },
-    {
-     "titulo": "“Queria mostrar o heroísmo”, diz enfermeira que filmou resgate na Orosimbo Maia",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/queria-mostrar-o-heroismo-diz-enfermeira-que-filmou-resgate-na-orosimbo-maia/",
-     "publicado_rss": "2026-12-28T16:35:01+00:00",
-     "visto_em": "2026-12-28T14:00:07-03:00",
-     "evidencia": "O resgate de duas mulheres durante o temporal que atingiu Campinas neste domingo (27) chamou a atenção nas redes sociais"
-    },
-    {
-     "titulo": "Sampi Campinas: Enxurrada arranca asfalto e mobiliza equipes em Campinas",
-     "veiculo": "sampi.net.br",
-     "url": "https://sampi.net.br/campinas/noticias/3028002/campinas/2026/12/enxurrada-arranca-asfalto-e-mobiliza-equipes-em-campinas",
-     "publicado_rss": "2026-12-28T14:39:47+00:00",
-     "visto_em": "2026-12-28T13:30:06-03:00",
-     "evidencia": "Enxurrada arrancou pavimento no Centro"
-    },
-    {
-     "titulo": "Chuvas em Campinas provocam remanejamento de vacinação em 10 centros de saúde",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/94255/chuvas-em-campinas-provocam-remanejamento-de-vacinacao-em-10-centros-de-saude",
-     "publicado_rss": "2026-12-28T15:46:05+00:00",
-     "visto_em": "2026-12-28T13:00:06-03:00",
-     "evidencia": "A Defesa Civil registrou 56 ocorrências relacionadas à chuva entre a tarde de domingo (27) e a manhã de segunda-feira (28), incluindo quedas de árvores, alagamentos em imóveis e quedas de muros."
-    },
-    {
-     "titulo": "Erosão, destruição e tensão: as cenas que se repetem a cada chuva forte em Campinas",
-     "veiculo": "Hora Campinas",
-     "url": "https://horacampinas.com.br/erosao-destruicao-e-tensao-as-cenas-que-se-repetem-a-cada-chuva-forte-em-campinas/",
-     "publicado_rss": "2026-12-28T15:11:15+00:00",
-     "visto_em": "2026-12-28T12:30:07-03:00",
-     "evidencia": "A Defesa Civil da cidade registrou 56 ocorrências relacionadas ao temporal entre a tarde de domingo (27) e a manhã desta segunda-feira (28)."
-    },
-    {
-     "titulo": "“Já tomei muito prejuízo” diz morador da Vila Industrial sobre alagamentos",
-     "veiculo": "www.band.com.br",
-     "url": "https://www.band.com.br/nacional/sp/ja-tomei-muito-prejuizo-diz-morador-da-vila-industrial-sobre-alagamentos",
-     "publicado_rss": "2026-12-28T13:48:56+00:00",
-     "visto_em": "2026-12-28T11:00:07-03:00",
-     "evidencia": "Após as chuvas desta sexta-feira (25), alguns moradores precisaram lavar as casas e as calçadas."
-    },
-    {
-     "titulo": "Chuva fecha sete parques na região Sul de Campinas",
-     "veiculo": "Zatum",
-     "url": "https://www.zatum.com.br/noticia/44615/chuva-fecha-sete-parques-na-regiao-sul-de-campinas",
-     "publicado_rss": "2026-12-28T13:29:28+00:00",
-     "visto_em": "2026-12-28T11:00:07-03:00",
-     "evidencia": "A Prefeitura de Campinas fechou nesta segunda-feira (28) sete parques da região Sul da cidade depois dos temporais que atingiram a cidade no domingo (27)."
-    },
-    {
-     "titulo": "Temporal causa quedas de árvore e pontos de alagamento em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/videos-bom-dia-cidade-campinas-e-piracicaba/video/temporal-causa-quedas-de-arvore-e-pontos-de-alagamento-em-campinas-15366776.ghtml",
-     "publicado_rss": "2026-12-28T12:31:17+00:00",
-     "visto_em": "2026-12-28T10:00:06-03:00",
-     "evidencia": "Temporal causa quedas de árvore e pontos de alagamento em Campinas"
-    },
-    {
-     "titulo": "Campinas fecha sete parques da região Sul após temporais",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/94206/campinas-fecha-sete-parques-da-regiao-sul-apos-temporais",
-     "publicado_rss": "2026-12-28T11:51:17+00:00",
-     "visto_em": "2026-12-28T09:00:06-03:00",
-     "evidencia": "A Defesa Civil registrou 56 ocorrências relacionadas à chuva entre a tarde de domingo (27) e a manhã desta segunda-feira (28)."
-    },
-    {
-     "titulo": "Campinas fecha sete parques após temporal; veja locais e estragos da chuva",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/28/campinas-fecha-sete-parques-apos-temporal-veja-locais-e-estragos-da-chuva.ghtml",
-     "publicado_rss": "2026-12-28T11:32:12+00:00",
-     "visto_em": "2026-12-28T09:00:06-03:00",
-     "evidencia": "Campinas (SP) fechou sete parques da região Sul nesta segunda-feira (28), após o volume de chuva acumulado chegar a 91,8 milímetros em 72 horas."
-    },
-    {
-     "titulo": "Grupo forma cordão humano para resgatar mulheres de alagamento",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/grupo-forma-cordao-humano-para-resgatar-mulheres-de-alagamento/",
-     "publicado_rss": "2026-12-28T00:08:22+00:00",
-     "visto_em": "2026-12-27T21:30:08-03:00",
-     "evidencia": "Duas mulheres foram resgatadas de uma área alagada na Avenida Orosimbo Maia, em frente à Maternidade de Campinas, durante o temporal que atingiu a cidade neste domingo (27)."
-    },
-    {
-     "titulo": "Chuva deixa 28 ocorrências e 11 pontos de alagamento em Campinas",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/campinas/chuva-deixa-28-ocorrencias-e-11-pontos-de-alagamento-em-campinas/",
-     "publicado_rss": "2026-12-27T23:36:32+00:00",
-     "visto_em": "2026-12-27T21:00:09-03:00",
-     "evidencia": "A Defesa Civil de Campinas registrou 28 ocorrências relacionadas à chuva na tarde deste domingo (27)."
-    },
-    {
-     "titulo": "Corrente humana resgata mulheres durante alagamento em Campinas",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/94152/corrente-humana-resgata-mulheres-durante-alagamento-em-campinas",
-     "publicado_rss": "2026-12-27T22:58:07+00:00",
-     "visto_em": "2026-12-27T20:30:10-03:00",
-     "evidencia": "Uma corrente humana salvou duas mulheres de serem levadas pela enxurrada na Avenida Orosimbo Maia, em Campinas (SP), durante fortes chuvas no domingo (27)."
-    },
-    {
-     "titulo": "Defesa Civil de Campinas registra 28 ocorrências após chuvas deste domingo",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/defesa-civil-de-campinas-registra-28-ocorrencias-apos-chuvas-deste-domingo",
-     "publicado_rss": "2026-12-27T23:14:00+00:00",
-     "visto_em": "2026-12-27T20:30:10-03:00",
-     "evidencia": "A Defesa Civil de Campinas (SP) registrou, até o momento, 28 ocorrências relacionadas à chuva na tarde deste domingo (27), após a forte chuva com vento."
-    },
-    {
-     "titulo": "Ônibus tem motor danificado após ficar ilhado em enchente e precisa ser substituído em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/onibus-tem-motor-danificado-apos-ficar-ilhado-em-enchente-e-precisa-ser-substituido-em-campinas.ghtml",
-     "publicado_rss": "2026-12-27T21:58:49+00:00",
-     "visto_em": "2026-12-27T19:30:07-03:00",
-     "evidencia": "A Prefeitura de Campinas divulgou balanço de 28 ocorrências relacionadas à forte chuva, sendo 19 de quedas de árvores e de galhos e outras 9 de alagamentos em imóveis e quedas de muro."
-    },
-    {
-     "titulo": "Temporal provoca alagamentos, queda de árvore e deixa ônibus ilhado",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-provoca-alagamentos-queda-de-arvore-e-deixa-onibus-ilhado/",
-     "publicado_rss": "2026-12-27T21:50:00+00:00",
-     "visto_em": "2026-12-27T19:30:07-03:00",
-     "evidencia": "Temporal provocou 28 ocorrências em Campinas, entre alagamentos, quedas de árvores e de muros"
-    },
-    {
-     "titulo": "Ônibus tem motor danificado após ficar ilhado em enchente em Campinas",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/94149/onibus-tem-motor-danificado-apos-ficar-ilhado-em-enchente-em-campinas",
-     "publicado_rss": "2026-12-27T22:21:03+00:00",
-     "visto_em": "2026-12-27T19:30:07-03:00",
-     "evidencia": "A Prefeitura de Campinas divulgou um balanço de 28 ocorrências relacionadas à chuva, sendo 19 de quedas de árvores e galhos, e 9 de alagamentos em imóveis e quedas de muro."
-    },
-    {
-     "titulo": "Enchentes afetam casas durante forte chuva em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/enchentes-afetam-casas-durante-forte-chuva-em-campinas.ghtml",
-     "publicado_rss": "2026-12-27T21:31:59+00:00",
-     "visto_em": "2026-12-27T19:00:09-03:00",
-     "evidencia": "A forte chuva deste domingo (27), em Campinas (SP), causou enchentes que afetaram casas nos bairros Vila Satúrnia, Vila Industrial e Jardim Eulina."
-    },
-    {
-     "titulo": "Forte chuva volta a causar alagamentos em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/forte-chuva-volta-a-causar-alagamentos-campinas.ghtml",
-     "publicado_rss": "2026-12-27T20:43:14+00:00",
-     "visto_em": "2026-12-27T18:00:05-03:00",
-     "evidencia": "Dois dias depois de viver uma noite caótica devido a um temporal, Campinas (SP) voltou a registrar pontos de alagamento neste domingo (27) após uma forte chuva, que teve início às 16h50."
-    },
-    {
-     "titulo": "Temporal: Campinas tem 117 quedas de árvores",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-campinas-tem-117-quedas-de-arvores/",
-     "publicado_rss": "2026-12-26T22:58:49+00:00",
-     "visto_em": "2026-12-26T20:30:06-03:00",
-     "evidencia": "Não houve feridos, desalojados ou desabrigados."
-    },
-    {
-     "titulo": "Temporal de Natal deixa rastros de destruição na região",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-de-natal-deixa-rastros-de-destruicao-na-regiao/",
-     "publicado_rss": "2026-12-26T16:30:35+00:00",
-     "visto_em": "2026-12-26T14:30:08-03:00",
-     "evidencia": "Campinas registrou 78 ocorrências relacionadas à chuva desde o fim da tarde de sexta-feira (25) até a manhã deste sábado (26)"
-    },
-    {
-     "titulo": "Enxurrada em Campinas causa alagamentos, danos a veículos e interrupção de energia",
-     "veiculo": "Portal VV8",
-     "url": "https://portalvv8.com.br/noticia/94019/enxurrada-em-campinas-causa-alagamentos-danos-a-veiculos-e-interrupcao-de-energia",
-     "publicado_rss": "2026-12-26T16:20:58+00:00",
-     "visto_em": "2026-12-26T13:30:06-03:00",
-     "evidencia": "O temporal também afetou o fornecimento de energia, com a CPFL informando que aproximadamente 57 mil clientes tiveram o serviço interrompido."
-    },
-    {
-     "titulo": "Mulheres ficam ilhadas sobre carro durante enxurrada no interior de SP",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/mulheres-ficam-ilhadas-sobre-carro-durante-enxurrada-no-interior-de-sp.ghtml",
-     "publicado_rss": "2026-12-26T16:02:26+00:00",
-     "visto_em": "2026-12-26T13:30:06-03:00",
-     "evidencia": "Duas mulheres ficaram ilhadas em cima de um carro durante a enxurrada que atingiu Campinas (SP) na noite de sexta-feira (25)."
-    },
-    {
-     "titulo": "Campinas registra 78 ocorrências e mobiliza equipes após chuva",
-     "veiculo": "Hora Campinas",
-     "url": "https://horacampinas.com.br/campinas-registra-78-ocorrencias-e-mobiliza-equipes-apos-chuva/",
-     "publicado_rss": "2026-12-26T14:44:19+00:00",
-     "visto_em": "2026-12-26T12:30:07-03:00",
-     "evidencia": "A Defesa Civil de Campinas registrou 78 ocorrências relacionadas à chuva desde o fim da tarde de sexta-feira de Natal até a manhã deste sábado (26)."
-    },
-    {
-     "titulo": "Temporal provoca alagamentos e deixa 51 ocorrências em Campinas",
-     "veiculo": "www.noveen.com.br",
-     "url": "https://www.noveen.com.br/brasil/temporal-provoca-alagamentos-e-deixa-51-ocorrencias-em-campinas/50638",
-     "publicado_rss": "2026-12-26T14:41:00+00:00",
-     "visto_em": "2026-12-26T12:00:06-03:00",
-     "evidencia": "A Defesa Civil contabilizou 51 ocorrências relacionadas à chuva."
-    },
-    {
-     "titulo": "Campinas atualiza balanço da chuva para 78 ocorrências e mantém bloqueio em avenida neste sábado",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/campinas/campinas-atualiza-balanco-da-chuva-para-78-ocorrencias-e-mantem-bloqueio-em-avenida/",
-     "publicado_rss": "2026-12-26T13:45:54+00:00",
-     "visto_em": "2026-12-26T11:00:06-03:00",
-     "evidencia": "A chuva que atingiu Campinas na noite de sexta-feira (25), feriado de Natal, provocou 78 ocorrências atendidas pela Defesa Civil até a manhã deste sábado (26)."
-    },
-    {
-     "titulo": "Temporal derruba muro e destrói sala de casa em Campinas",
-     "veiculo": "Correio do Povo Penedo",
-     "url": "https://correiodopovo-al.com.br/noticia/2026/12/26/temporal-derruba-muro-e-destroi-sala-de-casa-em-campinas",
-     "publicado_rss": "2026-12-26T08:34:04+00:00",
-     "visto_em": "2026-12-26T07:00:07-03:00",
-     "evidencia": "Um temporal registrado no fim da tarde e no início da noite desta sexta-feira (25) derrubou um muro de aproximadamente 10 metros no Jardim Leonor, em Campinas, no interior de São Paulo."
-    },
-    {
-     "titulo": "Tempestade de Natal em Campinas deixa 51 ocorrências e alagamentos",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/tempestade-de-natal-em-campinas-deixa-51-ocorrencias-e-alagamentos",
-     "publicado_rss": "2026-12-26T09:29:39+00:00",
-     "visto_em": "2026-12-26T07:00:07-03:00",
-     "evidencia": "Campinas (SP) registrou 51 ocorrências provocadas pela chuva forte com granizo desta sexta-feira (25), feriado de Natal, segundo atualização da Defesa Civil das 22h47."
-    },
-    {
-     "titulo": "Temporal deixa 57 mil pontos sem energia elétrica em Campinas",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-deixa-57-mil-pontos-sem-energia-eletrica-em-campinas/",
-     "publicado_rss": "2026-12-26T00:38:44+00:00",
-     "visto_em": "2026-12-25T23:30:06-03:00",
-     "evidencia": "O forte temporal que caiu sobre Campinas no início da noite desta sexta-feira (25) deixou 57 mil clientes da CPFL Paulista sem energia elétrica na cidade."
-    },
-    {
-     "titulo": "Temporal derruba muro e arrasta moto e carro em Campinas; veja vídeo",
-     "veiculo": "ACidade ON",
-     "url": "https://www.acidadeon.com/campinas/cotidiano/temporal-derruba-muro-e-arrasta-moto-e-carro-em-campinas-veja-video/",
-     "publicado_rss": "2026-12-26T01:51:35+00:00",
-     "visto_em": "2026-12-25T23:00:06-03:00",
-     "evidencia": "O temporal que atingiu ano início da noite desta sexta-feira (25) derrubou um muro, arrastou uma motocicleta e um carro pela enxurrada e provocou alagamentos."
-    },
-    {
-     "titulo": "VÍDEO: motociclista enfrenta água e carro é arrastado por enxurrada durante temporal em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/motociclista-enfrenta-agua-carro-arrastado-enxurrada-durante-temporal-campinas.ghtml",
-     "publicado_rss": "2026-12-26T01:12:52+00:00",
-     "visto_em": "2026-12-25T22:30:06-03:00",
-     "evidencia": "Choveu 46 mm em menos de 1h na região central e a maior rajada de vento chegou a 63,4 km/h às 18h50."
-    },
-    {
-     "titulo": "Chuva de Natal causa alagamentos em Campinas e deixa bairros sem energia em Piracicaba",
-     "veiculo": "TODODIA",
-     "url": "https://tododia.com.br/cidades/campinas/chuva-de-natal-causa-alagamentos-em-campinas-e-deixa-bairros-sem-energia-em-piracicaba/",
-     "publicado_rss": "2026-12-25T23:32:38+00:00",
-     "visto_em": "2026-12-25T21:00:07-03:00",
-     "evidencia": "Em Campinas, a Defesa Civil registrou 11 ocorrências relacionadas à chuva."
-    },
-    {
-     "titulo": "Chuva forte com granizo atinge região de Campinas no Natal",
-     "veiculo": "Band",
-     "url": "https://www.band.com.br/nacional/sp/chuva-forte-com-granizo-atinge-regiao-de-campinas-no-natal",
-     "publicado_rss": "2026-12-25T23:26:08+00:00",
-     "visto_em": "2026-12-25T21:00:07-03:00",
-     "evidencia": "Apesar do impacto e dos alagamentos no Centro, a Defesa Civil confirmou que não há registro de feridos, desalojados ou desabrigados."
-    },
-    {
-     "titulo": "Temporal causa alagamentos e deixa ônibus com passageiros ilhado em Campinas",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/temporal-causa-alagamentos-e-deixa-onibus-ilhado-com-passageiros-em-campinas.ghtml",
-     "publicado_rss": "2026-12-25T22:53:27+00:00",
-     "visto_em": "2026-12-25T20:30:07-03:00",
-     "evidencia": "Um temporal que atingiu Campinas (SP) e região entre o fim da tarde e o início da noite desta sexta-feira (25) causou alagamentos e deixou um ônibus com passagerios ilhado."
-    }
-   ]
-  },
-  {
    "id": "04259b322b58",
    "secao": "abastecimento_energia",
    "tipo_evento": "energia",
@@ -23040,190 +23088,6 @@
    ]
   },
   {
-   "id": "7aeed1418fd1",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Falta de água atinge bairros de Cariacica e Vila Velha, no ES, e há manutenção emergencial em Conceição da Barra",
-   "resumo": "Moradores de Vista Dourada (Cariacica) relatam quatro dias sem água, atingindo cerca de 20 a 30 famílias em uma rua, e um condomínio de 140 apartamentos em Coqueiral de Itaparica (Vila Velha) ficou sem abastecimento regular no Natal. A Cesan faz manutenção emergencial em Braço do Rio (Conceição da Barra) e não informou previsão de normalização para os dois bairros da Grande Vitória.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Cariacica",
-   "uf": "ES",
-   "cod_ibge": "3201308",
-   "lat": -20.2907,
-   "lon": -40.442,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-26",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-26T16:00:07-03:00",
-   "atualizado_em": "2026-12-29T18:34:15-03:00",
-   "outros_locais": null,
-   "n_fontes": 5,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "MPES aciona Justiça e pede R$ 1 milhão à Cesan por falta de água na Grande Vitória",
-     "veiculo": "Tribuna Online",
-     "url": "https://tribunaonline.com.br/cotidiano/mpes-aciona-justica-e-pede-r-1-milhao-a-cesan-por-falta-de-agua-na-grande-vitoria/",
-     "publicado_rss": "2026-12-29T20:57:30+00:00",
-     "visto_em": "2026-12-29T18:30:08-03:00",
-     "evidencia": "A ação do Ministério Público foi ajuizada um dia após a Prefeitura de Cariacica notificar oficialmente a Cesan devido à falta de água em diversos bairros do município."
-    },
-    {
-     "titulo": "Cesan fala sobre falta de água em Cariacica",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/es/espirito-santo/videos-estv-1-edicao/video/cesan-fala-sobre-falta-de-agua-em-cariacica-15370240.ghtml",
-     "publicado_rss": "2026-12-29T16:49:29+00:00",
-     "visto_em": "2026-12-29T15:00:07-03:00",
-     "evidencia": "Cesan fala sobre falta de água em Cariacica G1"
-    },
-    {
-     "titulo": "Cariacica notifica Cesan por falta de água e cobra solução em até 24 horas",
-     "veiculo": "ES Hoje",
-     "url": "https://eshoje.com.br/espirito-santo/2026/12/cariacica-cesan-falta-de-agua/",
-     "publicado_rss": "2026-12-28T18:30:19+00:00",
-     "visto_em": "2026-12-28T16:00:08-03:00",
-     "evidencia": "A falta de água em diversos bairros de Cariacica levou a prefeitura a notificar oficialmente a Companhia Espírito Santense de Saneamento (Cesan) nesta segunda-feira (28)."
-    },
-    {
-     "titulo": "Situação crítica do Rio Jucu já provoca falta de água e Cesan não descarta restrição",
-     "veiculo": "A Gazeta",
-     "url": "https://www.agazeta.com.br/es/cotidiano/situacao-critica-do-rio-jucu-ja-provoca-falta-de-agua-e-cesan-nao-descarta-restricao-1226",
-     "publicado_rss": "2026-12-28T15:18:00+00:00",
-     "visto_em": "2026-12-28T12:30:07-03:00",
-     "evidencia": "Moradores de bairros de Cariacica enviaram mensagens à Rede Gazeta relatando falta d'água."
-    },
-    {
-     "titulo": "Falta de água no ES: moradores cobram solução após o Natal e medições em campo registram pressão de até 11 mca",
-     "veiculo": "ES Hoje",
-     "url": "https://eshoje.com.br/espirito-santo/2026/12/falta-de-agua-no-es-moradores-cobram-solucao-apos-o-natal-e-medicoes-em-campo-registram-pressao-de-ate-11-mca/",
-     "publicado_rss": "2026-12-26T18:45:24+00:00",
-     "visto_em": "2026-12-26T16:00:07-03:00",
-     "evidencia": "moradores afirmam estar há quatro dias sem água, atingindo cerca de 20 a 30 famílias apenas em uma rua"
-    }
-   ]
-  },
-  {
-   "id": "95c0c0e7a66b",
-   "secao": "agua_barragens",
-   "tipo_evento": "cheia_inundacao",
-   "titulo": "Cemaden eleva para muito alto o risco de inundação na região de Uruguaiana (RS)",
-   "resumo": "O Cemaden elevou o risco de inundação na região de Uruguaiana de moderado para muito alto, com os rios Ibirapuitã, Ibicuí, Quaraí e Santa Maria podendo continuar subindo. O Quaraí e o Santa Maria estavam acima da cota de inundação, e a previsão é de mais de 150 mm de chuva em três dias.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Uruguaiana",
-   "uf": "RS",
-   "cod_ibge": "4322400",
-   "lat": -29.8406,
-   "lon": -56.7294,
-   "localizacao": "município",
-   "corpo_hidrico": "Rio Ibirapuitã, Rio Ibicuí, Rio Quaraí e Rio Santa Maria",
-   "data_evento": "2026-12-27",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "calamidade_publica",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "inundacao",
-    "abastecimento_interrompido": false,
-    "alerta": "risco_localizado"
-   },
-   "primeiro_visto_em": "2026-12-27T13:30:06-03:00",
-   "atualizado_em": "2026-12-29T18:33:40-03:00",
-   "outros_locais": [
-    "Região de Uruguaiana (Alegrete, Quaraí, Rosário do Sul)"
-   ],
-   "n_fontes": 8,
-   "n_veiculos": 7,
-   "fonte_unica": false,
-   "com_evidencia": 8,
-   "com_texto": 8,
-   "fontes": [
-    {
-     "titulo": "Uruguaiana registra 22,4 mm de chuva e mais de 300 pessoas sem luz",
-     "veiculo": "jornalcidade.net.br",
-     "url": "https://jornalcidade.net.br/noticias/geral/uruguaiana-registra-224-mm-de-chuva-e-mais-de-300-pessoas-sem-luz/",
-     "publicado_rss": "2026-12-29T21:00:34+00:00",
-     "visto_em": "2026-12-29T18:30:08-03:00",
-     "evidencia": "A chuva que atingiu Uruguaiana nesta terça-feira, 29/12, provocou interrupções no fornecimento de energia elétrica e alagamentos em alguns pontos da cidade."
-    },
-    {
-     "titulo": "Quatro rios estão acima da cota de inundação no RS; Cemaden aponta risco alto na Fronteira Oeste",
-     "veiculo": "Tribuna do Sertão",
-     "url": "https://www.tribunadosertao.com.br/cidades/2026/12/29/1054976-quatro-rios-estao-acima-da-cota-de-inundacao-no-rs-cemaden-aponta-risco-alto-na-fronteira-oeste",
-     "publicado_rss": "2026-12-29T08:03:13+00:00",
-     "visto_em": "2026-12-29T07:00:08-03:00",
-     "evidencia": "os rios Ibirapuitã, Quaraí, Ibicuí e Santa Maria permanecem acima dos níveis de referência para inundação após as chuvas acumuladas nos sete dias anteriores"
-    },
-    {
-     "titulo": "Famílias devem retornar para suas casas",
-     "veiculo": "jornalcidade.net.br",
-     "url": "https://jornalcidade.net.br/noticias/geral/familias-devem-retornar-para-suas-casas/",
-     "publicado_rss": "2026-12-28T19:47:06+00:00",
-     "visto_em": "2026-12-28T17:00:07-03:00",
-     "evidencia": "Atualmente, seis pessoas de duas famílias permanecem acolhidas no abrigo montado no Centro Esportivo Zona Leste, no bairro Santo Inácio."
-    },
-    {
-     "titulo": "Chuva acima de 150 mm coloca cidades do Rio Grande do Sul em alerta para inundações",
-     "veiculo": "SCC10",
-     "url": "https://scc10.com.br/cotidiano/tempo/chuva-acima-de-150-mm-coloca-cidades-do-rio-grande-do-sul-em-alerta-para-inundacoes/",
-     "publicado_rss": "2026-12-28T12:01:18+00:00",
-     "visto_em": "2026-12-28T09:30:07-03:00",
-     "evidencia": "os rios Ibirapuitã, Quaraí, Ibicuí e Santa Maria, que passam pelas áreas citadas, estão com níveis acima da cota de inundação."
-    },
-    {
-     "titulo": "Ciclone extratropical avança sobre o Sul e mantém alerta de temporais",
-     "veiculo": "Fato Paulista",
-     "url": "https://fatopaulista.com.br/ciclone-extratropical-sul-chuva-alerta/",
-     "publicado_rss": "2026-12-28T09:57:50+00:00",
-     "visto_em": "2026-12-28T07:00:08-03:00",
-     "evidencia": "O Cemaden emitiu alertas específicos devido à elevação dos rios acima da cota de inundação."
-    },
-    {
-     "titulo": "Ciclone extratropical: O que esperar do clima para os próximos dias?",
-     "veiculo": "Notícias ao Minuto Brasil",
-     "url": "https://www.noticiasaominuto.com.br/brasil/2439682/ciclone-extratropical-o-que-esperar-do-clima-para-os-proximos-dias",
-     "publicado_rss": "2026-12-28T09:35:57+00:00",
-     "visto_em": "2026-12-28T07:00:08-03:00",
-     "evidencia": "O Cemaden aponta risco muito alto de inundação em áreas de Uruguaiana e risco alto na região de Pelotas, no Rio Grande do Sul, devido a rios acima da cota de inundação."
-    },
-    {
-     "titulo": "Cemaden aponta risco muito alto de inundações no Rio Grande do Sul e alerta para deslizamentos no Sul e em SP",
-     "veiculo": "A Crítica de Campo Grande",
-     "url": "https://acritica.net/noticias/cemaden-aponta-risco-muito-alto-de-inundacoes-no-rs-e-de-deslizamentos-em-outros-tres-estados/",
-     "publicado_rss": "2026-12-28T01:20:00+00:00",
-     "visto_em": "2026-12-27T22:30:06-03:00",
-     "evidencia": "Os rios Ibirapuitã, Quaraí, Ibicuí e Santa Maria apresentam níveis superiores às cotas de inundação."
-    },
-    {
-     "titulo": "Risco de inundação sobe para muito alto na região de Uruguaiana, no RS, alerta Cemaden",
-     "veiculo": "tmc.com.br",
-     "url": "https://tmc.com.br/brasil/risco-de-inundacao-sobe-para-muito-alto-na-regiao-de-uruguaiana/",
-     "publicado_rss": "2026-12-27T16:04:32+00:00",
-     "visto_em": "2026-12-27T13:30:06-03:00",
-     "evidencia": "O Rio Quaraí havia ultrapassado a cota de inundação no município de mesmo nome."
-    }
-   ]
-  },
-  {
    "id": "b3ae110e2c10",
    "secao": "abastecimento_energia",
    "tipo_evento": "energia",
@@ -23252,14 +23116,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-23T17:30:07-03:00",
-   "atualizado_em": "2027-01-01T18:03:56-03:00",
+   "atualizado_em": "2027-01-01T19:04:07-03:00",
    "outros_locais": null,
-   "n_fontes": 62,
+   "n_fontes": 63,
    "n_veiculos": 39,
    "fonte_unica": false,
-   "com_evidencia": 62,
-   "com_texto": 61,
+   "com_evidencia": 63,
+   "com_texto": 62,
    "fontes": [
+    {
+     "titulo": "Apagão no Rio: Calor extremo e falhas na rede deixam milhares no escuro após o Réveillon",
+     "veiculo": "www.plantaobrasil.net",
+     "url": "https://www.plantaobrasil.net/noticias/172241-apagao-no-rio-calor-extremo-e-falhas-na-rede-deixam-milhares-no-escuro-apos-o-reveillon",
+     "publicado_rss": "2027-01-01T21:59:57+00:00",
+     "visto_em": "2027-01-01T19:00:08-03:00",
+     "evidencia": "deixando 38.840 unidades consumidoras sem luz até as 12h15 desta sexta-feira, dia 1º de janeiro."
+    },
     {
      "titulo": "Por que Rio e Rio Grande do Sul apagaram na virada para 2027",
      "veiculo": "TV Sim Brasil",
@@ -29144,46 +29016,46 @@
   ]
  },
  "contagem": {
-  "publicados": 169,
+  "publicados": 167,
   "em_acompanhamento": 23,
   "aguardando": 29
  },
  "rodada": {
-  "ultima_rodada": "2027-01-01T18:30:08-03:00",
+  "ultima_rodada": "2027-01-01T19:00:08-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 53,
+   "itens_brutos": 52,
    "itens_unicos": 40,
    "completa": true,
-   "novos": 7,
-   "descartes_filtro": 3
+   "novos": 11,
+   "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 7,
-   "passaram_passo1": 5,
-   "lidas_passo2": 5,
-   "eventos_extraidos": 4,
-   "eventos_decididos": 2,
+   "na_fila": 11,
+   "passaram_passo1": 8,
+   "lidas_passo2": 8,
+   "eventos_extraidos": 8,
+   "eventos_decididos": 1,
    "fora_do_lote": 0,
    "espera_lote_s": 74,
    "pendentes": 0,
-   "ana_na_midia": 1,
+   "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.01371,
-   "chamadas": 9,
+   "custo_rodada_usd": 0.008357,
+   "chamadas": 10,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.003736,
-    "claude-sonnet-5-5": 0.009974
+    "claude-haiku-5-5": 0.004925,
+    "claude-sonnet-5-5": 0.003432
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.2526,
-  "mes_usd": 0.2526,
+  "hoje_usd": 0.261,
+  "mes_usd": 0.261,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
