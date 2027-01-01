@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T22:03:26-03:00",
+ "gerado_em": "2026-12-31T22:35:13-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -17177,6 +17177,85 @@
    ]
   },
   {
+   "id": "74993ff85504",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Vazamento em adutora em Cotia (SP) ameaça abastecimento de sete municípios",
+   "resumo": "Vazamento em adutora do Sistema São Lourenço, em Cotia, coloca sob risco de desabastecimento sete municípios da Grande São Paulo, com cerca de 1,5 milhão de habitantes. A Sabesp prevê concluir o reparo até o fim de quarta (30), mas a normalização leva ao menos 48 horas; 20 caminhões-pipa foram mobilizados.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Cotia",
+   "uf": "SP",
+   "cod_ibge": "3513009",
+   "lat": -23.6752,
+   "lon": -46.9605,
+   "localizacao": "município",
+   "corpo_hidrico": "Sistema São Lourenço",
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-30T14:00:07-03:00",
+   "atualizado_em": "2026-12-31T22:33:38-03:00",
+   "outros_locais": null,
+   "n_fontes": 5,
+   "n_veiculos": 5,
+   "fonte_unica": false,
+   "com_evidencia": 5,
+   "com_texto": 5,
+   "fontes": [
+    {
+     "titulo": "Governo de SP fiscaliza água em tempo real para evitar falta no Réveillon",
+     "veiculo": "MT HOJE",
+     "url": "https://www.mthoje.com.br/cidades/id-764635/governo_de_sp_fiscaliza_agua_em_tempo_real_para_evitar_falta_no_reveillon",
+     "publicado_rss": "2027-01-01T00:11:51+00:00",
+     "visto_em": "2026-12-31T22:30:06-03:00",
+     "evidencia": "O reparo da adutora do Sistema Produtor São Lourenço, acompanhado por fiscalização realizada pela Arsesp na quarta-feira (30), em Cotia, foi concluído na madrugada desta quinta-feira (31)."
+    },
+    {
+     "titulo": "Sabesp conserta adutora, mas água pode demorar até 48 horas para voltar em sete cidades",
+     "veiculo": "NCNews",
+     "url": "https://ncnews.com.br/2026/12/31/sabesp-conserta-adutora-mas-agua/",
+     "publicado_rss": "2026-12-31T17:44:26+00:00",
+     "visto_em": "2026-12-31T15:30:06-03:00",
+     "evidencia": "três municípios tiveram o abastecimento diretamente comprometido pela ocorrência"
+    },
+    {
+     "titulo": "É o Tarcísio: Sabesp privatizada presenteia a população com falta de água e lixo acumulado em Réveillon de calor extremo – Acre in Foco – Cobertura das Últimas Notícias do Acre",
+     "veiculo": "Acre in Foco",
+     "url": "https://acreinfoco.com/2026/12/e-o-tarcisio-sabesp-privatizada-presenteia-a-populacao-com-falta-de-agua-e-lixo-acumulado-em-reveillon-de-calor-extremo/",
+     "publicado_rss": "2026-12-31T12:07:55+00:00",
+     "visto_em": "2026-12-31T09:30:07-03:00",
+     "evidencia": "A Sabesp identificou o vazamento na terça-feira (29) e suspendeu temporariamente a operação da tubulação para executar o reparo."
+    },
+    {
+     "titulo": "Falta de água ameaça Réveillon em Carapicuíba, Cotia, Itapevi e mais 4 cidades",
+     "veiculo": "Giro S/A",
+     "url": "https://girosa.com.br/falta-de-agua-ameaca-reveillon-carapicuiba-e-outras/",
+     "publicado_rss": "2026-12-30T17:09:11+00:00",
+     "visto_em": "2026-12-30T14:30:08-03:00",
+     "evidencia": "A Sabesp informou que os reparos na adutora de grande porte do Sistema São Lourenço, em Cotia, devem ser concluídos até a noite desta quarta-feira (30)."
+    },
+    {
+     "titulo": "Mananciais da Grande SP recebem 79% mais água que a média de dezembro, mas moradores enfrentam desabastecimento",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/30/mananciais-da-grande-sp-recebem-79percent-mais-agua-que-a-media-de-dezembro-mas-moradores-enfrentam-desabastecimento.ghtml",
+     "publicado_rss": "2026-12-30T16:51:27+00:00",
+     "visto_em": "2026-12-30T14:00:07-03:00",
+     "evidencia": "Um vazamento em uma adutora do Sistema São Lourenço, em Cotia, pode afetar o fornecimento em Carapicuíba, Jandira e Itapevi e, parcialmente, em Cotia, Barueri, Santana de Parnaíba e Pirapora do Bom Jesus."
+    }
+   ]
+  },
+  {
    "id": "f6fc229101b8",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -18641,77 +18720,6 @@
      "publicado_rss": "2026-12-30T21:38:14+00:00",
      "visto_em": "2026-12-30T19:00:08-03:00",
      "evidencia": "Foram afetados bairros da zona alta da cidade, nas regiões do Recreio Campo Belo, Vila Santa Terezinha, Parque Moema, Chico Júlio, Pinhais, Dom Pedro, Horto, Leporace, City Petrópolis e adjacências."
-    }
-   ]
-  },
-  {
-   "id": "74993ff85504",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Vazamento em adutora em Cotia (SP) ameaça abastecimento de sete municípios",
-   "resumo": "Vazamento em adutora do Sistema São Lourenço, em Cotia, coloca sob risco de desabastecimento sete municípios da Grande São Paulo, com cerca de 1,5 milhão de habitantes. A Sabesp prevê concluir o reparo até o fim de quarta (30), mas a normalização leva ao menos 48 horas; 20 caminhões-pipa foram mobilizados.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Cotia",
-   "uf": "SP",
-   "cod_ibge": "3513009",
-   "lat": -23.6752,
-   "lon": -46.9605,
-   "localizacao": "município",
-   "corpo_hidrico": "Sistema São Lourenço",
-   "data_evento": "2026-12-30",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-30T14:00:07-03:00",
-   "atualizado_em": "2026-12-31T15:34:47-03:00",
-   "outros_locais": null,
-   "n_fontes": 4,
-   "n_veiculos": 4,
-   "fonte_unica": false,
-   "com_evidencia": 4,
-   "com_texto": 4,
-   "fontes": [
-    {
-     "titulo": "Sabesp conserta adutora, mas água pode demorar até 48 horas para voltar em sete cidades",
-     "veiculo": "NCNews",
-     "url": "https://ncnews.com.br/2026/12/31/sabesp-conserta-adutora-mas-agua/",
-     "publicado_rss": "2026-12-31T17:44:26+00:00",
-     "visto_em": "2026-12-31T15:30:06-03:00",
-     "evidencia": "três municípios tiveram o abastecimento diretamente comprometido pela ocorrência"
-    },
-    {
-     "titulo": "É o Tarcísio: Sabesp privatizada presenteia a população com falta de água e lixo acumulado em Réveillon de calor extremo – Acre in Foco – Cobertura das Últimas Notícias do Acre",
-     "veiculo": "Acre in Foco",
-     "url": "https://acreinfoco.com/2026/12/e-o-tarcisio-sabesp-privatizada-presenteia-a-populacao-com-falta-de-agua-e-lixo-acumulado-em-reveillon-de-calor-extremo/",
-     "publicado_rss": "2026-12-31T12:07:55+00:00",
-     "visto_em": "2026-12-31T09:30:07-03:00",
-     "evidencia": "A Sabesp identificou o vazamento na terça-feira (29) e suspendeu temporariamente a operação da tubulação para executar o reparo."
-    },
-    {
-     "titulo": "Falta de água ameaça Réveillon em Carapicuíba, Cotia, Itapevi e mais 4 cidades",
-     "veiculo": "Giro S/A",
-     "url": "https://girosa.com.br/falta-de-agua-ameaca-reveillon-carapicuiba-e-outras/",
-     "publicado_rss": "2026-12-30T17:09:11+00:00",
-     "visto_em": "2026-12-30T14:30:08-03:00",
-     "evidencia": "A Sabesp informou que os reparos na adutora de grande porte do Sistema São Lourenço, em Cotia, devem ser concluídos até a noite desta quarta-feira (30)."
-    },
-    {
-     "titulo": "Mananciais da Grande SP recebem 79% mais água que a média de dezembro, mas moradores enfrentam desabastecimento",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/30/mananciais-da-grande-sp-recebem-79percent-mais-agua-que-a-media-de-dezembro-mas-moradores-enfrentam-desabastecimento.ghtml",
-     "publicado_rss": "2026-12-30T16:51:27+00:00",
-     "visto_em": "2026-12-30T14:00:07-03:00",
-     "evidencia": "Um vazamento em uma adutora do Sistema São Lourenço, em Cotia, pode afetar o fornecimento em Carapicuíba, Jandira e Itapevi e, parcialmente, em Cotia, Barueri, Santana de Parnaíba e Pirapora do Bom Jesus."
     }
    ]
   },
@@ -23520,6 +23528,53 @@
    ]
   },
   {
+   "id": "5fced0baa0ce",
+   "secao": "agua_barragens",
+   "tipo_evento": "barragem",
+   "titulo": "Comporta travada esvazia represa em Santa Cruz da Conceição (SP) e ameaça abastecimento de Leme",
+   "resumo": "Força-tarefa com mais de 30 profissionais trabalhou 14 horas em 31/12, mas a nova comporta travou na metade dos trilhos e as manobras serão retomadas em 2/1. A represa esvazia desde 28/11, e Leme depende de 100% da água do sistema, enquanto Pirassununga depende de 50%.",
+   "gravidade": 3,
+   "urgencia": "dias",
+   "municipio": "Santa Cruz da Conceição",
+   "uf": "SP",
+   "cod_ibge": "3546207",
+   "lat": -22.1213,
+   "lon": -47.4856,
+   "localizacao": "município",
+   "corpo_hidrico": "Represa Euclides Morelli",
+   "data_evento": "2026-12-31",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-31T22:30:06-03:00",
+   "atualizado_em": "2026-12-31T22:33:29-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "Tentativa para consertar a comporta trava na metade dos trilhos e operação na Represa de Santa Cruz será retomada no sábado; prefeitos relatam esforço conjunto e preocupação com abastecimento",
+     "veiculo": "O Popular de Leme",
+     "url": "https://opopulardeleme.com.br/noticia/tentativa-para-consertar-a-comporta-trava-na-metade-dos-trilhos-e-operacao-na-represa-de-santa-cruz-sera-retomada-no-sabado-prefeitos-relatam-esforco-conjunto-e-preocupacao-com-abastecimento",
+     "publicado_rss": "2027-01-01T01:16:36+00:00",
+     "visto_em": "2026-12-31T22:30:06-03:00",
+     "evidencia": "a instalação da nova comporta não pôde ser concluída porque a estrutura travou na metade dos trilhos"
+    }
+   ]
+  },
+  {
    "id": "7223bb1499d8",
    "secao": "desastres",
    "tipo_evento": "outro",
@@ -26677,6 +26732,19 @@
   "dias": 7,
   "itens": [
    {
+    "data": "2027-01-01T01:25:00+00:00",
+    "titulo": "El Niño mantém previsão de chuva acima da média em MS até março de 2027",
+    "resumo": "A ANA divulgou a 7ª edição do Boletim Mensal do Painel El Niño 2026-2027, com previsão de chuvas acima da média no centro e sul de Mato Grosso do Sul.",
+    "fontes": [
+     {
+      "titulo": "El Niño mantém previsão de chuva acima da média em MS até março de 2027",
+      "veiculo": "Campo Grande News",
+      "url": "https://www.campograndenews.com.br/meio-ambiente/el-nino-mantem-previsao-de-chuva-acima-da-media-em-ms-ate-marco-de-2027",
+      "visto_em": "2026-12-31T22:30:06-03:00"
+     }
+    ]
+   },
+   {
     "data": "2027-01-01T00:41:56+00:00",
     "titulo": "Reservatórios de hidrelétricas têm o maior volume desde 2015",
     "resumo": "A ANA divulgou o boletim de dezembro do Painel El Niño, que mostra os reservatórios do Sistema Interligado Nacional com 56,4% do volume útil, o maior para a data desde 2015.",
@@ -29444,45 +29512,46 @@
   ]
  },
  "contagem": {
-  "publicados": 180,
+  "publicados": 181,
   "em_acompanhamento": 23,
   "aguardando": 31
  },
  "rodada": {
-  "ultima_rodada": "2026-12-31T22:00:07-03:00",
+  "ultima_rodada": "2026-12-31T22:30:06-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 43,
-   "itens_unicos": 39,
+   "itens_brutos": 33,
+   "itens_unicos": 29,
    "completa": true,
-   "novos": 8,
+   "novos": 6,
    "descartes_filtro": 1
   },
   "triagem": {
    "executada": true,
-   "na_fila": 8,
-   "passaram_passo1": 2,
-   "lidas_passo2": 2,
-   "eventos_extraidos": 0,
-   "eventos_decididos": 0,
+   "na_fila": 6,
+   "passaram_passo1": 3,
+   "lidas_passo2": 3,
+   "eventos_extraidos": 2,
+   "eventos_decididos": 1,
    "fora_do_lote": 0,
-   "espera_lote_s": 0,
+   "espera_lote_s": 94,
    "pendentes": 0,
    "ana_na_midia": 1,
    "caso": 0,
-   "custo_rodada_usd": 0.001135,
-   "chamadas": 4,
+   "custo_rodada_usd": 0.016017,
+   "chamadas": 6,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.001135
+    "claude-haiku-5-5": 0.00275,
+    "claude-sonnet-5-5": 0.013267
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.876,
-  "mes_usd": 29.9724,
+  "hoje_usd": 0.892,
+  "mes_usd": 29.9884,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }

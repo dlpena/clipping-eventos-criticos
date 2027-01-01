@@ -3007,5 +3007,57 @@
    "motivo": "Temporal em 30/12 em Caxias do Sul, com 91 atendimentos da Defesa Civil e falta de água na Zona Norte porque o Sistema Marrecas segue sem energia, em curso em 31/12. O impacto vai além de uma rua, mas o texto só cita um bairro e não informa o alcance total. É um evento distinto do alagamento de 28/12 no bairro Santa Fé (item 8).",
    "gravidade_primeiro_leitor": 3
   }
+ },
+ {
+  "id": "5fced0baa0ce",
+  "chave": "barragem|3546207",
+  "secao": "agua_barragens",
+  "tipo_evento": "barragem",
+  "municipio": "Santa Cruz da Conceição",
+  "uf": "SP",
+  "cod_ibge": "3546207",
+  "lat": -22.1213,
+  "lon": -47.4856,
+  "localizacao": "município",
+  "corpo_hidrico": "Represa Euclides Morelli",
+  "data_evento": "2026-12-31",
+  "indicadores": {
+   "mortes": 0,
+   "desaparecidos": 0,
+   "desabrigados_ou_desalojados": 0,
+   "decreto": "nenhum",
+   "rompimento_de_barragem": false,
+   "risco_de_rompimento": false,
+   "evacuacao": false,
+   "cota": "nao_informada",
+   "abastecimento_interrompido": true,
+   "alerta": "nenhum"
+  },
+  "gravidade": 3,
+  "urgencia": "dias",
+  "resumo": "Força-tarefa com mais de 30 profissionais trabalhou 14 horas em 31/12, mas a nova comporta travou na metade dos trilhos e as manobras serão retomadas em 2/1. A represa esvazia desde 28/11, e Leme depende de 100% da água do sistema, enquanto Pirassununga depende de 50%.",
+  "titulo": "Comporta travada esvazia represa em Santa Cruz da Conceição (SP) e ameaça abastecimento de Leme",
+  "primeiro_visto_em": "2026-12-31T22:30:06-03:00",
+  "atualizado_em": "2026-12-31T22:33:29-03:00",
+  "fontes": [
+   {
+    "id": "3d65a5edc85f",
+    "titulo": "Tentativa para consertar a comporta trava na metade dos trilhos e operação na Represa de Santa Cruz será retomada no sábado; prefeitos relatam esforço conjunto e preocupação com abastecimento",
+    "veiculo": "O Popular de Leme",
+    "site": "https://opopulardeleme.com.br",
+    "url": "https://opopulardeleme.com.br/noticia/tentativa-para-consertar-a-comporta-trava-na-metade-dos-trilhos-e-operacao-na-represa-de-santa-cruz-sera-retomada-no-sabado-prefeitos-relatam-esforco-conjunto-e-preocupacao-com-abastecimento",
+    "publicado_rss": "2027-01-01T01:16:36+00:00",
+    "visto_em": "2026-12-31T22:30:06-03:00",
+    "evidencia": "a instalação da nova comporta não pôde ser concluída porque a estrutura travou na metade dos trilhos",
+    "tem_texto": true
+   }
+  ],
+  "status": "publicado",
+  "confirmacao": {
+   "em": "2026-12-31T22:35:12-03:00",
+   "publicar": true,
+   "motivo": "O texto sustenta um evento real e em curso: a comporta da Represa Euclides Morelli está travada desde 28/11, o reservatório esvazia e uma tentativa de conserto em 31/12 falhou. Há impacto concreto, com decreto de interdição da orla, rachaduras nas margens e risco ao abastecimento de Leme e Pirassununga. Não há desabastecimento direto causado pela represa, só risco, e não há decreto de emergência nem risco de rompimento. Por isso a gravidade é 3, e não 4. O evento não coincide com nenhum dos já publicados: o nº 12 trata de falhas elétricas na captação de Leme, outro acontecimento.",
+   "gravidade_primeiro_leitor": 4
+  }
  }
 ]
