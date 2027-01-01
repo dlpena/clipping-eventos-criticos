@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T18:04:49-03:00",
+ "gerado_em": "2027-01-01T18:35:03-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -7848,14 +7848,22 @@
     "alerta": "nenhum"
    },
    "primeiro_visto_em": "2026-12-30T11:30:07-03:00",
-   "atualizado_em": "2027-01-01T17:33:49-03:00",
+   "atualizado_em": "2027-01-01T18:33:49-03:00",
    "outros_locais": [],
-   "n_fontes": 37,
+   "n_fontes": 38,
    "n_veiculos": 26,
    "fonte_unica": false,
-   "com_evidencia": 37,
-   "com_texto": 33,
+   "com_evidencia": 38,
+   "com_texto": 34,
    "fontes": [
+    {
+     "titulo": "Mais de 50 mil imóveis seguem sem luz no Paraná nesta sexta-feira (1º), aponta Aneel",
+     "veiculo": "ND Mais",
+     "url": "https://ndmais.com.br/infraestrutura/falta-de-luz-no-parana-50-mil-imoveis-sem-energia/",
+     "publicado_rss": "2027-01-01T21:18:46+00:00",
+     "visto_em": "2027-01-01T18:30:08-03:00",
+     "evidencia": "Mais de 50 mil unidades consumidoras seguem sem energia eletrica em 139 cidades do Parana nesta sexta-feira (1º), de acordo com a Aneel."
+    },
     {
      "titulo": "Foz do Iguaçu decreta Situação de Emergência após temporal com vento de 122 km/h",
      "veiculo": "A Gazeta Web",
@@ -8151,6 +8159,53 @@
      "publicado_rss": "2026-12-30T13:45:15+00:00",
      "visto_em": "2026-12-30T11:30:07-03:00",
      "evidencia": "Mais de 2 mil imóveis continuam sem energia elétrica em Foz do Iguaçu, no Oeste do Paraná, na manhã desta quarta-feira (30), após o temporal que atingiu o município no fim da tarde de terça-feira (29)."
+    }
+   ]
+  },
+  {
+   "id": "dc98ce114381",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "energia",
+   "titulo": "Maquiné (RS) sem luz e sem água encanada após temporal; 119 mil clientes sem energia no estado",
+   "resumo": "Após o temporal de 30/12, 119 mil clientes seguiam sem energia no RS às 16h de 01/01, com protestos e bloqueios de rodovia. Em Maquiné, 80% do município está sem luz e sem água encanada, pois os poços dependem de energia, e a prefeitura decretou situação de emergência.",
+   "gravidade": 4,
+   "urgencia": "imediata",
+   "municipio": "Maquiné",
+   "uf": "RS",
+   "cod_ibge": "4311775",
+   "lat": -29.6356,
+   "lon": -50.2084,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-30",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "situacao_de_emergencia",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2027-01-01T18:30:08-03:00",
+   "atualizado_em": "2027-01-01T18:33:24-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "RS tem 119 mil sem luz dois dias após temporal, e moradores protestam",
+     "veiculo": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/rs/rio-grande-do-sul/infra/noticia/2027/01/01/rs-tem-119-mil-sem-luz-dois-dias-apos-temporal-moradores-protestam",
+     "publicado_rss": "2027-01-01T20:16:34+00:00",
+     "visto_em": "2027-01-01T18:30:08-03:00",
+     "evidencia": "Sem luz, Maquiné também ficou sem água encanada, porque o abastecimento depende de poços artesianos elétricos, e por isso a prefeitura decretou situação de emergência."
     }
    ]
   },
@@ -17043,6 +17098,93 @@
    ]
   },
   {
+   "id": "64fd9704d722",
+   "secao": "abastecimento_energia",
+   "tipo_evento": "falta_de_agua",
+   "titulo": "Bairro de Esmeraldas (MG) está há cerca de 9 dias sem água e moradores protestam",
+   "resumo": "Moradores do bairro Santa Cecília, em Esmeraldas, protestaram em 29/12 após cerca de 9 dias de desabastecimento em meio à onda de calor. No Taquaril, em Belo Horizonte, a Copasa diz que reparou uma intervenção irregular no Reservatório Castanheiras e que o abastecimento volta de forma gradativa.",
+   "gravidade": 3,
+   "urgencia": "imediata",
+   "municipio": "Esmeraldas",
+   "uf": "MG",
+   "cod_ibge": "3124104",
+   "lat": -19.733,
+   "lon": -44.3075,
+   "localizacao": "município",
+   "corpo_hidrico": null,
+   "data_evento": "2026-12-29",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": true,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2026-12-29T13:30:07-03:00",
+   "atualizado_em": "2027-01-01T18:33:32-03:00",
+   "outros_locais": null,
+   "n_fontes": 6,
+   "n_veiculos": 6,
+   "fonte_unica": false,
+   "com_evidencia": 6,
+   "com_texto": 6,
+   "fontes": [
+    {
+     "titulo": "Moradores de Esmeraldas-MG fecham rodovia após ficarem mais de 20 dias sem água",
+     "veiculo": "Rádio Itatiaia",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/moradores-de-esmeraldas-mg-fecham-rodovia-apos-ficarem-mais-de-20-dias-sem-agua/",
+     "publicado_rss": "2027-01-01T21:25:21+00:00",
+     "visto_em": "2027-01-01T18:30:08-03:00",
+     "evidencia": "Os problemas no abastecimento ocorrem há pelo menos 20 anos e não há previsão de normalização."
+    },
+    {
+     "titulo": "Grande BH tem protesto após 10 dias sem água",
+     "veiculo": "Portal Terra da Luz",
+     "url": "https://portalterradaluz.com.br/noticias/clima-grande-bh-tem-protesto-apos-10-dias-sem-agua/",
+     "publicado_rss": "2026-12-30T11:07:25+00:00",
+     "visto_em": "2026-12-30T09:00:09-03:00",
+     "evidencia": "Moradores do bairro Santa Cecília, em Esmeraldas, na Região Metropolitana de Belo Horizonte, protestaram na manhã desta terça-feira (29) após cerca de 10 dias sem água, em meio à onda de calor que atinge Minas Gerais."
+    },
+    {
+     "titulo": "Protestos marcam falta de água em cidades da Grande BH nesta semana",
+     "veiculo": "Conexão 424",
+     "url": "https://conexao424.com.br/ao-menos-4-cidades-da-grande-bh-ficam-sem-agua-em-meio-a-onda-de-calor-e-moradores-protestam/",
+     "publicado_rss": "2026-12-30T09:03:41+00:00",
+     "visto_em": "2026-12-30T07:00:06-03:00",
+     "evidencia": "No bairro Santa Cecília, a comunidade relata que enfrenta falta de água há cerca de dez dias."
+    },
+    {
+     "titulo": "Falta de água leva moradores a protestar e organizar vaquinha para comprar caminhão-pipa na Grande BH",
+     "veiculo": "Rede 98",
+     "url": "https://rede98.com.br/98/falta-de-agua-leva-moradores-a-protestar-e-organizar-vaquinha-para-comprar-caminhao-pipa-na-grande-bh/",
+     "publicado_rss": "2026-12-29T23:31:00+00:00",
+     "visto_em": "2026-12-29T21:00:08-03:00",
+     "evidencia": "Em Esmeraldas, moradores do bairro Santa Cecília ficaram 8 dias sem água e chegaram a realizar um protesto nesta terça-feira (29/12)."
+    },
+    {
+     "titulo": "Arsae aperta fiscalização da Copasa após falta de água na Grande BH",
+     "veiculo": "Jornal Diário de Contagem",
+     "url": "https://www.diariodecontagem.com.br/Materia/21282/3/arsae-aperta-fiscalizacao-da-copasa-apos-falta-de-agua-na-grande-bh/",
+     "publicado_rss": "2026-12-29T19:15:00+00:00",
+     "visto_em": "2026-12-29T16:30:06-03:00",
+     "evidencia": "Moradores de Esmeraldas relatam interrupção prolongada do abastecimento em bairros da cidade."
+    },
+    {
+     "titulo": "Cidades da Grande BH seguem sem água em meio a onda de calor, e moradores protestam",
+     "veiculo": "G1",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/29/cidades-da-grande-bh-seguem-sem-agua-em-meio-a-onda-de-calor-e-moradores-protestam.ghtml",
+     "publicado_rss": "2026-12-29T16:17:24+00:00",
+     "visto_em": "2026-12-29T13:30:07-03:00",
+     "evidencia": "A comunidade relata que enfrenta desabastecimento de água há cerca de 9 dias."
+    }
+   ]
+  },
+  {
    "id": "40c98fffa9ac",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -22242,85 +22384,6 @@
    ]
   },
   {
-   "id": "64fd9704d722",
-   "secao": "abastecimento_energia",
-   "tipo_evento": "falta_de_agua",
-   "titulo": "Bairro de Esmeraldas (MG) está há cerca de 9 dias sem água e moradores protestam",
-   "resumo": "Moradores do bairro Santa Cecília, em Esmeraldas, protestaram em 29/12 após cerca de 9 dias de desabastecimento em meio à onda de calor. No Taquaril, em Belo Horizonte, a Copasa diz que reparou uma intervenção irregular no Reservatório Castanheiras e que o abastecimento volta de forma gradativa.",
-   "gravidade": 3,
-   "urgencia": "imediata",
-   "municipio": "Esmeraldas",
-   "uf": "MG",
-   "cod_ibge": "3124104",
-   "lat": -19.733,
-   "lon": -44.3075,
-   "localizacao": "município",
-   "corpo_hidrico": null,
-   "data_evento": "2026-12-29",
-   "indicadores": {
-    "mortes": 0,
-    "desaparecidos": 0,
-    "desabrigados_ou_desalojados": 0,
-    "decreto": "nenhum",
-    "rompimento_de_barragem": false,
-    "risco_de_rompimento": false,
-    "evacuacao": false,
-    "cota": "nao_informada",
-    "abastecimento_interrompido": true,
-    "alerta": "nenhum"
-   },
-   "primeiro_visto_em": "2026-12-29T13:30:07-03:00",
-   "atualizado_em": "2026-12-30T09:05:52-03:00",
-   "outros_locais": null,
-   "n_fontes": 5,
-   "n_veiculos": 5,
-   "fonte_unica": false,
-   "com_evidencia": 5,
-   "com_texto": 5,
-   "fontes": [
-    {
-     "titulo": "Grande BH tem protesto após 10 dias sem água",
-     "veiculo": "Portal Terra da Luz",
-     "url": "https://portalterradaluz.com.br/noticias/clima-grande-bh-tem-protesto-apos-10-dias-sem-agua/",
-     "publicado_rss": "2026-12-30T11:07:25+00:00",
-     "visto_em": "2026-12-30T09:00:09-03:00",
-     "evidencia": "Moradores do bairro Santa Cecília, em Esmeraldas, na Região Metropolitana de Belo Horizonte, protestaram na manhã desta terça-feira (29) após cerca de 10 dias sem água, em meio à onda de calor que atinge Minas Gerais."
-    },
-    {
-     "titulo": "Protestos marcam falta de água em cidades da Grande BH nesta semana",
-     "veiculo": "Conexão 424",
-     "url": "https://conexao424.com.br/ao-menos-4-cidades-da-grande-bh-ficam-sem-agua-em-meio-a-onda-de-calor-e-moradores-protestam/",
-     "publicado_rss": "2026-12-30T09:03:41+00:00",
-     "visto_em": "2026-12-30T07:00:06-03:00",
-     "evidencia": "No bairro Santa Cecília, a comunidade relata que enfrenta falta de água há cerca de dez dias."
-    },
-    {
-     "titulo": "Falta de água leva moradores a protestar e organizar vaquinha para comprar caminhão-pipa na Grande BH",
-     "veiculo": "Rede 98",
-     "url": "https://rede98.com.br/98/falta-de-agua-leva-moradores-a-protestar-e-organizar-vaquinha-para-comprar-caminhao-pipa-na-grande-bh/",
-     "publicado_rss": "2026-12-29T23:31:00+00:00",
-     "visto_em": "2026-12-29T21:00:08-03:00",
-     "evidencia": "Em Esmeraldas, moradores do bairro Santa Cecília ficaram 8 dias sem água e chegaram a realizar um protesto nesta terça-feira (29/12)."
-    },
-    {
-     "titulo": "Arsae aperta fiscalização da Copasa após falta de água na Grande BH",
-     "veiculo": "Jornal Diário de Contagem",
-     "url": "https://www.diariodecontagem.com.br/Materia/21282/3/arsae-aperta-fiscalizacao-da-copasa-apos-falta-de-agua-na-grande-bh/",
-     "publicado_rss": "2026-12-29T19:15:00+00:00",
-     "visto_em": "2026-12-29T16:30:06-03:00",
-     "evidencia": "Moradores de Esmeraldas relatam interrupção prolongada do abastecimento em bairros da cidade."
-    },
-    {
-     "titulo": "Cidades da Grande BH seguem sem água em meio a onda de calor, e moradores protestam",
-     "veiculo": "G1",
-     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/29/cidades-da-grande-bh-seguem-sem-agua-em-meio-a-onda-de-calor-e-moradores-protestam.ghtml",
-     "publicado_rss": "2026-12-29T16:17:24+00:00",
-     "visto_em": "2026-12-29T13:30:07-03:00",
-     "evidencia": "A comunidade relata que enfrenta desabastecimento de água há cerca de 9 dias."
-    }
-   ]
-  },
-  {
    "id": "8fc50755be44",
    "secao": "desastres",
    "tipo_evento": "enxurrada_alagamento",
@@ -25795,6 +25858,53 @@
    ]
   },
   {
+   "id": "b40f984afa36",
+   "secao": "agua_barragens",
+   "tipo_evento": "seca_estiagem",
+   "titulo": "ANA declara situação crítica de escassez hídrica em bacias do Acre; Rio Acre segue baixo em Rio Branco",
+   "resumo": "A ANA declarou situação crítica de escassez quantitativa nas bacias dos rios Purus, Acre, Iaco e Juruá, com validade até 28/02/2027. Em Rio Branco, o Rio Acre chegou a 1,69 m, uma das menores cotas para o período, e a Defesa Civil acompanha o risco para o abastecimento.",
+   "gravidade": 3,
+   "urgencia": "acompanhamento",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "cod_ibge": "1200401",
+   "lat": -10.0661,
+   "lon": -68.3711,
+   "localizacao": "município",
+   "corpo_hidrico": "Rio Acre",
+   "data_evento": "2027-01-01",
+   "indicadores": {
+    "mortes": 0,
+    "desaparecidos": 0,
+    "desabrigados_ou_desalojados": 0,
+    "decreto": "nenhum",
+    "rompimento_de_barragem": false,
+    "risco_de_rompimento": false,
+    "evacuacao": false,
+    "cota": "nao_informada",
+    "abastecimento_interrompido": false,
+    "alerta": "nenhum"
+   },
+   "primeiro_visto_em": "2027-01-01T18:30:08-03:00",
+   "atualizado_em": "2027-01-01T18:33:28-03:00",
+   "outros_locais": null,
+   "n_fontes": 1,
+   "n_veiculos": 1,
+   "fonte_unica": true,
+   "com_evidencia": 1,
+   "com_texto": 1,
+   "fontes": [
+    {
+     "titulo": "El Niño mantém alerta para seca no Rio Acre até fevereiro de 2027",
+     "veiculo": "ContilNet Notícias",
+     "url": "https://contilnetnoticias.com.br/destaque/el-nino-mantem-alerta-para-seca-no-rio-acre-ate-fevereiro-de-2027/",
+     "publicado_rss": "2027-01-01T21:18:53+00:00",
+     "visto_em": "2027-01-01T18:30:08-03:00",
+     "evidencia": "O nível do Rio Acre segue abaixo das médias históricas e acende um alerta para o abastecimento de água em Rio Branco nos próximos meses."
+    }
+   ]
+  },
+  {
    "id": "f052a6d507eb",
    "secao": "abastecimento_energia",
    "tipo_evento": "falta_de_agua",
@@ -26170,6 +26280,19 @@
   "nome": "ANA na mídia",
   "dias": 7,
   "itens": [
+   {
+    "data": "2027-01-01T21:18:53+00:00",
+    "titulo": "El Niño mantém alerta para seca no Rio Acre até fevereiro de 2027",
+    "resumo": "A ANA declarou situação crítica de escassez quantitativa de recursos hídricos nas bacias dos rios Purus, Acre, Iaco e Juruá, com validade até 28 de fevereiro de 2027.",
+    "fontes": [
+     {
+      "titulo": "El Niño mantém alerta para seca no Rio Acre até fevereiro de 2027",
+      "veiculo": "ContilNet Notícias",
+      "url": "https://contilnetnoticias.com.br/destaque/el-nino-mantem-alerta-para-seca-no-rio-acre-ate-fevereiro-de-2027/",
+      "visto_em": "2027-01-01T18:30:08-03:00"
+     }
+    ]
+   },
    {
     "data": "2027-01-01T18:29:51+00:00",
     "titulo": "Acre inicia 2027 sob alerta de escassez hídrica e El Niño deve permanecer forte até março",
@@ -29021,46 +29144,46 @@
   ]
  },
  "contagem": {
-  "publicados": 167,
+  "publicados": 169,
   "em_acompanhamento": 23,
   "aguardando": 29
  },
  "rodada": {
-  "ultima_rodada": "2027-01-01T18:00:08-03:00",
+  "ultima_rodada": "2027-01-01T18:30:08-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
    "itens_brutos": 53,
-   "itens_unicos": 42,
+   "itens_unicos": 40,
    "completa": true,
-   "novos": 12,
-   "descartes_filtro": 0
+   "novos": 7,
+   "descartes_filtro": 3
   },
   "triagem": {
    "executada": true,
-   "na_fila": 12,
-   "passaram_passo1": 7,
-   "lidas_passo2": 7,
-   "eventos_extraidos": 6,
-   "eventos_decididos": 1,
+   "na_fila": 7,
+   "passaram_passo1": 5,
+   "lidas_passo2": 5,
+   "eventos_extraidos": 4,
+   "eventos_decididos": 2,
    "fora_do_lote": 0,
-   "espera_lote_s": 53,
+   "espera_lote_s": 74,
    "pendentes": 0,
-   "ana_na_midia": 0,
+   "ana_na_midia": 1,
    "caso": 0,
-   "custo_rodada_usd": 0.006871,
+   "custo_rodada_usd": 0.01371,
    "chamadas": 9,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.004128,
-    "claude-sonnet-5-5": 0.002743
+    "claude-haiku-5-5": 0.003736,
+    "claude-sonnet-5-5": 0.009974
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.2389,
-  "mes_usd": 0.2389,
+  "hoje_usd": 0.2526,
+  "mes_usd": 0.2526,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
