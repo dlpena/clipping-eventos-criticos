@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T08:14:41-03:00",
+ "gerado_em": "2027-01-01T08:33:29-03:00",
  "fuso": "America/Sao_Paulo",
  "secoes": {
   "agua_barragens": "Água e barragens",
@@ -36,14 +36,38 @@
     "alerta": "risco_localizado"
    },
    "primeiro_visto_em": "2026-12-31T11:30:06-03:00",
-   "atualizado_em": "2027-01-01T08:03:51-03:00",
+   "atualizado_em": "2027-01-01T08:33:28-03:00",
    "outros_locais": null,
-   "n_fontes": 24,
-   "n_veiculos": 23,
+   "n_fontes": 27,
+   "n_veiculos": 26,
    "fonte_unica": false,
-   "com_evidencia": 24,
-   "com_texto": 22,
+   "com_evidencia": 27,
+   "com_texto": 25,
    "fontes": [
+    {
+     "titulo": "Defesa Civil do Rio Grande do Sul contabiliza 881 mil pessoas atingidas por temporais",
+     "veiculo": "Jornal Metropolitan",
+     "url": "https://jornalmetropolitan.com.br/temporais-rio-grande-do-sul-defesa-civil/",
+     "publicado_rss": "2027-01-01T11:17:09+00:00",
+     "visto_em": "2027-01-01T08:30:07-03:00",
+     "evidencia": "A prefeitura de Porto Alegre decretou situação de emergência na quinta-feira (31.dez) após a cidade registrar rajadas de vento superiores a 100 km/h na quarta-feira (30.dez)."
+    },
+    {
+     "titulo": "Temporais afetaram mais de 880 mil pessoas, diz Defesa Civil do RS",
+     "veiculo": "Poder360",
+     "url": "https://www.poder360.com.br/poder-brasil/temporais-afetaram-mais-de-880-mil-pessoas-diz-defesa-civil-do-rs/",
+     "publicado_rss": "2027-01-01T11:15:08+00:00",
+     "visto_em": "2027-01-01T08:30:07-03:00",
+     "evidencia": "Duas mortes foram confirmadas –uma em Cachoeira do Sul e outra em Erechim– e 17 pessoas ficaram feridas."
+    },
+    {
+     "titulo": "Vendaval de 100 km/h causa estragos e Porto Alegre decreta emergência",
+     "veiculo": "www.bra1.com.br",
+     "url": "https://www.bra1.com.br/geral/id-764820/vendaval_de_100_km_h_causa_estragos_e_porto_alegre_decreta_emergencia",
+     "publicado_rss": "2027-01-01T11:12:20+00:00",
+     "visto_em": "2027-01-01T08:30:07-03:00",
+     "evidencia": "A prefeitura de Porto Alegre decretou situação de emergência após um vendaval na quarta-feira (30), com rajadas acima de 100 km/h."
+    },
     {
      "titulo": "Porto Alegre decreta emergência após temporal com ventos extremos",
      "veiculo": "blog do berimbau",
@@ -29552,41 +29576,40 @@
   "aguardando": 30
  },
  "rodada": {
-  "ultima_rodada": "2027-01-01T08:00:06-03:00",
+  "ultima_rodada": "2027-01-01T08:30:07-03:00",
   "janela_horas": 2,
   "coleta": {
    "janela_horas": 2,
    "buscas": 39,
-   "itens_brutos": 36,
-   "itens_unicos": 34,
+   "itens_brutos": 44,
+   "itens_unicos": 42,
    "completa": true,
-   "novos": 18,
-   "descartes_filtro": 1
+   "novos": 12,
+   "descartes_filtro": 3
   },
   "triagem": {
    "executada": true,
-   "na_fila": 18,
-   "passaram_passo1": 9,
-   "lidas_passo2": 9,
-   "eventos_extraidos": 9,
-   "eventos_decididos": 1,
-   "fora_do_lote": 1,
-   "espera_lote_s": 632,
+   "na_fila": 12,
+   "passaram_passo1": 3,
+   "lidas_passo2": 3,
+   "eventos_extraidos": 3,
+   "eventos_decididos": 0,
+   "fora_do_lote": 0,
+   "espera_lote_s": 0,
    "pendentes": 0,
    "ana_na_midia": 0,
    "caso": 0,
-   "custo_rodada_usd": 0.028074,
-   "chamadas": 11,
+   "custo_rodada_usd": 0.001602,
+   "chamadas": 4,
    "custo_por_modelo_usd": {
-    "claude-haiku-5-5": 0.005432,
-    "claude-sonnet-5-5": 0.022642
+    "claude-haiku-5-5": 0.001602
    }
   },
   "avisos": []
  },
  "custo": {
-  "hoje_usd": 0.063,
-  "mes_usd": 0.063,
+  "hoje_usd": 0.0646,
+  "mes_usd": 0.0646,
   "teto_diario_usd": 2.0,
   "teto_mensal_usd": 60.0
  }
